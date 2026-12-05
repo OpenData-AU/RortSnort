@@ -1,0 +1,42 @@
+award:
+  ga_id: GA259458
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO5248
+  selection_process: Open Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2022-03-31'
+  publish_date: '2022-08-04'
+  start_date: '2022-07-18'
+  end_date: '2025-06-30'
+  value: 1287000.0
+  variation_value: 983285.72
+  recipient_name: ReachOut Australia
+  recipient_abn: '27075428787'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2270285.7199999997
+revisions:
+- ga_version_id: GA259458-V1
+  ga_id: GA259458
+  publish_date: '2023-06-30'
+  value: 49351.96
+  reason: Increase in funding
+- ga_version_id: GA259458-V2
+  ga_id: GA259458
+  publish_date: '2024-05-02'
+  value: 11120.66
+  reason: Increase in funding
+- ga_version_id: GA259458-V3
+  ga_id: GA259458
+  publish_date: '2025-06-05'
+  value: 922813.1
+  reason: Change to End Date

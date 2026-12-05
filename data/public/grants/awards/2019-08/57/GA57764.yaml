@@ -1,0 +1,35 @@
+award:
+  ga_id: GA57764
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Quantum Data Protection - qMini
+  category: Industry Innovation
+  go_id: GO2311
+  selection_process: Open Competitive
+  purpose: The project addresses the problem of how to integrate fast Quantum Random
+    Number Generation (QRNG) technology into small Internet-of-Things electronic devices
+    and digital access points on a low cost and ubiquitous basis. To this end it will
+    design and manufacture a micro-chip scale QRNG device suitable for initial integration
+    into a commercial device and generate first sales. It will create globally superior
+    high-speed encryption technology which can withstand cyber-attack by quantum computers.
+  approval_date: '2019-06-24'
+  publish_date: '2019-08-26'
+  start_date: '2019-09-01'
+  end_date: '2022-08-30'
+  value: 3239696.9
+  variation_value: null
+  recipient_name: QUINTESSENCELABS PTY LTD
+  recipient_abn: '26120853054'
+  recipient_suburb: DEAKIN WEST
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: null
+revisions:
+- ga_version_id: GA57764-V1
+  ga_id: GA57764
+  publish_date: '2022-11-25'
+  value: null
+  reason: Extending end date

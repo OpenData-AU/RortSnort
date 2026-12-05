@@ -1,0 +1,37 @@
+award:
+  ga_id: GA244953
+  uuid: null
+  agency: Department of Defence
+  program: 428.004 - Defence research and policy
+  sub_program: Strategic Policy Grants Program (SPGP)
+  category: Defence
+  go_id: GO4935
+  selection_process: Open Competitive
+  purpose: "The purpose of the grant is to support the grantee to undertake their
+    project The United States' Evolving Indian Ocean Strategy: Implications for Australian
+    Strategic Policy.\r\nSee GA336390"
+  approval_date: '2022-03-10'
+  publish_date: '2022-06-07'
+  start_date: '2022-05-30'
+  end_date: '2023-01-31'
+  value: 216700.0
+  variation_value: 108350.0
+  recipient_name: University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: Crawley
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 325050.0
+revisions:
+- ga_version_id: GA244953-V1
+  ga_id: GA244953
+  publish_date: '2023-06-02'
+  value: null
+  reason: Bulk upload given from SPGP
+- ga_version_id: GA244953-V2
+  ga_id: GA244953
+  publish_date: '2023-09-28'
+  value: 108350.0
+  reason: To reflect deed of variation

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA1655
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Business Management
+  sub_program: Business Growth Grant
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: A Business Growth Grant has been awarded to undertake strategic business
+    activities.
+  approval_date: '2018-02-02'
+  publish_date: '2018-02-16'
+  start_date: '2018-02-06'
+  end_date: '2018-06-14'
+  value: 16060.0
+  variation_value: 3080.0
+  recipient_name: NUTRI–TECH SOLUTIONS PTY LTD
+  recipient_abn: '83010472590'
+  recipient_suburb: EUMUNDI
+  recipient_postcode: '4562'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4561
+  total_value: 19140.0
+revisions:
+- ga_version_id: GA1655-V1
+  ga_id: GA1655
+  publish_date: '2018-03-09'
+  value: 1540.0
+  reason: varition to increse funcding to 50%
+- ga_version_id: GA1655-V2
+  ga_id: GA1655
+  publish_date: '2018-05-04'
+  value: 1540.0
+  reason: Amend selection code
+- ga_version_id: GA1655-V3
+  ga_id: GA1655
+  publish_date: '2018-05-07'
+  value: null
+  reason: Amend Previous variation error

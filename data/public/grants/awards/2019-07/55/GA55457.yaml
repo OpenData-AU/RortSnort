@@ -1,0 +1,45 @@
+award:
+  ga_id: GA55457
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 59004.52
+  variation_value: 132700.32
+  recipient_name: Amicus Group Inc.
+  recipient_abn: '35795165583'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 191704.84
+revisions:
+- ga_version_id: GA55457-V1
+  ga_id: GA55457
+  publish_date: '2019-11-18'
+  value: 885.07
+  reason: Increase in funding
+- ga_version_id: GA55457-V2
+  ga_id: GA55457
+  publish_date: '2020-04-20'
+  value: 122609.27
+  reason: Increase in funding
+- ga_version_id: GA55457-V3
+  ga_id: GA55457
+  publish_date: '2020-05-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55457-V4
+  ga_id: GA55457
+  publish_date: '2020-10-23'
+  value: 9205.98
+  reason: Increase in funding

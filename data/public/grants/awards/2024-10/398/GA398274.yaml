@@ -1,0 +1,38 @@
+award:
+  ga_id: GA398274
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Transfer Learning for Reliable Data Detection in Open-set Environments
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6506
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'There is an urgent need to develop a new machine learning scheme in open-set
+    environments to enhance the reliability of machine learning models. This project
+    aims to use transfer learning to enhance the reliability of machine learning models
+    when encountering unfamiliar objects, which are known as out-of-distribution data.
+    The project involves: developing novel machine learning theories to guide method
+    design; novel frameworks that are distribution-robust to transfer knowledge from
+    available related datasets; and novel compatibility-aware frameworks to transfer
+    knowledge from available models. The outcomes are expected to enhance the reliability
+    of machine learning, yielding benefits for responsible artificial intelligence.'
+  approval_date: '2024-09-27'
+  publish_date: '2024-10-01'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 452831.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA398274-V1
+  ga_id: GA398274
+  publish_date: '2024-11-05'
+  value: null
+  reason: Variation to Grant

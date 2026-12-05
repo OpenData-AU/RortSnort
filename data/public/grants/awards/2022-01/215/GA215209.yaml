@@ -1,0 +1,49 @@
+award:
+  ga_id: GA215209
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Directionality-Aware Cohesive Subgraph Search over Directed Graphs
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: Searching cohesive subgraphs around a set of user-specified seed vertices
+    in big graphs has many applications including cybersecurity, crime detection,
+    social marketing and public health. This project aims to investigate directionality-aware
+    search of cohesive subgraphs over directed graphs by designing effective models
+    and developing efficient and scalable algorithms. This project expects to address
+    key challenges and lay scientific foundations for searching big directed graphs.
+    The expected outcomes include novel models, computing paradigms, algorithms, indexing
+    techniques, and distributed solutions. The success of the project will not only
+    provide technological breakthroughs but also benefit the development of key industries
+    in Australia
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 476344.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA215209-V1
+  ga_id: GA215209
+  publish_date: '2022-07-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215209-V2
+  ga_id: GA215209
+  publish_date: '2025-08-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215209-V3
+  ga_id: GA215209
+  publish_date: '2026-04-02'
+  value: null
+  reason: Variation to Grant

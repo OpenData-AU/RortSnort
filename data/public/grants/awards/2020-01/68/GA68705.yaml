@@ -1,0 +1,54 @@
+award:
+  ga_id: GA68705
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Resource Allocation for High-Volume Streaming Data in Data Centers
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Almost all chip vendors are producing new hardware accelerators by combining
+    several units into a single main-board, and therefore making the execution of
+    parallel and distributed run-time primitives not efficient/scalable. This project
+    aims to develop innovative ways to building incremental and iterative computations
+    over massive data sets in a cluster of heterogeneous systems. This will provide
+    a significant reduction of performance bottlenecks when running heavily distributed
+    data-driven applications. Expected outcomes will include resource management algorithms
+    that optimise performance at large scale. The project will benefit many areas,
+    including running stateful iterative stream-based data-analysis applications in
+    data centres.
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 375000.0
+  variation_value: null
+  recipient_name: RMIT University
+  recipient_abn: '49781030034'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA68705-V1
+  ga_id: GA68705
+  publish_date: '2021-06-15'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68705-V2
+  ga_id: GA68705
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68705-V3
+  ga_id: GA68705
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68705-V4
+  ga_id: GA68705
+  publish_date: '2023-04-11'
+  value: null
+  reason: Variation to Grant

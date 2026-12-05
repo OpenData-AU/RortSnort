@@ -1,0 +1,55 @@
+award:
+  ga_id: GA174900
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 142937.43
+  variation_value: -17026.299999999996
+  recipient_name: Amicus Group Inc.
+  recipient_abn: '35795165583'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 125911.13
+revisions:
+- ga_version_id: GA174900-V1
+  ga_id: GA174900
+  publish_date: '2021-09-21'
+  value: -41819.39
+  reason: Decrease in funding
+- ga_version_id: GA174900-V2
+  ga_id: GA174900
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174900-V3
+  ga_id: GA174900
+  publish_date: '2022-10-19'
+  value: 39992.79
+  reason: Increase in funding
+- ga_version_id: GA174900-V4
+  ga_id: GA174900
+  publish_date: '2022-11-01'
+  value: 7579.15
+  reason: Increase in funding
+- ga_version_id: GA174900-V5
+  ga_id: GA174900
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174900-V6
+  ga_id: GA174900
+  publish_date: '2023-01-06'
+  value: -22778.85
+  reason: Decrease in funding

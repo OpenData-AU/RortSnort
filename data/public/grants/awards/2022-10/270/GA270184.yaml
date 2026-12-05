@@ -1,0 +1,45 @@
+award:
+  ga_id: GA270184
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Variational Inference for Intractable and Misspecified State Space
+    Models
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: "State space models (SSMs) are popularly used to model economic variables
+    such as inflation and financial volatility. Variational inference is a technique
+    that allows for fast implementation of SSMs, but whose properties are yet to be
+    understood. This project aims to study the properties of variational inference
+    for SSMs used in economics. \nThis research will develop new variational inference
+    techniques to improve inferential and predictive accuracy from SSMs. An expected
+    implication of this project is that it will expand the ability of economic institutions
+    to employ larger SSMs, which will allow for more accurate models for economic
+    variables. This will provide significant social benefits by leading to better
+    informed economic policy."
+  approval_date: '2022-10-14'
+  publish_date: '2022-10-19'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 345197.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA270184-V1
+  ga_id: GA270184
+  publish_date: '2025-07-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA270184-V2
+  ga_id: GA270184
+  publish_date: '2026-06-09'
+  value: null
+  reason: Variation to Grant

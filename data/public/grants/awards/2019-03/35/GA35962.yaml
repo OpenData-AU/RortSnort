@@ -1,0 +1,33 @@
+award:
+  ga_id: GA35962
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2019-03-18'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 68043.39
+  variation_value: null
+  recipient_name: Uniting (Victoria and Tasmania) Limited
+  recipient_abn: '81098317125'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA35962-V1
+  ga_id: GA35962
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to Start Date

@@ -1,0 +1,53 @@
+award:
+  ga_id: GA5642
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-03-01'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 706453.28
+  variation_value: 1626169.0699999998
+  recipient_name: The Tipping Foundation Ltd.
+  recipient_abn: '59032986751'
+  recipient_suburb: CARNEGIE
+  recipient_postcode: '3163'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2332622.3499999996
+revisions:
+- ga_version_id: GA5642-V1
+  ga_id: GA5642
+  publish_date: '2019-03-19'
+  value: 582131.57
+  reason: Increase in funding
+- ga_version_id: GA5642-V2
+  ga_id: GA5642
+  publish_date: '2020-08-26'
+  value: 1044037.5
+  reason: Change to End Date
+- ga_version_id: GA5642-V3
+  ga_id: GA5642
+  publish_date: '2020-10-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA5642-V4
+  ga_id: GA5642
+  publish_date: '2021-03-30'
+  value: 2647756.32
+  reason: Increase in funding
+- ga_version_id: GA5642-V5
+  ga_id: GA5642
+  publish_date: '2021-04-06'
+  value: -2647756.32
+  reason: Decrease in funding

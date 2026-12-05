@@ -1,0 +1,52 @@
+award:
+  ga_id: GA170763
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Social and Community Participation Stream Grant Round 2020-21
+  sub_program: Social and Community Participation Stream 2020-21
+  category: Services for People with Disabilities
+  go_id: GO4480
+  selection_process: Open Competitive
+  purpose: The purpose of the Social and Community Participation Stream is to build
+    the capacity of the community for people with disability to participate in and
+    contribute to community life across Australia.
+  approval_date: '2021-03-08'
+  publish_date: '2021-06-10'
+  start_date: '2021-06-10'
+  end_date: '2022-06-09'
+  value: 26189.0
+  variation_value: 7503.6
+  recipient_name: FA Go Beyond Pty Ltd
+  recipient_abn: '79639408030'
+  recipient_suburb: GLEN WAVERLEY
+  recipient_postcode: '3150'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33692.6
+revisions:
+- ga_version_id: GA170763-V1
+  ga_id: GA170763
+  publish_date: '2022-02-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA170763-V2
+  ga_id: GA170763
+  publish_date: '2022-11-01'
+  value: 20000.0
+  reason: Increase in funding
+- ga_version_id: GA170763-V3
+  ga_id: GA170763
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA170763-V4
+  ga_id: GA170763
+  publish_date: '2023-02-23'
+  value: 280.0
+  reason: Increase in funding
+- ga_version_id: GA170763-V5
+  ga_id: GA170763
+  publish_date: '2023-08-01'
+  value: -12776.4
+  reason: Decrease in funding

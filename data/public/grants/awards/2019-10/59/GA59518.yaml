@@ -1,0 +1,50 @@
+award:
+  ga_id: GA59518
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-21'
+  start_date: '2019-10-15'
+  end_date: '2020-06-30'
+  value: 577758.5
+  variation_value: 293212.43999999994
+  recipient_name: Southern Migrant and Refugee Centre Inc.
+  recipient_abn: '44877224580'
+  recipient_suburb: DANDENONG
+  recipient_postcode: '3175'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 870970.94
+revisions:
+- ga_version_id: GA59518-V1
+  ga_id: GA59518
+  publish_date: '2020-04-20'
+  value: 1182818.99
+  reason: Increase in funding
+- ga_version_id: GA59518-V2
+  ga_id: GA59518
+  publish_date: '2020-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA59518-V3
+  ga_id: GA59518
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA59518-V4
+  ga_id: GA59518
+  publish_date: '2020-11-11'
+  value: -889607.65
+  reason: Decrease in funding
+- ga_version_id: GA59518-V5
+  ga_id: GA59518
+  publish_date: '2020-12-15'
+  value: null
+  reason: Change to End Date

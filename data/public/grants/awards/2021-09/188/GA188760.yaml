@@ -1,0 +1,49 @@
+award:
+  ga_id: GA188760
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Robust, valid and interpretable deep learning for quantitative imaging
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3426
+  selection_process: Targeted or Restricted Competitive
+  purpose: One of the biggest challenges in employing artificial intelligence is the
+    “black-box” nature of the models used. This project aims to improve the effectiveness
+    and trustworthiness of deep learning within quantitative magnetic resonance imaging.
+    Deep learning has great promise in speeding-up complex image processing tasks,
+    but currently suffers from variable data inputs, predictions are not guaranteed
+    to be plausible and it is not clear to the end user how reliable the results are.
+    The outcomes intend to deliver advanced knowledge and capability in artificial
+    intelligence and machine learning that Australia urgently needs to capitalise
+    on bringing deep learning into practical applications delivering economic, commercial
+    and social impact.
+  approval_date: '2021-09-13'
+  publish_date: '2021-09-14'
+  start_date: '2021-09-13'
+  end_date: '2024-06-30'
+  value: 418126.5
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA188760-V1
+  ga_id: GA188760
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA188760-V2
+  ga_id: GA188760
+  publish_date: '2022-04-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA188760-V3
+  ga_id: GA188760
+  publish_date: '2026-05-12'
+  value: null
+  reason: Variation to Grant

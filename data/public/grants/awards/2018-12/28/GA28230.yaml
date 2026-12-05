@@ -1,0 +1,47 @@
+award:
+  ga_id: GA28230
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-10-01'
+  publish_date: '2018-12-18'
+  start_date: '2018-10-01'
+  end_date: '2019-06-30'
+  value: 35053.98
+  variation_value: 1579224.9200000002
+  recipient_name: Enhanced Lifestyles Incorporated
+  recipient_abn: '97693974414'
+  recipient_suburb: WELLAND
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1614278.9000000001
+revisions:
+- ga_version_id: GA28230-V1
+  ga_id: GA28230
+  publish_date: '2019-06-11'
+  value: 35930.32
+  reason: Change to Start Date
+- ga_version_id: GA28230-V2
+  ga_id: GA28230
+  publish_date: '2019-07-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA28230-V3
+  ga_id: GA28230
+  publish_date: '2020-08-26'
+  value: 207151.99
+  reason: Change to End Date
+- ga_version_id: GA28230-V4
+  ga_id: GA28230
+  publish_date: '2020-09-21'
+  value: 1336142.61
+  reason: Increase in funding

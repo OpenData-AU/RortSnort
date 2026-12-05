@@ -1,0 +1,32 @@
+award:
+  ga_id: GA321782
+  uuid: null
+  agency: Department of Defence
+  program: Other
+  sub_program: Defence research and policy
+  category: Defence
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Part of Australia's contribution to the United Nations peacekeeping activities.
+    USD1,000,000
+  approval_date: '2023-06-22'
+  publish_date: '2023-07-11'
+  start_date: '2023-06-26'
+  end_date: '2024-06-30'
+  value: 1480000.0
+  variation_value: 28300.0
+  recipient_name: United Nations - Department of Peace Operations (DPO) and the Department
+    of Operational Support (DOS)
+  recipient_abn: null
+  recipient_suburb: New York, NY
+  recipient_postcode: null
+  recipient_state: OVERSEAS
+  recipient_country: UNITED STATES
+  activity_location: null
+  total_value: 1508300.0
+revisions:
+- ga_version_id: GA321782-V1
+  ga_id: GA321782
+  publish_date: '2026-01-29'
+  value: 28300.0
+  reason: Adjust value for AUD amount, update contact details

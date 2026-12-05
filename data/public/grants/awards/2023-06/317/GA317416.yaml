@@ -1,0 +1,31 @@
+award:
+  ga_id: GA317416
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO6260
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2023-05-15'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-28'
+  end_date: '2026-06-30'
+  value: 6583457.1
+  variation_value: 2677130.84
+  recipient_name: North Queensland Primary Healthcare Network Limited
+  recipient_abn: '35605757640'
+  recipient_suburb: CAIRNS
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9260587.94
+revisions:
+- ga_version_id: GA317416-V1
+  ga_id: GA317416
+  publish_date: '2024-09-16'
+  value: 2677130.84
+  reason: Increase in funding

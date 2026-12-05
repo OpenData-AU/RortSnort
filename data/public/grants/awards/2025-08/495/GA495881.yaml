@@ -1,0 +1,31 @@
+award:
+  ga_id: GA495881
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-21'
+  publish_date: '2025-08-04'
+  start_date: '2025-08-01'
+  end_date: '2026-11-30'
+  value: 552557.41
+  variation_value: 150153.46
+  recipient_name: Hope Early Learning Centre
+  recipient_abn: '34083040233'
+  recipient_suburb: Frankston
+  recipient_postcode: '3199'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 702710.87
+revisions:
+- ga_version_id: GA495881-V1
+  ga_id: GA495881
+  publish_date: '2026-02-03'
+  value: 150153.46
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA315699
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO6260
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2023-05-15'
+  publish_date: '2023-06-26'
+  start_date: '2023-06-23'
+  end_date: '2026-06-30'
+  value: 7648797.2
+  variation_value: 126344.59
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7775141.79
+revisions:
+- ga_version_id: GA315699-V1
+  ga_id: GA315699
+  publish_date: '2024-09-16'
+  value: 126344.59
+  reason: Increase in funding

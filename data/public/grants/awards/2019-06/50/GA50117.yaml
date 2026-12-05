@@ -1,0 +1,32 @@
+award:
+  ga_id: GA50117
+  uuid: null
+  agency: Department of Social Services
+  program: Volunteer Grants 2018
+  sub_program: Volunteer Grants
+  category: Community Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Volunteer Grants provide grants between $1,000 and $5,000 for purchases
+    of small equipment or training to community organisations, which rely on volunteers
+    to run their services.
+  approval_date: '2019-03-17'
+  publish_date: '2019-06-17'
+  start_date: '2019-06-03'
+  end_date: '2020-06-30'
+  value: 4950.0
+  variation_value: null
+  recipient_name: Sandy Beach Community Co-operative Society Limited
+  recipient_abn: '39853867516'
+  recipient_suburb: SANDRINGHAM
+  recipient_postcode: '3191'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA50117-V1
+  ga_id: GA50117
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date

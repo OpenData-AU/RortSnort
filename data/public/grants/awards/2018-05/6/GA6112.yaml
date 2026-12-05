@@ -1,0 +1,37 @@
+award:
+  ga_id: GA6112
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-05-07'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 113704.23
+  variation_value: 185843.24
+  recipient_name: Gellibrand Support Services Inc.
+  recipient_abn: '16025675584'
+  recipient_suburb: SUNSHINE
+  recipient_postcode: '3020'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 299547.47
+revisions:
+- ga_version_id: GA6112-V1
+  ga_id: GA6112
+  publish_date: '2020-08-26'
+  value: 189731.41
+  reason: Change to End Date
+- ga_version_id: GA6112-V2
+  ga_id: GA6112
+  publish_date: '2021-02-12'
+  value: -3888.17
+  reason: Decrease in funding

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA60703
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Arts and Cultural Development
+  sub_program: Support for Tasmanian Tourism (Project X)
+  category: Humanities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Project X is a program of large-scale public art works by high-profile
+    artists, events and activations to stimulate tourist activity in the Huon Valley
+    region of Tasmania, following the January 2019 bushfires.
+  approval_date: '2019-08-21'
+  publish_date: '2019-11-12'
+  start_date: '2019-08-28'
+  end_date: '2020-07-31'
+  value: 1500000.0
+  variation_value: null
+  recipient_name: Darklab Pty. Ltd.
+  recipient_abn: '51615687566'
+  recipient_suburb: Berriedale
+  recipient_postcode: '7011'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA60703-V1
+  ga_id: GA60703
+  publish_date: '2020-06-12'
+  value: null
+  reason: Variation to end date due to Covid-19
+- ga_version_id: GA60703-V2
+  ga_id: GA60703
+  publish_date: '2021-11-24'
+  value: null
+  reason: End date extended

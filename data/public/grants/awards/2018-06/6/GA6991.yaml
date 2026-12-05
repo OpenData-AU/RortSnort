@@ -1,0 +1,30 @@
+award:
+  ga_id: GA6991
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial assistance towards legal costs and related expenses
+  sub_program: Financial assistance
+  category: Legal Services
+  go_id: GO247
+  selection_process: Demand Driven
+  purpose: Financial assistance
+  approval_date: '2018-05-29'
+  publish_date: '2018-06-07'
+  start_date: '2018-05-31'
+  end_date: '2018-09-05'
+  value: 3998.0
+  variation_value: null
+  recipient_name: n/a
+  recipient_abn: null
+  recipient_suburb: n/a
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: null
+revisions:
+- ga_version_id: GA6991-V1
+  ga_id: GA6991
+  publish_date: '2018-07-25'
+  value: null
+  reason: Grant amount increased and Internal Ref ID added

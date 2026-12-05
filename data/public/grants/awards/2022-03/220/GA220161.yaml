@@ -1,0 +1,43 @@
+award:
+  ga_id: GA220161
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Health Multidisciplinary Training Programme
+  sub_program: Rural Health Multidisciplinary Training Programme
+  category: Public Health Services
+  go_id: GO4897
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Rural Health Multidisciplinary Training Programme  aims to increase
+    the rural health workforce by supporting universities to deliver quality medical,
+    multidisciplinary and dental training in rural communities and promote/encourage
+    rural careers
+  approval_date: '2021-12-24'
+  publish_date: '2022-03-10'
+  start_date: '2022-03-09'
+  end_date: '2024-03-31'
+  value: 835329.75
+  variation_value: 412929.3
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4072'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1248259.05
+revisions:
+- ga_version_id: GA220161-V1
+  ga_id: GA220161
+  publish_date: '2022-03-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA220161-V2
+  ga_id: GA220161
+  publish_date: '2023-12-04'
+  value: 412929.3
+  reason: Increase in funding
+- ga_version_id: GA220161-V3
+  ga_id: GA220161
+  publish_date: '2023-12-24'
+  value: null
+  reason: Change to End Date

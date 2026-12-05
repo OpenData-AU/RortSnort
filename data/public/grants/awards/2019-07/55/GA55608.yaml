@@ -1,0 +1,48 @@
+award:
+  ga_id: GA55608
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 123992.13
+  variation_value: 271763.52
+  recipient_name: Baw Baw Shire Council
+  recipient_abn: '47274526683'
+  recipient_suburb: WARRAGUL
+  recipient_postcode: '3820'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 395755.65
+revisions:
+- ga_version_id: GA55608-V1
+  ga_id: GA55608
+  publish_date: '2019-11-18'
+  value: 1859.88
+  reason: Increase in funding
+- ga_version_id: GA55608-V2
+  ga_id: GA55608
+  publish_date: '2020-04-20'
+  value: 258606.91
+  reason: Increase in funding
+- ga_version_id: GA55608-V3
+  ga_id: GA55608
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55608-V4
+  ga_id: GA55608
+  publish_date: '2021-07-16'
+  value: 11296.73
+  reason: Increase in funding

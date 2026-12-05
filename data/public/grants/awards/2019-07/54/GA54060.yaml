@@ -1,0 +1,63 @@
+award:
+  ga_id: GA54060
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 176218.05
+  variation_value: 649642.49
+  recipient_name: Glenelg Shire Council
+  recipient_abn: '48217289490'
+  recipient_suburb: PORTLAND
+  recipient_postcode: '3305'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 825860.54
+revisions:
+- ga_version_id: GA54060-V1
+  ga_id: GA54060
+  publish_date: '2019-11-22'
+  value: 2643.27
+  reason: Increase in funding
+- ga_version_id: GA54060-V2
+  ga_id: GA54060
+  publish_date: '2020-04-20'
+  value: 366174.73
+  reason: Increase in funding
+- ga_version_id: GA54060-V3
+  ga_id: GA54060
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54060-V4
+  ga_id: GA54060
+  publish_date: '2022-04-11'
+  value: 222435.24
+  reason: Increase in funding
+- ga_version_id: GA54060-V5
+  ga_id: GA54060
+  publish_date: '2022-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54060-V6
+  ga_id: GA54060
+  publish_date: '2023-06-13'
+  value: 58389.25
+  reason: Increase in funding
+- ga_version_id: GA54060-V7
+  ga_id: GA54060
+  publish_date: '2023-08-01'
+  value: null
+  reason: Change to End Date

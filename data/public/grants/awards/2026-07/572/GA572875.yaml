@@ -1,0 +1,40 @@
+award:
+  ga_id: GA572875
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-23'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 11542893.38
+  variation_value: -4726708.37
+  recipient_name: New Horizons Enterprises Limited
+  recipient_abn: '42002066604'
+  recipient_suburb: NORTH RYDE
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6816185.010000001
+revisions:
+- ga_version_id: GA572875-V1
+  ga_id: GA572875
+  publish_date: '2026-07-23'
+  value: -2281014.95
+  reason: Decrease in funding
+- ga_version_id: GA572875-V2
+  ga_id: GA572875
+  publish_date: '2026-10-28'
+  value: 436122.59
+  reason: Increase in funding
+- ga_version_id: GA572875-V3
+  ga_id: GA572875
+  publish_date: '2026-11-04'
+  value: -2881816.01
+  reason: Decrease in funding

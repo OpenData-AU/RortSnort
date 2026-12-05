@@ -1,0 +1,50 @@
+award:
+  ga_id: GA60103
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-18'
+  end_date: '2020-06-30'
+  value: 550000.0
+  variation_value: 279125.0
+  recipient_name: Feros Care
+  recipient_abn: '50104452271'
+  recipient_suburb: COOLANGATTA
+  recipient_postcode: '4225'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 829125.0
+revisions:
+- ga_version_id: GA60103-V1
+  ga_id: GA60103
+  publish_date: '2020-03-19'
+  value: 1125990.25
+  reason: Increase in funding
+- ga_version_id: GA60103-V2
+  ga_id: GA60103
+  publish_date: '2020-04-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60103-V3
+  ga_id: GA60103
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA60103-V4
+  ga_id: GA60103
+  publish_date: '2020-11-11'
+  value: -846866.35
+  reason: Decrease in funding
+- ga_version_id: GA60103-V5
+  ga_id: GA60103
+  publish_date: '2021-01-05'
+  value: null
+  reason: Change to End Date

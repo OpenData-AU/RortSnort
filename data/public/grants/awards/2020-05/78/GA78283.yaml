@@ -1,0 +1,35 @@
+award:
+  ga_id: GA78283
+  uuid: null
+  agency: Department of Defence
+  program: New Air Combat Capability - Industry Support Program
+  sub_program: New Air Combat Capability - Industry Grant
+  category: Defence
+  go_id: GO601
+  selection_process: Open Competitive
+  purpose: Vacuum brazing chassis for JSF prime contractors.
+  approval_date: '2017-09-18'
+  publish_date: '2020-05-15'
+  start_date: '2017-09-18'
+  end_date: '2020-09-17'
+  value: 353089.0
+  variation_value: null
+  recipient_name: Heat Treatment (Qld) Pty Ltd
+  recipient_abn: '53088212686'
+  recipient_suburb: Coopers Plains
+  recipient_postcode: '4108'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: null
+revisions:
+- ga_version_id: GA78283-V1
+  ga_id: GA78283
+  publish_date: '2020-05-24'
+  value: null
+  reason: Correction date
+- ga_version_id: GA78283-V2
+  ga_id: GA78283
+  publish_date: '2023-07-12'
+  value: null
+  reason: Advised of change from NACC

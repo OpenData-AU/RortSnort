@@ -1,0 +1,42 @@
+award:
+  ga_id: GA26490
+  uuid: null
+  agency: Department of Social Services
+  program: 'Mental Health Respite: Carer Support'
+  sub_program: 'Mental Health Respite: Carer Support'
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provide flexible support that enables carers and families to better cope
+    with their caring role, improve relationships with the person they support and
+    balance caring role with other parts of their life.
+  approval_date: '2016-08-30'
+  publish_date: '2018-12-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 69896.13
+  variation_value: null
+  recipient_name: Unisson Disability Limited
+  recipient_abn: '28613272772'
+  recipient_suburb: PYMBLE
+  recipient_postcode: '2073'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA26490-V1
+  ga_id: GA26490
+  publish_date: '2019-06-03'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA26490-V2
+  ga_id: GA26490
+  publish_date: '2019-07-01'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA26490-V3
+  ga_id: GA26490
+  publish_date: '2020-06-29'
+  value: null
+  reason: Decrease in funding

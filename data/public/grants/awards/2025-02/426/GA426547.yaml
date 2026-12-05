@@ -1,0 +1,41 @@
+award:
+  ga_id: GA426547
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-02-05'
+  publish_date: '2025-02-12'
+  start_date: '2025-02-11'
+  end_date: '2026-11-30'
+  value: 19950262.89
+  variation_value: 672101.0
+  recipient_name: OSHClub Proprietary Limited
+  recipient_abn: '76135003520'
+  recipient_suburb: Camberwell
+  recipient_postcode: '3124'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20622363.89
+revisions:
+- ga_version_id: GA426547-V1
+  ga_id: GA426547
+  publish_date: '2025-03-27'
+  value: 101.0
+  reason: Correcting funding value amount
+- ga_version_id: GA426547-V2
+  ga_id: GA426547
+  publish_date: '2026-05-29'
+  value: 603000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA426547-V3
+  ga_id: GA426547
+  publish_date: '2026-06-02'
+  value: 69000.0
+  reason: Updates to Maximum Cap values

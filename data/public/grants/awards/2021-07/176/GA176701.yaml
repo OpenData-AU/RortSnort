@@ -1,0 +1,31 @@
+award:
+  ga_id: GA176701
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Joint Venture
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO4499
+  selection_process: Targeted or Restricted Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2021-06-16'
+  publish_date: '2021-07-13'
+  start_date: '2021-07-09'
+  end_date: '2022-06-15'
+  value: 109055.01
+  variation_value: null
+  recipient_name: The Returned and Services League of Australia (New South Wales Branch)
+  recipient_abn: '78368138161'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA176701-V1
+  ga_id: GA176701
+  publish_date: '2022-03-15'
+  value: null
+  reason: Change to End Date

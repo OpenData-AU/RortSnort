@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494009
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home adjustments
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 127340.16
+  variation_value: 55617.07
+  recipient_name: Noosa Shire Council
+  recipient_abn: '97969214121'
+  recipient_suburb: TEWANTIN
+  recipient_postcode: '4565'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 182957.23
+revisions:
+- ga_version_id: GA494009-V1
+  ga_id: GA494009
+  publish_date: '2026-08-26'
+  value: 52368.0
+  reason: Increase in funding
+- ga_version_id: GA494009-V2
+  ga_id: GA494009
+  publish_date: '2026-11-27'
+  value: 3249.07
+  reason: Increase in funding

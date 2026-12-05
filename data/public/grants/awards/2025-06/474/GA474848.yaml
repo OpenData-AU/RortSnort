@@ -1,0 +1,43 @@
+award:
+  ga_id: GA474848
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Clinical Trials and Cohort Studies
+  sub_program: AUTOMATEd risk assessment and screening for MElanoma and skin cancer
+    (AUTOMATE ME)
+  category: Medical Research
+  go_id: GO7022
+  selection_process: Targeted or Restricted Competitive
+  purpose: Using high-resolution 3D skin imaging data together with clinical data
+    collected in a large scale cohort study across 3 states, we have developed novel
+    artificial intelligence algorithms to automate risk assessments and screening
+    for melanoma. In this cluster randomised trial we will prospectively test the
+    accuracy and acceptability of these models to determine whether components of
+    a melanoma screening intervention can be safely automated.
+  approval_date: '2025-03-06'
+  publish_date: '2025-06-03'
+  start_date: '2025-07-01'
+  end_date: '2030-06-30'
+  value: 5694746.91
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: Clayton
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA474848-V1
+  ga_id: GA474848
+  publish_date: '2025-06-23'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy
+- ga_version_id: GA474848-V2
+  ga_id: GA474848
+  publish_date: '2026-01-05'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

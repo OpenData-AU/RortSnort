@@ -1,0 +1,40 @@
+award:
+  ga_id: GA5659
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual?s own home.
+  approval_date: '2018-03-01'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 33145.23
+  variation_value: 55307.44
+  recipient_name: The Tipping Foundation Ltd.
+  recipient_abn: '59032986751'
+  recipient_suburb: CARNEGIE
+  recipient_postcode: '3163'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 88452.67000000001
+revisions:
+- ga_version_id: GA5659-V1
+  ga_id: GA5659
+  publish_date: '2019-03-19'
+  value: 27312.32
+  reason: Increase in funding
+- ga_version_id: GA5659-V2
+  ga_id: GA5659
+  publish_date: '2020-08-26'
+  value: 27995.12
+  reason: Change to End Date
+- ga_version_id: GA5659-V3
+  ga_id: GA5659
+  publish_date: '2020-10-28'
+  value: null
+  reason: Change to End Date

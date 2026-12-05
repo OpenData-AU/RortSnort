@@ -1,0 +1,35 @@
+award:
+  ga_id: GA130916
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 MH - Add Gaps Serv for Vul Pop
+  sub_program: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  category: Mental Health
+  go_id: GO4199
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  approval_date: '2020-08-11'
+  publish_date: '2020-10-22'
+  start_date: '2020-10-12'
+  end_date: '2021-12-31'
+  value: 605242.33
+  variation_value: 4771108.76
+  recipient_name: WentWest Limited
+  recipient_abn: '80099255106'
+  recipient_suburb: BLACKTOWN
+  recipient_postcode: '2148'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5376351.09
+revisions:
+- ga_version_id: GA130916-V1
+  ga_id: GA130916
+  publish_date: '2021-09-06'
+  value: 4771108.76
+  reason: Increase in funding
+- ga_version_id: GA130916-V2
+  ga_id: GA130916
+  publish_date: '2021-09-13'
+  value: null
+  reason: Change to End Date

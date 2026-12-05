@@ -1,0 +1,30 @@
+award:
+  ga_id: GA239594
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-24'
+  start_date: '2022-05-18'
+  end_date: '2022-06-30'
+  value: 31680.0
+  variation_value: 4240.0
+  recipient_name: Carewest Group Pty Ltd
+  recipient_abn: null
+  recipient_suburb: ALTONA MEADOWS
+  recipient_postcode: '3028'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 35920.0
+revisions:
+- ga_version_id: GA239594-V1
+  ga_id: GA239594
+  publish_date: '2023-02-13'
+  value: 4240.0
+  reason: Increase in funding

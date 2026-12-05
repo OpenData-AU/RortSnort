@@ -1,0 +1,32 @@
+award:
+  ga_id: GA9129
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections promotes collabor
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-06-04'
+  publish_date: '2018-07-11'
+  start_date: '2018-07-09'
+  end_date: '2019-03-04'
+  value: 54920.8
+  variation_value: 4992.8
+  recipient_name: UNIVERSITY OF NEW SOUTH WALES
+  recipient_abn: '57195873179'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2073
+  total_value: 59913.600000000006
+revisions:
+- ga_version_id: GA9129-V1
+  ga_id: GA9129
+  publish_date: '2018-12-04'
+  value: 4992.8
+  reason: Amend value to exclude GST

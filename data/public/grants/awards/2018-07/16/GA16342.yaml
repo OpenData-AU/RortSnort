@@ -1,0 +1,48 @@
+award:
+  ga_id: GA16342
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1812412.01
+  variation_value: -425814.89
+  recipient_name: Unitingcare Community
+  recipient_abn: '28728322186'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1386597.12
+revisions:
+- ga_version_id: GA16342-V1
+  ga_id: GA16342
+  publish_date: '2019-02-26'
+  value: 27186.19
+  reason: Increase in funding
+- ga_version_id: GA16342-V2
+  ga_id: GA16342
+  publish_date: '2019-04-18'
+  value: -27186.19
+  reason: Decrease in funding
+- ga_version_id: GA16342-V3
+  ga_id: GA16342
+  publish_date: '2019-05-13'
+  value: 27186.19
+  reason: Increase in funding
+- ga_version_id: GA16342-V4
+  ga_id: GA16342
+  publish_date: '2020-08-26'
+  value: -453001.08
+  reason: Decrease in funding

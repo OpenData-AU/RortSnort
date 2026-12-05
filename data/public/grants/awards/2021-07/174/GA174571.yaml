@@ -1,0 +1,45 @@
+award:
+  ga_id: GA174571
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2021-04-08'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2022-06-30'
+  value: 398200.0
+  variation_value: 828554.65
+  recipient_name: HammondCare
+  recipient_abn: '48000026219'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1226754.65
+revisions:
+- ga_version_id: GA174571-V1
+  ga_id: GA174571
+  publish_date: '2022-05-04'
+  value: 404173.0
+  reason: Increase in funding
+- ga_version_id: GA174571-V2
+  ga_id: GA174571
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174571-V3
+  ga_id: GA174571
+  publish_date: '2023-06-13'
+  value: 424381.65
+  reason: Increase in funding
+- ga_version_id: GA174571-V4
+  ga_id: GA174571
+  publish_date: '2023-07-05'
+  value: null
+  reason: Change to End Date

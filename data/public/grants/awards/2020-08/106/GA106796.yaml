@@ -1,0 +1,35 @@
+award:
+  ga_id: GA106796
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 160480.0
+  variation_value: 80240.0
+  recipient_name: The Catholic Diocese of Port Pirie Incorporated
+  recipient_abn: '75019756963'
+  recipient_suburb: PORT PIRIE
+  recipient_postcode: '5540'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 240720.0
+revisions:
+- ga_version_id: GA106796-V1
+  ga_id: GA106796
+  publish_date: '2021-02-11'
+  value: 80240.0
+  reason: Increase in funding
+- ga_version_id: GA106796-V2
+  ga_id: GA106796
+  publish_date: '2021-03-12'
+  value: null
+  reason: Change to End Date

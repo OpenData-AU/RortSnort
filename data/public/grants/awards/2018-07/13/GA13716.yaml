@@ -1,0 +1,68 @@
+award:
+  ga_id: GA13716
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Modifications
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 6169.16
+  variation_value: 9974.800000000001
+  recipient_name: Northern Adelaide Local Health Network Inc
+  recipient_abn: '46371200573'
+  recipient_suburb: SEFTON PARK
+  recipient_postcode: '5082'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 16143.960000000001
+revisions:
+- ga_version_id: GA13716-V1
+  ga_id: GA13716
+  publish_date: '2019-03-19'
+  value: 92.54
+  reason: Increase in funding
+- ga_version_id: GA13716-V2
+  ga_id: GA13716
+  publish_date: '2019-06-03'
+  value: 1225.75
+  reason: Increase in funding
+- ga_version_id: GA13716-V3
+  ga_id: GA13716
+  publish_date: '2020-08-26'
+  value: 5327.0
+  reason: Change to End Date
+- ga_version_id: GA13716-V4
+  ga_id: GA13716
+  publish_date: '2022-03-18'
+  value: 3329.51
+  reason: Increase in funding
+- ga_version_id: GA13716-V5
+  ga_id: GA13716
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13716-V6
+  ga_id: GA13716
+  publish_date: '2023-02-10'
+  value: 3495.99
+  reason: Increase in funding
+- ga_version_id: GA13716-V7
+  ga_id: GA13716
+  publish_date: '2023-03-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13716-V8
+  ga_id: GA13716
+  publish_date: '2023-07-31'
+  value: -3495.99
+  reason: Decrease in funding

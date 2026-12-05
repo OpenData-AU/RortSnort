@@ -1,0 +1,35 @@
+award:
+  ga_id: GA385515
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Child Oral Health Study
+  sub_program: National Child Oral Health Study
+  category: Child Health, Development and Wellbeing
+  go_id: GO6947
+  selection_process: Closed Non-Competitive
+  purpose: National Child Oral Health Study
+  approval_date: '2024-05-31'
+  publish_date: '2024-06-28'
+  start_date: '2024-06-25'
+  end_date: '2026-06-30'
+  value: 702000.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA385515-V1
+  ga_id: GA385515
+  publish_date: '2026-04-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA385515-V2
+  ga_id: GA385515
+  publish_date: '2026-06-25'
+  value: null
+  reason: Change to End Date

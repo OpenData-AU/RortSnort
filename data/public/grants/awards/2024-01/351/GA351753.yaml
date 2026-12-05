@@ -1,0 +1,40 @@
+award:
+  ga_id: GA351753
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 2266060.03
+  variation_value: -287958.49
+  recipient_name: Assisted Community Living Limited
+  recipient_abn: '60114099928'
+  recipient_suburb: MCMAHONS POINT
+  recipient_postcode: '2060'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1978101.5399999998
+revisions:
+- ga_version_id: GA351753-V1
+  ga_id: GA351753
+  publish_date: '2024-05-23'
+  value: -362633.87
+  reason: Decrease in funding
+- ga_version_id: GA351753-V2
+  ga_id: GA351753
+  publish_date: '2024-08-20'
+  value: 46539.54
+  reason: Increase in funding
+- ga_version_id: GA351753-V3
+  ga_id: GA351753
+  publish_date: '2025-09-15'
+  value: 28135.84
+  reason: Increase in funding

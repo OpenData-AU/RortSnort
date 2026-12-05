@@ -1,0 +1,33 @@
+award:
+  ga_id: GA177037
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: Provide grants to support early stage medical research and innovation
+    project
+  category: Medical Research
+  go_id: GO4575
+  selection_process: Open Competitive
+  purpose: The ANDHealth DROID (Delivering Research, Outcomes & Impact in Digital
+    health) Initiative will deliver a tubocharged version of the proven high-impact
+    ANDHealth+ to up to 25 SMEs over four years.
+  approval_date: '2021-06-05'
+  publish_date: '2021-07-14'
+  start_date: '2021-06-24'
+  end_date: '2025-07-31'
+  value: 21725000.0
+  variation_value: null
+  recipient_name: ANDHEALTH LIMITED
+  recipient_abn: '32617835542'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA177037-V1
+  ga_id: GA177037
+  publish_date: '2025-08-18'
+  value: null
+  reason: Updating the end date

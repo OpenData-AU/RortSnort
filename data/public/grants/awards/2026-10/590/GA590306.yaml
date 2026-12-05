@@ -1,0 +1,31 @@
+award:
+  ga_id: GA590306
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Working for Women
+  sub_program: Womens Project Grants
+  category: Women
+  go_id: GO4529
+  selection_process: One-off/Ad hoc
+  purpose: Working for Women, Project Grants
+  approval_date: '2021-04-20'
+  publish_date: '2026-10-21'
+  start_date: '2022-12-22'
+  end_date: '2022-12-31'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Scale Investors Pty Ltd
+  recipient_abn: '45662038968'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590306-V1
+  ga_id: GA590306
+  publish_date: '2026-10-21'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA172328.

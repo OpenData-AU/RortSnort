@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485392
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 498392.49
+  variation_value: 18063.010000000002
+  recipient_name: COA Sydney Incorporated
+  recipient_abn: '93543834464'
+  recipient_suburb: WOOLLAHRA
+  recipient_postcode: '2025'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 516455.5
+revisions:
+- ga_version_id: GA485392-V1
+  ga_id: GA485392
+  publish_date: '2026-02-04'
+  value: 10926.01
+  reason: Increase in funding
+- ga_version_id: GA485392-V2
+  ga_id: GA485392
+  publish_date: '2026-11-27'
+  value: 7137.0
+  reason: Increase in funding

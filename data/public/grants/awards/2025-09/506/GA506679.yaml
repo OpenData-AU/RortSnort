@@ -1,0 +1,43 @@
+award:
+  ga_id: GA506679
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO4193
+  selection_process: Open Non-competitive
+  purpose: Funding to a liquidator of an assetless company to investigate and prepare
+    a report under section 533(2) of the Corporations Act 2001, where possible offences
+    or misconduct had occurred that may warrant ASIC commencing its own investigation
+    or taking enforcement action.
+  approval_date: '2025-08-20'
+  publish_date: '2025-09-24'
+  start_date: '2025-09-24'
+  end_date: '2025-12-16'
+  value: 187423.0
+  variation_value: 94275.0
+  recipient_name: Liam Bailey
+  recipient_abn: '48668977491'
+  recipient_suburb: Sydney
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2000
+  total_value: 281698.0
+revisions:
+- ga_version_id: GA506679-V1
+  ga_id: GA506679
+  publish_date: '2026-03-27'
+  value: null
+  reason: End date variation
+- ga_version_id: GA506679-V2
+  ga_id: GA506679
+  publish_date: '2026-06-25'
+  value: null
+  reason: End date variation
+- ga_version_id: GA506679-V3
+  ga_id: GA506679
+  publish_date: '2026-08-18'
+  value: 94275.0
+  reason: Funding increase

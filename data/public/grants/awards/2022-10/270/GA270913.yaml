@@ -1,0 +1,60 @@
+award:
+  ga_id: GA270913
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Eating Disorders
+  sub_program: Eating Disorders
+  category: Mental Health
+  go_id: GO5646
+  selection_process: Closed Non-Competitive
+  purpose: Eating Disorders
+  approval_date: '2022-08-15'
+  publish_date: '2022-10-28'
+  start_date: '2022-10-24'
+  end_date: '2023-08-11'
+  value: 1155000.0
+  variation_value: 844012.21
+  recipient_name: Butterfly Foundation
+  recipient_abn: '42102193582'
+  recipient_suburb: CROWS NEST
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1999012.21
+revisions:
+- ga_version_id: GA270913-V1
+  ga_id: GA270913
+  publish_date: '2023-08-01'
+  value: 44290.21
+  reason: Increase in funding
+- ga_version_id: GA270913-V2
+  ga_id: GA270913
+  publish_date: '2023-08-28'
+  value: 110000.0
+  reason: Change to End Date
+- ga_version_id: GA270913-V3
+  ga_id: GA270913
+  publish_date: '2024-09-20'
+  value: 165000.0
+  reason: Change to End Date
+- ga_version_id: GA270913-V4
+  ga_id: GA270913
+  publish_date: '2025-05-07'
+  value: 165000.0
+  reason: Change to End Date
+- ga_version_id: GA270913-V5
+  ga_id: GA270913
+  publish_date: '2025-06-05'
+  value: 6319.5
+  reason: Increase in funding
+- ga_version_id: GA270913-V6
+  ga_id: GA270913
+  publish_date: '2025-12-11'
+  value: 4702.5
+  reason: Increase in funding
+- ga_version_id: GA270913-V7
+  ga_id: GA270913
+  publish_date: '2026-06-25'
+  value: 348700.0
+  reason: Change to End Date

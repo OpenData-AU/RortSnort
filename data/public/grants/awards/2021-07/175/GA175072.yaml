@@ -1,0 +1,36 @@
+award:
+  ga_id: GA175072
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2021-02-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 99093.52
+  variation_value: 5673.5199999999995
+  recipient_name: UnitingCare Wesley Bowden Incorporated
+  recipient_abn: '65440352199'
+  recipient_suburb: BOWDEN
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 104767.04000000001
+revisions:
+- ga_version_id: GA175072-V1
+  ga_id: GA175072
+  publish_date: '2021-12-16'
+  value: 1189.12
+  reason: Increase in funding
+- ga_version_id: GA175072-V2
+  ga_id: GA175072
+  publish_date: '2023-02-10'
+  value: 4484.4
+  reason: Increase in funding

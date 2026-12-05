@@ -1,0 +1,30 @@
+award:
+  ga_id: GA414925
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: NAB Head to Health Adult Mental Health Centres & Satellites
+  approval_date: '2024-05-06'
+  publish_date: '2025-02-03'
+  start_date: '2025-01-30'
+  end_date: '2026-06-30'
+  value: 1432958.48
+  variation_value: 644748.13
+  recipient_name: WentWest Limited
+  recipient_abn: '80099255106'
+  recipient_suburb: WESTMEAD
+  recipient_postcode: '2145'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2077706.6099999999
+revisions:
+- ga_version_id: GA414925-V1
+  ga_id: GA414925
+  publish_date: '2026-07-02'
+  value: 644748.13
+  reason: Change to End Date

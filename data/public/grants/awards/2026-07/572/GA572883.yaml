@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572883
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 808071.09
+  variation_value: 30204.28
+  recipient_name: Victorian Deaf Society
+  recipient_abn: '56004058084'
+  recipient_suburb: COLLINGWOOD
+  recipient_postcode: '3066'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 838275.37
+revisions:
+- ga_version_id: GA572883-V1
+  ga_id: GA572883
+  publish_date: '2026-09-10'
+  value: 30204.28
+  reason: Increase in funding

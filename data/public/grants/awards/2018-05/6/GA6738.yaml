@@ -1,0 +1,37 @@
+award:
+  ga_id: GA6738
+  uuid: null
+  agency: Department of Education
+  program: Community Support Programme
+  sub_program: Community Support
+  category: Child Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community support delivers improved access to child care through support
+    for establishment of new services and maintenance of services, especially in areas
+    where the market would otherwise fail to provide child care services.
+  approval_date: '2018-05-04'
+  publish_date: '2018-05-31'
+  start_date: '2018-05-06'
+  end_date: '2018-06-30'
+  value: 5585.25
+  variation_value: -3723.5
+  recipient_name: The Inglewood Station - Beaufort St
+  recipient_abn: '68210408635'
+  recipient_suburb: INGLEWOOD
+  recipient_postcode: '6052'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1861.75
+revisions:
+- ga_version_id: GA6738-V1
+  ga_id: GA6738
+  publish_date: '2018-07-12'
+  value: -3723.5
+  reason: Decrease in funding
+- ga_version_id: GA6738-V2
+  ga_id: GA6738
+  publish_date: '2018-11-02'
+  value: null
+  reason: Change to End Date

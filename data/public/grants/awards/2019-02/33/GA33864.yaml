@@ -1,0 +1,40 @@
+award:
+  ga_id: GA33864
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Smart Cities and Suburbs
+  sub_program: 'Integrated Smart Parking System: Emerging and Shared Approaches'
+  category: Regional Development
+  go_id: GO1140
+  selection_process: Open Competitive
+  purpose: This project addresses the shortage of public parking in high–demand areas
+    and the impact on congestion and emissions created by drivers searching for parking.
+    Use of smart technologies will improve information to travellers to inform travel
+    mode choice and direct drivers to available spaces. The project will also provide
+    decision makers with a better understanding of parking utilisation and assist
+    in enforcement. Community surveys and shared parking data will be used to identify
+    the existing and potential market for shared parking in Randwick City. An API,
+    "SmartPark"? will be developed to disseminate the real–time data and further analysis
+    will yield trials of dynamic pricing and shared parking policies. Finally these
+    will be evaluated and the outcomes will be published to guide future adoption.
+  approval_date: '2018-11-07'
+  publish_date: '2019-02-15'
+  start_date: '2019-02-13'
+  end_date: '2020-06-30'
+  value: 400000.0
+  variation_value: null
+  recipient_name: RANDWICK CITY COUNCIL
+  recipient_abn: '77362844121'
+  recipient_suburb: RANDWICK
+  recipient_postcode: '2031'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2031
+  total_value: null
+revisions:
+- ga_version_id: GA33864-V1
+  ga_id: GA33864
+  publish_date: '2020-07-09'
+  value: null
+  reason: Extend end date

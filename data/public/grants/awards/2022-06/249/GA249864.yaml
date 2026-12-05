@@ -1,0 +1,37 @@
+award:
+  ga_id: GA249864
+  uuid: null
+  agency: Department of Defence
+  program: Department of Defence Departmental Program
+  sub_program: Joint Strike Fighter Industry Support Program - Sustainment Grant
+  category: Defence
+  go_id: GO4149
+  selection_process: Demand Driven
+  purpose: A Joint Strike Fighter Industry Support Program Sustainment Grant was awarded
+    for the Depot Maintenance Development Plan activities for Repair Technology Group
+    - Life Support System Components (RTG S).
+  approval_date: '2022-04-04'
+  publish_date: '2022-06-21'
+  start_date: '2022-05-10'
+  end_date: '2022-12-09'
+  value: 175848.2
+  variation_value: null
+  recipient_name: RFD (AUSTRALIA) PTY LTD
+  recipient_abn: '55050242601'
+  recipient_suburb: WETHERILL PARK
+  recipient_postcode: '2164'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2164
+  total_value: null
+revisions:
+- ga_version_id: GA249864-V1
+  ga_id: GA249864
+  publish_date: '2022-09-05'
+  value: null
+  reason: Extension to end date
+- ga_version_id: GA249864-V2
+  ga_id: GA249864
+  publish_date: '2023-06-27'
+  value: null
+  reason: Extending end date

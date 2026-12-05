@@ -1,0 +1,33 @@
+award:
+  ga_id: GA590361
+  uuid: null
+  agency: Department of Social Services
+  program: Volunteer Grants
+  sub_program: Volunteer Grants 2024-25
+  category: Philanthropy, Voluntarism and Not-for-Profits Infrastructure
+  go_id: GO7593
+  selection_process: One-off/Ad hoc
+  purpose: The?aim of the Volunteer Grants Program is to support volunteers and encourage
+    participation in?volunteering. Volunteer Grants provide one-off low value grants
+    (between $1,000 and $5,000) for the benefit of volunteers.
+  approval_date: '2025-07-03'
+  publish_date: '2026-10-22'
+  start_date: '2025-12-10'
+  end_date: '2026-09-30'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: The Reily Foundation Incorporated
+  recipient_abn: '13783916782'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590361-V1
+  ga_id: GA590361
+  publish_date: '2026-10-22'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA500508.

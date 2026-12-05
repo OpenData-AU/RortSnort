@@ -1,0 +1,42 @@
+award:
+  ga_id: GA374605
+  uuid: null
+  agency: Department of Social Services
+  program: Disability employment expos
+  sub_program: Disability employment expos
+  category: Services for People with Disabilities
+  go_id: GO6549
+  selection_process: Open Competitive
+  purpose: The purpose of the Disability Employment Expos grant is to provide people
+    with disability with high support needs, and their families and carers, with information
+    on a range of employment pathways and available supports.
+  approval_date: '2024-04-03'
+  publish_date: '2024-05-20'
+  start_date: '2024-05-17'
+  end_date: '2025-06-30'
+  value: 1440000.0
+  variation_value: 343459.1
+  recipient_name: Impactinstitute Pty Ltd
+  recipient_abn: '68649040559'
+  recipient_suburb: CHATSWOOD
+  recipient_postcode: '2067'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1783459.1
+revisions:
+- ga_version_id: GA374605-V1
+  ga_id: GA374605
+  publish_date: '2024-11-20'
+  value: 41400.0
+  reason: Increase in funding
+- ga_version_id: GA374605-V2
+  ga_id: GA374605
+  publish_date: '2025-05-07'
+  value: 298250.0
+  reason: Change to End Date
+- ga_version_id: GA374605-V3
+  ga_id: GA374605
+  publish_date: '2025-09-16'
+  value: 3809.1
+  reason: Increase in funding

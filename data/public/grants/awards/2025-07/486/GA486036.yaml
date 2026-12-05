@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486036
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 56338.17
+  variation_value: 2041.84
+  recipient_name: Burdekin Community Association Inc.
+  recipient_abn: '97257970913'
+  recipient_suburb: AYR
+  recipient_postcode: '4807'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 58380.009999999995
+revisions:
+- ga_version_id: GA486036-V1
+  ga_id: GA486036
+  publish_date: '2026-01-29'
+  value: 1235.07
+  reason: Increase in funding
+- ga_version_id: GA486036-V2
+  ga_id: GA486036
+  publish_date: '2026-11-27'
+  value: 806.77
+  reason: Increase in funding

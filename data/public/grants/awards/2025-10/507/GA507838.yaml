@@ -1,0 +1,31 @@
+award:
+  ga_id: GA507838
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO7846
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2025-08-25'
+  publish_date: '2025-10-02'
+  start_date: '2025-09-24'
+  end_date: '2028-06-30'
+  value: 13097545.71
+  variation_value: 16403042.72
+  recipient_name: Western Victoria Primary Health Network Limited
+  recipient_abn: '87061300918'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 29500588.43
+revisions:
+- ga_version_id: GA507838-V1
+  ga_id: GA507838
+  publish_date: '2026-07-23'
+  value: 16403042.72
+  reason: Increase in funding

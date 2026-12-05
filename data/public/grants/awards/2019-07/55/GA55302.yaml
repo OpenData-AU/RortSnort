@@ -1,0 +1,55 @@
+award:
+  ga_id: GA55302
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 83291.97
+  variation_value: 297487.22000000003
+  recipient_name: Centacare, Catholic Diocese of Ballarat
+  recipient_abn: '51857084361'
+  recipient_suburb: BALLARAT
+  recipient_postcode: '3350'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 380779.19000000006
+revisions:
+- ga_version_id: GA55302-V1
+  ga_id: GA55302
+  publish_date: '2019-11-18'
+  value: 1249.38
+  reason: Increase in funding
+- ga_version_id: GA55302-V2
+  ga_id: GA55302
+  publish_date: '2020-05-07'
+  value: 173077.7
+  reason: Increase in funding
+- ga_version_id: GA55302-V3
+  ga_id: GA55302
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55302-V4
+  ga_id: GA55302
+  publish_date: '2020-10-23'
+  value: 17162.72
+  reason: Increase in funding
+- ga_version_id: GA55302-V5
+  ga_id: GA55302
+  publish_date: '2022-04-11'
+  value: 105997.42
+  reason: Increase in funding
+- ga_version_id: GA55302-V6
+  ga_id: GA55302
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date

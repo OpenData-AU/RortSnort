@@ -1,0 +1,45 @@
+award:
+  ga_id: GA264736
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2022-06-27'
+  publish_date: '2022-08-11'
+  start_date: '2022-08-02'
+  end_date: '2022-08-12'
+  value: 7257.22
+  variation_value: 647.64
+  recipient_name: Melaleuca Home for the Aged Incorporated
+  recipient_abn: '11358382701'
+  recipient_suburb: EAST DEVONPORT
+  recipient_postcode: '7310'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7904.860000000001
+revisions:
+- ga_version_id: GA264736-V1
+  ga_id: GA264736
+  publish_date: '2022-08-15'
+  value: 7904.86
+  reason: Increase in funding
+- ga_version_id: GA264736-V2
+  ga_id: GA264736
+  publish_date: '2022-10-28'
+  value: -7904.86
+  reason: Decrease in funding
+- ga_version_id: GA264736-V3
+  ga_id: GA264736
+  publish_date: '2022-11-01'
+  value: 647.64
+  reason: Increase in funding
+- ga_version_id: GA264736-V4
+  ga_id: GA264736
+  publish_date: '2022-11-09'
+  value: null
+  reason: Change to End Date

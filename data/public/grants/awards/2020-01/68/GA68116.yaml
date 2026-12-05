@@ -1,0 +1,35 @@
+award:
+  ga_id: GA68116
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Junior Doctor Training - Private Hospital Stream
+  sub_program: Junior Dr Training - Private Hospital Stream
+  category: Public Health Services
+  go_id: GO2337
+  selection_process: Open Competitive
+  purpose: Junior Dr Training - Private Hospital Stream
+  approval_date: '2019-09-27'
+  publish_date: '2020-01-02'
+  start_date: '2019-11-29'
+  end_date: '2023-03-31'
+  value: 6742012.86
+  variation_value: -4539793.86
+  recipient_name: Mater Health Services North Queensland Limited
+  recipient_abn: '98094529263'
+  recipient_suburb: PIMLICO
+  recipient_postcode: '4812'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2202219.0
+revisions:
+- ga_version_id: GA68116-V1
+  ga_id: GA68116
+  publish_date: '2021-01-19'
+  value: -4539793.86
+  reason: Decrease in funding
+- ga_version_id: GA68116-V2
+  ga_id: GA68116
+  publish_date: '2021-10-13'
+  value: null
+  reason: Change to End Date

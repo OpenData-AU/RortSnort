@@ -1,0 +1,53 @@
+award:
+  ga_id: GA71598
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-13'
+  end_date: '2020-06-30'
+  value: 21323.69
+  variation_value: 37902.619999999995
+  recipient_name: SAC (SA) Pty Ltd ATF The Marshall Care Providers Trust
+  recipient_abn: '94504257933'
+  recipient_suburb: BROADVIEW
+  recipient_postcode: '5083'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 59226.31
+revisions:
+- ga_version_id: GA71598-V1
+  ga_id: GA71598
+  publish_date: '2020-05-25'
+  value: 43713.6
+  reason: Increase in funding
+- ga_version_id: GA71598-V2
+  ga_id: GA71598
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71598-V3
+  ga_id: GA71598
+  publish_date: '2020-09-07'
+  value: -2453.87
+  reason: Decrease in funding
+- ga_version_id: GA71598-V4
+  ga_id: GA71598
+  publish_date: '2020-09-09'
+  value: -817.96
+  reason: Decrease in funding
+- ga_version_id: GA71598-V5
+  ga_id: GA71598
+  publish_date: '2020-09-29'
+  value: -2539.15
+  reason: Decrease in funding

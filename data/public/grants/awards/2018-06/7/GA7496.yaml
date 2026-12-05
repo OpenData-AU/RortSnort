@@ -1,0 +1,37 @@
+award:
+  ga_id: GA7496
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 35428.9
+  variation_value: 59118.07
+  recipient_name: Australian Community Support Organisation Ltd.
+  recipient_abn: '43037816628'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 94546.97
+revisions:
+- ga_version_id: GA7496-V1
+  ga_id: GA7496
+  publish_date: '2019-02-26'
+  value: 29194.11
+  reason: Increase in funding
+- ga_version_id: GA7496-V2
+  ga_id: GA7496
+  publish_date: '2020-08-26'
+  value: 29923.96
+  reason: Change to End Date

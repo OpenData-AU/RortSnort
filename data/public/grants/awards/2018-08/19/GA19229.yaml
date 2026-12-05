@@ -1,0 +1,31 @@
+award:
+  ga_id: GA19229
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre-based Respite / Respite Homes
+  sub_program: Centre-based Respite / Respite Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Respite care provided in a home-like environment in the community. This
+    service type is for overnight respite stays.
+  approval_date: '2018-05-26'
+  publish_date: '2018-08-29'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 82670.15
+  variation_value: -20667.54
+  recipient_name: Livebetter Services Limited
+  recipient_abn: '13160259512'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 62002.60999999999
+revisions:
+- ga_version_id: GA19229-V1
+  ga_id: GA19229
+  publish_date: '2019-04-16'
+  value: -20667.54
+  reason: Decrease in funding

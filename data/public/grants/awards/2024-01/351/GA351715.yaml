@@ -1,0 +1,30 @@
+award:
+  ga_id: GA351715
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 89688.98
+  variation_value: -17920.44
+  recipient_name: Community Vision Australia Limited
+  recipient_abn: '75390895907'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 71768.54
+revisions:
+- ga_version_id: GA351715-V1
+  ga_id: GA351715
+  publish_date: '2026-01-14'
+  value: -17920.44
+  reason: Decrease in funding

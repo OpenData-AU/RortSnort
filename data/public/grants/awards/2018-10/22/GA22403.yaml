@@ -1,0 +1,38 @@
+award:
+  ga_id: GA22403
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Care Homes
+  sub_program: Health Care Homes
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: In December 2015, the Primary Health Care Advisory Group presented its
+    findings to Government for better outcomes for people with chronic and complex
+    health conditions.  One of the recommendations made by the Group was the establishment
+    of HCH.
+  approval_date: '2017-05-05'
+  publish_date: '2018-10-02'
+  start_date: '2018-07-03'
+  end_date: '2020-05-30'
+  value: 11000.0
+  variation_value: null
+  recipient_name: Jayaguna Medical Pty Ltd
+  recipient_abn: null
+  recipient_suburb: GRIFFIN
+  recipient_postcode: '4503'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA22403-V1
+  ga_id: GA22403
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA22403-V2
+  ga_id: GA22403
+  publish_date: '2020-12-07'
+  value: null
+  reason: Change to End Date

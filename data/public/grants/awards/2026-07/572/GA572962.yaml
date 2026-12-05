@@ -1,0 +1,40 @@
+award:
+  ga_id: GA572962
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 6000189.58
+  variation_value: 1004434.27
+  recipient_name: The Hobart City Mission Incorporated
+  recipient_abn: '45880587855'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7004623.85
+revisions:
+- ga_version_id: GA572962-V1
+  ga_id: GA572962
+  publish_date: '2026-08-19'
+  value: 218683.08
+  reason: Increase in funding
+- ga_version_id: GA572962-V2
+  ga_id: GA572962
+  publish_date: '2026-09-10'
+  value: -12105.46
+  reason: Decrease in funding
+- ga_version_id: GA572962-V3
+  ga_id: GA572962
+  publish_date: '2026-11-26'
+  value: 797856.65
+  reason: Increase in funding

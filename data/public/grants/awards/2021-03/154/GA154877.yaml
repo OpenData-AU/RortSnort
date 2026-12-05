@@ -1,0 +1,35 @@
+award:
+  ga_id: GA154877
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Add Allied Health for Aged Care COVID-19
+  sub_program: Access to Allied Health for Aged Care COVID-19
+  category: Aged Care
+  go_id: GO4598
+  selection_process: Closed Non-Competitive
+  purpose: Access to Allied Health for Aged Care COVID-19
+  approval_date: '2020-12-21'
+  publish_date: '2021-03-05'
+  start_date: '2021-03-04'
+  end_date: '2021-12-31'
+  value: 130209.75
+  variation_value: null
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA154877-V1
+  ga_id: GA154877
+  publish_date: '2022-02-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA154877-V2
+  ga_id: GA154877
+  publish_date: '2022-04-21'
+  value: null
+  reason: Change to End Date

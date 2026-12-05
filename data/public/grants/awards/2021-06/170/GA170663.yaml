@@ -1,0 +1,43 @@
+award:
+  ga_id: GA170663
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Domestic Airports Security Costs Support
+  sub_program: The objective of the DASCS program is to assist eligible domestic airports
+    receiving Regular Public Transport (RPT) services to maintain regulated security
+    screening obligations that must be met regardless of the reduced volume of aviation
+    activity.
+  category: Transport
+  go_id: GO4747
+  selection_process: Demand Driven
+  purpose: The Domestic Airports Security Costs Support (DASCS) program is part of
+    the Australian Government’s continued economic response to the Novel Coronavirus
+    (COVID-19) pandemic, providing financial assistance to Australia’s eligible domestic
+    airports for eligible costs related to security screening as the aviation sector
+    recovers from the COVID-19 pandemic.
+  approval_date: '2021-05-07'
+  publish_date: '2021-06-10'
+  start_date: '2021-05-28'
+  end_date: '2022-01-31'
+  value: 8800000.0
+  variation_value: 9801000.0
+  recipient_name: Sydney Airport Corporation Limited
+  recipient_abn: '62082578809'
+  recipient_suburb: Sydney International Airport
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2020
+  total_value: 18601000.0
+revisions:
+- ga_version_id: GA170663-V1
+  ga_id: GA170663
+  publish_date: '2021-08-24'
+  value: 2090000.01
+  reason: Increase amount
+- ga_version_id: GA170663-V2
+  ga_id: GA170663
+  publish_date: '2021-10-01'
+  value: 7710999.99
+  reason: Increased amount, extend end date

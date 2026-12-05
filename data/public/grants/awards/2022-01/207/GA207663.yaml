@@ -1,0 +1,38 @@
+award:
+  ga_id: GA207663
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialist Training Program
+  sub_program: Specialist Training Program
+  category: Medical Research
+  go_id: GO5213
+  selection_process: Closed Non-Competitive
+  purpose: The Specialist Training Program provides funding to support training in
+    settings beyond traditional public teaching hospitals via partnerships between
+    States and Territories, training organizations and colleges, the private sector
+    and Commonwealth.
+  approval_date: '2021-11-18'
+  publish_date: '2022-01-04'
+  start_date: '2022-01-01'
+  end_date: '2025-12-31'
+  value: 3520000.0
+  variation_value: 1760000.0
+  recipient_name: Council of Presidents of Medical Colleges
+  recipient_abn: '46101213478'
+  recipient_suburb: NORTH MELBOURNE
+  recipient_postcode: '3051'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5280000.0
+revisions:
+- ga_version_id: GA207663-V1
+  ga_id: GA207663
+  publish_date: '2026-01-07'
+  value: 880000.0
+  reason: Change to End Date
+- ga_version_id: GA207663-V2
+  ga_id: GA207663
+  publish_date: '2026-11-20'
+  value: 880000.0
+  reason: Change to End Date

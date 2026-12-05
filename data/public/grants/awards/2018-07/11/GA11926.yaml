@@ -1,0 +1,58 @@
+award:
+  ga_id: GA11926
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Assistance with Care and Housing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 206590.6
+  variation_value: 415471.68
+  recipient_name: City of Salisbury
+  recipient_abn: '82615416895'
+  recipient_suburb: SALISBURY
+  recipient_postcode: '5108'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 622062.28
+revisions:
+- ga_version_id: GA11926-V1
+  ga_id: GA11926
+  publish_date: '2019-03-19'
+  value: 3098.86
+  reason: Increase in funding
+- ga_version_id: GA11926-V2
+  ga_id: GA11926
+  publish_date: '2020-08-26'
+  value: 219436.22
+  reason: Change to End Date
+- ga_version_id: GA11926-V3
+  ga_id: GA11926
+  publish_date: '2021-06-07'
+  value: 2.0
+  reason: Increase in funding
+- ga_version_id: GA11926-V4
+  ga_id: GA11926
+  publish_date: '2021-06-09'
+  value: 109333.6
+  reason: Increase in funding
+- ga_version_id: GA11926-V5
+  ga_id: GA11926
+  publish_date: '2022-04-12'
+  value: 83601.0
+  reason: Increase in funding
+- ga_version_id: GA11926-V6
+  ga_id: GA11926
+  publish_date: '2022-05-24'
+  value: null
+  reason: Change to End Date

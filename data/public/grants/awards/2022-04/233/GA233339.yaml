@@ -1,0 +1,35 @@
+award:
+  ga_id: GA233339
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-28'
+  start_date: '2022-04-22'
+  end_date: '2022-06-30'
+  value: 63960.0
+  variation_value: 56100.0
+  recipient_name: ECH Incorporated
+  recipient_abn: '32930142652'
+  recipient_suburb: PARKSIDE
+  recipient_postcode: '5063'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 120060.0
+revisions:
+- ga_version_id: GA233339-V1
+  ga_id: GA233339
+  publish_date: '2022-09-16'
+  value: 56100.0
+  reason: Increase in funding
+- ga_version_id: GA233339-V2
+  ga_id: GA233339
+  publish_date: '2022-10-10'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,58 @@
+award:
+  ga_id: GA55244
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 65433.76
+  variation_value: 131995.82
+  recipient_name: Pyrenees Shire Council
+  recipient_abn: '94924356468'
+  recipient_suburb: BEAUFORT
+  recipient_postcode: '3373'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 197429.58000000002
+revisions:
+- ga_version_id: GA55244-V1
+  ga_id: GA55244
+  publish_date: '2019-11-18'
+  value: 981.51
+  reason: Increase in funding
+- ga_version_id: GA55244-V2
+  ga_id: GA55244
+  publish_date: '2020-03-19'
+  value: 135969.0
+  reason: Increase in funding
+- ga_version_id: GA55244-V3
+  ga_id: GA55244
+  publish_date: '2020-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55244-V4
+  ga_id: GA55244
+  publish_date: '2020-09-07'
+  value: -49306.57
+  reason: Decrease in funding
+- ga_version_id: GA55244-V5
+  ga_id: GA55244
+  publish_date: '2022-05-04'
+  value: 44351.88
+  reason: Increase in funding
+- ga_version_id: GA55244-V6
+  ga_id: GA55244
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date

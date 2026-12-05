@@ -1,0 +1,44 @@
+award:
+  ga_id: GA270019
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Spectral estimates in the presence of a magnetic field
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: Estimates on eigenvalues of integral operators are at the core of numerous
+    results in the study of quantum phenomena and in associated mathematical fields.
+    This project aims to establish detailed spectral properties of the integral operators
+    arising in quantum models incorporating magnetic fields. An anticipated goal is
+    the generation of new and significant theoretical results in analysis that will
+    open novel approaches to the use of magnetic differential operators. This is expected
+    to benefit Australian science by invigorating collaboration between mathematics
+    and theoretical physics, by providing research training relevant to emerging quantum
+    science based technology and strengthening research collaborations with world
+    leading scientists.
+  approval_date: '2022-10-14'
+  publish_date: '2022-10-19'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 432000.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA270019-V1
+  ga_id: GA270019
+  publish_date: '2024-05-08'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA270019-V2
+  ga_id: GA270019
+  publish_date: '2026-02-24'
+  value: null
+  reason: Variation to Grant

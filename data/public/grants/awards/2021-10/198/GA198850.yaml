@@ -1,0 +1,50 @@
+award:
+  ga_id: GA198850
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Service Delivery
+  sub_program: Psychosocial Support Service Delivery
+  category: Mental Health
+  go_id: GO6372
+  selection_process: Closed Non-Competitive
+  purpose: Psychosocial Program Support
+  approval_date: '2021-08-30'
+  publish_date: '2021-10-21'
+  start_date: '2021-10-15'
+  end_date: '2023-06-30'
+  value: 5908202.41
+  variation_value: 16566539.090000002
+  recipient_name: Murray PHN Limited
+  recipient_abn: '92156423755'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22474741.5
+revisions:
+- ga_version_id: GA198850-V1
+  ga_id: GA198850
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA198850-V2
+  ga_id: GA198850
+  publish_date: '2023-08-28'
+  value: 7974388.4
+  reason: Increase in funding
+- ga_version_id: GA198850-V3
+  ga_id: GA198850
+  publish_date: '2023-12-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA198850-V4
+  ga_id: GA198850
+  publish_date: '2024-05-23'
+  value: 100085.13
+  reason: Increase in funding
+- ga_version_id: GA198850-V5
+  ga_id: GA198850
+  publish_date: '2025-02-19'
+  value: 8492065.56
+  reason: Change to End Date

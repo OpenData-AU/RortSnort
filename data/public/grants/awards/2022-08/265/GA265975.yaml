@@ -1,0 +1,30 @@
+award:
+  ga_id: GA265975
+  uuid: null
+  agency: Attorney-General's Department
+  program: Native Title Respondents Scheme
+  sub_program: Financial assistance
+  category: Legal Services
+  go_id: GO358
+  selection_process: Demand Driven
+  purpose: Financial assistance
+  approval_date: '2022-07-27'
+  publish_date: '2022-08-25'
+  start_date: '2022-08-24'
+  end_date: '2022-08-24'
+  value: 8160.0
+  variation_value: null
+  recipient_name: N/A
+  recipient_abn: null
+  recipient_suburb: N/A
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: null
+revisions:
+- ga_version_id: GA265975-V1
+  ga_id: GA265975
+  publish_date: '2022-08-25'
+  value: null
+  reason: Incorrect end date recorded

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA6105
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-01-22'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-10-30'
+  value: 375224.76
+  variation_value: 645291.39
+  recipient_name: Wesley Community Services Limited
+  recipient_abn: '42164655145'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1020516.15
+revisions:
+- ga_version_id: GA6105-V1
+  ga_id: GA6105
+  publish_date: '2020-08-26'
+  value: 645291.39
+  reason: Change to End Date

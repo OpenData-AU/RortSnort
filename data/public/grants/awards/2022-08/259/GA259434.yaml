@@ -1,0 +1,35 @@
+award:
+  ga_id: GA259434
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-07-21'
+  publish_date: '2022-08-04'
+  start_date: '2022-07-29'
+  end_date: '2022-09-30'
+  value: 53920.0
+  variation_value: 5600.0
+  recipient_name: Echuca Regional Health
+  recipient_abn: '30490690530'
+  recipient_suburb: ECHUCA
+  recipient_postcode: '3564'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 59520.0
+revisions:
+- ga_version_id: GA259434-V1
+  ga_id: GA259434
+  publish_date: '2022-10-10'
+  value: 5600.0
+  reason: Increase in funding
+- ga_version_id: GA259434-V2
+  ga_id: GA259434
+  publish_date: '2022-10-13'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA174770
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-07'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 42541.47
+  variation_value: 14985.339999999998
+  recipient_name: Peel Home & Community Supports Inc
+  recipient_abn: '63942966317'
+  recipient_suburb: MANDURAH
+  recipient_postcode: '6210'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 57526.81
+revisions:
+- ga_version_id: GA174770-V1
+  ga_id: GA174770
+  publish_date: '2022-02-28'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174770-V2
+  ga_id: GA174770
+  publish_date: '2022-08-05'
+  value: 172.38
+  reason: Increase in funding
+- ga_version_id: GA174770-V3
+  ga_id: GA174770
+  publish_date: '2022-10-19'
+  value: 29625.91
+  reason: Increase in funding
+- ga_version_id: GA174770-V4
+  ga_id: GA174770
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174770-V5
+  ga_id: GA174770
+  publish_date: '2023-07-04'
+  value: -14812.95
+  reason: Decrease in funding

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA572858
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-23'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 29446461.09
+  variation_value: -3285364.1399999997
+  recipient_name: Aruma Services Victoria Limited
+  recipient_abn: '86628265387'
+  recipient_suburb: CHATSWOOD
+  recipient_postcode: '2067'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 26161096.95
+revisions:
+- ga_version_id: GA572858-V1
+  ga_id: GA572858
+  publish_date: '2026-07-23'
+  value: -2513680.58
+  reason: Decrease in funding
+- ga_version_id: GA572858-V2
+  ga_id: GA572858
+  publish_date: '2026-09-10'
+  value: 1861246.22
+  reason: Increase in funding
+- ga_version_id: GA572858-V3
+  ga_id: GA572858
+  publish_date: '2026-09-23'
+  value: -2632929.78
+  reason: Decrease in funding

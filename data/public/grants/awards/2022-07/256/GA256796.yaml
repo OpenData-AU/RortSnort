@@ -1,0 +1,40 @@
+award:
+  ga_id: GA256796
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2022-05-12'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-07-31'
+  value: 64079.5
+  variation_value: 127068.32999999999
+  recipient_name: Grampians Health
+  recipient_abn: '39089584391'
+  recipient_suburb: BALLARAT
+  recipient_postcode: '3350'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 191147.83
+revisions:
+- ga_version_id: GA256796-V1
+  ga_id: GA256796
+  publish_date: '2023-03-20'
+  value: 57429.93
+  reason: Increase in funding
+- ga_version_id: GA256796-V3
+  ga_id: GA256796
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256796-V4
+  ga_id: GA256796
+  publish_date: '2024-09-13'
+  value: 69638.4
+  reason: Change to End Date

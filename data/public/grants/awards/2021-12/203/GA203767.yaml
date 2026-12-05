@@ -1,0 +1,65 @@
+award:
+  ga_id: GA203767
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-26'
+  end_date: '2022-12-31'
+  value: 3756609.81
+  variation_value: 3246343.52
+  recipient_name: Mosaic Support Services (TAS) Inc
+  recipient_abn: '72733048258'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7002953.33
+revisions:
+- ga_version_id: GA203767-V1
+  ga_id: GA203767
+  publish_date: '2021-12-16'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA203767-V2
+  ga_id: GA203767
+  publish_date: '2022-06-09'
+  value: 165832.3
+  reason: Increase in funding
+- ga_version_id: GA203767-V3
+  ga_id: GA203767
+  publish_date: '2022-08-04'
+  value: 51168.71
+  reason: Increase in funding
+- ga_version_id: GA203767-V4
+  ga_id: GA203767
+  publish_date: '2022-09-09'
+  value: -79598.97
+  reason: Decrease in funding
+- ga_version_id: GA203767-V5
+  ga_id: GA203767
+  publish_date: '2022-10-19'
+  value: 2877438.65
+  reason: Increase in funding
+- ga_version_id: GA203767-V6
+  ga_id: GA203767
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203767-V7
+  ga_id: GA203767
+  publish_date: '2023-04-20'
+  value: 179104.63
+  reason: Increase in funding
+- ga_version_id: GA203767-V8
+  ga_id: GA203767
+  publish_date: '2023-07-31'
+  value: 52398.2
+  reason: Increase in funding

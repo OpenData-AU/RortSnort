@@ -1,0 +1,36 @@
+award:
+  ga_id: GA89096
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program (SPGP)
+  sub_program: Strategic Policy Grants
+  category: Defence
+  go_id: GO2981
+  selection_process: Open Competitive
+  purpose: 'Measuring space power: a comparative assessment of Australia and worldwide
+    space actors'
+  approval_date: '2020-04-02'
+  publish_date: '2020-06-25'
+  start_date: '2020-06-05'
+  end_date: '2021-07-30'
+  value: 147110.0
+  variation_value: null
+  recipient_name: Flinders University - Rodrigo Praino
+  recipient_abn: '65542596200'
+  recipient_suburb: Bedford Park
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA89096-V1
+  ga_id: GA89096
+  publish_date: '2023-06-02'
+  value: null
+  reason: Bulk upload given from SPGP
+- ga_version_id: GA89096-V2
+  ga_id: GA89096
+  publish_date: '2025-02-18'
+  value: null
+  reason: Correction to end date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA24887
+  uuid: null
+  agency: Department of Social Services
+  program: Sector Readiness Fund
+  sub_program: Social Impact Investment
+  category: Community Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Supporting growth in social impact investing to improve social outcomes
+  approval_date: '2018-08-06'
+  publish_date: '2018-11-07'
+  start_date: '2018-10-29'
+  end_date: '2021-06-30'
+  value: 6118000.0
+  variation_value: null
+  recipient_name: Impact Investing Australia Ltd.
+  recipient_abn: '67168178827'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA24887-V1
+  ga_id: GA24887
+  publish_date: '2019-09-27'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA24887-V2
+  ga_id: GA24887
+  publish_date: '2021-06-17'
+  value: null
+  reason: Change to End Date

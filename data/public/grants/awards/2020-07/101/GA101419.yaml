@@ -1,0 +1,38 @@
+award:
+  ga_id: GA101419
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-24'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 22557.06
+  variation_value: 4010.1400000000003
+  recipient_name: Brimbank Preschool Association INC
+  recipient_abn: '25722360940'
+  recipient_suburb: Sunshine
+  recipient_postcode: '3020'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3023
+  total_value: 26567.2
+revisions:
+- ga_version_id: GA101419-V1
+  ga_id: GA101419
+  publish_date: '2020-09-01'
+  value: 3007.61
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA101419-V2
+  ga_id: GA101419
+  publish_date: '2020-09-29'
+  value: 1002.53
+  reason: Two Week Extension Victoria

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA234850
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-04'
+  start_date: '2022-05-02'
+  end_date: '2022-06-30'
+  value: 16740.0
+  variation_value: 1350.0
+  recipient_name: Burnie Brae Ltd
+  recipient_abn: '39206062402'
+  recipient_suburb: CHERMSIDE
+  recipient_postcode: '4032'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18090.0
+revisions:
+- ga_version_id: GA234850-V1
+  ga_id: GA234850
+  publish_date: '2022-08-11'
+  value: 1350.0
+  reason: Increase in funding
+- ga_version_id: GA234850-V2
+  ga_id: GA234850
+  publish_date: '2022-09-16'
+  value: null
+  reason: Change to End Date

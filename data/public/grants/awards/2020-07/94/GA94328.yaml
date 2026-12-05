@@ -1,0 +1,48 @@
+award:
+  ga_id: GA94328
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 1130.67
+  variation_value: 2010.08
+  recipient_name: Tallygaroopna Primary School
+  recipient_abn: '52312940135'
+  recipient_suburb: Tallygaroopna
+  recipient_postcode: '3634'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3634
+  total_value: 3140.75
+revisions:
+- ga_version_id: GA94328-V1
+  ga_id: GA94328
+  publish_date: '2020-09-07'
+  value: 452.27
+  reason: Additional support payment eligibility
+- ga_version_id: GA94328-V2
+  ga_id: GA94328
+  publish_date: '2020-09-29'
+  value: 150.75
+  reason: Two Week Extension Victoria
+- ga_version_id: GA94328-V3
+  ga_id: GA94328
+  publish_date: '2020-10-16'
+  value: 1005.04
+  reason: Low Charged Hours
+- ga_version_id: GA94328-V4
+  ga_id: GA94328
+  publish_date: '2020-10-16'
+  value: 402.02
+  reason: OSHC Extension

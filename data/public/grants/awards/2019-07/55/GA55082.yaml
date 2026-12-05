@@ -1,0 +1,36 @@
+award:
+  ga_id: GA55082
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Leadership Role in Suicide Prevention
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO4288
+  selection_process: Closed Non-Competitive
+  purpose: National leadership role in suicide prevention to provide relevant support
+    to the suicide prevention sector in Australia.
+  approval_date: '2019-03-05'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2021-06-30'
+  value: 1320000.0
+  variation_value: 660000.0
+  recipient_name: Suicide Prevention Australia Limited
+  recipient_abn: '64461352676'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1980000.0
+revisions:
+- ga_version_id: GA55082-V1
+  ga_id: GA55082
+  publish_date: '2021-02-24'
+  value: 660000.0
+  reason: Increase in funding
+- ga_version_id: GA55082-V2
+  ga_id: GA55082
+  publish_date: '2021-04-09'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572933
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 3342072.32
+  variation_value: 159346.39
+  recipient_name: Australian Foundation for Disability
+  recipient_abn: '99000112729'
+  recipient_suburb: PARRAMATTA
+  recipient_postcode: '2150'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3501418.71
+revisions:
+- ga_version_id: GA572933-V1
+  ga_id: GA572933
+  publish_date: '2026-08-26'
+  value: 159346.39
+  reason: Increase in funding

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA55135
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2019-05-17'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-25'
+  end_date: '2020-06-30'
+  value: 44780.97
+  variation_value: 47218.03
+  recipient_name: Bendigo Health Care Group
+  recipient_abn: '26875445912'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 91999.0
+revisions:
+- ga_version_id: GA55135-V1
+  ga_id: GA55135
+  publish_date: '2019-12-19'
+  value: 1563.5
+  reason: Increase in funding
+- ga_version_id: GA55135-V2
+  ga_id: GA55135
+  publish_date: '2020-04-29'
+  value: 45654.53
+  reason: Increase in funding
+- ga_version_id: GA55135-V3
+  ga_id: GA55135
+  publish_date: '2020-05-06'
+  value: null
+  reason: Change to End Date

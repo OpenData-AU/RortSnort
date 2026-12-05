@@ -1,0 +1,58 @@
+award:
+  ga_id: GA53627
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Assistance with Care and Housing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 102105.75
+  variation_value: 909206.47
+  recipient_name: Monash Health
+  recipient_abn: '82142080338'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1011312.22
+revisions:
+- ga_version_id: GA53627-V1
+  ga_id: GA53627
+  publish_date: '2019-11-18'
+  value: 1531.59
+  reason: Increase in funding
+- ga_version_id: GA53627-V2
+  ga_id: GA53627
+  publish_date: '2020-05-07'
+  value: 212172.06
+  reason: Increase in funding
+- ga_version_id: GA53627-V3
+  ga_id: GA53627
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53627-V4
+  ga_id: GA53627
+  publish_date: '2020-11-24'
+  value: 478433.43
+  reason: Increase in funding
+- ga_version_id: GA53627-V5
+  ga_id: GA53627
+  publish_date: '2022-06-15'
+  value: 217069.39
+  reason: Increase in funding
+- ga_version_id: GA53627-V6
+  ga_id: GA53627
+  publish_date: '2022-08-04'
+  value: null
+  reason: Change to End Date

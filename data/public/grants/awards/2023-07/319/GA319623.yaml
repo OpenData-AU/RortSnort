@@ -1,0 +1,30 @@
+award:
+  ga_id: GA319623
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 10572.72
+  variation_value: -7107.72
+  recipient_name: Sydwest Multicultural Services
+  recipient_abn: '70963234638'
+  recipient_suburb: BLACKTOWN
+  recipient_postcode: '2148'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3464.999999999999
+revisions:
+- ga_version_id: GA319623-V1
+  ga_id: GA319623
+  publish_date: '2024-05-23'
+  value: -7107.72
+  reason: Decrease in funding

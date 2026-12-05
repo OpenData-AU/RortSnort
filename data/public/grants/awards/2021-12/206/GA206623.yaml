@@ -1,0 +1,35 @@
+award:
+  ga_id: GA206623
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5258
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-11-01'
+  publish_date: '2021-12-20'
+  start_date: '2021-12-14'
+  end_date: '2025-06-30'
+  value: 1561622.15
+  variation_value: 656555.85
+  recipient_name: Partners 4 Health Limited
+  recipient_abn: '55150102257'
+  recipient_suburb: LUTWYCHE
+  recipient_postcode: '4030'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2218178.0
+revisions:
+- ga_version_id: GA206623-V1
+  ga_id: GA206623
+  publish_date: '2023-08-28'
+  value: 214610.21
+  reason: Increase in funding
+- ga_version_id: GA206623-V2
+  ga_id: GA206623
+  publish_date: '2025-06-26'
+  value: 441945.64
+  reason: Change to End Date

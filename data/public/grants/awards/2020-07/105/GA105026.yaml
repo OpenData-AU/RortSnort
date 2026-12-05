@@ -1,0 +1,38 @@
+award:
+  ga_id: GA105026
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-27'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 116482.59
+  variation_value: 20708.02
+  recipient_name: Goodstart Early Learning Ltd
+  recipient_abn: '69139967794'
+  recipient_suburb: Murarrie
+  recipient_postcode: '4172'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3934
+  total_value: 137190.61
+revisions:
+- ga_version_id: GA105026-V1
+  ga_id: GA105026
+  publish_date: '2020-09-01'
+  value: 15531.01
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA105026-V2
+  ga_id: GA105026
+  publish_date: '2020-09-29'
+  value: 5177.01
+  reason: Two Week Extension Victoria

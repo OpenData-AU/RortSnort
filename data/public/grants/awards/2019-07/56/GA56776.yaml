@@ -1,0 +1,40 @@
+award:
+  ga_id: GA56776
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2019-07-22'
+  publish_date: '2019-07-31'
+  start_date: '2019-07-30'
+  end_date: '2020-10-31'
+  value: 3154.98
+  variation_value: 3654.24
+  recipient_name: Liviende Veranto
+  recipient_abn: '72867597283'
+  recipient_suburb: DERWENT PARK
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6809.219999999999
+revisions:
+- ga_version_id: GA56776-V1
+  ga_id: GA56776
+  publish_date: '2020-01-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA56776-V2
+  ga_id: GA56776
+  publish_date: '2020-06-02'
+  value: 3654.24
+  reason: Increase in funding
+- ga_version_id: GA56776-V3
+  ga_id: GA56776
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA565288
+  uuid: null
+  agency: Department of Education
+  program: ECEC Worker Retention Payment
+  sub_program: Early Childhood Worker Retention Payment (WRP) Year 2
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2026-06-05'
+  publish_date: '2026-06-18'
+  start_date: '2026-06-16'
+  end_date: '2026-11-30'
+  value: 41000.0
+  variation_value: 117000.0
+  recipient_name: St Marys Montessori Academy
+  recipient_abn: '22685871032'
+  recipient_suburb: Summer Hill
+  recipient_postcode: '2130'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2130
+  total_value: 158000.0
+revisions:
+- ga_version_id: GA565288-V1
+  ga_id: GA565288
+  publish_date: '2026-08-18'
+  value: 89000.0
+  reason: Max Cap Increase
+- ga_version_id: GA565288-V2
+  ga_id: GA565288
+  publish_date: '2026-10-20'
+  value: 28000.0
+  reason: Updates to Maximum Cap values

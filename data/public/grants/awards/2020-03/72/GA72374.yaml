@@ -1,0 +1,32 @@
+award:
+  ga_id: GA72374
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Road Safety Awareness and Enablers Fund Open Round 2019
+  sub_program: Variable Speed Display
+  category: Transport
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Install variable speed display signs for use in the Shire of Kojonup.
+  approval_date: '2020-02-14'
+  publish_date: '2020-03-11'
+  start_date: '2020-02-17'
+  end_date: '2020-09-30'
+  value: 8310.5
+  variation_value: -755.5
+  recipient_name: Shire of Kojonup
+  recipient_abn: '61822625995'
+  recipient_suburb: Kojonup
+  recipient_postcode: '6395'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7555.0
+revisions:
+- ga_version_id: GA72374-V1
+  ga_id: GA72374
+  publish_date: '2020-07-01'
+  value: -755.5
+  reason: GST was incorrectly applied to this grant agreement. GST is not applicable
+    as the grantee is a local government entity.

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA385269
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Early Childhood Intervention Pilots
+  sub_program: Pre-emptive early intervention pilot for infants showing early signs
+    of difference in social communication
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Pre-emptive early intervention for infants showing early signs of neurodiveristy
+    and their families.
+  approval_date: '2024-01-25'
+  publish_date: '2024-06-27'
+  start_date: '2024-06-26'
+  end_date: '2027-06-30'
+  value: 8400000.0
+  variation_value: 408219.83
+  recipient_name: Department of the Premier and Cabinet
+  recipient_abn: '94500415644'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8808219.83
+revisions:
+- ga_version_id: GA385269-V1
+  ga_id: GA385269
+  publish_date: '2024-11-20'
+  value: 220954.34
+  reason: Increase in funding
+- ga_version_id: GA385269-V2
+  ga_id: GA385269
+  publish_date: '2025-09-16'
+  value: 162658.93
+  reason: Increase in funding
+- ga_version_id: GA385269-V3
+  ga_id: GA385269
+  publish_date: '2026-10-19'
+  value: 24606.56
+  reason: Increase in funding

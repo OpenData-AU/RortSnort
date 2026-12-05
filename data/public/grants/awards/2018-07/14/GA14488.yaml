@@ -1,0 +1,40 @@
+award:
+  ga_id: GA14488
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Psychosocial Support
+  sub_program: Partners in Recovery and Day
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Partners in Recovery and Day to Day Living
+  approval_date: '2018-05-14'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2021-10-31'
+  value: 1866056.5
+  variation_value: 8491881.649999999
+  recipient_name: Primary Health Tasmania Limited
+  recipient_abn: '47082572629'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10357938.149999999
+revisions:
+- ga_version_id: GA14488-V1
+  ga_id: GA14488
+  publish_date: '2019-03-29'
+  value: 8389453.11
+  reason: Change to End Date
+- ga_version_id: GA14488-V2
+  ga_id: GA14488
+  publish_date: '2020-11-11'
+  value: 102428.54
+  reason: Increase in funding
+- ga_version_id: GA14488-V3
+  ga_id: GA14488
+  publish_date: '2021-02-05'
+  value: null
+  reason: Change to End Date

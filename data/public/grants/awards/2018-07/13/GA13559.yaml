@@ -1,0 +1,46 @@
+award:
+  ga_id: GA13559
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Intermediary
+  sub_program: Individual Support Packages - Intermediary
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Intermediary (fund holder): The Intermediary (the Grant Recipient) holds
+    and manages the ISP funds.'
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 234686.57
+  variation_value: 487121.29000000004
+  recipient_name: ARC Disability Services Inc
+  recipient_abn: '59187522904'
+  recipient_suburb: MANUNDA
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 721807.8600000001
+revisions:
+- ga_version_id: GA13559-V1
+  ga_id: GA13559
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA13559-V2
+  ga_id: GA13559
+  publish_date: '2019-03-19'
+  value: 240553.72
+  reason: Increase in funding
+- ga_version_id: GA13559-V3
+  ga_id: GA13559
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13559-V4
+  ga_id: GA13559
+  publish_date: '2020-08-26'
+  value: 246567.57
+  reason: Change to End Date

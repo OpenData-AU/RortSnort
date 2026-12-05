@@ -1,0 +1,42 @@
+award:
+  ga_id: GA30378
+  uuid: null
+  agency: Department of Social Services
+  program: ADE wage supplementation
+  sub_program: Wage supplementation for Australian Disability Enterprises
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Wage supplementation to help the supported employment sector work towards
+    new wage arrangements for supported employees currently working in Australian
+    Disability Enterprises.
+  approval_date: '2018-08-24'
+  publish_date: '2018-12-24'
+  start_date: '2018-12-20'
+  end_date: '2019-06-30'
+  value: 81065.18
+  variation_value: null
+  recipient_name: Cerebral Palsy League of Queensland
+  recipient_abn: '27009942269'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA30378-V1
+  ga_id: GA30378
+  publish_date: '2019-07-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA30378-V2
+  ga_id: GA30378
+  publish_date: '2019-10-10'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA30378-V3
+  ga_id: GA30378
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date

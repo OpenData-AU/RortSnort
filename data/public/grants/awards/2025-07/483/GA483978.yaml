@@ -1,0 +1,38 @@
+award:
+  ga_id: GA483978
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 828612.07
+  variation_value: 30031.010000000002
+  recipient_name: '"We Care" Aboriginal and Torres Strait Islander Service for the
+    Aged and Disabled Association Inc.'
+  recipient_abn: '33295846215'
+  recipient_suburb: REDBANK PLAINS
+  recipient_postcode: '4301'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 858643.08
+revisions:
+- ga_version_id: GA483978-V1
+  ga_id: GA483978
+  publish_date: '2026-01-29'
+  value: 18165.27
+  reason: Increase in funding
+- ga_version_id: GA483978-V2
+  ga_id: GA483978
+  publish_date: '2026-11-27'
+  value: 11865.74
+  reason: Increase in funding

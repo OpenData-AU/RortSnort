@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32145
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 57750.0
+  variation_value: 65948.65
+  recipient_name: Auburn Diversity Services Incorporated
+  recipient_abn: '43504682209'
+  recipient_suburb: AUBURN
+  recipient_postcode: '2144'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 123698.65
+revisions:
+- ga_version_id: GA32145-V1
+  ga_id: GA32145
+  publish_date: '2020-08-26'
+  value: 11550.0
+  reason: Increase in funding
+- ga_version_id: GA32145-V2
+  ga_id: GA32145
+  publish_date: '2021-04-12'
+  value: 24416.39
+  reason: Increase in funding
+- ga_version_id: GA32145-V3
+  ga_id: GA32145
+  publish_date: '2021-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32145-V4
+  ga_id: GA32145
+  publish_date: '2022-05-02'
+  value: 28875.0
+  reason: Increase in funding
+- ga_version_id: GA32145-V5
+  ga_id: GA32145
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32145-V6
+  ga_id: GA32145
+  publish_date: '2023-06-30'
+  value: 1107.26
+  reason: Increase in funding

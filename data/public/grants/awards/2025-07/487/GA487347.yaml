@@ -1,0 +1,33 @@
+award:
+  ga_id: GA487347
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 4437719.95
+  variation_value: -3882561.18
+  recipient_name: The Corporation of The Trustees of The Roman Catholic Archdiocese
+    of Brisbane
+  recipient_abn: '35020644975'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 555158.77
+revisions:
+- ga_version_id: GA487347-V1
+  ga_id: GA487347
+  publish_date: '2025-10-10'
+  value: -3882561.18
+  reason: Decrease in funding

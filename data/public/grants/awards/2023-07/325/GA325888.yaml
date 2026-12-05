@@ -1,0 +1,51 @@
+award:
+  ga_id: GA325888
+  uuid: null
+  agency: Department of Social Services
+  program: Problem Gambling
+  sub_program: Problem Gambling
+  category: Community Development
+  go_id: GO1418
+  selection_process: Closed Non-Competitive
+  purpose: To offer targeted assistance for the delivery of financial counselling
+    to support people affected by problem gambling.
+  approval_date: '2022-09-14'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 499063.99
+  variation_value: 160124.56
+  recipient_name: Relationships Australia South Australia Limited
+  recipient_abn: '19119188500'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 659188.55
+revisions:
+- ga_version_id: GA325888-V1
+  ga_id: GA325888
+  publish_date: '2023-09-29'
+  value: 8484.08
+  reason: Increase in funding
+- ga_version_id: GA325888-V2
+  ga_id: GA325888
+  publish_date: '2023-11-17'
+  value: 40843.92
+  reason: Increase in funding
+- ga_version_id: GA325888-V3
+  ga_id: GA325888
+  publish_date: '2024-11-14'
+  value: 33753.15
+  reason: Increase in funding
+- ga_version_id: GA325888-V4
+  ga_id: GA325888
+  publish_date: '2025-07-08'
+  value: 68258.3
+  reason: Change to End Date
+- ga_version_id: GA325888-V5
+  ga_id: GA325888
+  publish_date: '2025-08-27'
+  value: 8785.11
+  reason: Increase in funding

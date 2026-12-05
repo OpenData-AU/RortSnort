@@ -1,0 +1,50 @@
+award:
+  ga_id: GA60093
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-18'
+  end_date: '2020-06-30'
+  value: 177355.2
+  variation_value: 90007.76000000004
+  recipient_name: Royal Society for the Blind of South Australia Incorporated
+  recipient_abn: '37680837839'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 267362.9600000001
+revisions:
+- ga_version_id: GA60093-V1
+  ga_id: GA60093
+  publish_date: '2020-05-07'
+  value: 363091.32
+  reason: Increase in funding
+- ga_version_id: GA60093-V2
+  ga_id: GA60093
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60093-V3
+  ga_id: GA60093
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA60093-V4
+  ga_id: GA60093
+  publish_date: '2020-11-11'
+  value: -273084.66
+  reason: Decrease in funding
+- ga_version_id: GA60093-V5
+  ga_id: GA60093
+  publish_date: '2020-12-09'
+  value: null
+  reason: Change to End Date

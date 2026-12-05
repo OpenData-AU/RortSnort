@@ -1,0 +1,40 @@
+award:
+  ga_id: GA3813
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Network Palliative Care
+  sub_program: Primary Health Network Palliative Care
+  category: Palliative Care
+  go_id: GO3342
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Network Palliative Care
+  approval_date: '2017-11-15'
+  publish_date: '2018-02-26'
+  start_date: '2018-01-01'
+  end_date: '2020-06-30'
+  value: 825000.0
+  variation_value: 330000.0
+  recipient_name: Eastern Melbourne Healthcare Network Ltd
+  recipient_abn: '13603658895'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1155000.0
+revisions:
+- ga_version_id: GA3813-V1
+  ga_id: GA3813
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA3813-V2
+  ga_id: GA3813
+  publish_date: '2020-09-17'
+  value: 330000.0
+  reason: Increase in funding
+- ga_version_id: GA3813-V3
+  ga_id: GA3813
+  publish_date: '2020-11-06'
+  value: null
+  reason: Change to End Date

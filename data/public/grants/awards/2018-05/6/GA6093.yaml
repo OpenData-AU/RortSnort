@@ -1,0 +1,33 @@
+award:
+  ga_id: GA6093
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-01-16'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 307616.66
+  variation_value: 549194.56
+  recipient_name: Sunnyhaven Disability Services Ltd
+  recipient_abn: '71059213946'
+  recipient_suburb: KOGARAH
+  recipient_postcode: '2217'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 856811.22
+revisions:
+- ga_version_id: GA6093-V1
+  ga_id: GA6093
+  publish_date: '2020-08-26'
+  value: 549194.56
+  reason: Change to End Date

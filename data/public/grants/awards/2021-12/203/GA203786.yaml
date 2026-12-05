@@ -1,0 +1,50 @@
+award:
+  ga_id: GA203786
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-02'
+  start_date: '2021-12-01'
+  end_date: '2022-12-31'
+  value: 423995.55
+  variation_value: 371289.56
+  recipient_name: Lutheran Church of Australia Queensland District
+  recipient_abn: '47291464804'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 795285.11
+revisions:
+- ga_version_id: GA203786-V1
+  ga_id: GA203786
+  publish_date: '2022-08-15'
+  value: 8208.56
+  reason: Increase in funding
+- ga_version_id: GA203786-V2
+  ga_id: GA203786
+  publish_date: '2022-10-19'
+  value: 327934.47
+  reason: Increase in funding
+- ga_version_id: GA203786-V3
+  ga_id: GA203786
+  publish_date: '2022-10-28'
+  value: 27590.48
+  reason: Increase in funding
+- ga_version_id: GA203786-V4
+  ga_id: GA203786
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203786-V5
+  ga_id: GA203786
+  publish_date: '2023-07-31'
+  value: 7556.05
+  reason: Increase in funding

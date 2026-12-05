@@ -1,0 +1,47 @@
+award:
+  ga_id: GA1645
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-01-11'
+  publish_date: '2018-02-16'
+  start_date: '2018-02-06'
+  end_date: '2018-05-12'
+  value: 33793.1
+  variation_value: 20815.3
+  recipient_name: ANIMAL CONTROL TECHNOLOGIES (AUSTRALIA) PTY LTD
+  recipient_abn: '25137868449'
+  recipient_suburb: SOMERTON
+  recipient_postcode: '3062'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3062
+  total_value: 54608.399999999994
+revisions:
+- ga_version_id: GA1645-V1
+  ga_id: GA1645
+  publish_date: '2018-03-22'
+  value: null
+  reason: update end date
+- ga_version_id: GA1645-V2
+  ga_id: GA1645
+  publish_date: '2018-04-19'
+  value: 20815.3
+  reason: extend end date and increase funds
+- ga_version_id: GA1645-V3
+  ga_id: GA1645
+  publish_date: '2018-08-10'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA1645-V4
+  ga_id: GA1645
+  publish_date: '2019-10-14'
+  value: null
+  reason: Extend end date

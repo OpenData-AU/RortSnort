@@ -1,0 +1,59 @@
+award:
+  ga_id: GA353318
+  uuid: null
+  agency: Office of National Intelligence
+  program: National Intelligence and Security Discovery Research Grants
+  sub_program: Terahertz Imaging for Side-Channel Attacks
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5762
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to employ terahertz waves to extract sensitive information
+    from integrated circuits, as a means of side-channel attack. The concept is founded
+    upon exceptional sensitivity of terahertz waves to the dynamics of free carriers,
+    i.e., electrons and holes, in semiconductors. This prospect is fostered by the
+    ability of terahertz waves to propagate through nonmetallic chip packaging and
+    to provide sub-millimetre spatial and depth resolutions. Noncontact terahertz
+    probing of a live chip will deliver raw data, i.e., leakage, that can be processed
+    by statistical tools to infer secret information through cryptographic engineering.
+    This project will explore this leakage to assess potential risks and propose effective
+    countermeasures.
+  approval_date: '2023-12-20'
+  publish_date: '2024-01-18'
+  start_date: '2023-12-20'
+  end_date: '2026-06-30'
+  value: 597126.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA353318-V1
+  ga_id: GA353318
+  publish_date: '2024-02-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA353318-V2
+  ga_id: GA353318
+  publish_date: '2024-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA353318-V3
+  ga_id: GA353318
+  publish_date: '2025-03-03'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA353318-V4
+  ga_id: GA353318
+  publish_date: '2026-07-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA353318-V5
+  ga_id: GA353318
+  publish_date: '2026-11-24'
+  value: null
+  reason: Variation to Grant

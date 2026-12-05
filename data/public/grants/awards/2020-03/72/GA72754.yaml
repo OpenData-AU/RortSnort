@@ -1,0 +1,52 @@
+award:
+  ga_id: GA72754
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO6595
+  selection_process: One-off/Ad hoc
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2019-12-13'
+  publish_date: '2020-03-19'
+  start_date: '2020-03-16'
+  end_date: '2023-12-29'
+  value: 880000.0
+  variation_value: 990000.0
+  recipient_name: National Stroke Foundation
+  recipient_abn: '42006173379'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1870000.0
+revisions:
+- ga_version_id: GA72754-V1
+  ga_id: GA72754
+  publish_date: '2024-02-09'
+  value: 330000.0
+  reason: Increase in funding
+- ga_version_id: GA72754-V2
+  ga_id: GA72754
+  publish_date: '2024-03-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72754-V3
+  ga_id: GA72754
+  publish_date: '2024-12-05'
+  value: 330000.0
+  reason: Increase in funding
+- ga_version_id: GA72754-V4
+  ga_id: GA72754
+  publish_date: '2025-01-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72754-V5
+  ga_id: GA72754
+  publish_date: '2025-07-30'
+  value: 330000.0
+  reason: Change to End Date

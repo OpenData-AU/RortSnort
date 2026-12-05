@@ -1,0 +1,35 @@
+award:
+  ga_id: GA336199
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-08-02'
+  publish_date: '2023-09-22'
+  start_date: '2023-09-15'
+  end_date: '2023-12-22'
+  value: 24237.52
+  variation_value: 2197.74
+  recipient_name: Arcare Pty Ltd
+  recipient_abn: null
+  recipient_suburb: HAMPTON EAST
+  recipient_postcode: '3188'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 26435.260000000002
+revisions:
+- ga_version_id: GA336199-V1
+  ga_id: GA336199
+  publish_date: '2023-10-17'
+  value: 2197.74
+  reason: Increase in funding
+- ga_version_id: GA336199-V2
+  ga_id: GA336199
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

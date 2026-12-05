@@ -1,0 +1,33 @@
+award:
+  ga_id: GA505612
+  uuid: null
+  agency: Department of Defence
+  program: Department of Defence Departmental Program 2.1
+  sub_program: Technical
+  category: Defence
+  go_id: GO6892
+  selection_process: Open Competitive
+  purpose: Grant funding will support enhanced security measures, including personnel
+    training and facility upgrades, to meet national security requirements. This will
+    improve operational readiness and compliance. This meets the objectives of the
+    program by strengthening Defence capability and supporting secure operations.
+  approval_date: '2025-08-14'
+  publish_date: '2025-09-10'
+  start_date: '2025-08-29'
+  end_date: '2027-02-04'
+  value: 22924.0
+  variation_value: null
+  recipient_name: FALCON PTY LTD
+  recipient_abn: '21650895211'
+  recipient_suburb: SOUTH YARRA
+  recipient_postcode: '3141'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3173
+  total_value: null
+revisions:
+- ga_version_id: GA505612-V1
+  ga_id: GA505612
+  publish_date: '2026-05-01'
+  value: null
+  reason: variation to financial year splits

@@ -1,0 +1,64 @@
+award:
+  ga_id: GA68996
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Speech recognition adaptation for low resource populations
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Automatic speech recognition is an essential attribute of mobile devices
+    and consumer electronics. Unfortunately, as these systems are trained with adult
+    speech, they perform poorly when used by children and people with speaking difficulties.
+    The lack of available training speech from these groups makes developing models
+    for them difficult. We will investigate efficient model adaptation methods that
+    use minimal training data to adapt existing adult speech recognition models for
+    use with children and people with speaking difficulties. The intended outcomes
+    will improve access to automatic speech recognition systems for Australians whose
+    communication with speech-controlled environmental and educational devices is
+    currently restricted.
+  approval_date: '2020-01-06'
+  publish_date: '2020-01-10'
+  start_date: '2020-01-06'
+  end_date: '2022-12-31'
+  value: 350000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA68996-V1
+  ga_id: GA68996
+  publish_date: '2020-08-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68996-V2
+  ga_id: GA68996
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68996-V3
+  ga_id: GA68996
+  publish_date: '2021-08-17'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68996-V4
+  ga_id: GA68996
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68996-V5
+  ga_id: GA68996
+  publish_date: '2024-04-17'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68996-V6
+  ga_id: GA68996
+  publish_date: '2026-06-23'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA129930
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care SACWIC Viability Fund
+  sub_program: Aged Care Support Program Support for Aged Care Workers in COVID-19
+    - Viability Fund
+  category: Aged Care
+  go_id: GO4215
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care SACWIC
+  approval_date: '2020-09-21'
+  publish_date: '2020-10-20'
+  start_date: '2020-09-30'
+  end_date: '2021-05-20'
+  value: 313772.0
+  variation_value: 102493.0
+  recipient_name: Sixth Eastway Pty. Limited
+  recipient_abn: null
+  recipient_suburb: GLADSTONE PARK
+  recipient_postcode: '3043'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 416265.0
+revisions:
+- ga_version_id: GA129930-V1
+  ga_id: GA129930
+  publish_date: '2020-11-30'
+  value: 102493.0
+  reason: Increase in funding

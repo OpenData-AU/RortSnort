@@ -1,0 +1,60 @@
+award:
+  ga_id: GA174680
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-07'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 1992246.76
+  variation_value: -890720.89
+  recipient_name: Langford Support Services Inc
+  recipient_abn: '99804549321'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1101525.87
+revisions:
+- ga_version_id: GA174680-V1
+  ga_id: GA174680
+  publish_date: '2021-08-02'
+  value: -368254.15
+  reason: Decrease in funding
+- ga_version_id: GA174680-V2
+  ga_id: GA174680
+  publish_date: '2021-09-20'
+  value: -132872.12
+  reason: Decrease in funding
+- ga_version_id: GA174680-V3
+  ga_id: GA174680
+  publish_date: '2021-10-15'
+  value: -401613.87
+  reason: Decrease in funding
+- ga_version_id: GA174680-V4
+  ga_id: GA174680
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174680-V5
+  ga_id: GA174680
+  publish_date: '2022-08-04'
+  value: 12019.25
+  reason: Increase in funding
+- ga_version_id: GA174680-V6
+  ga_id: GA174680
+  publish_date: '2022-10-19'
+  value: 512158.68
+  reason: Increase in funding
+- ga_version_id: GA174680-V7
+  ga_id: GA174680
+  publish_date: '2023-01-20'
+  value: -512158.68
+  reason: Decrease in funding

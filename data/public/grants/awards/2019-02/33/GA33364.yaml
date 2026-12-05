@@ -1,0 +1,40 @@
+award:
+  ga_id: GA33364
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO5525
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2019-02-08'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 2667168.0
+  variation_value: 564692.81
+  recipient_name: WA Country Health Service
+  recipient_abn: '28680145816'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3231860.81
+revisions:
+- ga_version_id: GA33364-V1
+  ga_id: GA33364
+  publish_date: '2022-04-28'
+  value: 681354.0
+  reason: Increase in funding
+- ga_version_id: GA33364-V2
+  ga_id: GA33364
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA33364-V3
+  ga_id: GA33364
+  publish_date: '2023-07-04'
+  value: -116661.19
+  reason: Decrease in funding

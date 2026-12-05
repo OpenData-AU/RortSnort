@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493843
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 4007178.43
+  variation_value: 87847.47
+  recipient_name: RSL Care RDNS Limited
+  recipient_abn: '90010488454'
+  recipient_suburb: KELVIN GROVE
+  recipient_postcode: '4059'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4095025.9000000004
+revisions:
+- ga_version_id: GA493843-V1
+  ga_id: GA493843
+  publish_date: '2026-02-04'
+  value: 87847.47
+  reason: Increase in funding

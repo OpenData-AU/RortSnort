@@ -1,0 +1,39 @@
+award:
+  ga_id: GA31913
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Smart Cities and Suburbs
+  sub_program: Footscray Smart City for Social Cohesion
+  category: Regional Development
+  go_id: GO1140
+  selection_process: Open Competitive
+  purpose: The Footscray Smart City for Social Cohesion Project (SC2) is a collaborative
+    initiative that leverages smart technology and open data to deliver community
+    value city activation, safety, economic activity, mobility, and efficiency. The
+    SC2 project will deploy integrated smart technologies to directly improve city
+    performance and citizen experience. It will also create a Social Cohesion Platform
+    that leverages open data to catalyse ongoing innovation and smart city excellence.
+    Key smart technology elements include smart mobility/traffic sensors and real
+    time information, smart environmental monitoring, and smart spaces and places
+    (with Wi–Fi, touch–screens, smart lighting, and leisure based digital interactivity).
+  approval_date: '2018-11-07'
+  publish_date: '2019-01-10'
+  start_date: '2019-01-07'
+  end_date: '2020-06-30'
+  value: 400000.0
+  variation_value: null
+  recipient_name: CITY OF MARIBYRNONG
+  recipient_abn: '86517839961'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3011
+  total_value: null
+revisions:
+- ga_version_id: GA31913-V1
+  ga_id: GA31913
+  publish_date: '2020-10-16'
+  value: null
+  reason: Extend end date

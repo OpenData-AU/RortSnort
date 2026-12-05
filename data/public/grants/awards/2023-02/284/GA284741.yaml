@@ -1,0 +1,39 @@
+award:
+  ga_id: GA284741
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Real World Testing of Vehicle Efficiency
+  sub_program: Real World Fuel Testing
+  category: Climate Change
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Program aims to test 60 vehicles each year, covering the majority of
+    new vehicle sales in Australia, the program will deliver comprehensive data and
+    information on the fuel consumption and environmental performance of new vehicles
+    under Australian driving conditions.
+  approval_date: '2023-02-07'
+  publish_date: '2023-02-20'
+  start_date: '2023-02-16'
+  end_date: '2026-12-07'
+  value: 15400000.0
+  variation_value: 3850000.0
+  recipient_name: AUSTRALIAN AUTOMOBILE ASSOCIATION (AAA)
+  recipient_abn: '25008526369'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3220
+  total_value: 19250000.0
+revisions:
+- ga_version_id: GA284741-V1
+  ga_id: GA284741
+  publish_date: '2026-08-19'
+  value: 3850000.0
+  reason: Reprofiling of funds
+- ga_version_id: GA284741-V2
+  ga_id: GA284741
+  publish_date: '2026-09-08'
+  value: null
+  reason: Extending end date

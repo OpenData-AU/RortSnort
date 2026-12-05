@@ -1,0 +1,30 @@
+award:
+  ga_id: GA475554
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: NAB Head to Health Adult Mental Health Centres & Satellites
+  approval_date: '2025-03-03'
+  publish_date: '2025-06-05'
+  start_date: '2025-05-23'
+  end_date: '2026-06-30'
+  value: 192335.92
+  variation_value: 1289496.27
+  recipient_name: SNPHN Ltd
+  recipient_abn: '38605353884'
+  recipient_suburb: CHATSWOOD
+  recipient_postcode: '2067'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1481832.19
+revisions:
+- ga_version_id: GA475554-V1
+  ga_id: GA475554
+  publish_date: '2026-07-02'
+  value: 1289496.27
+  reason: Change to End Date

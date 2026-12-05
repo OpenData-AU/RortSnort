@@ -1,0 +1,62 @@
+award:
+  ga_id: GA2411
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Mathematical model reduction for complex networks
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop new mathematical methodology to describe the
+    collective behaviour of large networks of oscillators with parameters called collective
+    coordinates. This will allow for the quantitative description of finite-size networks
+    as well as chaotic dynamics, which are both out of reach for current model reduction
+    methods. The project will apply methodology to understand the causes of, and ways
+    to prevent, glitches and failure in the emerging modern decentralised power grids.
+    This will develop a framework to address this question, tailored to deal with
+    the hitherto uncharted case of finite-size networks.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 357072.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA2411-V1
+  ga_id: GA2411
+  publish_date: '2018-05-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2411-V2
+  ga_id: GA2411
+  publish_date: '2021-05-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2411-V3
+  ga_id: GA2411
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2411-V4
+  ga_id: GA2411
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2411-V5
+  ga_id: GA2411
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2411-V6
+  ga_id: GA2411
+  publish_date: '2023-09-06'
+  value: null
+  reason: Variation to Grant

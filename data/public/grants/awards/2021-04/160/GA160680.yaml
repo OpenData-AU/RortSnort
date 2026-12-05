@@ -1,0 +1,45 @@
+award:
+  ga_id: GA160680
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Murray-Darling Basin Economic Development Program Round 2
+  sub_program: Murray-Darling Basin Economic Development Program Round 2
+  category: Regional Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Murray-Darling Basin Economic Development Program
+  approval_date: '2020-07-28'
+  publish_date: '2021-04-19'
+  start_date: '2021-03-25'
+  end_date: '2021-11-12'
+  value: 450000.0
+  variation_value: 45000.0
+  recipient_name: Murray River Council
+  recipient_abn: '30308161484'
+  recipient_suburb: MOAMA
+  recipient_postcode: '2731'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 495000.0
+revisions:
+- ga_version_id: GA160680-V1
+  ga_id: GA160680
+  publish_date: '2021-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA160680-V2
+  ga_id: GA160680
+  publish_date: '2021-12-02'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA160680-V3
+  ga_id: GA160680
+  publish_date: '2022-03-31'
+  value: 45000.0
+  reason: Increase in funding
+- ga_version_id: GA160680-V4
+  ga_id: GA160680
+  publish_date: '2022-04-04'
+  value: null
+  reason: Change to End Date

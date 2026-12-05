@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486095
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 518072.0
+  variation_value: 24218.510000000002
+  recipient_name: Beechworth Health Service
+  recipient_abn: '66925509211'
+  recipient_suburb: BEECHWORTH
+  recipient_postcode: '3747'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 542290.51
+revisions:
+- ga_version_id: GA486095-V1
+  ga_id: GA486095
+  publish_date: '2025-11-26'
+  value: 10950.79
+  reason: Increase in funding
+- ga_version_id: GA486095-V2
+  ga_id: GA486095
+  publish_date: '2026-09-02'
+  value: 5680.42
+  reason: Increase in funding
+- ga_version_id: GA486095-V3
+  ga_id: GA486095
+  publish_date: '2026-11-27'
+  value: 7587.3
+  reason: Increase in funding

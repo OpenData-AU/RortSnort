@@ -1,0 +1,32 @@
+award:
+  ga_id: GA234859
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC CSA Care Finder
+  sub_program: Royal Commission Connecting Senior Australians to Aged Care Services
+    - Care Finder
+  category: Aged Care
+  go_id: GO7205
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Connecting Senior Australians to Aged Care Services -
+    Care Finder
+  approval_date: '2021-11-01'
+  publish_date: '2022-05-04'
+  start_date: '2022-05-03'
+  end_date: '2025-06-30'
+  value: 10176194.51
+  variation_value: 17090660.92
+  recipient_name: Brisbane South PHN Ltd
+  recipient_abn: '53151707765'
+  recipient_suburb: EIGHT MILE PLAINS
+  recipient_postcode: '4113'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27266855.43
+revisions:
+- ga_version_id: GA234859-V1
+  ga_id: GA234859
+  publish_date: '2025-03-05'
+  value: 17090660.92
+  reason: Change to End Date

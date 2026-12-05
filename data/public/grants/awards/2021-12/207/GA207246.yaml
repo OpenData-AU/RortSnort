@@ -1,0 +1,32 @@
+award:
+  ga_id: GA207246
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme - Innovation Connections
+  sub_program: Innovation Connections Grant
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential
+  approval_date: '2021-12-20'
+  publish_date: '2021-12-23'
+  start_date: '2021-12-22'
+  end_date: '2025-07-30'
+  value: 33000.0
+  variation_value: 6369.0
+  recipient_name: ALTRACE PTY LTD
+  recipient_abn: '34086646077'
+  recipient_suburb: VICTORIA POINT
+  recipient_postcode: '4165'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4157
+  total_value: 39369.0
+revisions:
+- ga_version_id: GA207246-V1
+  ga_id: GA207246
+  publish_date: '2022-10-19'
+  value: 6369.0
+  reason: Decrease in grant award value

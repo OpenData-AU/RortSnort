@@ -1,0 +1,37 @@
+award:
+  ga_id: GA315858
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health at Home Plus Australian Nurse Family Partnership Program
+  sub_program: Health at Home Plus Australian Nurse Family Partnership Program
+  category: Indigenous Health
+  go_id: GO6120
+  selection_process: Closed Non-Competitive
+  purpose: Improve pregnancy outcomes by helping women engage in preventative health
+    practices, supporting mothers to improve their child's health and development
+    and helping mothers to develop a vision for their own future.
+  approval_date: '2023-03-20'
+  publish_date: '2023-06-26'
+  start_date: '2023-06-20'
+  end_date: '2025-06-30'
+  value: 6863206.9
+  variation_value: 2785354.0
+  recipient_name: Pilbara Aboriginal Health Alliance
+  recipient_abn: '16648238895'
+  recipient_suburb: SOUTH HEDLAND
+  recipient_postcode: '6722'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9648560.9
+revisions:
+- ga_version_id: GA315858-V1
+  ga_id: GA315858
+  publish_date: '2025-06-26'
+  value: 11548670.1
+  reason: Change to End Date
+- ga_version_id: GA315858-V2
+  ga_id: GA315858
+  publish_date: '2026-03-19'
+  value: -8763316.1
+  reason: Decrease in funding

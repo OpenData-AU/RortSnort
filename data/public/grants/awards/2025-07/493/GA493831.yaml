@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493831
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-07'
+  end_date: '2027-07-31'
+  value: 44845.59
+  variation_value: 1625.3200000000002
+  recipient_name: Clifton Meals on Wheels Incorporated
+  recipient_abn: '85913816956'
+  recipient_suburb: CLIFTON
+  recipient_postcode: '4361'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 46470.909999999996
+revisions:
+- ga_version_id: GA493831-V1
+  ga_id: GA493831
+  publish_date: '2026-01-21'
+  value: 983.13
+  reason: Increase in funding
+- ga_version_id: GA493831-V2
+  ga_id: GA493831
+  publish_date: '2026-11-27'
+  value: 642.19
+  reason: Increase in funding

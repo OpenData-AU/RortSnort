@@ -1,0 +1,38 @@
+award:
+  ga_id: GA23218
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-08-27'
+  publish_date: '2018-10-17'
+  start_date: '2018-10-01'
+  end_date: '2019-06-30'
+  value: 39876.74
+  variation_value: 6923.11
+  recipient_name: Mallee Track Health & Community Service
+  recipient_abn: '43518931864'
+  recipient_suburb: OUYEN
+  recipient_postcode: '3490'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 46799.85
+revisions:
+- ga_version_id: GA23218-V1
+  ga_id: GA23218
+  publish_date: '2018-11-21'
+  value: 6231.49
+  reason: Increase in funding
+- ga_version_id: GA23218-V2
+  ga_id: GA23218
+  publish_date: '2019-03-29'
+  value: 691.62
+  reason: Increase in funding

@@ -1,0 +1,44 @@
+award:
+  ga_id: GA281541
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Next Generation Spatial Data Management for Virtual Spatial Systems
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to design novel spatial data retrieval methods for efficient
+    and accurate querying of large datasets with location information. Spatial data
+    is being generated at an unprecedented rate due to the prevalence of mobile devices
+    and ubiquitous connectivity. However, harnessing this data is hampered by outdated
+    and inefficient methods. The project will investigate data retrieval methods that
+    self-optimise for high query efficiency and accuracy, by utilising underlying
+    real-world data patterns. It will enable novel applications for virtual spatial
+    systems with large-scale querying needs, such as spatial digital twins and metaverses,
+    benefiting location-based service providers, urban planners, and emergency management
+    agencies.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 480000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA281541-V1
+  ga_id: GA281541
+  publish_date: '2024-06-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281541-V2
+  ga_id: GA281541
+  publish_date: '2026-05-26'
+  value: null
+  reason: Variation to Grant

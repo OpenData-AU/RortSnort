@@ -1,0 +1,42 @@
+award:
+  ga_id: GA7487
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 28806.88
+  variation_value: 48068.75
+  recipient_name: Headway Gippsland Inc.
+  recipient_abn: '16523652920'
+  recipient_suburb: NEWBOROUGH
+  recipient_postcode: '3825'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 76875.63
+revisions:
+- ga_version_id: GA7487-V1
+  ga_id: GA7487
+  publish_date: '2019-02-26'
+  value: 23737.66
+  reason: Increase in funding
+- ga_version_id: GA7487-V2
+  ga_id: GA7487
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA7487-V3
+  ga_id: GA7487
+  publish_date: '2020-08-26'
+  value: 24331.09
+  reason: Change to End Date

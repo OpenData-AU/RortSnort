@@ -1,0 +1,31 @@
+award:
+  ga_id: GA472447
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-04-24'
+  publish_date: '2025-05-09'
+  start_date: '2025-05-08'
+  end_date: '2026-11-30'
+  value: 490358.79
+  variation_value: 129000.0
+  recipient_name: IMAGINE EDUCATION EARLY LEARNING CENTRES NO. 11 PTY LTD
+  recipient_abn: '54629947646'
+  recipient_suburb: Heathmont
+  recipient_postcode: '3135'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 619358.79
+revisions:
+- ga_version_id: GA472447-V1
+  ga_id: GA472447
+  publish_date: '2026-08-17'
+  value: 129000.0
+  reason: Max Cap Update

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA8755
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Pharmacy Trial Program (PTP) - Tranche 2
+  sub_program: Pharmacy Trial Program (PTP)
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Pharmacy Trial Program (PTP) - Tranche 2
+  approval_date: '2018-05-16'
+  publish_date: '2018-07-04'
+  start_date: '2018-06-13'
+  end_date: '2020-06-30'
+  value: 2240662.29
+  variation_value: -213414.64
+  recipient_name: Black Swan Health Limited
+  recipient_abn: '64169929677'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2027247.65
+revisions:
+- ga_version_id: GA8755-V1
+  ga_id: GA8755
+  publish_date: '2020-08-26'
+  value: -213414.64
+  reason: Decrease in funding
+- ga_version_id: GA8755-V2
+  ga_id: GA8755
+  publish_date: '2021-08-03'
+  value: null
+  reason: Change to End Date

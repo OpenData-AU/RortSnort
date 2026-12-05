@@ -1,0 +1,31 @@
+award:
+  ga_id: GA480605
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-30'
+  publish_date: '2025-07-01'
+  start_date: '2025-06-30'
+  end_date: '2026-11-30'
+  value: 244000.0
+  variation_value: 3128.77
+  recipient_name: Chancellor Outside School Hours Care
+  recipient_abn: '30938719080'
+  recipient_suburb: Sippy Downs
+  recipient_postcode: '4556'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 247128.77
+revisions:
+- ga_version_id: GA480605-V1
+  ga_id: GA480605
+  publish_date: '2025-07-29'
+  value: 3128.77
+  reason: Additional services resulting in increase to funding

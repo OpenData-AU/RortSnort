@@ -1,0 +1,32 @@
+award:
+  ga_id: GA1415
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: Remote Workforce Development Program
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2017-11-13'
+  publish_date: '2018-02-06'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 1056000.0
+  variation_value: -44000.0
+  recipient_name: Centre for Appropriate Technology Limited
+  recipient_abn: '93080271156'
+  recipient_suburb: ALICE SPRINGS
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1012000.0
+revisions:
+- ga_version_id: GA1415-V1
+  ga_id: GA1415
+  publish_date: '2020-10-06'
+  value: -44000.0
+  reason: Decrease of the grant value.

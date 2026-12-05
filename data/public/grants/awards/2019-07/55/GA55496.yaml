@@ -1,0 +1,55 @@
+award:
+  ga_id: GA55496
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 246513.61
+  variation_value: 130679.93999999999
+  recipient_name: Yarra City Council
+  recipient_abn: '98394086520'
+  recipient_suburb: ABBOTSFORD
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 377193.55
+revisions:
+- ga_version_id: GA55496-V1
+  ga_id: GA55496
+  publish_date: '2019-11-18'
+  value: 3697.7
+  reason: Increase in funding
+- ga_version_id: GA55496-V2
+  ga_id: GA55496
+  publish_date: '2020-04-20'
+  value: 512246.36
+  reason: Increase in funding
+- ga_version_id: GA55496-V3
+  ga_id: GA55496
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55496-V4
+  ga_id: GA55496
+  publish_date: '2020-11-09'
+  value: 1.0
+  reason: Increase in funding
+- ga_version_id: GA55496-V5
+  ga_id: GA55496
+  publish_date: '2020-11-12'
+  value: -385265.12
+  reason: Decrease in funding
+- ga_version_id: GA55496-V6
+  ga_id: GA55496
+  publish_date: '2020-12-09'
+  value: null
+  reason: Change to End Date

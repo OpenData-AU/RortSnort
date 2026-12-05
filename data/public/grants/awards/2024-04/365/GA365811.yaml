@@ -1,0 +1,41 @@
+award:
+  ga_id: GA365811
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CALD PASTT Program
+  sub_program: CALD - Program of Assistance for Survivors of Torture and Trauma
+  category: Mental Health
+  go_id: GO6711
+  selection_process: One-off/Ad hoc
+  purpose: CALD - Program of Assistance for Survivors of Torture and Trauma
+  approval_date: '2024-03-08'
+  publish_date: '2024-04-30'
+  start_date: '2024-04-29'
+  end_date: '2025-06-30'
+  value: 95985.29
+  variation_value: 118520.8
+  recipient_name: Association for Services to Torture and Trauma Survivors (ASeTTS)
+    Inc.
+  recipient_abn: '83460231835'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 214506.09
+revisions:
+- ga_version_id: GA365811-V1
+  ga_id: GA365811
+  publish_date: '2024-09-15'
+  value: 3734.7
+  reason: Increase in funding
+- ga_version_id: GA365811-V2
+  ga_id: GA365811
+  publish_date: '2025-07-08'
+  value: 56712.7
+  reason: Change to End Date
+- ga_version_id: GA365811-V3
+  ga_id: GA365811
+  publish_date: '2026-06-18'
+  value: 58073.4
+  reason: Change to End Date

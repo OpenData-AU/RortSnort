@@ -1,0 +1,42 @@
+award:
+  ga_id: GA60117
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users? physical, cognitive and perceptual abilities.
+  approval_date: '2019-09-26'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-23'
+  end_date: '2020-06-30'
+  value: 6101.17
+  variation_value: 4169.13
+  recipient_name: Programmed Health Professionals Pty Ltd
+  recipient_abn: '17007141531'
+  recipient_suburb: BURSWOOD
+  recipient_postcode: '6100'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10270.3
+revisions:
+- ga_version_id: GA60117-V1
+  ga_id: GA60117
+  publish_date: '2020-05-25'
+  value: 8338.27
+  reason: Increase in funding
+- ga_version_id: GA60117-V2
+  ga_id: GA60117
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60117-V3
+  ga_id: GA60117
+  publish_date: '2020-11-12'
+  value: -4169.14
+  reason: Decrease in funding

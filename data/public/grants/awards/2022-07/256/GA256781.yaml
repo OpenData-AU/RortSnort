@@ -1,0 +1,45 @@
+award:
+  ga_id: GA256781
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Male Health Projects
+  sub_program: Male Health Initiative
+  category: Public Health Services
+  go_id: GO5591
+  selection_process: One-off/Ad hoc
+  purpose: Male Health Projects
+  approval_date: '2022-05-11'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 84700.0
+  variation_value: 430100.0
+  recipient_name: Australian Men's Health Forum Incorporated
+  recipient_abn: '31209049926'
+  recipient_suburb: WARATAH
+  recipient_postcode: '2298'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 514800.0
+revisions:
+- ga_version_id: GA256781-V1
+  ga_id: GA256781
+  publish_date: '2023-08-01'
+  value: 84700.0
+  reason: Change to End Date
+- ga_version_id: GA256781-V2
+  ga_id: GA256781
+  publish_date: '2024-09-20'
+  value: 169400.0
+  reason: Increase in funding
+- ga_version_id: GA256781-V3
+  ga_id: GA256781
+  publish_date: '2024-11-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256781-V4
+  ga_id: GA256781
+  publish_date: '2026-07-23'
+  value: 176000.0
+  reason: Change to End Date

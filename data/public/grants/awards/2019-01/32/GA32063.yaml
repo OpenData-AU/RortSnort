@@ -1,0 +1,60 @@
+award:
+  ga_id: GA32063
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 111650.0
+  variation_value: 97126.1
+  recipient_name: Nepean Volunteer Services Incorporated
+  recipient_abn: '25933251660'
+  recipient_suburb: PENRITH
+  recipient_postcode: '2750'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 208776.1
+revisions:
+- ga_version_id: GA32063-V1
+  ga_id: GA32063
+  publish_date: '2020-08-26'
+  value: 22330.0
+  reason: Increase in funding
+- ga_version_id: GA32063-V2
+  ga_id: GA32063
+  publish_date: '2021-04-12'
+  value: 46883.6
+  reason: Increase in funding
+- ga_version_id: GA32063-V3
+  ga_id: GA32063
+  publish_date: '2021-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32063-V4
+  ga_id: GA32063
+  publish_date: '2022-05-03'
+  value: 55825.0
+  reason: Increase in funding
+- ga_version_id: GA32063-V5
+  ga_id: GA32063
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32063-V6
+  ga_id: GA32063
+  publish_date: '2022-12-07'
+  value: -27912.5
+  reason: Decrease in funding
+- ga_version_id: GA32063-V7
+  ga_id: GA32063
+  publish_date: '2023-01-30'
+  value: null
+  reason: Change to End Date

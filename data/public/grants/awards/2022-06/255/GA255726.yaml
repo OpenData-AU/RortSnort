@@ -1,0 +1,45 @@
+award:
+  ga_id: GA255726
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2022-06-15'
+  publish_date: '2022-06-29'
+  start_date: '2022-06-28'
+  end_date: '2022-12-31'
+  value: 152301.34
+  variation_value: 154568.56000000003
+  recipient_name: Katie Post
+  recipient_abn: '19445669373'
+  recipient_suburb: BRASSALL
+  recipient_postcode: '4305'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 306869.9
+revisions:
+- ga_version_id: GA255726-V1
+  ga_id: GA255726
+  publish_date: '2022-08-04'
+  value: 5955.8
+  reason: Increase in funding
+- ga_version_id: GA255726-V2
+  ga_id: GA255726
+  publish_date: '2022-10-19'
+  value: 297225.53
+  reason: Increase in funding
+- ga_version_id: GA255726-V3
+  ga_id: GA255726
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA255726-V4
+  ga_id: GA255726
+  publish_date: '2023-07-04'
+  value: -148612.77
+  reason: Decrease in funding

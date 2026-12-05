@@ -1,0 +1,30 @@
+award:
+  ga_id: GA351740
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 40949.06
+  variation_value: -19250.72
+  recipient_name: Amicus Community Services Limited
+  recipient_abn: '35795165583'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 21698.339999999997
+revisions:
+- ga_version_id: GA351740-V1
+  ga_id: GA351740
+  publish_date: '2024-02-09'
+  value: -19250.72
+  reason: Decrease in funding

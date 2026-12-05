@@ -1,0 +1,35 @@
+award:
+  ga_id: GA19565
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health National Jobs Creation Package
+  sub_program: National Jobs Creation Package
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Open Competitive
+  purpose: National Jobs Creation Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 73078.98
+  variation_value: 74102.09
+  recipient_name: Wujal Wujal Aboriginal Council
+  recipient_abn: '57237799120'
+  recipient_suburb: WUJAL WUJAL
+  recipient_postcode: '4895'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 147181.07
+revisions:
+- ga_version_id: GA19565-V1
+  ga_id: GA19565
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA19565-V2
+  ga_id: GA19565
+  publish_date: '2020-08-26'
+  value: 74102.09
+  reason: Change to End Date

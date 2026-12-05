@@ -1,0 +1,40 @@
+award:
+  ga_id: GA361357
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Priority Community Infrastructure Program
+  sub_program: The project will develop an initial business case (Stage one) and upgrade
+    the North Ipswich reserve, including the construction of a new 2-storey western
+    grandstand (Stage two).
+  category: Regional Development
+  go_id: GO6047
+  selection_process: Closed Non-Competitive
+  purpose: The purpose of the project is to deliver on a 2022 Government Commitment,
+    is to support community and sporting infrastructure, through  construction of
+    the North Ipswich Sport and Entertainment Precinct.
+  approval_date: '2023-11-27'
+  publish_date: '2024-03-28'
+  start_date: '2024-03-12'
+  end_date: '2024-10-01'
+  value: 500000.0
+  variation_value: 19500000.0
+  recipient_name: Ipswich City Council
+  recipient_abn: '61461981077'
+  recipient_suburb: North Ipswich
+  recipient_postcode: '4305'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4305
+  total_value: 20000000.0
+revisions:
+- ga_version_id: GA361357-V1
+  ga_id: GA361357
+  publish_date: '2024-10-03'
+  value: null
+  reason: Correct dates and rephrase purpose
+- ga_version_id: GA361357-V2
+  ga_id: GA361357
+  publish_date: '2025-04-02'
+  value: 19500000.0
+  reason: Increase Funding and extend project end date to include round 2

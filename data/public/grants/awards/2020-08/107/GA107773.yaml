@@ -1,0 +1,49 @@
+award:
+  ga_id: GA107773
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-08-04'
+  publish_date: '2020-08-12'
+  start_date: '2020-08-05'
+  end_date: '2020-12-31'
+  value: 61979.0
+  variation_value: 14509.4
+  recipient_name: Hardy Aviation
+  recipient_abn: '53009651521'
+  recipient_suburb: Marrara
+  recipient_postcode: 0812
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: NT 0812
+  total_value: 76488.4
+revisions:
+- ga_version_id: GA107773-V1
+  ga_id: GA107773
+  publish_date: '2021-01-04'
+  value: 12271.0
+  reason: Increase to value.
+- ga_version_id: GA107773-V2
+  ga_id: GA107773
+  publish_date: '2021-04-14'
+  value: 2238.41
+  reason: Increase in value, amend end date, update to name and postcodes
+- ga_version_id: GA107773-V3
+  ga_id: GA107773
+  publish_date: '2021-07-28'
+  value: -0.01
+  reason: Reduce amount

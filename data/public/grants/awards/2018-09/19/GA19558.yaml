@@ -1,0 +1,36 @@
+award:
+  ga_id: GA19558
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-07-01'
+  publish_date: '2018-09-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 63383.62
+  variation_value: 32484.1
+  recipient_name: Challenge Community Services
+  recipient_abn: '17059209675'
+  recipient_suburb: TAMWORTH
+  recipient_postcode: '2340'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 95867.72
+revisions:
+- ga_version_id: GA19558-V1
+  ga_id: GA19558
+  publish_date: '2019-05-24'
+  value: 64968.21
+  reason: Increase in funding
+- ga_version_id: GA19558-V2
+  ga_id: GA19558
+  publish_date: '2020-08-26'
+  value: -32484.11
+  reason: Decrease in funding

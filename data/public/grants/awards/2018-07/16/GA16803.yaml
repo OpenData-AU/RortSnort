@@ -1,0 +1,63 @@
+award:
+  ga_id: GA16803
+  uuid: null
+  agency: Department of Social Services
+  program: Reconnect Program Funding
+  sub_program: Reconnect
+  category: Community Development
+  go_id: GO1047
+  selection_process: Closed Non-Competitive
+  purpose: Uses community-based early intervention services to assist young people
+    aged 12 to 18 years who are homeless or at risk of homelessness and their families
+    (Reconnect-Newly Arrived Youth Specialist services assist young people aged 12
+    to 21)
+  approval_date: '2018-04-26'
+  publish_date: '2018-07-26'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 647664.92
+  variation_value: 25038.82
+  recipient_name: IFYS Limited
+  recipient_abn: '69131388102'
+  recipient_suburb: MAROOCHYDORE
+  recipient_postcode: '4558'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 672703.74
+revisions:
+- ga_version_id: GA16803-V1
+  ga_id: GA16803
+  publish_date: '2018-11-07'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA16803-V2
+  ga_id: GA16803
+  publish_date: '2020-06-29'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA16803-V3
+  ga_id: GA16803
+  publish_date: '2020-12-15'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA16803-V4
+  ga_id: GA16803
+  publish_date: '2021-03-23'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA16803-V5
+  ga_id: GA16803
+  publish_date: '2021-05-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA16803-V6
+  ga_id: GA16803
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA16803-V7
+  ga_id: GA16803
+  publish_date: '2023-02-24'
+  value: 25038.82
+  reason: Increase in funding

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA5257
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-02-08'
+  publish_date: '2018-04-13'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 107887.04
+  variation_value: 139098.91
+  recipient_name: Able Australia Services
+  recipient_abn: '83024339234'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 246985.95
+revisions:
+- ga_version_id: GA5257-V1
+  ga_id: GA5257
+  publish_date: '2019-03-19'
+  value: 88901.28
+  reason: Increase in funding
+- ga_version_id: GA5257-V2
+  ga_id: GA5257
+  publish_date: '2020-08-26'
+  value: 62724.08
+  reason: Change to End Date
+- ga_version_id: GA5257-V3
+  ga_id: GA5257
+  publish_date: '2020-10-01'
+  value: -12526.45
+  reason: Decrease in funding

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA3945
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Open Non-competitive
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2017-08-11'
+  publish_date: '2018-03-01'
+  start_date: '2018-02-28'
+  end_date: '2019-02-22'
+  value: 55000.0
+  variation_value: null
+  recipient_name: RASSURE PTY LTD
+  recipient_abn: '76607462037'
+  recipient_suburb: CHATSWOOD
+  recipient_postcode: '2067'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2067
+  total_value: null
+revisions:
+- ga_version_id: GA3945-V1
+  ga_id: GA3945
+  publish_date: '2018-03-29'
+  value: null
+  reason: Update end date

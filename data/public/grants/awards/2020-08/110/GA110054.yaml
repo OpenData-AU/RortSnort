@@ -1,0 +1,35 @@
+award:
+  ga_id: GA110054
+  uuid: null
+  agency: Department of Social Services
+  program: National Disability Conference Initiative
+  sub_program: National Disability Conference Initiative
+  category: Services for People with Disabilities
+  go_id: GO3238
+  selection_process: Open Competitive
+  purpose: National Disability Conference Initiative
+  approval_date: '2020-07-02'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-19'
+  end_date: '2021-06-30'
+  value: 10000.0
+  variation_value: null
+  recipient_name: Hemispherectomy Foundation Australia Inc.
+  recipient_abn: '69370311647'
+  recipient_suburb: IVANHOE
+  recipient_postcode: '3079'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA110054-V1
+  ga_id: GA110054
+  publish_date: '2021-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA110054-V2
+  ga_id: GA110054
+  publish_date: '2022-02-22'
+  value: null
+  reason: Change to End Date

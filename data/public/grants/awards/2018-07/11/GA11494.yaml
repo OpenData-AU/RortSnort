@@ -1,0 +1,58 @@
+award:
+  ga_id: GA11494
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 207883.06
+  variation_value: 284116.83
+  recipient_name: Blue Mountains Food Services Incorporated
+  recipient_abn: '91530248271'
+  recipient_suburb: LAWSON
+  recipient_postcode: '2783'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 491999.89
+revisions:
+- ga_version_id: GA11494-V1
+  ga_id: GA11494
+  publish_date: '2019-05-13'
+  value: 3118.24
+  reason: Increase in funding
+- ga_version_id: GA11494-V2
+  ga_id: GA11494
+  publish_date: '2020-08-26'
+  value: 220809.05
+  reason: Change to End Date
+- ga_version_id: GA11494-V3
+  ga_id: GA11494
+  publish_date: '2020-10-23'
+  value: 17003.72
+  reason: Increase in funding
+- ga_version_id: GA11494-V4
+  ga_id: GA11494
+  publish_date: '2022-05-26'
+  value: 129453.96
+  reason: Increase in funding
+- ga_version_id: GA11494-V5
+  ga_id: GA11494
+  publish_date: '2022-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA11494-V6
+  ga_id: GA11494
+  publish_date: '2022-11-09'
+  value: -86268.14
+  reason: Decrease in funding

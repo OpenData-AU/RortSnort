@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319610
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO6775
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2023-03-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 2116206.4
+  variation_value: -510012.8
+  recipient_name: Anyinginyi Health Aboriginal Corporation
+  recipient_abn: '97329483372'
+  recipient_suburb: TENNANT CREEK
+  recipient_postcode: 0860
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1606193.5999999999
+revisions:
+- ga_version_id: GA319610-V1
+  ga_id: GA319610
+  publish_date: '2024-03-28'
+  value: -510012.8
+  reason: Decrease in funding
+- ga_version_id: GA319610-V2
+  ga_id: GA319610
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date

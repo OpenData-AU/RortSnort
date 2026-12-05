@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109663
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 108240.0
+  variation_value: 59720.0
+  recipient_name: Warramunda Village Inc.
+  recipient_abn: '78205894566'
+  recipient_suburb: KYABRAM
+  recipient_postcode: '3620'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 167960.0
+revisions:
+- ga_version_id: GA109663-V1
+  ga_id: GA109663
+  publish_date: '2021-02-26'
+  value: 59720.0
+  reason: Increase in funding
+- ga_version_id: GA109663-V2
+  ga_id: GA109663
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

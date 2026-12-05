@@ -1,0 +1,36 @@
+award:
+  ga_id: GA300584
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-03-06'
+  publish_date: '2023-05-15'
+  start_date: '2023-05-11'
+  end_date: '2023-06-30'
+  value: 11824.6
+  variation_value: 126.5
+  recipient_name: Churches of Christ Life Care Incorporated
+  recipient_abn: '67390593649'
+  recipient_suburb: UNLEY
+  recipient_postcode: '5061'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11951.1
+revisions:
+- ga_version_id: GA300584-V1
+  ga_id: GA300584
+  publish_date: '2023-10-03'
+  value: 126.5
+  reason: Increase in funding
+- ga_version_id: GA300584-V2
+  ga_id: GA300584
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

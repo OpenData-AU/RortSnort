@@ -1,0 +1,39 @@
+award:
+  ga_id: GA350610
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Ownership-based Alias Analysis for Securing Unsafe Rust Programs
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop an ownership-based alias analysis as a complement
+    to Rust's ownership type system for improving Rust's memory safety. This project,
+    therefore, expects to deliver an alias analysis foundation that can provide stronger
+    memory safety guarantees than the state-of-the-art in detecting memory-safety
+    violations and security vulnerabilities in real-world Rust programs that use unsafe
+    language features. The expected outcomes are a deployable ownership-based alias
+    analysis in the Rust compiler and an industrial-strength open-source framework.
+    These outcomes are expected to provide significant benefits in improving software
+    quality and security in Rust, an emerging language that offers both performance
+    and safety.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 514737.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA350610-V1
+  ga_id: GA350610
+  publish_date: '2024-01-30'
+  value: null
+  reason: Variation to Grant

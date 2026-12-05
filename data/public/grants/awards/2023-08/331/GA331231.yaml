@@ -1,0 +1,44 @@
+award:
+  ga_id: GA331231
+  uuid: null
+  agency: Australian Research Council
+  program: Australian Laureate Fellowships
+  sub_program: Secure Cloud Computing from Cryptography:The Rise of Pragmatic Cryptography
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5745
+  selection_process: Targeted or Restricted Competitive
+  purpose: This Fellowship aims to deliver a new research principle by developing
+    cryptography solutions, namely pragmatic cryptography, for cloud security. Cryptography
+    is critical in protecting data and computing for confidentiality and integrity.
+    Current cryptography solutions are advanced but idealised and incompatible with
+    existing cloud applications. The expected outcomes include design principles of
+    pragmatic cryptography and concrete cryptography constructions to achieve secure
+    cloud computing solutions, narrowing the gap between theory and practice. Achieving
+    these outcomes will revolutionise cloud technology and position Australia as a
+    global leader in innovative technologies that provide user assurance and trust
+    in cloud security.
+  approval_date: '2023-08-03'
+  publish_date: '2023-08-15'
+  start_date: '2023-08-03'
+  end_date: '2028-06-30'
+  value: 3034371.0
+  variation_value: null
+  recipient_name: University of Wollongong
+  recipient_abn: '61060567686'
+  recipient_suburb: KEIRAVILLE
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2500
+  total_value: null
+revisions:
+- ga_version_id: GA331231-V1
+  ga_id: GA331231
+  publish_date: '2023-11-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA331231-V2
+  ga_id: GA331231
+  publish_date: '2024-05-15'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA16220
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 93705.0
+  variation_value: 100937.07
+  recipient_name: Italian Australian Welfare Assn (Granite Belt) Inc
+  recipient_abn: '30913308861'
+  recipient_suburb: STANTHORPE
+  recipient_postcode: '4380'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 194642.07
+revisions:
+- ga_version_id: GA16220-V1
+  ga_id: GA16220
+  publish_date: '2019-03-29'
+  value: 1405.58
+  reason: Increase in funding
+- ga_version_id: GA16220-V2
+  ga_id: GA16220
+  publish_date: '2020-08-26'
+  value: 99531.49
+  reason: Change to End Date

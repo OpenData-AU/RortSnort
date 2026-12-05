@@ -1,0 +1,53 @@
+award:
+  ga_id: GA53257
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 31820.29
+  variation_value: 8672.819999999994
+  recipient_name: Njernda Aboriginal Corporation
+  recipient_abn: '17334858388'
+  recipient_suburb: ECHUCA
+  recipient_postcode: '3564'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 40493.10999999999
+revisions:
+- ga_version_id: GA53257-V1
+  ga_id: GA53257
+  publish_date: '2019-11-18'
+  value: 477.31
+  reason: Increase in funding
+- ga_version_id: GA53257-V2
+  ga_id: GA53257
+  publish_date: '2020-05-07'
+  value: 66121.4
+  reason: Increase in funding
+- ga_version_id: GA53257-V3
+  ga_id: GA53257
+  publish_date: '2020-06-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53257-V4
+  ga_id: GA53257
+  publish_date: '2020-09-07'
+  value: -57925.89
+  reason: Decrease in funding
+- ga_version_id: GA53257-V5
+  ga_id: GA53257
+  publish_date: '2020-10-01'
+  value: null
+  reason: Change to End Date

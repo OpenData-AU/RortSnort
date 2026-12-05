@@ -1,0 +1,36 @@
+award:
+  ga_id: GA495126
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-21'
+  publish_date: '2025-07-25'
+  start_date: '2025-07-25'
+  end_date: '2026-11-30'
+  value: 8760715.14
+  variation_value: 407000.0
+  recipient_name: LADY GOWRIE TASMANIA
+  recipient_abn: '34730372717'
+  recipient_suburb: South Hobart
+  recipient_postcode: '7004'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9167715.14
+revisions:
+- ga_version_id: GA495126-V1
+  ga_id: GA495126
+  publish_date: '2026-06-03'
+  value: 165000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA495126-V2
+  ga_id: GA495126
+  publish_date: '2026-08-18'
+  value: 242000.0
+  reason: Variation to add service

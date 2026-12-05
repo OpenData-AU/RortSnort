@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92375
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 1440.0
+  variation_value: 0.0
+  recipient_name: Yellow Door Care Pty Ltd
+  recipient_abn: '73604166501'
+  recipient_suburb: HAYBOROUGH
+  recipient_postcode: '5211'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1440.0
+revisions:
+- ga_version_id: GA92375-V1
+  ga_id: GA92375
+  publish_date: '2021-02-11'
+  value: 720.0
+  reason: Increase in funding
+- ga_version_id: GA92375-V2
+  ga_id: GA92375
+  publish_date: '2021-06-24'
+  value: -720.0
+  reason: Decrease in funding

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486190
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 9139052.52
+  variation_value: 427226.70999999996
+  recipient_name: Western NSW Local Health District
+  recipient_abn: '50629556404'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9566279.23
+revisions:
+- ga_version_id: GA486190-V1
+  ga_id: GA486190
+  publish_date: '2025-11-21'
+  value: 193177.49
+  reason: Increase in funding
+- ga_version_id: GA486190-V2
+  ga_id: GA486190
+  publish_date: '2026-09-02'
+  value: 100205.53
+  reason: Increase in funding
+- ga_version_id: GA486190-V3
+  ga_id: GA486190
+  publish_date: '2026-11-27'
+  value: 133843.69
+  reason: Increase in funding

@@ -1,0 +1,54 @@
+award:
+  ga_id: GA75776
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-04-06'
+  publish_date: '2020-04-23'
+  start_date: '2020-04-07'
+  end_date: '2020-09-30'
+  value: 40000.0
+  variation_value: 38797.729999999996
+  recipient_name: Skytrans Airlines Pty Ltd
+  recipient_abn: '84100751139'
+  recipient_suburb: Flinders Mall
+  recipient_postcode: '4810'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4810
+  total_value: 78797.73
+revisions:
+- ga_version_id: GA75776-V1
+  ga_id: GA75776
+  publish_date: '2020-07-29'
+  value: 33000.0
+  reason: Increase to value
+- ga_version_id: GA75776-V2
+  ga_id: GA75776
+  publish_date: '2020-10-15'
+  value: null
+  reason: Extension to end date, correction
+- ga_version_id: GA75776-V3
+  ga_id: GA75776
+  publish_date: '2021-01-04'
+  value: 10122.55
+  reason: Increase to value.
+- ga_version_id: GA75776-V4
+  ga_id: GA75776
+  publish_date: '2021-07-29'
+  value: -4324.82
+  reason: Reduced amount, extend date

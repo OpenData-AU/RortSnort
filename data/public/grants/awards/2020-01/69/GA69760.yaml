@@ -1,0 +1,40 @@
+award:
+  ga_id: GA69760
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Starting Farm Co-operatives
+  sub_program: Starting Farm Co-operatives
+  category: Rural Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To help farming groups establish farm co-operatives.
+  approval_date: '2019-11-29'
+  publish_date: '2020-01-28'
+  start_date: '2020-01-14'
+  end_date: '2021-03-31'
+  value: 2750000.0
+  variation_value: null
+  recipient_name: Business Council of Co-operatives and Mutuals Ltd
+  recipient_abn: '64148863932'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA69760-V1
+  ga_id: GA69760
+  publish_date: '2020-09-21'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA69760-V2
+  ga_id: GA69760
+  publish_date: '2020-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA69760-V3
+  ga_id: GA69760
+  publish_date: '2020-12-03'
+  value: null
+  reason: Change to End Date

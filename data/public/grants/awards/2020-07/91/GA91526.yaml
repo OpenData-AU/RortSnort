@@ -1,0 +1,58 @@
+award:
+  ga_id: GA91526
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Appeals
+  sub_program: NDIS Appeals
+  category: Services for People with Disabilities
+  go_id: GO5261
+  selection_process: Closed Non-Competitive
+  purpose: The NDIS Appeals (previously known as External Merits - Support Component)
+    provides funding for support services to assist applicants in navigating the process
+    of Administrative Appeals Tribunal review of National Disability Insurance Agency
+    decision
+  approval_date: '2020-03-14'
+  publish_date: '2020-07-06'
+  start_date: '2020-07-01'
+  end_date: '2022-06-30'
+  value: 332404.6
+  variation_value: 52675.19
+  recipient_name: Action on Disability within Ethnic Communities Inc.
+  recipient_abn: '32390500229'
+  recipient_suburb: PRESTON
+  recipient_postcode: '3072'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 385079.79
+revisions:
+- ga_version_id: GA91526-V1
+  ga_id: GA91526
+  publish_date: '2020-10-23'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA91526-V2
+  ga_id: GA91526
+  publish_date: '2020-11-24'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA91526-V3
+  ga_id: GA91526
+  publish_date: '2020-11-27'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA91526-V4
+  ga_id: GA91526
+  publish_date: '2021-05-26'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA91526-V5
+  ga_id: GA91526
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA91526-V6
+  ga_id: GA91526
+  publish_date: '2022-03-23'
+  value: 52675.19
+  reason: Increase in funding

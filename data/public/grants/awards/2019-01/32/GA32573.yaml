@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32573
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-07'
+  end_date: '2021-06-30'
+  value: 525000.0
+  variation_value: 587955.8
+  recipient_name: Sydney Local Health District
+  recipient_abn: '17520269052'
+  recipient_suburb: CAMPERDOWN
+  recipient_postcode: '2050'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1112955.8
+revisions:
+- ga_version_id: GA32573-V1
+  ga_id: GA32573
+  publish_date: '2020-08-26'
+  value: 105000.0
+  reason: Increase in funding
+- ga_version_id: GA32573-V2
+  ga_id: GA32573
+  publish_date: '2021-04-12'
+  value: 220455.8
+  reason: Increase in funding
+- ga_version_id: GA32573-V3
+  ga_id: GA32573
+  publish_date: '2021-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32573-V4
+  ga_id: GA32573
+  publish_date: '2022-05-04'
+  value: 262500.0
+  reason: Increase in funding
+- ga_version_id: GA32573-V5
+  ga_id: GA32573
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date

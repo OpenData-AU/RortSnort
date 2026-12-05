@@ -1,0 +1,38 @@
+award:
+  ga_id: GA108099
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: High output, low cost automated Embedded Rail Track (ERT)
+  category: Industry Innovation
+  go_id: GO3669
+  selection_process: Open Competitive
+  purpose: The demand to increase safety and utilisation of heavy-haul and high-speed
+    rail infrastructure in Australia has led to the development of an ERT system which
+    avoids derailment and increases utilisation capacity up by 30%. Installation costs
+    are  currently double and installation time is seven times that of ballast track.
+    Led by Downer and in partnership with the UOW, UTS, Antoun Civil and Eur Ing Charles
+    Penny, this project will investigate automation technologies to dramatically reduce
+    the cost of ERT installation and be competitive with traditional ballasted track.
+    ERT technology will transform how rail is constructed and will significantly contribute
+    to the multi-billion dollar mining and transportation sectors.
+  approval_date: '2020-06-18'
+  publish_date: '2020-08-17'
+  start_date: '2020-08-05'
+  end_date: '2022-06-30'
+  value: 1650000.0
+  variation_value: null
+  recipient_name: DOWNER EDI WORKS PTY LTD
+  recipient_abn: '66008709608'
+  recipient_suburb: PORT MELBOURNE
+  recipient_postcode: '3207'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2113
+  total_value: null
+revisions:
+- ga_version_id: GA108099-V1
+  ga_id: GA108099
+  publish_date: '2022-11-25'
+  value: null
+  reason: Extending end date

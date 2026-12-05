@@ -1,0 +1,37 @@
+award:
+  ga_id: GA16791
+  uuid: null
+  agency: Department of Social Services
+  program: Counselling, Support, Information and Advocacy
+  sub_program: Counselling, Support, Information and Advocacy
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Counselling, support, information and advocacy provides carers with assistance
+    to understand and manage situations, behaviours and relationships associated with
+    care needs of the person they are caring for.
+  approval_date: '2015-10-14'
+  publish_date: '2018-07-26'
+  start_date: '2018-06-29'
+  end_date: '2020-06-30'
+  value: 173885.66
+  variation_value: null
+  recipient_name: Gunnedah Shire Council
+  recipient_abn: '80183655793'
+  recipient_suburb: GUNNEDAH
+  recipient_postcode: '2380'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA16791-V1
+  ga_id: GA16791
+  publish_date: '2019-06-03'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA16791-V2
+  ga_id: GA16791
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date

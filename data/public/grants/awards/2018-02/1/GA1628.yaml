@@ -1,0 +1,37 @@
+award:
+  ga_id: GA1628
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2017-12-14'
+  publish_date: '2018-02-16'
+  start_date: '2018-01-30'
+  end_date: '2019-02-05'
+  value: 54147.5
+  variation_value: 2461.3
+  recipient_name: THE UNIVERSITY OF NEWCASTLE
+  recipient_abn: '15736576735'
+  recipient_suburb: CALLAGHAN
+  recipient_postcode: '2308'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2066
+  total_value: 56608.8
+revisions:
+- ga_version_id: GA1628-V1
+  ga_id: GA1628
+  publish_date: '2018-03-22'
+  value: null
+  reason: update end date
+- ga_version_id: GA1628-V2
+  ga_id: GA1628
+  publish_date: '2019-01-23'
+  value: 2461.3
+  reason: Amend value to exclude GST

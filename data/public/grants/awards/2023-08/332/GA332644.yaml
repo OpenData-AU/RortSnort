@@ -1,0 +1,35 @@
+award:
+  ga_id: GA332644
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-08-02'
+  publish_date: '2023-08-23'
+  start_date: '2023-08-22'
+  end_date: '2023-12-22'
+  value: 5916.94
+  variation_value: 1681.06
+  recipient_name: The Bethanie Group Inc
+  recipient_abn: '60992323648'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7598.0
+revisions:
+- ga_version_id: GA332644-V1
+  ga_id: GA332644
+  publish_date: '2023-10-24'
+  value: 1681.06
+  reason: Increase in funding
+- ga_version_id: GA332644-V2
+  ga_id: GA332644
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

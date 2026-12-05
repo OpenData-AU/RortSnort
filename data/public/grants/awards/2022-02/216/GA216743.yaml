@@ -1,0 +1,31 @@
+award:
+  ga_id: GA216743
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO4791
+  selection_process: Targeted or Restricted Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia.
+  approval_date: '2021-11-05'
+  publish_date: '2022-02-03'
+  start_date: '2022-01-17'
+  end_date: '2025-12-31'
+  value: 247500.0
+  variation_value: 742500.0
+  recipient_name: Southern Cross University
+  recipient_abn: '41995651524'
+  recipient_suburb: EAST LISMORE
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 990000.0
+revisions:
+- ga_version_id: GA216743-V1
+  ga_id: GA216743
+  publish_date: '2022-04-08'
+  value: 742500.0
+  reason: Increase in funding

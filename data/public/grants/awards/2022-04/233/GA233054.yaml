@@ -1,0 +1,35 @@
+award:
+  ga_id: GA233054
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-27'
+  start_date: '2022-04-20'
+  end_date: '2022-06-30'
+  value: 12840.0
+  variation_value: 660.0
+  recipient_name: Burdekin Community Association Inc.
+  recipient_abn: '97257970913'
+  recipient_suburb: AYR
+  recipient_postcode: '4807'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13500.0
+revisions:
+- ga_version_id: GA233054-V1
+  ga_id: GA233054
+  publish_date: '2022-08-05'
+  value: 660.0
+  reason: Increase in funding
+- ga_version_id: GA233054-V2
+  ga_id: GA233054
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

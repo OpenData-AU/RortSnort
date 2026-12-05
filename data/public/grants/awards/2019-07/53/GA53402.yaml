@@ -1,0 +1,65 @@
+award:
+  ga_id: GA53402
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5363
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2019-03-25'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-25'
+  end_date: '2022-06-30'
+  value: 5526675.0
+  variation_value: 10525304.81
+  recipient_name: Apunipima Cape York Health Council Limited
+  recipient_abn: '26089437717'
+  recipient_suburb: BUNGALOW
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 16051979.81
+revisions:
+- ga_version_id: GA53402-V1
+  ga_id: GA53402
+  publish_date: '2022-02-01'
+  value: 1908828.8
+  reason: Increase in funding
+- ga_version_id: GA53402-V2
+  ga_id: GA53402
+  publish_date: '2022-03-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53402-V3
+  ga_id: GA53402
+  publish_date: '2023-06-30'
+  value: 5943279.26
+  reason: Increase in funding
+- ga_version_id: GA53402-V4
+  ga_id: GA53402
+  publish_date: '2023-08-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53402-V5
+  ga_id: GA53402
+  publish_date: '2023-08-28'
+  value: 72419.84
+  reason: Increase in funding
+- ga_version_id: GA53402-V6
+  ga_id: GA53402
+  publish_date: '2024-08-20'
+  value: 242411.28
+  reason: Increase in funding
+- ga_version_id: GA53402-V7
+  ga_id: GA53402
+  publish_date: '2025-02-28'
+  value: 83107.64
+  reason: Increase in funding
+- ga_version_id: GA53402-V8
+  ga_id: GA53402
+  publish_date: '2026-05-01'
+  value: 2275257.99
+  reason: Change to End Date

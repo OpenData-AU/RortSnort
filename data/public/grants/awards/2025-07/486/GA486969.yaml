@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486969
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 29271.79
+  variation_value: 1060.9
+  recipient_name: Mala'la Health Service Aboriginal Corporation
+  recipient_abn: '89357836457'
+  recipient_suburb: MANINGRIDA
+  recipient_postcode: 0822
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 30332.690000000002
+revisions:
+- ga_version_id: GA486969-V1
+  ga_id: GA486969
+  publish_date: '2026-02-04'
+  value: 641.72
+  reason: Increase in funding
+- ga_version_id: GA486969-V2
+  ga_id: GA486969
+  publish_date: '2026-11-26'
+  value: 419.18
+  reason: Increase in funding

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA351590
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 2059957.34
+  variation_value: -950865.04
+  recipient_name: disAbility Living Incorporated
+  recipient_abn: '48028049217'
+  recipient_suburb: STEPNEY
+  recipient_postcode: '5069'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1109092.3
+revisions:
+- ga_version_id: GA351590-V1
+  ga_id: GA351590
+  publish_date: '2024-08-20'
+  value: -906999.76
+  reason: Decrease in funding
+- ga_version_id: GA351590-V2
+  ga_id: GA351590
+  publish_date: '2024-12-19'
+  value: -58418.4
+  reason: Decrease in funding
+- ga_version_id: GA351590-V3
+  ga_id: GA351590
+  publish_date: '2025-05-07'
+  value: -5.34
+  reason: Decrease in funding
+- ga_version_id: GA351590-V4
+  ga_id: GA351590
+  publish_date: '2025-09-26'
+  value: 14558.46
+  reason: Increase in funding

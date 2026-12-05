@@ -1,0 +1,42 @@
+award:
+  ga_id: GA21243
+  uuid: null
+  agency: Department of Social Services
+  program: Counselling, Support, Information and Advocacy
+  sub_program: Counselling, Support, Information and Advocacy
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Counselling, support, information and advocacy provides carers with assistance
+    to understand and manage situations, behaviours and relationships associated with
+    care needs of the person they are caring for.
+  approval_date: '2018-03-09'
+  publish_date: '2018-09-04'
+  start_date: '2018-07-01'
+  end_date: '2019-11-30'
+  value: 20510.51
+  variation_value: null
+  recipient_name: Rural City of Murray Bridge
+  recipient_abn: '90501266817'
+  recipient_suburb: MURRAY BRIDGE
+  recipient_postcode: '5253'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA21243-V1
+  ga_id: GA21243
+  publish_date: '2018-11-07'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA21243-V2
+  ga_id: GA21243
+  publish_date: '2019-06-03'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA21243-V3
+  ga_id: GA21243
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date

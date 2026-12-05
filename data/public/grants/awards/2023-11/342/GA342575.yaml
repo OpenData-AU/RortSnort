@@ -1,0 +1,37 @@
+award:
+  ga_id: GA342575
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Headspace Enhancement
+  sub_program: National Agreement and Bilateral Schedules - headspace Enhancement
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for headspace Enhancement. Excludes headspace Primary Health Network funding
+    under the Primary Mental Health Care schedule.
+  approval_date: '2023-03-29'
+  publish_date: '2023-11-01'
+  start_date: '2023-06-30'
+  end_date: '2026-06-30'
+  value: 3157000.0
+  variation_value: 1352062.07
+  recipient_name: Health Network Northern Territory Ltd
+  recipient_abn: '17158970480'
+  recipient_suburb: WINNELLIE
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4509062.07
+revisions:
+- ga_version_id: GA342575-V1
+  ga_id: GA342575
+  publish_date: '2024-05-20'
+  value: 51784.53
+  reason: Increase in funding
+- ga_version_id: GA342575-V2
+  ga_id: GA342575
+  publish_date: '2026-07-02'
+  value: 1300277.54
+  reason: Change to End Date

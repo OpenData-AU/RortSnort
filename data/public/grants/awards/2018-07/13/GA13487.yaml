@@ -1,0 +1,39 @@
+award:
+  ga_id: GA13487
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Volunteers Reducing Social Exclusion for Australians in Residential
+    Care Facilities
+  sub_program: Individual Volunteers Reducing Social Exclusion for Australians in
+    Residential Care Facilities
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Visitors Scheme provides volunteer visitors to recipients
+    of Australian Government subsidised aged care services who are socially isolated
+    and whose quality of life would be improved by friendship and companionship.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2018-12-31'
+  value: 17970.56
+  variation_value: 3909.23
+  recipient_name: Claremont Baptist Church Inc
+  recipient_abn: '42896489983'
+  recipient_suburb: CLAREMONT
+  recipient_postcode: '6010'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 21879.79
+revisions:
+- ga_version_id: GA13487-V1
+  ga_id: GA13487
+  publish_date: '2019-03-29'
+  value: 3909.23
+  reason: Change to End Date
+- ga_version_id: GA13487-V2
+  ga_id: GA13487
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to Start Date

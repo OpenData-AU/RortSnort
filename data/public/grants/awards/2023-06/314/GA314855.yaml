@@ -1,0 +1,41 @@
+award:
+  ga_id: GA314855
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-04-06'
+  publish_date: '2023-06-23'
+  start_date: '2023-06-22'
+  end_date: '2023-06-30'
+  value: 13503.05
+  variation_value: 2347.7199999999993
+  recipient_name: WBF Investments Pty Ltd
+  recipient_abn: '80169080335'
+  recipient_suburb: UPPER MOUNT GRAVATT
+  recipient_postcode: '4122'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15850.769999999999
+revisions:
+- ga_version_id: GA314855-V1
+  ga_id: GA314855
+  publish_date: '2023-10-13'
+  value: 13503.05
+  reason: Increase in funding
+- ga_version_id: GA314855-V2
+  ga_id: GA314855
+  publish_date: '2023-10-21'
+  value: -11155.33
+  reason: Decrease in funding
+- ga_version_id: GA314855-V3
+  ga_id: GA314855
+  publish_date: '2024-05-23'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA236259
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-10'
+  start_date: '2022-05-04'
+  end_date: '2022-06-30'
+  value: 50860.0
+  variation_value: 7860.0
+  recipient_name: Cobden District Health Services Inc.
+  recipient_abn: '98591304887'
+  recipient_suburb: COBDEN
+  recipient_postcode: '3266'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 58720.0
+revisions:
+- ga_version_id: GA236259-V1
+  ga_id: GA236259
+  publish_date: '2022-08-11'
+  value: 7860.0
+  reason: Increase in funding
+- ga_version_id: GA236259-V2
+  ga_id: GA236259
+  publish_date: '2022-09-14'
+  value: null
+  reason: Change to End Date

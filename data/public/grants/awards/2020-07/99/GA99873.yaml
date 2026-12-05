@@ -1,0 +1,48 @@
+award:
+  ga_id: GA99873
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 112010.58
+  variation_value: 19912.989999999998
+  recipient_name: Froebel Australia Limited
+  recipient_abn: '73135620370'
+  recipient_suburb: Sydney
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3052
+  total_value: 131923.57
+revisions:
+- ga_version_id: GA99873-V1
+  ga_id: GA99873
+  publish_date: '2020-09-01'
+  value: 14934.74
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA99873-V2
+  ga_id: GA99873
+  publish_date: '2020-09-07'
+  value: 74673.72
+  reason: Additional support payment eligibility
+- ga_version_id: GA99873-V3
+  ga_id: GA99873
+  publish_date: '2020-09-29'
+  value: 4978.25
+  reason: Two Week Extension Victoria
+- ga_version_id: GA99873-V4
+  ga_id: GA99873
+  publish_date: '2021-10-07'
+  value: -74673.72
+  reason: Change in Service Eligibility

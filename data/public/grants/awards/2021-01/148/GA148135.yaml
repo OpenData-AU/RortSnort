@@ -1,0 +1,31 @@
+award:
+  ga_id: GA148135
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO3993
+  selection_process: Open Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia.
+  approval_date: '2020-11-04'
+  publish_date: '2021-01-27'
+  start_date: '2021-01-20'
+  end_date: '2022-12-31'
+  value: 214500.0
+  variation_value: null
+  recipient_name: Sunraysia Institute of TAFE
+  recipient_abn: '97260837918'
+  recipient_suburb: MILDURA
+  recipient_postcode: '3500'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA148135-V1
+  ga_id: GA148135
+  publish_date: '2023-01-20'
+  value: null
+  reason: Change to End Date

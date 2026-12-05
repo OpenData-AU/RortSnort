@@ -1,0 +1,43 @@
+award:
+  ga_id: GA170357
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Domestic Airports Security Costs Support
+  sub_program: The objective of the DASCS program is to assist eligible domestic airports
+    receiving Regular Public Transport (RPT) services to maintain regulated security
+    screening obligations that must be met regardless of the reduced volume of aviation
+    activity.
+  category: Transport
+  go_id: GO4747
+  selection_process: Demand Driven
+  purpose: The Domestic Airports Security Costs Support (DASCS) program is part of
+    the Australian Government’s continued economic response to the Novel Coronavirus
+    (COVID-19) pandemic, providing financial assistance to Australia’s eligible domestic
+    airports for eligible costs related to security screening as the aviation sector
+    recovers from the COVID-19 pandemic.
+  approval_date: '2021-05-10'
+  publish_date: '2021-06-10'
+  start_date: '2021-05-24'
+  end_date: '2022-01-31'
+  value: 2200000.0
+  variation_value: 2739000.0
+  recipient_name: Hobart International Airport Pty Ltd
+  recipient_abn: '27080919777'
+  recipient_suburb: Cambridge
+  recipient_postcode: '7170'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7170
+  total_value: 4939000.0
+revisions:
+- ga_version_id: GA170357-V1
+  ga_id: GA170357
+  publish_date: '2021-09-10'
+  value: 968000.0
+  reason: Increased amount
+- ga_version_id: GA170357-V2
+  ga_id: GA170357
+  publish_date: '2021-10-01'
+  value: 1771000.0
+  reason: Increased amount, extend end date

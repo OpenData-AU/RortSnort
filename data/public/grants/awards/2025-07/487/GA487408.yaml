@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487408
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 382984.51
+  variation_value: 13880.35
+  recipient_name: Booroongen Djugun Limited
+  recipient_abn: '79638718552'
+  recipient_suburb: GREENHILL
+  recipient_postcode: '2440'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 396864.86
+revisions:
+- ga_version_id: GA487408-V1
+  ga_id: GA487408
+  publish_date: '2026-01-29'
+  value: 8396.01
+  reason: Increase in funding
+- ga_version_id: GA487408-V2
+  ga_id: GA487408
+  publish_date: '2026-11-27'
+  value: 5484.34
+  reason: Increase in funding

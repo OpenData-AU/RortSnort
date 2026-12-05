@@ -1,0 +1,47 @@
+award:
+  ga_id: GA11876
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Behaviour/Specialist Intervention
+  sub_program: Behaviour/Specialist Intervention
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These include the range of services relating to supporting people with
+    challenging behaviours and include intensive intervention support, training and
+    education in positive behaviour support and consultancy services for other professionals.
+  approval_date: '2018-05-24'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 408320.0
+  variation_value: 1165036.04
+  recipient_name: The Benevolent Society
+  recipient_abn: '95084695045'
+  recipient_suburb: GLEBE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1573356.04
+revisions:
+- ga_version_id: GA11876-V1
+  ga_id: GA11876
+  publish_date: '2019-03-29'
+  value: 1731.69
+  reason: Increase in funding
+- ga_version_id: GA11876-V2
+  ga_id: GA11876
+  publish_date: '2020-08-26'
+  value: 906714.31
+  reason: Change to End Date
+- ga_version_id: GA11876-V3
+  ga_id: GA11876
+  publish_date: '2021-05-20'
+  value: 253000.0
+  reason: Increase in funding
+- ga_version_id: GA11876-V4
+  ga_id: GA11876
+  publish_date: '2021-06-18'
+  value: 3590.04
+  reason: Increase in funding

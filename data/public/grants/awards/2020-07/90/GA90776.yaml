@@ -1,0 +1,32 @@
+award:
+  ga_id: GA90776
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: National Taxonomy Research Grants Program
+  sub_program: National Taxonomy Research Grants Program
+  category: Natural Resources - Conservation and Protection
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Grants are awarded for research projects where the primary aim is to undertake
+    taxonomic research on the Australian biota or to develop products that aid in
+    the dissemination of taxonomic information.
+  approval_date: '2020-04-29'
+  publish_date: '2020-07-04'
+  start_date: '2020-06-22'
+  end_date: '2022-06-30'
+  value: 43500.0
+  variation_value: null
+  recipient_name: Society of Australian Systematic Biologists Incorporated
+  recipient_abn: '91696841350'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90776-V1
+  ga_id: GA90776
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date

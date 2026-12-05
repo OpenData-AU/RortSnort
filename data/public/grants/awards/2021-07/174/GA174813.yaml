@@ -1,0 +1,35 @@
+award:
+  ga_id: GA174813
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 146699.17
+  variation_value: -18337.4
+  recipient_name: George Gray Centre Inc.
+  recipient_abn: '15155248904'
+  recipient_suburb: MAFFRA
+  recipient_postcode: '3860'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 128361.77000000002
+revisions:
+- ga_version_id: GA174813-V1
+  ga_id: GA174813
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174813-V2
+  ga_id: GA174813
+  publish_date: '2022-09-23'
+  value: -18337.4
+  reason: Decrease in funding

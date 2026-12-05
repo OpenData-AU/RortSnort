@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92317
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 270800.0
+  variation_value: 144720.0
+  recipient_name: Boandik Lodge Incorporated
+  recipient_abn: '87396698358'
+  recipient_suburb: MOUNT GAMBIER
+  recipient_postcode: '5290'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 415520.0
+revisions:
+- ga_version_id: GA92317-V1
+  ga_id: GA92317
+  publish_date: '2021-02-26'
+  value: 144720.0
+  reason: Increase in funding
+- ga_version_id: GA92317-V2
+  ga_id: GA92317
+  publish_date: '2021-03-09'
+  value: null
+  reason: Change to End Date

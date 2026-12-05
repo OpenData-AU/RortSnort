@@ -1,0 +1,35 @@
+award:
+  ga_id: GA326220
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National MH Pathways to Practice Program
+  sub_program: National MH Pathways to Practice Program
+  category: Mental Health
+  go_id: GO6018
+  selection_process: Targeted or Restricted Competitive
+  purpose: National MH Pathways to Practice Program
+  approval_date: '2023-05-23'
+  publish_date: '2023-07-21'
+  start_date: '2023-07-19'
+  end_date: '2025-06-30'
+  value: 5293497.0
+  variation_value: 27101.53
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: MULGRAVE
+  recipient_postcode: '3170'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5320598.53
+revisions:
+- ga_version_id: GA326220-V1
+  ga_id: GA326220
+  publish_date: '2024-05-23'
+  value: 27101.53
+  reason: Increase in funding
+- ga_version_id: GA326220-V2
+  ga_id: GA326220
+  publish_date: '2024-11-06'
+  value: null
+  reason: Change to End Date

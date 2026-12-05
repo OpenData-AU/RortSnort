@@ -1,0 +1,34 @@
+award:
+  ga_id: GA337506
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Trustworthy Hypothesis Transfer Learning
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5768
+  selection_process: Targeted or Restricted Competitive
+  purpose: It is urgent to develop a new hypothesis transfer learning scheme that
+    can overcome potential risks when finetuning unreliable large-scale pre-trained
+    models. This project aims to develop an advanced and reliable scheme of hypothesis
+    transfer learning, called Trustworthy Hypothesis Transfer Learning (TrustHTL).
+    A new theoretically guaranteed heterogeneous hypothesis transfer learning framework
+    will be developed to handle heterogeneous situations; a methodology to disinherit
+    risks of pre-trained models and a new fuzzy relation based distributional discrepancy
+    in heterogeneous transfer learning scenarios. The outcomes should significantly
+    improve the reliability of machine learning with benefits for safety learning
+    in data analytics.
+  approval_date: '2023-09-28'
+  publish_date: '2023-10-04'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 436847.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: 436847.0
+revisions: []

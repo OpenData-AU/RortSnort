@@ -1,0 +1,35 @@
+award:
+  ga_id: GA572807
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 487885.33
+  variation_value: -233493.43
+  recipient_name: Goulburn Options Inc.
+  recipient_abn: '21170525763'
+  recipient_suburb: SEYMOUR
+  recipient_postcode: '3660'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 254391.90000000002
+revisions:
+- ga_version_id: GA572807-V1
+  ga_id: GA572807
+  publish_date: '2026-09-10'
+  value: 5372.18
+  reason: Increase in funding
+- ga_version_id: GA572807-V2
+  ga_id: GA572807
+  publish_date: '2026-09-30'
+  value: -238865.61
+  reason: Decrease in funding

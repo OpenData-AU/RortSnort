@@ -1,0 +1,60 @@
+award:
+  ga_id: GA174930
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 2632534.98
+  variation_value: 573471.7399999999
+  recipient_name: Ablecare Pty. Ltd.
+  recipient_abn: '37075026112'
+  recipient_suburb: STRATHPINE
+  recipient_postcode: '4500'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3206006.7199999997
+revisions:
+- ga_version_id: GA174930-V1
+  ga_id: GA174930
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174930-V2
+  ga_id: GA174930
+  publish_date: '2022-08-15'
+  value: 27662.66
+  reason: Increase in funding
+- ga_version_id: GA174930-V3
+  ga_id: GA174930
+  publish_date: '2022-10-10'
+  value: -105937.51
+  reason: Decrease in funding
+- ga_version_id: GA174930-V4
+  ga_id: GA174930
+  publish_date: '2022-10-19'
+  value: 1052850.64
+  reason: Increase in funding
+- ga_version_id: GA174930-V5
+  ga_id: GA174930
+  publish_date: '2022-12-11'
+  value: -415155.14
+  reason: Decrease in funding
+- ga_version_id: GA174930-V6
+  ga_id: GA174930
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174930-V7
+  ga_id: GA174930
+  publish_date: '2023-07-31'
+  value: 14051.09
+  reason: Increase in funding

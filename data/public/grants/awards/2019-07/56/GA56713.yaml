@@ -1,0 +1,31 @@
+award:
+  ga_id: GA56713
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Preliminary investigations and reports by liquidators into the failure
+    of companies with few or no assets
+  approval_date: '2019-07-29'
+  publish_date: '2019-07-30'
+  start_date: '2019-07-29'
+  end_date: '2019-11-19'
+  value: 99022.0
+  variation_value: 71009.3
+  recipient_name: Robert Kirman
+  recipient_abn: '41945982761'
+  recipient_suburb: Perth
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6000
+  total_value: 170031.3
+revisions:
+- ga_version_id: GA56713-V1
+  ga_id: GA56713
+  publish_date: '2020-01-22'
+  value: 71009.3
+  reason: Funding increase

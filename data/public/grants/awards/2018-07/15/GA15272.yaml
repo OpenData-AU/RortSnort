@@ -1,0 +1,42 @@
+award:
+  ga_id: GA15272
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 5468.94
+  variation_value: 0.0
+  recipient_name: Access Arts Inc
+  recipient_abn: '82066160761'
+  recipient_suburb: BARDON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5468.94
+revisions:
+- ga_version_id: GA15272-V1
+  ga_id: GA15272
+  publish_date: '2019-03-19'
+  value: 5605.65
+  reason: Increase in funding
+- ga_version_id: GA15272-V2
+  ga_id: GA15272
+  publish_date: '2019-05-13'
+  value: -5605.65
+  reason: Decrease in funding
+- ga_version_id: GA15272-V3
+  ga_id: GA15272
+  publish_date: '2019-06-11'
+  value: null
+  reason: Change to End Date

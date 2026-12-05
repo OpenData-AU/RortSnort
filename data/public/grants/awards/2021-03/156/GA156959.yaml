@@ -1,0 +1,40 @@
+award:
+  ga_id: GA156959
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australias Bid for 2027 Rugby World Cup
+  sub_program: Australia's Bid for 2027 Rugby World Cup
+  category: Recreation and Sport
+  go_id: GO4585
+  selection_process: One-off/Ad hoc
+  purpose: Australia's Bid for 2027 Rugby World Cup
+  approval_date: '2021-01-08'
+  publish_date: '2021-03-23'
+  start_date: '2021-03-22'
+  end_date: '2022-06-30'
+  value: 9680000.0
+  variation_value: null
+  recipient_name: Rugby Australia Ltd
+  recipient_abn: '36002898544'
+  recipient_suburb: MOORE PARK
+  recipient_postcode: '2021'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA156959-V1
+  ga_id: GA156959
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA156959-V2
+  ga_id: GA156959
+  publish_date: '2023-10-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA156959-V3
+  ga_id: GA156959
+  publish_date: '2024-05-02'
+  value: null
+  reason: Change to End Date

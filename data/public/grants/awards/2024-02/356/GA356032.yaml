@@ -1,0 +1,45 @@
+award:
+  ga_id: GA356032
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-21'
+  publish_date: '2024-02-13'
+  start_date: '2024-02-09'
+  end_date: '2026-06-30'
+  value: 200246.43
+  variation_value: -18558.57
+  recipient_name: Teem Treasure Pty Ltd
+  recipient_abn: '14111759141'
+  recipient_suburb: MORLEY
+  recipient_postcode: '6062'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 181687.86
+revisions:
+- ga_version_id: GA356032-V1
+  ga_id: GA356032
+  publish_date: '2024-08-20'
+  value: 2708.05
+  reason: Increase in funding
+- ga_version_id: GA356032-V2
+  ga_id: GA356032
+  publish_date: '2024-12-19'
+  value: -2160.51
+  reason: Decrease in funding
+- ga_version_id: GA356032-V3
+  ga_id: GA356032
+  publish_date: '2025-09-04'
+  value: 3263.0
+  reason: Increase in funding
+- ga_version_id: GA356032-V4
+  ga_id: GA356032
+  publish_date: '2025-12-23'
+  value: -22369.11
+  reason: Decrease in funding

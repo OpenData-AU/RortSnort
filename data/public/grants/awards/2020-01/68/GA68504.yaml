@@ -1,0 +1,53 @@
+award:
+  ga_id: GA68504
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Learning the Focus of Attention to Detect Distributed Coordinated Attacks
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Cyber security analysts need to detect and respond to attacks as soon as
+    possible, to minimise the damage attackers can inflict. However, the growth in
+    highly distributed attacks that span multiple networks has meant that massive
+    volumes of data need to be analysed. While machine learning techniques can help
+    filter the data, we need techniques that can automatically provide a focus of
+    attention for analysts on the most relevant observations. Our aim is to devise
+    a novel suite of attention mechanisms that can focus the search of machine learning
+    techniques for cyber security. The results of this project will improve the accuracy
+    and efficiency of detecting distributed attacks across multiple networks.
+  approval_date: '2019-12-20'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 477000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA68504-V1
+  ga_id: GA68504
+  publish_date: '2020-11-11'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68504-V2
+  ga_id: GA68504
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68504-V3
+  ga_id: GA68504
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68504-V4
+  ga_id: GA68504
+  publish_date: '2024-03-27'
+  value: null
+  reason: Variation to Grant

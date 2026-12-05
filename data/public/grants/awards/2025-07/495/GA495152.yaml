@@ -1,0 +1,41 @@
+award:
+  ga_id: GA495152
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-08'
+  publish_date: '2025-07-25'
+  start_date: '2025-07-25'
+  end_date: '2026-11-30'
+  value: 4000.0
+  variation_value: 9000.0
+  recipient_name: Kinma School
+  recipient_abn: '12000964081'
+  recipient_suburb: Terrey Hills
+  recipient_postcode: '2084'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13000.0
+revisions:
+- ga_version_id: GA495152-V1
+  ga_id: GA495152
+  publish_date: '2026-04-09'
+  value: 2000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA495152-V2
+  ga_id: GA495152
+  publish_date: '2026-06-24'
+  value: 1000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA495152-V3
+  ga_id: GA495152
+  publish_date: '2026-08-17'
+  value: 6000.0
+  reason: Max Cap Increase

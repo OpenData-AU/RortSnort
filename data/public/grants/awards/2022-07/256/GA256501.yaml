@@ -1,0 +1,42 @@
+award:
+  ga_id: GA256501
+  uuid: null
+  agency: Department of Social Services
+  program: National Plan to Reduce Violence against Women and their Children
+  sub_program: National Plan to Reduce Violence against Women and their Children 2010-2022
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The National Plan contributes to filling the gaps in service provision
+    for victims of domestic and family violence and/or sexual assault and builds the
+    evidence-base in reducing violence against women.
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 275000.0
+  variation_value: 338079.78
+  recipient_name: Anglicare North Coast
+  recipient_abn: '41925977014'
+  recipient_suburb: GRAFTON
+  recipient_postcode: '2460'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 613079.78
+revisions:
+- ga_version_id: GA256501-V1
+  ga_id: GA256501
+  publish_date: '2023-02-10'
+  value: 27069.63
+  reason: Increase in funding
+- ga_version_id: GA256501-V2
+  ga_id: GA256501
+  publish_date: '2023-06-09'
+  value: 275000.0
+  reason: Change to End Date
+- ga_version_id: GA256501-V3
+  ga_id: GA256501
+  publish_date: '2023-11-06'
+  value: 36010.15
+  reason: Increase in funding

@@ -1,0 +1,43 @@
+award:
+  ga_id: GA16251
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 30478.25
+  variation_value: 33151.869999999995
+  recipient_name: Camden Community Centre Incorporated
+  recipient_abn: '81388249632'
+  recipient_suburb: CAMDEN PARK
+  recipient_postcode: '5038'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 63630.119999999995
+revisions:
+- ga_version_id: GA16251-V1
+  ga_id: GA16251
+  publish_date: '2019-05-31'
+  value: 457.18
+  reason: Increase in funding
+- ga_version_id: GA16251-V2
+  ga_id: GA16251
+  publish_date: '2020-08-26'
+  value: 32373.37
+  reason: Change to End Date
+- ga_version_id: GA16251-V3
+  ga_id: GA16251
+  publish_date: '2020-10-22'
+  value: 321.32
+  reason: Increase in funding

@@ -1,0 +1,46 @@
+award:
+  ga_id: GA505857
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-09-05'
+  publish_date: '2025-09-16'
+  start_date: '2025-09-15'
+  end_date: '2026-11-30'
+  value: 51000.0
+  variation_value: 137000.0
+  recipient_name: Neighbourhood ELC
+  recipient_abn: '21622596230'
+  recipient_suburb: North Rocks
+  recipient_postcode: '2151'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 188000.0
+revisions:
+- ga_version_id: GA505857-V1
+  ga_id: GA505857
+  publish_date: '2025-11-27'
+  value: 37000.0
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA505857-V2
+  ga_id: GA505857
+  publish_date: '2026-03-24'
+  value: 28000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA505857-V3
+  ga_id: GA505857
+  publish_date: '2026-05-15'
+  value: 15000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA505857-V4
+  ga_id: GA505857
+  publish_date: '2026-06-24'
+  value: 57000.0
+  reason: Updates to Maximum Cap values

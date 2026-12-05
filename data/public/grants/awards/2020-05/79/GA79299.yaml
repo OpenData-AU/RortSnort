@@ -1,0 +1,38 @@
+award:
+  ga_id: GA79299
+  uuid: null
+  agency: Department of Defence
+  program: Australia-United States Multidisciplinary University Research Initiative
+    (AUSMURI)
+  sub_program: Australia-United States Multidisciplinary University Research Initiative
+  category: Defence
+  go_id: GO1108
+  selection_process: Closed Non-Competitive
+  purpose: A grant has been awarded to strengthen Australian university research capacity,
+    skills and global networks in research topics of priority to Defence future capabilities.
+  approval_date: '2018-06-01'
+  publish_date: '2020-05-22'
+  start_date: '2018-06-01'
+  end_date: '2021-06-01'
+  value: 3297181.8
+  variation_value: 1700256.2
+  recipient_name: Griffith University - Australia-United States Multidisciplinary
+    University Research Initiative (AUSMURI)
+  recipient_abn: '78106094461'
+  recipient_suburb: Nathan
+  recipient_postcode: '4111'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4997438.0
+revisions:
+- ga_version_id: GA79299-V1
+  ga_id: GA79299
+  publish_date: '2023-01-17'
+  value: null
+  reason: Internal reference details
+- ga_version_id: GA79299-V2
+  ga_id: GA79299
+  publish_date: '2023-02-07'
+  value: 1700256.2
+  reason: extending end date and updating value

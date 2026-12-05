@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90473
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-05-14'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-17'
+  end_date: '2021-06-30'
+  value: 167310.0
+  variation_value: 62350.86
+  recipient_name: Kura Yerlo Incorporated
+  recipient_abn: '71644940277'
+  recipient_suburb: SEATON
+  recipient_postcode: '5023'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 229660.86
+revisions:
+- ga_version_id: GA90473-V1
+  ga_id: GA90473
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90473-V2
+  ga_id: GA90473
+  publish_date: '2021-10-06'
+  value: 62350.86
+  reason: Increase in funding

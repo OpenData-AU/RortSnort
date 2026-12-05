@@ -1,0 +1,41 @@
+award:
+  ga_id: GA6091
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-01-16'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 29865.02
+  variation_value: 46570.8
+  recipient_name: New Horizons Enterprises Limited
+  recipient_abn: '42002066604'
+  recipient_suburb: NORTH RYDE
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 76435.82
+revisions:
+- ga_version_id: GA6091-V1
+  ga_id: GA6091
+  publish_date: '2020-08-26'
+  value: 53317.82
+  reason: Change to End Date
+- ga_version_id: GA6091-V2
+  ga_id: GA6091
+  publish_date: '2021-02-01'
+  value: -6747.02
+  reason: Decrease in funding
+- ga_version_id: GA6091-V3
+  ga_id: GA6091
+  publish_date: '2021-02-02'
+  value: null
+  reason: Change to End Date

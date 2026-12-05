@@ -1,0 +1,44 @@
+award:
+  ga_id: GA318683
+  uuid: null
+  agency: Australian Research Council
+  program: Mid-Career Industry Fellowships
+  sub_program: Scalable semiconductor quantum processor with flip chip bonding technology
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5742
+  selection_process: Targeted or Restricted Competitive
+  purpose: Australia is famous for quantum computing research based on electron spin
+    in silicon quantum dot. This project aims to enable the manufacturing of such
+    scalable quantum processor. Currently, superconducting quantum processor has reached
+    >100 of qubits by the utilization of 3D integration fabrication technology such
+    as flip chip bonding. Likewise, for semiconductor spin-qubit to grow, it is inevitable
+    that novel 3D architecture by expanding the building block to the next dimension
+    must be explored to pave the way to scalable semiconductor quantum processor.
+    This project will spearhead Australia's semiconductor quantum processor to the
+    realm of hundreds of qubits and put this technology on par with superconducting
+    quantum processor.
+  approval_date: '2023-05-29'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 764472.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA318683-V1
+  ga_id: GA318683
+  publish_date: '2023-09-22'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA318683-V2
+  ga_id: GA318683
+  publish_date: '2026-02-24'
+  value: null
+  reason: Variation to Grant

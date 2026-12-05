@@ -1,0 +1,30 @@
+award:
+  ga_id: GA538891
+  uuid: null
+  agency: Attorney-General's Department
+  program: International Child Abduction Respondents Scheme
+  sub_program: Financial assistance
+  category: Legal Services
+  go_id: GO6964
+  selection_process: Demand Driven
+  purpose: Financial assistance
+  approval_date: '2026-03-02'
+  publish_date: '2026-03-02'
+  start_date: '2026-03-02'
+  end_date: '2026-11-09'
+  value: 52557.0
+  variation_value: 5256.0
+  recipient_name: N/a
+  recipient_abn: null
+  recipient_suburb: N/a
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: 57813.0
+revisions:
+- ga_version_id: GA538891-V1
+  ga_id: GA538891
+  publish_date: '2026-03-05'
+  value: 5256.0
+  reason: Amendment to value, GST not included

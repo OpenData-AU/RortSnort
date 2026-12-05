@@ -1,0 +1,50 @@
+award:
+  ga_id: GA354768
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-30'
+  start_date: '2024-01-22'
+  end_date: '2026-06-30'
+  value: 81764.93
+  variation_value: 291574.56
+  recipient_name: St Agnes' Care & Lifestyle
+  recipient_abn: '98002683703'
+  recipient_suburb: PORT MACQUARIE
+  recipient_postcode: '2444'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 373339.49
+revisions:
+- ga_version_id: GA354768-V1
+  ga_id: GA354768
+  publish_date: '2024-09-29'
+  value: 295457.3
+  reason: Increase in funding
+- ga_version_id: GA354768-V2
+  ga_id: GA354768
+  publish_date: '2025-07-08'
+  value: -45.59
+  reason: Decrease in funding
+- ga_version_id: GA354768-V3
+  ga_id: GA354768
+  publish_date: '2025-09-26'
+  value: 5806.02
+  reason: Increase in funding
+- ga_version_id: GA354768-V4
+  ga_id: GA354768
+  publish_date: '2025-12-23'
+  value: -6460.7
+  reason: Decrease in funding
+- ga_version_id: GA354768-V5
+  ga_id: GA354768
+  publish_date: '2026-03-19'
+  value: -3182.47
+  reason: Decrease in funding

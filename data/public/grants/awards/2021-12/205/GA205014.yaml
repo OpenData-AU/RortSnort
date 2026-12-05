@@ -1,0 +1,60 @@
+award:
+  ga_id: GA205014
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-09'
+  start_date: '2021-12-08'
+  end_date: '2022-12-31'
+  value: 4115383.43
+  variation_value: 3207836.3400000003
+  recipient_name: McCall Gardens Community Services Limited
+  recipient_abn: '11637820583'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '2765'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7323219.7700000005
+revisions:
+- ga_version_id: GA205014-V1
+  ga_id: GA205014
+  publish_date: '2022-05-17'
+  value: 8348.68
+  reason: Increase in funding
+- ga_version_id: GA205014-V2
+  ga_id: GA205014
+  publish_date: '2022-08-31'
+  value: 68450.72
+  reason: Increase in funding
+- ga_version_id: GA205014-V3
+  ga_id: GA205014
+  publish_date: '2022-09-23'
+  value: -75008.79
+  reason: Decrease in funding
+- ga_version_id: GA205014-V4
+  ga_id: GA205014
+  publish_date: '2022-10-28'
+  value: 2860500.83
+  reason: Increase in funding
+- ga_version_id: GA205014-V5
+  ga_id: GA205014
+  publish_date: '2022-11-01'
+  value: 276920.27
+  reason: Increase in funding
+- ga_version_id: GA205014-V6
+  ga_id: GA205014
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA205014-V7
+  ga_id: GA205014
+  publish_date: '2023-07-31'
+  value: 68624.63
+  reason: Increase in funding

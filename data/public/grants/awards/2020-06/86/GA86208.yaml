@@ -1,0 +1,31 @@
+award:
+  ga_id: GA86208
+  uuid: null
+  agency: Department of Social Services
+  program: Temporary Viability Support
+  sub_program: Disability Employment Assistance - Temporary Viability Support (Crisis
+    Intervention)
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Temporary Viability Support
+  approval_date: '2020-04-24'
+  publish_date: '2020-06-25'
+  start_date: '2020-06-22'
+  end_date: '2021-03-31'
+  value: 53350.0
+  variation_value: null
+  recipient_name: The Disability Trust
+  recipient_abn: '29001260153'
+  recipient_suburb: SPRING HILL
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA86208-V1
+  ga_id: GA86208
+  publish_date: '2021-03-09'
+  value: null
+  reason: Change to End Date

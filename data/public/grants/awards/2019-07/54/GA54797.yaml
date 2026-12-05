@@ -1,0 +1,32 @@
+award:
+  ga_id: GA54797
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Maternity Peer Support
+  sub_program: Maternity Peer Support - Post Natal Depression Peer Support
+  category: Mental Health
+  go_id: GO1770
+  selection_process: Closed Non-Competitive
+  purpose: The Australian Government supports specialist organisations to provide
+    telephone-based peer support for women experiencing post or antenatal depression,
+    or grief following the loss of a baby.
+  approval_date: '2019-07-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 465413.3
+  variation_value: 232706.65
+  recipient_name: Red Nose Limited
+  recipient_abn: '81462345159'
+  recipient_suburb: DOCKLANDS
+  recipient_postcode: '3008'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 698119.95
+revisions:
+- ga_version_id: GA54797-V1
+  ga_id: GA54797
+  publish_date: '2020-08-26'
+  value: 232706.65
+  reason: Change to End Date

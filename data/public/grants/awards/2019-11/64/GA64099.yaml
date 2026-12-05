@@ -1,0 +1,51 @@
+award:
+  ga_id: GA64099
+  uuid: null
+  agency: Department of Social Services
+  program: Disability Royal Commission counselling and referral services
+  sub_program: Disability Royal Commission counselling and referral services
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Royal Commission into Violence Abuse Neglect and Exploitation of People
+    with Disability - counselling and referral services
+  approval_date: '2019-10-23'
+  publish_date: '2019-11-29'
+  start_date: '2019-11-20'
+  end_date: '2022-06-30'
+  value: 3300000.0
+  variation_value: 2922693.53
+  recipient_name: Drummond Street Services Inc.
+  recipient_abn: '85690831425'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6222693.529999999
+revisions:
+- ga_version_id: GA64099-V1
+  ga_id: GA64099
+  publish_date: '2022-03-02'
+  value: 2750000.0
+  reason: Increase in funding
+- ga_version_id: GA64099-V2
+  ga_id: GA64099
+  publish_date: '2022-03-21'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA64099-V3
+  ga_id: GA64099
+  publish_date: '2022-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA64099-V4
+  ga_id: GA64099
+  publish_date: '2023-02-23'
+  value: 106078.5
+  reason: Increase in funding
+- ga_version_id: GA64099-V5
+  ga_id: GA64099
+  publish_date: '2023-10-17'
+  value: 66615.03
+  reason: Increase in funding

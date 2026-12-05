@@ -1,0 +1,30 @@
+award:
+  ga_id: GA278650
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Prevention and Early Intervention
+  sub_program: Drug and Alcohol - Prevention and Early Intervention
+  category: Addiction and Substance Abuse
+  go_id: GO5769
+  selection_process: Closed Non-Competitive
+  purpose: Prevention and Early Intervention
+  approval_date: '2022-12-03'
+  publish_date: '2023-01-15'
+  start_date: '2023-01-03'
+  end_date: '2023-06-30'
+  value: 550000.0
+  variation_value: 21090.58
+  recipient_name: Smart Recovery Trust
+  recipient_abn: '68217832949'
+  recipient_suburb: PYRMONT
+  recipient_postcode: '2009'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 571090.58
+revisions:
+- ga_version_id: GA278650-V1
+  ga_id: GA278650
+  publish_date: '2023-08-01'
+  value: 21090.58
+  reason: Increase in funding

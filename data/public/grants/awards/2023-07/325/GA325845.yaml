@@ -1,0 +1,65 @@
+award:
+  ga_id: GA325845
+  uuid: null
+  agency: Department of Social Services
+  program: Financial Crisis and Material Aid - Emergency Relief
+  sub_program: Financial Crisis and Material Aid - Emergency Relief
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2022-09-14'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 400888.4
+  variation_value: 268130.01
+  recipient_name: Anglicare North Coast
+  recipient_abn: '41925977014'
+  recipient_suburb: GRAFTON
+  recipient_postcode: '2460'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 669018.41
+revisions:
+- ga_version_id: GA325845-V1
+  ga_id: GA325845
+  publish_date: '2023-09-29'
+  value: 8819.54
+  reason: Increase in funding
+- ga_version_id: GA325845-V2
+  ga_id: GA325845
+  publish_date: '2023-11-17'
+  value: 29897.61
+  reason: Increase in funding
+- ga_version_id: GA325845-V3
+  ga_id: GA325845
+  publish_date: '2024-02-09'
+  value: 51213.8
+  reason: Increase in funding
+- ga_version_id: GA325845-V4
+  ga_id: GA325845
+  publish_date: '2024-06-27'
+  value: 17070.9
+  reason: Increase in funding
+- ga_version_id: GA325845-V5
+  ga_id: GA325845
+  publish_date: '2024-11-08'
+  value: 81042.64
+  reason: Increase in funding
+- ga_version_id: GA325845-V6
+  ga_id: GA325845
+  publish_date: '2025-03-17'
+  value: 19750.5
+  reason: Increase in funding
+- ga_version_id: GA325845-V7
+  ga_id: GA325845
+  publish_date: '2025-07-08'
+  value: 54331.2
+  reason: Change to End Date
+- ga_version_id: GA325845-V8
+  ga_id: GA325845
+  publish_date: '2025-08-27'
+  value: 6003.82
+  reason: Increase in funding

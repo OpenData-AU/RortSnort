@@ -1,0 +1,32 @@
+award:
+  ga_id: GA228566
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC CSA Care Finder
+  sub_program: Royal Commission Connecting Senior Australians to Aged Care Services
+    - Care Finder
+  category: Aged Care
+  go_id: GO7205
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Connecting Senior Australians to Aged Care Services -
+    Care Finder
+  approval_date: '2021-11-01'
+  publish_date: '2022-04-11'
+  start_date: '2022-04-08'
+  end_date: '2025-06-30'
+  value: 4252420.14
+  variation_value: 7161592.61
+  recipient_name: Gippsland Health Network Limited
+  recipient_abn: '52155514702'
+  recipient_suburb: TRARALGON
+  recipient_postcode: '3844'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11414012.75
+revisions:
+- ga_version_id: GA228566-V1
+  ga_id: GA228566
+  publish_date: '2025-02-28'
+  value: 7161592.61
+  reason: Change to End Date

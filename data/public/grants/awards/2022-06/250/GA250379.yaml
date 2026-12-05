@@ -1,0 +1,32 @@
+award:
+  ga_id: GA250379
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-05-18'
+  publish_date: '2022-06-22'
+  start_date: '2022-05-18'
+  end_date: '2023-08-30'
+  value: 16500.0
+  variation_value: -1500.0
+  recipient_name: DIGGERMATE FRANCHISING PTY LTD
+  recipient_abn: '87619629113'
+  recipient_suburb: Helensvale
+  recipient_postcode: '4212'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4212
+  total_value: 15000.0
+revisions:
+- ga_version_id: GA250379-V1
+  ga_id: GA250379
+  publish_date: '2022-08-11'
+  value: -1500.0
+  reason: Remove GST from Grant Value

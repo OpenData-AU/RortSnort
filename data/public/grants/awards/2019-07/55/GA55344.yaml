@@ -1,0 +1,70 @@
+award:
+  ga_id: GA55344
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO2731
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 1601502.89
+  variation_value: 716795.06
+  recipient_name: Care Connect Limited
+  recipient_abn: '23094121810'
+  recipient_suburb: ABBOTSFORD
+  recipient_postcode: '3067'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2318297.95
+revisions:
+- ga_version_id: GA55344-V1
+  ga_id: GA55344
+  publish_date: '2019-11-18'
+  value: 24022.55
+  reason: Increase in funding
+- ga_version_id: GA55344-V2
+  ga_id: GA55344
+  publish_date: '2019-12-06'
+  value: -65598.84
+  reason: Decrease in funding
+- ga_version_id: GA55344-V3
+  ga_id: GA55344
+  publish_date: '2020-04-20'
+  value: 3059269.98
+  reason: Increase in funding
+- ga_version_id: GA55344-V4
+  ga_id: GA55344
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55344-V5
+  ga_id: GA55344
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA55344-V6
+  ga_id: GA55344
+  publish_date: '2020-11-11'
+  value: -2300899.73
+  reason: Decrease in funding
+- ga_version_id: GA55344-V7
+  ga_id: GA55344
+  publish_date: '2021-03-12'
+  value: 2300898.63
+  reason: Increase in funding
+- ga_version_id: GA55344-V8
+  ga_id: GA55344
+  publish_date: '2021-04-13'
+  value: -2300898.63
+  reason: Decrease in funding
+- ga_version_id: GA55344-V9
+  ga_id: GA55344
+  publish_date: '2021-04-22'
+  value: null
+  reason: Change to End Date

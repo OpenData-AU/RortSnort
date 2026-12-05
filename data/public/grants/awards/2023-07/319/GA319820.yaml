@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319820
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2023-04-14'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2024-07-31'
+  value: 749262.98
+  variation_value: 775487.18
+  recipient_name: BHN Better Health Network Ltd
+  recipient_abn: '46659939054'
+  recipient_suburb: ST KILDA
+  recipient_postcode: '3182'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1524750.1600000001
+revisions:
+- ga_version_id: GA319820-V1
+  ga_id: GA319820
+  publish_date: '2024-05-17'
+  value: 775487.18
+  reason: Increase in funding
+- ga_version_id: GA319820-V2
+  ga_id: GA319820
+  publish_date: '2024-09-10'
+  value: null
+  reason: Change to End Date

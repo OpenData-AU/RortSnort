@@ -1,0 +1,32 @@
+award:
+  ga_id: GA22235
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-08-23'
+  publish_date: '2018-09-26'
+  start_date: '2018-09-25'
+  end_date: '2019-10-30'
+  value: 52849.5
+  variation_value: 4804.5
+  recipient_name: UNIVERSITY OF TECHNOLOGY SYDNEY
+  recipient_abn: '77257686961'
+  recipient_suburb: BROADWAY
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2086
+  total_value: 57654.0
+revisions:
+- ga_version_id: GA22235-V1
+  ga_id: GA22235
+  publish_date: '2019-01-24'
+  value: 4804.5
+  reason: Amend value to exclude GST

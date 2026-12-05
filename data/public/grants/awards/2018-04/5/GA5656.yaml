@@ -1,0 +1,42 @@
+award:
+  ga_id: GA5656
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-03-21'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 22399.61
+  variation_value: 115377.39000000001
+  recipient_name: NOSS Tasmania Inc.
+  recipient_abn: '17950650985'
+  recipient_suburb: LAUNCESTON
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 137777.0
+revisions:
+- ga_version_id: GA5656-V1
+  ga_id: GA5656
+  publish_date: '2019-01-14'
+  value: 60824.23
+  reason: Increase in funding
+- ga_version_id: GA5656-V2
+  ga_id: GA5656
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA5656-V3
+  ga_id: GA5656
+  publish_date: '2020-08-26'
+  value: 54553.16
+  reason: Change to End Date

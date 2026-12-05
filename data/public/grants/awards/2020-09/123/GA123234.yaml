@@ -1,0 +1,42 @@
+award:
+  ga_id: GA123234
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme - Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2020-08-18'
+  publish_date: '2020-09-23'
+  start_date: '2020-09-22'
+  end_date: '2021-03-25'
+  value: 55000.0
+  variation_value: null
+  recipient_name: F1 SOLUTIONS
+  recipient_abn: '62072832878'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2612'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2612
+  total_value: null
+revisions:
+- ga_version_id: GA123234-V1
+  ga_id: GA123234
+  publish_date: '2021-02-25'
+  value: null
+  reason: Extend end date, split funds
+- ga_version_id: GA123234-V2
+  ga_id: GA123234
+  publish_date: '2022-06-10'
+  value: null
+  reason: Extension of grant term
+- ga_version_id: GA123234-V3
+  ga_id: GA123234
+  publish_date: '2022-08-03'
+  value: null
+  reason: Extension of grant term

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA475074
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-14'
+  publish_date: '2025-06-04'
+  start_date: '2025-05-30'
+  end_date: '2026-11-30'
+  value: 281462.26
+  variation_value: 133000.0
+  recipient_name: Children First Early Education Lightsview
+  recipient_abn: '25655165165'
+  recipient_suburb: Lightsview
+  recipient_postcode: '5085'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 414462.26
+revisions:
+- ga_version_id: GA475074-V1
+  ga_id: GA475074
+  publish_date: '2026-05-19'
+  value: 133000.0
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA173401
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Food Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2021-06-25'
+  start_date: '2021-06-24'
+  end_date: '2022-06-30'
+  value: 12477.7
+  variation_value: 21568.42
+  recipient_name: Wintringham
+  recipient_abn: '97007293478'
+  recipient_suburb: FLEMINGTON
+  recipient_postcode: '3031'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 34046.119999999995
+revisions:
+- ga_version_id: GA173401-V1
+  ga_id: GA173401
+  publish_date: '2022-06-15'
+  value: 10521.18
+  reason: Increase in funding
+- ga_version_id: GA173401-V2
+  ga_id: GA173401
+  publish_date: '2022-06-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA173401-V3
+  ga_id: GA173401
+  publish_date: '2023-05-16'
+  value: 11047.24
+  reason: Increase in funding
+- ga_version_id: GA173401-V4
+  ga_id: GA173401
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date

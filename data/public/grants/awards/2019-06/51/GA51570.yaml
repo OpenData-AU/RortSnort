@@ -1,0 +1,35 @@
+award:
+  ga_id: GA51570
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Business Research and Innovation Initiative
+  sub_program: Integrated CS–UAV, Hyperspectral Imaging and Gas Detection to Detect
+    Biosecurity
+  category: Industry Innovation
+  go_id: null
+  selection_process: Open Competitive
+  purpose: A Confined Space Unmanned Aerial Vehicle (CS-UAV) will be designed to be
+    capable of automatic flight in industrial environments where other drones fail
+    to operate. It will be specifically adapted to solve the BRII challenge. It will
+    use unique CS-UAV flight platform paired with hyperspectral cameras, gas sensors
+    and integrated artificial intelligence.
+  approval_date: '2019-06-11'
+  publish_date: '2019-06-21'
+  start_date: '2019-06-18'
+  end_date: '2020-03-09'
+  value: 99947.0
+  variation_value: 9994.7
+  recipient_name: INDUSTRY SPEC DRONES PTY LTD
+  recipient_abn: '88625564856'
+  recipient_suburb: NORTH WOLLONGONG
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2500
+  total_value: 109941.7
+revisions:
+- ga_version_id: GA51570-V1
+  ga_id: GA51570
+  publish_date: '2019-08-22'
+  value: 9994.7
+  reason: Amend PO to allow GST payment

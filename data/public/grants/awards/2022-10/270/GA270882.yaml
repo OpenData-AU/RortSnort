@@ -1,0 +1,50 @@
+award:
+  ga_id: GA270882
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5743
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2022-09-08'
+  publish_date: '2022-10-28'
+  start_date: '2022-10-24'
+  end_date: '2024-06-30'
+  value: 1108800.0
+  variation_value: 1891708.85
+  recipient_name: Murray Mallee General Practice Network Incorporated
+  recipient_abn: '13254622822'
+  recipient_suburb: MURRAY BRIDGE
+  recipient_postcode: '5253'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3000508.85
+revisions:
+- ga_version_id: GA270882-V1
+  ga_id: GA270882
+  publish_date: '2023-07-04'
+  value: 42518.6
+  reason: Increase in funding
+- ga_version_id: GA270882-V2
+  ga_id: GA270882
+  publish_date: '2024-08-20'
+  value: 1135832.28
+  reason: Change to End Date
+- ga_version_id: GA270882-V3
+  ga_id: GA270882
+  publish_date: '2024-11-07'
+  value: 43339.72
+  reason: Increase in funding
+- ga_version_id: GA270882-V4
+  ga_id: GA270882
+  publish_date: '2025-02-28'
+  value: 23533.35
+  reason: Increase in funding
+- ga_version_id: GA270882-V5
+  ga_id: GA270882
+  publish_date: '2026-05-20'
+  value: 646484.9
+  reason: Change to End Date

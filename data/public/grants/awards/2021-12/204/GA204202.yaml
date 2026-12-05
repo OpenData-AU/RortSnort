@@ -1,0 +1,70 @@
+award:
+  ga_id: GA204202
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-06'
+  start_date: '2021-12-02'
+  end_date: '2022-12-31'
+  value: 3950710.91
+  variation_value: 5137287.96
+  recipient_name: The Paraplegic & Quadriplegic Association of N S W
+  recipient_abn: '42000355948'
+  recipient_suburb: NEWINGTON
+  recipient_postcode: '2127'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9087998.870000001
+revisions:
+- ga_version_id: GA204202-V1
+  ga_id: GA204202
+  publish_date: '2022-03-02'
+  value: 100286.33
+  reason: Increase in funding
+- ga_version_id: GA204202-V2
+  ga_id: GA204202
+  publish_date: '2022-06-09'
+  value: 1062171.28
+  reason: Increase in funding
+- ga_version_id: GA204202-V3
+  ga_id: GA204202
+  publish_date: '2022-08-11'
+  value: 82679.51
+  reason: Increase in funding
+- ga_version_id: GA204202-V4
+  ga_id: GA204202
+  publish_date: '2022-10-10'
+  value: -59380.26
+  reason: Decrease in funding
+- ga_version_id: GA204202-V5
+  ga_id: GA204202
+  publish_date: '2022-10-19'
+  value: 4019274.49
+  reason: Increase in funding
+- ga_version_id: GA204202-V6
+  ga_id: GA204202
+  publish_date: '2022-11-14'
+  value: 4174.34
+  reason: Increase in funding
+- ga_version_id: GA204202-V7
+  ga_id: GA204202
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA204202-V8
+  ga_id: GA204202
+  publish_date: '2023-07-31'
+  value: 99960.17
+  reason: Increase in funding
+- ga_version_id: GA204202-V9
+  ga_id: GA204202
+  publish_date: '2023-10-03'
+  value: -171877.9
+  reason: Decrease in funding

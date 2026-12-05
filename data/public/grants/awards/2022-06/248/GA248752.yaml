@@ -1,0 +1,32 @@
+award:
+  ga_id: GA248752
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC CSA Care Finder
+  sub_program: Royal Commission Connecting Senior Australians to Aged Care Services
+    - Care Finder
+  category: Aged Care
+  go_id: GO7205
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Connecting Senior Australians to Aged Care Services -
+    Care Finder
+  approval_date: '2021-11-01'
+  publish_date: '2022-06-21'
+  start_date: '2022-06-16'
+  end_date: '2025-06-30'
+  value: 5168065.25
+  variation_value: 7478145.81
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12646211.059999999
+revisions:
+- ga_version_id: GA248752-V1
+  ga_id: GA248752
+  publish_date: '2025-03-05'
+  value: 7478145.81
+  reason: Change to End Date

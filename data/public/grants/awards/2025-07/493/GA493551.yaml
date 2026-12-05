@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493551
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Flexible Mental Health
+  sub_program: PHN Flexible Mental Health
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: PHNs plan and commission regionally appropriate primary mental health services
+    to address the prioritised primary mental health care needs in their community,
+    and improve the efficiency effectiveness and coordination of care.
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-03'
+  end_date: '2027-06-30'
+  value: 9582238.94
+  variation_value: 9146779.399999999
+  recipient_name: FirstHealth Limited
+  recipient_abn: '15111520168'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18729018.339999996
+revisions:
+- ga_version_id: GA493551-V1
+  ga_id: GA493551
+  publish_date: '2026-05-14'
+  value: -289807.21
+  reason: Decrease in funding
+- ga_version_id: GA493551-V2
+  ga_id: GA493551
+  publish_date: '2026-07-02'
+  value: 9436586.61
+  reason: Change to End Date

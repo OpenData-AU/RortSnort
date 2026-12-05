@@ -1,0 +1,41 @@
+award:
+  ga_id: GA230730
+  uuid: null
+  agency: Department of Social Services
+  program: Financial Crisis and Material Aid - Emergency Relief
+  sub_program: Financial Crisis and Material Aid - Emergency Relief
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2018-11-08'
+  publish_date: '2022-04-13'
+  start_date: '2022-04-12'
+  end_date: '2023-06-30'
+  value: 370597.37
+  variation_value: 103353.07
+  recipient_name: The Trustees of the Roman Catholic Church for the Diocese of Broken
+    Bay
+  recipient_abn: '79031652544'
+  recipient_suburb: PENNANT HILLS
+  recipient_postcode: '2120'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 473950.44
+revisions:
+- ga_version_id: GA230730-V1
+  ga_id: GA230730
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA230730-V2
+  ga_id: GA230730
+  publish_date: '2023-01-06'
+  value: 74368.8
+  reason: Increase in funding
+- ga_version_id: GA230730-V3
+  ga_id: GA230730
+  publish_date: '2023-02-23'
+  value: 28984.27
+  reason: Increase in funding

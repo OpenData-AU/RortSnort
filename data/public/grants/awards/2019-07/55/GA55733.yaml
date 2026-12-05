@@ -1,0 +1,35 @@
+award:
+  ga_id: GA55733
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Aged Care
+  sub_program: Indigenous Aged Care
+  category: Indigenous Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Indigenous Aged Care
+  approval_date: '2019-04-05'
+  publish_date: '2019-07-12'
+  start_date: '2019-06-24'
+  end_date: '2041-04-30'
+  value: 14962200.0
+  variation_value: 2349999.99
+  recipient_name: Australian Regional and Remote Community Services Limited
+  recipient_abn: '88167926132'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17312199.990000002
+revisions:
+- ga_version_id: GA55733-V1
+  ga_id: GA55733
+  publish_date: '2021-06-01'
+  value: 2349999.99
+  reason: Increase in funding
+- ga_version_id: GA55733-V2
+  ga_id: GA55733
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

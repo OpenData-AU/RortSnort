@@ -1,0 +1,32 @@
+award:
+  ga_id: GA517076
+  uuid: null
+  agency: Department of Social Services
+  program: Financial Wellbeing Hubs
+  sub_program: Financial Wellbeing Hubs
+  category: Social Inclusion
+  go_id: GO7901
+  selection_process: One-off/Ad hoc
+  purpose: Financial Wellbeing Hubs provide integrated, co-located financial wellbeing
+    services, including financial counselling, financial capability and emergency
+    relief services, and access to microfinance products.
+  approval_date: '2025-09-05'
+  publish_date: '2025-11-12'
+  start_date: '2025-10-30'
+  end_date: '2029-06-30'
+  value: 1155000.0
+  variation_value: 9845000.0
+  recipient_name: Bill Crews Pty Ltd
+  recipient_abn: '74622585856'
+  recipient_suburb: ASHFIELD
+  recipient_postcode: '2131'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11000000.0
+revisions:
+- ga_version_id: GA517076-V1
+  ga_id: GA517076
+  publish_date: '2025-11-21'
+  value: 9845000.0
+  reason: Increase in funding

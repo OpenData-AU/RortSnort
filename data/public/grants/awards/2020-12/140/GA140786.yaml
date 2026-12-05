@@ -1,0 +1,35 @@
+award:
+  ga_id: GA140786
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Business Improvement Fund
+  sub_program: Business Improvement Fund
+  category: Aged Care
+  go_id: GO3410
+  selection_process: Targeted or Restricted Competitive
+  purpose: Business Improvement Fund
+  approval_date: '2020-09-29'
+  publish_date: '2020-12-07'
+  start_date: '2020-12-04'
+  end_date: '2021-07-31'
+  value: 200849.0
+  variation_value: 156849.0
+  recipient_name: The Deniliquin Nursing Home Foundation Ltd
+  recipient_abn: '82853483224'
+  recipient_suburb: DENILIQUIN
+  recipient_postcode: '2710'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 357698.0
+revisions:
+- ga_version_id: GA140786-V1
+  ga_id: GA140786
+  publish_date: '2020-12-17'
+  value: 156849.0
+  reason: Increase in funding
+- ga_version_id: GA140786-V2
+  ga_id: GA140786
+  publish_date: '2021-08-26'
+  value: null
+  reason: Change to End Date

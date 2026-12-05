@@ -1,0 +1,42 @@
+award:
+  ga_id: GA256881
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Peak & Advisory Bodies
+  sub_program: Health Peak & Advisory Bodies
+  category: Public Health Services
+  go_id: GO4487
+  selection_process: Open Competitive
+  purpose: This Programme aims to provide the Australian Government with access to
+    high quality health sector information to improve the capacity, quality and safety
+    of Australia's health care system.
+  approval_date: '2022-02-28'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2025-06-30'
+  value: 3201000.0
+  variation_value: 1160575.9
+  recipient_name: National Rural Health Alliance Ltd
+  recipient_abn: '68480848412'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4361575.9
+revisions:
+- ga_version_id: GA256881-V1
+  ga_id: GA256881
+  publish_date: '2025-02-26'
+  value: 35211.0
+  reason: Increase in funding
+- ga_version_id: GA256881-V2
+  ga_id: GA256881
+  publish_date: '2025-05-07'
+  value: 1067000.0
+  reason: Change to End Date
+- ga_version_id: GA256881-V3
+  ga_id: GA256881
+  publish_date: '2025-12-11'
+  value: 58364.9
+  reason: Increase in funding

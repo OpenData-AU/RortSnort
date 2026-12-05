@@ -1,0 +1,51 @@
+award:
+  ga_id: GA401076
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Integrated Team Care PRG (prev CCSS)
+  sub_program: Integrated Team Care
+  category: Indigenous Health
+  go_id: GO6837
+  selection_process: Closed Non-Competitive
+  purpose: Integrated Team Care Program
+  approval_date: '2016-04-15'
+  publish_date: '2024-11-05'
+  start_date: '2016-07-01'
+  end_date: '2021-10-30'
+  value: 2185845.48
+  variation_value: 5399188.96
+  recipient_name: Gippsland Health Network Limited
+  recipient_abn: '52155514702'
+  recipient_suburb: TRARALGON
+  recipient_postcode: '3844'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7585034.4399999995
+revisions:
+- ga_version_id: GA401076-V1
+  ga_id: GA401076
+  publish_date: '2024-12-05'
+  value: 2317895.8
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA401076-V2
+  ga_id: GA401076
+  publish_date: '2024-12-05'
+  value: 812734.16
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA401076-V3
+  ga_id: GA401076
+  publish_date: '2025-07-01'
+  value: 832239.78
+  reason: Variation to add funding
+- ga_version_id: GA401076-V4
+  ga_id: GA401076
+  publish_date: '2025-08-05'
+  value: 584937.92
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA401076-V5
+  ga_id: GA401076
+  publish_date: '2025-12-23'
+  value: 851381.3
+  reason: Change to End Date

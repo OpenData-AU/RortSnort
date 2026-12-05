@@ -1,0 +1,45 @@
+award:
+  ga_id: GA256523
+  uuid: null
+  agency: Department of Social Services
+  program: 4AP1 Community led prevention
+  sub_program: 4AP1 Community led prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community led prevention
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 169333.85
+  variation_value: 208175.99
+  recipient_name: Victoria University
+  recipient_abn: '83776954731'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 377509.83999999997
+revisions:
+- ga_version_id: GA256523-V1
+  ga_id: GA256523
+  publish_date: '2023-02-10'
+  value: 16668.38
+  reason: Increase in funding
+- ga_version_id: GA256523-V2
+  ga_id: GA256523
+  publish_date: '2023-06-09'
+  value: 169334.0
+  reason: Increase in funding
+- ga_version_id: GA256523-V3
+  ga_id: GA256523
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256523-V4
+  ga_id: GA256523
+  publish_date: '2023-10-12'
+  value: 22173.61
+  reason: Increase in funding

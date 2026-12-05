@@ -1,0 +1,32 @@
+award:
+  ga_id: GA230734
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC CSA Care Finder
+  sub_program: Royal Commission Connecting Senior Australians to Aged Care Services
+    - Care Finder
+  category: Aged Care
+  go_id: GO7205
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Connecting Senior Australians to Aged Care Services -
+    Care Finder
+  approval_date: '2021-11-01'
+  publish_date: '2022-04-13'
+  start_date: '2022-04-12'
+  end_date: '2025-06-30'
+  value: 3597371.88
+  variation_value: 5784607.86
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9381979.74
+revisions:
+- ga_version_id: GA230734-V1
+  ga_id: GA230734
+  publish_date: '2025-06-26'
+  value: 5784607.86
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA107025
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 38880.0
+  variation_value: 24960.0
+  recipient_name: Australian Chinese Community Association of New South Wales
+  recipient_abn: '37060203527'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 63840.0
+revisions:
+- ga_version_id: GA107025-V1
+  ga_id: GA107025
+  publish_date: '2020-09-16'
+  value: 960.0
+  reason: Increase in funding
+- ga_version_id: GA107025-V2
+  ga_id: GA107025
+  publish_date: '2021-02-26'
+  value: 24000.0
+  reason: Increase in funding
+- ga_version_id: GA107025-V3
+  ga_id: GA107025
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA60199
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-11-01'
+  start_date: '2019-10-29'
+  end_date: '2020-06-30'
+  value: 547570.1
+  variation_value: 277891.82999999984
+  recipient_name: Desjan Pty Ltd
+  recipient_abn: '88161704052'
+  recipient_suburb: ST PETERS
+  recipient_postcode: '5069'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 825461.9299999998
+revisions:
+- ga_version_id: GA60199-V1
+  ga_id: GA60199
+  publish_date: '2020-04-20'
+  value: 1121015.63
+  reason: Increase in funding
+- ga_version_id: GA60199-V2
+  ga_id: GA60199
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60199-V3
+  ga_id: GA60199
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA60199-V4
+  ga_id: GA60199
+  publish_date: '2020-11-11'
+  value: -843124.9
+  reason: Decrease in funding
+- ga_version_id: GA60199-V5
+  ga_id: GA60199
+  publish_date: '2020-12-18'
+  value: null
+  reason: Change to End Date

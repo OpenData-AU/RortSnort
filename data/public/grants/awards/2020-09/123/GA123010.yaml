@@ -1,0 +1,34 @@
+award:
+  ga_id: GA123010
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The project will construct a single-storey, multi-purpose building
+    comprising a manager's residence, office, Club and function room, display area,  kitchen
+    and kiosk/eatery and storeroom
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The purpose is to improve boating safety and convenience in the Molongle
+    Creek region.
+  approval_date: '2020-07-12'
+  publish_date: '2020-09-22'
+  start_date: '2020-09-07'
+  end_date: '2021-12-17'
+  value: 1033395.0
+  variation_value: null
+  recipient_name: Molongle Creek Boat Club Inc
+  recipient_abn: '17363365982'
+  recipient_suburb: Gumlu
+  recipient_postcode: '4805'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4805
+  total_value: null
+revisions:
+- ga_version_id: GA123010-V1
+  ga_id: GA123010
+  publish_date: '2022-06-21'
+  value: null
+  reason: Extend end date, update grant activity

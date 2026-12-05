@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90439
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-06-18'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-30'
+  end_date: '2021-06-30'
+  value: 1338730.48
+  variation_value: 119933.0
+  recipient_name: Meals on Wheels (S.A.) Incorporated
+  recipient_abn: '76069457196'
+  recipient_suburb: HILTON
+  recipient_postcode: '5033'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1458663.48
+revisions:
+- ga_version_id: GA90439-V1
+  ga_id: GA90439
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90439-V2
+  ga_id: GA90439
+  publish_date: '2021-09-13'
+  value: 119933.0
+  reason: Increase in funding

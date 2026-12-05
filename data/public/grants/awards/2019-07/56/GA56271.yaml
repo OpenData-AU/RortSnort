@@ -1,0 +1,45 @@
+award:
+  ga_id: GA56271
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian Nurse Family Partnership Programme (ANFPP)
+  sub_program: Australian Nurse Family Partnership Programme (ANFPP)
+  category: Indigenous Health
+  go_id: GO5421
+  selection_process: Closed Non-Competitive
+  purpose: Health at Home Plus
+  approval_date: '2019-03-26'
+  publish_date: '2019-07-18'
+  start_date: '2019-07-11'
+  end_date: '2022-06-30'
+  value: 5302684.0
+  variation_value: 7393961.74
+  recipient_name: Northern Territory of Australia
+  recipient_abn: '84085734992'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12696645.74
+revisions:
+- ga_version_id: GA56271-V1
+  ga_id: GA56271
+  publish_date: '2022-03-18'
+  value: 5507013.74
+  reason: Increase in funding
+- ga_version_id: GA56271-V2
+  ga_id: GA56271
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA56271-V3
+  ga_id: GA56271
+  publish_date: '2025-07-17'
+  value: 7823689.0
+  reason: Change to End Date
+- ga_version_id: GA56271-V4
+  ga_id: GA56271
+  publish_date: '2026-04-14'
+  value: -5936741.0
+  reason: Decrease in funding

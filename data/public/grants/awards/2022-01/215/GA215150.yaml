@@ -1,0 +1,49 @@
+award:
+  ga_id: GA215150
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Computer-aided proofs for non-hyperbolic dynamics and blenders
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: "This project aims to develop methods to rigorously detect certain geometric
+    structures in systems that are known to imply chaos and are robust under perturbation.
+    Such structures include blenders and robust heterodimensional cycles and homoclinic
+    tangencies. \n\nThis project expects to generate new knowledge in the area of
+    non hyperbolic dynamics utilising a novel combination of recent developments in
+    Dynamical Systems and techniques from rigorous numerics.\n\nExpected outcomes
+    of this project include an efficient computation platform aimed at detecting and
+    verifying chaos-inducing objects in complex dynamical systems. \n\nThis should
+    provide significant benefits, such as an increased understanding of non-hyperbolic
+    dynamical systems."
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 400000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA215150-V1
+  ga_id: GA215150
+  publish_date: '2023-05-03'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215150-V2
+  ga_id: GA215150
+  publish_date: '2025-04-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215150-V3
+  ga_id: GA215150
+  publish_date: '2026-05-06'
+  value: null
+  reason: Variation to Grant

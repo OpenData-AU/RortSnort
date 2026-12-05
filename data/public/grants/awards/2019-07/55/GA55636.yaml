@@ -1,0 +1,53 @@
+award:
+  ga_id: GA55636
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 14276.53
+  variation_value: 29880.27
+  recipient_name: Ararat Rural City Council
+  recipient_abn: '92492188087'
+  recipient_suburb: ARARAT
+  recipient_postcode: '3377'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 44156.8
+revisions:
+- ga_version_id: GA55636-V1
+  ga_id: GA55636
+  publish_date: '2019-11-01'
+  value: 214.15
+  reason: Increase in funding
+- ga_version_id: GA55636-V2
+  ga_id: GA55636
+  publish_date: '2020-04-22'
+  value: 14708.04
+  reason: Increase in funding
+- ga_version_id: GA55636-V3
+  ga_id: GA55636
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55636-V4
+  ga_id: GA55636
+  publish_date: '2021-01-28'
+  value: 14958.08
+  reason: Increase in funding
+- ga_version_id: GA55636-V5
+  ga_id: GA55636
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

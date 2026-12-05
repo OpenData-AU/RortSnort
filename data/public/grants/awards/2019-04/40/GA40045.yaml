@@ -1,0 +1,36 @@
+award:
+  ga_id: GA40045
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian General Practice Training Program (AGPTP)
+  sub_program: Australian General Practice Training Program (AGPTP)
+  category: Public Health Services
+  go_id: GO1597
+  selection_process: Closed Non-Competitive
+  purpose: A postgraduate vocational training program for registrars wanting to pursue
+    a career in General Practice in Australia.
+  approval_date: '2018-12-20'
+  publish_date: '2019-04-16'
+  start_date: '2019-03-01'
+  end_date: '2021-12-31'
+  value: 1155000.0
+  variation_value: 385000.0
+  recipient_name: Royal Flying Doctor Service Of Australia
+  recipient_abn: '74438059643'
+  recipient_suburb: BARTON
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1540000.0
+revisions:
+- ga_version_id: GA40045-V1
+  ga_id: GA40045
+  publish_date: '2021-07-16'
+  value: 385000.0
+  reason: Increase in funding
+- ga_version_id: GA40045-V2
+  ga_id: GA40045
+  publish_date: '2021-08-19'
+  value: null
+  reason: Change to End Date

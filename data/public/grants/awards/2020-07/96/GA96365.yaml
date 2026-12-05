@@ -1,0 +1,35 @@
+award:
+  ga_id: GA96365
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-07-06'
+  publish_date: '2020-07-22'
+  start_date: '2020-07-21'
+  end_date: '2021-06-30'
+  value: 123255.0
+  variation_value: 172300.7
+  recipient_name: Sacred Heart Mission Inc.
+  recipient_abn: '62843874179'
+  recipient_suburb: ST KILDA
+  recipient_postcode: '3182'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 295555.7
+revisions:
+- ga_version_id: GA96365-V1
+  ga_id: GA96365
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA96365-V2
+  ga_id: GA96365
+  publish_date: '2022-06-14'
+  value: 172300.7
+  reason: Increase in funding

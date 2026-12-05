@@ -1,0 +1,58 @@
+award:
+  ga_id: GA53976
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 139308.58
+  variation_value: 145608.8
+  recipient_name: Andrew Kerr Care Ltd
+  recipient_abn: '36411746223'
+  recipient_suburb: MORNINGTON
+  recipient_postcode: '3931'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 284917.38
+revisions:
+- ga_version_id: GA53976-V1
+  ga_id: GA53976
+  publish_date: '2019-11-18'
+  value: 2089.62
+  reason: Increase in funding
+- ga_version_id: GA53976-V2
+  ga_id: GA53976
+  publish_date: '2020-02-10'
+  value: 289478.18
+  reason: Increase in funding
+- ga_version_id: GA53976-V3
+  ga_id: GA53976
+  publish_date: '2020-03-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53976-V4
+  ga_id: GA53976
+  publish_date: '2020-10-23'
+  value: 31363.59
+  reason: Increase in funding
+- ga_version_id: GA53976-V5
+  ga_id: GA53976
+  publish_date: '2021-05-17'
+  value: -177322.59
+  reason: Decrease in funding
+- ga_version_id: GA53976-V6
+  ga_id: GA53976
+  publish_date: '2021-05-20'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA287921
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: GO5304
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2022-09-21'
+  publish_date: '2023-03-10'
+  start_date: '2023-03-07'
+  end_date: '2027-06-30'
+  value: 4958470.0
+  variation_value: 420810.42000000004
+  recipient_name: Glenview Community Services Inc.
+  recipient_abn: '57626897081'
+  recipient_suburb: GLENORCHY
+  recipient_postcode: '7010'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5379280.42
+revisions:
+- ga_version_id: GA287921-V1
+  ga_id: GA287921
+  publish_date: '2024-03-28'
+  value: 92039.07
+  reason: Increase in funding
+- ga_version_id: GA287921-V2
+  ga_id: GA287921
+  publish_date: '2025-06-05'
+  value: 150767.7
+  reason: Increase in funding
+- ga_version_id: GA287921-V3
+  ga_id: GA287921
+  publish_date: '2026-05-27'
+  value: 178003.65
+  reason: Increase in funding

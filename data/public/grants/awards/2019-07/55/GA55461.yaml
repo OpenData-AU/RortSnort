@@ -1,0 +1,55 @@
+award:
+  ga_id: GA55461
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 66751.81
+  variation_value: 89899.34000000001
+  recipient_name: Geelong Ethnic Communities Council Incorporated
+  recipient_abn: '29252806279'
+  recipient_suburb: GEELONG WEST
+  recipient_postcode: '3218'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 156651.15000000002
+revisions:
+- ga_version_id: GA55461-V1
+  ga_id: GA55461
+  publish_date: '2019-11-18'
+  value: 1001.27
+  reason: Increase in funding
+- ga_version_id: GA55461-V2
+  ga_id: GA55461
+  publish_date: '2020-04-20'
+  value: 138707.85
+  reason: Increase in funding
+- ga_version_id: GA55461-V3
+  ga_id: GA55461
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55461-V4
+  ga_id: GA55461
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA55461-V5
+  ga_id: GA55461
+  publish_date: '2020-11-12'
+  value: 10575.21
+  reason: Increase in funding
+- ga_version_id: GA55461-V6
+  ga_id: GA55461
+  publish_date: '2021-08-13'
+  value: -60386.09
+  reason: Decrease in funding

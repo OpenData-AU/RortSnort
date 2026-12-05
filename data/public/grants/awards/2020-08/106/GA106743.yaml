@@ -1,0 +1,40 @@
+award:
+  ga_id: GA106743
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-28'
+  end_date: '2020-11-30'
+  value: 68800.0
+  variation_value: 51200.0
+  recipient_name: Healthx Group Pty Ltd
+  recipient_abn: '20155858969'
+  recipient_suburb: PETRIE TERRACE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 120000.0
+revisions:
+- ga_version_id: GA106743-V1
+  ga_id: GA106743
+  publish_date: '2020-09-16'
+  value: 800.0
+  reason: Increase in funding
+- ga_version_id: GA106743-V2
+  ga_id: GA106743
+  publish_date: '2021-02-26'
+  value: 50400.0
+  reason: Increase in funding
+- ga_version_id: GA106743-V3
+  ga_id: GA106743
+  publish_date: '2021-04-06'
+  value: null
+  reason: Change to End Date

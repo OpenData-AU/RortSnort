@@ -1,0 +1,30 @@
+award:
+  ga_id: GA575981
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-30'
+  start_date: '2026-07-24'
+  end_date: '2030-06-30'
+  value: 975675.1
+  variation_value: 46520.27
+  recipient_name: Fairhaven Services Ltd
+  recipient_abn: '83058123729'
+  recipient_suburb: POINT CLARE
+  recipient_postcode: '2250'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1022195.37
+revisions:
+- ga_version_id: GA575981-V1
+  ga_id: GA575981
+  publish_date: '2026-09-02'
+  value: 46520.27
+  reason: Increase in funding

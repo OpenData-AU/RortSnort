@@ -1,0 +1,36 @@
+award:
+  ga_id: GA537700
+  uuid: null
+  agency: Department of Social Services
+  program: Family Mental Health Support Services
+  sub_program: Family Mental Health Support Services
+  category: Mental Health
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Provide intervention and support for children and young people through
+    strength-based and early intervention strategies that are holistic and family-centred.
+  approval_date: '2022-11-09'
+  publish_date: '2026-02-19'
+  start_date: '2026-02-11'
+  end_date: '2027-01-31'
+  value: 324845.44
+  variation_value: 261602.69
+  recipient_name: KYDS Youth Development Service Limited
+  recipient_abn: '49690055639'
+  recipient_suburb: LINDFIELD
+  recipient_postcode: '2070'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 586448.13
+revisions:
+- ga_version_id: GA537700-V1
+  ga_id: GA537700
+  publish_date: '2026-05-20'
+  value: 232032.46
+  reason: Change to End Date
+- ga_version_id: GA537700-V2
+  ga_id: GA537700
+  publish_date: '2026-09-25'
+  value: 29570.23
+  reason: Increase in funding

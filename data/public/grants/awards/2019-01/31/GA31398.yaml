@@ -1,0 +1,56 @@
+award:
+  ga_id: GA31398
+  uuid: null
+  agency: Department of Social Services
+  program: Problem Gambling
+  sub_program: Problem Gambling
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To offer targeted assistance for the delivery of financial counselling
+    to support people affected by problem gambling.
+  approval_date: '2018-09-25'
+  publish_date: '2019-01-08'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 180036.45
+  variation_value: 14247.74
+  recipient_name: CatholicCare Sydney Limited ATF CatholicCare Sydney Trust
+  recipient_abn: '38841427747'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 194284.19
+revisions:
+- ga_version_id: GA31398-V1
+  ga_id: GA31398
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA31398-V2
+  ga_id: GA31398
+  publish_date: '2020-12-15'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA31398-V3
+  ga_id: GA31398
+  publish_date: '2021-03-22'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA31398-V4
+  ga_id: GA31398
+  publish_date: '2021-05-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA31398-V5
+  ga_id: GA31398
+  publish_date: '2022-02-01'
+  value: 2715.0
+  reason: Increase in funding
+- ga_version_id: GA31398-V6
+  ga_id: GA31398
+  publish_date: '2023-02-23'
+  value: 11532.74
+  reason: Increase in funding

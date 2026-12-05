@@ -1,0 +1,40 @@
+award:
+  ga_id: GA121478
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 62400.0
+  variation_value: 24320.0
+  recipient_name: Manlyvale Nursing Home Pty Limited
+  recipient_abn: '81000863178'
+  recipient_suburb: MANLY VALE
+  recipient_postcode: '2093'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 86720.0
+revisions:
+- ga_version_id: GA121478-V1
+  ga_id: GA121478
+  publish_date: '2020-09-21'
+  value: -5760.0
+  reason: Decrease in funding
+- ga_version_id: GA121478-V2
+  ga_id: GA121478
+  publish_date: '2021-02-26'
+  value: 30080.0
+  reason: Increase in funding
+- ga_version_id: GA121478-V3
+  ga_id: GA121478
+  publish_date: '2021-03-10'
+  value: null
+  reason: Change to End Date

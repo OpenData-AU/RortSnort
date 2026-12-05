@@ -1,0 +1,35 @@
+award:
+  ga_id: GA40167
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health National Jobs Creation Package
+  sub_program: National Jobs Creation Package
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: National Jobs Creation Package
+  approval_date: '2019-01-29'
+  publish_date: '2019-04-18'
+  start_date: '2019-01-29'
+  end_date: '2019-06-30'
+  value: 60290.0
+  variation_value: 122267.91
+  recipient_name: The Geraldton Regional Aboriginal Medical Service
+  recipient_abn: '98653603543'
+  recipient_suburb: RANGEWAY
+  recipient_postcode: '6530'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 182557.91
+revisions:
+- ga_version_id: GA40167-V1
+  ga_id: GA40167
+  publish_date: '2019-07-18'
+  value: 122267.91
+  reason: Increase in funding
+- ga_version_id: GA40167-V2
+  ga_id: GA40167
+  publish_date: '2019-10-10'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,65 @@
+award:
+  ga_id: GA32071
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 623700.0
+  variation_value: 769676.1799999999
+  recipient_name: Melbourne City Mission
+  recipient_abn: '56161846149'
+  recipient_suburb: FITZROY NORTH
+  recipient_postcode: '3068'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1393376.18
+revisions:
+- ga_version_id: GA32071-V1
+  ga_id: GA32071
+  publish_date: '2020-08-26'
+  value: 124740.0
+  reason: Increase in funding
+- ga_version_id: GA32071-V2
+  ga_id: GA32071
+  publish_date: '2021-04-16'
+  value: 261901.49
+  reason: Increase in funding
+- ga_version_id: GA32071-V3
+  ga_id: GA32071
+  publish_date: '2021-06-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32071-V4
+  ga_id: GA32071
+  publish_date: '2022-05-03'
+  value: 350350.0
+  reason: Increase in funding
+- ga_version_id: GA32071-V5
+  ga_id: GA32071
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32071-V6
+  ga_id: GA32071
+  publish_date: '2022-06-29'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA32071-V7
+  ga_id: GA32071
+  publish_date: '2022-07-08'
+  value: 19250.0
+  reason: Increase in funding
+- ga_version_id: GA32071-V8
+  ga_id: GA32071
+  publish_date: '2023-07-07'
+  value: 13434.69
+  reason: Increase in funding

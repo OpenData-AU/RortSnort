@@ -1,0 +1,39 @@
+award:
+  ga_id: GA521501
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Boosting power grid resilience by leveraging distributed energy sources
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7575
+  selection_process: Targeted or Restricted Competitive
+  purpose: Power grid emergencies from large disturbances and faults can cause blackouts,
+    making emergency control critical for national power grid. Existing emergency
+    control, which relies on large power plants and bulk loads, is becoming inadequate
+    due to the retirement of coal-fired power plants, driven by growing renewable
+    energy integration. This project aims to develop an innovative emergency control
+    mechanism that engages the large amount of distributed energy sources currently
+    outside the emergency control system, enables decentralised decision-making via
+    edge computing, and operates with bounded latency. The outcome will enhance grid
+    flexibility and resilience, thus improving energy security and supporting the
+    transition to renewable energy.
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-09'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 759721.0
+  variation_value: null
+  recipient_name: Queensland University of Technology
+  recipient_abn: '83791724622'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: null
+revisions:
+- ga_version_id: GA521501-V1
+  ga_id: GA521501
+  publish_date: '2026-04-02'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA144763
+  uuid: null
+  agency: Department of Education
+  program: CCCF Restricted Non-Competitive Capital Support
+  sub_program: Community Child Care Fund Program - Restricted Non-Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2020-12-17'
+  publish_date: '2020-12-22'
+  start_date: '2020-12-21'
+  end_date: '2021-06-30'
+  value: 172329.17
+  variation_value: -44.0
+  recipient_name: '"Galloping Gumnut" Mobile Children''s Services Van Incorporated'
+  recipient_abn: '99972714965'
+  recipient_suburb: LITHGOW
+  recipient_postcode: '2790'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 172285.17
+revisions:
+- ga_version_id: GA144763-V1
+  ga_id: GA144763
+  publish_date: '2021-06-15'
+  value: -44.0
+  reason: Decrease in funding

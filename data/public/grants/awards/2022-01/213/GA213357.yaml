@@ -1,0 +1,34 @@
+award:
+  ga_id: GA213357
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialist Training Program
+  sub_program: Specialist Training Program
+  category: Medical Research
+  go_id: GO5149
+  selection_process: Closed Non-Competitive
+  purpose: The Specialist Training Program provides funding to support training in
+    settings beyond traditional public teaching hospitals via partnerships between
+    States and Territories, training organizations and colleges, the private sector
+    and Commonwealth.
+  approval_date: '2021-11-10'
+  publish_date: '2022-01-10'
+  start_date: '2022-01-01'
+  end_date: '2026-02-28'
+  value: 6825963.49
+  variation_value: 1763162.4
+  recipient_name: The Royal Australian and New Zealand College of Obstetricians and
+    Gynaecologists
+  recipient_abn: '34100268969'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8589125.89
+revisions:
+- ga_version_id: GA213357-V1
+  ga_id: GA213357
+  publish_date: '2026-01-07'
+  value: 1763162.4
+  reason: Change to End Date

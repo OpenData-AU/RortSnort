@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486621
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1320753.37
+  variation_value: 210577.84
+  recipient_name: North and West Remote Health Limited
+  recipient_abn: '88150599027'
+  recipient_suburb: AITKENVALE
+  recipient_postcode: '4814'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1531331.2100000002
+revisions:
+- ga_version_id: GA486621-V1
+  ga_id: GA486621
+  publish_date: '2025-09-26'
+  value: 156556.62
+  reason: Increase in funding
+- ga_version_id: GA486621-V2
+  ga_id: GA486621
+  publish_date: '2026-02-04'
+  value: 32415.8
+  reason: Increase in funding
+- ga_version_id: GA486621-V3
+  ga_id: GA486621
+  publish_date: '2026-11-27'
+  value: 21605.42
+  reason: Increase in funding

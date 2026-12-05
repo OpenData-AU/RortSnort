@@ -1,0 +1,35 @@
+award:
+  ga_id: GA304707
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: GO5304
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2023-03-24'
+  publish_date: '2023-05-31'
+  start_date: '2023-05-22'
+  end_date: '2027-06-30'
+  value: 5148000.0
+  variation_value: -4598000.0
+  recipient_name: Blue Cross Community Care Services Group Pty. Ltd.
+  recipient_abn: null
+  recipient_suburb: CHELSEA
+  recipient_postcode: '3196'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 550000.0
+revisions:
+- ga_version_id: GA304707-V1
+  ga_id: GA304707
+  publish_date: '2024-03-28'
+  value: -1429010.0
+  reason: Decrease in funding
+- ga_version_id: GA304707-V2
+  ga_id: GA304707
+  publish_date: '2024-05-02'
+  value: -3168990.0
+  reason: Decrease in funding

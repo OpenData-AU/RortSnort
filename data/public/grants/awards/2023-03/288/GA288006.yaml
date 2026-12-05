@@ -1,0 +1,30 @@
+award:
+  ga_id: GA288006
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-02-14'
+  publish_date: '2023-03-10'
+  start_date: '2023-03-02'
+  end_date: '2023-04-02'
+  value: 786837.71
+  variation_value: 92183.34
+  recipient_name: The Maronite Sisters of the Holy Family Village
+  recipient_abn: '89452137980'
+  recipient_suburb: MARRICKVILLE
+  recipient_postcode: '2204'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 879021.0499999999
+revisions:
+- ga_version_id: GA288006-V1
+  ga_id: GA288006
+  publish_date: '2023-06-30'
+  value: 92183.34
+  reason: Change to End Date

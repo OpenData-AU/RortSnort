@@ -1,0 +1,48 @@
+award:
+  ga_id: GA11934
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Assistance with Care and Housing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 116805.88
+  variation_value: 157341.08000000002
+  recipient_name: ABIS Community Co-operative Society Limited
+  recipient_abn: '57050218568'
+  recipient_suburb: TOWNSVILLE
+  recipient_postcode: '4810'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 274146.96
+revisions:
+- ga_version_id: GA11934-V1
+  ga_id: GA11934
+  publish_date: '2019-03-29'
+  value: 1752.08
+  reason: Increase in funding
+- ga_version_id: GA11934-V2
+  ga_id: GA11934
+  publish_date: '2020-08-26'
+  value: 124068.74
+  reason: Change to End Date
+- ga_version_id: GA11934-V3
+  ga_id: GA11934
+  publish_date: '2022-05-04'
+  value: 31520.26
+  reason: Increase in funding
+- ga_version_id: GA11934-V4
+  ga_id: GA11934
+  publish_date: '2022-06-10'
+  value: null
+  reason: Change to End Date

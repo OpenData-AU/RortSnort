@@ -1,0 +1,68 @@
+award:
+  ga_id: GA15348
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 281923.16
+  variation_value: 432113.63
+  recipient_name: Nepean Volunteer Services Incorporated
+  recipient_abn: '25933251660'
+  recipient_suburb: PENRITH
+  recipient_postcode: '2750'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 714036.79
+revisions:
+- ga_version_id: GA15348-V1
+  ga_id: GA15348
+  publish_date: '2019-02-26'
+  value: 4228.84
+  reason: Increase in funding
+- ga_version_id: GA15348-V2
+  ga_id: GA15348
+  publish_date: '2019-04-18'
+  value: -4228.84
+  reason: Decrease in funding
+- ga_version_id: GA15348-V3
+  ga_id: GA15348
+  publish_date: '2019-05-13'
+  value: 4228.84
+  reason: Increase in funding
+- ga_version_id: GA15348-V4
+  ga_id: GA15348
+  publish_date: '2020-08-26'
+  value: 299452.9
+  reason: Change to End Date
+- ga_version_id: GA15348-V5
+  ga_id: GA15348
+  publish_date: '2020-10-26'
+  value: 1418.54
+  reason: Increase in funding
+- ga_version_id: GA15348-V6
+  ga_id: GA15348
+  publish_date: '2022-03-18'
+  value: 253925.1
+  reason: Increase in funding
+- ga_version_id: GA15348-V7
+  ga_id: GA15348
+  publish_date: '2022-05-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15348-V8
+  ga_id: GA15348
+  publish_date: '2022-10-28'
+  value: -126911.75
+  reason: Decrease in funding

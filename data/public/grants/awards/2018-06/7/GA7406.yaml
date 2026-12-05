@@ -1,0 +1,47 @@
+award:
+  ga_id: GA7406
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called ?day
+    programmes?.
+  approval_date: '2018-03-29'
+  publish_date: '2018-06-22'
+  start_date: '2018-05-01'
+  end_date: '2018-06-30'
+  value: 91159.29
+  variation_value: 135289.44999999998
+  recipient_name: Connectability Australia Limited
+  recipient_abn: '93056378299'
+  recipient_suburb: WARABROOK
+  recipient_postcode: '2304'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 226448.74
+revisions:
+- ga_version_id: GA7406-V1
+  ga_id: GA7406
+  publish_date: '2018-12-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA7406-V2
+  ga_id: GA7406
+  publish_date: '2020-08-26'
+  value: 162749.18
+  reason: Change to End Date
+- ga_version_id: GA7406-V3
+  ga_id: GA7406
+  publish_date: '2020-12-15'
+  value: -13729.86
+  reason: Decrease in funding
+- ga_version_id: GA7406-V4
+  ga_id: GA7406
+  publish_date: '2021-03-23'
+  value: -13729.87
+  reason: Decrease in funding

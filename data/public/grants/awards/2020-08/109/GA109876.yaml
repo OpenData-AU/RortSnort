@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109876
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 103360.0
+  variation_value: 55520.0
+  recipient_name: Chaffey Aged Care Inc.
+  recipient_abn: '95027347914'
+  recipient_suburb: MERBEIN
+  recipient_postcode: '3505'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 158880.0
+revisions:
+- ga_version_id: GA109876-V1
+  ga_id: GA109876
+  publish_date: '2020-09-16'
+  value: 1920.0
+  reason: Increase in funding
+- ga_version_id: GA109876-V2
+  ga_id: GA109876
+  publish_date: '2021-02-11'
+  value: 53600.0
+  reason: Increase in funding
+- ga_version_id: GA109876-V3
+  ga_id: GA109876
+  publish_date: '2021-04-01'
+  value: null
+  reason: Change to End Date

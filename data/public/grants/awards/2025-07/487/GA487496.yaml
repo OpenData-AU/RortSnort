@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487496
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 4977082.62
+  variation_value: 180382.13
+  recipient_name: Essential Care Victoria Pty Ltd
+  recipient_abn: '68643782487'
+  recipient_suburb: ASCOT VALE
+  recipient_postcode: '3032'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5157464.75
+revisions:
+- ga_version_id: GA487496-V1
+  ga_id: GA487496
+  publish_date: '2026-01-29'
+  value: 109110.22
+  reason: Increase in funding
+- ga_version_id: GA487496-V2
+  ga_id: GA487496
+  publish_date: '2026-11-27'
+  value: 71271.91
+  reason: Increase in funding

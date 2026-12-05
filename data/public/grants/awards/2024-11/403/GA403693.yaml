@@ -1,0 +1,33 @@
+award:
+  ga_id: GA403693
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Hospital to Aged Care Dementia Supt Prog
+  sub_program: Hospital to Aged Care Dementia Supt Prog
+  category: Dementia
+  go_id: GO7120
+  selection_process: Closed Non-Competitive
+  purpose: Hospital to Aged Care Dementia Support Program (prev. ARCTS). Supporting
+    Older Australians through earlier discharge from hospital -Dementia Transitions
+    from Hospital to AC Program (expansion of Acute to Residential Care Transition
+    Service -ARCTS)
+  approval_date: '2024-09-27'
+  publish_date: '2024-11-15'
+  start_date: '2024-11-04'
+  end_date: '2028-06-30'
+  value: 58555200.0
+  variation_value: 81104100.0
+  recipient_name: HammondCare
+  recipient_abn: '48000026219'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 139659300.0
+revisions:
+- ga_version_id: GA403693-V1
+  ga_id: GA403693
+  publish_date: '2026-11-04'
+  value: 81104100.0
+  reason: Change to End Date

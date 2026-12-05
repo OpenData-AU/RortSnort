@@ -1,0 +1,32 @@
+award:
+  ga_id: GA234858
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC CSA Care Finder
+  sub_program: Royal Commission Connecting Senior Australians to Aged Care Services
+    - Care Finder
+  category: Aged Care
+  go_id: GO7205
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Connecting Senior Australians to Aged Care Services -
+    Care Finder
+  approval_date: '2021-11-01'
+  publish_date: '2022-05-04'
+  start_date: '2022-05-03'
+  end_date: '2025-06-30'
+  value: 7785800.25
+  variation_value: 12665107.77
+  recipient_name: WA Primary Health Alliance Limited
+  recipient_abn: '11602416697'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20450908.02
+revisions:
+- ga_version_id: GA234858-V1
+  ga_id: GA234858
+  publish_date: '2025-04-02'
+  value: 12665107.77
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486743
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised support services CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-07-31'
+  value: 280321.62
+  variation_value: 5883.05
+  recipient_name: Migrant Information Centre (Eastern Melbourne) Limited
+  recipient_abn: '27084251669'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 286204.67
+revisions:
+- ga_version_id: GA486743-V1
+  ga_id: GA486743
+  publish_date: '2026-01-29'
+  value: 5883.05
+  reason: Increase in funding

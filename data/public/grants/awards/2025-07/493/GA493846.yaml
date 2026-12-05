@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493846
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-03'
+  end_date: '2027-07-31'
+  value: 38092.06
+  variation_value: 7303.95
+  recipient_name: Lockhart River Aboriginal Shire Council
+  recipient_abn: '55631460952'
+  recipient_suburb: LOCKHART RIVER
+  recipient_postcode: '4892'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 45396.009999999995
+revisions:
+- ga_version_id: GA493846-V1
+  ga_id: GA493846
+  publish_date: '2026-02-04'
+  value: 835.08
+  reason: Increase in funding
+- ga_version_id: GA493846-V2
+  ga_id: GA493846
+  publish_date: '2026-10-19'
+  value: 6468.87
+  reason: Increase in funding

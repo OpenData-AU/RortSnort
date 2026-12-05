@@ -1,0 +1,42 @@
+award:
+  ga_id: GA259465
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO5248
+  selection_process: Open Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2022-03-31'
+  publish_date: '2022-08-04'
+  start_date: '2022-07-18'
+  end_date: '2025-06-30'
+  value: 1010067.3
+  variation_value: 771700.26
+  recipient_name: LGBTIQPlus Health Australia
+  recipient_abn: '45138151569'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1781767.56
+revisions:
+- ga_version_id: GA259465-V1
+  ga_id: GA259465
+  publish_date: '2023-06-30'
+  value: 38732.55
+  reason: Increase in funding
+- ga_version_id: GA259465-V2
+  ga_id: GA259465
+  publish_date: '2024-05-02'
+  value: 8727.71
+  reason: Increase in funding
+- ga_version_id: GA259465-V3
+  ga_id: GA259465
+  publish_date: '2025-06-05'
+  value: 724240.0
+  reason: Change to End Date

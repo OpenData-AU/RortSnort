@@ -1,0 +1,50 @@
+award:
+  ga_id: GA174909
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 658559.26
+  variation_value: 345323.27999999997
+  recipient_name: Access Incorporated
+  recipient_abn: '92635635685'
+  recipient_suburb: GRACEVILLE
+  recipient_postcode: '4075'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1003882.54
+revisions:
+- ga_version_id: GA174909-V1
+  ga_id: GA174909
+  publish_date: '2022-01-13'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174909-V2
+  ga_id: GA174909
+  publish_date: '2022-08-15'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174909-V3
+  ga_id: GA174909
+  publish_date: '2022-10-19'
+  value: 336442.1
+  reason: Increase in funding
+- ga_version_id: GA174909-V4
+  ga_id: GA174909
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174909-V5
+  ga_id: GA174909
+  publish_date: '2023-07-31'
+  value: 8881.18
+  reason: Increase in funding

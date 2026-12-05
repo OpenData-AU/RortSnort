@@ -1,0 +1,48 @@
+award:
+  ga_id: GA188904
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Integrated Planning for Uncertainty-Centric Pilot Assistance Systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3426
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to deliver a novel pilot assistance system to improve
+    the viability, speed and safety of Helicopter Emergency Medical Services (HEMS)
+    and Search and Rescue (SAR) missions. It will advance fundamental algorithms for
+    probabilistic planning in partially observable scenarios to form the core technology
+    of a pilot assistance system that accounts the various types of uncertainty faced
+    by pilots in a typical  HEMS/SAR missions. It will exploit recent advances in
+    Partially Observable Markov Decision Processes (POMDPs) to recommend robust, safe,
+    and pilot-aware mission and manoeuvring strategies to make HEMS/SAR operations
+    safer for helicopter crews, and more effective for those in need of the service.
+  approval_date: '2021-09-13'
+  publish_date: '2021-09-14'
+  start_date: '2021-09-13'
+  end_date: '2024-06-30'
+  value: 547393.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA188904-V1
+  ga_id: GA188904
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA188904-V2
+  ga_id: GA188904
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA188904-V3
+  ga_id: GA188904
+  publish_date: '2024-11-19'
+  value: null
+  reason: Variation to Grant

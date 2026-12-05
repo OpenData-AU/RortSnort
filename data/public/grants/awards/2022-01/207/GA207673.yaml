@@ -1,0 +1,31 @@
+award:
+  ga_id: GA207673
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPTP - ACRRM College-led Training Prog
+  sub_program: Australian General Practice Training Program AGPTP
+  category: Public Health Services
+  go_id: GO4714
+  selection_process: Closed Non-Competitive
+  purpose: A postgraduate vocational training program for registrars wanting to pursue
+    a career in General Practice in Australia.
+  approval_date: '2021-08-12'
+  publish_date: '2022-01-04'
+  start_date: '2022-01-01'
+  end_date: '2023-03-01'
+  value: 19962463.4
+  variation_value: -4154407.33
+  recipient_name: Northern Territory General Practice Education Limited
+  recipient_abn: '28099735672'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15808056.069999998
+revisions:
+- ga_version_id: GA207673-V1
+  ga_id: GA207673
+  publish_date: '2022-08-31'
+  value: -4154407.33
+  reason: Decrease in funding

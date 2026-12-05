@@ -1,0 +1,35 @@
+award:
+  ga_id: GA305126
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Youth Mental Health Initiatives
+  sub_program: Youth Mental Health Initiatives
+  category: Mental Health
+  go_id: GO6146
+  selection_process: One-off/Ad hoc
+  purpose: Centre of Excellence in Youth Mental Health
+  approval_date: '2023-03-10'
+  publish_date: '2023-05-31'
+  start_date: '2023-05-29'
+  end_date: '2025-06-30'
+  value: 3860000.0
+  variation_value: 32505.19
+  recipient_name: University of the Sunshine Coast
+  recipient_abn: '28441859157'
+  recipient_suburb: SIPPY DOWNS
+  recipient_postcode: '4556'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3892505.19
+revisions:
+- ga_version_id: GA305126-V1
+  ga_id: GA305126
+  publish_date: '2024-05-23'
+  value: 32505.19
+  reason: Increase in funding
+- ga_version_id: GA305126-V2
+  ga_id: GA305126
+  publish_date: '2025-11-03'
+  value: null
+  reason: Change to End Date

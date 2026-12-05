@@ -1,0 +1,53 @@
+award:
+  ga_id: GA53797
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 2740660.49
+  variation_value: 6451932.22
+  recipient_name: Casey City Council
+  recipient_abn: '43320295742'
+  recipient_suburb: NARRE WARREN
+  recipient_postcode: '3805'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9192592.71
+revisions:
+- ga_version_id: GA53797-V1
+  ga_id: GA53797
+  publish_date: '2019-11-18'
+  value: 41109.91
+  reason: Increase in funding
+- ga_version_id: GA53797-V2
+  ga_id: GA53797
+  publish_date: '2020-04-20'
+  value: 6025366.51
+  reason: Increase in funding
+- ga_version_id: GA53797-V3
+  ga_id: GA53797
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53797-V4
+  ga_id: GA53797
+  publish_date: '2022-06-09'
+  value: 385455.8
+  reason: Increase in funding
+- ga_version_id: GA53797-V5
+  ga_id: GA53797
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date

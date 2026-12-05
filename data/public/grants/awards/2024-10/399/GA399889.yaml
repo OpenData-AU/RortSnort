@@ -1,0 +1,36 @@
+award:
+  ga_id: GA399889
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cancer Centres for AYA
+  sub_program: Youth Cancer Networks
+  category: Cancer
+  go_id: GO7140
+  selection_process: Closed Non-Competitive
+  purpose: Cancer Centres for AYA
+  approval_date: '2024-09-11'
+  publish_date: '2024-10-17'
+  start_date: '2024-10-14'
+  end_date: '2028-06-30'
+  value: 26999500.0
+  variation_value: 2620240.04
+  recipient_name: CanTeen - The Australian Organisation for Young People Living with
+    Cancer
+  recipient_abn: '77052040516'
+  recipient_suburb: NEWTOWN
+  recipient_postcode: '2042'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 29619740.04
+revisions:
+- ga_version_id: GA399889-V1
+  ga_id: GA399889
+  publish_date: '2025-03-05'
+  value: 2068000.0
+  reason: Increase in funding
+- ga_version_id: GA399889-V2
+  ga_id: GA399889
+  publish_date: '2025-05-13'
+  value: 552240.04
+  reason: Increase in funding

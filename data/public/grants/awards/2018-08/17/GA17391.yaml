@@ -1,0 +1,42 @@
+award:
+  ga_id: GA17391
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-08-01'
+  start_date: '2018-07-01'
+  end_date: '2023-06-30'
+  value: 73150.0
+  variation_value: 14300.0
+  recipient_name: Central Coast Council
+  recipient_abn: '88651380372'
+  recipient_suburb: ULVERSTONE
+  recipient_postcode: '7315'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 87450.0
+revisions:
+- ga_version_id: GA17391-V1
+  ga_id: GA17391
+  publish_date: '2018-11-02'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA17391-V2
+  ga_id: GA17391
+  publish_date: '2023-08-28'
+  value: 14300.0
+  reason: Increase in funding
+- ga_version_id: GA17391-V3
+  ga_id: GA17391
+  publish_date: '2023-10-10'
+  value: null
+  reason: Change to End Date

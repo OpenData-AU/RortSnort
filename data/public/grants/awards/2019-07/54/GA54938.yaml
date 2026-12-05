@@ -1,0 +1,53 @@
+award:
+  ga_id: GA54938
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 27096.01
+  variation_value: 56710.97
+  recipient_name: Alpine Shire Council
+  recipient_abn: '14821390281'
+  recipient_suburb: BRIGHT
+  recipient_postcode: '3737'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 83806.98
+revisions:
+- ga_version_id: GA54938-V1
+  ga_id: GA54938
+  publish_date: '2019-11-01'
+  value: 406.44
+  reason: Increase in funding
+- ga_version_id: GA54938-V2
+  ga_id: GA54938
+  publish_date: '2020-04-20'
+  value: 27914.99
+  reason: Increase in funding
+- ga_version_id: GA54938-V3
+  ga_id: GA54938
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54938-V4
+  ga_id: GA54938
+  publish_date: '2021-01-22'
+  value: 28389.54
+  reason: Increase in funding
+- ga_version_id: GA54938-V5
+  ga_id: GA54938
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

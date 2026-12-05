@@ -1,0 +1,38 @@
+award:
+  ga_id: GA290
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2016-05-26'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 45736.28
+  variation_value: 5101.41
+  recipient_name: Balwyn Evergreen Centre
+  recipient_abn: '94907516455'
+  recipient_suburb: BALWYN
+  recipient_postcode: '3103'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 50837.69
+revisions:
+- ga_version_id: GA290-V1
+  ga_id: GA290
+  publish_date: '2018-03-02'
+  value: 4573.63
+  reason: GST
+- ga_version_id: GA290-V2
+  ga_id: GA290
+  publish_date: '2020-08-26'
+  value: 527.78
+  reason: Increase in funding

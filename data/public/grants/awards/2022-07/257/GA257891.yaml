@@ -1,0 +1,37 @@
+award:
+  ga_id: GA257891
+  uuid: null
+  agency: Department of Social Services
+  program: Local Support Coordinators
+  sub_program: Local Support Coordinators
+  category: Women
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Local Support Coordinator position is designed to help women navigate
+    the service system by providing case management and facilitating the integration
+    of the support service network.
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-11'
+  start_date: '2022-07-08'
+  end_date: '2023-06-30'
+  value: 175000.0
+  variation_value: 175000.0
+  recipient_name: Department of Communities
+  recipient_abn: '41889424592'
+  recipient_suburb: EAST PERTH
+  recipient_postcode: '6004'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 350000.0
+revisions:
+- ga_version_id: GA257891-V1
+  ga_id: GA257891
+  publish_date: '2023-03-10'
+  value: 175000.0
+  reason: Increase in funding
+- ga_version_id: GA257891-V2
+  ga_id: GA257891
+  publish_date: '2023-06-09'
+  value: null
+  reason: Change to End Date

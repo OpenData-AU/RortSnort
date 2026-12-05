@@ -1,0 +1,40 @@
+award:
+  ga_id: GA366954
+  uuid: null
+  agency: Cancer Australia
+  program: 2023 Priority-driven Collaborative Cancer Research scheme
+  sub_program: Harnessing the nucleolar stress response in cancer therapy
+  category: Cancer
+  go_id: GO6206
+  selection_process: Targeted or Restricted Competitive
+  purpose: "Cancer cells exhibit high rates of ribosome synthesis, which serve as
+    the molecular factories responsible for protein production. The research team’s
+    work has shown that targeting the process of making ribosomes is an exciting new
+    approach to cancer therapy.\r\nInhibition of ribosome synthesis leads to a unique
+    nucleolar stress response that stops cancer cell growth and division. The team
+    has recently performed an innovative whole-genome screen to identify genes whose
+    deletion induces nucleolar stress and halts cancer cell growth. This project will
+    define candidate hits identified in the screen as novel cancer therapeutic targets.
+    The project also aims to use our innovative screening approach to perform a drug
+    screen (up to 50,000 compounds) to identify drugs that induce nucleolar stress
+    in unique models of chemotherapy-resistant ovarian cancer."
+  approval_date: '2024-05-07'
+  publish_date: '2024-05-07'
+  start_date: '2024-05-17'
+  end_date: '2024-08-17'
+  value: 599237.2
+  variation_value: null
+  recipient_name: St Vincent's Institute of Medical Research
+  recipient_abn: '52004705640'
+  recipient_suburb: Fitzroy
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA366954-V1
+  ga_id: GA366954
+  publish_date: '2025-04-14'
+  value: null
+  reason: Incorrect end date published in the first instance. Corrected for accuracy.

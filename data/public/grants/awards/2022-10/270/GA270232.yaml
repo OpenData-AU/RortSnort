@@ -1,0 +1,39 @@
+award:
+  ga_id: GA270232
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: 'Bridging the accuracy gap: High-precision parton showers for colliders'
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims at improving the accuracy of parton showers, which are
+    an essential ingredient used in the simulation of high-energy particle collisions.
+    Parton showers generate the large set of particles produced in a collision, in
+    an approximation of the radiation pattern of Quantum Chromodynamics. The low precision
+    of this approximation translates into large uncertainties in critical measurements
+    performed at particle colliders. This project will study novel ways of enhancing
+    the precision of parton showers, and determine accurate estimates of associated
+    uncertainties across all processes under investigation at the Large Hadron Collider.
+    It will be of exceptional importance for the latter's high-precision, high-luminosity
+    program.
+  approval_date: '2022-10-14'
+  publish_date: '2022-10-19'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 367518.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: MULGRAVE
+  recipient_postcode: '3170'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3170
+  total_value: null
+revisions:
+- ga_version_id: GA270232-V1
+  ga_id: GA270232
+  publish_date: '2023-10-25'
+  value: null
+  reason: Variation to Grant

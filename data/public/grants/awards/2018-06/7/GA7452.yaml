@@ -1,0 +1,41 @@
+award:
+  ga_id: GA7452
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-03-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 60274.7
+  variation_value: 72173.15
+  recipient_name: Golden City Support Services Inc.
+  recipient_abn: '33586321325'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 132447.84999999998
+revisions:
+- ga_version_id: GA7452-V1
+  ga_id: GA7452
+  publish_date: '2019-03-19'
+  value: 49667.54
+  reason: Increase in funding
+- ga_version_id: GA7452-V2
+  ga_id: GA7452
+  publish_date: '2020-08-26'
+  value: 28869.27
+  reason: Change to End Date
+- ga_version_id: GA7452-V3
+  ga_id: GA7452
+  publish_date: '2020-12-15'
+  value: -6363.66
+  reason: Decrease in funding

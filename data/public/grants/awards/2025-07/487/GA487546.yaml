@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487546
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 2809777.81
+  variation_value: 101833.49
+  recipient_name: Oxley Community Transport Service Inc
+  recipient_abn: '64787816864'
+  recipient_suburb: TAMINDA
+  recipient_postcode: '2340'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2911611.3000000003
+revisions:
+- ga_version_id: GA487546-V1
+  ga_id: GA487546
+  publish_date: '2026-01-29'
+  value: 61597.41
+  reason: Increase in funding
+- ga_version_id: GA487546-V2
+  ga_id: GA487546
+  publish_date: '2026-11-27'
+  value: 40236.08
+  reason: Increase in funding

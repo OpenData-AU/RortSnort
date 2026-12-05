@@ -1,0 +1,40 @@
+award:
+  ga_id: GA110002
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Business Improvement Fund
+  sub_program: Business Improvement Fund
+  category: Aged Care
+  go_id: GO3410
+  selection_process: Targeted or Restricted Competitive
+  purpose: Business Improvement Fund
+  approval_date: '2020-07-08'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-11'
+  end_date: '2021-09-30'
+  value: 363000.0
+  variation_value: 101062.5
+  recipient_name: Barunga Village Incorporated
+  recipient_abn: '30211708504'
+  recipient_suburb: PORT BROUGHTON
+  recipient_postcode: '5522'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 464062.5
+revisions:
+- ga_version_id: GA110002-V1
+  ga_id: GA110002
+  publish_date: '2020-12-17'
+  value: 101062.5
+  reason: Increase in funding
+- ga_version_id: GA110002-V2
+  ga_id: GA110002
+  publish_date: '2021-07-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA110002-V3
+  ga_id: GA110002
+  publish_date: '2022-08-15'
+  value: null
+  reason: Change to End Date

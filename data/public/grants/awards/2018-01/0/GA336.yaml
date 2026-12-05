@@ -1,0 +1,67 @@
+award:
+  ga_id: GA336
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-01-01'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 196782.0
+  variation_value: 1466352.78
+  recipient_name: HenderCare Pty Ltd ATF the HenderCare Trust
+  recipient_abn: '19087520254'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1663134.78
+revisions:
+- ga_version_id: GA336-V1
+  ga_id: GA336
+  publish_date: '2018-03-02'
+  value: 164335.85
+  reason: GST
+- ga_version_id: GA336-V2
+  ga_id: GA336
+  publish_date: '2018-04-04'
+  value: -7109.3
+  reason: Decreased value
+- ga_version_id: GA336-V3
+  ga_id: GA336
+  publish_date: '2018-04-11'
+  value: -29147.0
+  reason: Funding decrease
+- ga_version_id: GA336-V4
+  ga_id: GA336
+  publish_date: '2018-10-29'
+  value: 177021.56
+  reason: Increase in funding
+- ga_version_id: GA336-V5
+  ga_id: GA336
+  publish_date: '2020-08-26'
+  value: 1073574.98
+  reason: Change to End Date
+- ga_version_id: GA336-V6
+  ga_id: GA336
+  publish_date: '2020-09-07'
+  value: 8798.79
+  reason: Increase in funding
+- ga_version_id: GA336-V7
+  ga_id: GA336
+  publish_date: '2020-10-01'
+  value: 78093.29
+  reason: Increase in funding
+- ga_version_id: GA336-V8
+  ga_id: GA336
+  publish_date: '2021-04-08'
+  value: 784.61
+  reason: Increase in funding

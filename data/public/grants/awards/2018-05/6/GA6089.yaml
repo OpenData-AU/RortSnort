@@ -1,0 +1,36 @@
+award:
+  ga_id: GA6089
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-01-16'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 152307.04
+  variation_value: -98254.14
+  recipient_name: FSG Australia
+  recipient_abn: '73112839184'
+  recipient_suburb: SOUTHPORT
+  recipient_postcode: '4215'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 54052.90000000001
+revisions:
+- ga_version_id: GA6089-V1
+  ga_id: GA6089
+  publish_date: '2019-02-26'
+  value: -98254.14
+  reason: Decrease in funding
+- ga_version_id: GA6089-V2
+  ga_id: GA6089
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

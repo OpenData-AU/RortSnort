@@ -1,0 +1,55 @@
+award:
+  ga_id: GA33818
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-02-13'
+  start_date: '2019-02-06'
+  end_date: '2021-06-30'
+  value: 123200.0
+  variation_value: 140335.77
+  recipient_name: The West Australian Association of Polish Women
+  recipient_abn: '36970698489'
+  recipient_suburb: MAYLANDS
+  recipient_postcode: '6051'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 263535.77
+revisions:
+- ga_version_id: GA33818-V1
+  ga_id: GA33818
+  publish_date: '2020-08-26'
+  value: 24640.0
+  reason: Increase in funding
+- ga_version_id: GA33818-V2
+  ga_id: GA33818
+  publish_date: '2021-04-12'
+  value: 51733.63
+  reason: Increase in funding
+- ga_version_id: GA33818-V3
+  ga_id: GA33818
+  publish_date: '2021-05-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA33818-V4
+  ga_id: GA33818
+  publish_date: '2022-05-04'
+  value: 61600.0
+  reason: Increase in funding
+- ga_version_id: GA33818-V5
+  ga_id: GA33818
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA33818-V6
+  ga_id: GA33818
+  publish_date: '2023-06-30'
+  value: 2362.14
+  reason: Increase in funding

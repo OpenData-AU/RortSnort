@@ -1,0 +1,45 @@
+award:
+  ga_id: GA158972
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Vaccines Rollout - NPS
+  sub_program: COVID-19 Data & Digital Pharma Supp
+  category: Public Health Services
+  go_id: GO2991
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 Data & Digital Pharma Supp
+  approval_date: '2021-03-23'
+  publish_date: '2021-04-08'
+  start_date: '2021-03-25'
+  end_date: '2021-12-31'
+  value: 1444714.7
+  variation_value: 954344.6
+  recipient_name: National Prescribing Service Limited
+  recipient_abn: '61082034393'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2399059.3
+revisions:
+- ga_version_id: GA158972-V1
+  ga_id: GA158972
+  publish_date: '2022-02-01'
+  value: 477172.3
+  reason: Increase in funding
+- ga_version_id: GA158972-V2
+  ga_id: GA158972
+  publish_date: '2022-08-05'
+  value: 477172.3
+  reason: Increase in funding
+- ga_version_id: GA158972-V3
+  ga_id: GA158972
+  publish_date: '2022-08-31'
+  value: -477172.3
+  reason: Decrease in funding
+- ga_version_id: GA158972-V4
+  ga_id: GA158972
+  publish_date: '2022-09-05'
+  value: 477172.3
+  reason: Change to End Date

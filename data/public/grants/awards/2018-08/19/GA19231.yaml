@@ -1,0 +1,68 @@
+award:
+  ga_id: GA19231
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied Health and Therapy Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-08-29'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 144859.0
+  variation_value: 164429.67
+  recipient_name: Carers ACT Ltd
+  recipient_abn: '99732929957'
+  recipient_suburb: HOLT
+  recipient_postcode: '2615'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 309288.67000000004
+revisions:
+- ga_version_id: GA19231-V1
+  ga_id: GA19231
+  publish_date: '2019-05-31'
+  value: 2172.9
+  reason: Increase in funding
+- ga_version_id: GA19231-V2
+  ga_id: GA19231
+  publish_date: '2020-08-26'
+  value: 153866.23
+  reason: Change to End Date
+- ga_version_id: GA19231-V3
+  ga_id: GA19231
+  publish_date: '2020-11-10'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA19231-V4
+  ga_id: GA19231
+  publish_date: '2020-11-12'
+  value: 1723.19
+  reason: Increase in funding
+- ga_version_id: GA19231-V5
+  ga_id: GA19231
+  publish_date: '2022-05-26'
+  value: 79931.06
+  reason: Increase in funding
+- ga_version_id: GA19231-V6
+  ga_id: GA19231
+  publish_date: '2022-06-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA19231-V7
+  ga_id: GA19231
+  publish_date: '2022-08-05'
+  value: -73264.81
+  reason: Decrease in funding
+- ga_version_id: GA19231-V8
+  ga_id: GA19231
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

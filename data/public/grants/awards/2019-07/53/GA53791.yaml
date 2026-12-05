@@ -1,0 +1,43 @@
+award:
+  ga_id: GA53791
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 379720.77
+  variation_value: 103495.27
+  recipient_name: Surf Coast Shire Council
+  recipient_abn: '18078461409'
+  recipient_suburb: TORQUAY
+  recipient_postcode: '3228'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 483216.04000000004
+revisions:
+- ga_version_id: GA53791-V1
+  ga_id: GA53791
+  publish_date: '2019-11-18'
+  value: 5695.81
+  reason: Increase in funding
+- ga_version_id: GA53791-V2
+  ga_id: GA53791
+  publish_date: '2020-05-13'
+  value: 97799.46
+  reason: Increase in funding
+- ga_version_id: GA53791-V3
+  ga_id: GA53791
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date

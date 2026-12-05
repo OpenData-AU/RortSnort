@@ -1,0 +1,41 @@
+award:
+  ga_id: GA16795
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2018-05-04'
+  publish_date: '2018-07-26'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 48771.8
+  variation_value: null
+  recipient_name: Northern Area Community and Youth Services Inc
+  recipient_abn: '32035810209'
+  recipient_suburb: DAVOREN PARK
+  recipient_postcode: '5113'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA16795-V1
+  ga_id: GA16795
+  publish_date: '2018-11-07'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA16795-V2
+  ga_id: GA16795
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA16795-V3
+  ga_id: GA16795
+  publish_date: '2020-11-10'
+  value: null
+  reason: Increase in funding

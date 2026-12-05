@@ -1,0 +1,31 @@
+award:
+  ga_id: GA505327
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-08-26'
+  publish_date: '2025-09-05'
+  start_date: '2025-09-01'
+  end_date: '2026-11-30'
+  value: 204114.11
+  variation_value: 67000.0
+  recipient_name: PlayNest Early Learning
+  recipient_abn: '38728609289'
+  recipient_suburb: Holland Park West
+  recipient_postcode: '4121'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 271114.11
+revisions:
+- ga_version_id: GA505327-V1
+  ga_id: GA505327
+  publish_date: '2026-08-17'
+  value: 67000.0
+  reason: Max Cap Increase

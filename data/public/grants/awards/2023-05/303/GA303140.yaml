@@ -1,0 +1,30 @@
+award:
+  ga_id: GA303140
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Stillbirth Activities
+  sub_program: Stillbirth Activities
+  category: Reproductive Health
+  go_id: GO5880
+  selection_process: Open Competitive
+  purpose: Stillbirth Activities
+  approval_date: '2023-03-10'
+  publish_date: '2023-05-19'
+  start_date: '2023-05-17'
+  end_date: '2026-06-30'
+  value: 3530115.6
+  variation_value: 2197480.9
+  recipient_name: Red Nose Limited
+  recipient_abn: '81462345159'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5727596.5
+revisions:
+- ga_version_id: GA303140-V1
+  ga_id: GA303140
+  publish_date: '2026-06-18'
+  value: 2197480.9
+  reason: Change to End Date

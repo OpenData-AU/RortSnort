@@ -1,0 +1,35 @@
+award:
+  ga_id: GA120233
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Business Management
+  sub_program: Growth Grant
+  category: Industry Innovation
+  go_id: GO111
+  selection_process: Demand Driven
+  purpose: A Growth Grant has been awarded to undertake strategic business activities.
+  approval_date: '2020-08-11'
+  publish_date: '2020-09-03'
+  start_date: '2020-08-11'
+  end_date: '2022-01-17'
+  value: 22000.0
+  variation_value: null
+  recipient_name: PFG GROUP VICTORIA PTY LTD
+  recipient_abn: '32628714652'
+  recipient_suburb: MORWELL
+  recipient_postcode: '3840'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3840
+  total_value: null
+revisions:
+- ga_version_id: GA120233-V1
+  ga_id: GA120233
+  publish_date: '2020-10-08'
+  value: null
+  reason: Revised start date
+- ga_version_id: GA120233-V2
+  ga_id: GA120233
+  publish_date: '2021-10-26'
+  value: null
+  reason: Extend end date

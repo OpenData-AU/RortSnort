@@ -1,0 +1,43 @@
+award:
+  ga_id: GA96258
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 8404.2
+  variation_value: 1867.6
+  recipient_name: Myrniong Primary School
+  recipient_abn: '18297726276'
+  recipient_suburb: Myrniong
+  recipient_postcode: '3341'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3341
+  total_value: 10271.800000000001
+revisions:
+- ga_version_id: GA96258-V1
+  ga_id: GA96258
+  publish_date: '2020-09-07'
+  value: 3361.68
+  reason: Additional support payment eligibility
+- ga_version_id: GA96258-V2
+  ga_id: GA96258
+  publish_date: '2020-10-16'
+  value: 2988.16
+  reason: OSHC Extension
+- ga_version_id: GA96258-V3
+  ga_id: GA96258
+  publish_date: '2021-10-06'
+  value: -4482.24
+  reason: Change in Service Eligibility

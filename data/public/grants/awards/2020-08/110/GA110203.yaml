@@ -1,0 +1,31 @@
+award:
+  ga_id: GA110203
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Saluting Their Service Commemorations Grants
+  sub_program: Saluting Their Service Commemorations
+  category: Veterans
+  go_id: GO3172
+  selection_process: Open Competitive
+  purpose: To acknowledge and commemorate the service and sacrifice of the men and
+    women who served Australia and its allies in wars, conflicts and peace operations.
+  approval_date: '2020-05-28'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-07'
+  end_date: '2021-05-27'
+  value: 100000.0
+  variation_value: null
+  recipient_name: Cairns Regional Council
+  recipient_abn: '24310025910'
+  recipient_suburb: PORTSMITH
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA110203-V1
+  ga_id: GA110203
+  publish_date: '2021-09-14'
+  value: null
+  reason: Change to End Date

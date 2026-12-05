@@ -1,0 +1,43 @@
+award:
+  ga_id: GA292464
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Cryptographic Group Actions and Their Applications
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5578
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop innovative techniques to construct cryptographic
+    primitives and explore their applications to secure cloud computing. Cryptographic
+    group actions have recently become a promising candidate for post-quantum cryptography.
+    However, whilst possessing strong mathematical complexity, group actions are still
+    in their infancy, and thus it remains challenging to realise advanced cryptographic
+    constructions. The expected outcomes of this project are new techniques from cryptographic
+    group actions and their applications to secure cloud services. This will provide
+    direct benefits to Australia's Industry 4.0 adoption by enabling advanced technologies
+    developed in Australia in the upcoming era of quantum computers.
+  approval_date: '2023-03-16'
+  publish_date: '2023-03-29'
+  start_date: '2023-03-16'
+  end_date: '2025-12-31'
+  value: 391412.0
+  variation_value: null
+  recipient_name: University of Wollongong
+  recipient_abn: '61060567686'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2522'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2522
+  total_value: null
+revisions:
+- ga_version_id: GA292464-V1
+  ga_id: GA292464
+  publish_date: '2023-11-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA292464-V2
+  ga_id: GA292464
+  publish_date: '2026-04-17'
+  value: null
+  reason: Variation to Grant

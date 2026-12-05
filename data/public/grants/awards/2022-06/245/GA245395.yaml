@@ -1,0 +1,50 @@
+award:
+  ga_id: GA245395
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Mainstream - AOD Treatment
+  sub_program: PHN AOD Transition Funding
+  category: Addiction and Substance Abuse
+  go_id: GO5364
+  selection_process: Closed Non-Competitive
+  purpose: PHN AOD Mainstream - AOD Treatment
+  approval_date: '2022-03-08'
+  publish_date: '2022-06-09'
+  start_date: '2022-06-06'
+  end_date: '2023-06-30'
+  value: 36120.77
+  variation_value: 74733.44
+  recipient_name: HNECC Limited
+  recipient_abn: '51604341362'
+  recipient_suburb: BROADMEADOW
+  recipient_postcode: '2292'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 110854.20999999999
+revisions:
+- ga_version_id: GA245395-V1
+  ga_id: GA245395
+  publish_date: '2023-12-13'
+  value: 18060.38
+  reason: Change to End Date
+- ga_version_id: GA245395-V2
+  ga_id: GA245395
+  publish_date: '2024-03-28'
+  value: 18060.38
+  reason: Increase in funding
+- ga_version_id: GA245395-V3
+  ga_id: GA245395
+  publish_date: '2024-05-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA245395-V4
+  ga_id: GA245395
+  publish_date: '2025-06-26'
+  value: 19077.41
+  reason: Change to End Date
+- ga_version_id: GA245395-V5
+  ga_id: GA245395
+  publish_date: '2026-07-02'
+  value: 19535.27
+  reason: Change to End Date

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA63075
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-07-01'
+  publish_date: '2019-11-21'
+  start_date: '2019-11-01'
+  end_date: '2020-06-30'
+  value: 185932.14
+  variation_value: 291570.31000000006
+  recipient_name: Minda Incorporated
+  recipient_abn: '37020000711'
+  recipient_suburb: NORTH BRIGHTON
+  recipient_postcode: '5048'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 477502.45000000007
+revisions:
+- ga_version_id: GA63075-V1
+  ga_id: GA63075
+  publish_date: '2020-06-02'
+  value: 1894941.46
+  reason: Increase in funding
+- ga_version_id: GA63075-V2
+  ga_id: GA63075
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA63075-V3
+  ga_id: GA63075
+  publish_date: '2020-09-25'
+  value: -1603371.15
+  reason: Decrease in funding

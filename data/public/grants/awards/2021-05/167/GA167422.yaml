@@ -1,0 +1,50 @@
+award:
+  ga_id: GA167422
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2021-04-20'
+  publish_date: '2021-05-27'
+  start_date: '2021-05-26'
+  end_date: '2022-06-30'
+  value: 24916.45
+  variation_value: 267110.32
+  recipient_name: Motor Neurone Disease Association of South Australia Incorporated
+  recipient_abn: '87026807478'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 292026.77
+revisions:
+- ga_version_id: GA167422-V1
+  ga_id: GA167422
+  publish_date: '2022-03-11'
+  value: 20919.1
+  reason: Increase in funding
+- ga_version_id: GA167422-V2
+  ga_id: GA167422
+  publish_date: '2022-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA167422-V3
+  ga_id: GA167422
+  publish_date: '2023-03-20'
+  value: 163218.25
+  reason: Increase in funding
+- ga_version_id: GA167422-V5
+  ga_id: GA167422
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA167422-V6
+  ga_id: GA167422
+  publish_date: '2024-09-11'
+  value: 82972.97
+  reason: Change to End Date

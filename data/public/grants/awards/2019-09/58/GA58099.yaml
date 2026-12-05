@@ -1,0 +1,36 @@
+award:
+  ga_id: GA58099
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Business Management
+  sub_program: Business Growth Grant
+  category: Industry Innovation
+  go_id: GO111
+  selection_process: Demand Driven
+  purpose: A Business Growth Grant has been awarded to undertake strategic business
+    activities.
+  approval_date: '2019-08-26'
+  publish_date: '2019-09-09'
+  start_date: '2019-09-04'
+  end_date: '2021-03-09'
+  value: 13271.5
+  variation_value: 8728.5
+  recipient_name: JACANA MANUFACTURING GROUP PTD LIMITED
+  recipient_abn: '95106495363'
+  recipient_suburb: TAREE SOUTH
+  recipient_postcode: '2430'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2430
+  total_value: 22000.0
+revisions:
+- ga_version_id: GA58099-V1
+  ga_id: GA58099
+  publish_date: '2020-07-21'
+  value: 8728.5
+  reason: Increase contract value
+- ga_version_id: GA58099-V2
+  ga_id: GA58099
+  publish_date: '2020-10-30'
+  value: null
+  reason: Extend end date

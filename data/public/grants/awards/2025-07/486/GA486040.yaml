@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486040
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1298298.1
+  variation_value: 28461.97
+  recipient_name: Bendigo Health
+  recipient_abn: '26875445912'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1326760.07
+revisions:
+- ga_version_id: GA486040-V1
+  ga_id: GA486040
+  publish_date: '2026-01-29'
+  value: 28461.97
+  reason: Increase in funding

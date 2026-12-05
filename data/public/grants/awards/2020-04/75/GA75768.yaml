@@ -1,0 +1,44 @@
+award:
+  ga_id: GA75768
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-04-07'
+  publish_date: '2020-04-23'
+  start_date: '2020-04-08'
+  end_date: '2020-09-30'
+  value: 126600.0
+  variation_value: 45153.08
+  recipient_name: Royal Flying Doctor Service of Australia - South Eastern Section
+  recipient_abn: '86000032422'
+  recipient_suburb: Broken Hill
+  recipient_postcode: '2880'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2880
+  total_value: 171753.08000000002
+revisions:
+- ga_version_id: GA75768-V1
+  ga_id: GA75768
+  publish_date: '2020-09-22'
+  value: null
+  reason: Extension to end date
+- ga_version_id: GA75768-V2
+  ga_id: GA75768
+  publish_date: '2021-04-14'
+  value: 45153.08
+  reason: Increase in value, amended end date

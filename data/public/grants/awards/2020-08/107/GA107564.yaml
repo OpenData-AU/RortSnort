@@ -1,0 +1,40 @@
+award:
+  ga_id: GA107564
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Business Improvement Fund
+  sub_program: Business Improvement Fund
+  category: Aged Care
+  go_id: GO3410
+  selection_process: Targeted or Restricted Competitive
+  purpose: Business Improvement Fund
+  approval_date: '2020-07-08'
+  publish_date: '2020-08-10'
+  start_date: '2020-08-05'
+  end_date: '2021-06-30'
+  value: 309562.0
+  variation_value: 182611.0
+  recipient_name: Echuca Benevolent Society Inc.
+  recipient_abn: '20851915039'
+  recipient_suburb: ECHUCA
+  recipient_postcode: '3564'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 492173.0
+revisions:
+- ga_version_id: GA107564-V1
+  ga_id: GA107564
+  publish_date: '2020-12-17'
+  value: 182611.0
+  reason: Increase in funding
+- ga_version_id: GA107564-V2
+  ga_id: GA107564
+  publish_date: '2021-09-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA107564-V3
+  ga_id: GA107564
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date

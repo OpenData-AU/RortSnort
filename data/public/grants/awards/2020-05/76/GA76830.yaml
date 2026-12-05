@@ -1,0 +1,37 @@
+award:
+  ga_id: GA76830
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2019-02-28'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-15'
+  end_date: '2020-06-30'
+  value: 5686.68
+  variation_value: 11657.7
+  recipient_name: Cerebral Palsy Alliance
+  recipient_abn: '45000062288'
+  recipient_suburb: ALLAMBIE HEIGHTS
+  recipient_postcode: '2100'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17344.38
+revisions:
+- ga_version_id: GA76830-V1
+  ga_id: GA76830
+  publish_date: '2020-05-07'
+  value: 11657.7
+  reason: Increase in funding
+- ga_version_id: GA76830-V2
+  ga_id: GA76830
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date

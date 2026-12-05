@@ -1,0 +1,53 @@
+award:
+  ga_id: GA141004
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Effective and Efficient Data Quality Management for Data Lakes
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to enhance the quality and completeness for data in data
+    lakes by innovative and judicious use of Database and Artificial Intelligence
+    techniques. To achieve the aim, we will develop knowledge-enhanced error correction
+    during data ingestion, flexible and efficient data exploration, and heterogeneity-tolerant
+    scalable data integration solutions. Its significance lies in integrating techniques
+    from both database and artificial intelligence areas to deliver effective solutions
+    for challenging problems in data lakes. The outcome of this project will provide
+    new knowledge in this cutting-edge domain, and provide additional value and immediate
+    benefits to all applications built upon data lakes.
+  approval_date: '2020-12-02'
+  publish_date: '2020-12-08'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 391023.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA141004-V1
+  ga_id: GA141004
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141004-V2
+  ga_id: GA141004
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141004-V3
+  ga_id: GA141004
+  publish_date: '2022-04-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141004-V4
+  ga_id: GA141004
+  publish_date: '2022-05-18'
+  value: null
+  reason: Variation to Grant

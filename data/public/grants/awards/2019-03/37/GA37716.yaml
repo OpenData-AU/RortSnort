@@ -1,0 +1,35 @@
+award:
+  ga_id: GA37716
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Rheumatic Fever
+  sub_program: Indigenous Rheumatic Fever
+  category: Indigenous Health
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Rheumatic Fever Co-ordination Unit
+  approval_date: '2018-11-21'
+  publish_date: '2019-03-29'
+  start_date: '2019-01-07'
+  end_date: '2021-06-30'
+  value: 811140.0
+  variation_value: 178860.0
+  recipient_name: Pika Wiya Health Service Aboriginal Corporation
+  recipient_abn: '81986001126'
+  recipient_suburb: PORT AUGUSTA
+  recipient_postcode: '5700'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 990000.0
+revisions:
+- ga_version_id: GA37716-V1
+  ga_id: GA37716
+  publish_date: '2019-05-13'
+  value: 178860.0
+  reason: Increase in funding
+- ga_version_id: GA37716-V2
+  ga_id: GA37716
+  publish_date: '2021-06-03'
+  value: null
+  reason: Change to End Date

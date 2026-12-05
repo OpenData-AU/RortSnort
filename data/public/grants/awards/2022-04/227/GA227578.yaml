@@ -1,0 +1,41 @@
+award:
+  ga_id: GA227578
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Growing Skilled Wf Quality Home Care
+  sub_program: Growing a skilled Aged Care Workforce to provide quality Home Care
+    Services
+  category: Aged Care
+  go_id: GO4990
+  selection_process: Open Competitive
+  purpose: Growing a skilled Aged Care Workforce to provide quality Home Care Services
+  approval_date: '2022-02-07'
+  publish_date: '2022-04-08'
+  start_date: '2022-04-04'
+  end_date: '2023-06-30'
+  value: 2310000.0
+  variation_value: 804030.7
+  recipient_name: National Aboriginal Community Controlled Health Organisation
+  recipient_abn: '89078949710'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3114030.7
+revisions:
+- ga_version_id: GA227578-V1
+  ga_id: GA227578
+  publish_date: '2022-06-14'
+  value: 804030.7
+  reason: Increase in funding
+- ga_version_id: GA227578-V2
+  ga_id: GA227578
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA227578-V3
+  ga_id: GA227578
+  publish_date: '2024-05-13'
+  value: null
+  reason: Change to End Date

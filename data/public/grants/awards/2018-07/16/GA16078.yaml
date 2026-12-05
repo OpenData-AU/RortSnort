@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16078
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO2869
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 2478254.9
+  variation_value: 630452.9
+  recipient_name: Winnunga Nimmityjah Aboriginal Health and Community Services Ltd
+  recipient_abn: '52618179061'
+  recipient_suburb: NARRABUNDAH
+  recipient_postcode: '2604'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3108707.8
+revisions:
+- ga_version_id: GA16078-V1
+  ga_id: GA16078
+  publish_date: '2022-04-28'
+  value: 630452.9
+  reason: Increase in funding
+- ga_version_id: GA16078-V2
+  ga_id: GA16078
+  publish_date: '2022-06-16'
+  value: null
+  reason: Change to End Date

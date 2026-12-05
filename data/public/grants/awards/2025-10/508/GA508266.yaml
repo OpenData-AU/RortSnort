@@ -1,0 +1,31 @@
+award:
+  ga_id: GA508266
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-10-01'
+  publish_date: '2025-10-03'
+  start_date: '2025-10-03'
+  end_date: '2026-11-30'
+  value: 280214.12
+  variation_value: -241355.37
+  recipient_name: Little Explorers Merrylands
+  recipient_abn: '33623555313'
+  recipient_suburb: Merrylands
+  recipient_postcode: '2160'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 38858.75
+revisions:
+- ga_version_id: GA508266-V1
+  ga_id: GA508266
+  publish_date: '2026-10-09'
+  value: -241355.37
+  reason: Grant Agreement Cancellation - CCS Cancelled Provider

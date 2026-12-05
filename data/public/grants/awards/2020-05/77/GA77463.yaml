@@ -1,0 +1,35 @@
+award:
+  ga_id: GA77463
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program
+  sub_program: Strategic Policy Grant
+  category: Defence
+  go_id: GO2412
+  selection_process: Open Competitive
+  purpose: Strategic Policy Grant
+  approval_date: '2018-12-14'
+  publish_date: '2020-05-09'
+  start_date: '2019-10-08'
+  end_date: '2020-04-30'
+  value: 79530.0
+  variation_value: null
+  recipient_name: University of New South Wales (UNSW) McLaughlin
+  recipient_abn: '57195873179'
+  recipient_suburb: Kensington
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2052
+  total_value: null
+revisions:
+- ga_version_id: GA77463-V1
+  ga_id: GA77463
+  publish_date: '2020-05-25'
+  value: null
+  reason: Correction date
+- ga_version_id: GA77463-V2
+  ga_id: GA77463
+  publish_date: '2023-06-07'
+  value: null
+  reason: Cassie Variation Bulk - June 2023

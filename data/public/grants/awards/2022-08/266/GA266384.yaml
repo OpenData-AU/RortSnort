@@ -1,0 +1,37 @@
+award:
+  ga_id: GA266384
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO5248
+  selection_process: Open Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2022-03-31'
+  publish_date: '2022-08-31'
+  start_date: '2022-08-22'
+  end_date: '2025-06-30'
+  value: 3850000.0
+  variation_value: 2693328.88
+  recipient_name: National Aboriginal Community Controlled Health Organisation
+  recipient_abn: '89078949710'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6543328.88
+revisions:
+- ga_version_id: GA266384-V1
+  ga_id: GA266384
+  publish_date: '2024-05-02'
+  value: 32038.38
+  reason: Increase in funding
+- ga_version_id: GA266384-V2
+  ga_id: GA266384
+  publish_date: '2025-06-05'
+  value: 2661290.5
+  reason: Change to End Date

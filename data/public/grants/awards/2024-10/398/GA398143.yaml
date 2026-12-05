@@ -1,0 +1,44 @@
+award:
+  ga_id: GA398143
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Robust Neural Radiance Fields for Trustworthy 3D Generation
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6506
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to pioneer an innovative 3D generation scheme driven
+    by Neural Radiance Fields (NeRF), enhancing reliability and accuracy. The research
+    endeavors to explore a robust NeRF representation for comprehensive and effective
+    3D object and scene representation, addressing major challenges in 3D generation
+    and taking a significant step towards next-generation 3D GenAI. Anticipated outcomes
+    encompass the development of novel algorithms for robust NeRFs, resulting in a
+    trustworthy 3D model and scene generation AI framework. These advancements are
+    positioned to deliver significant benefits to science, society, and the global
+    economy by facilitating efficient digitalization, immersive visualization, and
+    virtual simulation capabilities.
+  approval_date: '2024-09-27'
+  publish_date: '2024-10-01'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 443331.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA398143-V1
+  ga_id: GA398143
+  publish_date: '2024-11-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA398143-V2
+  ga_id: GA398143
+  publish_date: '2026-02-03'
+  value: null
+  reason: Variation to Grant

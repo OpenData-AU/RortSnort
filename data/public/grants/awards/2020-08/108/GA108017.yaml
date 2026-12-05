@@ -1,0 +1,58 @@
+award:
+  ga_id: GA108017
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-08-16'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 2521.17
+  variation_value: 3305.53
+  recipient_name: Macleod College
+  recipient_abn: '27735076421'
+  recipient_suburb: Macleod
+  recipient_postcode: '3085'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3085
+  total_value: 5826.700000000001
+revisions:
+- ga_version_id: GA108017-V1
+  ga_id: GA108017
+  publish_date: '2020-09-01'
+  value: 336.16
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA108017-V2
+  ga_id: GA108017
+  publish_date: '2020-09-13'
+  value: 672.33
+  reason: Additional support payment eligibility
+- ga_version_id: GA108017-V3
+  ga_id: GA108017
+  publish_date: '2020-09-25'
+  value: 1008.46
+  reason: Additional Viability Support
+- ga_version_id: GA108017-V4
+  ga_id: GA108017
+  publish_date: '2020-09-29'
+  value: 112.06
+  reason: Two Week Extension Victoria
+- ga_version_id: GA108017-V5
+  ga_id: GA108017
+  publish_date: '2020-10-16'
+  value: 1512.7
+  reason: OSHC Extension
+- ga_version_id: GA108017-V6
+  ga_id: GA108017
+  publish_date: '2021-10-08'
+  value: -336.18
+  reason: Change in Service Eligibility

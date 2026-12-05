@@ -1,0 +1,50 @@
+award:
+  ga_id: GA236572
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: A novel physical-digital approach for the assessing a large critical
+    asset
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4564
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to deliver an artificial intelligence-enabled decision-making
+    tool to maintain and manage the floating covers of vast lagoons that treat raw
+    sewage. The cover harvests the biogas released from the anaerobic digestion of
+    sewage for electric power generation that exceeds the plant’s requirement. The
+    approach involves an innovative thermographic technique and exploits transfer
+    learning to adapt neural networks trained on lab-scale and synthetic data to field
+    implementation. The outcome is a machine learning framework to optimise biogas
+    harvesting and renewable energy generation, and to avoid structural failure, that
+    is capable of continuous improvement to take into account improved data and/or
+    modelling capabilities.
+  approval_date: '2022-04-26'
+  publish_date: '2022-05-10'
+  start_date: '2022-04-26'
+  end_date: '2024-12-31'
+  value: 372893.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA236572-V1
+  ga_id: GA236572
+  publish_date: '2023-03-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA236572-V2
+  ga_id: GA236572
+  publish_date: '2023-05-09'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA236572-V3
+  ga_id: GA236572
+  publish_date: '2026-03-10'
+  value: null
+  reason: Variation to Grant

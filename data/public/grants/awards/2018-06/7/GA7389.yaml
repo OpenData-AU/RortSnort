@@ -1,0 +1,32 @@
+award:
+  ga_id: GA7389
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are specialised, therapeutic care services including occupational
+    therapy, physiotherapy and speech therapy that are intended to improve, maintain
+    or slow deterioration of a person�s functional abilities.
+  approval_date: '2018-04-20'
+  publish_date: '2018-06-22'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 131873.25
+  variation_value: 201045.26
+  recipient_name: Sylvanvale Foundation Limited
+  recipient_abn: '33502584264'
+  recipient_suburb: KIRRAWEE
+  recipient_postcode: '2232'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 332918.51
+revisions:
+- ga_version_id: GA7389-V1
+  ga_id: GA7389
+  publish_date: '2020-08-26'
+  value: 201045.26
+  reason: Change to End Date

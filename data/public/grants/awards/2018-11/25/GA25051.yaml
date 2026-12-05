@@ -1,0 +1,48 @@
+award:
+  ga_id: GA25051
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-09-26'
+  publish_date: '2018-11-09'
+  start_date: '2018-11-01'
+  end_date: '2020-06-30'
+  value: 268456.98
+  variation_value: 520070.69
+  recipient_name: Masonic Care Tasmania Inc.
+  recipient_abn: '21590239241'
+  recipient_suburb: NORWOOD
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 788527.6699999999
+revisions:
+- ga_version_id: GA25051-V1
+  ga_id: GA25051
+  publish_date: '2019-03-29'
+  value: 4026.86
+  reason: Increase in funding
+- ga_version_id: GA25051-V2
+  ga_id: GA25051
+  publish_date: '2020-08-26'
+  value: 342179.28
+  reason: Change to End Date
+- ga_version_id: GA25051-V3
+  ga_id: GA25051
+  publish_date: '2022-03-18'
+  value: 173864.55
+  reason: Increase in funding
+- ga_version_id: GA25051-V4
+  ga_id: GA25051
+  publish_date: '2022-05-19'
+  value: null
+  reason: Change to End Date

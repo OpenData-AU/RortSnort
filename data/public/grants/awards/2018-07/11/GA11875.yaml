@@ -1,0 +1,30 @@
+award:
+  ga_id: GA11875
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Brain Cancer Research
+  sub_program: Brain Cancer Research
+  category: Medical Research
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Brain Cancer Research
+  approval_date: '2018-01-15'
+  publish_date: '2018-07-23'
+  start_date: '2018-06-27'
+  end_date: '2023-11-30'
+  value: 5002023.0
+  variation_value: null
+  recipient_name: University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA11875-V1
+  ga_id: GA11875
+  publish_date: '2021-02-01'
+  value: null
+  reason: Decrease in funding

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA256856
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cottage Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-03-15'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-07-31'
+  value: 108236.66
+  variation_value: 231274.68
+  recipient_name: Ourcare Services Limited
+  recipient_abn: '57785849802'
+  recipient_suburb: SINGLETON
+  recipient_postcode: '2330'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 339511.33999999997
+revisions:
+- ga_version_id: GA256856-V1
+  ga_id: GA256856
+  publish_date: '2023-04-20'
+  value: 113648.49
+  reason: Increase in funding
+- ga_version_id: GA256856-V2
+  ga_id: GA256856
+  publish_date: '2023-06-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256856-V3
+  ga_id: GA256856
+  publish_date: '2024-05-17'
+  value: 117626.19
+  reason: Increase in funding
+- ga_version_id: GA256856-V4
+  ga_id: GA256856
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date

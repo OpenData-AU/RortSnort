@@ -1,0 +1,45 @@
+award:
+  ga_id: GA90270
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program (SPGP)
+  sub_program: Strategic Policy Grants
+  category: Defence
+  go_id: GO2981
+  selection_process: Open Competitive
+  purpose: Defence distinguished fellowship
+  approval_date: '2020-04-02'
+  publish_date: '2020-06-30'
+  start_date: '2020-06-22'
+  end_date: '2022-12-15'
+  value: 279248.2
+  variation_value: 601043.0
+  recipient_name: Lowy Institute - Sam Roggeveen
+  recipient_abn: '40102792174'
+  recipient_suburb: Sydney
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 880291.2
+revisions:
+- ga_version_id: GA90270-V1
+  ga_id: GA90270
+  publish_date: '2023-06-02'
+  value: null
+  reason: Bulk upload given from SPGP
+- ga_version_id: GA90270-V2
+  ga_id: GA90270
+  publish_date: '2025-07-23'
+  value: null
+  reason: Variation to end date
+- ga_version_id: GA90270-V3
+  ga_id: GA90270
+  publish_date: '2025-08-22'
+  value: 300521.5
+  reason: Variation to value and end date
+- ga_version_id: GA90270-V4
+  ga_id: GA90270
+  publish_date: '2025-10-30'
+  value: 300521.5
+  reason: Correction to end date and value

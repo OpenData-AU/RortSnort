@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572879
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 1789342.72
+  variation_value: 76870.95
+  recipient_name: Vivability Limited
+  recipient_abn: '75628890237'
+  recipient_suburb: BATHURST
+  recipient_postcode: '2795'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1866213.67
+revisions:
+- ga_version_id: GA572879-V1
+  ga_id: GA572879
+  publish_date: '2026-08-05'
+  value: 76870.95
+  reason: Increase in funding

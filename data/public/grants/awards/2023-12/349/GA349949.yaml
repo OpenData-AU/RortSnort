@@ -1,0 +1,37 @@
+award:
+  ga_id: GA349949
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: CDC Environmental Health
+  sub_program: Health Protection Fund Environmental Health Projects
+  category: Medical Research
+  go_id: GO6320
+  selection_process: One-off/Ad hoc
+  purpose: The projects address key areas of concern in environmental health, including
+    Indigenous education and training, workforce development, sponsorship of annual
+    conferences and management of lead in Australian communities.
+  approval_date: '2023-09-05'
+  publish_date: '2023-12-15'
+  start_date: '2023-12-13'
+  end_date: '2026-06-30'
+  value: 150000.0
+  variation_value: 56086.3
+  recipient_name: Edith Cowan University
+  recipient_abn: '54361485361'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 206086.3
+revisions:
+- ga_version_id: GA349949-V1
+  ga_id: GA349949
+  publish_date: '2025-06-05'
+  value: 2750.0
+  reason: Increase in funding
+- ga_version_id: GA349949-V2
+  ga_id: GA349949
+  publish_date: '2026-10-12'
+  value: 53336.3
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA236217
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-10'
+  start_date: '2022-05-04'
+  end_date: '2022-06-30'
+  value: 1448600.0
+  variation_value: 91700.0
+  recipient_name: Anglican Community Services
+  recipient_abn: '39922848563'
+  recipient_suburb: BAULKHAM HILLS
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1540300.0
+revisions:
+- ga_version_id: GA236217-V1
+  ga_id: GA236217
+  publish_date: '2022-08-31'
+  value: 91700.0
+  reason: Increase in funding
+- ga_version_id: GA236217-V2
+  ga_id: GA236217
+  publish_date: '2022-10-13'
+  value: null
+  reason: Change to End Date

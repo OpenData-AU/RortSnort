@@ -1,0 +1,50 @@
+award:
+  ga_id: GA68668
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Massive Data Reading with Mobile Data Collectors for the Internet of
+    Things
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Internet of Things (IoT) supports the connectivity of almost everything
+    including powerless simple devices (such as radio frequency identification (RFID)
+    tags), making it an indispensable technology for future industry and business.
+    This project is to develop systematic and cost-effective approaches by leveraging
+    existing cellular networks for the connectivity of simple sensors/devices using
+    mobile data collectors (such as smart phones) so that their information becomes
+    available to IoT applications via cellular systems. For example, products’ information
+    stored in RFID tags or power-limited sensors' data can be provided to logistic
+    or IoT applications, respectively, without building dedicated systems via existing
+    cellular systems.
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 360000.0
+  variation_value: null
+  recipient_name: Deakin University
+  recipient_abn: '56721584203'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3220
+  total_value: null
+revisions:
+- ga_version_id: GA68668-V1
+  ga_id: GA68668
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68668-V2
+  ga_id: GA68668
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68668-V3
+  ga_id: GA68668
+  publish_date: '2023-05-03'
+  value: null
+  reason: Variation to Grant

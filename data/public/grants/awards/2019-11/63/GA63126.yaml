@@ -1,0 +1,36 @@
+award:
+  ga_id: GA63126
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Intermediary
+  sub_program: Individual Support Packages - Intermediary
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: 'Intermediary (fund holder): The Intermediary (the Grant Recipient) holds
+    and manages the ISP funds.'
+  approval_date: '2019-08-09'
+  publish_date: '2019-11-21'
+  start_date: '2019-11-01'
+  end_date: '2021-06-30'
+  value: 22658.26
+  variation_value: -17077.41
+  recipient_name: Valued Lives Foundation (Inc)
+  recipient_abn: '95104556536'
+  recipient_suburb: MIDLAND
+  recipient_postcode: '6056'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5580.8499999999985
+revisions:
+- ga_version_id: GA63126-V1
+  ga_id: GA63126
+  publish_date: '2020-03-31'
+  value: -17077.41
+  reason: Decrease in funding
+- ga_version_id: GA63126-V2
+  ga_id: GA63126
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA7365
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Large Residential/Institutions
+  sub_program: Large Residential/Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Large residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate setting of more than
+    20 beds.
+  approval_date: '2018-05-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 459544.06
+  variation_value: 101288.25
+  recipient_name: Royal Rehab
+  recipient_abn: '34000025794'
+  recipient_suburb: RYDE
+  recipient_postcode: '2112'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 560832.31
+revisions:
+- ga_version_id: GA7365-V1
+  ga_id: GA7365
+  publish_date: '2020-08-26'
+  value: 101288.25
+  reason: Change to End Date

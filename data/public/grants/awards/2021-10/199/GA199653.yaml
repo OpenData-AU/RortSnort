@@ -1,0 +1,47 @@
+award:
+  ga_id: GA199653
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Health Workforce Support Activity
+  sub_program: Rural Health Workforce Support Activity
+  category: Health Promotion and Prevention Programs
+  go_id: GO4795
+  selection_process: Closed Non-Competitive
+  purpose: 'The program delivers a range of activities aimed at addressing the maldistribution
+    of the health workforce through the following program elements: Access; Quality;
+    and Sustainability.'
+  approval_date: '2021-09-03'
+  publish_date: '2021-10-27'
+  start_date: '2021-10-22'
+  end_date: '2023-06-30'
+  value: 8250342.65
+  variation_value: 5915776.75
+  recipient_name: Rural Workforce Agency; Victoria Limited
+  recipient_abn: '31081163519'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3005'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14166119.4
+revisions:
+- ga_version_id: GA199653-V1
+  ga_id: GA199653
+  publish_date: '2022-03-31'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA199653-V2
+  ga_id: GA199653
+  publish_date: '2022-04-11'
+  value: 5915776.75
+  reason: Increase in funding
+- ga_version_id: GA199653-V3
+  ga_id: GA199653
+  publish_date: '2022-05-03'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA199653-V4
+  ga_id: GA199653
+  publish_date: '2022-06-28'
+  value: null
+  reason: Change to End Date

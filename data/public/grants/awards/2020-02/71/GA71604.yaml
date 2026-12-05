@@ -1,0 +1,48 @@
+award:
+  ga_id: GA71604
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-17'
+  end_date: '2020-06-30'
+  value: 21010.48
+  variation_value: 61183.68
+  recipient_name: McArthur (SA) Pty Ltd
+  recipient_abn: '97007895703'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 82194.16
+revisions:
+- ga_version_id: GA71604-V1
+  ga_id: GA71604
+  publish_date: '2020-04-20'
+  value: 3722.48
+  reason: Increase in funding
+- ga_version_id: GA71604-V2
+  ga_id: GA71604
+  publish_date: '2020-05-07'
+  value: 58333.66
+  reason: Increase in funding
+- ga_version_id: GA71604-V3
+  ga_id: GA71604
+  publish_date: '2020-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71604-V4
+  ga_id: GA71604
+  publish_date: '2020-08-26'
+  value: -872.46
+  reason: Decrease in funding

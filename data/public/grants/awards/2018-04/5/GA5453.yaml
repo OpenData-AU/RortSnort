@@ -1,0 +1,37 @@
+award:
+  ga_id: GA5453
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-20'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 213233.37
+  variation_value: -42755.34
+  recipient_name: Merrimu Services Inc.
+  recipient_abn: '29902109537'
+  recipient_suburb: BACCHUS MARSH
+  recipient_postcode: '3340'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 170478.03
+revisions:
+- ga_version_id: GA5453-V1
+  ga_id: GA5453
+  publish_date: '2019-02-13'
+  value: -42755.34
+  reason: Decrease in funding
+- ga_version_id: GA5453-V2
+  ga_id: GA5453
+  publish_date: '2019-03-19'
+  value: null
+  reason: Change to End Date

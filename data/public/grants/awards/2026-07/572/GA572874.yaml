@@ -1,0 +1,35 @@
+award:
+  ga_id: GA572874
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 7894786.64
+  variation_value: -2628287.2699999996
+  recipient_name: Royal Rehab
+  recipient_abn: '34000025794'
+  recipient_suburb: RYDE
+  recipient_postcode: '2112'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5266499.37
+revisions:
+- ga_version_id: GA572874-V1
+  ga_id: GA572874
+  publish_date: '2026-09-02'
+  value: 369690.24
+  reason: Increase in funding
+- ga_version_id: GA572874-V2
+  ga_id: GA572874
+  publish_date: '2026-09-17'
+  value: -2997977.51
+  reason: Decrease in funding

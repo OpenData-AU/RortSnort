@@ -1,0 +1,36 @@
+award:
+  ga_id: GA32560
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-11-22'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 34274.42
+  variation_value: 67946.29
+  recipient_name: St. Michaels Association Incorporated
+  recipient_abn: '17850072308'
+  recipient_suburb: NEWSTEAD
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 102220.70999999999
+revisions:
+- ga_version_id: GA32560-V1
+  ga_id: GA32560
+  publish_date: '2019-06-25'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA32560-V2
+  ga_id: GA32560
+  publish_date: '2020-08-26'
+  value: 67946.29
+  reason: Change to End Date

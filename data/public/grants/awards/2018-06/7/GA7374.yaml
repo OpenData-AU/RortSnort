@@ -1,0 +1,47 @@
+award:
+  ga_id: GA7374
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-03-29'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 157866.75
+  variation_value: 195371.39
+  recipient_name: Life Without Barriers
+  recipient_abn: '15101252171'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 353238.14
+revisions:
+- ga_version_id: GA7374-V1
+  ga_id: GA7374
+  publish_date: '2018-12-18'
+  value: 176000.23
+  reason: Increase in funding
+- ga_version_id: GA7374-V2
+  ga_id: GA7374
+  publish_date: '2019-01-18'
+  value: 26387.79
+  reason: Increase in funding
+- ga_version_id: GA7374-V3
+  ga_id: GA7374
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA7374-V4
+  ga_id: GA7374
+  publish_date: '2020-08-26'
+  value: -7016.63
+  reason: Decrease in funding

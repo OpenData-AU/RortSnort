@@ -1,0 +1,36 @@
+award:
+  ga_id: GA84823
+  uuid: null
+  agency: Department of Social Services
+  program: Temporary Viability Support
+  sub_program: Disability Employment Assistance - Temporary Viability Support (Crisis
+    Intervention)
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Temporary Viability Support
+  approval_date: '2020-04-24'
+  publish_date: '2020-06-18'
+  start_date: '2020-06-16'
+  end_date: '2021-03-31'
+  value: 704935.0
+  variation_value: null
+  recipient_name: The Flagstaff Group Limited
+  recipient_abn: '53000551575'
+  recipient_suburb: UNANDERRA
+  recipient_postcode: '2526'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA84823-V1
+  ga_id: GA84823
+  publish_date: '2021-03-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA84823-V2
+  ga_id: GA84823
+  publish_date: '2021-06-23'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,53 @@
+award:
+  ga_id: GA64739
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: An advanced framework for multi-agent strategic interactions
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Communication security protocols and computer algorithms are expressible
+    in terms of strategic interactions between competing agents, which can be analyzed
+    in a  game theory setting. This project will exploit the recent advances in extending
+    this game theory framework to multidimensional spaces, thereby strengthening the
+    theoretical foundations. This will provide new insights into the working of algorithms,
+    potentially improving future secure key distribution. Multi-agent interactions
+    in higher dimensional spaces are considered intractable using traditional matrix
+    methods and this project will build on our exciting new breakthrough showing that
+    such interactions are tractable using geometric multivectors.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 390000.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA64739-V1
+  ga_id: GA64739
+  publish_date: '2021-06-08'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64739-V2
+  ga_id: GA64739
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64739-V3
+  ga_id: GA64739
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64739-V4
+  ga_id: GA64739
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant

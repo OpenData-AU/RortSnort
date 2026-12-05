@@ -1,0 +1,47 @@
+award:
+  ga_id: GA5270
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-13'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 121886.9
+  variation_value: 186233.88999999998
+  recipient_name: Amicus Group Inc.
+  recipient_abn: '35795165583'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 308120.79
+revisions:
+- ga_version_id: GA5270-V1
+  ga_id: GA5270
+  publish_date: '2019-02-26'
+  value: 100438.36
+  reason: Increase in funding
+- ga_version_id: GA5270-V2
+  ga_id: GA5270
+  publish_date: '2020-08-26'
+  value: 95325.29
+  reason: Change to End Date
+- ga_version_id: GA5270-V3
+  ga_id: GA5270
+  publish_date: '2020-12-09'
+  value: -3812.02
+  reason: Decrease in funding
+- ga_version_id: GA5270-V4
+  ga_id: GA5270
+  publish_date: '2021-02-12'
+  value: -5717.74
+  reason: Decrease in funding

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA23175
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-07-01'
+  publish_date: '2018-10-17'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 10595.63
+  variation_value: 158.94
+  recipient_name: Anglican Aged Care Services Group
+  recipient_abn: '60082451992'
+  recipient_suburb: HAWTHORN EAST
+  recipient_postcode: '3123'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10754.57
+revisions:
+- ga_version_id: GA23175-V1
+  ga_id: GA23175
+  publish_date: '2019-03-29'
+  value: 158.94
+  reason: Increase in funding
+- ga_version_id: GA23175-V2
+  ga_id: GA23175
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to Start Date

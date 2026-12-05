@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486122
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 4176959.84
+  variation_value: 195261.89
+  recipient_name: Mid North Coast Local Health District
+  recipient_abn: '57946356658'
+  recipient_suburb: PORT MACQUARIE
+  recipient_postcode: '2444'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4372221.7299999995
+revisions:
+- ga_version_id: GA486122-V1
+  ga_id: GA486122
+  publish_date: '2025-11-21'
+  value: 88290.83
+  reason: Increase in funding
+- ga_version_id: GA486122-V2
+  ga_id: GA486122
+  publish_date: '2026-09-02'
+  value: 45798.45
+  reason: Increase in funding
+- ga_version_id: GA486122-V3
+  ga_id: GA486122
+  publish_date: '2026-11-27'
+  value: 61172.61
+  reason: Increase in funding

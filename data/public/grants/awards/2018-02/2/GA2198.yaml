@@ -1,0 +1,47 @@
+award:
+  ga_id: GA2198
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Charting the human epi-transcriptome
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to use Oxford nanopore technologies and phage display
+    technologies, to obtain quantitative, single-nucleotide resolution maps for any
+    RNA modification of choice. This will allow systematic mapping of RNA modifications
+    for which we currently lack transcriptome-wide maps, as well as investigate the
+    roles, regulation and impact of RNA modifications in proper cellular functioning
+    and cell differentiation. The project will provide significant benefits, such
+    as to the economy by offering a cost-effective alternative to sequencing methods
+    currently used to map DNA and RNA modifications.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2019-12-31'
+  value: 388950.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA2198-V1
+  ga_id: GA2198
+  publish_date: '2020-06-23'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2198-V2
+  ga_id: GA2198
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2198-V3
+  ga_id: GA2198
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA236051
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-05-05'
+  publish_date: '2022-05-09'
+  start_date: '2022-05-05'
+  end_date: '2025-08-30'
+  value: 120780.0
+  variation_value: -10980.0
+  recipient_name: NOTECUBE PTY LTD
+  recipient_abn: '72610914228'
+  recipient_suburb: Willetton
+  recipient_postcode: '6155'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6155
+  total_value: 109800.0
+revisions:
+- ga_version_id: GA236051-V1
+  ga_id: GA236051
+  publish_date: '2022-08-11'
+  value: -10980.0
+  reason: Remove GST from Grant Value

@@ -1,0 +1,34 @@
+award:
+  ga_id: GA298155
+  uuid: null
+  agency: Department of Employment and Workplace Relations
+  program: Australian Apprenticeships Incentives Programme
+  sub_program: Australian Apprenticeships Incentives Programme
+  category: Vocational Training and Apprenticeships
+  go_id: GO90
+  selection_process: Demand Driven
+  purpose: The Australian Apprenticeships Incentives Program offers a range of financial
+    incentives to employers to encourage them to offer employment related opportunities
+    to people undertaking an Australian Apprenticeship. In addition, the Australian
+    Apprenticeships Incentives Program provides support to Australian Apprentices
+    to encourage and support them throughout the duration of their Australian Apprenticeship.
+  approval_date: '2023-01-01'
+  publish_date: '2023-04-28'
+  start_date: '2023-01-01'
+  end_date: '2023-03-31'
+  value: 11008235.19
+  variation_value: -371296.46
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: 10636938.729999999
+revisions:
+- ga_version_id: GA298155-V1
+  ga_id: GA298155
+  publish_date: '2023-08-03'
+  value: -371296.46
+  reason: Grants for this record need to be 3,810 for the number of claims.

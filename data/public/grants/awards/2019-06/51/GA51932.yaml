@@ -1,0 +1,35 @@
+award:
+  ga_id: GA51932
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Interface
+  sub_program: Psychosocial Program Support
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Psychosocial Support Interface
+  approval_date: '2019-03-20'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-21'
+  end_date: '2020-06-30'
+  value: 906328.35
+  variation_value: 125302.76
+  recipient_name: HNECC Limited
+  recipient_abn: '51604341362'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1031631.11
+revisions:
+- ga_version_id: GA51932-V1
+  ga_id: GA51932
+  publish_date: '2020-11-10'
+  value: 125302.76
+  reason: Increase in funding
+- ga_version_id: GA51932-V2
+  ga_id: GA51932
+  publish_date: '2020-12-24'
+  value: null
+  reason: Change to End Date

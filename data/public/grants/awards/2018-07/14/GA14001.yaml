@@ -1,0 +1,68 @@
+award:
+  ga_id: GA14001
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 26952.48
+  variation_value: 133561.7
+  recipient_name: Orange City Council
+  recipient_abn: '85985402386'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 160514.18000000002
+revisions:
+- ga_version_id: GA14001-V1
+  ga_id: GA14001
+  publish_date: '2019-03-19'
+  value: 404.28
+  reason: Increase in funding
+- ga_version_id: GA14001-V2
+  ga_id: GA14001
+  publish_date: '2020-08-26'
+  value: 28628.36
+  reason: Change to End Date
+- ga_version_id: GA14001-V3
+  ga_id: GA14001
+  publish_date: '2022-04-12'
+  value: 32277.0
+  reason: Increase in funding
+- ga_version_id: GA14001-V4
+  ga_id: GA14001
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14001-V5
+  ga_id: GA14001
+  publish_date: '2023-04-05'
+  value: 35504.7
+  reason: Increase in funding
+- ga_version_id: GA14001-V6
+  ga_id: GA14001
+  publish_date: '2023-06-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14001-V7
+  ga_id: GA14001
+  publish_date: '2024-05-29'
+  value: 36747.36
+  reason: Increase in funding
+- ga_version_id: GA14001-V8
+  ga_id: GA14001
+  publish_date: '2024-09-02'
+  value: null
+  reason: Change to End Date

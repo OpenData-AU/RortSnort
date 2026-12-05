@@ -1,0 +1,41 @@
+award:
+  ga_id: GA268990
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC 1st Nation NATSIFACP Rebuild Upgrade
+  sub_program: RC 1st Nation NATSIFACP rebuild upgrade
+  category: Aged Care
+  go_id: GO5583
+  selection_process: Targeted or Restricted Competitive
+  purpose: Royal Commission - More equitable access to Aged Care for First Nations
+    People and Special Needs Groups
+  approval_date: '2022-06-23'
+  publish_date: '2022-10-10'
+  start_date: '2022-10-01'
+  end_date: '2025-06-30'
+  value: 35107160.0
+  variation_value: 1650000.0
+  recipient_name: Wami Kata Old Folks Home Incorporated
+  recipient_abn: '96639706887'
+  recipient_suburb: PORT AUGUSTA
+  recipient_postcode: '5700'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 36757160.0
+revisions:
+- ga_version_id: GA268990-V1
+  ga_id: GA268990
+  publish_date: '2024-03-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA268990-V2
+  ga_id: GA268990
+  publish_date: '2024-12-05'
+  value: 1650000.0
+  reason: Increase in funding
+- ga_version_id: GA268990-V3
+  ga_id: GA268990
+  publish_date: '2025-02-11'
+  value: null
+  reason: Change to End Date

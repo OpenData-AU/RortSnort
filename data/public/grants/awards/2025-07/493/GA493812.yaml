@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493812
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-09'
+  end_date: '2027-07-31'
+  value: 37760.9
+  variation_value: 1368.56
+  recipient_name: Jandowae Meals on Wheels Association Incorporated
+  recipient_abn: '57014622438'
+  recipient_suburb: JANDOWAE
+  recipient_postcode: '4410'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 39129.46
+revisions:
+- ga_version_id: GA493812-V1
+  ga_id: GA493812
+  publish_date: '2026-01-21'
+  value: 827.82
+  reason: Increase in funding
+- ga_version_id: GA493812-V2
+  ga_id: GA493812
+  publish_date: '2026-11-27'
+  value: 540.74
+  reason: Increase in funding

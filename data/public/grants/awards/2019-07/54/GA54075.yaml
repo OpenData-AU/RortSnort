@@ -1,0 +1,68 @@
+award:
+  ga_id: GA54075
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 285557.44
+  variation_value: 889285.89
+  recipient_name: City of Boroondara
+  recipient_abn: '83441314965'
+  recipient_suburb: CAMBERWELL
+  recipient_postcode: '3124'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1174843.33
+revisions:
+- ga_version_id: GA54075-V1
+  ga_id: GA54075
+  publish_date: '2019-11-18'
+  value: 4283.36
+  reason: Increase in funding
+- ga_version_id: GA54075-V2
+  ga_id: GA54075
+  publish_date: '2019-12-19'
+  value: -41169.89
+  reason: Decrease in funding
+- ga_version_id: GA54075-V3
+  ga_id: GA54075
+  publish_date: '2020-05-07'
+  value: 424807.51
+  reason: Increase in funding
+- ga_version_id: GA54075-V4
+  ga_id: GA54075
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54075-V5
+  ga_id: GA54075
+  publish_date: '2022-05-24'
+  value: 234447.0
+  reason: Increase in funding
+- ga_version_id: GA54075-V6
+  ga_id: GA54075
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54075-V7
+  ga_id: GA54075
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54075-V8
+  ga_id: GA54075
+  publish_date: '2024-05-17'
+  value: 266917.91
+  reason: Change to End Date

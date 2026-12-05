@@ -1,0 +1,43 @@
+award:
+  ga_id: GA145036
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme - Accelerating Commercialisation
+  sub_program: The commercial validation of a pre-harvest yield estimation system
+  category: Business Development
+  go_id: GO110
+  selection_process: Open Non-competitive
+  purpose: Green Atlas has developed a fast, accurate and long-range yield forecasting
+    device for use with agricultural fixed crops. This innovative solution will provide
+    growers and other supply-chain partners with highly accurate yield forecasts which
+    in turn will enable greater efficiencies in the utilisation of harvest labour,
+    equipment and supply-chain organisation. Accelerating Commercialisation support
+    will be used to help Green Atlas finalise the manufacture of their product prototypes,
+    run commercial trials in Almond, Avocado and Kiwifruit crops in order to prove
+    the benefits of their technology to the Australian and international agricultural
+    industry.
+  approval_date: '2020-12-09'
+  publish_date: '2020-12-23'
+  start_date: '2020-12-16'
+  end_date: '2022-06-09'
+  value: 429044.0
+  variation_value: 42856.0
+  recipient_name: GREEN ATLAS PTY LTD
+  recipient_abn: '49627234842'
+  recipient_suburb: OATLEY
+  recipient_postcode: '2223'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2015
+  total_value: 471900.0
+revisions:
+- ga_version_id: GA145036-V1
+  ga_id: GA145036
+  publish_date: '2021-08-04'
+  value: null
+  reason: Correction of end date
+- ga_version_id: GA145036-V2
+  ga_id: GA145036
+  publish_date: '2021-12-20'
+  value: 42856.0
+  reason: Correction to grantee location address

@@ -1,0 +1,53 @@
+award:
+  ga_id: GA257392
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: CDC Sexually Transmissible Infections - Education and Preventions
+  sub_program: Blood Borne Viruses and Sexually Transmissible Disease Control Program
+    - Hepatitis C Education and Prevention
+  category: Public Health and Safety
+  go_id: GO5517
+  selection_process: Closed Non-Competitive
+  purpose: Reduce the morbidity, mortality and transmission of STIs, reduce the personal
+    and social impact of STIs with particular emphasis on Aboriginal and Torres Strait
+    Islander people in rural and remote areas.
+  approval_date: '2022-03-23'
+  publish_date: '2022-07-08'
+  start_date: '2022-07-01'
+  end_date: '2026-06-30'
+  value: 2500000.8
+  variation_value: 7695075.3
+  recipient_name: Australian Federation of Aids Organisations Limited
+  recipient_abn: '91708310631'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10195076.1
+revisions:
+- ga_version_id: GA257392-V1
+  ga_id: GA257392
+  publish_date: '2022-11-21'
+  value: 550000.0
+  reason: Increase in funding
+- ga_version_id: GA257392-V2
+  ga_id: GA257392
+  publish_date: '2023-12-04'
+  value: 825000.0
+  reason: Increase in funding
+- ga_version_id: GA257392-V3
+  ga_id: GA257392
+  publish_date: '2024-09-15'
+  value: 2322100.0
+  reason: Increase in funding
+- ga_version_id: GA257392-V4
+  ga_id: GA257392
+  publish_date: '2025-10-02'
+  value: 385000.0
+  reason: Increase in funding
+- ga_version_id: GA257392-V5
+  ga_id: GA257392
+  publish_date: '2026-06-25'
+  value: 3612975.3
+  reason: Change to End Date

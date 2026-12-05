@@ -1,0 +1,53 @@
+award:
+  ga_id: GA19600
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-01-24'
+  publish_date: '2018-09-03'
+  start_date: '2018-06-21'
+  end_date: '2018-06-21'
+  value: 80854.95
+  variation_value: 209925.09999999998
+  recipient_name: The Corporation of the Trustees of the Roman Catholic Archdiocese
+    of Brisbane
+  recipient_abn: '35020644975'
+  recipient_suburb: STONES CORNER
+  recipient_postcode: '4120'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 290780.05
+revisions:
+- ga_version_id: GA19600-V1
+  ga_id: GA19600
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA19600-V2
+  ga_id: GA19600
+  publish_date: '2018-12-18'
+  value: 104585.15
+  reason: Increase in funding
+- ga_version_id: GA19600-V3
+  ga_id: GA19600
+  publish_date: '2019-01-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA19600-V4
+  ga_id: GA19600
+  publish_date: '2020-08-26'
+  value: 118856.12
+  reason: Change to End Date
+- ga_version_id: GA19600-V5
+  ga_id: GA19600
+  publish_date: '2020-12-10'
+  value: -13516.17
+  reason: Decrease in funding

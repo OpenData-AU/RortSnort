@@ -1,0 +1,37 @@
+award:
+  ga_id: GA72766
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2019-10-01'
+  publish_date: '2020-03-19'
+  start_date: '2020-03-09'
+  end_date: '2020-06-30'
+  value: 235672.57
+  variation_value: 322085.84
+  recipient_name: CRANES Community Support Programs Limited
+  recipient_abn: '16158701912'
+  recipient_suburb: GRAFTON
+  recipient_postcode: '2460'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 557758.41
+revisions:
+- ga_version_id: GA72766-V1
+  ga_id: GA72766
+  publish_date: '2020-04-22'
+  value: 322085.84
+  reason: Increase in funding
+- ga_version_id: GA72766-V2
+  ga_id: GA72766
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date

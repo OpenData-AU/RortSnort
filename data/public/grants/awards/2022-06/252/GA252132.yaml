@@ -1,0 +1,32 @@
+award:
+  ga_id: GA252132
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-06-03'
+  publish_date: '2022-06-22'
+  start_date: '2022-06-03'
+  end_date: '2025-08-30'
+  value: 57915.55
+  variation_value: -5265.05
+  recipient_name: J GRIFFITH AND B WOODMASON
+  recipient_abn: '20136063493'
+  recipient_suburb: Collingwood
+  recipient_postcode: '3066'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3066
+  total_value: 52650.5
+revisions:
+- ga_version_id: GA252132-V1
+  ga_id: GA252132
+  publish_date: '2022-08-11'
+  value: -5265.05
+  reason: Remove GST from Grant Value

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA138591
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Robotic Perception with Unconventional Sensors
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: Autonomy in robotic systems currently relies on conventional sensors such
+    as lasers and cameras. Alternative sensing modalities as in the case of active
+    electromagnetic sensors are commonly used to detect flaws, cracks and assess infrastructure’s
+    integrity, however, fundamental research questions preclude their use for robotic
+    perception. This project will develop the theory and algorithms to enable perception
+    tasks such as localisation, mapping and recognition with unconventional sensors.
+    The outcomes of this research have the potential to improve the effectiveness
+    of critical civil infrastructure maintenance technology through accurate and reliable
+    inspections, and the reduced need for human intervention.
+  approval_date: '2020-11-24'
+  publish_date: '2020-11-25'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 377827.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA138591-V1
+  ga_id: GA138591
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138591-V2
+  ga_id: GA138591
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138591-V3
+  ga_id: GA138591
+  publish_date: '2022-05-18'
+  value: null
+  reason: Variation to Grant

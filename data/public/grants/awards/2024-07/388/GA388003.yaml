@@ -1,0 +1,40 @@
+award:
+  ga_id: GA388003
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Digital MH Services Noncompetitive
+  sub_program: Digital Mental Health Services Noncompetitive
+  category: Mental Health
+  go_id: GO6839
+  selection_process: Closed Non-Competitive
+  purpose: Digital Mental Health Services Noncompetitive
+  approval_date: '2024-04-16'
+  publish_date: '2024-07-30'
+  start_date: '2024-07-22'
+  end_date: '2028-06-30'
+  value: 38720000.0
+  variation_value: 3752936.0
+  recipient_name: Yourtown
+  recipient_abn: '11102379386'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 42472936.0
+revisions:
+- ga_version_id: GA388003-V1
+  ga_id: GA388003
+  publish_date: '2025-04-09'
+  value: 2035000.0
+  reason: Increase in funding
+- ga_version_id: GA388003-V2
+  ga_id: GA388003
+  publish_date: '2025-06-26'
+  value: 724636.0
+  reason: Increase in funding
+- ga_version_id: GA388003-V3
+  ga_id: GA388003
+  publish_date: '2026-01-07'
+  value: 993300.0
+  reason: Increase in funding

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA59520
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-21'
+  start_date: '2019-10-15'
+  end_date: '2020-06-30'
+  value: 120197.0
+  variation_value: 60999.969999999994
+  recipient_name: Meals on Wheels (S.A.) Incorporated
+  recipient_abn: '76069457196'
+  recipient_suburb: HILTON
+  recipient_postcode: '5033'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 181196.97
+revisions:
+- ga_version_id: GA59520-V1
+  ga_id: GA59520
+  publish_date: '2020-04-20'
+  value: 246073.91
+  reason: Increase in funding
+- ga_version_id: GA59520-V2
+  ga_id: GA59520
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA59520-V3
+  ga_id: GA59520
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA59520-V4
+  ga_id: GA59520
+  publish_date: '2020-11-11'
+  value: -185075.04
+  reason: Decrease in funding
+- ga_version_id: GA59520-V5
+  ga_id: GA59520
+  publish_date: '2020-12-18'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,53 @@
+award:
+  ga_id: GA97375
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-22'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 1414.08
+  variation_value: 1005.5699999999999
+  recipient_name: OUTLETS CO-OPERATIVE NEIGHBOURHOOD HOUSE LIMITED
+  recipient_abn: '34587164944'
+  recipient_suburb: Newport
+  recipient_postcode: '3015'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3015
+  total_value: 2419.6499999999996
+revisions:
+- ga_version_id: GA97375-V1
+  ga_id: GA97375
+  publish_date: '2020-09-01'
+  value: 188.54
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA97375-V2
+  ga_id: GA97375
+  publish_date: '2020-09-07'
+  value: 942.72
+  reason: Additional support payment eligibility
+- ga_version_id: GA97375-V3
+  ga_id: GA97375
+  publish_date: '2020-09-29'
+  value: 62.85
+  reason: Two Week Extension Victoria
+- ga_version_id: GA97375-V4
+  ga_id: GA97375
+  publish_date: '2020-10-16'
+  value: 754.18
+  reason: Low Charged Hours
+- ga_version_id: GA97375-V5
+  ga_id: GA97375
+  publish_date: '2021-10-06'
+  value: -942.72
+  reason: Change in Service Eligibility

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA199636
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-10-27'
+  start_date: '2021-10-20'
+  end_date: '2022-12-31'
+  value: 412322.37
+  variation_value: 365859.68
+  recipient_name: Kaloma Support Services Pty Ltd
+  recipient_abn: '63647700365'
+  recipient_suburb: WYNYARD
+  recipient_postcode: '7325'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 778182.05
+revisions:
+- ga_version_id: GA199636-V1
+  ga_id: GA199636
+  publish_date: '2022-08-04'
+  value: 8903.53
+  reason: Increase in funding
+- ga_version_id: GA199636-V2
+  ga_id: GA199636
+  publish_date: '2022-11-01'
+  value: 347664.97
+  reason: Increase in funding
+- ga_version_id: GA199636-V3
+  ga_id: GA199636
+  publish_date: '2022-12-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA199636-V4
+  ga_id: GA199636
+  publish_date: '2023-07-31'
+  value: 9291.18
+  reason: Increase in funding

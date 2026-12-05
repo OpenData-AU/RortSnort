@@ -1,0 +1,32 @@
+award:
+  ga_id: GA578886
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Enroute Scheme
+  sub_program: Enroute Scheme
+  category: Transport
+  go_id: GO6105
+  selection_process: Demand Driven
+  purpose: To provide financial assistance to certain air service operators in respect
+    of the cost of enroute charges imposed by Airservices Australia.
+  approval_date: '2026-08-21'
+  publish_date: '2026-09-04'
+  start_date: '2026-09-04'
+  end_date: '2027-11-30'
+  value: 225000.0
+  variation_value: null
+  recipient_name: Regional Express Pty Ltd
+  recipient_abn: '46101325642'
+  recipient_suburb: MASCOT
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA578886-V1
+  ga_id: GA578886
+  publish_date: '2026-11-05'
+  value: null
+  reason: Amending End Date to match Activity End Date on Agreement

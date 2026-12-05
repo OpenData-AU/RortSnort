@@ -1,0 +1,30 @@
+award:
+  ga_id: GA76766
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Emergency Food Services
+  approval_date: '2020-04-08'
+  publish_date: '2020-05-06'
+  start_date: '2020-05-01'
+  end_date: '2021-06-30'
+  value: 6999.84
+  variation_value: null
+  recipient_name: Hay Shire Council
+  recipient_abn: '84075604155'
+  recipient_suburb: HAY
+  recipient_postcode: '2711'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA76766-V1
+  ga_id: GA76766
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

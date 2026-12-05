@@ -1,0 +1,30 @@
+award:
+  ga_id: GA78816
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-14'
+  end_date: '2020-10-31'
+  value: 69173.01
+  variation_value: null
+  recipient_name: Milife-Victoria Inc.
+  recipient_abn: '36405794753'
+  recipient_suburb: FRANKSTON
+  recipient_postcode: '3199'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA78816-V1
+  ga_id: GA78816
+  publish_date: '2020-10-23'
+  value: null
+  reason: Change to End Date

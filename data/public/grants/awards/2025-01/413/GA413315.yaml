@@ -1,0 +1,44 @@
+award:
+  ga_id: GA413315
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: DHDA Information Linkages and Capacity Building - Individual Capacity Building
+    2024-25
+  sub_program: Information, Linkages and Capacity Building - Individual Capacity Building
+    2024-25
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: ICB seeks to enable access to services activities such as peer support
+    and self-advocacy, mentoring and  other skills building for people with disability,
+    carers and families.
+  approval_date: '2024-09-27'
+  publish_date: '2025-01-21'
+  start_date: '2025-01-02'
+  end_date: '2025-06-30'
+  value: 643500.0
+  variation_value: 415186.2
+  recipient_name: Down Syndrome Association of New South Wales Inc
+  recipient_abn: '39023586389'
+  recipient_suburb: TOONGABBIE
+  recipient_postcode: '2146'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1058686.2
+revisions:
+- ga_version_id: GA413315-V1
+  ga_id: GA413315
+  publish_date: '2025-07-17'
+  value: 643500.0
+  reason: Change to End Date
+- ga_version_id: GA413315-V2
+  ga_id: GA413315
+  publish_date: '2025-09-17'
+  value: 29086.2
+  reason: Increase in funding
+- ga_version_id: GA413315-V3
+  ga_id: GA413315
+  publish_date: '2026-01-07'
+  value: -257400.0
+  reason: Decrease in funding

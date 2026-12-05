@@ -1,0 +1,38 @@
+award:
+  ga_id: GA16160
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 119172.82
+  variation_value: 272798.69
+  recipient_name: Liverpool Plains Shire Council
+  recipient_abn: '97810717370'
+  recipient_suburb: QUIRINDI
+  recipient_postcode: '2343'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 391971.51
+revisions:
+- ga_version_id: GA16160-V1
+  ga_id: GA16160
+  publish_date: '2019-03-19'
+  value: 1787.6
+  reason: Increase in funding
+- ga_version_id: GA16160-V2
+  ga_id: GA16160
+  publish_date: '2020-08-26'
+  value: 271011.09
+  reason: Change to End Date

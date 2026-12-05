@@ -1,0 +1,43 @@
+award:
+  ga_id: GA350732
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Data Privacy Protection in Wireless Sensor Networks
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to explore a comprehensive solution for the protection
+    of privacy-sensitive data in wireless sensor networks (WSNs) that are vulnerable
+    to hacking. The project expects to use an innovative approach involving multiple
+    data servers to protect sensor data privacy from data collection to data access
+    and analysis. Expected outcomes of this project include new security and privacy
+    models for WSNs in the setting of multiple servers, new secure protocols, privacy-preserving
+    access control and data analysis protocols, and a prototype of a privacy-preserving
+    WSN system. This should provide significant benefits, such as improved security
+    of sensitive data in the healthcare system, military, utilities and telecommunications.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 468294.0
+  variation_value: null
+  recipient_name: RMIT University
+  recipient_abn: '49781030034'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA350732-V1
+  ga_id: GA350732
+  publish_date: '2025-06-03'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA350732-V2
+  ga_id: GA350732
+  publish_date: '2025-08-27'
+  value: null
+  reason: Variation to Grant

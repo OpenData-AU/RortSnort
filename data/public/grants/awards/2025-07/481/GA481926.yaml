@@ -1,0 +1,37 @@
+award:
+  ga_id: GA481926
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Flexible Mental Health
+  sub_program: PHN Flexible Mental Health
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: PHNs plan and commission regionally appropriate primary mental health services
+    to address the prioritised primary mental health care needs in their community,
+    and improve the efficiency effectiveness and coordination of care.
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-06-30'
+  value: 15613945.75
+  variation_value: 15027971.64
+  recipient_name: Darling Downs and West Moreton Primary Health Network Limited
+  recipient_abn: '51605975602'
+  recipient_suburb: TOOWOOMBA
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 30641917.39
+revisions:
+- ga_version_id: GA481926-V1
+  ga_id: GA481926
+  publish_date: '2026-07-02'
+  value: 15161798.74
+  reason: Change to End Date
+- ga_version_id: GA481926-V2
+  ga_id: GA481926
+  publish_date: '2026-11-20'
+  value: -133827.1
+  reason: Decrease in funding

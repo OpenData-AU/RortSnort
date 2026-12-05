@@ -1,0 +1,37 @@
+award:
+  ga_id: GA7528
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2017-07-19'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 154269.74
+  variation_value: 428810.04000000004
+  recipient_name: Nexus Inc
+  recipient_abn: '71925635744'
+  recipient_suburb: DOWSING POINT
+  recipient_postcode: '7010'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 583079.78
+revisions:
+- ga_version_id: GA7528-V1
+  ga_id: GA7528
+  publish_date: '2019-03-19'
+  value: 127465.53
+  reason: Increase in funding
+- ga_version_id: GA7528-V2
+  ga_id: GA7528
+  publish_date: '2020-08-26'
+  value: 301344.51
+  reason: Change to End Date

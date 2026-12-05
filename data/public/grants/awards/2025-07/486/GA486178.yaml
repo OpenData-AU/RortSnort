@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486178
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 252002.43
+  variation_value: 11780.45
+  recipient_name: Paupiyala Tjarutja Aboriginal Corporation
+  recipient_abn: '20304504408'
+  recipient_suburb: EAST PERTH
+  recipient_postcode: '6004'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 263782.88
+revisions:
+- ga_version_id: GA486178-V1
+  ga_id: GA486178
+  publish_date: '2025-11-21'
+  value: 5326.72
+  reason: Increase in funding
+- ga_version_id: GA486178-V2
+  ga_id: GA486178
+  publish_date: '2026-09-02'
+  value: 2763.09
+  reason: Increase in funding
+- ga_version_id: GA486178-V3
+  ga_id: GA486178
+  publish_date: '2026-11-27'
+  value: 3690.64
+  reason: Increase in funding

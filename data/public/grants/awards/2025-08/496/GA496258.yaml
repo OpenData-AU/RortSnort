@@ -1,0 +1,31 @@
+award:
+  ga_id: GA496258
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-08'
+  publish_date: '2025-08-06'
+  start_date: '2025-08-05'
+  end_date: '2026-11-30'
+  value: 201456.16
+  variation_value: 100024.93
+  recipient_name: Farran Street Quality Child Care Centre
+  recipient_abn: '67094303938'
+  recipient_suburb: Lane Cove North
+  recipient_postcode: '2066'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 301481.08999999997
+revisions:
+- ga_version_id: GA496258-V1
+  ga_id: GA496258
+  publish_date: '2026-01-13'
+  value: 100024.93
+  reason: Additional services resulting in increase to funding

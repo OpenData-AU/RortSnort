@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484370
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 636048.74
+  variation_value: -311350.08
+  recipient_name: Frankston City Council
+  recipient_abn: '49454768065'
+  recipient_suburb: FRANKSTON
+  recipient_postcode: '3199'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 324698.66
+revisions:
+- ga_version_id: GA484370-V1
+  ga_id: GA484370
+  publish_date: '2026-02-04'
+  value: 13943.79
+  reason: Increase in funding
+- ga_version_id: GA484370-V2
+  ga_id: GA484370
+  publish_date: '2026-05-20'
+  value: -325293.87
+  reason: Decrease in funding

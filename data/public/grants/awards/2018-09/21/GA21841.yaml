@@ -1,0 +1,40 @@
+award:
+  ga_id: GA21841
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2018-05-31'
+  publish_date: '2018-09-18'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 6168.02
+  variation_value: 12802.490000000002
+  recipient_name: Life Without Barriers
+  recipient_abn: '15101252171'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18970.510000000002
+revisions:
+- ga_version_id: GA21841-V1
+  ga_id: GA21841
+  publish_date: '2019-03-29'
+  value: 6322.22
+  reason: Increase in funding
+- ga_version_id: GA21841-V2
+  ga_id: GA21841
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA21841-V3
+  ga_id: GA21841
+  publish_date: '2020-08-26'
+  value: 6480.27
+  reason: Change to End Date

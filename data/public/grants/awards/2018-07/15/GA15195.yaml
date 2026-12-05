@@ -1,0 +1,68 @@
+award:
+  ga_id: GA15195
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 21178.74
+  variation_value: 40814.63
+  recipient_name: South Eastern Nursing & Home Care Association Inc
+  recipient_abn: '11400505189'
+  recipient_suburb: SORELL
+  recipient_postcode: '7172'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 61993.369999999995
+revisions:
+- ga_version_id: GA15195-V1
+  ga_id: GA15195
+  publish_date: '2019-05-13'
+  value: 317.68
+  reason: Increase in funding
+- ga_version_id: GA15195-V2
+  ga_id: GA15195
+  publish_date: '2020-08-26'
+  value: 22495.64
+  reason: Change to End Date
+- ga_version_id: GA15195-V3
+  ga_id: GA15195
+  publish_date: '2020-10-23'
+  value: 222.83
+  reason: Increase in funding
+- ga_version_id: GA15195-V4
+  ga_id: GA15195
+  publish_date: '2022-03-18'
+  value: 11656.41
+  reason: Increase in funding
+- ga_version_id: GA15195-V5
+  ga_id: GA15195
+  publish_date: '2022-05-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15195-V6
+  ga_id: GA15195
+  publish_date: '2023-03-28'
+  value: 12239.24
+  reason: Increase in funding
+- ga_version_id: GA15195-V7
+  ga_id: GA15195
+  publish_date: '2023-05-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15195-V8
+  ga_id: GA15195
+  publish_date: '2023-12-04'
+  value: -6117.17
+  reason: Decrease in funding

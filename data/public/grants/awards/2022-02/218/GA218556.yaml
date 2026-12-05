@@ -1,0 +1,46 @@
+award:
+  ga_id: GA218556
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Equally Well Program
+  sub_program: Equally Well Program
+  category: Mental Health
+  go_id: GO5185
+  selection_process: Closed Non-Competitive
+  purpose: The Equally Well program supports medical practitioners to promote improvements
+    to the physical health of those living with a mental illness.
+  approval_date: '2021-12-09'
+  publish_date: '2022-02-21'
+  start_date: '2022-02-18'
+  end_date: '2024-06-30'
+  value: 1872000.0
+  variation_value: 1996000.0
+  recipient_name: Charles Sturt University
+  recipient_abn: '83878708551'
+  recipient_suburb: BATHURST
+  recipient_postcode: '2795'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3868000.0
+revisions:
+- ga_version_id: GA218556-V1
+  ga_id: GA218556
+  publish_date: '2024-03-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA218556-V2
+  ga_id: GA218556
+  publish_date: '2024-05-02'
+  value: 300000.0
+  reason: Increase in funding
+- ga_version_id: GA218556-V3
+  ga_id: GA218556
+  publish_date: '2024-09-20'
+  value: 1015000.0
+  reason: Change to End Date
+- ga_version_id: GA218556-V4
+  ga_id: GA218556
+  publish_date: '2026-06-10'
+  value: 681000.0
+  reason: Change to End Date

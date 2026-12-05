@@ -1,0 +1,40 @@
+award:
+  ga_id: GA73203
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug CHHP Projects
+  sub_program: Alcohol and Other Drug CHHP Projects
+  category: Addiction and Substance Abuse
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Alcohol and Other Drug CHHP Projects
+  approval_date: '2019-12-05'
+  publish_date: '2020-03-31'
+  start_date: '2020-03-30'
+  end_date: '2021-07-30'
+  value: 3300000.0
+  variation_value: null
+  recipient_name: Dubbo Regional Council
+  recipient_abn: '53539070928'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA73203-V1
+  ga_id: GA73203
+  publish_date: '2021-04-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA73203-V2
+  ga_id: GA73203
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA73203-V3
+  ga_id: GA73203
+  publish_date: '2026-08-25'
+  value: null
+  reason: Removal of Designated Use Period requirements

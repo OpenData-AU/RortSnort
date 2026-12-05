@@ -1,0 +1,31 @@
+award:
+  ga_id: GA7378
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-04-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 39658.22
+  variation_value: 66175.75
+  recipient_name: Homeplace Living Supports Incorporated
+  recipient_abn: '67505353553'
+  recipient_suburb: WOODVILLE
+  recipient_postcode: '5011'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 105833.97
+revisions:
+- ga_version_id: GA7378-V1
+  ga_id: GA7378
+  publish_date: '2020-08-26'
+  value: 66175.75
+  reason: Change to End Date

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA504826
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-08-21'
+  publish_date: '2025-08-29'
+  start_date: '2025-08-25'
+  end_date: '2026-11-30'
+  value: 158341.67
+  variation_value: 28000.0
+  recipient_name: Kimmba Bilingual Early Learning Centre
+  recipient_abn: '43284373010'
+  recipient_suburb: Balaclava
+  recipient_postcode: '3183'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 186341.67
+revisions:
+- ga_version_id: GA504826-V1
+  ga_id: GA504826
+  publish_date: '2026-09-03'
+  value: 28000.0
+  reason: Updates to Maximum Cap values

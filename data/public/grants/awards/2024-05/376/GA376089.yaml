@@ -1,0 +1,31 @@
+award:
+  ga_id: GA376089
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO6557
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2024-03-28'
+  publish_date: '2024-05-24'
+  start_date: '2024-05-22'
+  end_date: '2024-06-28'
+  value: 456050.0
+  variation_value: 3350.0
+  recipient_name: Australian Unity Care Services Pty Ltd
+  recipient_abn: '44065558134'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 459400.0
+revisions:
+- ga_version_id: GA376089-V1
+  ga_id: GA376089
+  publish_date: '2025-02-03'
+  value: 3350.0
+  reason: Change to End Date

@@ -1,0 +1,46 @@
+award:
+  ga_id: GA169154
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: DITR Female Facilities & Water Safety Stream
+  sub_program: Female Facilities & Water Safety Stream
+  category: Recreation and Sport
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Sport Infrastructure Grants
+  approval_date: '2020-07-01'
+  publish_date: '2021-06-03'
+  start_date: '2021-06-02'
+  end_date: '2023-12-31'
+  value: 20000000.0
+  variation_value: 0.0
+  recipient_name: Surf Coast Shire Council
+  recipient_abn: '18078461409'
+  recipient_suburb: TORQUAY
+  recipient_postcode: '3228'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20000000.0
+revisions:
+- ga_version_id: GA169154-V1
+  ga_id: GA169154
+  publish_date: '2022-04-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA169154-V2
+  ga_id: GA169154
+  publish_date: '2023-07-31'
+  value: -9000000.0
+  reason: Decrease in funding
+- ga_version_id: GA169154-V3
+  ga_id: GA169154
+  publish_date: '2023-10-03'
+  value: 9000000.0
+  reason: Increase in funding
+- ga_version_id: GA169154-V4
+  ga_id: GA169154
+  publish_date: '2025-01-08'
+  value: null
+  reason: Change to End Date

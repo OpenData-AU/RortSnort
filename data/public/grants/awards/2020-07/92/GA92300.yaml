@@ -1,0 +1,45 @@
+award:
+  ga_id: GA92300
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 32320.0
+  variation_value: 14880.0
+  recipient_name: Victorian Elderly Chinese Welfare Society Inc.
+  recipient_abn: '70788144013'
+  recipient_suburb: ASCOT VALE
+  recipient_postcode: '3032'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47200.0
+revisions:
+- ga_version_id: GA92300-V1
+  ga_id: GA92300
+  publish_date: '2021-02-11'
+  value: 16160.0
+  reason: Increase in funding
+- ga_version_id: GA92300-V2
+  ga_id: GA92300
+  publish_date: '2021-04-14'
+  value: -16160.0
+  reason: Decrease in funding
+- ga_version_id: GA92300-V3
+  ga_id: GA92300
+  publish_date: '2021-04-21'
+  value: 14880.0
+  reason: Increase in funding
+- ga_version_id: GA92300-V4
+  ga_id: GA92300
+  publish_date: '2021-04-23'
+  value: null
+  reason: Change to End Date

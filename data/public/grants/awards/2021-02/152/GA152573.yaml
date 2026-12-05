@@ -1,0 +1,53 @@
+award:
+  ga_id: GA152573
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO4193
+  selection_process: Open Non-competitive
+  purpose: Funding to a liquidator of an assetless company to investigate and prepare
+    a report under section 533(2) of the Corporations Act 2001, where possible offences
+    or misconduct had occurred that may warrant ASIC commencing its own investigation
+    or taking enforcement action.
+  approval_date: '2021-01-20'
+  publish_date: '2021-02-24'
+  start_date: '2021-02-24'
+  end_date: '2021-07-31'
+  value: 180388.0
+  variation_value: 241820.2
+  recipient_name: Cameron Crichton
+  recipient_abn: '41127556389'
+  recipient_suburb: Brisbane
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 422208.2
+revisions:
+- ga_version_id: GA152573-V1
+  ga_id: GA152573
+  publish_date: '2021-06-26'
+  value: 1820.0
+  reason: Funding increase
+- ga_version_id: GA152573-V2
+  ga_id: GA152573
+  publish_date: '2022-05-24'
+  value: 120285.0
+  reason: Additional funding increase
+- ga_version_id: GA152573-V3
+  ga_id: GA152573
+  publish_date: '2022-07-22'
+  value: 10560.0
+  reason: Funding increase
+- ga_version_id: GA152573-V4
+  ga_id: GA152573
+  publish_date: '2022-12-20'
+  value: 38236.0
+  reason: Funding increase
+- ga_version_id: GA152573-V5
+  ga_id: GA152573
+  publish_date: '2023-03-16'
+  value: 70919.2
+  reason: Funding increase

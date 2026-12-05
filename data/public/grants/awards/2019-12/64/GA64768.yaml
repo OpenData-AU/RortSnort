@@ -1,0 +1,58 @@
+award:
+  ga_id: GA64768
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Securing Public Cloud Storage with Protection against Malicious Senders
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Public cloud storage offers low-cost solutions for small and medium-sized
+    enterprises. However, cloud data leakage is a major concern. Encrypting data with
+    a security policy before storing in the cloud does not solve the problem due to
+    the presence of malicious senders who deliberately make encrypted data accessible
+    beyond the described policy. This project aims to enable secure public cloud storage
+    by developing new practical cryptographic solutions that provide protection against
+    malicious senders, in contrast to the existing knowledge that can only cope with
+    malicious receivers. The expected outcomes are innovative technologies, which
+    will lower infrastructure costs and provide cybersecurity for cloud storage.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 342074.0
+  variation_value: null
+  recipient_name: University of Wollongong
+  recipient_abn: '61060567686'
+  recipient_suburb: KEIRAVILLE
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2500
+  total_value: null
+revisions:
+- ga_version_id: GA64768-V1
+  ga_id: GA64768
+  publish_date: '2021-05-11'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64768-V2
+  ga_id: GA64768
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64768-V3
+  ga_id: GA64768
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64768-V4
+  ga_id: GA64768
+  publish_date: '2023-10-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64768-V5
+  ga_id: GA64768
+  publish_date: '2024-03-27'
+  value: null
+  reason: Variation to Grant

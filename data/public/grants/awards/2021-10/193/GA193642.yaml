@@ -1,0 +1,58 @@
+award:
+  ga_id: GA193642
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Regional and Other Special Needs Building Fund
+  sub_program: Rural Regional and Other Special Needs Building Fund
+  category: Public Health Services
+  go_id: GO2790
+  selection_process: Targeted or Restricted Competitive
+  purpose: Competitive grants for the construction/upgrade of residential aged care
+    facilities in regional locations and/or for people from special needs groups,
+    supported, concessional, assisted or low means residents, where other funding
+    is not available.
+  approval_date: '2021-07-30'
+  publish_date: '2021-10-14'
+  start_date: '2021-10-12'
+  end_date: '2023-09-01'
+  value: 2970000.0
+  variation_value: 3403400.0
+  recipient_name: Ottrey Homes - Cobram & District Retirement Village Inc.
+  recipient_abn: '73510548920'
+  recipient_suburb: COBRAM
+  recipient_postcode: '3644'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6373400.0
+revisions:
+- ga_version_id: GA193642-V1
+  ga_id: GA193642
+  publish_date: '2022-06-30'
+  value: 2079000.0
+  reason: Increase in funding
+- ga_version_id: GA193642-V2
+  ga_id: GA193642
+  publish_date: '2023-01-20'
+  value: -2079000.0
+  reason: Decrease in funding
+- ga_version_id: GA193642-V3
+  ga_id: GA193642
+  publish_date: '2023-02-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA193642-V4
+  ga_id: GA193642
+  publish_date: '2023-07-31'
+  value: 3403400.0
+  reason: Increase in funding
+- ga_version_id: GA193642-V5
+  ga_id: GA193642
+  publish_date: '2024-09-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA193642-V6
+  ga_id: GA193642
+  publish_date: '2025-05-07'
+  value: null
+  reason: Change to End Date

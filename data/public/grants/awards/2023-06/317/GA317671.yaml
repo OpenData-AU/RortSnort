@@ -1,0 +1,37 @@
+award:
+  ga_id: GA317671
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Headspace Enhancement
+  sub_program: National Agreement and Bilateral Schedules - headspace Enhancement
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for headspace Enhancement. Excludes headspace Primary Health Network funding
+    under the Primary Mental Health Care schedule.
+  approval_date: '2023-03-29'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-26'
+  end_date: '2026-06-30'
+  value: 9682849.57
+  variation_value: 4060533.3099999996
+  recipient_name: Coordinare Limited
+  recipient_abn: '27603799088'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13743382.879999999
+revisions:
+- ga_version_id: GA317671-V1
+  ga_id: GA317671
+  publish_date: '2024-05-20'
+  value: 153538.26
+  reason: Increase in funding
+- ga_version_id: GA317671-V2
+  ga_id: GA317671
+  publish_date: '2026-06-25'
+  value: 3906995.05
+  reason: Change to End Date

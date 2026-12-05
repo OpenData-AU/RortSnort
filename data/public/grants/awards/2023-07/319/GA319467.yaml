@@ -1,0 +1,31 @@
+award:
+  ga_id: GA319467
+  uuid: null
+  agency: Organ and Tissue Authority
+  program: National Program
+  sub_program: Funding Agreement
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Funding to support the agreed national program to improve the opportunities
+    for transplantation through increased organ and tissue donation.
+  approval_date: '2023-05-24'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 4942581.0
+  variation_value: 8873.0
+  recipient_name: The State of Tasmania as represented by the Department of Health
+  recipient_abn: '11255872006'
+  recipient_suburb: Hobart
+  recipient_postcode: '7001'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7001
+  total_value: 4951454.0
+revisions:
+- ga_version_id: GA319467-V1
+  ga_id: GA319467
+  publish_date: '2026-06-30'
+  value: 8873.0
+  reason: ncrease funding

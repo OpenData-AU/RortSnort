@@ -1,0 +1,35 @@
+award:
+  ga_id: GA32285
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NON-VR FSF
+  sub_program: Non-Vocationally Registered Fellowship Support Program
+  category: Health Promotion and Prevention Programs
+  go_id: GO1635
+  selection_process: Closed Non-Competitive
+  purpose: Health Workforce and Rural Access
+  approval_date: '2018-11-26'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2022-06-30'
+  value: 32345500.0
+  variation_value: null
+  recipient_name: The Royal Australian College of General Practitioners
+  recipient_abn: '34000223807'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA32285-V1
+  ga_id: GA32285
+  publish_date: '2021-10-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32285-V2
+  ga_id: GA32285
+  publish_date: '2023-12-04'
+  value: null
+  reason: Change to End Date

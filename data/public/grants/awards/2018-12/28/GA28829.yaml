@@ -1,0 +1,58 @@
+award:
+  ga_id: GA28829
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Whole-genome multivariate reaction norm model for complex traits
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a multivariate whole-genome genotype-covariate
+    correlation and interaction model that can be applied to a wide range of existing
+    genome-wide association study (GWAS) datasets. Genotype-covariate correlation
+    and interaction (GCCI) are fundamental in biology but there is no standard approach
+    to disentangle interaction from correlation in the whole-genome analyses. This
+    project will address the key feature in biology, which relates to dissecting the
+    complex mechanism of association and interaction. The proposed statistical model
+    implemented in a context of a novel design based on multiple GWAS data sets is
+    a paradigm shifting-tool with applications to multiple industries.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 404000.0
+  variation_value: null
+  recipient_name: University of South Australia
+  recipient_abn: '37191313308'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA28829-V1
+  ga_id: GA28829
+  publish_date: '2020-05-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28829-V2
+  ga_id: GA28829
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28829-V3
+  ga_id: GA28829
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28829-V4
+  ga_id: GA28829
+  publish_date: '2023-03-29'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28829-V5
+  ga_id: GA28829
+  publish_date: '2023-08-02'
+  value: null
+  reason: Variation to Grant

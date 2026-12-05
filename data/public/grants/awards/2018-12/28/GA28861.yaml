@@ -1,0 +1,64 @@
+award:
+  ga_id: GA28861
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Efficient and fair context-aware resource allocation in networks
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a flexible mathematical framework for internet
+    resource allocation among competing demands by exploiting application context
+    to allocate resources more efficiently. The project will extend an existing framework
+    which allocates resources independently at each time period, by considering benefits
+    over periods of time relevant to users. The expected outcome of this project is
+    a systematic method for designing next-generation congestion-avoidance protocols
+    that anticipate and accommodate different types of demand. This project will provide
+    significant benefits including better provision of internet services and new ways
+    to help combat traffic congestion, bringing benefits to both the environment and
+    society.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 440000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA28861-V1
+  ga_id: GA28861
+  publish_date: '2020-08-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28861-V2
+  ga_id: GA28861
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28861-V3
+  ga_id: GA28861
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28861-V4
+  ga_id: GA28861
+  publish_date: '2022-08-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28861-V5
+  ga_id: GA28861
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28861-V6
+  ga_id: GA28861
+  publish_date: '2024-04-17'
+  value: null
+  reason: Variation to Grant

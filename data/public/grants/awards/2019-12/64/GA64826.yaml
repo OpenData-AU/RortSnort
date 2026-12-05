@@ -1,0 +1,48 @@
+award:
+  ga_id: GA64826
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: A thermodynamic pathway to intracellular delivery
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Cells transmit information through molecules. By delivering foreign molecules
+    into cells, such as DNA and proteins, it is possible to engineer and reprogram
+    cells just like a computer. This proposal aims to develop a novel microfluidic
+    device for intracellular delivery. The device will work by exposing cells to rapid
+    thermal shock to generate transient disruptions in cell membranes and thereby
+    enable influx of foreign molecules into cells. To understand how the method can
+    be optimized, the thermodynamic pathway of membrane disruption will be investigated
+    at a single cell level. The methods and insights arising from this project could
+    eventually lead to novel, patentable and lower-cost health technologies.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 505000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA64826-V1
+  ga_id: GA64826
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64826-V2
+  ga_id: GA64826
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64826-V3
+  ga_id: GA64826
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant

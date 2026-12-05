@@ -1,0 +1,55 @@
+award:
+  ga_id: GA219124
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2022-02-28'
+  start_date: '2022-02-24'
+  end_date: '2022-12-31'
+  value: 309477.66
+  variation_value: 303464.72000000003
+  recipient_name: Mind Australia Limited
+  recipient_abn: '22005063589'
+  recipient_suburb: HEIDLEBERG
+  recipient_postcode: '3084'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 612942.38
+revisions:
+- ga_version_id: GA219124-V1
+  ga_id: GA219124
+  publish_date: '2022-05-24'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA219124-V2
+  ga_id: GA219124
+  publish_date: '2022-08-31'
+  value: 5776.1
+  reason: Increase in funding
+- ga_version_id: GA219124-V3
+  ga_id: GA219124
+  publish_date: '2022-10-19'
+  value: 248723.95
+  reason: Increase in funding
+- ga_version_id: GA219124-V4
+  ga_id: GA219124
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA219124-V5
+  ga_id: GA219124
+  publish_date: '2023-07-31'
+  value: 5537.88
+  reason: Increase in funding
+- ga_version_id: GA219124-V6
+  ga_id: GA219124
+  publish_date: '2023-10-16'
+  value: 43426.79
+  reason: Increase in funding

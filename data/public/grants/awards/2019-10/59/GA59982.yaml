@@ -1,0 +1,50 @@
+award:
+  ga_id: GA59982
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-25'
+  start_date: '2019-10-16'
+  end_date: '2020-06-30'
+  value: 152559.0
+  variation_value: 77423.7
+  recipient_name: Gippsland Multicultural Services Inc.
+  recipient_abn: '81922755143'
+  recipient_suburb: MORWELL
+  recipient_postcode: '3840'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 229982.7
+revisions:
+- ga_version_id: GA59982-V1
+  ga_id: GA59982
+  publish_date: '2020-04-20'
+  value: 312327.18
+  reason: Increase in funding
+- ga_version_id: GA59982-V2
+  ga_id: GA59982
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA59982-V3
+  ga_id: GA59982
+  publish_date: '2020-11-24'
+  value: 2.2
+  reason: Increase in funding
+- ga_version_id: GA59982-V4
+  ga_id: GA59982
+  publish_date: '2020-11-25'
+  value: -234905.68
+  reason: Decrease in funding
+- ga_version_id: GA59982-V5
+  ga_id: GA59982
+  publish_date: '2020-11-26'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA59721
+  uuid: null
+  agency: Department of Education
+  program: Regional Employment Trials
+  sub_program: Animal Care Employment Pathway (ACEP)
+  category: Employment Services
+  go_id: GO1707
+  selection_process: Targeted or Restricted Competitive
+  purpose: ACEP is a collaboration between BackTrack Youth Works, the RSPCA and Joblink
+    Plus RTO providing a supported pathway to employment in the Animal Care Industry
+    for disengaged young people in the New England region.
+  approval_date: '2019-08-09'
+  publish_date: '2019-10-21'
+  start_date: '2019-10-18'
+  end_date: '2020-12-03'
+  value: 100948.1
+  variation_value: null
+  recipient_name: BACKTRACK YOUTH WORKS LTD
+  recipient_abn: '66612831919'
+  recipient_suburb: ARMIDALE
+  recipient_postcode: '2350'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2350
+  total_value: null
+revisions:
+- ga_version_id: GA59721-V1
+  ga_id: GA59721
+  publish_date: '2020-06-26'
+  value: null
+  reason: Change end date and reprofile funds

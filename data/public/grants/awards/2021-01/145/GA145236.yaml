@@ -1,0 +1,40 @@
+award:
+  ga_id: GA145236
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Digital MH Services Competitive
+  sub_program: Digital Mental Health Services Competitive
+  category: Mental Health
+  go_id: GO4092
+  selection_process: Closed Non-Competitive
+  purpose: Digital Mental Health Services Competitive
+  approval_date: '2020-12-02'
+  publish_date: '2021-01-04'
+  start_date: '2021-01-01'
+  end_date: '2024-06-30'
+  value: 5522271.14
+  variation_value: 1847535.26
+  recipient_name: Red Nose Limited
+  recipient_abn: '81462345159'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7369806.399999999
+revisions:
+- ga_version_id: GA145236-V1
+  ga_id: GA145236
+  publish_date: '2023-07-31'
+  value: 122435.22
+  reason: Increase in funding
+- ga_version_id: GA145236-V2
+  ga_id: GA145236
+  publish_date: '2024-05-02'
+  value: 1725100.04
+  reason: Increase in funding
+- ga_version_id: GA145236-V3
+  ga_id: GA145236
+  publish_date: '2024-05-23'
+  value: null
+  reason: Change to End Date

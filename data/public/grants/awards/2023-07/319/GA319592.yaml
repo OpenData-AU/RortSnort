@@ -1,0 +1,40 @@
+award:
+  ga_id: GA319592
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO6775
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2023-03-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 3454044.0
+  variation_value: -541138.4
+  recipient_name: Institute for Urban Indigenous Health Ltd
+  recipient_abn: '32140019290'
+  recipient_suburb: WINDSOR
+  recipient_postcode: '4030'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2912905.6
+revisions:
+- ga_version_id: GA319592-V1
+  ga_id: GA319592
+  publish_date: '2024-03-28'
+  value: -439527.0
+  reason: Decrease in funding
+- ga_version_id: GA319592-V2
+  ga_id: GA319592
+  publish_date: '2024-05-23'
+  value: -101611.4
+  reason: Decrease in funding
+- ga_version_id: GA319592-V3
+  ga_id: GA319592
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date

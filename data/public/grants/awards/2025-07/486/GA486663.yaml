@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486663
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapeutic services for independent living
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 198641.23
+  variation_value: 2780.99
+  recipient_name: Care Assessment Consultants Pty. Ltd.
+  recipient_abn: '67098161105'
+  recipient_suburb: ROSNY PARK
+  recipient_postcode: '7018'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 201422.22
+revisions:
+- ga_version_id: GA486663-V1
+  ga_id: GA486663
+  publish_date: '2026-11-27'
+  value: 2780.99
+  reason: Increase in funding

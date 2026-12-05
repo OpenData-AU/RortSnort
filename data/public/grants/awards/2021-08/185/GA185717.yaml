@@ -1,0 +1,32 @@
+award:
+  ga_id: GA185717
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: GO4595
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2021-07-01'
+  publish_date: '2021-08-13'
+  start_date: '2021-08-12'
+  end_date: '2024-06-30'
+  value: 138600.0
+  variation_value: -46200.0
+  recipient_name: Capel Childcare Centre
+  recipient_abn: '41137519389'
+  recipient_suburb: CAPEL
+  recipient_postcode: '6271'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 92400.0
+revisions:
+- ga_version_id: GA185717-V1
+  ga_id: GA185717
+  publish_date: '2023-12-24'
+  value: -46200.0
+  reason: Decrease in funding

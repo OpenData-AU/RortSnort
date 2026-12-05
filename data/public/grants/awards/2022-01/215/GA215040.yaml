@@ -1,0 +1,43 @@
+award:
+  ga_id: GA215040
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: A new numerical analysis for partial differential equations with noise
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to design novel numerical methods, grounded in rigorous
+    mathematical foundations, for partial differential equations with stochastic source
+    terms, such as for instance those modelling fluid flows with random perturbations.
+    To ensure the accuracy of numerical simulations, preserving certain quantities
+    of importance (mass, flux) is critical. The project's goal is to develop finite
+    volume and high-order numerical methods that are applicable in real-world settings,
+    designed to achieve this preservation of essential quantities, and mathematically
+    proven to be robust. The expected benefits are cost-efficient and reliable numerical
+    tools for the scientific simulation of phenomena subjected to uncontrolled influence.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 394000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA215040-V1
+  ga_id: GA215040
+  publish_date: '2023-11-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215040-V2
+  ga_id: GA215040
+  publish_date: '2026-05-06'
+  value: null
+  reason: Variation to Grant

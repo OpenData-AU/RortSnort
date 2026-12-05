@@ -1,0 +1,52 @@
+award:
+  ga_id: GA28738
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Provable elimination of information leakage through timing channels
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop techniques to solve the issue in information
+    security of unauthorised information flow resulting from competition for shared
+    hardware resources. The project will combine operating systems design, formal
+    hardware models, information-flow reasoning and theorem proving to achieve a goal
+    that is widely considered infeasible. The project is expected to result in a system
+    that prevents leakage of critical information, such as encryption keys, through
+    timing channels. This should prevent sophisticated attacks on public clouds, mobile
+    devices and military-grade cross-domain devices.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 660000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA28738-V1
+  ga_id: GA28738
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28738-V2
+  ga_id: GA28738
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28738-V3
+  ga_id: GA28738
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28738-V4
+  ga_id: GA28738
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant

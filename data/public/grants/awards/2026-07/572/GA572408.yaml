@@ -1,0 +1,37 @@
+award:
+  ga_id: GA572408
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO1430
+  selection_process: One-off/Ad hoc
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2026-02-05'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-09-30'
+  value: 245063.5
+  variation_value: 15756.15
+  recipient_name: Dawn House Incorporated
+  recipient_abn: '11723386218'
+  recipient_suburb: WAGAMAN
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 260819.65
+revisions:
+- ga_version_id: GA572408-V1
+  ga_id: GA572408
+  publish_date: '2026-09-24'
+  value: 7106.85
+  reason: Increase in funding
+- ga_version_id: GA572408-V2
+  ga_id: GA572408
+  publish_date: '2026-11-04'
+  value: 8649.3
+  reason: Increase in funding

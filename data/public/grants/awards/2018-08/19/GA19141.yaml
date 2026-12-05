@@ -1,0 +1,47 @@
+award:
+  ga_id: GA19141
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Accommodation Support
+  sub_program: Other Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These provide short-term, one-off instances of accommodation such as accommodation
+    provided so that individuals or families can access specialist services or further
+    education; emergency or crisis accommodation support and holiday accommodation.
+  approval_date: '2018-05-26'
+  publish_date: '2018-08-29'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 151046.57
+  variation_value: 230743.55
+  recipient_name: Livebetter Services Limited
+  recipient_abn: '13160259512'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 381790.12
+revisions:
+- ga_version_id: GA19141-V1
+  ga_id: GA19141
+  publish_date: '2018-09-18'
+  value: -13364.77
+  reason: Decrease in funding
+- ga_version_id: GA19141-V2
+  ga_id: GA19141
+  publish_date: '2019-06-11'
+  value: 136557.53
+  reason: Increase in funding
+- ga_version_id: GA19141-V3
+  ga_id: GA19141
+  publish_date: '2019-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA19141-V4
+  ga_id: GA19141
+  publish_date: '2020-08-26'
+  value: 107550.79
+  reason: Change to End Date

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA121433
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 1204800.0
+  variation_value: 723040.0
+  recipient_name: Calvary Retirement Communities Limited
+  recipient_abn: '34102625212'
+  recipient_suburb: CARDIFF
+  recipient_postcode: '2285'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1927840.0
+revisions:
+- ga_version_id: GA121433-V1
+  ga_id: GA121433
+  publish_date: '2021-02-26'
+  value: 598400.0
+  reason: Increase in funding
+- ga_version_id: GA121433-V2
+  ga_id: GA121433
+  publish_date: '2021-04-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA121433-V3
+  ga_id: GA121433
+  publish_date: '2021-05-17'
+  value: 124640.0
+  reason: Increase in funding
+- ga_version_id: GA121433-V4
+  ga_id: GA121433
+  publish_date: '2021-06-22'
+  value: null
+  reason: Change to End Date

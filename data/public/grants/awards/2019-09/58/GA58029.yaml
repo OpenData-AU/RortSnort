@@ -1,0 +1,55 @@
+award:
+  ga_id: GA58029
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: GO663
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-09-06'
+  start_date: '2019-09-04'
+  end_date: '2021-06-30'
+  value: 101640.0
+  variation_value: 136997.07
+  recipient_name: Colac Area Health
+  recipient_abn: '39087165191'
+  recipient_suburb: COLAC
+  recipient_postcode: '3250'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 238637.07
+revisions:
+- ga_version_id: GA58029-V1
+  ga_id: GA58029
+  publish_date: '2020-05-19'
+  value: 9240.0
+  reason: Increase in funding
+- ga_version_id: GA58029-V2
+  ga_id: GA58029
+  publish_date: '2020-06-02'
+  value: 11088.0
+  reason: Increase in funding
+- ga_version_id: GA58029-V3
+  ga_id: GA58029
+  publish_date: '2021-04-12'
+  value: 53144.07
+  reason: Increase in funding
+- ga_version_id: GA58029-V4
+  ga_id: GA58029
+  publish_date: '2021-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA58029-V5
+  ga_id: GA58029
+  publish_date: '2022-05-03'
+  value: 63525.0
+  reason: Increase in funding
+- ga_version_id: GA58029-V6
+  ga_id: GA58029
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date

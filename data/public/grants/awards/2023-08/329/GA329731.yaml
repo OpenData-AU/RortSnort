@@ -1,0 +1,39 @@
+award:
+  ga_id: GA329731
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Self-supervised feature learning for rapid processing of marine imagery
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5578
+  selection_process: Targeted or Restricted Competitive
+  purpose: Fast and reliable quantitative estimates of marine environmental health
+    are needed for scientific studies, design and management of protected areas, and
+    regulatory compliance of industrial activity in the ocean. Australia is collecting
+    seafloor images at increasing rates but expert annotations are not keeping up,
+    meaning that typical machine learning approaches struggle. This project will develop
+    self-supervised techniques that use large amounts of unlabeled data to enhance
+    performance. Our design takes advantage of additional information available for
+    marine imagery such as geolocation and remote sensing context. We will explore
+    how these representations can guide additional sampling and improve performance
+    in classification tasks.
+  approval_date: '2023-07-28'
+  publish_date: '2023-08-02'
+  start_date: '2023-07-28'
+  end_date: '2026-06-30'
+  value: 478994.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA329731-V1
+  ga_id: GA329731
+  publish_date: '2024-10-01'
+  value: null
+  reason: Variation to Grant

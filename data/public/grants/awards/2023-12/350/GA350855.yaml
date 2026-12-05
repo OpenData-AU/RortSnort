@@ -1,0 +1,38 @@
+award:
+  ga_id: GA350855
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Scaling Disk-Resident Learned Indexes For Database Systems
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to investigate new disk-resident learned indexing algorithms
+    to store and process data in database systems by advancing the state-of-the-art
+    in memory-resident learned modeling. This project expects to generate new knowledge
+    in the area of digital storage technologies utilising novel and efficient techniques
+    in learned indexing for big data. This should provide significant benefits to
+    enable modern database systems to scale with the massive growth of data, improve
+    the efï¬�ciency of data processing, improve the effectiveness of projects that
+    utilise big data, and dramatically reduce energy costs in Australian data centres
+    when storing and retrieving data from databases and lower their carbon footprints.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 450000.0
+  variation_value: null
+  recipient_name: RMIT University
+  recipient_abn: '49781030034'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA350855-V1
+  ga_id: GA350855
+  publish_date: '2025-06-24'
+  value: null
+  reason: Variation to Grant

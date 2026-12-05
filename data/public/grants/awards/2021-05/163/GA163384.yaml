@@ -1,0 +1,53 @@
+award:
+  ga_id: GA163384
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Goods Equipment and Assistive Technology
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-09-09'
+  publish_date: '2021-05-06'
+  start_date: '2021-04-29'
+  end_date: '2022-06-30'
+  value: 90250.37
+  variation_value: 230642.47
+  recipient_name: Mandurah Retirement Village
+  recipient_abn: '79817156681'
+  recipient_suburb: MANDURAH
+  recipient_postcode: '6210'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 320892.83999999997
+revisions:
+- ga_version_id: GA163384-V1
+  ga_id: GA163384
+  publish_date: '2022-04-11'
+  value: 73529.11
+  reason: Increase in funding
+- ga_version_id: GA163384-V2
+  ga_id: GA163384
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA163384-V3
+  ga_id: GA163384
+  publish_date: '2023-02-10'
+  value: 77205.58
+  reason: Increase in funding
+- ga_version_id: GA163384-V4
+  ga_id: GA163384
+  publish_date: '2023-03-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA163384-V5
+  ga_id: GA163384
+  publish_date: '2024-09-11'
+  value: 79907.78
+  reason: Change to End Date

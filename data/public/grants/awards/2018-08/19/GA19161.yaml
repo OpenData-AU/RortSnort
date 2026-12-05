@@ -1,0 +1,50 @@
+award:
+  ga_id: GA19161
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-08-29'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 5161873.2
+  variation_value: 2629222.2
+  recipient_name: Central Australian Aboriginal Congress Aboriginal Corporation
+  recipient_abn: '76210591710'
+  recipient_suburb: THE GAP
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7791095.4
+revisions:
+- ga_version_id: GA19161-V1
+  ga_id: GA19161
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA19161-V2
+  ga_id: GA19161
+  publish_date: '2022-04-27'
+  value: 1314611.1
+  reason: Increase in funding
+- ga_version_id: GA19161-V3
+  ga_id: GA19161
+  publish_date: '2022-05-17'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA19161-V4
+  ga_id: GA19161
+  publish_date: '2022-05-27'
+  value: 1314611.1
+  reason: Increase in funding
+- ga_version_id: GA19161-V5
+  ga_id: GA19161
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

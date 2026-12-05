@@ -1,0 +1,31 @@
+award:
+  ga_id: GA343
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 40530.0
+  variation_value: -40530.0
+  recipient_name: Country Health SA Local Health Network Incorporated
+  recipient_abn: '96157660816'
+  recipient_suburb: CEDUNA
+  recipient_postcode: '5690'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA343-V1
+  ga_id: GA343
+  publish_date: '2018-03-15'
+  value: -40530.0
+  reason: Withdrawn

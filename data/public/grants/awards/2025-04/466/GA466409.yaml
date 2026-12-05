@@ -1,0 +1,31 @@
+award:
+  ga_id: GA466409
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-04-08'
+  publish_date: '2025-04-24'
+  start_date: '2025-04-24'
+  end_date: '2026-11-30'
+  value: 188295.19
+  variation_value: 32000.0
+  recipient_name: Arkeane Proprietary Limited
+  recipient_abn: '81003816822'
+  recipient_suburb: Pambula
+  recipient_postcode: '2549'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 220295.19
+revisions:
+- ga_version_id: GA466409-V1
+  ga_id: GA466409
+  publish_date: '2026-10-20'
+  value: 32000.0
+  reason: Updates to Maximum Cap values

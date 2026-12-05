@@ -1,0 +1,75 @@
+award:
+  ga_id: GA223544
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2022-03-24'
+  start_date: '2022-03-22'
+  end_date: '2022-12-31'
+  value: 1861666.8
+  variation_value: 3306293.1999999997
+  recipient_name: Able Australia Services
+  recipient_abn: '83024339234'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5167960.0
+revisions:
+- ga_version_id: GA223544-V1
+  ga_id: GA223544
+  publish_date: '2022-08-22'
+  value: 31116.64
+  reason: Increase in funding
+- ga_version_id: GA223544-V10
+  ga_id: GA223544
+  publish_date: '2023-10-03'
+  value: 21799.22
+  reason: Increase in funding
+- ga_version_id: GA223544-V2
+  ga_id: GA223544
+  publish_date: '2022-10-10'
+  value: 294381.6
+  reason: Increase in funding
+- ga_version_id: GA223544-V3
+  ga_id: GA223544
+  publish_date: '2022-12-07'
+  value: 2326428.98
+  reason: Increase in funding
+- ga_version_id: GA223544-V4
+  ga_id: GA223544
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA223544-V5
+  ga_id: GA223544
+  publish_date: '2023-02-10'
+  value: 137762.44
+  reason: Increase in funding
+- ga_version_id: GA223544-V6
+  ga_id: GA223544
+  publish_date: '2023-04-05'
+  value: -137762.44
+  reason: Decrease in funding
+- ga_version_id: GA223544-V7
+  ga_id: GA223544
+  publish_date: '2023-04-20'
+  value: 377088.47
+  reason: Increase in funding
+- ga_version_id: GA223544-V8
+  ga_id: GA223544
+  publish_date: '2023-06-09'
+  value: 204017.35
+  reason: Increase in funding
+- ga_version_id: GA223544-V9
+  ga_id: GA223544
+  publish_date: '2023-07-31'
+  value: 51460.94
+  reason: Increase in funding

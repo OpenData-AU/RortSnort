@@ -1,0 +1,40 @@
+award:
+  ga_id: GA173093
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Digital MH Services Competitive
+  sub_program: Digital Mental Health Services Competitive
+  category: Mental Health
+  go_id: GO4213
+  selection_process: Open Competitive
+  purpose: Digital Mental Health Services Competitive
+  approval_date: '2021-05-26'
+  publish_date: '2021-06-23'
+  start_date: '2021-06-22'
+  end_date: '2024-06-30'
+  value: 10383859.2
+  variation_value: 4086595.5199999996
+  recipient_name: Karitane
+  recipient_abn: '25000018842'
+  recipient_suburb: CARRAMAR
+  recipient_postcode: '2163'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14470454.719999999
+revisions:
+- ga_version_id: GA173093-V1
+  ga_id: GA173093
+  publish_date: '2023-07-31'
+  value: 265540.99
+  reason: Increase in funding
+- ga_version_id: GA173093-V2
+  ga_id: GA173093
+  publish_date: '2024-05-02'
+  value: 3821054.53
+  reason: Increase in funding
+- ga_version_id: GA173093-V3
+  ga_id: GA173093
+  publish_date: '2024-05-13'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA30424
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Saluting Their Service Commemorations Grants
+  sub_program: Saluting Their Service Commemorations
+  category: Veterans
+  go_id: GO1209
+  selection_process: Open Competitive
+  purpose: To acknowledge and commemorate the service and sacrifice of the men and
+    women who served Australia and its allies in wars, conflicts and peace operations.
+  approval_date: '2018-10-07'
+  publish_date: '2018-12-24'
+  start_date: '2018-10-07'
+  end_date: '2019-10-06'
+  value: 1500.0
+  variation_value: null
+  recipient_name: Queenscliff/Point Londsdale RSL Sub-Branch
+  recipient_abn: '40772728988'
+  recipient_suburb: QUEENSCLIFF
+  recipient_postcode: '3225'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA30424-V1
+  ga_id: GA30424
+  publish_date: '2019-04-10'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA30424-V2
+  ga_id: GA30424
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

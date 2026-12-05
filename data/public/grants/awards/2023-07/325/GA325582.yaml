@@ -1,0 +1,37 @@
+award:
+  ga_id: GA325582
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parent Support Services
+  sub_program: Children and Parent Support Services
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides funding to early intervention and prevention services and resources
+    that are aimed at improving children?s development and wellbeing and supporting
+    the capacity of those in a parenting role.
+  approval_date: '2023-02-02'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 1038592.5
+  variation_value: -244432.47000000003
+  recipient_name: Uniting Church In Australia Property Trust (Q.)
+  recipient_abn: '25548385225'
+  recipient_suburb: AUCHENFLOWER
+  recipient_postcode: '4066'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 794160.03
+revisions:
+- ga_version_id: GA325582-V1
+  ga_id: GA325582
+  publish_date: '2023-11-06'
+  value: 70086.3
+  reason: Increase in funding
+- ga_version_id: GA325582-V2
+  ga_id: GA325582
+  publish_date: '2024-11-14'
+  value: -314518.77
+  reason: Decrease in funding

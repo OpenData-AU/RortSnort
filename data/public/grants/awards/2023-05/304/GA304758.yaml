@@ -1,0 +1,36 @@
+award:
+  ga_id: GA304758
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-03-06'
+  publish_date: '2023-05-31'
+  start_date: '2023-05-24'
+  end_date: '2023-06-30'
+  value: 174377.08
+  variation_value: 257.6
+  recipient_name: Central Coast Local Health District
+  recipient_abn: '88523389096'
+  recipient_suburb: GOSFORD
+  recipient_postcode: '2250'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 174634.68
+revisions:
+- ga_version_id: GA304758-V1
+  ga_id: GA304758
+  publish_date: '2023-10-03'
+  value: 257.6
+  reason: Increase in funding
+- ga_version_id: GA304758-V2
+  ga_id: GA304758
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

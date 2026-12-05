@@ -1,0 +1,59 @@
+award:
+  ga_id: GA64796
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Bayesian nonparametric learning for practical sequential decision making
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1742
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop new methods to support practical sequential
+    decision making under uncertainty. It expects to pave the way for the next generation
+    of sequential decision making uniquely characterised by uncertainty modelling,
+    high sample-efficiency, efficient environment change adaptation, and automatical
+    reward function learning. The expected outcomes will advance machine learning
+    knowledge with a new deep learning schema for data modelling and sequential decision-making
+    knowledge with a novel deep reinforcement learning methodology. These developments
+    have immediate applications in autonomous vehicles, advanced manufacturing, and
+    dynamic pricing, with scientific, economic, and social benefits for Australia
+    and the world.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 410518.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA64796-V1
+  ga_id: GA64796
+  publish_date: '2021-04-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64796-V2
+  ga_id: GA64796
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64796-V3
+  ga_id: GA64796
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64796-V4
+  ga_id: GA64796
+  publish_date: '2023-04-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64796-V5
+  ga_id: GA64796
+  publish_date: '2024-08-20'
+  value: null
+  reason: Variation to Grant

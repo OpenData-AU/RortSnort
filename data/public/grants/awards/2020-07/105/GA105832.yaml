@@ -1,0 +1,63 @@
+award:
+  ga_id: GA105832
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-27'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 6523.56
+  variation_value: 19715.649999999998
+  recipient_name: CAMP AUSTRALIA PROPRIETARY LIMITED
+  recipient_abn: '96060703120'
+  recipient_suburb: Glen Iris
+  recipient_postcode: '3146'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3058
+  total_value: 26239.21
+revisions:
+- ga_version_id: GA105832-V1
+  ga_id: GA105832
+  publish_date: '2020-08-20'
+  value: 3479.21
+  reason: Additional Viability Support Payment
+- ga_version_id: GA105832-V2
+  ga_id: GA105832
+  publish_date: '2020-09-01'
+  value: 869.81
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA105832-V3
+  ga_id: GA105832
+  publish_date: '2020-09-13'
+  value: 1739.63
+  reason: Additional support payment eligibility
+- ga_version_id: GA105832-V4
+  ga_id: GA105832
+  publish_date: '2020-10-16'
+  value: 289.94
+  reason: Two week extension
+- ga_version_id: GA105832-V5
+  ga_id: GA105832
+  publish_date: '2020-10-16'
+  value: 15946.48
+  reason: Low Charged Hours
+- ga_version_id: GA105832-V6
+  ga_id: GA105832
+  publish_date: '2020-10-16'
+  value: 3914.12
+  reason: OSHC Extension
+- ga_version_id: GA105832-V7
+  ga_id: GA105832
+  publish_date: '2021-10-08'
+  value: -6523.54
+  reason: Change in Service Eligibility

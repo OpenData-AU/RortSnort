@@ -1,0 +1,37 @@
+award:
+  ga_id: GA123494
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 MH - Fed Serv to State Outreach
+  sub_program: COVID-19 Mental Health -Connecting Federal Mental Health Services to
+    State Outreach Services
+  category: Mental Health
+  go_id: GO4260
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Mental Health -Connecting Federal Mental Health Services to State
+    Outreach Services
+  approval_date: '2020-08-25'
+  publish_date: '2020-09-28'
+  start_date: '2020-09-25'
+  end_date: '2021-12-31'
+  value: 5500000.0
+  variation_value: 1221701.8
+  recipient_name: headspace National Youth Mental Health Foundation Ltd
+  recipient_abn: '26137533843'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6721701.8
+revisions:
+- ga_version_id: GA123494-V1
+  ga_id: GA123494
+  publish_date: '2022-02-01'
+  value: 1221701.8
+  reason: Increase in funding
+- ga_version_id: GA123494-V2
+  ga_id: GA123494
+  publish_date: '2022-02-28'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA51945
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Interface
+  sub_program: Psychosocial Program Support
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Psychosocial Support Interface
+  approval_date: '2019-03-20'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-20'
+  end_date: '2020-06-30'
+  value: 119752.52
+  variation_value: 125302.76
+  recipient_name: Capital Health Network Ltd
+  recipient_abn: '82098499471'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 245055.28
+revisions:
+- ga_version_id: GA51945-V1
+  ga_id: GA51945
+  publish_date: '2020-11-10'
+  value: 125302.76
+  reason: Increase in funding
+- ga_version_id: GA51945-V2
+  ga_id: GA51945
+  publish_date: '2021-01-11'
+  value: null
+  reason: Change to End Date

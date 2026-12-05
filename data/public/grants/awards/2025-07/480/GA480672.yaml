@@ -1,0 +1,37 @@
+award:
+  ga_id: GA480672
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Mainstream - AOD Treatment
+  sub_program: PHN AOD Transition Funding
+  category: Addiction and Substance Abuse
+  go_id: GO5364
+  selection_process: Closed Non-Competitive
+  purpose: Funding to Primary Health Networks to commission drug and alcohol treatment
+    activities
+  approval_date: '2016-07-01'
+  publish_date: '2025-07-01'
+  start_date: '2016-07-01'
+  end_date: '2026-06-30'
+  value: 23339196.77
+  variation_value: 2825623.4499999997
+  recipient_name: WA Primary Health Alliance Limited
+  recipient_abn: '11602416697'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 26164820.22
+revisions:
+- ga_version_id: GA480672-V1
+  ga_id: GA480672
+  publish_date: '2025-08-05'
+  value: -19932.64
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA480672-V2
+  ga_id: GA480672
+  publish_date: '2026-07-09'
+  value: 2845556.09
+  reason: Change to End Date

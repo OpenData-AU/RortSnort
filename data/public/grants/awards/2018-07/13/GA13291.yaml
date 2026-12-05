@@ -1,0 +1,36 @@
+award:
+  ga_id: GA13291
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-05-31'
+  publish_date: '2018-07-24'
+  start_date: '2018-06-01'
+  end_date: '2019-06-30'
+  value: 4850.21
+  variation_value: 6765.71
+  recipient_name: Bedford Phoenix Incorporated
+  recipient_abn: '24839364005'
+  recipient_suburb: PANORAMA
+  recipient_postcode: '5041'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11615.92
+revisions:
+- ga_version_id: GA13291-V1
+  ga_id: GA13291
+  publish_date: '2019-05-24'
+  value: 3341.09
+  reason: Increase in funding
+- ga_version_id: GA13291-V2
+  ga_id: GA13291
+  publish_date: '2020-08-26'
+  value: 3424.62
+  reason: Change to End Date

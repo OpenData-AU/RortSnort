@@ -1,0 +1,44 @@
+award:
+  ga_id: GA281856
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Real-time bridge performance evaluation based on crowdsourcing and
+    learning
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a novel strategy utilizing the real-time measurements
+    from moving vehicles and bridges for evaluating the safety and operational performance
+    of bridges based on transfer learning and vehicle-bridge interaction model. This
+    is the first essential study on integrating the bridge-moving load models with
+    transfer learning to extract common knowledge from simulation experiments to support
+    the assessment of damaged status in practice. The project will provide an engineer-friendly
+    low cost monitoring system for its deployment, management and maintenance of existing
+    transport infrastructure. The innovative techniques developed enable the safe
+    operation and reliable evaluation and maintenance of transport infrastructure.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 360000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA281856-V1
+  ga_id: GA281856
+  publish_date: '2024-06-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281856-V2
+  ga_id: GA281856
+  publish_date: '2026-05-20'
+  value: null
+  reason: Variation to Grant

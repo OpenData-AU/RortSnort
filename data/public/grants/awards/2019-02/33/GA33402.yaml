@@ -1,0 +1,32 @@
+award:
+  ga_id: GA33402
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite - CoS
+  sub_program: Flexible Respite - CoS
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Flexible respite is services that offer any combination of own home, community
+    based, recreation activities and overnight centre-based respite. Flexible respite
+    may include sub-contracting only when the funding dollars come from respite resources.
+  approval_date: '2018-11-22'
+  publish_date: '2019-02-08'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 33906.33
+  variation_value: 23359.24
+  recipient_name: Bravo Disability Support Network Inc.
+  recipient_abn: '62947760546'
+  recipient_suburb: GYMPIE
+  recipient_postcode: '4570'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 57265.57000000001
+revisions:
+- ga_version_id: GA33402-V1
+  ga_id: GA33402
+  publish_date: '2020-08-26'
+  value: 23359.24
+  reason: Change to End Date

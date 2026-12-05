@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487094
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 70143.57
+  variation_value: 2542.19
+  recipient_name: Woden Community Service Limited
+  recipient_abn: '80527241761'
+  recipient_suburb: PHILLIP
+  recipient_postcode: '2606'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 72685.76000000001
+revisions:
+- ga_version_id: GA487094-V1
+  ga_id: GA487094
+  publish_date: '2026-02-04'
+  value: 1537.72
+  reason: Increase in funding
+- ga_version_id: GA487094-V2
+  ga_id: GA487094
+  publish_date: '2026-11-27'
+  value: 1004.47
+  reason: Increase in funding

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109628
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 118080.0
+  variation_value: 52440.0
+  recipient_name: ECH Incorporated
+  recipient_abn: '32930142652'
+  recipient_suburb: PARKSIDE
+  recipient_postcode: '5063'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 170520.0
+revisions:
+- ga_version_id: GA109628-V1
+  ga_id: GA109628
+  publish_date: '2020-09-16'
+  value: 1320.0
+  reason: Increase in funding
+- ga_version_id: GA109628-V2
+  ga_id: GA109628
+  publish_date: '2021-02-26'
+  value: 51120.0
+  reason: Increase in funding
+- ga_version_id: GA109628-V3
+  ga_id: GA109628
+  publish_date: '2021-03-12'
+  value: null
+  reason: Change to End Date

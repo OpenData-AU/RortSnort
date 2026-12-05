@@ -1,0 +1,37 @@
+award:
+  ga_id: GA71735
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Support Activity
+  sub_program: National Service Delivery - National Suicide Prevention
+  category: Mental Health
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: National Suicide Prevention activities funded under the National Suicide
+    Prevention Program (NSPP) for at-risk groups such as men, Indigenous people, people
+    in rural and remote Australia and those bereaved by suicide.
+  approval_date: '2020-01-08'
+  publish_date: '2020-02-25'
+  start_date: '2020-02-20'
+  end_date: '2022-12-31'
+  value: 1700000.0
+  variation_value: -250000.0
+  recipient_name: Curtin University
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1450000.0
+revisions:
+- ga_version_id: GA71735-V1
+  ga_id: GA71735
+  publish_date: '2022-03-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71735-V2
+  ga_id: GA71735
+  publish_date: '2023-07-31'
+  value: -250000.0
+  reason: Decrease in funding

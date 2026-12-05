@@ -1,0 +1,43 @@
+award:
+  ga_id: GA175432
+  uuid: null
+  agency: Department of Social Services
+  program: Family and Relationship Services
+  sub_program: Family and Relationship Services
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Family and Relationship Services aim to strengthen family relationships,
+    prevent breakdown and ensure the wellbeing and safety of children through the
+    provision of broad-based counselling and education to families of different forms
+    and sizes.
+  approval_date: '2021-02-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2026-06-30'
+  value: 24546962.22
+  variation_value: -11622602.29
+  recipient_name: On the Line Australia Limited
+  recipient_abn: '33185295654'
+  recipient_suburb: PORT MELBOURNE
+  recipient_postcode: '3207'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12924359.93
+revisions:
+- ga_version_id: GA175432-V1
+  ga_id: GA175432
+  publish_date: '2021-12-16'
+  value: 270016.56
+  reason: Increase in funding
+- ga_version_id: GA175432-V2
+  ga_id: GA175432
+  publish_date: '2023-02-23'
+  value: 751631.84
+  reason: Increase in funding
+- ga_version_id: GA175432-V3
+  ga_id: GA175432
+  publish_date: '2023-09-29'
+  value: -12644250.69
+  reason: Decrease in funding

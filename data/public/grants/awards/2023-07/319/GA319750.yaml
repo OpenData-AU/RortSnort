@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319750
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: ACVVS Aged Care Volunteer Visitor Scheme
+  sub_program: ACVVS Aged Care Volunteer Visitor Scheme
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 627227.37
+  variation_value: 10866.88
+  recipient_name: Acon Health Limited
+  recipient_abn: '38136883915'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 638094.25
+revisions:
+- ga_version_id: GA319750-V1
+  ga_id: GA319750
+  publish_date: '2024-10-31'
+  value: 3700.1
+  reason: Increase in funding
+- ga_version_id: GA319750-V2
+  ga_id: GA319750
+  publish_date: '2025-10-02'
+  value: 7166.78
+  reason: Increase in funding

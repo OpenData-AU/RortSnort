@@ -1,0 +1,42 @@
+award:
+  ga_id: GA259473
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO5248
+  selection_process: Open Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2022-03-31'
+  publish_date: '2022-08-04'
+  start_date: '2022-07-20'
+  end_date: '2025-06-30'
+  value: 3168000.0
+  variation_value: 3224895.65
+  recipient_name: Buddy Up Australia Limited
+  recipient_abn: '46624004084'
+  recipient_suburb: MULLALOO
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6392895.65
+revisions:
+- ga_version_id: GA259473-V1
+  ga_id: GA259473
+  publish_date: '2023-06-30'
+  value: 121481.71
+  reason: Increase in funding
+- ga_version_id: GA259473-V2
+  ga_id: GA259473
+  publish_date: '2024-05-02'
+  value: 27373.94
+  reason: Increase in funding
+- ga_version_id: GA259473-V3
+  ga_id: GA259473
+  publish_date: '2025-05-13'
+  value: 3076040.0
+  reason: Change to End Date

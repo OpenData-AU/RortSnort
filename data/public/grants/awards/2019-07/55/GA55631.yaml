@@ -1,0 +1,55 @@
+award:
+  ga_id: GA55631
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 367884.08
+  variation_value: 1313341.68
+  recipient_name: Annecto Inc.
+  recipient_abn: '69045491808'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1681225.76
+revisions:
+- ga_version_id: GA55631-V1
+  ga_id: GA55631
+  publish_date: '2019-11-18'
+  value: 5518.26
+  reason: Increase in funding
+- ga_version_id: GA55631-V2
+  ga_id: GA55631
+  publish_date: '2020-04-22'
+  value: 764449.79
+  reason: Increase in funding
+- ga_version_id: GA55631-V3
+  ga_id: GA55631
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55631-V4
+  ga_id: GA55631
+  publish_date: '2020-10-23'
+  value: 75506.46
+  reason: Increase in funding
+- ga_version_id: GA55631-V5
+  ga_id: GA55631
+  publish_date: '2022-03-22'
+  value: 467867.17
+  reason: Increase in funding
+- ga_version_id: GA55631-V6
+  ga_id: GA55631
+  publish_date: '2022-05-02'
+  value: null
+  reason: Change to End Date

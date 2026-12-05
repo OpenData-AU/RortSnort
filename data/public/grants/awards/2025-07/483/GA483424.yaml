@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483424
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 478137.13
+  variation_value: 17328.91
+  recipient_name: Neighbourhood Central Limited
+  recipient_abn: '31813464950'
+  recipient_suburb: PARKES
+  recipient_postcode: '2870'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 495466.04
+revisions:
+- ga_version_id: GA483424-V1
+  ga_id: GA483424
+  publish_date: '2026-02-04'
+  value: 10481.97
+  reason: Increase in funding
+- ga_version_id: GA483424-V2
+  ga_id: GA483424
+  publish_date: '2026-11-27'
+  value: 6846.94
+  reason: Increase in funding

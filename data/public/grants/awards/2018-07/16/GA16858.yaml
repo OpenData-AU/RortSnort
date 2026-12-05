@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16858
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO2869
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-26'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 4832859.9
+  variation_value: 1230444.6
+  recipient_name: Galambila Aboriginal Corporation
+  recipient_abn: '23584198987'
+  recipient_suburb: COFFS HARBOUR
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6063304.5
+revisions:
+- ga_version_id: GA16858-V1
+  ga_id: GA16858
+  publish_date: '2022-04-28'
+  value: 1230444.6
+  reason: Increase in funding
+- ga_version_id: GA16858-V2
+  ga_id: GA16858
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date

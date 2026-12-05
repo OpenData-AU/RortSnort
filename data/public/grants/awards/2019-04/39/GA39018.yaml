@@ -1,0 +1,43 @@
+award:
+  ga_id: GA39018
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: Purchase of land, design, construction of roadworks and site preparation
+    for the new National Vietnam Veterans Museum
+  category: Regional Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To provide optimise the visitor education experience and preserve the Museum's
+    collection.
+  approval_date: '2019-02-14'
+  publish_date: '2019-04-01'
+  start_date: '2019-03-21'
+  end_date: '2022-01-31'
+  value: 5500000.0
+  variation_value: 330000.0
+  recipient_name: National Vietnam Veterans Museum
+  recipient_abn: '34133827308'
+  recipient_suburb: Newhaven
+  recipient_postcode: '3925'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3925
+  total_value: 5830000.0
+revisions:
+- ga_version_id: GA39018-V1
+  ga_id: GA39018
+  publish_date: '2024-10-14'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA39018-V2
+  ga_id: GA39018
+  publish_date: '2024-10-14'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA39018-V3
+  ga_id: GA39018
+  publish_date: '2026-07-09'
+  value: 330000.0
+  reason: Project Terminated

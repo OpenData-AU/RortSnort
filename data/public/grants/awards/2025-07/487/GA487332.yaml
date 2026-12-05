@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487332
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1990110.52
+  variation_value: 72126.67
+  recipient_name: WA Country Health Service
+  recipient_abn: '28680145816'
+  recipient_suburb: SHENTON PARK
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2062237.19
+revisions:
+- ga_version_id: GA487332-V1
+  ga_id: GA487332
+  publish_date: '2026-02-04'
+  value: 43628.25
+  reason: Increase in funding
+- ga_version_id: GA487332-V2
+  ga_id: GA487332
+  publish_date: '2026-11-27'
+  value: 28498.42
+  reason: Increase in funding

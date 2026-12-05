@@ -1,0 +1,35 @@
+award:
+  ga_id: GA15248
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rare Cancers Rare Diseases
+  sub_program: Rare Cancers Rare Diseases
+  category: Medical Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Lifting Clinical Trials Registry Capacity
+  approval_date: '2018-01-15'
+  publish_date: '2018-07-24'
+  start_date: '2018-06-28'
+  end_date: '2022-03-15'
+  value: 1350159.7
+  variation_value: null
+  recipient_name: Murdoch Childrens Research Institute
+  recipient_abn: '21006566972'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA15248-V1
+  ga_id: GA15248
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15248-V2
+  ga_id: GA15248
+  publish_date: '2021-01-20'
+  value: null
+  reason: Decrease in funding

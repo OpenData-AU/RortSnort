@@ -1,0 +1,61 @@
+award:
+  ga_id: GA406662
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Reform of AH Review and PHN Program
+  sub_program: After Hours Activities from 2023 Reform of After Hours Measure
+  category: Public Health Services
+  go_id: GO6337
+  selection_process: Closed Non-Competitive
+  purpose: After Hours policy review and reform of PHN After Hours Program
+  approval_date: '2015-06-25'
+  publish_date: '2024-11-22'
+  start_date: '2015-06-25'
+  end_date: '2022-06-30'
+  value: 5288327.0
+  variation_value: 30053445.81
+  recipient_name: Eastern Melbourne Healthcare Network Ltd
+  recipient_abn: '13603658895'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 35341772.81
+revisions:
+- ga_version_id: GA406662-V1
+  ga_id: GA406662
+  publish_date: '2024-11-22'
+  value: 2644163.5
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406662-V2
+  ga_id: GA406662
+  publish_date: '2024-11-22'
+  value: 2292265.27
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406662-V3
+  ga_id: GA406662
+  publish_date: '2024-11-22'
+  value: 1848880.0
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406662-V4
+  ga_id: GA406662
+  publish_date: '2024-11-22'
+  value: 330000.0
+  reason: Variation to add funding
+- ga_version_id: GA406662-V5
+  ga_id: GA406662
+  publish_date: '2025-07-21'
+  value: 12403635.77
+  reason: Variation to extend end date
+- ga_version_id: GA406662-V6
+  ga_id: GA406662
+  publish_date: '2025-08-05'
+  value: 10534501.27
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA406662-V7
+  ga_id: GA406662
+  publish_date: '2026-07-23'
+  value: null
+  reason: Change to End Date

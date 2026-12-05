@@ -1,0 +1,39 @@
+award:
+  ga_id: GA134298
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Patricks Road State School Hall Upgrade project will upgrade the
+    existing school hall to include a performance stage, large backstage area, music/arts
+    room, multi-purpose secure space, kitchen and toilet facilities.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To provide upgraded facilities for the students of Patricks Road State
+    School and Community Out of School Hours Care groups.
+  approval_date: '2020-07-23'
+  publish_date: '2020-11-06'
+  start_date: '2020-10-27'
+  end_date: '2021-12-09'
+  value: 1750000.0
+  variation_value: null
+  recipient_name: Patricks Road State School
+  recipient_abn: '94081492171'
+  recipient_suburb: Brisbane
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4055
+  total_value: null
+revisions:
+- ga_version_id: GA134298-V1
+  ga_id: GA134298
+  publish_date: '2025-06-17'
+  value: null
+  reason: Extend project end date, changed recipient.
+- ga_version_id: GA134298-V2
+  ga_id: GA134298
+  publish_date: '2025-06-17'
+  value: null
+  reason: Extended grant end date, updated grant activity.

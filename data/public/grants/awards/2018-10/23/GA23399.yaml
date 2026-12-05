@@ -1,0 +1,32 @@
+award:
+  ga_id: GA23399
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-09-27'
+  publish_date: '2018-10-22'
+  start_date: '2018-10-17'
+  end_date: '2019-06-21'
+  value: 54639.2
+  variation_value: 4967.2
+  recipient_name: DEPARTMENT OF AGRICULTURE AND FISHERIES
+  recipient_abn: '66934348189'
+  recipient_suburb: TOOWOOMBA
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4009
+  total_value: 59606.399999999994
+revisions:
+- ga_version_id: GA23399-V1
+  ga_id: GA23399
+  publish_date: '2019-01-16'
+  value: 4967.2
+  reason: Amend value to exclude GST

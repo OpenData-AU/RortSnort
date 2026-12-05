@@ -1,0 +1,42 @@
+award:
+  ga_id: GA23529
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-01-24'
+  publish_date: '2018-10-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 28999.79
+  variation_value: 114903.52
+  recipient_name: Department of Communities, Disability Services and Seniors
+  recipient_abn: '25791185155'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 143903.31
+revisions:
+- ga_version_id: GA23529-V1
+  ga_id: GA23529
+  publish_date: '2019-06-11'
+  value: 29724.78
+  reason: Increase in funding
+- ga_version_id: GA23529-V2
+  ga_id: GA23529
+  publish_date: '2020-08-26'
+  value: 74271.22
+  reason: Change to End Date
+- ga_version_id: GA23529-V3
+  ga_id: GA23529
+  publish_date: '2020-09-09'
+  value: 10907.52
+  reason: Increase in funding

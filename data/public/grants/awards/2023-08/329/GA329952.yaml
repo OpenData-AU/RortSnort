@@ -1,0 +1,40 @@
+award:
+  ga_id: GA329952
+  uuid: null
+  agency: Attorney-General's Department
+  program: Modern Slavery Grant
+  sub_program: Modern Slavery
+  category: Community Safety
+  go_id: GO6123
+  selection_process: Open Competitive
+  purpose: Modern Slavery
+  approval_date: '2023-06-12'
+  publish_date: '2023-08-02'
+  start_date: '2023-08-02'
+  end_date: '2025-06-30'
+  value: 297631.4
+  variation_value: 293150.0
+  recipient_name: The Salvation Army (New South Wales) Property Trust
+  recipient_abn: '57507607457'
+  recipient_suburb: REDFERN
+  recipient_postcode: '2016'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 590781.4
+revisions:
+- ga_version_id: GA329952-V1
+  ga_id: GA329952
+  publish_date: '2025-05-20'
+  value: 183150.0
+  reason: Increase in funding
+- ga_version_id: GA329952-V2
+  ga_id: GA329952
+  publish_date: '2025-10-16'
+  value: 110000.0
+  reason: Change to End Date
+- ga_version_id: GA329952-V3
+  ga_id: GA329952
+  publish_date: '2026-08-26'
+  value: null
+  reason: Change to End Date

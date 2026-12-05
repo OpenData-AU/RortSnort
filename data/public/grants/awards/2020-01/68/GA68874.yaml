@@ -1,0 +1,36 @@
+award:
+  ga_id: GA68874
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2019-07-01'
+  publish_date: '2020-01-06'
+  start_date: '2019-12-05'
+  end_date: '2020-06-30'
+  value: 11497.59
+  variation_value: 15713.37
+  recipient_name: Barossa Hills Fleurieu Local Health Network Incorporated
+  recipient_abn: '51528663451'
+  recipient_suburb: GAWLER EAST
+  recipient_postcode: '5118'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27210.96
+revisions:
+- ga_version_id: GA68874-V1
+  ga_id: GA68874
+  publish_date: '2020-04-29'
+  value: 15713.37
+  reason: Increase in funding
+- ga_version_id: GA68874-V2
+  ga_id: GA68874
+  publish_date: '2020-05-07'
+  value: null
+  reason: Change to End Date

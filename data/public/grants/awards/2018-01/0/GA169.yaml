@@ -1,0 +1,51 @@
+award:
+  ga_id: GA169
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The project will develop The RidgeWalk, including construction of seven
+    sections of pathways, boardwalks and trails, which will connect Upwey/Tecoma to
+    Montrose, through the villages of Ferny Creek, Sassafras, Olinda, Mount Dandenong
+    and Kalorama.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The purpose is to connect townships and establish new spaces for education,
+    cultural expression and social gathering.
+  approval_date: '2018-01-03'
+  publish_date: '2018-01-12'
+  start_date: '2018-01-03'
+  end_date: '2018-12-31'
+  value: 400000.0
+  variation_value: 2100000.0
+  recipient_name: Yarra Ranges Shire Council
+  recipient_abn: '21973226012'
+  recipient_suburb: Lilydale
+  recipient_postcode: '3140'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2500000.0
+revisions:
+- ga_version_id: GA169-V1
+  ga_id: GA169
+  publish_date: '2020-12-04'
+  value: 2100000.0
+  reason: Extension to end date, increase to value, amendment to grant activity and
+    purpose.
+- ga_version_id: GA169-V2
+  ga_id: GA169
+  publish_date: '2023-06-16'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA169-V3
+  ga_id: GA169
+  publish_date: '2023-06-16'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA169-V4
+  ga_id: GA169
+  publish_date: '2025-01-02'
+  value: null
+  reason: Extend project end date

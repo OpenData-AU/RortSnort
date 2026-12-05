@@ -1,0 +1,38 @@
+award:
+  ga_id: GA5665
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2018-03-01'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 43201.5
+  variation_value: 41678.7
+  recipient_name: Scope (Aust) Ltd
+  recipient_abn: '63004280871'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 84880.2
+revisions:
+- ga_version_id: GA5665-V1
+  ga_id: GA5665
+  publish_date: '2020-08-26'
+  value: 41678.7
+  reason: Change to End Date
+- ga_version_id: GA5665-V2
+  ga_id: GA5665
+  publish_date: '2020-09-22'
+  value: null
+  reason: Change to Start Date

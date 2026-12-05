@@ -1,0 +1,49 @@
+award:
+  ga_id: GA55049
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Regional and Other Special Needs Building Fund
+  sub_program: Rural Regional and Other Special Needs Building Fund
+  category: Public Health Services
+  go_id: GO2790
+  selection_process: Open Competitive
+  purpose: Competitive grants for the construction/upgrade of residential aged care
+    facilities in regional locations and/or for people from special needs groups,
+    supported, concessional, assisted or low means residents, where other funding
+    is not available.
+  approval_date: '2019-03-04'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-28'
+  end_date: '2020-01-18'
+  value: 3303300.0
+  variation_value: 0.0
+  recipient_name: The Synod of the Anglican Church of Australia in the Diocese of
+    Willochra Inc
+  recipient_abn: '40743864158'
+  recipient_suburb: GLADSTONE
+  recipient_postcode: '5473'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3303300.0
+revisions:
+- ga_version_id: GA55049-V1
+  ga_id: GA55049
+  publish_date: '2019-07-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55049-V2
+  ga_id: GA55049
+  publish_date: '2019-08-09'
+  value: 550000.0
+  reason: Increase in funding
+- ga_version_id: GA55049-V3
+  ga_id: GA55049
+  publish_date: '2021-07-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55049-V4
+  ga_id: GA55049
+  publish_date: '2021-10-05'
+  value: -550000.0
+  reason: Decrease in funding

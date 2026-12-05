@@ -1,0 +1,50 @@
+award:
+  ga_id: GA202250
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Service Delivery
+  sub_program: Psychosocial Support Service Delivery
+  category: Mental Health
+  go_id: GO6372
+  selection_process: Closed Non-Competitive
+  purpose: Psychosocial Program Support
+  approval_date: '2021-08-30'
+  publish_date: '2021-11-18'
+  start_date: '2021-11-17'
+  end_date: '2023-06-30'
+  value: 9132729.18
+  variation_value: 23392084.959999997
+  recipient_name: Health Network Northern Territory Ltd
+  recipient_abn: '17158970480'
+  recipient_suburb: WINNELLIE
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 32524814.139999997
+revisions:
+- ga_version_id: GA202250-V1
+  ga_id: GA202250
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202250-V2
+  ga_id: GA202250
+  publish_date: '2023-08-28'
+  value: 11259899.2
+  reason: Increase in funding
+- ga_version_id: GA202250-V3
+  ga_id: GA202250
+  publish_date: '2023-12-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202250-V4
+  ga_id: GA202250
+  publish_date: '2024-05-23'
+  value: 141320.99
+  reason: Increase in funding
+- ga_version_id: GA202250-V5
+  ga_id: GA202250
+  publish_date: '2025-03-05'
+  value: 11990864.77
+  reason: Change to End Date

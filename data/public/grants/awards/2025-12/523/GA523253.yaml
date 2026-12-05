@@ -1,0 +1,39 @@
+award:
+  ga_id: GA523253
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Compressed Data Structures for Scalable Genomic Search
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7423
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop novel compressed indexes and querying algorithms
+    for efficiently processing genomic sequence data at massive scales. The project
+    expects to improve data representations for supporting membership, pattern matching,
+    and ranking tasks over biological sequences used in the life sciences and medicine.
+    Expected outcomes include novel compressed structures for representing sequences;
+    querying algorithms which can operate with reduced computational resources; and
+    an enhanced capability for handling dynamic and evolving biological sequence data.
+    The outcomes of this project can benefit a range of scientific research discovery
+    applications by improving analytical capacity while reducing the time and resources
+    required.
+  approval_date: '2025-12-11'
+  publish_date: '2025-12-23'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 499845.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA523253-V1
+  ga_id: GA523253
+  publish_date: '2026-03-24'
+  value: null
+  reason: Variation to Grant

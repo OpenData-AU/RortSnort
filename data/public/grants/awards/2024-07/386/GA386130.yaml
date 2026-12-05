@@ -1,0 +1,33 @@
+award:
+  ga_id: GA386130
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Comprehensive Primary Health Care
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: GO6742
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2024-05-10'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2028-06-30'
+  value: 3809658.99
+  variation_value: 8625340.28
+  recipient_name: Werin Aboriginal Corporation
+  recipient_abn: '78640247930'
+  recipient_suburb: PORT MACQUARIE
+  recipient_postcode: '2444'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12434999.27
+revisions:
+- ga_version_id: GA386130-V1
+  ga_id: GA386130
+  publish_date: '2026-06-25'
+  value: 8625340.28
+  reason: Change to End Date

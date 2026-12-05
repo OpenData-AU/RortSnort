@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109451
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 31920.0
+  variation_value: 26520.0
+  recipient_name: SydWest Multicultural Services
+  recipient_abn: '70963234638'
+  recipient_suburb: BLACKTOWN
+  recipient_postcode: '2148'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 58440.0
+revisions:
+- ga_version_id: GA109451-V1
+  ga_id: GA109451
+  publish_date: '2020-09-16'
+  value: 5280.0
+  reason: Increase in funding
+- ga_version_id: GA109451-V2
+  ga_id: GA109451
+  publish_date: '2021-02-11'
+  value: 21240.0
+  reason: Increase in funding
+- ga_version_id: GA109451-V3
+  ga_id: GA109451
+  publish_date: '2021-03-09'
+  value: null
+  reason: Change to End Date

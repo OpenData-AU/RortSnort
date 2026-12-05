@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483281
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 328769.38
+  variation_value: 11915.45
+  recipient_name: Mount Barker District Council
+  recipient_abn: '54250395713'
+  recipient_suburb: MOUNT BARKER
+  recipient_postcode: '5251'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 340684.83
+revisions:
+- ga_version_id: GA483281-V1
+  ga_id: GA483281
+  publish_date: '2026-02-04'
+  value: 7207.46
+  reason: Increase in funding
+- ga_version_id: GA483281-V2
+  ga_id: GA483281
+  publish_date: '2026-11-27'
+  value: 4707.99
+  reason: Increase in funding

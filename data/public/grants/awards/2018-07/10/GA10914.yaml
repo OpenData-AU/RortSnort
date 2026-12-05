@@ -1,0 +1,36 @@
+award:
+  ga_id: GA10914
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Responsive Access to Space
+  category: Industry Innovation
+  go_id: GO116
+  selection_process: Open Competitive
+  purpose: Australia currently has no sovereign launch capability putting the nation
+    at a strategic, economic and social disadvantage. This project aims to overcome
+    this problem by developing leading edge, low cost, high availability rocket propulsion
+    technology through development of a Rotating Detonation Engine (RDE) design to
+    integrate into a space launch system. This will enable Australia to have a sovereign
+    Low Earth Orbit Launch Capability so Australia can launch satellites and other
+    space assets.
+  approval_date: '2018-07-04'
+  publish_date: '2018-07-20'
+  start_date: '2018-07-04'
+  end_date: '2021-06-30'
+  value: 3287900.0
+  variation_value: null
+  recipient_name: DEFENDTEX PTY LTD
+  recipient_abn: '45602887098'
+  recipient_suburb: RINGWOOD
+  recipient_postcode: '3134'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3175
+  total_value: null
+revisions:
+- ga_version_id: GA10914-V1
+  ga_id: GA10914
+  publish_date: '2020-09-10'
+  value: null
+  reason: Extend end date

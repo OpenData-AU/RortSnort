@@ -1,0 +1,40 @@
+award:
+  ga_id: GA352484
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-13'
+  publish_date: '2024-01-09'
+  start_date: '2024-01-02'
+  end_date: '2026-06-30'
+  value: 365971.74
+  variation_value: -101040.91
+  recipient_name: The Salvation Army (Victoria) Property Trust
+  recipient_abn: '64472238844'
+  recipient_suburb: BLACKBURN
+  recipient_postcode: '3130'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 264930.82999999996
+revisions:
+- ga_version_id: GA352484-V1
+  ga_id: GA352484
+  publish_date: '2024-03-28'
+  value: -111204.16
+  reason: Decrease in funding
+- ga_version_id: GA352484-V2
+  ga_id: GA352484
+  publish_date: '2024-08-20'
+  value: 6181.6
+  reason: Increase in funding
+- ga_version_id: GA352484-V3
+  ga_id: GA352484
+  publish_date: '2025-11-03'
+  value: 3981.65
+  reason: Increase in funding

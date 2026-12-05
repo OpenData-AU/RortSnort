@@ -1,0 +1,42 @@
+award:
+  ga_id: GA266383
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO5248
+  selection_process: Open Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2022-03-31'
+  publish_date: '2022-08-31'
+  start_date: '2022-08-22'
+  end_date: '2025-06-30'
+  value: 5385510.9
+  variation_value: 4114600.44
+  recipient_name: MacKillop Family Services Limited
+  recipient_abn: '79078299288'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9500111.34
+revisions:
+- ga_version_id: GA266383-V1
+  ga_id: GA266383
+  publish_date: '2023-06-30'
+  value: 206515.52
+  reason: Increase in funding
+- ga_version_id: GA266383-V2
+  ga_id: GA266383
+  publish_date: '2024-05-02'
+  value: 46534.92
+  reason: Increase in funding
+- ga_version_id: GA266383-V3
+  ga_id: GA266383
+  publish_date: '2025-06-05'
+  value: 3861550.0
+  reason: Change to End Date

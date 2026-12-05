@@ -1,0 +1,37 @@
+award:
+  ga_id: GA572615
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2026-04-09'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2027-07-31'
+  value: 335218.93
+  variation_value: -250102.9
+  recipient_name: Livebetter Services Limited
+  recipient_abn: '13160259512'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 85116.03
+revisions:
+- ga_version_id: GA572615-V1
+  ga_id: GA572615
+  publish_date: '2026-09-02'
+  value: 7177.63
+  reason: Increase in funding
+- ga_version_id: GA572615-V2
+  ga_id: GA572615
+  publish_date: '2026-11-04'
+  value: -257280.53
+  reason: Decrease in funding

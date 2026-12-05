@@ -1,0 +1,46 @@
+award:
+  ga_id: GA63092
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Support
+  sub_program: Other Community Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community support services other than those outlined in other community
+    support service types.
+  approval_date: '2019-08-09'
+  publish_date: '2019-11-21'
+  start_date: '2019-11-01'
+  end_date: '2021-06-30'
+  value: 150101.35
+  variation_value: 6550.75
+  recipient_name: The Multiple Sclerosis Society of Western Australia (Incorporated)
+  recipient_abn: '75638080972'
+  recipient_suburb: WILSON
+  recipient_postcode: '6107'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 156652.1
+revisions:
+- ga_version_id: GA63092-V1
+  ga_id: GA63092
+  publish_date: '2020-02-18'
+  value: -33857.01
+  reason: Decrease in funding
+- ga_version_id: GA63092-V2
+  ga_id: GA63092
+  publish_date: '2020-04-09'
+  value: 11177.16
+  reason: Increase in funding
+- ga_version_id: GA63092-V3
+  ga_id: GA63092
+  publish_date: '2020-06-16'
+  value: 7893.27
+  reason: Increase in funding
+- ga_version_id: GA63092-V4
+  ga_id: GA63092
+  publish_date: '2020-09-07'
+  value: 21337.33
+  reason: Increase in funding

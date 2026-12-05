@@ -1,0 +1,31 @@
+award:
+  ga_id: GA520277
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-11-12'
+  publish_date: '2025-12-04'
+  start_date: '2025-12-04'
+  end_date: '2026-11-30'
+  value: 105000.0
+  variation_value: 35000.0
+  recipient_name: Little Gems Early Learning Centre Kingsgrove
+  recipient_abn: '56676663531'
+  recipient_suburb: Kingsgrove
+  recipient_postcode: '2208'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 140000.0
+revisions:
+- ga_version_id: GA520277-V1
+  ga_id: GA520277
+  publish_date: '2026-10-20'
+  value: 35000.0
+  reason: Updates to Maximum Cap values

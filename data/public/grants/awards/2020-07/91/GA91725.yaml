@@ -1,0 +1,38 @@
+award:
+  ga_id: GA91725
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO2731
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-04-06'
+  publish_date: '2020-07-08'
+  start_date: '2020-07-07'
+  end_date: '2022-06-30'
+  value: 565640.16
+  variation_value: -425421.98
+  recipient_name: Wyndham City Council
+  recipient_abn: '38393903860'
+  recipient_suburb: WERRIBEE
+  recipient_postcode: '3030'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 140218.18000000005
+revisions:
+- ga_version_id: GA91725-V1
+  ga_id: GA91725
+  publish_date: '2020-10-21'
+  value: -425421.98
+  reason: Decrease in funding
+- ga_version_id: GA91725-V2
+  ga_id: GA91725
+  publish_date: '2020-10-28'
+  value: null
+  reason: Change to End Date

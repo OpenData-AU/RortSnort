@@ -1,0 +1,53 @@
+award:
+  ga_id: GA15831
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 724821.13
+  variation_value: 527032.78
+  recipient_name: Northern Regional Aboriginal and Torres Strait Islander Corporation
+  recipient_abn: '45277645072'
+  recipient_suburb: GARBUTT
+  recipient_postcode: '4814'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1251853.9100000001
+revisions:
+- ga_version_id: GA15831-V1
+  ga_id: GA15831
+  publish_date: '2019-05-13'
+  value: 10872.31
+  reason: Increase in funding
+- ga_version_id: GA15831-V2
+  ga_id: GA15831
+  publish_date: '2020-08-26'
+  value: 769889.87
+  reason: Change to End Date
+- ga_version_id: GA15831-V3
+  ga_id: GA15831
+  publish_date: '2020-10-26'
+  value: 9626.39
+  reason: Increase in funding
+- ga_version_id: GA15831-V4
+  ga_id: GA15831
+  publish_date: '2022-09-05'
+  value: -263355.79
+  reason: Decrease in funding
+- ga_version_id: GA15831-V5
+  ga_id: GA15831
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA231420
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: Construction of the King Island Hub main building and providing a centre
+    for emergency evacuation and recovery at the town hall.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The construction of community and tourism assets on King Island.
+  approval_date: '2020-06-08'
+  publish_date: '2022-04-14'
+  start_date: '2022-04-06'
+  end_date: '2024-07-01'
+  value: 5000000.0
+  variation_value: null
+  recipient_name: King Island Council
+  recipient_abn: '47537189282'
+  recipient_suburb: Currie
+  recipient_postcode: '7256'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7256
+  total_value: null
+revisions:
+- ga_version_id: GA231420-V1
+  ga_id: GA231420
+  publish_date: '2024-02-16'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA231420-V2
+  ga_id: GA231420
+  publish_date: '2025-05-08'
+  value: null
+  reason: Change to End Date

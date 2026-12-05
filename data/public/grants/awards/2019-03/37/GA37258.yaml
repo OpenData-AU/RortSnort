@@ -1,0 +1,42 @@
+award:
+  ga_id: GA37258
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parent Support Services
+  sub_program: Children and Parent Support Services
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides funding to early intervention and prevention services and resources
+    that are aimed at improving children?s development and wellbeing and supporting
+    the capacity of those in a parenting role.
+  approval_date: '2018-10-29'
+  publish_date: '2019-03-21'
+  start_date: '2019-02-08'
+  end_date: '2020-06-30'
+  value: 81613.32
+  variation_value: null
+  recipient_name: Peppercorn Services Incorporated
+  recipient_abn: '34611224255'
+  recipient_suburb: WINDSOR
+  recipient_postcode: '2756'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA37258-V1
+  ga_id: GA37258
+  publish_date: '2020-01-02'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA37258-V2
+  ga_id: GA37258
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA37258-V3
+  ga_id: GA37258
+  publish_date: '2020-11-10'
+  value: null
+  reason: Increase in funding

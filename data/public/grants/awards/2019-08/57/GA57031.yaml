@@ -1,0 +1,37 @@
+award:
+  ga_id: GA57031
+  uuid: null
+  agency: Department of Social Services
+  program: National Find and Connect
+  sub_program: National Find and Connect
+  category: Community Development
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: To provide support services or web resources to assist people adversely
+    affected by past institutional and child-welfare practices to locate and access
+    records and reconnect with family members (where possible).
+  approval_date: '2014-12-19'
+  publish_date: '2019-08-07'
+  start_date: '2019-07-22'
+  end_date: '2020-06-30'
+  value: 650000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA57031-V1
+  ga_id: GA57031
+  publish_date: '2020-03-19'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA57031-V2
+  ga_id: GA57031
+  publish_date: '2020-04-09'
+  value: null
+  reason: Change to End Date

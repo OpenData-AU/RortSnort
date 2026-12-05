@@ -1,0 +1,38 @@
+award:
+  ga_id: GA353004
+  uuid: null
+  agency: Department of Foreign Affairs and Trade
+  program: 2024 New Colombo Plan Mobility Program
+  sub_program: The New Colombo Plan (NCP) Mobility Program funds Australian universities
+    to deliver projects for Australian university undergraduate students to participate
+    in study and internships in up to 40 Indo-Pacific locations.
+  category: Public Diplomacy
+  go_id: GO6315
+  selection_process: Open Competitive
+  purpose: Increased number and diversity of Australian university undergraduates
+    with Indo-Pacific capability.
+  approval_date: '2024-01-10'
+  publish_date: '2024-01-15'
+  start_date: '2024-01-10'
+  end_date: '2025-12-31'
+  value: 43560.0
+  variation_value: 9240.0
+  recipient_name: Deakin University
+  recipient_abn: '56721584203'
+  recipient_suburb: Burwood
+  recipient_postcode: '3125'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3125
+  total_value: 52800.0
+revisions:
+- ga_version_id: GA353004-V1
+  ga_id: GA353004
+  publish_date: '2024-01-22'
+  value: -3960.0
+  reason: Removing GST - not applicable
+- ga_version_id: GA353004-V2
+  ga_id: GA353004
+  publish_date: '2024-06-27'
+  value: 13200.0
+  reason: Revised funding offer

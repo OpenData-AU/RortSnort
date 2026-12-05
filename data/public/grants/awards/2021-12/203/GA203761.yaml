@@ -1,0 +1,85 @@
+award:
+  ga_id: GA203761
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-25'
+  end_date: '2022-12-31'
+  value: 9190881.98
+  variation_value: 10794055.16
+  recipient_name: The Disability Trust
+  recipient_abn: '29001260153'
+  recipient_suburb: SPRING HILL
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 19984937.14
+revisions:
+- ga_version_id: GA203761-V1
+  ga_id: GA203761
+  publish_date: '2022-04-08'
+  value: 24327.45
+  reason: Increase in funding
+- ga_version_id: GA203761-V10
+  ga_id: GA203761
+  publish_date: '2023-03-02'
+  value: -19552.05
+  reason: Decrease in funding
+- ga_version_id: GA203761-V11
+  ga_id: GA203761
+  publish_date: '2023-07-31'
+  value: 184828.09
+  reason: Increase in funding
+- ga_version_id: GA203761-V12
+  ga_id: GA203761
+  publish_date: '2023-08-22'
+  value: -159202.38
+  reason: Decrease in funding
+- ga_version_id: GA203761-V2
+  ga_id: GA203761
+  publish_date: '2022-06-09'
+  value: 1908402.76
+  reason: Increase in funding
+- ga_version_id: GA203761-V3
+  ga_id: GA203761
+  publish_date: '2022-08-17'
+  value: 168235.73
+  reason: Increase in funding
+- ga_version_id: GA203761-V4
+  ga_id: GA203761
+  publish_date: '2022-10-19'
+  value: 9191488.75
+  reason: Increase in funding
+- ga_version_id: GA203761-V5
+  ga_id: GA203761
+  publish_date: '2022-10-28'
+  value: 42909.37
+  reason: Increase in funding
+- ga_version_id: GA203761-V6
+  ga_id: GA203761
+  publish_date: '2022-11-14'
+  value: 272.97
+  reason: Increase in funding
+- ga_version_id: GA203761-V7
+  ga_id: GA203761
+  publish_date: '2022-11-21'
+  value: -9234671.09
+  reason: Decrease in funding
+- ga_version_id: GA203761-V8
+  ga_id: GA203761
+  publish_date: '2022-12-11'
+  value: 8687015.56
+  reason: Increase in funding
+- ga_version_id: GA203761-V9
+  ga_id: GA203761
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA109200
+  uuid: null
+  agency: Department of Education
+  program: Curious Minds (STEM Summer School for Girls)
+  sub_program: Curious Minds
+  category: Literacy and Numeracy Support
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Extension of Summer School for Girls
+  approval_date: '2020-07-02'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-12'
+  end_date: '2024-07-31'
+  value: 2420000.0
+  variation_value: 1364000.0
+  recipient_name: AMTT Limited
+  recipient_abn: null
+  recipient_suburb: BRUCE
+  recipient_postcode: '2617'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3784000.0
+revisions:
+- ga_version_id: GA109200-V1
+  ga_id: GA109200
+  publish_date: '2024-05-30'
+  value: 605000.0
+  reason: Increase in funding
+- ga_version_id: GA109200-V2
+  ga_id: GA109200
+  publish_date: '2024-08-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA109200-V3
+  ga_id: GA109200
+  publish_date: '2025-08-29'
+  value: 759000.0
+  reason: Additional funding
+- ga_version_id: GA109200-V4
+  ga_id: GA109200
+  publish_date: '2025-10-03'
+  value: null
+  reason: Correction of grant end date
+- ga_version_id: GA109200-V5
+  ga_id: GA109200
+  publish_date: '2026-10-02'
+  value: null
+  reason: End Date Extended

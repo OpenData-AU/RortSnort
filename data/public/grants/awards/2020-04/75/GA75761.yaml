@@ -1,0 +1,54 @@
+award:
+  ga_id: GA75761
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-04-08'
+  publish_date: '2020-04-23'
+  start_date: '2020-04-14'
+  end_date: '2020-09-30'
+  value: 2117.93
+  variation_value: 2344.04
+  recipient_name: Geraldton Air Charter Pty Ltd
+  recipient_abn: '89008853012'
+  recipient_suburb: Moonyoonooka
+  recipient_postcode: '6532'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6532
+  total_value: 4461.969999999999
+revisions:
+- ga_version_id: GA75761-V1
+  ga_id: GA75761
+  publish_date: '2020-07-29'
+  value: 382.07
+  reason: Increase to value
+- ga_version_id: GA75761-V2
+  ga_id: GA75761
+  publish_date: '2020-10-15'
+  value: 960.12
+  reason: Extension to end date, increase to value
+- ga_version_id: GA75761-V3
+  ga_id: GA75761
+  publish_date: '2021-07-30'
+  value: 1300.0
+  reason: Increased amount
+- ga_version_id: GA75761-V4
+  ga_id: GA75761
+  publish_date: '2021-07-30'
+  value: -298.15
+  reason: Reduce amount, extend date

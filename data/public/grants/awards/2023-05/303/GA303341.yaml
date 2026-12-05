@@ -1,0 +1,36 @@
+award:
+  ga_id: GA303341
+  uuid: null
+  agency: Department of Home Affairs
+  program: Fostering Integration Grants
+  sub_program: Fostering Integration Grants Program
+  category: Multiculturalism
+  go_id: GO5614
+  selection_process: Open Competitive
+  purpose: Supports local organisations to assist migrants to integrate into Australian
+    economic, social and civil life, while promoting Australian values.
+  approval_date: '2023-02-23'
+  publish_date: '2023-05-19'
+  start_date: '2023-05-17'
+  end_date: '2024-05-17'
+  value: 110000.0
+  variation_value: 110000.0
+  recipient_name: Salamfest Incorporated
+  recipient_abn: '63602375448'
+  recipient_suburb: WEST MELBOURNE
+  recipient_postcode: '3003'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 220000.0
+revisions:
+- ga_version_id: GA303341-V1
+  ga_id: GA303341
+  publish_date: '2024-01-29'
+  value: 110000.0
+  reason: Increase in funding
+- ga_version_id: GA303341-V2
+  ga_id: GA303341
+  publish_date: '2024-03-26'
+  value: null
+  reason: Change to End Date

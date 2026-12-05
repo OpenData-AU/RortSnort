@@ -1,0 +1,35 @@
+award:
+  ga_id: GA303279
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Quality Use of Pathology
+  sub_program: Quality Use of Pathology
+  category: Medical Research
+  go_id: GO6060
+  selection_process: Closed Non-Competitive
+  purpose: Pathology Reform Implementation
+  approval_date: '2023-03-21'
+  publish_date: '2023-05-19'
+  start_date: '2023-05-15'
+  end_date: '2024-06-30'
+  value: 299823.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: MULGRAVE
+  recipient_postcode: '3170'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA303279-V1
+  ga_id: GA303279
+  publish_date: '2024-09-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA303279-V2
+  ga_id: GA303279
+  publish_date: '2025-05-01'
+  value: null
+  reason: Change to End Date

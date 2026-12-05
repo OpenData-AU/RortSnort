@@ -1,0 +1,42 @@
+award:
+  ga_id: GA3825
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-02-02'
+  publish_date: '2018-02-26'
+  start_date: '2018-02-23'
+  end_date: '2018-12-19'
+  value: 54931.8
+  variation_value: 2496.9
+  recipient_name: DEAKIN UNIVERSITY
+  recipient_abn: '56721584203'
+  recipient_suburb: WARNAMBOOL
+  recipient_postcode: '3280'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2680
+  total_value: 57428.700000000004
+revisions:
+- ga_version_id: GA3825-V1
+  ga_id: GA3825
+  publish_date: '2018-05-17'
+  value: null
+  reason: Update finish date
+- ga_version_id: GA3825-V2
+  ga_id: GA3825
+  publish_date: '2018-11-07'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA3825-V3
+  ga_id: GA3825
+  publish_date: '2019-01-16'
+  value: 2496.9
+  reason: Amend value to exclude GST

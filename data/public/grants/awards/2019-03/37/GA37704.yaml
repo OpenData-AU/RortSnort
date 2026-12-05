@@ -1,0 +1,42 @@
+award:
+  ga_id: GA37704
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2019-02-11'
+  publish_date: '2019-03-29'
+  start_date: '2019-03-13'
+  end_date: '2019-10-31'
+  value: 100000.0
+  variation_value: 95000.0
+  recipient_name: Postvention Australia Incorporated
+  recipient_abn: '26288112967'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 195000.0
+revisions:
+- ga_version_id: GA37704-V1
+  ga_id: GA37704
+  publish_date: '2019-07-18'
+  value: 95000.0
+  reason: Increase in funding
+- ga_version_id: GA37704-V2
+  ga_id: GA37704
+  publish_date: '2019-07-29'
+  value: 95000.0
+  reason: Increase in funding
+- ga_version_id: GA37704-V3
+  ga_id: GA37704
+  publish_date: '2019-08-14'
+  value: -95000.0
+  reason: Decrease in funding

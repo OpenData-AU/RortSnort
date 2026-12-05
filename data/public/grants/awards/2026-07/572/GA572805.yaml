@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572805
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 981278.14
+  variation_value: 40309.02
+  recipient_name: Mercy Connect Limited
+  recipient_abn: '45075648378'
+  recipient_suburb: THURGOONA
+  recipient_postcode: '2640'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1021587.16
+revisions:
+- ga_version_id: GA572805-V1
+  ga_id: GA572805
+  publish_date: '2026-08-26'
+  value: 40309.02
+  reason: Increase in funding

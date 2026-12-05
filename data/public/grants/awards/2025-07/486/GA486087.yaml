@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486087
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 15776887.04
+  variation_value: 1535674.05
+  recipient_name: Integratedliving Australia Ltd
+  recipient_abn: '95130530844'
+  recipient_suburb: MUSWELLBROOK
+  recipient_postcode: '2333'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17312561.09
+revisions:
+- ga_version_id: GA486087-V1
+  ga_id: GA486087
+  publish_date: '2025-11-21'
+  value: 333485.27
+  reason: Increase in funding
+- ga_version_id: GA486087-V2
+  ga_id: GA486087
+  publish_date: '2026-07-30'
+  value: 1007627.35
+  reason: Increase in funding
+- ga_version_id: GA486087-V3
+  ga_id: GA486087
+  publish_date: '2026-09-17'
+  value: 194561.43
+  reason: Increase in funding

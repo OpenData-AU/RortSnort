@@ -1,0 +1,75 @@
+award:
+  ga_id: GA76703
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Prim Care Respiratory Clinics
+  sub_program: COVID-19 Prim Care Respiratory Clinics
+  category: Health Promotion and Prevention Programs
+  go_id: GO6901
+  selection_process: Closed Non-Competitive
+  purpose: Primary Care COVID-19
+  approval_date: '2020-03-26'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-28'
+  end_date: '2021-12-31'
+  value: 330000.0
+  variation_value: 6474338.2
+  recipient_name: Melbourne Primary Care Network Limited
+  recipient_abn: '93153323436'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6804338.2
+revisions:
+- ga_version_id: GA76703-V1
+  ga_id: GA76703
+  publish_date: '2020-09-30'
+  value: 330000.0
+  reason: Increase in funding
+- ga_version_id: GA76703-V10
+  ga_id: GA76703
+  publish_date: '2025-06-26'
+  value: 352584.1
+  reason: Change to End Date
+- ga_version_id: GA76703-V2
+  ga_id: GA76703
+  publish_date: '2021-03-22'
+  value: 880000.0
+  reason: Increase in funding
+- ga_version_id: GA76703-V3
+  ga_id: GA76703
+  publish_date: '2021-08-16'
+  value: 550000.0
+  reason: Increase in funding
+- ga_version_id: GA76703-V4
+  ga_id: GA76703
+  publish_date: '2022-04-28'
+  value: 2591875.0
+  reason: Increase in funding
+- ga_version_id: GA76703-V5
+  ga_id: GA76703
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76703-V6
+  ga_id: GA76703
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76703-V7
+  ga_id: GA76703
+  publish_date: '2023-05-01'
+  value: 1075078.4
+  reason: Increase in funding
+- ga_version_id: GA76703-V8
+  ga_id: GA76703
+  publish_date: '2024-09-15'
+  value: 694800.7
+  reason: Increase in funding
+- ga_version_id: GA76703-V9
+  ga_id: GA76703
+  publish_date: '2024-09-26'
+  value: null
+  reason: Change to End Date

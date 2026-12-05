@@ -1,0 +1,32 @@
+award:
+  ga_id: GA284235
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme - Innovation Connections
+  sub_program: Innovation Connections Grant
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2022-12-06'
+  publish_date: '2023-02-14'
+  start_date: '2023-02-13'
+  end_date: '2025-12-12'
+  value: 49987.0
+  variation_value: 4998.7
+  recipient_name: ROYAL MELBOURNE INSTITUTE OF TECHNOLOGY
+  recipient_abn: '49781030034'
+  recipient_suburb: SOUTH YARRA
+  recipient_postcode: '3141'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3141
+  total_value: 54985.7
+revisions:
+- ga_version_id: GA284235-V1
+  ga_id: GA284235
+  publish_date: '2023-05-10'
+  value: 4998.7
+  reason: updating Grant Recipient Details and value

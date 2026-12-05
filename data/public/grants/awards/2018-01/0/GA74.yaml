@@ -1,0 +1,37 @@
+award:
+  ga_id: GA74
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2017-12-05'
+  publish_date: '2018-01-04'
+  start_date: '2018-01-03'
+  end_date: '2018-12-18'
+  value: 55000.0
+  variation_value: 2500.0
+  recipient_name: UNIVERSITY OF SOUTH AUSTRALIA
+  recipient_abn: '37191313308'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5001'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: 57500.0
+revisions:
+- ga_version_id: GA74-V1
+  ga_id: GA74
+  publish_date: '2018-03-22'
+  value: null
+  reason: update end date
+- ga_version_id: GA74-V2
+  ga_id: GA74
+  publish_date: '2019-01-23'
+  value: 2500.0
+  reason: Amend value to exclude GST

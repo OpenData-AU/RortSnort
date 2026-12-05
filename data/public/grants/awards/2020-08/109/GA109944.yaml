@@ -1,0 +1,45 @@
+award:
+  ga_id: GA109944
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 80320.0
+  variation_value: 57600.0
+  recipient_name: Morshead Home for Veterans and Other Aged Persons Limited
+  recipient_abn: '60532803617'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 137920.0
+revisions:
+- ga_version_id: GA109944-V1
+  ga_id: GA109944
+  publish_date: '2021-02-26'
+  value: 54560.0
+  reason: Increase in funding
+- ga_version_id: GA109944-V2
+  ga_id: GA109944
+  publish_date: '2021-03-24'
+  value: -54560.0
+  reason: Decrease in funding
+- ga_version_id: GA109944-V3
+  ga_id: GA109944
+  publish_date: '2021-03-26'
+  value: 57600.0
+  reason: Increase in funding
+- ga_version_id: GA109944-V4
+  ga_id: GA109944
+  publish_date: '2021-04-13'
+  value: null
+  reason: Change to End Date

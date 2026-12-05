@@ -1,0 +1,47 @@
+award:
+  ga_id: GA325849
+  uuid: null
+  agency: Department of Social Services
+  program: Financial Counselling Helpline
+  sub_program: Financial Counselling Helpline
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Commonwealth Financial Counselling helps people in financial difficulty
+    to address their financial problems and make informed choices.  CFC can be accessed
+    through face-to-face meetings or the national telephone helpline.
+  approval_date: '2022-09-14'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 1224966.03
+  variation_value: 588924.96
+  recipient_name: The Uniting Church in Australia Property Trust (Q.)
+  recipient_abn: '25548385225'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4001'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1813890.99
+revisions:
+- ga_version_id: GA325849-V1
+  ga_id: GA325849
+  publish_date: '2023-09-29'
+  value: 20824.43
+  reason: Increase in funding
+- ga_version_id: GA325849-V2
+  ga_id: GA325849
+  publish_date: '2023-11-06'
+  value: 100252.5
+  reason: Increase in funding
+- ga_version_id: GA325849-V3
+  ga_id: GA325849
+  publish_date: '2024-05-20'
+  value: 385000.0
+  reason: Increase in funding
+- ga_version_id: GA325849-V4
+  ga_id: GA325849
+  publish_date: '2024-11-20'
+  value: 82848.03
+  reason: Change to End Date

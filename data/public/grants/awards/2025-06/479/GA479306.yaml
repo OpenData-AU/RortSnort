@@ -1,0 +1,36 @@
+award:
+  ga_id: GA479306
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-23'
+  publish_date: '2025-06-25'
+  start_date: '2025-06-25'
+  end_date: '2026-11-30'
+  value: 65000.0
+  variation_value: 131000.0
+  recipient_name: MY LITTLE KINGDOM
+  recipient_abn: '79652089006'
+  recipient_suburb: Officer
+  recipient_postcode: '3809'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 196000.0
+revisions:
+- ga_version_id: GA479306-V1
+  ga_id: GA479306
+  publish_date: '2025-09-08'
+  value: 47000.0
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA479306-V2
+  ga_id: GA479306
+  publish_date: '2026-03-03'
+  value: 84000.0
+  reason: Updates to Maximum Cap values

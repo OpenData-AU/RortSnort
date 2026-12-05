@@ -1,0 +1,39 @@
+award:
+  ga_id: GA215125
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Beyond the Ferroelectric Field Effect Transistors
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: The von Neumann paradigm is the foundation of modern computing systems,
+    which are based on the data exchange between central processing unit (CPU) and
+    memory. The physical separation between the CPU and memory will cause von Neumann
+    bottleneck "“ a memory wall to limit the data processing speed for contextually
+    intelligent applications.  This project aims to develop a novel ferroelectric
+    field effect transistor that integrates a ferroelectric material into a semiconductor
+    transistor structure to merge logic and memory functionalities in a single-device
+    level.  This will solve the memory wall problem while provide low power, high
+    speed, high density and long data retention time for future logic-in-memory and
+    data centric computing paradigms.
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 510000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA215125-V1
+  ga_id: GA215125
+  publish_date: '2024-05-29'
+  value: null
+  reason: Variation to Grant

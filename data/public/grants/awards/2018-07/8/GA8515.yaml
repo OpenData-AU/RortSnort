@@ -1,0 +1,37 @@
+award:
+  ga_id: GA8515
+  uuid: null
+  agency: Department of Social Services
+  program: Support for Trafficked People
+  sub_program: Support for Trafficked People Program
+  category: Human Rights
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Support for Trafficked People Program provides support to all victims
+    of human trafficking, slavery and slavery-like practices by providing individualised
+    case management and access to a tailored range of support services.
+  approval_date: '2017-12-18'
+  publish_date: '2018-07-03'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 550000.0
+  variation_value: null
+  recipient_name: Australian Red Cross Society
+  recipient_abn: '50169561394'
+  recipient_suburb: NORTH MELBOURNE
+  recipient_postcode: '3051'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA8515-V1
+  ga_id: GA8515
+  publish_date: '2019-01-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA8515-V2
+  ga_id: GA8515
+  publish_date: '2019-10-23'
+  value: null
+  reason: Change to end date 31 Dec 2020

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA161917
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2021-03-15'
+  publish_date: '2021-04-28'
+  start_date: '2021-04-27'
+  end_date: '2021-06-30'
+  value: 2366470.55
+  variation_value: 3127053.45
+  recipient_name: Home@scope Pty Ltd
+  recipient_abn: '73628264460'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5493524.0
+revisions:
+- ga_version_id: GA161917-V1
+  ga_id: GA161917
+  publish_date: '2021-05-10'
+  value: 3127053.45
+  reason: Increase in funding

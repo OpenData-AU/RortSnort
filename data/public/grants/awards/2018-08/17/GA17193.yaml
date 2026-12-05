@@ -1,0 +1,42 @@
+award:
+  ga_id: GA17193
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-08-01'
+  start_date: '2018-07-01'
+  end_date: '2023-06-30'
+  value: 198000.0
+  variation_value: 27500.0
+  recipient_name: Ewin Early Learning Centre
+  recipient_abn: '23103213929'
+  recipient_suburb: KUNUNURRA
+  recipient_postcode: '6743'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 225500.0
+revisions:
+- ga_version_id: GA17193-V1
+  ga_id: GA17193
+  publish_date: '2019-06-21'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA17193-V2
+  ga_id: GA17193
+  publish_date: '2023-08-28'
+  value: 27500.0
+  reason: Increase in funding
+- ga_version_id: GA17193-V3
+  ga_id: GA17193
+  publish_date: '2023-09-05'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,53 @@
+award:
+  ga_id: GA55551
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 143511.97
+  variation_value: 300365.36
+  recipient_name: Latrobe City Council
+  recipient_abn: '92472314133'
+  recipient_suburb: MORWELL
+  recipient_postcode: '3840'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 443877.32999999996
+revisions:
+- ga_version_id: GA55551-V1
+  ga_id: GA55551
+  publish_date: '2019-11-01'
+  value: 2152.68
+  reason: Increase in funding
+- ga_version_id: GA55551-V2
+  ga_id: GA55551
+  publish_date: '2020-04-20'
+  value: 147849.62
+  reason: Increase in funding
+- ga_version_id: GA55551-V3
+  ga_id: GA55551
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55551-V4
+  ga_id: GA55551
+  publish_date: '2021-01-28'
+  value: 150363.06
+  reason: Increase in funding
+- ga_version_id: GA55551-V5
+  ga_id: GA55551
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA175562
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian Men's Sheds Association
+  sub_program: Men's Health - Social Determinants
+  category: Public Health Services
+  go_id: GO2245
+  selection_process: Targeted or Restricted Competitive
+  purpose: Australian Men's Sheds Association
+  approval_date: '2021-04-29'
+  publish_date: '2021-07-02'
+  start_date: '2021-06-28'
+  end_date: '2024-06-28'
+  value: 247500.0
+  variation_value: 447854.0
+  recipient_name: Victorian Men's Shed Association Inc.
+  recipient_abn: '44206931360'
+  recipient_suburb: DANDENONG SOUTH
+  recipient_postcode: '3175'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 695354.0
+revisions:
+- ga_version_id: GA175562-V1
+  ga_id: GA175562
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA175562-V2
+  ga_id: GA175562
+  publish_date: '2024-09-15'
+  value: 220000.0
+  reason: Increase in funding
+- ga_version_id: GA175562-V3
+  ga_id: GA175562
+  publish_date: '2024-11-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA175562-V4
+  ga_id: GA175562
+  publish_date: '2026-09-02'
+  value: 227854.0
+  reason: Change to End Date

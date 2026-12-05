@@ -1,0 +1,35 @@
+award:
+  ga_id: GA473796
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - TAS Undergraduate
+  category: Education Support
+  go_id: GO7331
+  selection_process: Demand Driven
+  purpose: Commonwealth Teaching Scholarships - Round 2
+  approval_date: '2025-05-15'
+  publish_date: '2025-05-20'
+  start_date: '2025-05-15'
+  end_date: '2038-12-31'
+  value: 480000.0
+  variation_value: -50000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7000
+  total_value: 430000.0
+revisions:
+- ga_version_id: GA473796-V1
+  ga_id: GA473796
+  publish_date: '2025-07-21'
+  value: -40000.0
+  reason: Withdrawal of participant
+- ga_version_id: GA473796-V2
+  ga_id: GA473796
+  publish_date: '2025-11-11'
+  value: -10000.0
+  reason: Early completion

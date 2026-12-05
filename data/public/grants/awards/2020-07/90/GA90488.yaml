@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90488
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Youth Service Delivery
+  sub_program: PHN Youth Service Delivery
+  category: Public Health Services
+  go_id: GO3462
+  selection_process: Targeted or Restricted Competitive
+  purpose: PHN Youth Service Delivery
+  approval_date: '2020-06-11'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-19'
+  end_date: '2023-06-30'
+  value: 842097.62
+  variation_value: 2549811.81
+  recipient_name: HNECC Limited
+  recipient_abn: '51604341362'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3391909.43
+revisions:
+- ga_version_id: GA90488-V1
+  ga_id: GA90488
+  publish_date: '2022-12-11'
+  value: 2549811.81
+  reason: Increase in funding
+- ga_version_id: GA90488-V2
+  ga_id: GA90488
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date

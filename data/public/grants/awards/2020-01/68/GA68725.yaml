@@ -1,0 +1,58 @@
+award:
+  ga_id: GA68725
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Towards Explainable Multi-source Multivariate Time-series Analysis
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1742
+  selection_process: Targeted or Restricted Competitive
+  purpose: The aim of this project is to build deep learning models with transparent
+    reasoning behind the results that can be easily interpreted by humans. The research
+    rests on translating pertinent knowledge from multiple sources of complex data
+    containing event sequences into graph form and embedding those knowledge graphs
+    into a sophisticated deep learning model. Such an accomplishment represents the
+    next great advance in machine intelligence and will lay the theoretical foundations
+    for building intelligent analysis tools that truly work in tandem with people.
+    The potential benefits to science, society, and the Australian economy, particularly
+    in finance, sensor technologies, and emergency health services would be appreciable.
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 403398.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA68725-V1
+  ga_id: GA68725
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68725-V2
+  ga_id: GA68725
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68725-V3
+  ga_id: GA68725
+  publish_date: '2023-04-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68725-V4
+  ga_id: GA68725
+  publish_date: '2024-05-22'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68725-V5
+  ga_id: GA68725
+  publish_date: '2025-04-08'
+  value: null
+  reason: Variation to Grant

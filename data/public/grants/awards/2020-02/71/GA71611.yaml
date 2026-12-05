@@ -1,0 +1,42 @@
+award:
+  ga_id: GA71611
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-11-29'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-14'
+  end_date: '2020-06-30'
+  value: 172611.16
+  variation_value: 182965.41000000003
+  recipient_name: Oncall Group Australia Pty Ltd
+  recipient_abn: '27633010330'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 355576.57000000007
+revisions:
+- ga_version_id: GA71611-V1
+  ga_id: GA71611
+  publish_date: '2020-04-29'
+  value: 353852.9
+  reason: Increase in funding
+- ga_version_id: GA71611-V2
+  ga_id: GA71611
+  publish_date: '2020-05-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71611-V3
+  ga_id: GA71611
+  publish_date: '2020-06-16'
+  value: -170887.49
+  reason: Decrease in funding

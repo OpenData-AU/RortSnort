@@ -1,0 +1,32 @@
+award:
+  ga_id: GA576262
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2026-05-12'
+  publish_date: '2026-08-05'
+  start_date: '2026-07-23'
+  end_date: '2027-07-31'
+  value: 848314.46
+  variation_value: 23752.8
+  recipient_name: Victorian Deaf Society
+  recipient_abn: '56004058084'
+  recipient_suburb: COLLINGWOOD
+  recipient_postcode: '3066'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 872067.26
+revisions:
+- ga_version_id: GA576262-V1
+  ga_id: GA576262
+  publish_date: '2026-11-27'
+  value: 23752.8
+  reason: Increase in funding

@@ -1,0 +1,43 @@
+award:
+  ga_id: GA84415
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2020-03-20'
+  publish_date: '2020-06-16'
+  start_date: '2020-06-15'
+  end_date: '2020-06-30'
+  value: 16728.39
+  variation_value: 14653.029999999999
+  recipient_name: Community Living Australia Ltd
+  recipient_abn: '24605680635'
+  recipient_suburb: STRATHALBYN
+  recipient_postcode: '5255'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 31381.42
+revisions:
+- ga_version_id: GA84415-V1
+  ga_id: GA84415
+  publish_date: '2020-06-18'
+  value: 19123.01
+  reason: Increase in funding
+- ga_version_id: GA84415-V2
+  ga_id: GA84415
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA84415-V3
+  ga_id: GA84415
+  publish_date: '2020-09-07'
+  value: -4469.98
+  reason: Decrease in funding

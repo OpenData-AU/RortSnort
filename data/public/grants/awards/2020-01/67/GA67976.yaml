@@ -1,0 +1,31 @@
+award:
+  ga_id: GA67976
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO2895
+  selection_process: Open Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia
+  approval_date: '2019-10-30'
+  publish_date: '2020-01-02'
+  start_date: '2019-12-20'
+  end_date: '2022-12-31'
+  value: 858000.0
+  variation_value: null
+  recipient_name: James Cook University
+  recipient_abn: '46253211955'
+  recipient_suburb: DOUGLAS
+  recipient_postcode: '4811'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA67976-V1
+  ga_id: GA67976
+  publish_date: '2020-09-07'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA355507
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-08'
+  publish_date: '2024-02-09'
+  start_date: '2024-02-01'
+  end_date: '2026-06-30'
+  value: 1119045.69
+  variation_value: -110037.89
+  recipient_name: Bedford Services and Advisory Ltd
+  recipient_abn: '24839364005'
+  recipient_suburb: PANORAMA
+  recipient_postcode: '5041'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1009007.7999999999
+revisions:
+- ga_version_id: GA355507-V1
+  ga_id: GA355507
+  publish_date: '2024-08-20'
+  value: 26667.73
+  reason: Increase in funding
+- ga_version_id: GA355507-V2
+  ga_id: GA355507
+  publish_date: '2025-09-26'
+  value: 16508.94
+  reason: Increase in funding
+- ga_version_id: GA355507-V3
+  ga_id: GA355507
+  publish_date: '2025-12-23'
+  value: -153214.56
+  reason: Decrease in funding

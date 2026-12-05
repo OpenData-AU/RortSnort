@@ -1,0 +1,35 @@
+award:
+  ga_id: GA559175
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AC Viability Sppt Prog Mkt Adj Program
+  sub_program: AC Viability Sppt Prog Mkt Adj Program
+  category: Aged Care
+  go_id: GO7810
+  selection_process: Closed Non-Competitive
+  purpose: Aged Care Viability Support Programs - Market Adjustment Program
+  approval_date: '2026-04-20'
+  publish_date: '2026-05-01'
+  start_date: '2026-05-01'
+  end_date: '2026-06-30'
+  value: 2090000.0
+  variation_value: 612031.2
+  recipient_name: Korlim Pty. Limited
+  recipient_abn: '82003857396'
+  recipient_suburb: SUMMER HILL
+  recipient_postcode: '2130'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2702031.2
+revisions:
+- ga_version_id: GA559175-V1
+  ga_id: GA559175
+  publish_date: '2026-07-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA559175-V2
+  ga_id: GA559175
+  publish_date: '2026-10-28'
+  value: 612031.2
+  reason: Change to End Date

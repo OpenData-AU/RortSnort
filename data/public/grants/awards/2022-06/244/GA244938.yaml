@@ -1,0 +1,36 @@
+award:
+  ga_id: GA244938
+  uuid: null
+  agency: Department of Defence
+  program: 428.004 - Defence research and policy
+  sub_program: Strategic Policy Grants Program (SPGP)
+  category: Defence
+  go_id: GO4935
+  selection_process: Open Competitive
+  purpose: The purpose of the grant is to support the grantee to undertake their project
+    Enchancing Australian industry;s comparative advantage to support Defence capability.
+  approval_date: '2022-03-10'
+  publish_date: '2022-06-06'
+  start_date: '2022-05-27'
+  end_date: '2023-06-30'
+  value: 390615.0
+  variation_value: null
+  recipient_name: Ai Group Limited
+  recipient_abn: '81632926099'
+  recipient_suburb: Melbourne
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: null
+revisions:
+- ga_version_id: GA244938-V1
+  ga_id: GA244938
+  publish_date: '2023-06-02'
+  value: null
+  reason: Bulk upload given from SPGP
+- ga_version_id: GA244938-V2
+  ga_id: GA244938
+  publish_date: '2023-10-30'
+  value: null
+  reason: Variation approved DoD 27 Oct 23 to vary Activity Completion Date

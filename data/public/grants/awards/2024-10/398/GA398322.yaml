@@ -1,0 +1,39 @@
+award:
+  ga_id: GA398322
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Generative Models for Generalised Skeleton-based Human Action Recognition
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6506
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop innovative techniques rooted in generative
+    models for more generalised human action recognition using privacy-preserving
+    skeleton sequences. This project expects to contribute new knowledge in data-efficient
+    learning, zero-shot learning, and domain adaptation through the development of
+    novel methods. Expected outcomes of this project include novel techniques for
+    generating skeleton data and enhancing action recognition models, enabling models
+    to recognise unseen actions and adapt to diverse domains with limited training
+    data. This should provide significant benefits to science, society, and the economy
+    nationally and internationally, through various applications such as in autonomous
+    vehicles and healthcare.
+  approval_date: '2024-09-27'
+  publish_date: '2024-10-01'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 481962.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA398322-V1
+  ga_id: GA398322
+  publish_date: '2025-08-05'
+  value: null
+  reason: Variation to Grant

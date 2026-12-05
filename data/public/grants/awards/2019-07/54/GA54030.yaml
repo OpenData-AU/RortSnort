@@ -1,0 +1,53 @@
+award:
+  ga_id: GA54030
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 672250.55
+  variation_value: 2121904.23
+  recipient_name: Greater Bendigo City Council
+  recipient_abn: '74149638164'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2794154.7800000003
+revisions:
+- ga_version_id: GA54030-V1
+  ga_id: GA54030
+  publish_date: '2019-11-18'
+  value: 10083.76
+  reason: Increase in funding
+- ga_version_id: GA54030-V2
+  ga_id: GA54030
+  publish_date: '2020-04-20'
+  value: 1396912.32
+  reason: Increase in funding
+- ga_version_id: GA54030-V3
+  ga_id: GA54030
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54030-V4
+  ga_id: GA54030
+  publish_date: '2022-03-15'
+  value: 714908.15
+  reason: Increase in funding
+- ga_version_id: GA54030-V5
+  ga_id: GA54030
+  publish_date: '2022-05-18'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493611
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-03'
+  end_date: '2027-07-31'
+  value: 313864.54
+  variation_value: 11375.27
+  recipient_name: The Australian-Asian Association of Western Australia (Incorporated)
+  recipient_abn: '79789713865'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 325239.81
+revisions:
+- ga_version_id: GA493611-V1
+  ga_id: GA493611
+  publish_date: '2026-02-04'
+  value: 6880.71
+  reason: Increase in funding
+- ga_version_id: GA493611-V2
+  ga_id: GA493611
+  publish_date: '2026-11-27'
+  value: 4494.56
+  reason: Increase in funding

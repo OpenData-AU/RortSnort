@@ -1,0 +1,35 @@
+award:
+  ga_id: GA8742
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Drug and Alcohol Prevention and Early Intervention
+  sub_program: Drug and Alcohol - Prevention and Early Intervention
+  category: Addiction and Substance Abuse
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Drug and Alcohol Prevention and Early Intervention
+  approval_date: '2018-05-31'
+  publish_date: '2018-07-04'
+  start_date: '2018-06-18'
+  end_date: '2020-06-30'
+  value: 2438857.0
+  variation_value: -1000706.0
+  recipient_name: University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: UNSW SYDNEY
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1438151.0
+revisions:
+- ga_version_id: GA8742-V1
+  ga_id: GA8742
+  publish_date: '2019-03-29'
+  value: -1000706.0
+  reason: Decrease in funding
+- ga_version_id: GA8742-V2
+  ga_id: GA8742
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date

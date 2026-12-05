@@ -1,0 +1,37 @@
+award:
+  ga_id: GA55807
+  uuid: null
+  agency: Attorney-General's Department
+  program: Regional Family Dispute Resolution
+  sub_program: Regional Family Dispute Resolution
+  category: Legal Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Regional Family Dispute Resolution activities assist separating or separated
+    families in regional areas to resolve disputes relating and improve their management
+    of issues relating to separation.
+  approval_date: '2019-03-20'
+  publish_date: '2019-07-15'
+  start_date: '2019-07-05'
+  end_date: '2024-06-30'
+  value: 840872.48
+  variation_value: null
+  recipient_name: Uniting (NSW.ACT)
+  recipient_abn: '78722539923'
+  recipient_suburb: NORTH PARRAMATTA
+  recipient_postcode: '2151'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA55807-V1
+  ga_id: GA55807
+  publish_date: '2019-08-09'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA55807-V2
+  ga_id: GA55807
+  publish_date: '2019-08-14'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA138985
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Saluting Their Service Commemorations Grants
+  sub_program: Saluting Their Service Commemorations
+  category: Veterans
+  go_id: GO3854
+  selection_process: Open Competitive
+  purpose: To acknowledge and commemorate the service and sacrifice of the men and
+    women who served Australia and its allies in wars, conflicts and peace operations.
+  approval_date: '2020-10-06'
+  publish_date: '2020-11-26'
+  start_date: '2020-11-25'
+  end_date: '2021-10-05'
+  value: 10000.0
+  variation_value: null
+  recipient_name: St Philip's College Alice Springs
+  recipient_abn: '73629038884'
+  recipient_suburb: ALICE SPRINGS
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA138985-V1
+  ga_id: GA138985
+  publish_date: '2022-08-04'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA73194
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users? physical, cognitive and perceptual abilities.
+  approval_date: '2019-10-01'
+  publish_date: '2020-03-31'
+  start_date: '2020-03-27'
+  end_date: '2020-06-30'
+  value: 35026.87
+  variation_value: 44672.89
+  recipient_name: Novita Children's Services
+  recipient_abn: '53137537636'
+  recipient_suburb: REGENCY PARK
+  recipient_postcode: '5010'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 79699.76000000001
+revisions:
+- ga_version_id: GA73194-V1
+  ga_id: GA73194
+  publish_date: '2020-04-29'
+  value: 47870.07
+  reason: Increase in funding
+- ga_version_id: GA73194-V2
+  ga_id: GA73194
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA73194-V3
+  ga_id: GA73194
+  publish_date: '2020-11-18'
+  value: -3197.18
+  reason: Decrease in funding

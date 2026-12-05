@@ -1,0 +1,49 @@
+award:
+  ga_id: GA231406
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The project includes modification of the current airstrip, upgrade
+    of the apron, access road and carpark, and construct a series of buildings and
+    support facilities on Chuggs Road, Cohuna, Victoria.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To improve local medical emergency transport facilities and increase use
+    of the landing area for a variety of users.
+  approval_date: '2022-03-02'
+  publish_date: '2022-04-14'
+  start_date: '2022-04-06'
+  end_date: '2023-04-01'
+  value: 2570000.0
+  variation_value: 467505.93
+  recipient_name: Lions Club of Cohuna Incorporated
+  recipient_abn: '98176227148'
+  recipient_suburb: Cohuna
+  recipient_postcode: '3568'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3568
+  total_value: 3037505.93
+revisions:
+- ga_version_id: GA231406-V1
+  ga_id: GA231406
+  publish_date: '2022-06-29'
+  value: 257000.0
+  reason: Extend end date, report GST inclusive amount
+- ga_version_id: GA231406-V2
+  ga_id: GA231406
+  publish_date: '2024-04-12'
+  value: 50000.0
+  reason: Extend project end date and update funding amount
+- ga_version_id: GA231406-V3
+  ga_id: GA231406
+  publish_date: '2026-01-30'
+  value: null
+  reason: Extend grant end date.
+- ga_version_id: GA231406-V4
+  ga_id: GA231406
+  publish_date: '2026-06-30'
+  value: 160505.93
+  reason: Project Terminated

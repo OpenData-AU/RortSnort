@@ -1,0 +1,38 @@
+award:
+  ga_id: GA325504
+  uuid: null
+  agency: Department of Employment and Workplace Relations
+  program: Support for Employ Rep / Union
+  sub_program: Support for Employ Rep / Union
+  category: Employment Services
+  go_id: GO6173
+  selection_process: Closed Non-Competitive
+  purpose: This program aims to support bilateral and tripartite engagement by employers?
+    and workers? representatives, and to enable recipients to develop and implement
+    workplace initiatives to support their members engagement in and implementation
+    of reforms.
+  approval_date: '2023-05-22'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-12'
+  end_date: '2026-06-30'
+  value: 4594791.65
+  variation_value: 11618750.0
+  recipient_name: Ai Group Limited
+  recipient_abn: '81632926099'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 16213541.65
+revisions:
+- ga_version_id: GA325504-V1
+  ga_id: GA325504
+  publish_date: '2023-11-20'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA325504-V2
+  ga_id: GA325504
+  publish_date: '2025-02-05'
+  value: 11618750.0
+  reason: Change to End Date

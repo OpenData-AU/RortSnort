@@ -1,0 +1,36 @@
+award:
+  ga_id: GA277719
+  uuid: null
+  agency: Department of Social Services
+  program: Community-led Support Services - Brokerage Funding Arrangements
+  sub_program: Community-led Support Services - Brokerage Funding Arrangements
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Community-led Solutions Activity - Outcome 2 Families and Communities -
+    2.1.5 Welfare Payments Reform - Income Management Program
+  approval_date: '2022-12-08'
+  publish_date: '2023-01-06'
+  start_date: '2022-12-21'
+  end_date: '2023-03-31'
+  value: 550000.0
+  variation_value: 550000.0
+  recipient_name: City of Kalgoorlie-Boulder
+  recipient_abn: '63711737609'
+  recipient_suburb: KALGOORLIE
+  recipient_postcode: '6430'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1100000.0
+revisions:
+- ga_version_id: GA277719-V1
+  ga_id: GA277719
+  publish_date: '2023-03-30'
+  value: 550000.0
+  reason: Increase in funding
+- ga_version_id: GA277719-V2
+  ga_id: GA277719
+  publish_date: '2023-06-09'
+  value: null
+  reason: Change to End Date

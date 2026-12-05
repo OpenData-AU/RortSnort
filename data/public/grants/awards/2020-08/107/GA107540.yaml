@@ -1,0 +1,36 @@
+award:
+  ga_id: GA107540
+  uuid: null
+  agency: Department of Social Services
+  program: Employment Assistance - SA
+  sub_program: Disability Employment Assistance
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Funds Australian Disability Enterprises, which are commercial businesses,
+    to provide employment for people with a disability.
+  approval_date: '2020-05-14'
+  publish_date: '2020-08-10'
+  start_date: '2020-07-08'
+  end_date: '2021-03-31'
+  value: 1.1
+  variation_value: null
+  recipient_name: Hands on SA Limited
+  recipient_abn: '69007629012'
+  recipient_suburb: HINDMARSH
+  recipient_postcode: '5067'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA107540-V1
+  ga_id: GA107540
+  publish_date: '2020-08-26'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA107540-V2
+  ga_id: GA107540
+  publish_date: '2021-06-07'
+  value: null
+  reason: Decrease in funding

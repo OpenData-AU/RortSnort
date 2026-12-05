@@ -1,0 +1,44 @@
+award:
+  ga_id: GA215410
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Novel statistical methods for data with non-Euclidean geometric structure
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop new flexible regression models and classification
+    algorithms, along with robust and efficient inference methods, applicable to a
+    wide range of non-Euclidean data types which arise in many fields of science,
+    business and technology. There are serious flaws with currently available methods
+    of analysis for non-Euclidean data. This project expects to transform such analyses
+    by providing new quantitative tools within a unifying framework. The anticipated
+    project outcomes will be of mathematical interest and valuable in applications
+    such as finance (predicting Australian stock returns); modelling electroencephalography
+    data; Australian geochemical data, relating to sediments; and Australian X-ray
+    tumour image data.
+  approval_date: '2022-01-25'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-25'
+  end_date: '2024-12-31'
+  value: 390000.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA215410-V1
+  ga_id: GA215410
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215410-V2
+  ga_id: GA215410
+  publish_date: '2026-05-06'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA39194
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: Medical Research Future Fund (MRFF)Accelerated Research Program
+  category: Medical Research
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Medical Research Future Fund (MRFF) Accelerated Research - The Australian
+    Parkinson's Mission - APM (The Garvan Institute of Medical Research).
+  approval_date: '2019-03-27'
+  publish_date: '2019-04-04'
+  start_date: '2019-03-27'
+  end_date: '2025-09-30'
+  value: 33000000.0
+  variation_value: 2400000.0
+  recipient_name: UNIVERSITY OF NEW SOUTH WALES
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2010
+  total_value: 35400000.0
+revisions:
+- ga_version_id: GA39194-V1
+  ga_id: GA39194
+  publish_date: '2020-06-17'
+  value: 2400000.0
+  reason: Removal of GST
+- ga_version_id: GA39194-V2
+  ga_id: GA39194
+  publish_date: '2025-08-20'
+  value: null
+  reason: Extending end date

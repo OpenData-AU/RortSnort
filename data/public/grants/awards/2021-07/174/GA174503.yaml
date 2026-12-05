@@ -1,0 +1,37 @@
+award:
+  ga_id: GA174503
+  uuid: null
+  agency: Cancer Australia
+  program: 2020 Priority-driven Collaborative Cancer Research Scheme
+  sub_program: Improving safety and efficacy of chimeric antigen receptor (CAR)-T
+    cell therapies
+  category: Cancer
+  go_id: GO3751
+  selection_process: Targeted or Restricted Competitive
+  purpose: Immunotherapy is the ‘fourth pillar’ of cancer treatment, alongside surgery,
+    radiation and chemotherapy. The research team is investigating the manipulation
+    of human immune cells to generate new and improved cancer treatments that ‘train’
+    a patient’s own immune cells to kill tumours. The investigator’s preliminary resultsshow
+    strong potential for improved efficacy and patient safety. This research project
+    will support further development of suitable ‘trained’ cells for use in human
+    clinical trials in B cell leukaemia and lymphoma.
+  approval_date: '2021-06-30'
+  publish_date: '2021-07-01'
+  start_date: '2022-01-01'
+  end_date: '2024-12-31'
+  value: 600000.0
+  variation_value: null
+  recipient_name: The Walter and Eliza Hall Institute of Medical Research
+  recipient_abn: '12004251423'
+  recipient_suburb: Parkville
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3052
+  total_value: null
+revisions:
+- ga_version_id: GA174503-V1
+  ga_id: GA174503
+  publish_date: '2022-05-27'
+  value: null
+  reason: Changed scope

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA69194
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2019-11-15'
+  publish_date: '2020-01-14'
+  start_date: '2019-12-20'
+  end_date: '2024-06-30'
+  value: 6130300.0
+  variation_value: 286501.01
+  recipient_name: Alzheimer's Association of Queensland Inc
+  recipient_abn: '74688640790'
+  recipient_suburb: UPPER MOUNT GRAVATT
+  recipient_postcode: '4122'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6416801.01
+revisions:
+- ga_version_id: GA69194-V1
+  ga_id: GA69194
+  publish_date: '2024-05-02'
+  value: 286501.01
+  reason: Increase in funding

@@ -1,0 +1,83 @@
+award:
+  ga_id: GA12501
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1879846.56
+  variation_value: 7231784.029999999
+  recipient_name: Presbyterian Aged Care
+  recipient_abn: '70282579844'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9111630.59
+revisions:
+- ga_version_id: GA12501-V1
+  ga_id: GA12501
+  publish_date: '2018-11-21'
+  value: 127410.67
+  reason: Increase in funding
+- ga_version_id: GA12501-V10
+  ga_id: GA12501
+  publish_date: '2024-05-15'
+  value: 1331899.08
+  reason: Change to End Date
+- ga_version_id: GA12501-V11
+  ga_id: GA12501
+  publish_date: '2024-09-03'
+  value: -998657.92
+  reason: Decrease in funding
+- ga_version_id: GA12501-V2
+  ga_id: GA12501
+  publish_date: '2019-03-19'
+  value: 30108.87
+  reason: Increase in funding
+- ga_version_id: GA12501-V3
+  ga_id: GA12501
+  publish_date: '2020-08-26'
+  value: 3746628.26
+  reason: Change to End Date
+- ga_version_id: GA12501-V4
+  ga_id: GA12501
+  publish_date: '2022-04-12'
+  value: 1647316.41
+  reason: Increase in funding
+- ga_version_id: GA12501-V5
+  ga_id: GA12501
+  publish_date: '2022-05-24'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA12501-V6
+  ga_id: GA12501
+  publish_date: '2022-06-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12501-V7
+  ga_id: GA12501
+  publish_date: '2023-05-16'
+  value: 1610120.55
+  reason: Increase in funding
+- ga_version_id: GA12501-V8
+  ga_id: GA12501
+  publish_date: '2023-06-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12501-V9
+  ga_id: GA12501
+  publish_date: '2023-10-03'
+  value: -263041.89
+  reason: Decrease in funding

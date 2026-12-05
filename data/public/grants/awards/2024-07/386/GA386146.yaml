@@ -1,0 +1,32 @@
+award:
+  ga_id: GA386146
+  uuid: null
+  agency: Department of Social Services
+  program: Goldfields Community-led Initiatives
+  sub_program: Goldfields Community-led Initiatives
+  category: Transition to Work
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The GCLI aims to support the social and economic participation of vulnerable
+    and disadvantaged recipients of a social security payment/s in the Goldfields
+    and place people on long-term pathways towards self-reliance.
+  approval_date: '2023-08-07'
+  publish_date: '2024-07-02'
+  start_date: '2024-06-28'
+  end_date: '2025-06-30'
+  value: 220000.0
+  variation_value: null
+  recipient_name: Shire of Leonora
+  recipient_abn: '15961454076'
+  recipient_suburb: LEONORA
+  recipient_postcode: '6438'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA386146-V1
+  ga_id: GA386146
+  publish_date: '2025-06-11'
+  value: null
+  reason: Change to End Date

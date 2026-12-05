@@ -1,0 +1,30 @@
+award:
+  ga_id: GA202779
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tobacco Harm Minimisation
+  sub_program: Tobacco Harm Minimisation
+  category: Public Health Services
+  go_id: GO5092
+  selection_process: One-off/Ad hoc
+  purpose: Preventive Health and Chronic Disease Support
+  approval_date: '2021-10-19'
+  publish_date: '2021-11-23'
+  start_date: '2021-11-19'
+  end_date: '2023-06-30'
+  value: 3300000.0
+  variation_value: 63271.74
+  recipient_name: Cancer Council Victoria
+  recipient_abn: '61426486715'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3363271.74
+revisions:
+- ga_version_id: GA202779-V1
+  ga_id: GA202779
+  publish_date: '2023-07-31'
+  value: 63271.74
+  reason: Change to End Date

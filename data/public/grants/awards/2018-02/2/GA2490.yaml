@@ -1,0 +1,49 @@
+award:
+  ga_id: GA2490
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Improving empirical force fields: a big-data approach.'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'This project aims to improve the ability to represent the thermodynamic
+    properties of molecules of biological, pharmaceutical or materials interest by
+    developing force fields capable of describing a diverse range of molecules both
+    consistently and with high fidelity. The project aims to exploit a rapidly expanding,
+    in-house database of parameterized molecular structures to develop highly optimised,
+    well-validated parameters that are both consistent and transferable, enabling
+    molecules of any size or complexity to be parameterised with a fidelity currently
+    only possible for simple organics. This will provide significant benefits, such
+    as helping to improve the accuracy and reliability of ligand: protein complexes
+    determined experimentally, a limiting factor in computational drug design.'
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 347072.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA2490-V1
+  ga_id: GA2490
+  publish_date: '2021-05-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2490-V2
+  ga_id: GA2490
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2490-V3
+  ga_id: GA2490
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

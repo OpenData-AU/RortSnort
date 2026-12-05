@@ -1,0 +1,53 @@
+award:
+  ga_id: GA55621
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 234.98
+  variation_value: 491.79
+  recipient_name: Robinvale District Health Services
+  recipient_abn: '58413230512'
+  recipient_suburb: ROBINVALE
+  recipient_postcode: '3549'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 726.77
+revisions:
+- ga_version_id: GA55621-V1
+  ga_id: GA55621
+  publish_date: '2019-11-01'
+  value: 3.52
+  reason: Increase in funding
+- ga_version_id: GA55621-V2
+  ga_id: GA55621
+  publish_date: '2020-04-22'
+  value: 242.08
+  reason: Increase in funding
+- ga_version_id: GA55621-V3
+  ga_id: GA55621
+  publish_date: '2020-05-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55621-V4
+  ga_id: GA55621
+  publish_date: '2021-01-28'
+  value: 246.19
+  reason: Increase in funding
+- ga_version_id: GA55621-V5
+  ga_id: GA55621
+  publish_date: '2021-02-16'
+  value: null
+  reason: Change to End Date

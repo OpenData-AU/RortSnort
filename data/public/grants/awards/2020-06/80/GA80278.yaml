@@ -1,0 +1,62 @@
+award:
+  ga_id: GA80278
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Remote Procedural Grants Program
+  sub_program: Rural Procedural Grants Program
+  category: Public Health Services
+  go_id: GO3073
+  selection_process: Closed Non-Competitive
+  purpose: Supports procedural GPs in rural and remote areas to attend relevant training.
+    Support is provided in the form of grant payments designed to assist with the
+    cost of attending training, including course costs, locum relief and travel expenses.
+  approval_date: '2019-12-13'
+  publish_date: '2020-06-02'
+  start_date: '2020-05-25'
+  end_date: '2021-12-31'
+  value: 16156525.0
+  variation_value: 46615091.6
+  recipient_name: The Royal Australian College of General Practitioners Limited
+  recipient_abn: '34000223807'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 62771616.6
+revisions:
+- ga_version_id: GA80278-V1
+  ga_id: GA80278
+  publish_date: '2021-11-01'
+  value: 19395750.0
+  reason: Increase in funding
+- ga_version_id: GA80278-V2
+  ga_id: GA80278
+  publish_date: '2021-12-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA80278-V3
+  ga_id: GA80278
+  publish_date: '2024-01-09'
+  value: 10767350.0
+  reason: Increase in funding
+- ga_version_id: GA80278-V4
+  ga_id: GA80278
+  publish_date: '2024-05-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA80278-V5
+  ga_id: GA80278
+  publish_date: '2024-09-20'
+  value: 5684641.6
+  reason: Increase in funding
+- ga_version_id: GA80278-V6
+  ga_id: GA80278
+  publish_date: '2024-12-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA80278-V7
+  ga_id: GA80278
+  publish_date: '2026-01-14'
+  value: 10767350.0
+  reason: Change to End Date

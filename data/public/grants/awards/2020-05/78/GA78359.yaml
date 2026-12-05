@@ -1,0 +1,48 @@
+award:
+  ga_id: GA78359
+  uuid: null
+  agency: Cancer Australia
+  program: 2019 Priority-driven Collaborative Cancer Research Scheme
+  sub_program: 'Life and Health After Childhood Cancer: a national data linkage cohort
+    study'
+  category: Cancer
+  go_id: GO2426
+  selection_process: Targeted or Restricted Competitive
+  purpose: Around 85% of children survive their childhood cancer. But, survivors have
+    higher risk of early death, a second cancer, and other long-term health conditions.
+    This is due to effects of their cancer treatment. Follow-up care is vital, but
+    more than half do not receive this. This Australia-wide study will identify the
+    risk of long-term health conditions, and how cancer treatment and healthcare use
+    afterwards may affect these. These results will be used to develop a patient tool
+    that will inform survivors of health conditions to expect and the type and timing
+    of healthcare they need.
+  approval_date: '2020-05-13'
+  publish_date: '2020-05-18'
+  start_date: '2020-06-01'
+  end_date: '2023-05-31'
+  value: 569900.0
+  variation_value: null
+  recipient_name: University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: University of Sydney
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2145
+  total_value: null
+revisions:
+- ga_version_id: GA78359-V1
+  ga_id: GA78359
+  publish_date: '2022-09-08'
+  value: null
+  reason: COVID-19-related delays
+- ga_version_id: GA78359-V2
+  ga_id: GA78359
+  publish_date: '2026-01-13'
+  value: null
+  reason: 25-month no-cost extension due to ongoing impact of COVID-19
+- ga_version_id: GA78359-V3
+  ga_id: GA78359
+  publish_date: '2026-07-01'
+  value: null
+  reason: 12 month no-cost extension

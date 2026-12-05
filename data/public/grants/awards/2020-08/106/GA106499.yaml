@@ -1,0 +1,49 @@
+award:
+  ga_id: GA106499
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-07-24'
+  publish_date: '2020-08-04'
+  start_date: '2020-07-30'
+  end_date: '2020-12-31'
+  value: 15600.0
+  variation_value: 10072.57
+  recipient_name: Istlecote t/a Seair Pacific
+  recipient_abn: '42010712544'
+  recipient_suburb: Bilinga
+  recipient_postcode: '4225'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4216
+  total_value: 25672.57
+revisions:
+- ga_version_id: GA106499-V1
+  ga_id: GA106499
+  publish_date: '2020-11-03'
+  value: 6400.0
+  reason: Increase to value.
+- ga_version_id: GA106499-V2
+  ga_id: GA106499
+  publish_date: '2021-01-04'
+  value: 2800.0
+  reason: Increase to value.
+- ga_version_id: GA106499-V3
+  ga_id: GA106499
+  publish_date: '2021-03-03'
+  value: 872.57
+  reason: Increase to value and amend end date.

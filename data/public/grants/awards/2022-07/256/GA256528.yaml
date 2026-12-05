@@ -1,0 +1,40 @@
+award:
+  ga_id: GA256528
+  uuid: null
+  agency: Department of Social Services
+  program: 4AP1 Community led prevention
+  sub_program: 4AP1 Community led prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community led prevention
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 259050.14
+  variation_value: 318472.41000000003
+  recipient_name: Allambee Counselling Incorporated
+  recipient_abn: '52431812894'
+  recipient_suburb: MANDURAH
+  recipient_postcode: '6210'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 577522.55
+revisions:
+- ga_version_id: GA256528-V1
+  ga_id: GA256528
+  publish_date: '2023-02-10'
+  value: 25499.61
+  reason: Increase in funding
+- ga_version_id: GA256528-V2
+  ga_id: GA256528
+  publish_date: '2023-06-09'
+  value: 259051.1
+  reason: Change to End Date
+- ga_version_id: GA256528-V3
+  ga_id: GA256528
+  publish_date: '2023-10-12'
+  value: 33921.7
+  reason: Increase in funding

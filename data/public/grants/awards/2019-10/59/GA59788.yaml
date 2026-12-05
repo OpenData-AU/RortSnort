@@ -1,0 +1,58 @@
+award:
+  ga_id: GA59788
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Substructural logics for limited resources
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO1740
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'This project aims to develop logical tools for managing reasoning and
+    computation under conditions of bounded resources: fixed limits on the amount
+    of time, memory, or other resources that can be allocated to a particular course
+    of reasoning or computation. By drawing on both philosophical and computational
+    approaches to logic, the project will develop new logical systems aimed at capturing
+    these limitations. The expected outcome is new logical methods for managing limited
+    resources, as well as boosting interdisciplinary capacity. Anticipated benefits
+    include developing a new programming language that will enable programmers to
+    issue strong guarantees about the resources their programs will use.'
+  approval_date: '2019-10-17'
+  publish_date: '2019-10-22'
+  start_date: '2019-10-17'
+  end_date: '2023-06-30'
+  value: 690000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA59788-V1
+  ga_id: GA59788
+  publish_date: '2020-06-23'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59788-V2
+  ga_id: GA59788
+  publish_date: '2020-09-15'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59788-V3
+  ga_id: GA59788
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59788-V4
+  ga_id: GA59788
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59788-V5
+  ga_id: GA59788
+  publish_date: '2025-04-29'
+  value: null
+  reason: Variation to Grant

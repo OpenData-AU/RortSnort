@@ -1,0 +1,30 @@
+award:
+  ga_id: GA21858
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health National Jobs Creation Package
+  sub_program: National Jobs Creation Package
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Open Competitive
+  purpose: National Jobs Creation Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-18'
+  start_date: '2018-08-28'
+  end_date: '2019-06-30'
+  value: 192928.51
+  variation_value: 195629.5
+  recipient_name: EPIS Incorporated
+  recipient_abn: '58786199721'
+  recipient_suburb: NEWMAN
+  recipient_postcode: '6753'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 388558.01
+revisions:
+- ga_version_id: GA21858-V1
+  ga_id: GA21858
+  publish_date: '2020-08-26'
+  value: 195629.5
+  reason: Change to End Date

@@ -1,0 +1,58 @@
+award:
+  ga_id: GA13709
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Modifications
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 14015.02
+  variation_value: 26442.629999999997
+  recipient_name: City Of Prospect
+  recipient_abn: '58758236361'
+  recipient_suburb: PROSPECT
+  recipient_postcode: '5082'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 40457.649999999994
+revisions:
+- ga_version_id: GA13709-V1
+  ga_id: GA13709
+  publish_date: '2019-03-19'
+  value: 210.22
+  reason: Increase in funding
+- ga_version_id: GA13709-V2
+  ga_id: GA13709
+  publish_date: '2020-08-26'
+  value: 14886.46
+  reason: Change to End Date
+- ga_version_id: GA13709-V3
+  ga_id: GA13709
+  publish_date: '2022-03-18'
+  value: 7563.95
+  reason: Increase in funding
+- ga_version_id: GA13709-V4
+  ga_id: GA13709
+  publish_date: '2022-05-17'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA13709-V5
+  ga_id: GA13709
+  publish_date: '2022-05-24'
+  value: 3782.0
+  reason: Increase in funding
+- ga_version_id: GA13709-V6
+  ga_id: GA13709
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date

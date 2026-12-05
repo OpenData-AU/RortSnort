@@ -1,0 +1,38 @@
+award:
+  ga_id: GA7511
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 481360.02
+  variation_value: 568532.8200000001
+  recipient_name: Connect GV
+  recipient_abn: '92086054195'
+  recipient_suburb: SHEPPARTON
+  recipient_postcode: '3630'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1049892.84
+revisions:
+- ga_version_id: GA7511-V1
+  ga_id: GA7511
+  publish_date: '2019-02-26'
+  value: 396650.81
+  reason: Increase in funding
+- ga_version_id: GA7511-V2
+  ga_id: GA7511
+  publish_date: '2020-08-26'
+  value: 171882.01
+  reason: Change to End Date

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA33978
+  uuid: null
+  agency: Department of Defence
+  program: New Air Combat Capability - Industry Support Program
+  sub_program: New Air Combat Capability - Industry Grant
+  category: Defence
+  go_id: GO601
+  selection_process: Open Competitive
+  purpose: Application of advanced tooling and process engineering disciplines to
+    establish a ‘state of the art’ advanced composites manufacturing cell.
+  approval_date: '2018-07-01'
+  publish_date: '2019-02-20'
+  start_date: '2018-07-01'
+  end_date: '2019-12-31'
+  value: 1100000.0
+  variation_value: null
+  recipient_name: Quickstep Technologies Pty Ltd
+  recipient_abn: '68088154876'
+  recipient_suburb: Bankstown
+  recipient_postcode: '2200'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA33978-V1
+  ga_id: GA33978
+  publish_date: '2020-05-15'
+  value: null
+  reason: Variation dates

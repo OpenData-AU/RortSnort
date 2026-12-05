@@ -1,0 +1,34 @@
+award:
+  ga_id: GA337556
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Towards Processing of Big Streaming Temporal Graphs
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5768
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop efficient and scalable algorithms to process
+    big streaming temporal graphs, which is in high demand for many data-intensive
+    applications such as cybersecurity, crime monitoring, and e-marketing. In particular,
+    I will investigate three most representative types of queries including vertex-based
+    queries, path-based queries, and subgraph-based queries. Expected outcomes of
+    this project include theoretical foundations and scalable algorithms to process
+    big streaming temporal graphs as well as a system prototype for evaluation and
+    to demonstrate the practical value. Success in this project should see significant
+    benefits for many important applications such as cybersecurity, e-commerce, health
+    and social analysis.
+  approval_date: '2023-09-28'
+  publish_date: '2023-10-04'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 435000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: 435000.0
+revisions: []

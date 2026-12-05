@@ -1,0 +1,36 @@
+award:
+  ga_id: GA494970
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-17'
+  publish_date: '2025-07-24'
+  start_date: '2025-07-22'
+  end_date: '2026-11-30'
+  value: 1727991.67
+  variation_value: 377000.0
+  recipient_name: De Courcy Dutton Blackwood Proprietary Limited
+  recipient_abn: '97613954724'
+  recipient_suburb: Forster
+  recipient_postcode: '2428'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2104991.67
+revisions:
+- ga_version_id: GA494970-V1
+  ga_id: GA494970
+  publish_date: '2025-10-22'
+  value: 339000.0
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA494970-V2
+  ga_id: GA494970
+  publish_date: '2026-03-24'
+  value: 38000.0
+  reason: Updates to Maximum Cap values

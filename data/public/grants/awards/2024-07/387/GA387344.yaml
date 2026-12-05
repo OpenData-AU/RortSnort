@@ -1,0 +1,35 @@
+award:
+  ga_id: GA387344
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: NAB Head to Health Adult Mental Health Centres & Satellites
+  approval_date: '2023-12-22'
+  publish_date: '2024-07-19'
+  start_date: '2024-06-27'
+  end_date: '2026-06-30'
+  value: 9179367.75
+  variation_value: 5086311.590000001
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14265679.34
+revisions:
+- ga_version_id: GA387344-V1
+  ga_id: GA387344
+  publish_date: '2025-01-14'
+  value: 218742.19
+  reason: Increase in funding
+- ga_version_id: GA387344-V2
+  ga_id: GA387344
+  publish_date: '2026-07-02'
+  value: 4867569.4
+  reason: Change to End Date

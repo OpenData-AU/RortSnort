@@ -1,0 +1,35 @@
+award:
+  ga_id: GA107559
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-07-06'
+  publish_date: '2020-08-10'
+  start_date: '2020-08-04'
+  end_date: '2021-06-30'
+  value: 111016.0
+  variation_value: 60000.0
+  recipient_name: Banyule City Council
+  recipient_abn: '16456814549'
+  recipient_suburb: GREENSBOROUGH
+  recipient_postcode: '3088'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 171016.0
+revisions:
+- ga_version_id: GA107559-V1
+  ga_id: GA107559
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA107559-V2
+  ga_id: GA107559
+  publish_date: '2021-10-27'
+  value: 60000.0
+  reason: Increase in funding

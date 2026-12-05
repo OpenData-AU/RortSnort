@@ -1,0 +1,65 @@
+award:
+  ga_id: GA55465
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 83538.41
+  variation_value: 453509.67
+  recipient_name: West Gippsland Healthcare Group
+  recipient_abn: '39261883406'
+  recipient_suburb: WARRAGUL
+  recipient_postcode: '3820'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 537048.08
+revisions:
+- ga_version_id: GA55465-V1
+  ga_id: GA55465
+  publish_date: '2019-11-18'
+  value: 1253.08
+  reason: Increase in funding
+- ga_version_id: GA55465-V2
+  ga_id: GA55465
+  publish_date: '2020-04-20'
+  value: 173589.8
+  reason: Increase in funding
+- ga_version_id: GA55465-V3
+  ga_id: GA55465
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55465-V4
+  ga_id: GA55465
+  publish_date: '2022-03-15'
+  value: 88839.33
+  reason: Increase in funding
+- ga_version_id: GA55465-V5
+  ga_id: GA55465
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55465-V6
+  ga_id: GA55465
+  publish_date: '2023-03-20'
+  value: 93281.31
+  reason: Increase in funding
+- ga_version_id: GA55465-V7
+  ga_id: GA55465
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55465-V8
+  ga_id: GA55465
+  publish_date: '2024-05-20'
+  value: 96546.15
+  reason: Change to End Date

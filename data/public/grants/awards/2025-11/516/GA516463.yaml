@@ -1,0 +1,36 @@
+award:
+  ga_id: GA516463
+  uuid: null
+  agency: Department of Education
+  program: Community Child Care Fund
+  sub_program: Community Child Care Fund Restricted
+  category: Child Care
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This grant is provided under the Community Child Care Fund (CCCF) to support
+    the operation of child care service
+  approval_date: '2025-08-20'
+  publish_date: '2025-11-10'
+  start_date: '2025-10-31'
+  end_date: '2027-10-31'
+  value: 1270500.0
+  variation_value: 223.38000000000466
+  recipient_name: One Tree Services Inc
+  recipient_abn: '74914567313'
+  recipient_suburb: BELMONT
+  recipient_postcode: '6104'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6104
+  total_value: 1270723.38
+revisions:
+- ga_version_id: GA516463-V1
+  ga_id: GA516463
+  publish_date: '2025-12-12'
+  value: 324723.38
+  reason: CCCF Restricted - Capital Works 2025-26
+- ga_version_id: GA516463-V3
+  ga_id: GA516463
+  publish_date: '2026-06-26'
+  value: -324500.0
+  reason: CCCF Restricted Reduction Sustainability Funding 2025-26

@@ -1,0 +1,63 @@
+award:
+  ga_id: GA16013
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 215984.16
+  variation_value: 610297.62
+  recipient_name: Longreach Home & Community Care Inc
+  recipient_abn: '45238795317'
+  recipient_suburb: LONGREACH
+  recipient_postcode: '4730'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 826281.78
+revisions:
+- ga_version_id: GA16013-V1
+  ga_id: GA16013
+  publish_date: '2019-05-13'
+  value: 3239.77
+  reason: Increase in funding
+- ga_version_id: GA16013-V2
+  ga_id: GA16013
+  publish_date: '2020-08-26'
+  value: 229413.88
+  reason: Change to End Date
+- ga_version_id: GA16013-V3
+  ga_id: GA16013
+  publish_date: '2020-10-26'
+  value: 2868.5
+  reason: Increase in funding
+- ga_version_id: GA16013-V4
+  ga_id: GA16013
+  publish_date: '2022-04-13'
+  value: 119478.91
+  reason: Increase in funding
+- ga_version_id: GA16013-V5
+  ga_id: GA16013
+  publish_date: '2022-05-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA16013-V6
+  ga_id: GA16013
+  publish_date: '2023-06-20'
+  value: 125452.85
+  reason: Change to End Date
+- ga_version_id: GA16013-V7
+  ga_id: GA16013
+  publish_date: '2024-05-17'
+  value: 129843.71
+  reason: Change to End Date

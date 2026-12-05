@@ -1,0 +1,50 @@
+award:
+  ga_id: GA351634
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 1674160.45
+  variation_value: 92606.20999999999
+  recipient_name: W.A. Blue Sky Inc.
+  recipient_abn: '87956703091'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1766766.66
+revisions:
+- ga_version_id: GA351634-V1
+  ga_id: GA351634
+  publish_date: '2024-08-20'
+  value: 37675.27
+  reason: Increase in funding
+- ga_version_id: GA351634-V2
+  ga_id: GA351634
+  publish_date: '2024-12-19'
+  value: -6254.27
+  reason: Decrease in funding
+- ga_version_id: GA351634-V3
+  ga_id: GA351634
+  publish_date: '2025-04-02'
+  value: 54262.89
+  reason: Increase in funding
+- ga_version_id: GA351634-V4
+  ga_id: GA351634
+  publish_date: '2025-11-03'
+  value: 24811.35
+  reason: Increase in funding
+- ga_version_id: GA351634-V5
+  ga_id: GA351634
+  publish_date: '2025-12-23'
+  value: -17889.03
+  reason: Decrease in funding

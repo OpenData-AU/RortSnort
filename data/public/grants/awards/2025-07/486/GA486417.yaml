@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486417
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 67697.48
+  variation_value: 62707.71
+  recipient_name: Comlink Australia Limited
+  recipient_abn: '67223811636'
+  recipient_suburb: BIRTINYA
+  recipient_postcode: '4575'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 130405.19
+revisions:
+- ga_version_id: GA486417-V1
+  ga_id: GA486417
+  publish_date: '2025-12-23'
+  value: 57922.38
+  reason: Increase in funding
+- ga_version_id: GA486417-V2
+  ga_id: GA486417
+  publish_date: '2026-02-25'
+  value: 2768.17
+  reason: Increase in funding
+- ga_version_id: GA486417-V3
+  ga_id: GA486417
+  publish_date: '2026-11-27'
+  value: 2017.16
+  reason: Increase in funding

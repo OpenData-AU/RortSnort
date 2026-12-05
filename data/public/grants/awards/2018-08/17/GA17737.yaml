@@ -1,0 +1,58 @@
+award:
+  ga_id: GA17737
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: 'The red belly blockchain: a scalable blockchain for internet of things'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO545
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to offer a blockchain that scales with the number of
+    participants. There have been major investments in blockchain technologies during
+    the last year as blockchains promise to disrupt industries like supply chains.
+    Unfortunately, blockchains cannot solve this problem in their current form, because
+    they cannot scale. They require resources that grow with the number of participants
+    and yet fail at providing increasing performance. The project will leverage many
+    devices of limited resources to offer higher performance and will impact the distributed
+    computing field by establishing a new connection between energy efficient systems
+    and highly scalable distributed algorithms.
+  approval_date: '2018-08-02'
+  publish_date: '2018-08-08'
+  start_date: '2018-08-02'
+  end_date: '2022-06-30'
+  value: 855000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA17737-V1
+  ga_id: GA17737
+  publish_date: '2019-01-22'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA17737-V2
+  ga_id: GA17737
+  publish_date: '2019-07-09'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA17737-V3
+  ga_id: GA17737
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA17737-V4
+  ga_id: GA17737
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA17737-V5
+  ga_id: GA17737
+  publish_date: '2023-03-29'
+  value: null
+  reason: Variation to Grant

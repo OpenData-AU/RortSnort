@@ -1,0 +1,47 @@
+award:
+  ga_id: GA2495
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Genetic variation of single cell transcriptional heterogeneity in HiPSCs
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to investigate whether induced pluripotent stem cells
+    (iPSC) can be used to study the functions of genetic variants associated with
+    human phenotypes and cell fate decisions. The project will utilise technology
+    to produce single cell RNA sequence data for 100,000s of cells. By sequencing
+    individual cells, the genetic control of cellular heterogeneity both within and
+    between cells can be identified, and in doing so, will provide significant benefit
+    by revealing the potential for iPSC to be used for functional translation of human
+    genomics.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 615502.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA2495-V1
+  ga_id: GA2495
+  publish_date: '2018-11-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2495-V2
+  ga_id: GA2495
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2495-V3
+  ga_id: GA2495
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,80 @@
+award:
+  ga_id: GA205913
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-15'
+  start_date: '2021-12-14'
+  end_date: '2022-12-31'
+  value: 187587.2
+  variation_value: 77047.6
+  recipient_name: Brotherhood of St Laurence
+  recipient_abn: '24603467024'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 264634.80000000005
+revisions:
+- ga_version_id: GA205913-V1
+  ga_id: GA205913
+  publish_date: '2022-04-08'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA205913-V10
+  ga_id: GA205913
+  publish_date: '2023-12-04'
+  value: 14837.71
+  reason: Increase in funding
+- ga_version_id: GA205913-V11
+  ga_id: GA205913
+  publish_date: '2024-09-20'
+  value: -14837.71
+  reason: Decrease in funding
+- ga_version_id: GA205913-V2
+  ga_id: GA205913
+  publish_date: '2022-05-17'
+  value: 32862.57
+  reason: Increase in funding
+- ga_version_id: GA205913-V3
+  ga_id: GA205913
+  publish_date: '2022-08-31'
+  value: 464.49
+  reason: Increase in funding
+- ga_version_id: GA205913-V4
+  ga_id: GA205913
+  publish_date: '2022-11-01'
+  value: 16851.73
+  reason: Increase in funding
+- ga_version_id: GA205913-V5
+  ga_id: GA205913
+  publish_date: '2022-12-11'
+  value: 15475.33
+  reason: Increase in funding
+- ga_version_id: GA205913-V6
+  ga_id: GA205913
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA205913-V7
+  ga_id: GA205913
+  publish_date: '2023-04-20'
+  value: 11393.48
+  reason: Increase in funding
+- ga_version_id: GA205913-V8
+  ga_id: GA205913
+  publish_date: '2023-07-31'
+  value: 23518.19
+  reason: Increase in funding
+- ga_version_id: GA205913-V9
+  ga_id: GA205913
+  publish_date: '2023-10-10'
+  value: -23518.19
+  reason: Decrease in funding

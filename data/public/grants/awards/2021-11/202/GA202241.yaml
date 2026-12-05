@@ -1,0 +1,65 @@
+award:
+  ga_id: GA202241
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-18'
+  start_date: '2021-11-16'
+  end_date: '2022-12-31'
+  value: 1331165.54
+  variation_value: 240834.94
+  recipient_name: Fraser Coast Family Networks Inc
+  recipient_abn: '55359296001'
+  recipient_suburb: MARYBOROUGH
+  recipient_postcode: '4650'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1572000.48
+revisions:
+- ga_version_id: GA202241-V1
+  ga_id: GA202241
+  publish_date: '2021-12-24'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA202241-V2
+  ga_id: GA202241
+  publish_date: '2022-08-17'
+  value: 15803.09
+  reason: Increase in funding
+- ga_version_id: GA202241-V3
+  ga_id: GA202241
+  publish_date: '2022-10-19'
+  value: 785355.42
+  reason: Increase in funding
+- ga_version_id: GA202241-V4
+  ga_id: GA202241
+  publish_date: '2022-11-01'
+  value: -16421.15
+  reason: Decrease in funding
+- ga_version_id: GA202241-V5
+  ga_id: GA202241
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202241-V6
+  ga_id: GA202241
+  publish_date: '2023-01-15'
+  value: 129258.36
+  reason: Increase in funding
+- ga_version_id: GA202241-V7
+  ga_id: GA202241
+  publish_date: '2023-04-20'
+  value: -673160.78
+  reason: Decrease in funding
+- ga_version_id: GA202241-V8
+  ga_id: GA202241
+  publish_date: '2023-07-04'
+  value: null
+  reason: Change to End Date

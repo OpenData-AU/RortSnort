@@ -1,0 +1,37 @@
+award:
+  ga_id: GA482998
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 2365359.19
+  variation_value: 85726.65
+  recipient_name: Harvey Health and Community Services Group (Inc)
+  recipient_abn: '94795927437'
+  recipient_suburb: AUSTRALIND
+  recipient_postcode: '6233'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2451085.84
+revisions:
+- ga_version_id: GA482998-V1
+  ga_id: GA482998
+  publish_date: '2026-01-29'
+  value: 51854.65
+  reason: Increase in funding
+- ga_version_id: GA482998-V2
+  ga_id: GA482998
+  publish_date: '2026-11-27'
+  value: 33872.0
+  reason: Increase in funding

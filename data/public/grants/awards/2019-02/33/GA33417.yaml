@@ -1,0 +1,55 @@
+award:
+  ga_id: GA33417
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-02-08'
+  start_date: '2019-01-24'
+  end_date: '2021-06-30'
+  value: 57750.0
+  variation_value: 68664.89
+  recipient_name: Australian Croatian Community Services Inc.
+  recipient_abn: '64270128675'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 126414.89
+revisions:
+- ga_version_id: GA33417-V1
+  ga_id: GA33417
+  publish_date: '2020-08-26'
+  value: 11550.0
+  reason: Increase in funding
+- ga_version_id: GA33417-V2
+  ga_id: GA33417
+  publish_date: '2021-04-12'
+  value: 27132.63
+  reason: Increase in funding
+- ga_version_id: GA33417-V3
+  ga_id: GA33417
+  publish_date: '2021-05-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA33417-V4
+  ga_id: GA33417
+  publish_date: '2022-05-03'
+  value: 28875.0
+  reason: Increase in funding
+- ga_version_id: GA33417-V5
+  ga_id: GA33417
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA33417-V6
+  ga_id: GA33417
+  publish_date: '2023-07-07'
+  value: 1107.26
+  reason: Increase in funding

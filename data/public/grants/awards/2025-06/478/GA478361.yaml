@@ -1,0 +1,31 @@
+award:
+  ga_id: GA478361
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-17'
+  publish_date: '2025-06-20'
+  start_date: '2025-06-19'
+  end_date: '2026-11-30'
+  value: 5641128.19
+  variation_value: 267000.0
+  recipient_name: Capers Early Learning
+  recipient_abn: '69449202672'
+  recipient_suburb: North Lakes
+  recipient_postcode: '4509'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5908128.19
+revisions:
+- ga_version_id: GA478361-V1
+  ga_id: GA478361
+  publish_date: '2025-08-19'
+  value: 267000.0
+  reason: Additional services resulting in increase to funding

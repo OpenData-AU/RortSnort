@@ -1,0 +1,37 @@
+award:
+  ga_id: GA70539
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: JV Day Club
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO2385
+  selection_process: Open Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2019-12-11'
+  publish_date: '2020-02-06'
+  start_date: '2020-02-05'
+  end_date: '2020-12-10'
+  value: 5000.0
+  variation_value: null
+  recipient_name: The Australian Federation of Totally and Permanently Incapacitated
+    Ex Servicemen
+  recipient_abn: '24680962769'
+  recipient_suburb: YANDINA
+  recipient_postcode: '4561'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA70539-V1
+  ga_id: GA70539
+  publish_date: '2020-04-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA70539-V2
+  ga_id: GA70539
+  publish_date: '2021-08-20'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA2638
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Auditory perception in neural electronics
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a practical alternative to conventional electronic
+    design. Faster and more powerful devices have resulted from placing ever more
+    transistors on a computer chip, but this is reaching its physical limits. This
+    project will develop a new way of designing smart electronic devices by taking
+    inspiration from signal processing in biological brains, and applying it to the
+    processing of audio signals. Expected outcomes are a device that recognises sounds,
+    without needing remote computers to do the processing. These techniques can be
+    applied to other senses, such as vision, advancing machine perception and enabling
+    smarter devices.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 402984.0
+  variation_value: null
+  recipient_name: Western Sydney University
+  recipient_abn: '53014069881'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '2753'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2753
+  total_value: null
+revisions:
+- ga_version_id: GA2638-V1
+  ga_id: GA2638
+  publish_date: '2018-05-22'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2638-V2
+  ga_id: GA2638
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2638-V3
+  ga_id: GA2638
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

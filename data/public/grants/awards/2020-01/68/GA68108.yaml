@@ -1,0 +1,50 @@
+award:
+  ga_id: GA68108
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Program Support
+  sub_program: Psychosocial Program Support
+  category: Mental Health
+  go_id: GO4002
+  selection_process: One-off/Ad hoc
+  purpose: Psychosocial Program Support
+  approval_date: '2019-10-28'
+  publish_date: '2020-01-02'
+  start_date: '2019-11-29'
+  end_date: '2020-11-30'
+  value: 275000.0
+  variation_value: 228436.23
+  recipient_name: Schizophrenia Fellowship of New South Wales Ltd
+  recipient_abn: '58903786913'
+  recipient_suburb: PARRAMATTA
+  recipient_postcode: '2150'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 503436.23
+revisions:
+- ga_version_id: GA68108-V1
+  ga_id: GA68108
+  publish_date: '2020-12-09'
+  value: 220000.0
+  reason: Increase in funding
+- ga_version_id: GA68108-V2
+  ga_id: GA68108
+  publish_date: '2020-12-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA68108-V3
+  ga_id: GA68108
+  publish_date: '2021-12-02'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA68108-V4
+  ga_id: GA68108
+  publish_date: '2022-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA68108-V5
+  ga_id: GA68108
+  publish_date: '2023-07-31'
+  value: 8436.23
+  reason: Increase in funding

@@ -1,0 +1,55 @@
+award:
+  ga_id: GA28964
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: X-ray imaging and magnetic resonance approach for enhanced oil recovery
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop an efficient multi-scale modelling capability
+    to quantify the effect of two-phase fluid flow within porous material by modelling
+    rock wettability heterogeneity and alteration on two-phase flow performance for
+    heterogeneous rock. Super-resolution methods combined with a deep learning approach
+    will be used to determine a digital representation of reservoir rock, achieving
+    an unprecedented combination of resolution necessary to resolve small-scale fluid
+    connectivity and field of view required to capture heterogeneity. The project
+    expects to develop a workflow to populate a high-resolution model with wettability
+    parameters by combining micro-CT imaging with nuclear magnetic resonance measurements.
+    This improved understanding should provide significant benefits by enhancing our
+    capability to optimise enhanced oil and gas recovery programs.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 455000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA28964-V1
+  ga_id: GA28964
+  publish_date: '2020-06-23'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28964-V2
+  ga_id: GA28964
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28964-V3
+  ga_id: GA28964
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28964-V4
+  ga_id: GA28964
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant

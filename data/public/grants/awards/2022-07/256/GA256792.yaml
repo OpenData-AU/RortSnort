@@ -1,0 +1,45 @@
+award:
+  ga_id: GA256792
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2022-04-28'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-07-31'
+  value: 61129.39
+  variation_value: 136798.32
+  recipient_name: Deaf Services Limited
+  recipient_abn: '62118664298'
+  recipient_suburb: MOOROOKA
+  recipient_postcode: '4105'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 197927.71000000002
+revisions:
+- ga_version_id: GA256792-V1
+  ga_id: GA256792
+  publish_date: '2023-06-13'
+  value: 67222.76
+  reason: Increase in funding
+- ga_version_id: GA256792-V2
+  ga_id: GA256792
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256792-V3
+  ga_id: GA256792
+  publish_date: '2024-05-29'
+  value: 69575.56
+  reason: Increase in funding
+- ga_version_id: GA256792-V4
+  ga_id: GA256792
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA174533
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Mental Health in Education
+  sub_program: KidsMatter
+  category: Mental Health
+  go_id: GO4819
+  selection_process: Closed Non-Competitive
+  purpose: The KidsMatter suite of initiatives aims to support mental health promotion,
+    prevention and early intervention for all children through universal evidence
+    based primary school and early childhood programs.
+  approval_date: '2021-06-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 46000000.0
+  variation_value: 881969.58
+  recipient_name: Beyond Blue Limited
+  recipient_abn: '87093865840'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 46881969.58
+revisions:
+- ga_version_id: GA174533-V1
+  ga_id: GA174533
+  publish_date: '2023-07-31'
+  value: 881969.58
+  reason: Change to End Date

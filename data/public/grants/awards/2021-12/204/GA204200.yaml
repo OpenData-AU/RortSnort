@@ -1,0 +1,70 @@
+award:
+  ga_id: GA204200
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-06'
+  start_date: '2021-12-02'
+  end_date: '2022-12-31'
+  value: 2107914.44
+  variation_value: 1825389.68
+  recipient_name: Crosslinks Incorporated
+  recipient_abn: '51543927884'
+  recipient_suburb: MIDLAND
+  recipient_postcode: '6056'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3933304.12
+revisions:
+- ga_version_id: GA204200-V1
+  ga_id: GA204200
+  publish_date: '2022-02-01'
+  value: 3115.15
+  reason: Increase in funding
+- ga_version_id: GA204200-V2
+  ga_id: GA204200
+  publish_date: '2022-08-04'
+  value: 1557.58
+  reason: Increase in funding
+- ga_version_id: GA204200-V3
+  ga_id: GA204200
+  publish_date: '2022-08-31'
+  value: 31131.68
+  reason: Increase in funding
+- ga_version_id: GA204200-V4
+  ga_id: GA204200
+  publish_date: '2022-10-19'
+  value: 1756156.23
+  reason: Increase in funding
+- ga_version_id: GA204200-V5
+  ga_id: GA204200
+  publish_date: '2022-11-01'
+  value: -171.18
+  reason: Decrease in funding
+- ga_version_id: GA204200-V6
+  ga_id: GA204200
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA204200-V7
+  ga_id: GA204200
+  publish_date: '2023-06-09'
+  value: 30228.6
+  reason: Increase in funding
+- ga_version_id: GA204200-V8
+  ga_id: GA204200
+  publish_date: '2023-07-04'
+  value: -30228.6
+  reason: Decrease in funding
+- ga_version_id: GA204200-V9
+  ga_id: GA204200
+  publish_date: '2023-07-31'
+  value: 33600.22
+  reason: Increase in funding

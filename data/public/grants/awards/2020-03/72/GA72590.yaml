@@ -1,0 +1,39 @@
+award:
+  ga_id: GA72590
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Dandenong Ranges RSL Branch Upgrade project will extend the patio
+    and pergola area at the rear of the current RSL Clubhouse and landscape the backyard
+    of the premises.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The project will create a place for relaxation, peace and reflection for
+    the community in Sassafras.
+  approval_date: '2020-01-29'
+  publish_date: '2020-03-17'
+  start_date: '2020-03-13'
+  end_date: '2020-09-30'
+  value: 45000.0
+  variation_value: null
+  recipient_name: Dandenong Ranges RSL Sub Branch
+  recipient_abn: '68332567748'
+  recipient_suburb: Sassafras
+  recipient_postcode: '3787'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3787
+  total_value: null
+revisions:
+- ga_version_id: GA72590-V1
+  ga_id: GA72590
+  publish_date: '2021-08-31'
+  value: null
+  reason: Extend end date, change in PBS year, Add GO number
+- ga_version_id: GA72590-V2
+  ga_id: GA72590
+  publish_date: '2022-01-13'
+  value: null
+  reason: Extend end date

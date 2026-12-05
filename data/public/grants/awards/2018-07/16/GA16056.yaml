@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16056
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO2869
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-31'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 4957734.1
+  variation_value: 1262508.5
+  recipient_name: Griffith Aboriginal Medical Service Aboriginal Corporation
+  recipient_abn: '98484570405'
+  recipient_suburb: GRIFFITH
+  recipient_postcode: '2680'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6220242.6
+revisions:
+- ga_version_id: GA16056-V1
+  ga_id: GA16056
+  publish_date: '2022-04-28'
+  value: 1262508.5
+  reason: Increase in funding
+- ga_version_id: GA16056-V2
+  ga_id: GA16056
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date

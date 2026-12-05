@@ -1,0 +1,33 @@
+award:
+  ga_id: GA90916
+  uuid: null
+  agency: Department of Education
+  program: Tertiary Learning Repository (TLR)
+  sub_program: Tertiary Learning Repository
+  category: Higher Education
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Ensure quality of our higher education system is maintained and improved,
+    including improving the quality of training for teachers of mathematics and science
+    and improve access to and the education outcomes for students from disadvantaged
+    backgrounds
+  approval_date: '2020-06-05'
+  publish_date: '2020-07-04'
+  start_date: '2020-06-26'
+  end_date: '2022-01-31'
+  value: 1980000.0
+  variation_value: null
+  recipient_name: Universities Australia
+  recipient_abn: '53008502930'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90916-V1
+  ga_id: GA90916
+  publish_date: '2022-05-24'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA524113
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: GP Training Support Activities
+  sub_program: General Practice Training Support Activities
+  category: Public Health Services
+  go_id: GO7771
+  selection_process: Closed Non-Competitive
+  purpose: General Practice Training Support Activities
+  approval_date: '2025-09-19'
+  publish_date: '2026-01-07'
+  start_date: '2026-01-01'
+  end_date: '2030-12-31'
+  value: 5811240.6
+  variation_value: 420000.0
+  recipient_name: GPTA Ltd
+  recipient_abn: '75108932574'
+  recipient_suburb: BLACKBURN
+  recipient_postcode: '3130'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6231240.6
+revisions:
+- ga_version_id: GA524113-V1
+  ga_id: GA524113
+  publish_date: '2026-05-19'
+  value: 420000.0
+  reason: Increase in funding

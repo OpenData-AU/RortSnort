@@ -1,0 +1,32 @@
+award:
+  ga_id: GA252820
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-05-30'
+  publish_date: '2022-06-23'
+  start_date: '2022-05-30'
+  end_date: '2025-08-30'
+  value: 116822.75
+  variation_value: -10620.25
+  recipient_name: URBANCOOLS PTY LTD
+  recipient_abn: '92627587455'
+  recipient_suburb: Brisbane
+  recipient_postcode: '4118'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4118
+  total_value: 106202.5
+revisions:
+- ga_version_id: GA252820-V1
+  ga_id: GA252820
+  publish_date: '2022-08-11'
+  value: -10620.25
+  reason: Remove GST from Grant Value

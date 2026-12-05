@@ -1,0 +1,38 @@
+award:
+  ga_id: GA16149
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-05-17'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 851167.37
+  variation_value: -322182.48
+  recipient_name: Karingal St Laurence Limited
+  recipient_abn: '74614366031'
+  recipient_suburb: BELMONT
+  recipient_postcode: '3216'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 528984.89
+revisions:
+- ga_version_id: GA16149-V1
+  ga_id: GA16149
+  publish_date: '2018-12-18'
+  value: -330000.0
+  reason: Decrease in funding
+- ga_version_id: GA16149-V2
+  ga_id: GA16149
+  publish_date: '2019-05-31'
+  value: 7817.52
+  reason: Increase in funding

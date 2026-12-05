@@ -1,0 +1,40 @@
+award:
+  ga_id: GA55040
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2019-06-03'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-05'
+  end_date: '2020-10-31'
+  value: 11133.84
+  variation_value: 9174.49
+  recipient_name: Disability Services Australia Limited
+  recipient_abn: '35002507655'
+  recipient_suburb: CONDELL PARK
+  recipient_postcode: '2200'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20308.33
+revisions:
+- ga_version_id: GA55040-V1
+  ga_id: GA55040
+  publish_date: '2020-01-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55040-V2
+  ga_id: GA55040
+  publish_date: '2020-04-22'
+  value: 9174.49
+  reason: Increase in funding
+- ga_version_id: GA55040-V3
+  ga_id: GA55040
+  publish_date: '2020-04-29'
+  value: null
+  reason: Change to End Date

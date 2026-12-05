@@ -1,0 +1,40 @@
+award:
+  ga_id: GA174959
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-04-27'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 25530.05
+  variation_value: 12765.03
+  recipient_name: Sunshine Coast Independent Living Service Inc
+  recipient_abn: '77040371974'
+  recipient_suburb: NAMBOUR
+  recipient_postcode: '4560'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 38295.08
+revisions:
+- ga_version_id: GA174959-V1
+  ga_id: GA174959
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174959-V2
+  ga_id: GA174959
+  publish_date: '2022-10-19'
+  value: 12765.03
+  reason: Increase in funding
+- ga_version_id: GA174959-V3
+  ga_id: GA174959
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date

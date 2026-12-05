@@ -1,0 +1,48 @@
+award:
+  ga_id: GA7502
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 5900.6
+  variation_value: 7353.74
+  recipient_name: Kyeema Support Services Inc.
+  recipient_abn: '28553192702'
+  recipient_suburb: PORTLAND
+  recipient_postcode: '3305'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13254.34
+revisions:
+- ga_version_id: GA7502-V1
+  ga_id: GA7502
+  publish_date: '2019-02-26'
+  value: 4861.98
+  reason: Increase in funding
+- ga_version_id: GA7502-V2
+  ga_id: GA7502
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA7502-V3
+  ga_id: GA7502
+  publish_date: '2020-08-26'
+  value: 4983.52
+  reason: Change to End Date
+- ga_version_id: GA7502-V4
+  ga_id: GA7502
+  publish_date: '2020-10-26'
+  value: -2491.76
+  reason: Decrease in funding

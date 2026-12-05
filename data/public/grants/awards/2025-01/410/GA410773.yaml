@@ -1,0 +1,41 @@
+award:
+  ga_id: GA410773
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2024-12-05'
+  publish_date: '2025-01-03'
+  start_date: '2024-12-06'
+  end_date: '2026-11-30'
+  value: 8158088.67
+  variation_value: 1318855.42
+  recipient_name: The Scholars Group Proprietary Limited
+  recipient_abn: '64169563482'
+  recipient_suburb: Southport
+  recipient_postcode: '4215'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9476944.09
+revisions:
+- ga_version_id: GA410773-V2
+  ga_id: GA410773
+  publish_date: '2025-01-15'
+  value: null
+  reason: Update to start dates of grant due to workplace instrument re-signing
+- ga_version_id: GA410773-V3
+  ga_id: GA410773
+  publish_date: '2025-03-27'
+  value: 687855.42
+  reason: Correcting funding amount
+- ga_version_id: GA410773-V4
+  ga_id: GA410773
+  publish_date: '2025-07-28'
+  value: 631000.0
+  reason: Additional services resulting in increase to funding

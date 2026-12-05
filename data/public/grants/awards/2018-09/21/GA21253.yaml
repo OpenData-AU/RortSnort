@@ -1,0 +1,37 @@
+award:
+  ga_id: GA21253
+  uuid: null
+  agency: Department of Social Services
+  program: Out of School Hours Care for Teenagers with Disability - Out of School
+    Hours Care Services
+  sub_program: Outside School Hours Care for Teenagers with Disability
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides quality outside school hours care for students with disability
+    and their parents and carers with time to work or participate in the community.
+  approval_date: '2018-06-30'
+  publish_date: '2018-09-04'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 163022.2
+  variation_value: null
+  recipient_name: Cerebral Palsy League of Queensland
+  recipient_abn: '27009942269'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA21253-V1
+  ga_id: GA21253
+  publish_date: '2018-11-07'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA21253-V2
+  ga_id: GA21253
+  publish_date: '2019-06-14'
+  value: null
+  reason: Change to End Date

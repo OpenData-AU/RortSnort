@@ -1,0 +1,43 @@
+award:
+  ga_id: GA271890
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied Health and Therapy Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-01-06'
+  publish_date: '2022-11-01'
+  start_date: '2022-10-28'
+  end_date: '2023-07-31'
+  value: 98459.54
+  variation_value: 252500.52000000002
+  recipient_name: Eddison and Clare Family Trust
+  recipient_abn: '43843859886'
+  recipient_suburb: CALAMVALE
+  recipient_postcode: '4116'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 350960.06
+revisions:
+- ga_version_id: GA271890-V1
+  ga_id: GA271890
+  publish_date: '2023-06-13'
+  value: 124078.88
+  reason: Change to End Date
+- ga_version_id: GA271890-V2
+  ga_id: GA271890
+  publish_date: '2024-04-10'
+  value: 128421.64
+  reason: Increase in funding
+- ga_version_id: GA271890-V3
+  ga_id: GA271890
+  publish_date: '2024-09-13'
+  value: null
+  reason: Change to End Date

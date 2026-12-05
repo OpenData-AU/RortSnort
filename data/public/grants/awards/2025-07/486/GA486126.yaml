@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486126
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 563724.77
+  variation_value: -276756.41
+  recipient_name: Casterton Memorial Hospital
+  recipient_abn: '62051291134'
+  recipient_suburb: CASTERTON
+  recipient_postcode: '3311'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 286968.36000000004
+revisions:
+- ga_version_id: GA486126-V1
+  ga_id: GA486126
+  publish_date: '2025-11-21'
+  value: 11915.77
+  reason: Increase in funding
+- ga_version_id: GA486126-V2
+  ga_id: GA486126
+  publish_date: '2026-07-02'
+  value: -288672.18
+  reason: Decrease in funding

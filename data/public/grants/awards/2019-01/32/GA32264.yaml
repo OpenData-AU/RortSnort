@@ -1,0 +1,31 @@
+award:
+  ga_id: GA32264
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian General Practice Training Program (AGPTP)
+  sub_program: Australian General Practice Training Program (AGPTP)
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: A postgraduate vocational training program for registrars wanting to pursue
+    a career in General Practice in Australia.
+  approval_date: '2018-06-19'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 62448070.15
+  variation_value: -2018785.93
+  recipient_name: Central and Southern Qld Training Consortium Ltd
+  recipient_abn: '61100274324'
+  recipient_suburb: STAFFORD
+  recipient_postcode: '4053'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 60429284.22
+revisions:
+- ga_version_id: GA32264-V1
+  ga_id: GA32264
+  publish_date: '2020-08-26'
+  value: -2018785.93
+  reason: Decrease in funding

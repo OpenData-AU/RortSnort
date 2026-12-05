@@ -1,0 +1,42 @@
+award:
+  ga_id: GA4936
+  uuid: null
+  agency: Department of Education
+  program: Community Support Programme
+  sub_program: Community Support
+  category: Child Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community support delivers improved access to child care through support
+    for establishment of new services and maintenance of services, especially in areas
+    where the market would otherwise fail to provide child care services.
+  approval_date: '2018-03-01'
+  publish_date: '2018-04-04'
+  start_date: '2018-03-17'
+  end_date: '2018-06-30'
+  value: 10161.25
+  variation_value: 13543.75
+  recipient_name: Waroona Child Care
+  recipient_abn: '29150083159'
+  recipient_suburb: WAROONA
+  recipient_postcode: '6215'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23705.0
+revisions:
+- ga_version_id: GA4936-V1
+  ga_id: GA4936
+  publish_date: '2018-05-31'
+  value: 1691.25
+  reason: Value increase
+- ga_version_id: GA4936-V2
+  ga_id: GA4936
+  publish_date: '2018-07-13'
+  value: 11852.5
+  reason: Increase in funding
+- ga_version_id: GA4936-V3
+  ga_id: GA4936
+  publish_date: '2020-08-31'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,63 @@
+award:
+  ga_id: GA16133
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1189782.26
+  variation_value: 3295808.3
+  recipient_name: Synapse Australia Limited
+  recipient_abn: '75631135125'
+  recipient_suburb: WEST END
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4485590.56
+revisions:
+- ga_version_id: GA16133-V1
+  ga_id: GA16133
+  publish_date: '2019-03-29'
+  value: 17846.73
+  reason: Increase in funding
+- ga_version_id: GA16133-V2
+  ga_id: GA16133
+  publish_date: '2020-08-26'
+  value: 1263761.89
+  reason: Change to End Date
+- ga_version_id: GA16133-V3
+  ga_id: GA16133
+  publish_date: '2022-04-13'
+  value: 642129.49
+  reason: Increase in funding
+- ga_version_id: GA16133-V4
+  ga_id: GA16133
+  publish_date: '2022-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA16133-V5
+  ga_id: GA16133
+  publish_date: '2023-06-13'
+  value: 674235.97
+  reason: Increase in funding
+- ga_version_id: GA16133-V6
+  ga_id: GA16133
+  publish_date: '2023-08-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA16133-V7
+  ga_id: GA16133
+  publish_date: '2024-06-25'
+  value: 697834.22
+  reason: Change to End Date

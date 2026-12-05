@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486318
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal preparation
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 105832.0
+  variation_value: 3746.09
+  recipient_name: Greater Geelong City Council
+  recipient_abn: '18374210672'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 109578.09
+revisions:
+- ga_version_id: GA486318-V1
+  ga_id: GA486318
+  publish_date: '2025-11-03'
+  value: -86.4
+  reason: Decrease in funding
+- ga_version_id: GA486318-V2
+  ga_id: GA486318
+  publish_date: '2026-02-25'
+  value: 2318.21
+  reason: Increase in funding
+- ga_version_id: GA486318-V3
+  ga_id: GA486318
+  publish_date: '2026-11-27'
+  value: 1514.28
+  reason: Increase in funding

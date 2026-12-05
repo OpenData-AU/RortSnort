@@ -1,0 +1,40 @@
+award:
+  ga_id: GA92179
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 81600.0
+  variation_value: 46240.0
+  recipient_name: Luson Health Pty Ltd
+  recipient_abn: null
+  recipient_suburb: WHITTINGTON
+  recipient_postcode: '3219'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 127840.0
+revisions:
+- ga_version_id: GA92179-V1
+  ga_id: GA92179
+  publish_date: '2020-09-16'
+  value: 2720.0
+  reason: Increase in funding
+- ga_version_id: GA92179-V2
+  ga_id: GA92179
+  publish_date: '2021-02-11'
+  value: 43520.0
+  reason: Increase in funding
+- ga_version_id: GA92179-V3
+  ga_id: GA92179
+  publish_date: '2021-02-22'
+  value: null
+  reason: Change to End Date

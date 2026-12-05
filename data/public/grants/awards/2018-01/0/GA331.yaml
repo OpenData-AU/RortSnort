@@ -1,0 +1,43 @@
+award:
+  ga_id: GA331
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Recreation/Holiday Programs
+  sub_program: Recreation/Holiday Programs
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These aim to facilitate the integration and participation of people with
+    disability in recreation and leisure activities available in the community and
+    may enhance the capacity of mainstream organisations to provide for people with
+    disability.
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 40781.0
+  variation_value: 39934.83
+  recipient_name: Encounter Centre Incorporated
+  recipient_abn: '38359112394'
+  recipient_suburb: VICTOR HARBOR
+  recipient_postcode: '5211'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 80715.83
+revisions:
+- ga_version_id: GA331-V1
+  ga_id: GA331
+  publish_date: '2018-03-02'
+  value: 4078.1
+  reason: GST
+- ga_version_id: GA331-V2
+  ga_id: GA331
+  publish_date: '2018-06-04'
+  value: 747.65
+  reason: Value increase
+- ga_version_id: GA331-V3
+  ga_id: GA331
+  publish_date: '2020-08-26'
+  value: 35109.08
+  reason: Change to End Date

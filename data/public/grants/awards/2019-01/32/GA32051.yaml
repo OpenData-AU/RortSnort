@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32051
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 623700.0
+  variation_value: 710449.84
+  recipient_name: People Who Care (Inc.)
+  recipient_abn: '49795985744'
+  recipient_suburb: GUILDFORD
+  recipient_postcode: '6055'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1334149.8399999999
+revisions:
+- ga_version_id: GA32051-V1
+  ga_id: GA32051
+  publish_date: '2020-08-26'
+  value: 124740.0
+  reason: Increase in funding
+- ga_version_id: GA32051-V2
+  ga_id: GA32051
+  publish_date: '2021-04-16'
+  value: 261901.49
+  reason: Increase in funding
+- ga_version_id: GA32051-V3
+  ga_id: GA32051
+  publish_date: '2021-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32051-V4
+  ga_id: GA32051
+  publish_date: '2022-05-04'
+  value: 311850.0
+  reason: Increase in funding
+- ga_version_id: GA32051-V5
+  ga_id: GA32051
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32051-V6
+  ga_id: GA32051
+  publish_date: '2023-07-07'
+  value: 11958.35
+  reason: Increase in funding

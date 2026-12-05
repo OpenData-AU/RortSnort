@@ -1,0 +1,43 @@
+award:
+  ga_id: GA81657
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Railton flood mitigation project will collect data from effected
+    properties in railton, build flood models, and develop options and designs
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The purpose is to provide new flood protection to the town and properties
+    of Railton against a possible flooding event.
+  approval_date: '2019-11-23'
+  publish_date: '2020-06-04'
+  start_date: '2020-05-26'
+  end_date: '2023-03-31'
+  value: 3500000.0
+  variation_value: 3301218.0
+  recipient_name: Kentish Council
+  recipient_abn: '31828311570'
+  recipient_suburb: Sheffield
+  recipient_postcode: '7306'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7305
+  total_value: 6801218.0
+revisions:
+- ga_version_id: GA81657-V1
+  ga_id: GA81657
+  publish_date: '2022-09-02'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA81657-V2
+  ga_id: GA81657
+  publish_date: '2024-04-11'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA81657-V3
+  ga_id: GA81657
+  publish_date: '2024-10-10'
+  value: 3301218.0
+  reason: Reduce project end date, reduce funding amount and update activity

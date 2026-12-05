@@ -1,0 +1,40 @@
+award:
+  ga_id: GA71620
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-24'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-10'
+  end_date: '2020-06-30'
+  value: 384983.83
+  variation_value: 1149427.6400000001
+  recipient_name: Gateway Health Limited
+  recipient_abn: '76640576694'
+  recipient_suburb: WODONGA
+  recipient_postcode: '3690'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1534411.4700000002
+revisions:
+- ga_version_id: GA71620-V1
+  ga_id: GA71620
+  publish_date: '2020-05-07'
+  value: 1121189.03
+  reason: Increase in funding
+- ga_version_id: GA71620-V2
+  ga_id: GA71620
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71620-V3
+  ga_id: GA71620
+  publish_date: '2020-10-21'
+  value: 28238.61
+  reason: Increase in funding

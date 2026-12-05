@@ -1,0 +1,30 @@
+award:
+  ga_id: GA78836
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-15'
+  end_date: '2020-10-31'
+  value: 7091.0
+  variation_value: null
+  recipient_name: Mercy Connect Limited
+  recipient_abn: '45075648378'
+  recipient_suburb: THURGOONA
+  recipient_postcode: '2640'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA78836-V1
+  ga_id: GA78836
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

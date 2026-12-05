@@ -1,0 +1,32 @@
+award:
+  ga_id: GA483593
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Hoarding and squalor assistance
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 4757.76
+  variation_value: 104.3
+  recipient_name: Merri Outreach Support Service Ltd
+  recipient_abn: '42318912323'
+  recipient_suburb: BROADMEADOWS
+  recipient_postcode: '3047'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4862.06
+revisions:
+- ga_version_id: GA483593-V1
+  ga_id: GA483593
+  publish_date: '2026-02-04'
+  value: 104.3
+  reason: Increase in funding

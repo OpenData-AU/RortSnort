@@ -1,0 +1,42 @@
+award:
+  ga_id: GA53393
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian General Practice Training Program - Indigenous Health Training
+    Posts
+  sub_program: Australian General Practice Training Program - Indigenous Health Training
+    Posts
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Australian General Practice Training Program Indigenous
+  approval_date: '2019-04-04'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2021-12-31'
+  value: 467500.0
+  variation_value: -331238.97
+  recipient_name: Northern Territory General Practice Education Limited
+  recipient_abn: '28099735672'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 136261.03000000003
+revisions:
+- ga_version_id: GA53393-V1
+  ga_id: GA53393
+  publish_date: '2019-11-18'
+  value: -342728.1
+  reason: Decrease in funding
+- ga_version_id: GA53393-V2
+  ga_id: GA53393
+  publish_date: '2020-01-21'
+  value: 342728.1
+  reason: Increase in funding
+- ga_version_id: GA53393-V3
+  ga_id: GA53393
+  publish_date: '2020-01-31'
+  value: -331238.97
+  reason: Decrease in funding

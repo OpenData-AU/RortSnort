@@ -1,0 +1,44 @@
+award:
+  ga_id: GA215080
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Decoding regulatory RNA function in bacteria
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: All complex biological processes in bacterial cells appear to utilise regulatory
+    small RNAs to control gene expression, but we lack a systems-level understanding
+    of their functions and mechanisms of control. This proposal aims to address this
+    fundamental knowledge gap using machine learning and cutting-edge, systems-level
+    techniques to determine how small RNA sequence and structure determines function.
+    Small RNAs have been found to control a broad range of traits including metabolism,
+    biofilm formation, antibiotic tolerance, and virulence. The work proposed here
+    will enhance our ability to predict and control bacterial gene expression with
+    potential future impacts on bioproduction, synthetic biology, and veterinary and
+    medical microbiology.
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 575000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA215080-V1
+  ga_id: GA215080
+  publish_date: '2025-06-17'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215080-V2
+  ga_id: GA215080
+  publish_date: '2026-05-06'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA274902
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Aged Care Medication Management
+  sub_program: Supporting Medication Management in Residential Aged Care
+  category: Health Promotion and Prevention Programs
+  go_id: GO5666
+  selection_process: Demand Driven
+  purpose: Funding to address poor medication management in residential aged care
+    including improving linkages across settings through the use of electronic National
+    Residential Medication Charts and My Health Record
+  approval_date: '2022-10-28'
+  publish_date: '2022-12-07'
+  start_date: '2022-12-02'
+  end_date: '2023-11-28'
+  value: 19800.0
+  variation_value: null
+  recipient_name: Aged Care and Housing Group Incorporated
+  recipient_abn: '99437071895'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA274902-V1
+  ga_id: GA274902
+  publish_date: '2023-11-23'
+  value: null
+  reason: Change to End Date

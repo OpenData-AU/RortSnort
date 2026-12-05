@@ -1,0 +1,31 @@
+award:
+  ga_id: GA279558
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Ideas Grants
+  sub_program: A novel algorithm for accurate and efficient alignment of long DNA
+    and RNA sequencing reads
+  category: Medical Research
+  go_id: GO5477
+  selection_process: Targeted or Restricted Competitive
+  purpose: Long-read sequencing is a new development in DNA/RNA sequencing. It helps
+    to find mutations and other genomic features that can never be found before. Mapping
+    read sequences to the genome is usually the first step in the analysis. We will
+    use many novel concepts to develop a new tool for long-read mapping. Because of
+    its high efficiency and accuracy compared with the current tools, it can strongly
+    enhance the value of long-read sequencing in both research and clinical settings.
+  approval_date: '2022-10-27'
+  publish_date: '2023-01-23'
+  start_date: '2023-01-01'
+  end_date: '2024-12-31'
+  value: 155734.48
+  variation_value: null
+  recipient_name: La Trobe University
+  recipient_abn: '64804735113'
+  recipient_suburb: Bundoora
+  recipient_postcode: '3083'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 155734.48
+revisions: []

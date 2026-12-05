@@ -1,0 +1,30 @@
+award:
+  ga_id: GA19568
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health National Jobs Creation Package
+  sub_program: National Jobs Creation Package
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Open Competitive
+  purpose: National Jobs Creation Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 496937.06
+  variation_value: 503894.18
+  recipient_name: Pormpuraaw Aboriginal Shire Council
+  recipient_abn: '34103787081'
+  recipient_suburb: PORMPURAAW
+  recipient_postcode: '4892'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1000831.24
+revisions:
+- ga_version_id: GA19568-V1
+  ga_id: GA19568
+  publish_date: '2020-08-26'
+  value: 503894.18
+  reason: Change to End Date

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA259479
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Quality Use of Pathology
+  sub_program: Quality Use of Pathology
+  category: Medical Research
+  go_id: GO5049
+  selection_process: Open Competitive
+  purpose: Pathology Reform Implementation
+  approval_date: '2022-03-19'
+  publish_date: '2022-08-04'
+  start_date: '2022-07-13'
+  end_date: '2023-09-29'
+  value: 175501.7
+  variation_value: null
+  recipient_name: Macquarie University
+  recipient_abn: '90952801237'
+  recipient_suburb: NORTH RYDE
+  recipient_postcode: '2109'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA259479-V1
+  ga_id: GA259479
+  publish_date: '2022-10-10'
+  value: null
+  reason: Change to End Date

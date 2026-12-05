@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484502
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 761450.32
+  variation_value: 27596.91
+  recipient_name: Community Based Support Limited
+  recipient_abn: '91874273928'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 789047.23
+revisions:
+- ga_version_id: GA484502-V1
+  ga_id: GA484502
+  publish_date: '2026-02-04'
+  value: 16692.91
+  reason: Increase in funding
+- ga_version_id: GA484502-V2
+  ga_id: GA484502
+  publish_date: '2026-11-27'
+  value: 10904.0
+  reason: Increase in funding

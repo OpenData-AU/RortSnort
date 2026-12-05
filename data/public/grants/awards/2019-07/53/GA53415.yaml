@@ -1,0 +1,65 @@
+award:
+  ga_id: GA53415
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian Nurse Family Partnership Programme (ANFPP)
+  sub_program: Australian Nurse Family Partnership Programme (ANFPP)
+  category: Indigenous Health
+  go_id: GO5421
+  selection_process: Closed Non-Competitive
+  purpose: Health at Home Plus
+  approval_date: '2019-03-26'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 4806734.0
+  variation_value: 5749600.050000001
+  recipient_name: Wellington Aboriginal Corporation Health Service
+  recipient_abn: '21471474869'
+  recipient_suburb: WELLINGTON
+  recipient_postcode: '2820'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10556334.05
+revisions:
+- ga_version_id: GA53415-V1
+  ga_id: GA53415
+  publish_date: '2022-03-18'
+  value: 6673575.21
+  reason: Increase in funding
+- ga_version_id: GA53415-V2
+  ga_id: GA53415
+  publish_date: '2022-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53415-V3
+  ga_id: GA53415
+  publish_date: '2022-08-22'
+  value: -1525902.16
+  reason: Decrease in funding
+- ga_version_id: GA53415-V4
+  ga_id: GA53415
+  publish_date: '2022-09-05'
+  value: -136622.06
+  reason: Decrease in funding
+- ga_version_id: GA53415-V5
+  ga_id: GA53415
+  publish_date: '2023-08-01'
+  value: -750140.34
+  reason: Decrease in funding
+- ga_version_id: GA53415-V6
+  ga_id: GA53415
+  publish_date: '2025-07-23'
+  value: 7119086.7
+  reason: Change to End Date
+- ga_version_id: GA53415-V7
+  ga_id: GA53415
+  publish_date: '2025-11-12'
+  value: -452529.0
+  reason: Decrease in funding
+- ga_version_id: GA53415-V8
+  ga_id: GA53415
+  publish_date: '2026-04-14'
+  value: -5177868.3
+  reason: Decrease in funding

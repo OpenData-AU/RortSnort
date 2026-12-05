@@ -1,0 +1,37 @@
+award:
+  ga_id: GA272585
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Residential AC - AN-ACC Transition Fund
+  sub_program: Residential AC Services and Sustainability Final Agreement for AN ACC
+    Transition Fund
+  category: Aged Care
+  go_id: GO5670
+  selection_process: Demand Driven
+  purpose: Residential AC Services and Sustainability Final Agreement for AN ACC Transition
+    Fund
+  approval_date: '2022-10-12'
+  publish_date: '2022-11-09'
+  start_date: '2022-11-01'
+  end_date: '2024-09-30'
+  value: 146917.0
+  variation_value: -84633.95000000001
+  recipient_name: The Bethanie Group Inc
+  recipient_abn: '60992323648'
+  recipient_suburb: INNALOO
+  recipient_postcode: '6018'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 62283.04999999999
+revisions:
+- ga_version_id: GA272585-V1
+  ga_id: GA272585
+  publish_date: '2023-06-30'
+  value: 5633.76
+  reason: Increase in funding
+- ga_version_id: GA272585-V2
+  ga_id: GA272585
+  publish_date: '2025-01-28'
+  value: -90267.71
+  reason: Decrease in funding

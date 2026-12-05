@@ -1,0 +1,59 @@
+award:
+  ga_id: GA13220
+  uuid: null
+  agency: Department of Education
+  program: Communirty Child Care Fund
+  sub_program: Community Child Care Fund Restricted non-competitive grant opportunity
+    (for specified services)
+  category: Child Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Community Child Care Fund (CCCF) program is a new grants program for
+    child care services designed to increase the number of children accessing child
+    care, particularly those children from vulnerable or disadvantaged families or
+    communities.
+  approval_date: '2018-04-24'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-02'
+  end_date: '2023-10-31'
+  value: 1143854.8
+  variation_value: 1623281.5
+  recipient_name: Bland Shire Council
+  recipient_abn: '13251814087'
+  recipient_suburb: WEST WYALONG
+  recipient_postcode: '2671'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2671
+  total_value: 2767136.3
+revisions:
+- ga_version_id: GA13220-V1
+  ga_id: GA13220
+  publish_date: '2019-03-15'
+  value: 20218.0
+  reason: Additional funding
+- ga_version_id: GA13220-V2
+  ga_id: GA13220
+  publish_date: '2020-06-23'
+  value: 81254.8
+  reason: Variation to original grant
+- ga_version_id: GA13220-V3
+  ga_id: GA13220
+  publish_date: '2020-09-03'
+  value: 237239.2
+  reason: 20-21 Annual Review
+- ga_version_id: GA13220-V4
+  ga_id: GA13220
+  publish_date: '2021-08-27'
+  value: 2580.0
+  reason: Additional Funding
+- ga_version_id: GA13220-V5
+  ga_id: GA13220
+  publish_date: '2023-06-29'
+  value: 628292.5
+  reason: Extension grant agreement 2023-25
+- ga_version_id: GA13220-V6
+  ga_id: GA13220
+  publish_date: '2025-07-02'
+  value: 653697.0
+  reason: CCCF Restricted - Extension Grant Agreement 2025-27

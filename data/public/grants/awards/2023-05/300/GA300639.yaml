@@ -1,0 +1,37 @@
+award:
+  ga_id: GA300639
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Science and Innovation Awards for Young People in Agriculture, Fisheries
+    and Forestry.
+  sub_program: Using machine learning with DXA as a technique to detect bones and
+    virtually dissect lamb carcasses at chain speed.
+  category: Rural Development
+  go_id: GO5686
+  selection_process: Open Competitive
+  purpose: Dual Energy X-ray Absorptiometry (DXA) is an imaging modality that can
+    predict lamb carcass composition with incredible precision and accuracy at chain
+    speed in multiple Australian abattoirs. In addition to composition information
+    for individual lambs, an algorithm has been developed to predict the weight of
+    almost all possible commercial cuts by using the DXA results with hot carcass
+    weight. This cut weight prediction can be improved by virtually ‘sectioning’ the
+    carcass DXA images into fore, saddle and hind sections, but this method requires
+    the installation of an additional x-ray tube for stereoscopic image analysis.
+    Through machine learning and deep neural network analysis, DXA images from a single
+    x-ray source will be virtually sectioned by using the cutting lines informed by
+    the second x-ray source as the training data.
+  approval_date: '2022-10-31'
+  publish_date: '2023-05-16'
+  start_date: '2023-05-12'
+  end_date: '2024-06-30'
+  value: 22000.0
+  variation_value: null
+  recipient_name: Murdoch University
+  recipient_abn: '61616369313'
+  recipient_suburb: Murdoch
+  recipient_postcode: '6150'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6150
+  total_value: 22000.0
+revisions: []

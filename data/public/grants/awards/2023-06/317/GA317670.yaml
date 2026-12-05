@@ -1,0 +1,42 @@
+award:
+  ga_id: GA317670
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Aftercare Services
+  sub_program: National Agreement and Bilateral Schedules - Aftercare Services
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for Aftercare services. Excludes Aftercare Trial and Way Back Support
+    Services under the Primary Mental Health Care schedule.
+  approval_date: '2023-03-29'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-28'
+  end_date: '2026-06-30'
+  value: 4813577.6
+  variation_value: 5194336.1
+  recipient_name: HNECC Limited
+  recipient_abn: '51604341362'
+  recipient_suburb: BROADMEADOW
+  recipient_postcode: '2292'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10007913.7
+revisions:
+- ga_version_id: GA317670-V1
+  ga_id: GA317670
+  publish_date: '2024-09-15'
+  value: 2639722.58
+  reason: Increase in funding
+- ga_version_id: GA317670-V2
+  ga_id: GA317670
+  publish_date: '2025-06-26'
+  value: 579226.36
+  reason: Increase in funding
+- ga_version_id: GA317670-V3
+  ga_id: GA317670
+  publish_date: '2026-07-02'
+  value: 1975387.16
+  reason: Change to End Date

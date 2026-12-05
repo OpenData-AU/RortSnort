@@ -1,0 +1,31 @@
+award:
+  ga_id: GA365813
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Clinical Services Reform
+  sub_program: Clinical Services Reform
+  category: Mental Health
+  go_id: GO6689
+  selection_process: Closed Non-Competitive
+  purpose: The Mental Health Interdisciplinary (MHIN) Project is part of the education
+    and training component of the Better Access initiative.
+  approval_date: '2024-02-20'
+  publish_date: '2024-04-30'
+  start_date: '2024-04-29'
+  end_date: '2027-03-04'
+  value: 1539000.0
+  variation_value: 1081000.0
+  recipient_name: DoHAC
+  recipient_abn: '74410330756'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2620000.0
+revisions:
+- ga_version_id: GA365813-V1
+  ga_id: GA365813
+  publish_date: '2026-07-02'
+  value: 1081000.0
+  reason: Change to End Date

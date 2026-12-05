@@ -1,0 +1,35 @@
+award:
+  ga_id: GA19567
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health National Jobs Creation Package
+  sub_program: National Jobs Creation Package
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Open Competitive
+  purpose: National Jobs Creation Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 64309.5
+  variation_value: 65209.82
+  recipient_name: Tullawon Health Service Incorporated
+  recipient_abn: '97478220756'
+  recipient_suburb: YALATA
+  recipient_postcode: '5690'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 129519.32
+revisions:
+- ga_version_id: GA19567-V1
+  ga_id: GA19567
+  publish_date: '2018-11-06'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA19567-V2
+  ga_id: GA19567
+  publish_date: '2020-08-26'
+  value: 65209.82
+  reason: Change to End Date

@@ -1,0 +1,39 @@
+award:
+  ga_id: GA407716
+  uuid: null
+  agency: Department of Foreign Affairs and Trade
+  program: Australia-India Cyber and Critical Technology Partnership
+  sub_program: 'Developing an Ethical Framework for using Blockchain-based Digital
+    Credential Systems: Tackling the issue of Fake Degrees'
+  category: Technology
+  go_id: GO6851
+  selection_process: Open Competitive
+  purpose: "The project will focus on solving the problem of fake degrees, which are:\r\na.
+    produced illegally but appears to have been issued from a genuine university;\r\nb.
+    a genuine degree or transcript in which the holder has altered the information
+    (e.g., changing the grades); and\r\nc. fake degrees issued by a fake university."
+  approval_date: '2024-11-01'
+  publish_date: '2024-12-05'
+  start_date: '2024-11-01'
+  end_date: '2026-11-30'
+  value: 274544.6
+  variation_value: -24958.6
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: Clayton
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: 249585.99999999997
+revisions:
+- ga_version_id: GA407716-V1
+  ga_id: GA407716
+  publish_date: '2025-02-26'
+  value: -24958.6
+  reason: Value Correction
+- ga_version_id: GA407716-V2
+  ga_id: GA407716
+  publish_date: '2026-08-13'
+  value: null
+  reason: End Date Extension

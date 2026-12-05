@@ -1,0 +1,36 @@
+award:
+  ga_id: GA141483
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care SACWIC
+  sub_program: Aged Care Support Program Support for Aged Care Workers in COVID-19
+    - Viability Fund
+  category: Aged Care
+  go_id: GO4215
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care SACWIC
+  approval_date: '2020-11-24'
+  publish_date: '2020-12-10'
+  start_date: '2020-12-09'
+  end_date: '2021-05-20'
+  value: 136504.0
+  variation_value: 10698.0
+  recipient_name: Hillview Bunyip Aged Care Inc.
+  recipient_abn: '92626712083'
+  recipient_suburb: BUNYIP
+  recipient_postcode: '3815'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 147202.0
+revisions:
+- ga_version_id: GA141483-V1
+  ga_id: GA141483
+  publish_date: '2022-01-11'
+  value: 10698.0
+  reason: Increase in funding
+- ga_version_id: GA141483-V2
+  ga_id: GA141483
+  publish_date: '2022-02-01'
+  value: null
+  reason: Change to End Date

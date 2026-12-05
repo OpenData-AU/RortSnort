@@ -1,0 +1,48 @@
+award:
+  ga_id: GA95634
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 56379.42
+  variation_value: 10023.01
+  recipient_name: Clarendon Childrens Centre Co-Operative
+  recipient_abn: '56788546557'
+  recipient_suburb: South Melbourne
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3205
+  total_value: 66402.43
+revisions:
+- ga_version_id: GA95634-V1
+  ga_id: GA95634
+  publish_date: '2020-09-01'
+  value: 7517.26
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA95634-V2
+  ga_id: GA95634
+  publish_date: '2020-09-07'
+  value: 37586.28
+  reason: Additional support payment eligibility
+- ga_version_id: GA95634-V3
+  ga_id: GA95634
+  publish_date: '2020-09-29'
+  value: 2505.75
+  reason: Two Week Extension Victoria
+- ga_version_id: GA95634-V4
+  ga_id: GA95634
+  publish_date: '2021-10-06'
+  value: -37586.28
+  reason: Change in Service Eligibility

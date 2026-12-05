@@ -1,0 +1,42 @@
+award:
+  ga_id: GA219530
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Support Informal Carers - NDSP
+  sub_program: Royal Commission - Home Care Support for Informal Carers - NDSP Expansion
+    & Evaluation
+  category: Aged Care
+  go_id: GO4954
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission - Home Care Support for Informal Carers - NDSP Expansion
+    & Evaluation
+  approval_date: '2021-10-21'
+  publish_date: '2022-03-04'
+  start_date: '2022-03-01'
+  end_date: '2024-06-30'
+  value: 232277.39
+  variation_value: 16606.47
+  recipient_name: WA Primary Health Alliance Limited
+  recipient_abn: '11602416697'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 248883.86000000002
+revisions:
+- ga_version_id: GA219530-V1
+  ga_id: GA219530
+  publish_date: '2022-04-28'
+  value: 5535.48
+  reason: Increase in funding
+- ga_version_id: GA219530-V2
+  ga_id: GA219530
+  publish_date: '2022-05-02'
+  value: 11070.99
+  reason: Increase in funding
+- ga_version_id: GA219530-V3
+  ga_id: GA219530
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date

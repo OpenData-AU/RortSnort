@@ -1,0 +1,32 @@
+award:
+  ga_id: GA27599
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-09-05'
+  publish_date: '2018-12-10'
+  start_date: '2018-12-07'
+  end_date: '2019-06-02'
+  value: 55000.0
+  variation_value: 5000.0
+  recipient_name: CENTRE FOR EYE RESEARCH AUSTRALIA LIMITED
+  recipient_abn: '72076481984'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3065
+  total_value: 60000.0
+revisions:
+- ga_version_id: GA27599-V1
+  ga_id: GA27599
+  publish_date: '2019-01-30'
+  value: 5000.0
+  reason: Amend value to exclude GST

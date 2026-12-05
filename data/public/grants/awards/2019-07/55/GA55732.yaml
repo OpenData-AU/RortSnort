@@ -1,0 +1,47 @@
+award:
+  ga_id: GA55732
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Capital Infrastructure and Support
+  sub_program: Capital Infrastructure and Support
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Aged Care Service Improvement and Healthy Ageing Grants are aimed at strengthening
+    the capacity of the aged care sector to deliver high quality aged care and to
+    promote healthy ageing.
+  approval_date: '2019-04-05'
+  publish_date: '2019-07-12'
+  start_date: '2019-06-24'
+  end_date: '2041-04-30'
+  value: 5858072.53
+  variation_value: 6172869.33
+  recipient_name: Australian Regional and Remote Community Services Limited
+  recipient_abn: '88167926132'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12030941.86
+revisions:
+- ga_version_id: GA55732-V1
+  ga_id: GA55732
+  publish_date: '2020-10-01'
+  value: 8522869.32
+  reason: Increase in funding
+- ga_version_id: GA55732-V2
+  ga_id: GA55732
+  publish_date: '2021-06-01'
+  value: -2349999.99
+  reason: Decrease in funding
+- ga_version_id: GA55732-V3
+  ga_id: GA55732
+  publish_date: '2022-02-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55732-V4
+  ga_id: GA55732
+  publish_date: '2024-10-01'
+  value: null
+  reason: Change to End Date

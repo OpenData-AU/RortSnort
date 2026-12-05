@@ -1,0 +1,33 @@
+award:
+  ga_id: GA378485
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2023-12-21'
+  publish_date: '2024-06-03'
+  start_date: '2024-06-01'
+  end_date: '2024-07-31'
+  value: 92818.83
+  variation_value: null
+  recipient_name: Swan Hill District Health
+  recipient_abn: '24314338210'
+  recipient_suburb: SWAN HILL
+  recipient_postcode: '3585'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA378485-V1
+  ga_id: GA378485
+  publish_date: '2024-09-10'
+  value: null
+  reason: Change to End Date

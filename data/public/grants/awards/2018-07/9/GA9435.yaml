@@ -1,0 +1,36 @@
+award:
+  ga_id: GA9435
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2018-05-04'
+  publish_date: '2018-07-13'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 298086.36
+  variation_value: null
+  recipient_name: The Central Australian Community Toy Library Incorporated
+  recipient_abn: '47409624931'
+  recipient_suburb: ALICE SPRINGS
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA9435-V1
+  ga_id: GA9435
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA9435-V2
+  ga_id: GA9435
+  publish_date: '2020-11-10'
+  value: null
+  reason: Increase in funding

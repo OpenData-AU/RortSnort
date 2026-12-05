@@ -1,0 +1,41 @@
+award:
+  ga_id: GA69466
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO2895
+  selection_process: Open Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia
+  approval_date: '2019-10-30'
+  publish_date: '2020-01-21'
+  start_date: '2020-01-20'
+  end_date: '2021-12-31'
+  value: 973500.0
+  variation_value: null
+  recipient_name: TAFE Queensland
+  recipient_abn: '72898805093'
+  recipient_suburb: MOUNT GRAVATT EAST
+  recipient_postcode: '4122'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA69466-V1
+  ga_id: GA69466
+  publish_date: '2020-09-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA69466-V2
+  ga_id: GA69466
+  publish_date: '2020-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA69466-V3
+  ga_id: GA69466
+  publish_date: '2021-08-30'
+  value: null
+  reason: Change to End Date

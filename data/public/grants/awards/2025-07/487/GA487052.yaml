@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487052
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 594416.77
+  variation_value: 21543.17
+  recipient_name: Southern Cross Care (NSW & ACT) Limited
+  recipient_abn: '76131082374'
+  recipient_suburb: EPPING
+  recipient_postcode: '2121'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 615959.9400000001
+revisions:
+- ga_version_id: GA487052-V1
+  ga_id: GA487052
+  publish_date: '2026-02-04'
+  value: 13031.1
+  reason: Increase in funding
+- ga_version_id: GA487052-V2
+  ga_id: GA487052
+  publish_date: '2026-11-27'
+  value: 8512.07
+  reason: Increase in funding

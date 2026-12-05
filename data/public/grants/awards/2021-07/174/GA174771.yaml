@@ -1,0 +1,65 @@
+award:
+  ga_id: GA174771
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-04-27'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 767150.52
+  variation_value: 426058.99
+  recipient_name: Nascha Incorporated
+  recipient_abn: '44814334397'
+  recipient_suburb: BALCATTA
+  recipient_postcode: '6021'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1193209.51
+revisions:
+- ga_version_id: GA174771-V1
+  ga_id: GA174771
+  publish_date: '2021-11-16'
+  value: -47189.62
+  reason: Decrease in funding
+- ga_version_id: GA174771-V2
+  ga_id: GA174771
+  publish_date: '2022-02-21'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174771-V3
+  ga_id: GA174771
+  publish_date: '2022-08-04'
+  value: 7640.66
+  reason: Increase in funding
+- ga_version_id: GA174771-V4
+  ga_id: GA174771
+  publish_date: '2022-09-16'
+  value: 22931.39
+  reason: Increase in funding
+- ga_version_id: GA174771-V5
+  ga_id: GA174771
+  publish_date: '2022-10-19'
+  value: 434399.77
+  reason: Increase in funding
+- ga_version_id: GA174771-V6
+  ga_id: GA174771
+  publish_date: '2022-11-01'
+  value: -121.55
+  reason: Decrease in funding
+- ga_version_id: GA174771-V7
+  ga_id: GA174771
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174771-V8
+  ga_id: GA174771
+  publish_date: '2023-07-31'
+  value: 8398.34
+  reason: Increase in funding

@@ -1,0 +1,58 @@
+award:
+  ga_id: GA12697
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 174176.24
+  variation_value: 216962.38999999998
+  recipient_name: Pika Wiya Health Service Aboriginal Corporation
+  recipient_abn: '81986001126'
+  recipient_suburb: PORT AUGUSTA
+  recipient_postcode: '5700'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 391138.63
+revisions:
+- ga_version_id: GA12697-V1
+  ga_id: GA12697
+  publish_date: '2019-03-19'
+  value: 2612.66
+  reason: Increase in funding
+- ga_version_id: GA12697-V2
+  ga_id: GA12697
+  publish_date: '2020-08-26'
+  value: 104009.17
+  reason: Change to End Date
+- ga_version_id: GA12697-V3
+  ga_id: GA12697
+  publish_date: '2022-05-24'
+  value: 52550.96
+  reason: Increase in funding
+- ga_version_id: GA12697-V4
+  ga_id: GA12697
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12697-V5
+  ga_id: GA12697
+  publish_date: '2023-05-16'
+  value: 57789.6
+  reason: Increase in funding
+- ga_version_id: GA12697-V6
+  ga_id: GA12697
+  publish_date: '2023-07-05'
+  value: null
+  reason: Change to End Date

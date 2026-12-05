@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32031
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 346500.0
+  variation_value: 393825.82999999996
+  recipient_name: Golden Retriever Club of South Australia Incorporated
+  recipient_abn: '47865429319'
+  recipient_suburb: WEST CROYDON
+  recipient_postcode: '5008'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 740325.83
+revisions:
+- ga_version_id: GA32031-V1
+  ga_id: GA32031
+  publish_date: '2020-08-26'
+  value: 69300.0
+  reason: Increase in funding
+- ga_version_id: GA32031-V2
+  ga_id: GA32031
+  publish_date: '2021-04-12'
+  value: 145500.83
+  reason: Increase in funding
+- ga_version_id: GA32031-V3
+  ga_id: GA32031
+  publish_date: '2021-05-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32031-V4
+  ga_id: GA32031
+  publish_date: '2022-05-04'
+  value: 179025.0
+  reason: Increase in funding
+- ga_version_id: GA32031-V5
+  ga_id: GA32031
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date

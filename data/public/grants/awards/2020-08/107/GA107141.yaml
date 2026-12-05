@@ -1,0 +1,50 @@
+award:
+  ga_id: GA107141
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 94160.0
+  variation_value: 32240.0
+  recipient_name: Western Downs Regional Council
+  recipient_abn: '91232587651'
+  recipient_suburb: DALBY
+  recipient_postcode: '4405'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 126400.0
+revisions:
+- ga_version_id: GA107141-V1
+  ga_id: GA107141
+  publish_date: '2020-09-21'
+  value: -5160.0
+  reason: Decrease in funding
+- ga_version_id: GA107141-V2
+  ga_id: GA107141
+  publish_date: '2021-02-11'
+  value: 41920.0
+  reason: Increase in funding
+- ga_version_id: GA107141-V3
+  ga_id: GA107141
+  publish_date: '2021-03-24'
+  value: -41920.0
+  reason: Decrease in funding
+- ga_version_id: GA107141-V4
+  ga_id: GA107141
+  publish_date: '2021-04-21'
+  value: 37400.0
+  reason: Increase in funding
+- ga_version_id: GA107141-V5
+  ga_id: GA107141
+  publish_date: '2021-05-06'
+  value: null
+  reason: Change to End Date

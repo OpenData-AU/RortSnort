@@ -1,0 +1,30 @@
+award:
+  ga_id: GA317232
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Stillbirth Activities
+  sub_program: Stillbirth Activities
+  category: Reproductive Health
+  go_id: GO5880
+  selection_process: Open Competitive
+  purpose: Stillbirth Activities
+  approval_date: '2023-03-10'
+  publish_date: '2023-06-29'
+  start_date: '2023-06-26'
+  end_date: '2026-06-30'
+  value: 980042.0
+  variation_value: 299483.59
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4072'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1279525.59
+revisions:
+- ga_version_id: GA317232-V1
+  ga_id: GA317232
+  publish_date: '2026-06-25'
+  value: 299483.59
+  reason: Change to End Date

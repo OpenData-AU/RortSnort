@@ -1,0 +1,30 @@
+award:
+  ga_id: GA351723
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 23095.36
+  variation_value: -4337.39
+  recipient_name: Co Operative Taxi Cabs Society Limited
+  recipient_abn: '17992893409'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18757.97
+revisions:
+- ga_version_id: GA351723-V1
+  ga_id: GA351723
+  publish_date: '2024-08-20'
+  value: -4337.39
+  reason: Decrease in funding

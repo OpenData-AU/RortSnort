@@ -1,0 +1,40 @@
+award:
+  ga_id: GA506852
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2025-07-01'
+  publish_date: '2025-09-26'
+  start_date: '2025-08-22'
+  end_date: '2026-06-30'
+  value: 510946.24
+  variation_value: -29083.590000000004
+  recipient_name: Nightlife Disability Services Inc.
+  recipient_abn: '45529705877'
+  recipient_suburb: HEATHERTON
+  recipient_postcode: '3202'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 481862.64999999997
+revisions:
+- ga_version_id: GA506852-V1
+  ga_id: GA506852
+  publish_date: '2025-10-02'
+  value: 17414.19
+  reason: Increase in funding
+- ga_version_id: GA506852-V2
+  ga_id: GA506852
+  publish_date: '2026-01-14'
+  value: -53605.47
+  reason: Decrease in funding
+- ga_version_id: GA506852-V3
+  ga_id: GA506852
+  publish_date: '2026-05-27'
+  value: 7107.69
+  reason: Increase in funding

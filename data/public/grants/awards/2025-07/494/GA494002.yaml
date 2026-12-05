@@ -1,0 +1,32 @@
+award:
+  ga_id: GA494002
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home adjustments
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-09'
+  end_date: '2027-07-31'
+  value: 116239.62
+  variation_value: -58119.81
+  recipient_name: Therapy Focus Ltd.
+  recipient_abn: '67796715775'
+  recipient_suburb: BASSENDEAN
+  recipient_postcode: '6054'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 58119.81
+revisions:
+- ga_version_id: GA494002-V1
+  ga_id: GA494002
+  publish_date: '2026-08-26'
+  value: -58119.81
+  reason: Decrease in funding

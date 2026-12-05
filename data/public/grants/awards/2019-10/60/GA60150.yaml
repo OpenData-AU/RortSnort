@@ -1,0 +1,31 @@
+award:
+  ga_id: GA60150
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: JV Day Club
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO1006
+  selection_process: Open Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2019-08-22'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-23'
+  end_date: '2020-08-22'
+  value: 6736.0
+  variation_value: null
+  recipient_name: United Way West Australia Inc.
+  recipient_abn: '17670584575'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA60150-V1
+  ga_id: GA60150
+  publish_date: '2020-12-10'
+  value: null
+  reason: Change to End Date

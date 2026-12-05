@@ -1,0 +1,36 @@
+award:
+  ga_id: GA162298
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Est Pest Animal and Weed Pipeline
+  sub_program: SFSE - Pest Animal and Weed Management
+  category: Rural Development
+  go_id: GO4210
+  selection_process: Open Competitive
+  purpose: To support development and implementation of new or improved control tools
+    or technologies for established pest animals and weeds.
+  approval_date: '2021-01-27'
+  publish_date: '2021-04-29'
+  start_date: '2021-04-28'
+  end_date: '2023-06-30'
+  value: 814727.1
+  variation_value: 0.0
+  recipient_name: Graincorp Operations Limited
+  recipient_abn: '52003875401'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 814727.1
+revisions:
+- ga_version_id: GA162298-V1
+  ga_id: GA162298
+  publish_date: '2023-03-16'
+  value: -127398.04
+  reason: Decrease in funding
+- ga_version_id: GA162298-V2
+  ga_id: GA162298
+  publish_date: '2023-05-01'
+  value: 127398.04
+  reason: Change to End Date

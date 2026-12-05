@@ -1,0 +1,30 @@
+award:
+  ga_id: GA76028
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Emergency Food Services
+  approval_date: '2020-04-08'
+  publish_date: '2020-04-29'
+  start_date: '2020-04-24'
+  end_date: '2021-06-30'
+  value: 127978.43
+  variation_value: null
+  recipient_name: Ipswich Meals on Wheels Inc.
+  recipient_abn: '95371356577'
+  recipient_suburb: IPSWICH
+  recipient_postcode: '4305'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA76028-V1
+  ga_id: GA76028
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

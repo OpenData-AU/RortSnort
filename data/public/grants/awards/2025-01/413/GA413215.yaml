@@ -1,0 +1,35 @@
+award:
+  ga_id: GA413215
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Palliative Care Training in Aged Care
+  sub_program: Palliative Care Training in Aged Care
+  category: Palliative Care
+  go_id: GO7162
+  selection_process: Closed Non-Competitive
+  purpose: Palliative Care
+  approval_date: '2024-11-04'
+  publish_date: '2025-01-21'
+  start_date: '2025-01-20'
+  end_date: '2026-06-30'
+  value: 6130000.0
+  variation_value: 3275000.0
+  recipient_name: University of Wollongong
+  recipient_abn: '61060567686'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2522'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9405000.0
+revisions:
+- ga_version_id: GA413215-V1
+  ga_id: GA413215
+  publish_date: '2026-06-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA413215-V2
+  ga_id: GA413215
+  publish_date: '2026-08-19'
+  value: 3275000.0
+  reason: Change to End Date

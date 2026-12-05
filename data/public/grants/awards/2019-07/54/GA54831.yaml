@@ -1,0 +1,38 @@
+award:
+  ga_id: GA54831
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 152305.48
+  variation_value: -36362.939999999995
+  recipient_name: Swanfels Pty Ltd
+  recipient_abn: '80130416572'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 115942.54000000001
+revisions:
+- ga_version_id: GA54831-V1
+  ga_id: GA54831
+  publish_date: '2019-11-18'
+  value: 2284.58
+  reason: Increase in funding
+- ga_version_id: GA54831-V2
+  ga_id: GA54831
+  publish_date: '2020-03-10'
+  value: -38647.52
+  reason: Decrease in funding

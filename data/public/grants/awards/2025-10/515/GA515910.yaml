@@ -1,0 +1,36 @@
+award:
+  ga_id: GA515910
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-10-08'
+  publish_date: '2025-10-31'
+  start_date: '2025-10-30'
+  end_date: '2026-11-30'
+  value: 35363.94
+  variation_value: 27000.0
+  recipient_name: Donvale Montessori
+  recipient_abn: '85291982273'
+  recipient_suburb: Donvale
+  recipient_postcode: '3111'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 62363.94
+revisions:
+- ga_version_id: GA515910-V1
+  ga_id: GA515910
+  publish_date: '2026-07-02'
+  value: 7000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA515910-V2
+  ga_id: GA515910
+  publish_date: '2026-07-29'
+  value: 20000.0
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,43 @@
+award:
+  ga_id: GA270170
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: 'From data to fast insights: a database system for seamless data exploration'
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a next-generation database platform for seamless
+    data exploration, where users can interactively search for insights buried in
+    the data, without a clear outcome in mind. Unlike today's database management
+    systems, this platform does not require costly experts to tune the database for
+    fast responses, and guides users towards finding insights. Using the latest advancements
+    in machine learning to facilitate data exploration and reduce the time and effort
+    to discover insights, this open-source database platform should provide significant
+    benefits to Australian businesses and boost scientific discovery, increasing Australia’s
+    competitiveness in the global data-driven market.
+  approval_date: '2022-10-18'
+  publish_date: '2022-10-19'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 428000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA270170-V1
+  ga_id: GA270170
+  publish_date: '2024-05-22'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA270170-V2
+  ga_id: GA270170
+  publish_date: '2026-06-09'
+  value: null
+  reason: Variation to Grant

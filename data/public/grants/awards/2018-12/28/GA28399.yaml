@@ -1,0 +1,50 @@
+award:
+  ga_id: GA28399
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Real-time internet of thing algorithms with performance guarantees
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to provide efficient, distributed resource allocation
+    algorithms that can perform satisfactorily within time limits imposed by real-time
+    systems. Real-time Internet of Things (IoT) devices will play a significant role
+    in future transport technologies, such as autonomous vehicles and smart traffic
+    management, and will place significant demands upon distributed computing systems
+    to provide timely information updates. The computing challenge is to provide reliable,
+    accurate and timely information to IoT devices. The outcomes of this project will
+    directly be beneficial to a variety of IoT applications in transportation, autonomous
+    vehicles, and smart cities. The valuable engineering insights and novel algorithms
+    will support industry, government, and practitioners for future real-time IoT
+    design and deployments.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 380000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA28399-V1
+  ga_id: GA28399
+  publish_date: '2020-06-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28399-V2
+  ga_id: GA28399
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28399-V3
+  ga_id: GA28399
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

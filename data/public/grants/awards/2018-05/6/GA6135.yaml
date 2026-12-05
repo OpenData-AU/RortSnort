@@ -1,0 +1,30 @@
+award:
+  ga_id: GA6135
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drugs Research and Data
+  sub_program: Drug and Alcohol - Research and Data
+  category: Addiction and Substance Abuse
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Drug and alcohol prevention Research and Data.
+  approval_date: '2018-03-28'
+  publish_date: '2018-05-07'
+  start_date: '2018-04-30'
+  end_date: '2019-12-31'
+  value: 900000.0
+  variation_value: null
+  recipient_name: Curtin University
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA6135-V1
+  ga_id: GA6135
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

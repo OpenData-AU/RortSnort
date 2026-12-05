@@ -1,0 +1,52 @@
+award:
+  ga_id: GA32001
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-11-22'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 147115.25
+  variation_value: 304617.0
+  recipient_name: Advanced Care Australia Pty Ltd
+  recipient_abn: '21106490117'
+  recipient_suburb: KULUIN
+  recipient_postcode: '4558'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 451732.25
+revisions:
+- ga_version_id: GA32001-V1
+  ga_id: GA32001
+  publish_date: '2019-05-13'
+  value: 106883.04
+  reason: Increase in funding
+- ga_version_id: GA32001-V2
+  ga_id: GA32001
+  publish_date: '2019-05-24'
+  value: -0.01
+  reason: '-'
+- ga_version_id: GA32001-V3
+  ga_id: GA32001
+  publish_date: '2019-10-03'
+  value: -20686.05
+  reason: Decrease in funding
+- ga_version_id: GA32001-V4
+  ga_id: GA32001
+  publish_date: '2019-10-10'
+  value: -79.24
+  reason: Decrease in funding
+- ga_version_id: GA32001-V5
+  ga_id: GA32001
+  publish_date: '2020-08-26'
+  value: 218499.26
+  reason: Change to End Date

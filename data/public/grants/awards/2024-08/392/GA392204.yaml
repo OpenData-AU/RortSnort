@@ -1,0 +1,36 @@
+award:
+  ga_id: GA392204
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Veterans' and Families' Hubs
+  sub_program: Veterans' and Families' Hub Surf Coast/Geelong
+  category: Veterans
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: For the establishment of a Veterans' and Families' Hub in the Surf Coast/Geelong
+    region.
+  approval_date: '2024-02-07'
+  publish_date: '2024-08-29'
+  start_date: '2024-08-27'
+  end_date: '2026-09-18'
+  value: 5445000.0
+  variation_value: 7059.38
+  recipient_name: Returned & Services League of Australia (Victoria Branch)
+  recipient_abn: '73941765364'
+  recipient_suburb: Melbourne
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3220
+  total_value: 5452059.38
+revisions:
+- ga_version_id: GA392204-V1
+  ga_id: GA392204
+  publish_date: '2025-05-14'
+  value: 7059.38
+  reason: Wage Cost Indexation Supplementation Payment
+- ga_version_id: GA392204-V2
+  ga_id: GA392204
+  publish_date: '2026-06-29'
+  value: null
+  reason: Amendment to end date to align with approved financial acquittal changes

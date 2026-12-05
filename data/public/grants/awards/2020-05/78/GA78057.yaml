@@ -1,0 +1,30 @@
+award:
+  ga_id: GA78057
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-05-13'
+  start_date: '2020-05-11'
+  end_date: '2020-10-31'
+  value: 40122.01
+  variation_value: null
+  recipient_name: Christie Centre Inc
+  recipient_abn: '68554592464'
+  recipient_suburb: MILDURA
+  recipient_postcode: '3500'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA78057-V1
+  ga_id: GA78057
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

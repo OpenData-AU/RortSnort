@@ -1,0 +1,41 @@
+award:
+  ga_id: GA382081
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN CALD and Homelessness Access Grants
+  sub_program: PHN Access Grants from 2023 Reform of After Hours Measure
+  category: Public Health Services
+  go_id: GO6338
+  selection_process: Closed Non-Competitive
+  purpose: Creation of two new PHN Programs to support primary care access by CALD
+    and homeless Australians
+  approval_date: '2024-03-08'
+  publish_date: '2024-06-20'
+  start_date: '2024-06-13'
+  end_date: '2025-06-30'
+  value: 532792.7
+  variation_value: 1660323.13
+  recipient_name: Primary Care Gold Coast Limited
+  recipient_abn: '47152953092'
+  recipient_suburb: ROBINA
+  recipient_postcode: '4226'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2193115.83
+revisions:
+- ga_version_id: GA382081-V1
+  ga_id: GA382081
+  publish_date: '2024-11-06'
+  value: 165000.0
+  reason: Increase in funding
+- ga_version_id: GA382081-V2
+  ga_id: GA382081
+  publish_date: '2025-06-26'
+  value: 565447.3
+  reason: Change to End Date
+- ga_version_id: GA382081-V3
+  ga_id: GA382081
+  publish_date: '2026-07-23'
+  value: 929875.83
+  reason: Change to End Date

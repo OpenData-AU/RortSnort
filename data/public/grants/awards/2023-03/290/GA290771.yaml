@@ -1,0 +1,36 @@
+award:
+  ga_id: GA290771
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Diagnostic and Reference Laboratory
+  sub_program: Diagnostic and Reference Laboratory
+  category: Farming
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This initiative aims to strengthen Australia's ability to prevent, prepare,
+    detect and respond to emergency and emerging priority pests and diseases.
+  approval_date: '2023-01-04'
+  publish_date: '2023-03-24'
+  start_date: '2023-03-21'
+  end_date: '2026-02-27'
+  value: 450000.0
+  variation_value: null
+  recipient_name: Commonwealth Scientific and Industrial Research Organisation
+  recipient_abn: '41687119230'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA290771-V1
+  ga_id: GA290771
+  publish_date: '2023-12-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA290771-V2
+  ga_id: GA290771
+  publish_date: '2026-07-23'
+  value: null
+  reason: Change to End Date

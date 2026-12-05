@@ -1,0 +1,43 @@
+award:
+  ga_id: GA12155
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 405159.48
+  variation_value: 136015.35
+  recipient_name: Lutheran Aged Care Albury
+  recipient_abn: '49569681928'
+  recipient_suburb: WEST ALBURY
+  recipient_postcode: '2640'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 541174.83
+revisions:
+- ga_version_id: GA12155-V1
+  ga_id: GA12155
+  publish_date: '2019-03-29'
+  value: 6077.39
+  reason: Increase in funding
+- ga_version_id: GA12155-V2
+  ga_id: GA12155
+  publish_date: '2020-08-26'
+  value: 129937.96
+  reason: Change to End Date
+- ga_version_id: GA12155-V3
+  ga_id: GA12155
+  publish_date: '2020-09-30'
+  value: null
+  reason: Change to End Date

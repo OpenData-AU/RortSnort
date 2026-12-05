@@ -1,0 +1,35 @@
+award:
+  ga_id: GA146863
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Business Improvement Fund
+  sub_program: Business Improvement Fund
+  category: Aged Care
+  go_id: GO3410
+  selection_process: Targeted or Restricted Competitive
+  purpose: Business Improvement Fund
+  approval_date: '2020-12-11'
+  publish_date: '2021-01-14'
+  start_date: '2021-01-13'
+  end_date: '2021-05-31'
+  value: 380654.62
+  variation_value: -16604.97
+  recipient_name: Aged Care Deloraine Inc.
+  recipient_abn: '41461770404'
+  recipient_suburb: DELORAINE
+  recipient_postcode: '7304'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 364049.65
+revisions:
+- ga_version_id: GA146863-V1
+  ga_id: GA146863
+  publish_date: '2021-03-04'
+  value: -16604.97
+  reason: Decrease in funding
+- ga_version_id: GA146863-V2
+  ga_id: GA146863
+  publish_date: '2021-03-16'
+  value: null
+  reason: Change to End Date

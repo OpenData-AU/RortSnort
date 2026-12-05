@@ -1,0 +1,57 @@
+award:
+  ga_id: GA15274
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Large Residential/Institutions
+  sub_program: Large Residential/Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Large residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate setting of more than
+    20 beds.
+  approval_date: '2018-05-31'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 11032200.0
+  variation_value: 14264539.4
+  recipient_name: Department of Family and Community Services
+  recipient_abn: '82016305789'
+  recipient_suburb: REDFERN
+  recipient_postcode: '2016'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 25296739.4
+revisions:
+- ga_version_id: GA15274-V1
+  ga_id: GA15274
+  publish_date: '2019-03-29'
+  value: -317627.0
+  reason: Decrease in funding
+- ga_version_id: GA15274-V2
+  ga_id: GA15274
+  publish_date: '2019-05-24'
+  value: 10005734.3
+  reason: Increase in funding
+- ga_version_id: GA15274-V3
+  ga_id: GA15274
+  publish_date: '2019-06-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15274-V4
+  ga_id: GA15274
+  publish_date: '2020-08-26'
+  value: 9152864.2
+  reason: Change to End Date
+- ga_version_id: GA15274-V5
+  ga_id: GA15274
+  publish_date: '2020-11-26'
+  value: -4576432.1
+  reason: Decrease in funding
+- ga_version_id: GA15274-V6
+  ga_id: GA15274
+  publish_date: '2020-11-27'
+  value: null
+  reason: Change to End Date

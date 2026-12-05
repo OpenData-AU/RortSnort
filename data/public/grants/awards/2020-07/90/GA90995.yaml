@@ -1,0 +1,31 @@
+award:
+  ga_id: GA90995
+  uuid: null
+  agency: Department of Social Services
+  program: Employment Assistance - NSW
+  sub_program: Disability Employment Assistance
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Funds Australian Disability Enterprises, which are commercial businesses,
+    to provide employment for people with a disability.
+  approval_date: '2020-05-14'
+  publish_date: '2020-07-04'
+  start_date: '2020-07-01'
+  end_date: '2021-07-31'
+  value: 1.1
+  variation_value: null
+  recipient_name: Macleay Options Incorporated
+  recipient_abn: '68253640058'
+  recipient_suburb: WEST KEMPSEY
+  recipient_postcode: '2440'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90995-V1
+  ga_id: GA90995
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

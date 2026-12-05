@@ -1,0 +1,48 @@
+award:
+  ga_id: GA156560
+  uuid: null
+  agency: Department of Social Services
+  program: Reconnect Program Funding
+  sub_program: Reconnect
+  category: Community Development
+  go_id: GO1047
+  selection_process: One-off/Ad hoc
+  purpose: Uses community-based early intervention services to assist young people
+    aged 12 to 18 years who are homeless or at risk of homelessness and their families
+    (Reconnect-Newly Arrived Youth Specialist services assist young people aged 12
+    to 21)
+  approval_date: '2018-04-26'
+  publish_date: '2021-03-18'
+  start_date: '2021-03-15'
+  end_date: '2021-06-30'
+  value: 857.79
+  variation_value: 25767.68
+  recipient_name: Save the Children Australia
+  recipient_abn: '99008610035'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 26625.47
+revisions:
+- ga_version_id: GA156560-V1
+  ga_id: GA156560
+  publish_date: '2021-03-23'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA156560-V2
+  ga_id: GA156560
+  publish_date: '2021-05-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA156560-V3
+  ga_id: GA156560
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA156560-V4
+  ga_id: GA156560
+  publish_date: '2023-02-24'
+  value: 25767.68
+  reason: Increase in funding

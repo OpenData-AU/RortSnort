@@ -1,0 +1,35 @@
+award:
+  ga_id: GA79502
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-05-06'
+  publish_date: '2020-05-25'
+  start_date: '2020-05-20'
+  end_date: '2021-06-30'
+  value: 143000.0
+  variation_value: 129329.2
+  recipient_name: Community Transport Central Coast Limited
+  recipient_abn: '83159993487'
+  recipient_suburb: WYONG
+  recipient_postcode: '2259'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 272329.2
+revisions:
+- ga_version_id: GA79502-V1
+  ga_id: GA79502
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA79502-V2
+  ga_id: GA79502
+  publish_date: '2021-09-23'
+  value: 129329.2
+  reason: Increase in funding

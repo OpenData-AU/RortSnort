@@ -1,0 +1,30 @@
+award:
+  ga_id: GA273000
+  uuid: null
+  agency: Attorney-General's Department
+  program: Native Title Respondents Scheme
+  sub_program: Financial assistance
+  category: Legal Services
+  go_id: GO358
+  selection_process: Demand Driven
+  purpose: Financial assistance
+  approval_date: '2022-07-28'
+  publish_date: '2022-11-11'
+  start_date: '2022-11-10'
+  end_date: '2022-11-11'
+  value: 2900.0
+  variation_value: null
+  recipient_name: n/a
+  recipient_abn: null
+  recipient_suburb: n/a
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: null
+revisions:
+- ga_version_id: GA273000-V1
+  ga_id: GA273000
+  publish_date: '2023-01-23'
+  value: null
+  reason: Amend grant end date at request of grantee

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA86291
+  uuid: null
+  agency: Department of Social Services
+  program: Temporary Viability Support
+  sub_program: Disability Employment Assistance - Temporary Viability Support (Crisis
+    Intervention)
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Temporary Viability Support
+  approval_date: '2020-04-24'
+  publish_date: '2020-06-25'
+  start_date: '2020-06-18'
+  end_date: '2021-03-31'
+  value: 95080.7
+  variation_value: null
+  recipient_name: Asteria Services Inc.
+  recipient_abn: '18908141137'
+  recipient_suburb: MARYBOROUGH
+  recipient_postcode: '3465'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA86291-V1
+  ga_id: GA86291
+  publish_date: '2021-03-19'
+  value: null
+  reason: Change to End Date

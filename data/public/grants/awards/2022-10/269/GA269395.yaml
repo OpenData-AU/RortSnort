@@ -1,0 +1,30 @@
+award:
+  ga_id: GA269395
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: GO663
+  selection_process: One-off/Ad hoc
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2022-08-15'
+  publish_date: '2022-10-13'
+  start_date: '2022-10-10'
+  end_date: '2023-06-30'
+  value: 38500.0
+  variation_value: 1476.34
+  recipient_name: Multicultural Community Services Geelong Inc.
+  recipient_abn: '71355229834'
+  recipient_suburb: NORTH GEELONG
+  recipient_postcode: '3215'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 39976.34
+revisions:
+- ga_version_id: GA269395-V1
+  ga_id: GA269395
+  publish_date: '2023-08-01'
+  value: 1476.34
+  reason: Increase in funding

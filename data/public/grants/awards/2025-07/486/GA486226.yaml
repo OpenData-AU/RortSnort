@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486226
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 221269.11
+  variation_value: 10343.77
+  recipient_name: EPIS Incorporated
+  recipient_abn: '58786199721'
+  recipient_suburb: NEWMAN
+  recipient_postcode: '6753'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 231612.87999999998
+revisions:
+- ga_version_id: GA486226-V1
+  ga_id: GA486226
+  publish_date: '2025-11-21'
+  value: 4677.11
+  reason: Increase in funding
+- ga_version_id: GA486226-V2
+  ga_id: GA486226
+  publish_date: '2026-09-02'
+  value: 2426.11
+  reason: Increase in funding
+- ga_version_id: GA486226-V3
+  ga_id: GA486226
+  publish_date: '2026-11-27'
+  value: 3240.55
+  reason: Increase in funding

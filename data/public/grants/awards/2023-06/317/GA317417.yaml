@@ -1,0 +1,31 @@
+award:
+  ga_id: GA317417
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO6260
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2023-06-01'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-28'
+  end_date: '2026-06-30'
+  value: 16443964.9
+  variation_value: 278975.95
+  recipient_name: WentWest Limited
+  recipient_abn: '80099255106'
+  recipient_suburb: BLACKTOWN
+  recipient_postcode: '2148'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 16722940.85
+revisions:
+- ga_version_id: GA317417-V1
+  ga_id: GA317417
+  publish_date: '2024-09-16'
+  value: 278975.95
+  reason: Increase in funding

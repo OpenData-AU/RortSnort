@@ -1,0 +1,35 @@
+award:
+  ga_id: GA80217
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-05-19'
+  publish_date: '2020-06-02'
+  start_date: '2020-06-02'
+  end_date: '2021-06-30'
+  value: 49840.0
+  variation_value: 199187.0
+  recipient_name: Bendigo Health Care Group
+  recipient_abn: '26875445912'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 249027.0
+revisions:
+- ga_version_id: GA80217-V1
+  ga_id: GA80217
+  publish_date: '2020-08-26'
+  value: 199187.0
+  reason: Increase in funding
+- ga_version_id: GA80217-V2
+  ga_id: GA80217
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

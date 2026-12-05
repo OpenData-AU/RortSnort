@@ -1,0 +1,41 @@
+award:
+  ga_id: GA16792
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2018-05-04'
+  publish_date: '2018-07-26'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 134339.94
+  variation_value: null
+  recipient_name: Family Services Illawarra Limited
+  recipient_abn: '47907536122'
+  recipient_suburb: ALBION PARK
+  recipient_postcode: '2527'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA16792-V1
+  ga_id: GA16792
+  publish_date: '2018-12-24'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA16792-V2
+  ga_id: GA16792
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA16792-V3
+  ga_id: GA16792
+  publish_date: '2020-11-10'
+  value: null
+  reason: Increase in funding

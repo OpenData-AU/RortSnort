@@ -1,0 +1,31 @@
+award:
+  ga_id: GA412633
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Provide funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-01-08'
+  publish_date: '2025-01-17'
+  start_date: '2025-01-14'
+  end_date: '2026-11-30'
+  value: 442244.45
+  variation_value: 69000.0
+  recipient_name: Green Leaves Early Learning Glynde
+  recipient_abn: '19647670219'
+  recipient_suburb: Murarrie
+  recipient_postcode: '4172'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 511244.45
+revisions:
+- ga_version_id: GA412633-V1
+  ga_id: GA412633
+  publish_date: '2026-09-30'
+  value: 69000.0
+  reason: Updates to Maximum Cap values

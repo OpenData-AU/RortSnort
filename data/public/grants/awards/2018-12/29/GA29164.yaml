@@ -1,0 +1,61 @@
+award:
+  ga_id: GA29164
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Evolutionary computation for robust multi-objective engineering design
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'This project aims to develop an evolutionary computation framework for
+    robust multi-objective design, a critical pursuit in engineering industries. Such
+    problems are characterised by multiple conflicting performance objectives
+
+    and constraints which are highly nonlinear, often black-box, and prone to unavoidable
+    real-life uncertainties. The existing evolutionary algorithms are often computationally
+    impractical and have a number of fundamental
+
+    shortcomings which restrict their use in real applications. This project aims
+    to investigate and overcome the underlying key challenges to advance knowledge
+    and contribute towards diverse domains such as energy, transport and space research,
+    helping deliver high quality robust designs.'
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 360000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA29164-V1
+  ga_id: GA29164
+  publish_date: '2019-07-09'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29164-V2
+  ga_id: GA29164
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29164-V3
+  ga_id: GA29164
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29164-V4
+  ga_id: GA29164
+  publish_date: '2022-05-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29164-V5
+  ga_id: GA29164
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant

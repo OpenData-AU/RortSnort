@@ -1,0 +1,32 @@
+award:
+  ga_id: GA572406
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO1430
+  selection_process: One-off/Ad hoc
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2026-02-05'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-09-30'
+  value: 428809.7
+  variation_value: 12435.5
+  recipient_name: Wyndarra Centre Incorporated
+  recipient_abn: '38938615312'
+  recipient_suburb: SMITHTON
+  recipient_postcode: '7330'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 441245.2
+revisions:
+- ga_version_id: GA572406-V1
+  ga_id: GA572406
+  publish_date: '2026-09-24'
+  value: 12435.5
+  reason: Increase in funding

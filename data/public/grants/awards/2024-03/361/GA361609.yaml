@@ -1,0 +1,35 @@
+award:
+  ga_id: GA361609
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Child Breastfeeding
+  sub_program: Mum 2 Mum Phone Line
+  category: Public Health Services
+  go_id: GO6631
+  selection_process: Closed Non-Competitive
+  purpose: Child Breastfeeding
+  approval_date: '2024-01-03'
+  publish_date: '2024-03-28'
+  start_date: '2024-03-25'
+  end_date: '2025-06-30'
+  value: 3960000.0
+  variation_value: 11990000.0
+  recipient_name: Australian Breastfeeding Association
+  recipient_abn: '64005081523'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15950000.0
+revisions:
+- ga_version_id: GA361609-V1
+  ga_id: GA361609
+  publish_date: '2025-04-28'
+  value: 2640000.0
+  reason: Change to End Date
+- ga_version_id: GA361609-V2
+  ga_id: GA361609
+  publish_date: '2026-06-25'
+  value: 9350000.0
+  reason: Change to End Date

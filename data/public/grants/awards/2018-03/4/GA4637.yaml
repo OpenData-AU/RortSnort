@@ -1,0 +1,35 @@
+award:
+  ga_id: GA4637
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Mental Health in Multicultural Australia Program (MHIMA)
+  sub_program: Mental Health in Multicultural Australia Program
+  category: Mental Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Mental Health in Multicultural Australia Program
+  approval_date: '2017-11-14'
+  publish_date: '2018-03-21'
+  start_date: '2018-02-21'
+  end_date: '2020-06-30'
+  value: 4290000.0
+  variation_value: null
+  recipient_name: Mental Health Australia Ltd
+  recipient_abn: '57600066635'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA4637-V1
+  ga_id: GA4637
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA4637-V2
+  ga_id: GA4637
+  publish_date: '2020-11-13'
+  value: null
+  reason: Change to End Date

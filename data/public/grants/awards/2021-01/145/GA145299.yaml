@@ -1,0 +1,58 @@
+award:
+  ga_id: GA145299
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-09-25'
+  publish_date: '2021-01-04'
+  start_date: '2021-01-01'
+  end_date: '2022-06-30'
+  value: 2379717.85
+  variation_value: 13036067.59
+  recipient_name: Royal District Nursing Service Limited
+  recipient_abn: '49052188717'
+  recipient_suburb: KELVIN GROVE
+  recipient_postcode: '4059'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15415785.44
+revisions:
+- ga_version_id: GA145299-V1
+  ga_id: GA145299
+  publish_date: '2022-06-15'
+  value: 4114694.89
+  reason: Increase in funding
+- ga_version_id: GA145299-V2
+  ga_id: GA145299
+  publish_date: '2022-07-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA145299-V3
+  ga_id: GA145299
+  publish_date: '2023-06-13'
+  value: 4320429.64
+  reason: Increase in funding
+- ga_version_id: GA145299-V4
+  ga_id: GA145299
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA145299-V5
+  ga_id: GA145299
+  publish_date: '2024-06-21'
+  value: 4209552.23
+  reason: Increase in funding
+- ga_version_id: GA145299-V6
+  ga_id: GA145299
+  publish_date: '2024-09-15'
+  value: 391390.83
+  reason: Change to End Date

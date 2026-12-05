@@ -1,0 +1,38 @@
+award:
+  ga_id: GA236267
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Regional and Other Special Needs Building Fund
+  sub_program: Rural Regional and Other Special Needs Building Fund
+  category: Public Health Services
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Competitive grants for the construction/upgrade of residential aged care
+    facilities in regional locations and/or for people from special needs groups,
+    supported, concessional, assisted or low means residents, where other funding
+    is not available.
+  approval_date: '2021-07-30'
+  publish_date: '2022-05-10'
+  start_date: '2022-05-04'
+  end_date: '2023-06-04'
+  value: 10120000.0
+  variation_value: 7150000.0
+  recipient_name: Southern Cross Care (SA, NT & VIC) Incorporated
+  recipient_abn: '53682143626'
+  recipient_suburb: GLENSIDE
+  recipient_postcode: '5065'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17270000.0
+revisions:
+- ga_version_id: GA236267-V1
+  ga_id: GA236267
+  publish_date: '2023-07-31'
+  value: 7150000.0
+  reason: Change to End Date
+- ga_version_id: GA236267-V2
+  ga_id: GA236267
+  publish_date: '2026-01-28'
+  value: null
+  reason: Change to End Date

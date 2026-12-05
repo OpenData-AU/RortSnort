@@ -1,0 +1,35 @@
+award:
+  ga_id: GA265628
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Rural Financial Counselling Service Programme 2016-2019
+  sub_program: Rural Financial Counselling Service Programme 2016-2019
+  category: Rural Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Support Rural Financial Counselling Service Programme 2015-2019
+  approval_date: '2019-12-09'
+  publish_date: '2022-08-16'
+  start_date: '2022-06-02'
+  end_date: '2022-12-31'
+  value: 969381.19
+  variation_value: 429176.0
+  recipient_name: Rural Financial Counselling Service, NSW - Southern Region Limited
+  recipient_abn: '57649413936'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1398557.19
+revisions:
+- ga_version_id: GA265628-V1
+  ga_id: GA265628
+  publish_date: '2023-01-06'
+  value: 429176.0
+  reason: Increase in funding
+- ga_version_id: GA265628-V2
+  ga_id: GA265628
+  publish_date: '2023-01-15'
+  value: null
+  reason: Change to End Date

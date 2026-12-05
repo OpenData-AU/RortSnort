@@ -1,0 +1,42 @@
+award:
+  ga_id: GA21617
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-09-12'
+  start_date: '2018-07-01'
+  end_date: '2023-06-30'
+  value: 187220.0
+  variation_value: 33220.0
+  recipient_name: Mannum Kindergarten
+  recipient_abn: '60168401578'
+  recipient_suburb: MANNUM
+  recipient_postcode: '5238'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 220440.0
+revisions:
+- ga_version_id: GA21617-V1
+  ga_id: GA21617
+  publish_date: '2018-11-02'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA21617-V2
+  ga_id: GA21617
+  publish_date: '2023-08-28'
+  value: 33220.0
+  reason: Increase in funding
+- ga_version_id: GA21617-V3
+  ga_id: GA21617
+  publish_date: '2023-10-10'
+  value: null
+  reason: Change to End Date

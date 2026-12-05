@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32106
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 119350.0
+  variation_value: 137511.95
+  recipient_name: Warrina Innisfail Auxiliary Inc.
+  recipient_abn: '38210967659'
+  recipient_suburb: GOONDI HILL
+  recipient_postcode: '4860'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 256861.95
+revisions:
+- ga_version_id: GA32106-V1
+  ga_id: GA32106
+  publish_date: '2020-08-26'
+  value: 23870.0
+  reason: Increase in funding
+- ga_version_id: GA32106-V2
+  ga_id: GA32106
+  publish_date: '2021-04-12'
+  value: 50116.95
+  reason: Increase in funding
+- ga_version_id: GA32106-V3
+  ga_id: GA32106
+  publish_date: '2021-05-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32106-V4
+  ga_id: GA32106
+  publish_date: '2022-05-04'
+  value: 63525.0
+  reason: Increase in funding
+- ga_version_id: GA32106-V5
+  ga_id: GA32106
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date

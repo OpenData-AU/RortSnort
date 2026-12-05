@@ -1,0 +1,36 @@
+award:
+  ga_id: GA59999
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: JV Day Club
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO1006
+  selection_process: Open Non-competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2019-08-22'
+  publish_date: '2019-10-25'
+  start_date: '2019-10-17'
+  end_date: '2020-08-22'
+  value: 9417.0
+  variation_value: null
+  recipient_name: Gippsland Regional Veterans Welfare Centre
+  recipient_abn: '27815357303'
+  recipient_suburb: SALE
+  recipient_postcode: '3850'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA59999-V1
+  ga_id: GA59999
+  publish_date: '2020-12-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA59999-V2
+  ga_id: GA59999
+  publish_date: '2022-03-07'
+  value: null
+  reason: Change to End Date

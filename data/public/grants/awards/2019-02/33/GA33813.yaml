@@ -1,0 +1,33 @@
+award:
+  ga_id: GA33813
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-11-22'
+  publish_date: '2019-02-13'
+  start_date: '2019-02-05'
+  end_date: '2020-06-30'
+  value: 350305.45
+  variation_value: 241337.48
+  recipient_name: The Uniting Church in Australia Property Trust (Q.)
+  recipient_abn: '25548385225'
+  recipient_suburb: AUCHENFLOWER
+  recipient_postcode: '4066'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 591642.93
+revisions:
+- ga_version_id: GA33813-V1
+  ga_id: GA33813
+  publish_date: '2020-08-26'
+  value: 241337.48
+  reason: Change to End Date

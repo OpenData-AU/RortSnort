@@ -1,0 +1,78 @@
+award:
+  ga_id: GA54982
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 270021.53
+  variation_value: 1341018.29
+  recipient_name: Manningham City Council
+  recipient_abn: '61498471081'
+  recipient_suburb: DONCASTER
+  recipient_postcode: '3108'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1611039.82
+revisions:
+- ga_version_id: GA54982-V1
+  ga_id: GA54982
+  publish_date: '2019-11-22'
+  value: 4050.32
+  reason: Increase in funding
+- ga_version_id: GA54982-V10
+  ga_id: GA54982
+  publish_date: '2023-10-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54982-V2
+  ga_id: GA54982
+  publish_date: '2020-04-20'
+  value: 562369.27
+  reason: Increase in funding
+- ga_version_id: GA54982-V3
+  ga_id: GA54982
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54982-V4
+  ga_id: GA54982
+  publish_date: '2021-07-16'
+  value: 128945.44
+  reason: Increase in funding
+- ga_version_id: GA54982-V5
+  ga_id: GA54982
+  publish_date: '2022-04-11'
+  value: 418687.5
+  reason: Increase in funding
+- ga_version_id: GA54982-V6
+  ga_id: GA54982
+  publish_date: '2022-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54982-V7
+  ga_id: GA54982
+  publish_date: '2023-03-27'
+  value: 453750.0
+  reason: Increase in funding
+- ga_version_id: GA54982-V8
+  ga_id: GA54982
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54982-V9
+  ga_id: GA54982
+  publish_date: '2023-10-16'
+  value: -226784.24
+  reason: Decrease in funding

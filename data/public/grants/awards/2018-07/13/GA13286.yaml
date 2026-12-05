@@ -1,0 +1,31 @@
+award:
+  ga_id: GA13286
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-03-01'
+  publish_date: '2018-07-24'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 21823.87
+  variation_value: 36415.21
+  recipient_name: Southern Stay Disability Services Inc.
+  recipient_abn: '40293510471'
+  recipient_suburb: WARRNAMBOOL
+  recipient_postcode: '3280'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 58239.08
+revisions:
+- ga_version_id: GA13286-V1
+  ga_id: GA13286
+  publish_date: '2020-08-26'
+  value: 36415.21
+  reason: Change to End Date

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA117407
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Drought Communities Program
+  sub_program: Shire of Coorow Drought Communities Program 2020 Local Community Infrastructure
+  category: Drought
+  go_id: GO1683
+  selection_process: Closed Non-Competitive
+  purpose: A grant has been awarded to support local community infrastructure and
+    other drought relief projects for communities who have been impacted by drought.
+  approval_date: '2020-08-19'
+  publish_date: '2020-08-31'
+  start_date: '2020-08-26'
+  end_date: '2021-12-07'
+  value: 1100000.0
+  variation_value: -100000.0
+  recipient_name: SHIRE OF COOROW
+  recipient_abn: '98727377894'
+  recipient_suburb: COOROW
+  recipient_postcode: '6515'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6515
+  total_value: 1000000.0
+revisions:
+- ga_version_id: GA117407-V1
+  ga_id: GA117407
+  publish_date: '2020-09-17'
+  value: -100000.0
+  reason: GST Adjustment
+- ga_version_id: GA117407-V2
+  ga_id: GA117407
+  publish_date: '2022-06-16'
+  value: null
+  reason: Extension of grant term
+- ga_version_id: GA117407-V3
+  ga_id: GA117407
+  publish_date: '2023-07-25'
+  value: null
+  reason: Extension of grant term

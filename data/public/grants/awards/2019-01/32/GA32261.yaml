@@ -1,0 +1,36 @@
+award:
+  ga_id: GA32261
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian General Practice Training Program (AGPTP)
+  sub_program: Australian General Practice Training Program (AGPTP)
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: A postgraduate vocational training program for registrars wanting to pursue
+    a career in General Practice in Australia.
+  approval_date: '2018-06-19'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 61573469.9
+  variation_value: -7666834.17
+  recipient_name: Western Australian General Practice Education & Training Limited
+  recipient_abn: '88097914219'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 53906635.73
+revisions:
+- ga_version_id: GA32261-V1
+  ga_id: GA32261
+  publish_date: '2020-08-26'
+  value: -5373928.78
+  reason: Decrease in funding
+- ga_version_id: GA32261-V2
+  ga_id: GA32261
+  publish_date: '2020-12-09'
+  value: -2292905.39
+  reason: Decrease in funding

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA58019
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2019-07-22'
+  publish_date: '2019-09-06'
+  start_date: '2019-09-05'
+  end_date: '2020-10-31'
+  value: 985.93
+  variation_value: 1010.58
+  recipient_name: Eskleigh Foundation Incorporated
+  recipient_abn: '69198102979'
+  recipient_suburb: PERTH
+  recipient_postcode: '7300'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1996.51
+revisions:
+- ga_version_id: GA58019-V1
+  ga_id: GA58019
+  publish_date: '2020-01-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA58019-V2
+  ga_id: GA58019
+  publish_date: '2020-04-09'
+  value: 1010.58
+  reason: Increase in funding
+- ga_version_id: GA58019-V3
+  ga_id: GA58019
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date

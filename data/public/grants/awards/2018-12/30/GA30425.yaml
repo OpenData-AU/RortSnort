@@ -1,0 +1,32 @@
+award:
+  ga_id: GA30425
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Community Care
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2018-09-06'
+  publish_date: '2018-12-24'
+  start_date: '2018-09-06'
+  end_date: '2019-09-06'
+  value: 18742.72
+  variation_value: null
+  recipient_name: Returned & Services League of Australia (Queensland Branch) Nerang
+    Sub-Branch In
+  recipient_abn: '13862750027'
+  recipient_suburb: NERANG
+  recipient_postcode: '4211'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA30425-V1
+  ga_id: GA30425
+  publish_date: '2019-07-08'
+  value: null
+  reason: Change to Start Date

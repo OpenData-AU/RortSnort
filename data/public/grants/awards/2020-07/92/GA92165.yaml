@@ -1,0 +1,40 @@
+award:
+  ga_id: GA92165
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 9120.0
+  variation_value: -840.0
+  recipient_name: Country Mile Home Care Pty Ltd
+  recipient_abn: '57615304366'
+  recipient_suburb: AUSTRALIND
+  recipient_postcode: '6233'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8280.0
+revisions:
+- ga_version_id: GA92165-V1
+  ga_id: GA92165
+  publish_date: '2020-09-21'
+  value: -840.0
+  reason: Decrease in funding
+- ga_version_id: GA92165-V2
+  ga_id: GA92165
+  publish_date: '2021-02-11'
+  value: 3720.0
+  reason: Increase in funding
+- ga_version_id: GA92165-V3
+  ga_id: GA92165
+  publish_date: '2021-03-18'
+  value: -3720.0
+  reason: Decrease in funding

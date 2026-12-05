@@ -1,0 +1,35 @@
+award:
+  ga_id: GA215995
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Business Improvement Fund
+  sub_program: Business Improvement Fund
+  category: Aged Care
+  go_id: GO3410
+  selection_process: Targeted or Restricted Competitive
+  purpose: Business Improvement Fund
+  approval_date: '2021-11-13'
+  publish_date: '2022-02-01'
+  start_date: '2022-01-20'
+  end_date: '2022-08-31'
+  value: 368500.0
+  variation_value: null
+  recipient_name: Columbia Nursing Homes Pty Ltd
+  recipient_abn: null
+  recipient_suburb: STRATHFIELD
+  recipient_postcode: '2135'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA215995-V1
+  ga_id: GA215995
+  publish_date: '2022-03-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA215995-V2
+  ga_id: GA215995
+  publish_date: '2023-03-02'
+  value: null
+  reason: Change to End Date

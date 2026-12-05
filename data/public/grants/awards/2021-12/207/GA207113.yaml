@@ -1,0 +1,35 @@
+award:
+  ga_id: GA207113
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5258
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-11-01'
+  publish_date: '2021-12-22'
+  start_date: '2021-12-20'
+  end_date: '2025-06-30'
+  value: 560748.1
+  variation_value: 437703.89
+  recipient_name: Health Network Northern Territory Ltd
+  recipient_abn: '17158970480'
+  recipient_suburb: WINNELLIE
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 998451.99
+revisions:
+- ga_version_id: GA207113-V1
+  ga_id: GA207113
+  publish_date: '2023-08-28'
+  value: 143073.47
+  reason: Increase in funding
+- ga_version_id: GA207113-V2
+  ga_id: GA207113
+  publish_date: '2025-06-26'
+  value: 294630.42
+  reason: Change to End Date

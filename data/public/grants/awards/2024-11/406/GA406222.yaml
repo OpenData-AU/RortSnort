@@ -1,0 +1,51 @@
+award:
+  ga_id: GA406222
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Integrated Team Care PRG (prev CCSS)
+  sub_program: Integrated Team Care
+  category: Indigenous Health
+  go_id: GO6837
+  selection_process: Closed Non-Competitive
+  purpose: Integrated Team Care Program
+  approval_date: '2016-04-15'
+  publish_date: '2024-11-22'
+  start_date: '2016-07-01'
+  end_date: '2021-10-30'
+  value: 5845334.39
+  variation_value: 16665966.870000001
+  recipient_name: Murray PHN Limited
+  recipient_abn: '92156423755'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22511301.26
+revisions:
+- ga_version_id: GA406222-V1
+  ga_id: GA406222
+  publish_date: '2024-11-22'
+  value: 6199190.8
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406222-V2
+  ga_id: GA406222
+  publish_date: '2024-11-22'
+  value: 2173817.75
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406222-V3
+  ga_id: GA406222
+  publish_date: '2025-07-21'
+  value: 2225989.37
+  reason: Variation to add funding
+- ga_version_id: GA406222-V4
+  ga_id: GA406222
+  publish_date: '2025-08-05'
+  value: 3789781.83
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA406222-V5
+  ga_id: GA406222
+  publish_date: '2025-12-18'
+  value: 2277187.12
+  reason: Change to End Date

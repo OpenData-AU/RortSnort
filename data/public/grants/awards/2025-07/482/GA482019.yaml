@@ -1,0 +1,37 @@
+award:
+  ga_id: GA482019
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Investment in Digital Technologies for Mental Health
+  sub_program: A New Investment in Digital Technologies for Mental Health
+  category: Mental Health
+  go_id: GO5329
+  selection_process: Closed Non-Competitive
+  purpose: To engage InnoWell Pty Ltd to continue and expand Synergy, an online system
+    of integrating care through a series of trials and Lifeline Australia to trial
+    a new crisis text service, Text4Good.
+  approval_date: '2025-02-17'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2026-06-30'
+  value: 2565000.0
+  variation_value: 6630000.0
+  recipient_name: The Queensland University of Technology
+  recipient_abn: '83791724622'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9195000.0
+revisions:
+- ga_version_id: GA482019-V1
+  ga_id: GA482019
+  publish_date: '2026-01-07'
+  value: 1500000.0
+  reason: Increase in funding
+- ga_version_id: GA482019-V2
+  ga_id: GA482019
+  publish_date: '2026-06-03'
+  value: 5130000.0
+  reason: Change to End Date

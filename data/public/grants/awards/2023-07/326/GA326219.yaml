@@ -1,0 +1,40 @@
+award:
+  ga_id: GA326219
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing in Primary Health Care
+  sub_program: Nursing in Primary Health Care
+  category: Public Health Services
+  go_id: GO6118
+  selection_process: Closed Non-Competitive
+  purpose: Nursing in Primary Health Care
+  approval_date: '2023-04-17'
+  publish_date: '2023-07-21'
+  start_date: '2023-07-05'
+  end_date: '2026-06-30'
+  value: 7035600.0
+  variation_value: 2637673.04
+  recipient_name: Australian Primary Health Care Nurses Association Limited
+  recipient_abn: '30390041210'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9673273.04
+revisions:
+- ga_version_id: GA326219-V1
+  ga_id: GA326219
+  publish_date: '2025-06-18'
+  value: 38267.54
+  reason: Increase in funding
+- ga_version_id: GA326219-V2
+  ga_id: GA326219
+  publish_date: '2026-05-20'
+  value: 146236.52
+  reason: Increase in funding
+- ga_version_id: GA326219-V3
+  ga_id: GA326219
+  publish_date: '2026-08-19'
+  value: 2453168.98
+  reason: Change to End Date

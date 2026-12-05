@@ -1,0 +1,37 @@
+award:
+  ga_id: GA363707
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: NRSAGP - Vulnerable Road Users - Stream 4
+  sub_program: NRSAGP - Vulnerable Road Users - Stream 4
+  category: Transport
+  go_id: GO6718
+  selection_process: Open Non-competitive
+  purpose: To implement the National Road Safety Strategy 2021-30, through priorities
+    identified in the National Road Safety Action Plan 2023-25.
+  approval_date: '2023-12-20'
+  publish_date: '2024-04-16'
+  start_date: '2024-03-26'
+  end_date: '2026-06-30'
+  value: 423502.0
+  variation_value: 2.0
+  recipient_name: Kidsafe SA Inc.
+  recipient_abn: '75589398142'
+  recipient_suburb: HILTON
+  recipient_postcode: '5033'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 423504.0
+revisions:
+- ga_version_id: GA363707-V1
+  ga_id: GA363707
+  publish_date: '2024-04-22'
+  value: 2.0
+  reason: Correct the funding amount
+- ga_version_id: GA363707-V2
+  ga_id: GA363707
+  publish_date: '2026-10-14'
+  value: null
+  reason: Amending End Date to match Activity End Date on Agreement

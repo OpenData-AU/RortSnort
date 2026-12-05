@@ -1,0 +1,30 @@
+award:
+  ga_id: GA345536
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID19 AC Infectn Prev Cntrol Training
+  sub_program: COVID19 AC Infection Prev and Control Training
+  category: Aged Care
+  go_id: GO5867
+  selection_process: Demand Driven
+  purpose: COVID19 Aged Care Infection Prevention and Control Training
+  approval_date: '2023-08-25'
+  publish_date: '2023-11-22'
+  start_date: '2023-11-21'
+  end_date: '2023-12-12'
+  value: 49140.0
+  variation_value: null
+  recipient_name: BaptistCare NSW & ACT
+  recipient_abn: '90000049525'
+  recipient_suburb: NORWEST
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA345536-V1
+  ga_id: GA345536
+  publish_date: '2024-05-20'
+  value: null
+  reason: Change to End Date

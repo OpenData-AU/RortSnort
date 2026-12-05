@@ -1,0 +1,44 @@
+award:
+  ga_id: GA30293
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Red Rattler project is the restoration and return of the heritage
+    electric "Tait" Red Rattler train to service on the Melbourne suburban rail network.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To restore and return Red Rattler train to service on the electrified rail
+    network, including services to connect with Puffing Billy, the Dandenong Ranges
+    and other operations in conjunction with community events.
+  approval_date: '2018-03-20'
+  publish_date: '2018-12-24'
+  start_date: '2018-12-14'
+  end_date: '2020-02-14'
+  value: 1000000.0
+  variation_value: 100000.0
+  recipient_name: Steamrail Victoria Incorporated
+  recipient_abn: '46460156080'
+  recipient_suburb: Newport
+  recipient_postcode: '3015'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3015
+  total_value: 1100000.0
+revisions:
+- ga_version_id: GA30293-V1
+  ga_id: GA30293
+  publish_date: '2021-03-03'
+  value: 100000.0
+  reason: Correction to end date and value to include GST.
+- ga_version_id: GA30293-V2
+  ga_id: GA30293
+  publish_date: '2021-03-03'
+  value: null
+  reason: Extension to end date.
+- ga_version_id: GA30293-V3
+  ga_id: GA30293
+  publish_date: '2021-03-03'
+  value: null
+  reason: Extension to end date.

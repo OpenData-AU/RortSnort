@@ -1,0 +1,30 @@
+award:
+  ga_id: GA325826
+  uuid: null
+  agency: Department of Social Services
+  program: Financial Crisis and Material Aid - Emergency Relief
+  sub_program: Financial Crisis and Material Aid - Emergency Relief
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2022-09-14'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 493955.0
+  variation_value: -370466.25
+  recipient_name: Bethany Community Support Inc.
+  recipient_abn: '38633820168'
+  recipient_suburb: HAMLYN HEIGHTS
+  recipient_postcode: '3215'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 123488.75
+revisions:
+- ga_version_id: GA325826-V1
+  ga_id: GA325826
+  publish_date: '2023-08-01'
+  value: -370466.25
+  reason: Decrease in funding

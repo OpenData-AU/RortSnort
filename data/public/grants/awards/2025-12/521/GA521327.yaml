@@ -1,0 +1,39 @@
+award:
+  ga_id: GA521327
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Combining biomechanics and biomarkers to establish brain injury thresholds
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7575
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to define biomechanical thresholds for brain injury,
+    overcoming limitations of prior efforts reliant on peak acceleration metrics and
+    controlled lab tests that fail to capture the complexity of brain tissue mechanics.
+    By integrating head kinematic data from instrumented mouthguards, MRI-based finite
+    element modelling of brain strain, and brain injury-specific blood biomarkers,
+    this project seeks to link mechanical strain with biological responses. Expected
+    outcomes include identifying strain thresholds derived from wearable sensor data,
+    facilitating timely detection of high-risk impacts. This approach promises significant
+    benefits, enhancing injury detection and informing helmet design for sports, military,
+    and transport.
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-09'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 799866.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA521327-V1
+  ga_id: GA521327
+  publish_date: '2026-02-24'
+  value: null
+  reason: Variation to Grant

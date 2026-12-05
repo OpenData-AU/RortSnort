@@ -1,0 +1,35 @@
+award:
+  ga_id: GA304697
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO5504
+  selection_process: Targeted or Restricted Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2022-12-14'
+  publish_date: '2023-05-31'
+  start_date: '2023-05-23'
+  end_date: '2025-06-01'
+  value: 1529000.0
+  variation_value: 437237.04
+  recipient_name: Port Lincoln Aboriginal Health Service Incorporated
+  recipient_abn: '79159053254'
+  recipient_suburb: PORT LINCOLN
+  recipient_postcode: '5606'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1966237.04
+revisions:
+- ga_version_id: GA304697-V1
+  ga_id: GA304697
+  publish_date: '2024-05-13'
+  value: 437237.04
+  reason: Increase in funding
+- ga_version_id: GA304697-V2
+  ga_id: GA304697
+  publish_date: '2025-10-10'
+  value: null
+  reason: Change to End Date

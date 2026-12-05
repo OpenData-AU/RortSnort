@@ -1,0 +1,45 @@
+award:
+  ga_id: GA351659
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-20'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 1161921.02
+  variation_value: -493180.47000000003
+  recipient_name: Kare One Pty. Ltd.
+  recipient_abn: '11115173709'
+  recipient_suburb: PAKENHAM
+  recipient_postcode: '3810'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 668740.55
+revisions:
+- ga_version_id: GA351659-V1
+  ga_id: GA351659
+  publish_date: '2024-03-28'
+  value: -345571.03
+  reason: Decrease in funding
+- ga_version_id: GA351659-V2
+  ga_id: GA351659
+  publish_date: '2024-08-20'
+  value: -74813.74
+  reason: Decrease in funding
+- ga_version_id: GA351659-V3
+  ga_id: GA351659
+  publish_date: '2025-09-04'
+  value: 11901.06
+  reason: Increase in funding
+- ga_version_id: GA351659-V4
+  ga_id: GA351659
+  publish_date: '2025-12-18'
+  value: -84696.76
+  reason: Decrease in funding

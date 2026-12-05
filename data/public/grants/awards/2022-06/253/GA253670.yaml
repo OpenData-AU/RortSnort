@@ -1,0 +1,35 @@
+award:
+  ga_id: GA253670
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2022-05-06'
+  publish_date: '2022-06-24'
+  start_date: '2022-06-23'
+  end_date: '2022-07-10'
+  value: 108227.12
+  variation_value: 1000.0
+  recipient_name: Fresh Fields Aged Care (NSW) No 1 Pty Ltd
+  recipient_abn: '39113488289'
+  recipient_suburb: WEST PERTH
+  recipient_postcode: '6005'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 109227.12
+revisions:
+- ga_version_id: GA253670-V1
+  ga_id: GA253670
+  publish_date: '2022-07-19'
+  value: 1000.0
+  reason: Increase in funding
+- ga_version_id: GA253670-V2
+  ga_id: GA253670
+  publish_date: '2022-08-04'
+  value: null
+  reason: Change to End Date

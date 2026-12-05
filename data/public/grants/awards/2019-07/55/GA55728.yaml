@@ -1,0 +1,35 @@
+award:
+  ga_id: GA55728
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Blood Products and Services
+  sub_program: Blood Products and Services
+  category: Health Promotion and Prevention Programs
+  go_id: GO1590
+  selection_process: Open Competitive
+  purpose: Blood Products and Services
+  approval_date: '2019-06-03'
+  publish_date: '2019-07-12'
+  start_date: '2019-06-27'
+  end_date: '2022-06-30'
+  value: 2635202.9
+  variation_value: null
+  recipient_name: National Prescribing Service Limited
+  recipient_abn: '61082034393'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA55728-V1
+  ga_id: GA55728
+  publish_date: '2021-09-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55728-V2
+  ga_id: GA55728
+  publish_date: '2022-10-28'
+  value: null
+  reason: Change to End Date

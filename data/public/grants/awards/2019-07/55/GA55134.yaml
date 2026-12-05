@@ -1,0 +1,35 @@
+award:
+  ga_id: GA55134
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Interface
+  sub_program: Psychosocial Program Support
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Psychosocial Support Interface
+  approval_date: '2019-03-20'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-24'
+  end_date: '2020-06-30'
+  value: 270922.54
+  variation_value: 125302.76
+  recipient_name: SNPHN Limited
+  recipient_abn: '38605353884'
+  recipient_suburb: CHATSWOOD
+  recipient_postcode: '2057'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 396225.3
+revisions:
+- ga_version_id: GA55134-V1
+  ga_id: GA55134
+  publish_date: '2020-11-09'
+  value: 125302.76
+  reason: Increase in funding
+- ga_version_id: GA55134-V2
+  ga_id: GA55134
+  publish_date: '2021-01-19'
+  value: null
+  reason: Change to End Date

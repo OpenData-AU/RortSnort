@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486240
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 161046.82
+  variation_value: 7528.530000000001
+  recipient_name: The Geraldton Regional Aboriginal Medical Service
+  recipient_abn: '98653603543'
+  recipient_suburb: RANGEWAY
+  recipient_postcode: '6530'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 168575.35
+revisions:
+- ga_version_id: GA486240-V1
+  ga_id: GA486240
+  publish_date: '2025-11-21'
+  value: 3404.15
+  reason: Increase in funding
+- ga_version_id: GA486240-V2
+  ga_id: GA486240
+  publish_date: '2026-09-02'
+  value: 1765.81
+  reason: Increase in funding
+- ga_version_id: GA486240-V3
+  ga_id: GA486240
+  publish_date: '2026-11-27'
+  value: 2358.57
+  reason: Increase in funding

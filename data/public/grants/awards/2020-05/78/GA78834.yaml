@@ -1,0 +1,35 @@
+award:
+  ga_id: GA78834
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-15'
+  end_date: '2020-10-31'
+  value: 32600.0
+  variation_value: 30599.99
+  recipient_name: Disability Services Australia Limited
+  recipient_abn: '35002507655'
+  recipient_suburb: CONDELL PARK
+  recipient_postcode: '2200'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 63199.990000000005
+revisions:
+- ga_version_id: GA78834-V1
+  ga_id: GA78834
+  publish_date: '2020-06-11'
+  value: 30599.99
+  reason: Increase in funding
+- ga_version_id: GA78834-V2
+  ga_id: GA78834
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

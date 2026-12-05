@@ -1,0 +1,37 @@
+award:
+  ga_id: GA508074
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO7242
+  selection_process: Open Competitive
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2030-09-30'
+  value: 175340.0
+  variation_value: 9582.33
+  recipient_name: Kempsey Neighbourhood Centre Incorporated
+  recipient_abn: '64282712328'
+  recipient_suburb: KEMPSEY
+  recipient_postcode: '2440'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 184922.33
+revisions:
+- ga_version_id: GA508074-V1
+  ga_id: GA508074
+  publish_date: '2026-05-14'
+  value: 5260.2
+  reason: Increase in funding
+- ga_version_id: GA508074-V2
+  ga_id: GA508074
+  publish_date: '2026-09-25'
+  value: 4322.13
+  reason: Increase in funding

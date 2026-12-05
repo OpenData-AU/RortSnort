@@ -1,0 +1,65 @@
+award:
+  ga_id: GA76744
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Prim Care Respiratory Clinics
+  sub_program: COVID-19 Prim Care Respiratory Clinics
+  category: Health Promotion and Prevention Programs
+  go_id: GO6901
+  selection_process: Closed Non-Competitive
+  purpose: Primary Care COVID-19
+  approval_date: '2020-03-26'
+  publish_date: '2020-05-06'
+  start_date: '2020-05-01'
+  end_date: '2021-12-31'
+  value: 330000.0
+  variation_value: 4724449.4
+  recipient_name: Coordinare Limited
+  recipient_abn: '27603799088'
+  recipient_suburb: NORTH WOLLONGONG
+  recipient_postcode: '2519'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5054449.4
+revisions:
+- ga_version_id: GA76744-V1
+  ga_id: GA76744
+  publish_date: '2020-09-30'
+  value: 330000.0
+  reason: Increase in funding
+- ga_version_id: GA76744-V2
+  ga_id: GA76744
+  publish_date: '2021-03-22'
+  value: 880000.0
+  reason: Increase in funding
+- ga_version_id: GA76744-V3
+  ga_id: GA76744
+  publish_date: '2021-08-11'
+  value: 330000.0
+  reason: Increase in funding
+- ga_version_id: GA76744-V4
+  ga_id: GA76744
+  publish_date: '2022-04-28'
+  value: 1718750.0
+  reason: Increase in funding
+- ga_version_id: GA76744-V5
+  ga_id: GA76744
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76744-V6
+  ga_id: GA76744
+  publish_date: '2023-05-01'
+  value: 712215.9
+  reason: Increase in funding
+- ga_version_id: GA76744-V7
+  ga_id: GA76744
+  publish_date: '2024-09-15'
+  value: 485009.8
+  reason: Change to End Date
+- ga_version_id: GA76744-V8
+  ga_id: GA76744
+  publish_date: '2025-07-08'
+  value: 268473.7
+  reason: Change to End Date

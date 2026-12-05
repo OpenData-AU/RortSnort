@@ -1,0 +1,45 @@
+award:
+  ga_id: GA572763
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-23'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 51015617.31
+  variation_value: -6085830.999999999
+  recipient_name: Cerebral Palsy Alliance
+  recipient_abn: '45000062288'
+  recipient_suburb: ALLAMBIE HEIGHTS
+  recipient_postcode: '2100'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 44929786.31
+revisions:
+- ga_version_id: GA572763-V1
+  ga_id: GA572763
+  publish_date: '2026-09-02'
+  value: 2085499.68
+  reason: Increase in funding
+- ga_version_id: GA572763-V2
+  ga_id: GA572763
+  publish_date: '2026-09-10'
+  value: -5909426.31
+  reason: Decrease in funding
+- ga_version_id: GA572763-V3
+  ga_id: GA572763
+  publish_date: '2026-09-23'
+  value: -2283906.11
+  reason: Decrease in funding
+- ga_version_id: GA572763-V4
+  ga_id: GA572763
+  publish_date: '2026-11-11'
+  value: 22001.74
+  reason: Increase in funding

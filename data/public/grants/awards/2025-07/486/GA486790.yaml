@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486790
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Sector Support and Development
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-06-30'
+  value: 91833.09
+  variation_value: 91833.1
+  recipient_name: Northern Settlement Services Limited
+  recipient_abn: '72002898759'
+  recipient_suburb: CHARLESTOWN
+  recipient_postcode: '2290'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 183666.19
+revisions:
+- ga_version_id: GA486790-V1
+  ga_id: GA486790
+  publish_date: '2026-09-02'
+  value: 91833.1
+  reason: Change to End Date

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA590357
+  uuid: null
+  agency: Department of Social Services
+  program: Financial Resilience
+  sub_program: Microfinance
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Microfinance provides financially vulnerable people with access to safe
+    and affordable financial products including no interest loans, low interest loans
+    or other appropriate loans, and matched savings.
+  approval_date: '2024-03-04'
+  publish_date: '2026-10-22'
+  start_date: '2026-07-17'
+  end_date: '2028-06-30'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Hoops 4 Health Pty Ltd
+  recipient_abn: '17638005204'
+  recipient_suburb: PINELANDS
+  recipient_postcode: 0829
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590357-V1
+  ga_id: GA590357
+  publish_date: '2026-10-22'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA382477.

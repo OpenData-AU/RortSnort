@@ -1,0 +1,33 @@
+award:
+  ga_id: GA401021
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-09-01'
+  publish_date: '2024-11-04'
+  start_date: '2024-11-01'
+  end_date: '2025-07-31'
+  value: 11565.68
+  variation_value: 211.76
+  recipient_name: Snowy Monaro Regional Council
+  recipient_abn: '72906802034'
+  recipient_suburb: COOMA
+  recipient_postcode: '2630'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11777.44
+revisions:
+- ga_version_id: GA401021-V1
+  ga_id: GA401021
+  publish_date: '2025-04-28'
+  value: 211.76
+  reason: Increase in funding

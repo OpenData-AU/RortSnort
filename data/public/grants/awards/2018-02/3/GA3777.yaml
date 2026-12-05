@@ -1,0 +1,32 @@
+award:
+  ga_id: GA3777
+  uuid: null
+  agency: Australian Taxation Office
+  program: Sponsorship
+  sub_program: Sponsorship
+  category: Research and Technology Based Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Cyber Security CRC will deliver solutions that increase the security
+    of critical infrastructure and provide cyber security solutions that benefit businesses
+    and their customers.
+  approval_date: '2018-02-13'
+  publish_date: '2018-02-22'
+  start_date: '2018-02-13'
+  end_date: '2021-02-13'
+  value: 225000.0
+  variation_value: 22500.0
+  recipient_name: CYBER SECURITY RESEARCH CENTRE LTD
+  recipient_abn: '11605454144'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: 247500.0
+revisions:
+- ga_version_id: GA3777-V1
+  ga_id: GA3777
+  publish_date: '2018-06-04'
+  value: 22500.0
+  reason: GST not included in original grant amount

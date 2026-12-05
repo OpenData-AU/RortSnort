@@ -1,0 +1,35 @@
+award:
+  ga_id: GA34263
+  uuid: null
+  agency: Department of Social Services
+  program: Emergency Relief - Service Continuity
+  sub_program: Emergency Relief - Service Continuation
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2018-12-07'
+  publish_date: '2019-02-25'
+  start_date: '2019-02-20'
+  end_date: '2019-12-31'
+  value: 13753.3
+  variation_value: null
+  recipient_name: CatholicCare Diocese of Broken Bay
+  recipient_abn: '71616242198'
+  recipient_suburb: PENNANT HILLS
+  recipient_postcode: '2120'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA34263-V1
+  ga_id: GA34263
+  publish_date: '2019-11-22'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA34263-V2
+  ga_id: GA34263
+  publish_date: '2019-12-19'
+  value: null
+  reason: Decrease in funding

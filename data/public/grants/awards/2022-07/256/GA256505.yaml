@@ -1,0 +1,60 @@
+award:
+  ga_id: GA256505
+  uuid: null
+  agency: Department of Social Services
+  program: 4AP2 DV-alert
+  sub_program: 4AP2 DV-alert
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: DV-alert
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 7058150.0
+  variation_value: 38742780.98
+  recipient_name: Lifeline Australia
+  recipient_abn: '84081031263'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 45800930.98
+revisions:
+- ga_version_id: GA256505-V1
+  ga_id: GA256505
+  publish_date: '2023-02-10'
+  value: 694769.79
+  reason: Increase in funding
+- ga_version_id: GA256505-V2
+  ga_id: GA256505
+  publish_date: '2023-06-09'
+  value: 30393827.2
+  reason: Change to End Date
+- ga_version_id: GA256505-V3
+  ga_id: GA256505
+  publish_date: '2023-11-06'
+  value: 2201583.82
+  reason: Increase in funding
+- ga_version_id: GA256505-V4
+  ga_id: GA256505
+  publish_date: '2024-11-12'
+  value: 1596999.38
+  reason: Increase in funding
+- ga_version_id: GA256505-V5
+  ga_id: GA256505
+  publish_date: '2024-12-11'
+  value: 1518000.0
+  reason: Increase in funding
+- ga_version_id: GA256505-V6
+  ga_id: GA256505
+  publish_date: '2025-08-15'
+  value: 1412740.06
+  reason: Increase in funding
+- ga_version_id: GA256505-V7
+  ga_id: GA256505
+  publish_date: '2026-09-24'
+  value: 924860.73
+  reason: Increase in funding

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA40043
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2019-02-21'
+  publish_date: '2019-04-16'
+  start_date: '2019-04-02'
+  end_date: '2020-06-30'
+  value: 87615.48
+  variation_value: 13646.980000000001
+  recipient_name: IPC Health Ltd
+  recipient_abn: '68846923225'
+  recipient_suburb: DEER PARK
+  recipient_postcode: '3023'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 101262.45999999999
+revisions:
+- ga_version_id: GA40043-V1
+  ga_id: GA40043
+  publish_date: '2020-01-31'
+  value: -4402.24
+  reason: Decrease in funding
+- ga_version_id: GA40043-V2
+  ga_id: GA40043
+  publish_date: '2020-08-26'
+  value: 9024.61
+  reason: Change to End Date
+- ga_version_id: GA40043-V3
+  ga_id: GA40043
+  publish_date: '2021-06-03'
+  value: 9024.61
+  reason: Increase in funding
+- ga_version_id: GA40043-V4
+  ga_id: GA40043
+  publish_date: '2021-06-07'
+  value: null
+  reason: Change to End Date

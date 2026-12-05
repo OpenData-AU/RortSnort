@@ -1,0 +1,39 @@
+award:
+  ga_id: GA329761
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Privacy-Preserving Collaborative Analytics on Sensitive Data
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5578
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop efficient solutions that allow multiple institutes
+    to carry out collaborative analytics on aggregated data without revealing their
+    sensitive data to each other. The project expects to remedy acute privacy concerns
+    when institutes share sensitive data across boundaries for collective insights.
+    The expected outcomes include a hybrid trust model with distributed trusts to
+    provide malicious security guarantees, lightweight privacy-enhancing techniques
+    to express rich analytical functionalities, and a system platform for real-world
+    applications. This should provide significant benefits such as facilitating industries
+    to safeguard their customers' data and uplift their businesses in a secure and
+    trustworthy fashion.
+  approval_date: '2023-07-28'
+  publish_date: '2023-08-02'
+  start_date: '2023-07-28'
+  end_date: '2026-06-30'
+  value: 330204.0
+  variation_value: null
+  recipient_name: RMIT University
+  recipient_abn: '49781030034'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA329761-V1
+  ga_id: GA329761
+  publish_date: '2024-06-26'
+  value: null
+  reason: Variation to Grant

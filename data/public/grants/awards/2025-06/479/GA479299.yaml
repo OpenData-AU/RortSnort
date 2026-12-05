@@ -1,0 +1,31 @@
+award:
+  ga_id: GA479299
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-23'
+  publish_date: '2025-06-25'
+  start_date: '2025-06-25'
+  end_date: '2026-11-30'
+  value: 190463.03
+  variation_value: 26000.0
+  recipient_name: Ashmore State School P&C OSHC
+  recipient_abn: '74703347560'
+  recipient_suburb: Ashmore
+  recipient_postcode: '4214'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 216463.03
+revisions:
+- ga_version_id: GA479299-V1
+  ga_id: GA479299
+  publish_date: '2026-08-17'
+  value: 26000.0
+  reason: Max Cap Increase

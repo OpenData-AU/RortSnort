@@ -1,0 +1,35 @@
+award:
+  ga_id: GA276874
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS - Economic and Community Participation - Building Employer Confidence
+  sub_program: Economic and Community Participation - Building Employer Confidence
+  category: Services for People with Disabilities
+  go_id: GO5407
+  selection_process: Open Competitive
+  purpose: To increase economic participation for people with disability.
+  approval_date: '2022-08-12'
+  publish_date: '2022-12-21'
+  start_date: '2022-12-15'
+  end_date: '2025-02-28'
+  value: 730612.3
+  variation_value: 20049.190000000002
+  recipient_name: Australian Network on Disability Ltd
+  recipient_abn: '92456457335'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 750661.49
+revisions:
+- ga_version_id: GA276874-V1
+  ga_id: GA276874
+  publish_date: '2023-11-17'
+  value: 15160.2
+  reason: Increase in funding
+- ga_version_id: GA276874-V2
+  ga_id: GA276874
+  publish_date: '2024-11-15'
+  value: 4888.99
+  reason: Increase in funding

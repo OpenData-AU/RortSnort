@@ -1,0 +1,58 @@
+award:
+  ga_id: GA64761
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Automatic Machine Learning with Imperfect Data for Video Analysis
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to propose new algorithms and technologies for constructing
+    an efficient video analysis system, which will be aligned with Australia’s science
+    and research priorities. Specifically, during this project, a novel network structure
+    search method based on auto machine learning will be proposed, an unsupervised
+    domain adaptation algorithm will be developed, and a generative data augmentation
+    method will be constructed. All of these will construct a stable and efficient
+    deep neural network, which is able to process large size videos captured from
+    real scenarios in high efficiencies. Various fields, such as health care service
+    and cybersecurity, will benefit hugely from this project.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 486000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA64761-V1
+  ga_id: GA64761
+  publish_date: '2021-05-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64761-V2
+  ga_id: GA64761
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64761-V3
+  ga_id: GA64761
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64761-V4
+  ga_id: GA64761
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64761-V5
+  ga_id: GA64761
+  publish_date: '2024-04-17'
+  value: null
+  reason: Variation to Grant

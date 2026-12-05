@@ -1,0 +1,42 @@
+award:
+  ga_id: GA73030
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme - Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2020-03-13'
+  publish_date: '2020-03-30'
+  start_date: '2020-03-30'
+  end_date: '2021-04-28'
+  value: 48114.0
+  variation_value: 327.0
+  recipient_name: THE UNIVERSITY OF NEWCASTLE
+  recipient_abn: '15736576735'
+  recipient_suburb: CALLAGHAN
+  recipient_postcode: '2308'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2322
+  total_value: 48441.0
+revisions:
+- ga_version_id: GA73030-V1
+  ga_id: GA73030
+  publish_date: '2021-01-05'
+  value: null
+  reason: Extend end date; move funds to 21/22 GL
+- ga_version_id: GA73030-V2
+  ga_id: GA73030
+  publish_date: '2021-05-17'
+  value: 327.0
+  reason: Correct FY splits
+- ga_version_id: GA73030-V3
+  ga_id: GA73030
+  publish_date: '2021-12-20'
+  value: null
+  reason: Extension of grant term

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA245086
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: 'Drought: Resilience Innovation Grants'
+  sub_program: Future Drought Fund Drought Resilience Innovation Grants
+  category: Drought
+  go_id: GO4957
+  selection_process: Open Competitive
+  purpose: Legislative Requirement
+  approval_date: '2022-02-16'
+  publish_date: '2022-06-09'
+  start_date: '2022-05-01'
+  end_date: '2023-05-01'
+  value: 49999.99
+  variation_value: -42499.99
+  recipient_name: Swinburne University of Technology
+  recipient_abn: '13628586699'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7500.0
+revisions:
+- ga_version_id: GA245086-V1
+  ga_id: GA245086
+  publish_date: '2022-12-13'
+  value: -42499.99
+  reason: Decrease in funding

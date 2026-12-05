@@ -1,0 +1,35 @@
+award:
+  ga_id: GA133927
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-08-06'
+  publish_date: '2020-10-30'
+  start_date: '2020-10-28'
+  end_date: '2021-06-30'
+  value: 222204.0
+  variation_value: 692707.0
+  recipient_name: Cairns and Hinterland Hospital and Health Service
+  recipient_abn: '25285907786'
+  recipient_suburb: CAIRNS
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 914911.0
+revisions:
+- ga_version_id: GA133927-V1
+  ga_id: GA133927
+  publish_date: '2021-06-09'
+  value: 692707.0
+  reason: Increase in funding
+- ga_version_id: GA133927-V2
+  ga_id: GA133927
+  publish_date: '2021-06-23'
+  value: null
+  reason: Change to End Date

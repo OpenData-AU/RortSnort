@@ -1,0 +1,35 @@
+award:
+  ga_id: GA56676
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Leadership in Suicide Prevention Research
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO4288
+  selection_process: Closed Non-Competitive
+  purpose: National leadership role in suicide prevention research.
+  approval_date: '2019-03-05'
+  publish_date: '2019-07-29'
+  start_date: '2019-07-24'
+  end_date: '2021-06-30'
+  value: 1200000.0
+  variation_value: 600000.0
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1800000.0
+revisions:
+- ga_version_id: GA56676-V1
+  ga_id: GA56676
+  publish_date: '2021-02-24'
+  value: 600000.0
+  reason: Increase in funding
+- ga_version_id: GA56676-V2
+  ga_id: GA56676
+  publish_date: '2021-04-09'
+  value: null
+  reason: Change to End Date

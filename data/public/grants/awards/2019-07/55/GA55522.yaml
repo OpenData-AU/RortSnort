@@ -1,0 +1,60 @@
+award:
+  ga_id: GA55522
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 642685.96
+  variation_value: 209252.31999999995
+  recipient_name: Ballarat Health Services
+  recipient_abn: '39089584391'
+  recipient_suburb: BALLARAT
+  recipient_postcode: '3350'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 851938.2799999999
+revisions:
+- ga_version_id: GA55522-V1
+  ga_id: GA55522
+  publish_date: '2019-11-18'
+  value: 9640.29
+  reason: Increase in funding
+- ga_version_id: GA55522-V2
+  ga_id: GA55522
+  publish_date: '2019-12-02'
+  value: -65232.53
+  reason: Decrease in funding
+- ga_version_id: GA55522-V3
+  ga_id: GA55522
+  publish_date: '2020-04-20'
+  value: 1068382.93
+  reason: Increase in funding
+- ga_version_id: GA55522-V4
+  ga_id: GA55522
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55522-V5
+  ga_id: GA55522
+  publish_date: '2020-11-09'
+  value: 1.0
+  reason: Increase in funding
+- ga_version_id: GA55522-V6
+  ga_id: GA55522
+  publish_date: '2020-11-11'
+  value: -803539.37
+  reason: Decrease in funding
+- ga_version_id: GA55522-V7
+  ga_id: GA55522
+  publish_date: '2021-01-07'
+  value: null
+  reason: Change to End Date

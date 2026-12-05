@@ -1,0 +1,42 @@
+award:
+  ga_id: GA329
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2017-11-17'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 23010.0
+  variation_value: 55858.7
+  recipient_name: Community Support Incorporated
+  recipient_abn: '27298052261'
+  recipient_suburb: WAYVILLE
+  recipient_postcode: '5034'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 78868.7
+revisions:
+- ga_version_id: GA329-V1
+  ga_id: GA329
+  publish_date: '2018-03-02'
+  value: 2301.0
+  reason: GST
+- ga_version_id: GA329-V2
+  ga_id: GA329
+  publish_date: '2018-05-17'
+  value: 14713.88
+  reason: Increase value
+- ga_version_id: GA329-V3
+  ga_id: GA329
+  publish_date: '2020-08-26'
+  value: 38843.82
+  reason: Change to End Date

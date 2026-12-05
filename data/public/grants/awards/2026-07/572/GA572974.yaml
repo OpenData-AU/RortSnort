@@ -1,0 +1,40 @@
+award:
+  ga_id: GA572974
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-23'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 31389861.18
+  variation_value: -1891128.29
+  recipient_name: The Disability Trust Limited
+  recipient_abn: '29001260153'
+  recipient_suburb: SPRING HILL
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 29498732.89
+revisions:
+- ga_version_id: GA572974-V1
+  ga_id: GA572974
+  publish_date: '2026-08-26'
+  value: 1424387.72
+  reason: Increase in funding
+- ga_version_id: GA572974-V2
+  ga_id: GA572974
+  publish_date: '2026-09-17'
+  value: -1924516.54
+  reason: Decrease in funding
+- ga_version_id: GA572974-V3
+  ga_id: GA572974
+  publish_date: '2026-11-04'
+  value: -1390999.47
+  reason: Decrease in funding

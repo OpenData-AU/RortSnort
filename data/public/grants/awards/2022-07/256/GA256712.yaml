@@ -1,0 +1,45 @@
+award:
+  ga_id: GA256712
+  uuid: null
+  agency: Department of Social Services
+  program: National Disability Advocacy Program
+  sub_program: National Disability Advocacy Program
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: National Disability Advocacy Program
+  approval_date: '2021-11-17'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2025-06-30'
+  value: 2090799.8
+  variation_value: 258619.65
+  recipient_name: Disability Rights Advocacy Service Incorporated
+  recipient_abn: '42728185532'
+  recipient_suburb: TORRENSVILLE
+  recipient_postcode: '5032'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2349419.45
+revisions:
+- ga_version_id: GA256712-V1
+  ga_id: GA256712
+  publish_date: '2023-02-23'
+  value: 51678.76
+  reason: Increase in funding
+- ga_version_id: GA256712-V2
+  ga_id: GA256712
+  publish_date: '2023-10-24'
+  value: 112649.62
+  reason: Increase in funding
+- ga_version_id: GA256712-V3
+  ga_id: GA256712
+  publish_date: '2024-11-14'
+  value: 94291.27
+  reason: Increase in funding
+- ga_version_id: GA256712-V4
+  ga_id: GA256712
+  publish_date: '2025-04-02'
+  value: null
+  reason: Change to End Date

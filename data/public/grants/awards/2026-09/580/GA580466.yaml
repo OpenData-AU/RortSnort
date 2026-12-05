@@ -1,0 +1,39 @@
+award:
+  ga_id: GA580466
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Building Trust in Australian Agricultural Traceability and Credentials
+    in Southeast Asia
+  sub_program: National Agriculture Traceability Grants Program Building Trust in
+    Australian Agricultural Traceability and Credentials in Southeast Asia
+  category: Business Development
+  go_id: GO6803
+  selection_process: Open Competitive
+  purpose: strengthen trust in Australia's commercial agricultural traceability systems
+    in our region by funding activities that increase supply chain transparency, support
+    development of sustainable, resilient and data enabled supply chains.
+  approval_date: '2024-05-17'
+  publish_date: '2026-09-23'
+  start_date: '2026-04-08'
+  end_date: '2026-06-30'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Adelaide University
+  recipient_abn: '41202953738'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA580466-V1
+  ga_id: GA580466
+  publish_date: '2026-09-23'
+  value: -0.01
+  reason: Removing 1 cent value
+- ga_version_id: GA580466-V2
+  ga_id: GA580466
+  publish_date: '2026-10-26'
+  value: null
+  reason: Amending End Date to match Activity End Date on Agreement

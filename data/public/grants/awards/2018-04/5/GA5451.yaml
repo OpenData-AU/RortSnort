@@ -1,0 +1,40 @@
+award:
+  ga_id: GA5451
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual�s own home.
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-20'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 21035.39
+  variation_value: 8834.97
+  recipient_name: Melbourne City Mission
+  recipient_abn: '56161846149'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 29870.36
+revisions:
+- ga_version_id: GA5451-V1
+  ga_id: GA5451
+  publish_date: '2019-03-19'
+  value: 17684.87
+  reason: Increase in funding
+- ga_version_id: GA5451-V2
+  ga_id: GA5451
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA5451-V3
+  ga_id: GA5451
+  publish_date: '2020-08-26'
+  value: -8849.9
+  reason: Decrease in funding

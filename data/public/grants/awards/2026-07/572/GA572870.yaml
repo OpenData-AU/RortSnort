@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572870
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 1254782.19
+  variation_value: 55836.79
+  recipient_name: Uniting (NSW.ACT)
+  recipient_abn: '78722539923'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1310618.98
+revisions:
+- ga_version_id: GA572870-V1
+  ga_id: GA572870
+  publish_date: '2026-09-02'
+  value: 55836.79
+  reason: Increase in funding

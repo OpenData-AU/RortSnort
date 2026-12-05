@@ -1,0 +1,40 @@
+award:
+  ga_id: GA82863
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Preventive Health Initiatives
+  sub_program: Preventive Health Initiatives
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Preventive Health Initiatives
+  approval_date: '2020-03-20'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-03'
+  end_date: '2021-06-30'
+  value: 715000.0
+  variation_value: null
+  recipient_name: National Asthma Council Australia Ltd
+  recipient_abn: '61058044634'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA82863-V1
+  ga_id: GA82863
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA82863-V2
+  ga_id: GA82863
+  publish_date: '2021-10-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA82863-V3
+  ga_id: GA82863
+  publish_date: '2022-11-09'
+  value: null
+  reason: Change to End Date

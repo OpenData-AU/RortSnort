@@ -1,0 +1,44 @@
+award:
+  ga_id: GA2307
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: A Fourier approach to address low-frequency variability bias in hydrology
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a mathematical framework to better simulate
+    the occurrence of sustained anomalies, such as droughts and long periods of flooding,
+    into the future. These events increase water insecurity and result in loss of
+    revenue, livelihoods and lives. Hydrological planning requires knowledge of how
+    such sustained extremes will change in the future. Current alternatives for simulating
+    such changes for future climates are inadequate for catchment-scale planning to
+    proceed. The project proposes a strategy for post-processing hydrological simulations
+    of the future using an elegant frequency-domain approach. It expects to provide
+    the tools needed to develop hydrologic infrastructure, such as water supply reservoirs,
+    that secure our water resources for the generations to come.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 327316.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA2307-V1
+  ga_id: GA2307
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2307-V2
+  ga_id: GA2307
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA507843
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Home Care Support for Informal Carers
+  sub_program: Royal Commission Home Care Support for Informal Carers
+  category: Aged Care
+  go_id: GO5835
+  selection_process: Open Competitive
+  purpose: Royal Commission Home Care Support for Informal Carers
+  approval_date: '2025-08-07'
+  publish_date: '2025-10-02'
+  start_date: '2025-09-26'
+  end_date: '2026-06-30'
+  value: 439238.53
+  variation_value: 1775402.12
+  recipient_name: Catholiccare Central Queensland Ltd
+  recipient_abn: '77677848725'
+  recipient_suburb: ROCKHAMPTON
+  recipient_postcode: '4700'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2214640.6500000004
+revisions:
+- ga_version_id: GA507843-V1
+  ga_id: GA507843
+  publish_date: '2025-12-04'
+  value: 1756954.1
+  reason: Change to End Date
+- ga_version_id: GA507843-V2
+  ga_id: GA507843
+  publish_date: '2026-05-27'
+  value: 18448.02
+  reason: Increase in funding

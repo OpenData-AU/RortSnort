@@ -1,0 +1,42 @@
+award:
+  ga_id: GA4579
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: Dubbo West Preschool Activity
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2017-11-13'
+  publish_date: '2018-03-19'
+  start_date: '2018-01-01'
+  end_date: '2018-12-31'
+  value: 88000.0
+  variation_value: 88000.0
+  recipient_name: Dubbo West Preschool Incorporated
+  recipient_abn: '96047247955'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 176000.0
+revisions:
+- ga_version_id: GA4579-V1
+  ga_id: GA4579
+  publish_date: '2019-03-06'
+  value: 88000.0
+  reason: Increase of the grant value.
+- ga_version_id: GA4579-V2
+  ga_id: GA4579
+  publish_date: '2019-03-12'
+  value: 132000.0
+  reason: Extension to the grant term and increase of value.
+- ga_version_id: GA4579-V3
+  ga_id: GA4579
+  publish_date: '2019-03-18'
+  value: -132000.0
+  reason: Decrease of the grant value.

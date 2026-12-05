@@ -1,0 +1,44 @@
+award:
+  ga_id: GA215340
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Advancing the visualisation and quantification of nephrons with MRI.
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to characterise key components of nephrons, the glomeruli
+    and tubules, using magnetic resonance imaging without contrast agents, in combination
+    with Deep Learning and super-resolution techniques. Nephrons, the basic functional
+    unit of the kidney, are critical to the maintenance of the body’s homeostasis.
+    Their number and architecture are critical determinants of kidney function. The
+    expected outcomes are innovative semi-automated nephron visualisation and quantitation
+    tools that enable efficient renal phenotyping. Techniques tailored to widely accessible
+    preclinical research scanners are expected to accelerate research into genetic
+    and environmental factors affecting kidney microstructure in embryonic and post-natal
+    life.
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 485575.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA215340-V1
+  ga_id: GA215340
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215340-V2
+  ga_id: GA215340
+  publish_date: '2026-02-17'
+  value: null
+  reason: Variation to Grant

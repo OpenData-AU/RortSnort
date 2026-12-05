@@ -1,0 +1,45 @@
+award:
+  ga_id: GA253701
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Emerging Child and Maternal Priorities
+  sub_program: Emerging Child and Maternal Priorities
+  category: Indigenous Health
+  go_id: GO5524
+  selection_process: Closed Non-Competitive
+  purpose: Emerging Child and Maternal Priorities
+  approval_date: '2022-03-24'
+  publish_date: '2022-06-24'
+  start_date: '2022-06-20'
+  end_date: '2025-06-30'
+  value: 6093087.29
+  variation_value: 1493568.57
+  recipient_name: Charles Darwin University
+  recipient_abn: '54093513649'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7586655.86
+revisions:
+- ga_version_id: GA253701-V1
+  ga_id: GA253701
+  publish_date: '2022-10-10'
+  value: 70000.0
+  reason: Increase in funding
+- ga_version_id: GA253701-V2
+  ga_id: GA253701
+  publish_date: '2025-07-08'
+  value: 1423568.57
+  reason: Change to End Date
+- ga_version_id: GA253701-V3
+  ga_id: GA253701
+  publish_date: '2026-05-27'
+  value: 4270705.71
+  reason: Change to End Date
+- ga_version_id: GA253701-V4
+  ga_id: GA253701
+  publish_date: '2026-09-02'
+  value: -4270705.71
+  reason: Decrease in funding

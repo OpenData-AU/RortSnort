@@ -1,0 +1,31 @@
+award:
+  ga_id: GA32260
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian General Practice Training Program (AGPTP)
+  sub_program: Australian General Practice Training Program (AGPTP)
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: A postgraduate vocational training program for registrars wanting to pursue
+    a career in General Practice in Australia.
+  approval_date: '2018-06-19'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 17705693.01
+  variation_value: -508041.4
+  recipient_name: General Practice Training Tasmania Inc.
+  recipient_abn: '64297734572'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17197651.610000003
+revisions:
+- ga_version_id: GA32260-V1
+  ga_id: GA32260
+  publish_date: '2020-08-26'
+  value: -508041.4
+  reason: Decrease in funding

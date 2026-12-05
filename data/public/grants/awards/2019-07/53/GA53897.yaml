@@ -1,0 +1,68 @@
+award:
+  ga_id: GA53897
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 646871.07
+  variation_value: 2703941.37
+  recipient_name: Swan Hill Rural City Council
+  recipient_abn: '97435620016'
+  recipient_suburb: SWAN HILL
+  recipient_postcode: '3585'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3350812.44
+revisions:
+- ga_version_id: GA53897-V1
+  ga_id: GA53897
+  publish_date: '2019-11-18'
+  value: 9703.07
+  reason: Increase in funding
+- ga_version_id: GA53897-V2
+  ga_id: GA53897
+  publish_date: '2020-04-20'
+  value: 1344174.69
+  reason: Increase in funding
+- ga_version_id: GA53897-V3
+  ga_id: GA53897
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53897-V4
+  ga_id: GA53897
+  publish_date: '2022-04-11'
+  value: 687918.22
+  reason: Increase in funding
+- ga_version_id: GA53897-V5
+  ga_id: GA53897
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53897-V6
+  ga_id: GA53897
+  publish_date: '2023-03-23'
+  value: 722314.14
+  reason: Increase in funding
+- ga_version_id: GA53897-V7
+  ga_id: GA53897
+  publish_date: '2023-05-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53897-V8
+  ga_id: GA53897
+  publish_date: '2024-03-28'
+  value: -60168.75
+  reason: Decrease in funding

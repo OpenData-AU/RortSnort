@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32207
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 77000.0
+  variation_value: 72309.86
+  recipient_name: Multicultural Communities Council of Illawarra Incorporated
+  recipient_abn: '80144306350'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 149309.86
+revisions:
+- ga_version_id: GA32207-V1
+  ga_id: GA32207
+  publish_date: '2021-04-12'
+  value: 32333.52
+  reason: Increase in funding
+- ga_version_id: GA32207-V2
+  ga_id: GA32207
+  publish_date: '2021-05-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32207-V3
+  ga_id: GA32207
+  publish_date: '2022-05-03'
+  value: 38500.0
+  reason: Increase in funding
+- ga_version_id: GA32207-V4
+  ga_id: GA32207
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32207-V5
+  ga_id: GA32207
+  publish_date: '2023-07-07'
+  value: 1476.34
+  reason: Increase in funding

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA223964
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Health Multidisciplinary Training Programme
+  sub_program: Rural Health Multidisciplinary Training Programme
+  category: Public Health Services
+  go_id: GO4897
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Rural Health Multidisciplinary Training Programme  aims to increase
+    the rural health workforce by supporting universities to deliver quality medical,
+    multidisciplinary and dental training in rural communities and promote/encourage
+    rural careers
+  approval_date: '2021-12-24'
+  publish_date: '2022-03-28'
+  start_date: '2022-03-22'
+  end_date: '2023-12-31'
+  value: 831451.95
+  variation_value: 401374.68
+  recipient_name: University of Tasmania
+  recipient_abn: '30764374782'
+  recipient_suburb: SANDY BAY
+  recipient_postcode: '7005'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1232826.63
+revisions:
+- ga_version_id: GA223964-V1
+  ga_id: GA223964
+  publish_date: '2023-12-04'
+  value: 401374.68
+  reason: Increase in funding
+- ga_version_id: GA223964-V2
+  ga_id: GA223964
+  publish_date: '2024-03-28'
+  value: null
+  reason: Change to End Date

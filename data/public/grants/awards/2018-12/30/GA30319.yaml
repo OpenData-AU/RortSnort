@@ -1,0 +1,52 @@
+award:
+  ga_id: GA30319
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-09-25'
+  publish_date: '2018-12-24'
+  start_date: '2018-10-01'
+  end_date: '2019-06-30'
+  value: 79934.0
+  variation_value: 221217.32
+  recipient_name: Illawarra Retirement Trust
+  recipient_abn: '52000726536'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 301151.32
+revisions:
+- ga_version_id: GA30319-V1
+  ga_id: GA30319
+  publish_date: '2019-05-24'
+  value: 109243.12
+  reason: Change to Start Date
+- ga_version_id: GA30319-V2
+  ga_id: GA30319
+  publish_date: '2019-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA30319-V3
+  ga_id: GA30319
+  publish_date: '2020-08-26'
+  value: 55987.11
+  reason: Change to End Date
+- ga_version_id: GA30319-V4
+  ga_id: GA30319
+  publish_date: '2020-11-30'
+  value: 55987.09
+  reason: Increase in funding
+- ga_version_id: GA30319-V5
+  ga_id: GA30319
+  publish_date: '2020-12-11'
+  value: null
+  reason: Change to End Date

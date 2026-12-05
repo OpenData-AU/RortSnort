@@ -1,0 +1,50 @@
+award:
+  ga_id: GA55260
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 79633.62
+  variation_value: 173394.4
+  recipient_name: Wintringham
+  recipient_abn: '97007293478'
+  recipient_suburb: FLEMINGTON
+  recipient_postcode: '3031'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 253028.02
+revisions:
+- ga_version_id: GA55260-V1
+  ga_id: GA55260
+  publish_date: '2019-11-18'
+  value: 1194.5
+  reason: Increase in funding
+- ga_version_id: GA55260-V2
+  ga_id: GA55260
+  publish_date: '2020-03-19'
+  value: 165475.77
+  reason: Increase in funding
+- ga_version_id: GA55260-V3
+  ga_id: GA55260
+  publish_date: '2020-05-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55260-V4
+  ga_id: GA55260
+  publish_date: '2020-11-24'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA55260-V5
+  ga_id: GA55260
+  publish_date: '2020-11-24'
+  value: 6723.03
+  reason: Increase in funding

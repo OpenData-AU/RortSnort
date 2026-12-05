@@ -1,0 +1,59 @@
+award:
+  ga_id: GA138689
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: A Scalable and Adaptive-Resilient Blockchain
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3074
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to address the security and scalability challenges that
+    limit blockchain adoption. Existing blockchains do not scale and are vulnerable
+    to attacks (e.g. with a total loss of over US$1 billion in 2019). This project
+    expects to improve security by adaptively enforcing the currently broken security
+    assumptions, and to improve scalability by designing blockchains with high concurrency
+    via relaxed criteria on the ordering of transactions. The expected outcomes include
+    foundations and practical solutions for self-adaptive, secure and scalable blockchains.
+    The benefits of this would be improved confidence in and capacity for building
+    blockchain applications, which have a predicted value of over US$3.1 trillion
+    by 2030.
+  approval_date: '2020-11-24'
+  publish_date: '2020-11-25'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 408000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA138689-V1
+  ga_id: GA138689
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138689-V2
+  ga_id: GA138689
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138689-V3
+  ga_id: GA138689
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138689-V4
+  ga_id: GA138689
+  publish_date: '2024-04-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138689-V5
+  ga_id: GA138689
+  publish_date: '2024-08-20'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,53 @@
+award:
+  ga_id: GA55048
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Regional and Other Special Needs Building Fund
+  sub_program: Rural Regional and Other Special Needs Building Fund
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Competitive grants for the construction/upgrade of residential aged care
+    facilities in regional locations and/or for people from special needs groups,
+    supported, concessional, assisted or low means residents, where other funding
+    is not available.
+  approval_date: '2019-03-04'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-28'
+  end_date: '2020-03-30'
+  value: 3300000.0
+  variation_value: 0.0
+  recipient_name: May Shaw Health Centre Inc.
+  recipient_abn: '97442336082'
+  recipient_suburb: SWANSEA
+  recipient_postcode: '7190'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3300000.0
+revisions:
+- ga_version_id: GA55048-V1
+  ga_id: GA55048
+  publish_date: '2019-07-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55048-V2
+  ga_id: GA55048
+  publish_date: '2019-08-09'
+  value: 770000.0
+  reason: Increase in funding
+- ga_version_id: GA55048-V3
+  ga_id: GA55048
+  publish_date: '2021-01-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55048-V4
+  ga_id: GA55048
+  publish_date: '2021-07-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55048-V5
+  ga_id: GA55048
+  publish_date: '2021-09-09'
+  value: -770000.0
+  reason: Decrease in funding

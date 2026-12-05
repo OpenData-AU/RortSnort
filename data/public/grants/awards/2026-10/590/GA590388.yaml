@@ -1,0 +1,34 @@
+award:
+  ga_id: GA590388
+  uuid: null
+  agency: Department of Social Services
+  program: Information Linkages and Capacity building - Jurisdiction Based grants
+    - Transition Funding
+  sub_program: NDIS ILC JB Transition Funding
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To build individual capacity to live an ordinary life and to create opportunities
+    in the community to do so, and to help to drive the change required across all
+    parts of the community to ensure the inclusion of people with disability.
+  approval_date: '2019-05-01'
+  publish_date: '2026-10-22'
+  start_date: '2020-11-19'
+  end_date: '2022-06-30'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Department of Human Services
+  recipient_abn: '11525031744'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590388-V1
+  ga_id: GA590388
+  publish_date: '2026-10-22'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA52771.

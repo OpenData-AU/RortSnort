@@ -1,0 +1,35 @@
+award:
+  ga_id: GA107132
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 4800.0
+  variation_value: 2400.0
+  recipient_name: Bidyadanga Aboriginal Community La Grange Incorporated
+  recipient_abn: '91283538282'
+  recipient_suburb: LA GRANGE
+  recipient_postcode: '6725'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7200.0
+revisions:
+- ga_version_id: GA107132-V1
+  ga_id: GA107132
+  publish_date: '2021-02-11'
+  value: 2400.0
+  reason: Increase in funding
+- ga_version_id: GA107132-V2
+  ga_id: GA107132
+  publish_date: '2021-02-17'
+  value: null
+  reason: Change to End Date

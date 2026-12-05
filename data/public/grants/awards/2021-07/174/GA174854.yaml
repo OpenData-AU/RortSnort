@@ -1,0 +1,35 @@
+award:
+  ga_id: GA174854
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-06-02'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2021-09-30'
+  value: 194596.49
+  variation_value: 2459.59
+  recipient_name: Melba Support Services Inc.
+  recipient_abn: '39848842276'
+  recipient_suburb: LILYDALE
+  recipient_postcode: '3140'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 197056.08
+revisions:
+- ga_version_id: GA174854-V1
+  ga_id: GA174854
+  publish_date: '2022-03-22'
+  value: 2459.59
+  reason: Increase in funding
+- ga_version_id: GA174854-V2
+  ga_id: GA174854
+  publish_date: '2022-03-23'
+  value: null
+  reason: Decrease in funding

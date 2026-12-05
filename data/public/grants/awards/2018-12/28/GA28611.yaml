@@ -1,0 +1,48 @@
+award:
+  ga_id: GA28611
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: New entropy measures of short term signals for smart wearable devices
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to improve reliability and accuracy of wearable devices
+    by developing a new set of computationally efficient algorithms. Wearable devices
+    can be very effective in remote and continuous monitoring to detect short or bursty
+    anomalous events. Present devices are unable to detect such events effectively
+    due to limited capability in processing short length signal. This project will
+    provide computationally efficient algorithms for signal quality analysis and enhanced
+    feature extraction methods in resource constrained wearable devices. This will
+    improve the reliability and performance of wearable devices for adoption in intelligent
+    decision-making systems.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 351000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA28611-V1
+  ga_id: GA28611
+  publish_date: '2020-06-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28611-V2
+  ga_id: GA28611
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28611-V3
+  ga_id: GA28611
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

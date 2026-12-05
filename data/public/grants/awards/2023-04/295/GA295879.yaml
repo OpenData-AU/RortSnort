@@ -1,0 +1,35 @@
+award:
+  ga_id: GA295879
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO6043
+  selection_process: Closed Non-Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2023-03-10'
+  publish_date: '2023-04-20'
+  start_date: '2023-04-12'
+  end_date: '2026-06-01'
+  value: 130047.23
+  variation_value: 910330.57
+  recipient_name: Ngaanyatjarra Health Service (Aboriginal Corporation)
+  recipient_abn: '69635513283'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1040377.7999999999
+revisions:
+- ga_version_id: GA295879-V1
+  ga_id: GA295879
+  publish_date: '2023-08-01'
+  value: 910330.57
+  reason: Increase in funding
+- ga_version_id: GA295879-V2
+  ga_id: GA295879
+  publish_date: '2026-03-19'
+  value: null
+  reason: Change to End Date

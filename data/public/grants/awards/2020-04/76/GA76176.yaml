@@ -1,0 +1,39 @@
+award:
+  ga_id: GA76176
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Accelerating Commercialisation
+  sub_program: 'RehabSwift: A Customised Brain–ComputerInterface for Stroke Recovery'
+  category: Business Development
+  go_id: GO110
+  selection_process: Open Competitive
+  purpose: RehabSwift has developed an innovative brain–computer interface for recovery
+    of hand movement after stroke. This brain–computer interface adapts its parameter
+    to match each individual's unique timing patterns. Accelerating Commercialisation
+    support will make it possible to commercialise this state of the art technology,
+    which benefits millions of stroke survivors across the globe.
+  approval_date: '2020-03-03'
+  publish_date: '2020-04-29'
+  start_date: '2020-04-27'
+  end_date: '2026-02-28'
+  value: 159049.0
+  variation_value: 15400.0
+  recipient_name: REHABSWIFT PTY LTD
+  recipient_abn: '90627013432'
+  recipient_suburb: KENSINGTON GARDENS
+  recipient_postcode: '5068'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: 174449.0
+revisions:
+- ga_version_id: GA76176-V1
+  ga_id: GA76176
+  publish_date: '2021-05-18'
+  value: 15400.0
+  reason: Increase grant amount
+- ga_version_id: GA76176-V2
+  ga_id: GA76176
+  publish_date: '2021-08-03'
+  value: null
+  reason: Correct end date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA233282
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-28'
+  start_date: '2022-04-20'
+  end_date: '2022-06-30'
+  value: 11200.0
+  variation_value: 1200.0
+  recipient_name: Cypress View Lodge Limited
+  recipient_abn: '64164127539'
+  recipient_suburb: COLEAMBALLY
+  recipient_postcode: '2707'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12400.0
+revisions:
+- ga_version_id: GA233282-V1
+  ga_id: GA233282
+  publish_date: '2022-08-05'
+  value: 1200.0
+  reason: Increase in funding
+- ga_version_id: GA233282-V2
+  ga_id: GA233282
+  publish_date: '2022-09-13'
+  value: null
+  reason: Change to End Date

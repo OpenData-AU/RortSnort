@@ -1,0 +1,32 @@
+award:
+  ga_id: GA426251
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: NHT Small Grants
+  sub_program: NHT Small Grants
+  category: Farming
+  go_id: GO4745
+  selection_process: Open Competitive
+  purpose: To conserve, repair and replenish Australia?s natural capital infrastructure.
+    Funding will be spent on the environment, sustainable agriculture and natural
+    resources management.
+  approval_date: '2024-11-11'
+  publish_date: '2025-02-11'
+  start_date: '2025-02-06'
+  end_date: '2026-11-05'
+  value: 99978.0
+  variation_value: -41764.0
+  recipient_name: Shire of Derby-West Kimberley
+  recipient_abn: '99934203062'
+  recipient_suburb: DERBY
+  recipient_postcode: '6728'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 58214.0
+revisions:
+- ga_version_id: GA426251-V1
+  ga_id: GA426251
+  publish_date: '2026-10-22'
+  value: -41764.0
+  reason: Decrease in funding

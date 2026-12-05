@@ -1,0 +1,32 @@
+award:
+  ga_id: GA270897
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Aged Care Medication Management
+  sub_program: Supporting Medication Management in Residential Aged Care
+  category: Health Promotion and Prevention Programs
+  go_id: GO5666
+  selection_process: Demand Driven
+  purpose: Funding to address poor medication management in residential aged care
+    including improving linkages across settings through the use of electronic National
+    Residential Medication Charts and My Health Record
+  approval_date: '2022-09-07'
+  publish_date: '2022-10-28'
+  start_date: '2022-10-21'
+  end_date: '2023-10-05'
+  value: 19800.0
+  variation_value: null
+  recipient_name: Fronditha Care
+  recipient_abn: '71424124816'
+  recipient_suburb: MULGRAVE
+  recipient_postcode: '3170'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA270897-V1
+  ga_id: GA270897
+  publish_date: '2023-11-23'
+  value: null
+  reason: Change to End Date

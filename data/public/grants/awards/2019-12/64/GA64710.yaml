@@ -1,0 +1,59 @@
+award:
+  ga_id: GA64710
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Developing Adversary-Aware Classifiers for Android Malware Detection
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Smartphones have become increasingly ubiquitous in people’s everyday life.
+    However, it was reported that one in every five Android applications were actually
+    malware, considering that Android has taken 88% market share of mobile phones.
+    As an effective technique, machine learning has been widely adopted to detect
+    Android malware. However, recent work suggests that deliberately-crafted malware
+    makes machine learning ineffective. In this project, we propose to develop a series
+    of new techniques, such as 1) Android contextual analysis, 2) wrapper-based hill
+    climbing algorithm, and 3) ensemble learning, to solve this problem. The outcomes
+    will help Australia gain cutting edge technologies in adversarial machine learning
+    and mobile security.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 420000.0
+  variation_value: null
+  recipient_name: Swinburne University of Technology
+  recipient_abn: '13628586699'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3122
+  total_value: null
+revisions:
+- ga_version_id: GA64710-V1
+  ga_id: GA64710
+  publish_date: '2021-06-08'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64710-V2
+  ga_id: GA64710
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64710-V3
+  ga_id: GA64710
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64710-V4
+  ga_id: GA64710
+  publish_date: '2023-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64710-V5
+  ga_id: GA64710
+  publish_date: '2025-01-22'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA19551
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Northern Territory Jobs Package
+  sub_program: Northern Territory Jobs Package
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Northern Territory Jobs Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 743253.89
+  variation_value: 753659.44
+  recipient_name: Barkly Regional Council
+  recipient_abn: '32171281456'
+  recipient_suburb: TENNANT CREEK
+  recipient_postcode: 0860
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1496913.33
+revisions:
+- ga_version_id: GA19551-V1
+  ga_id: GA19551
+  publish_date: '2020-08-26'
+  value: 753659.44
+  reason: Change to End Date

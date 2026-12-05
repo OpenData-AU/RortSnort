@@ -1,0 +1,51 @@
+award:
+  ga_id: GA325886
+  uuid: null
+  agency: Department of Social Services
+  program: Problem Gambling
+  sub_program: Problem Gambling
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To offer targeted assistance for the delivery of financial counselling
+    to support people affected by problem gambling.
+  approval_date: '2022-09-14'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 748596.0
+  variation_value: 240187.49
+  recipient_name: Anglicare Tasmania Inc.
+  recipient_abn: '90979742836'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 988783.49
+revisions:
+- ga_version_id: GA325886-V1
+  ga_id: GA325886
+  publish_date: '2023-09-29'
+  value: 12726.14
+  reason: Increase in funding
+- ga_version_id: GA325886-V2
+  ga_id: GA325886
+  publish_date: '2023-11-17'
+  value: 61265.87
+  reason: Increase in funding
+- ga_version_id: GA325886-V3
+  ga_id: GA325886
+  publish_date: '2024-11-14'
+  value: 50629.73
+  reason: Increase in funding
+- ga_version_id: GA325886-V4
+  ga_id: GA325886
+  publish_date: '2025-07-17'
+  value: 102388.0
+  reason: Change to End Date
+- ga_version_id: GA325886-V5
+  ga_id: GA325886
+  publish_date: '2025-08-27'
+  value: 13177.75
+  reason: Increase in funding

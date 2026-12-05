@@ -1,0 +1,40 @@
+award:
+  ga_id: GA256526
+  uuid: null
+  agency: Department of Social Services
+  program: 4AP1 Community led prevention
+  sub_program: 4AP1 Community led prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community led prevention
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 263621.8
+  variation_value: 324092.65
+  recipient_name: The Social Policy Group
+  recipient_abn: '81158840325'
+  recipient_suburb: KINGSTON
+  recipient_postcode: '2604'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 587714.45
+revisions:
+- ga_version_id: GA256526-V1
+  ga_id: GA256526
+  publish_date: '2023-02-10'
+  value: 25949.61
+  reason: Increase in funding
+- ga_version_id: GA256526-V2
+  ga_id: GA256526
+  publish_date: '2023-06-09'
+  value: 263622.7
+  reason: Change to End Date
+- ga_version_id: GA256526-V3
+  ga_id: GA256526
+  publish_date: '2023-10-12'
+  value: 34520.34
+  reason: Increase in funding

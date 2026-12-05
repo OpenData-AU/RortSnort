@@ -1,0 +1,38 @@
+award:
+  ga_id: GA74213
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Recreation/Holiday Programs
+  sub_program: Recreation/Holiday Programs
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These aim to facilitate the integration and participation of people with
+    disability in recreation and leisure activities available in the community and
+    may enhance the capacity of mainstream organisations to provide for people with
+    disability.
+  approval_date: '2020-03-23'
+  publish_date: '2020-04-20'
+  start_date: '2020-04-15'
+  end_date: '2020-06-30'
+  value: 1022.48
+  variation_value: 4783.28
+  recipient_name: Langford Support Services Inc
+  recipient_abn: '99804549321'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5805.76
+revisions:
+- ga_version_id: GA74213-V1
+  ga_id: GA74213
+  publish_date: '2020-05-25'
+  value: 4783.28
+  reason: Increase in funding
+- ga_version_id: GA74213-V2
+  ga_id: GA74213
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

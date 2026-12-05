@@ -1,0 +1,40 @@
+award:
+  ga_id: GA278655
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: GO5304
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2022-09-21'
+  publish_date: '2023-01-15'
+  start_date: '2023-01-10'
+  end_date: '2027-06-30'
+  value: 5142610.0
+  variation_value: 438350.64999999997
+  recipient_name: Barwon Health
+  recipient_abn: '45877249165'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5580960.65
+revisions:
+- ga_version_id: GA278655-V1
+  ga_id: GA278655
+  publish_date: '2024-03-28'
+  value: 109579.29
+  reason: Increase in funding
+- ga_version_id: GA278655-V2
+  ga_id: GA278655
+  publish_date: '2025-06-05'
+  value: 150767.71
+  reason: Increase in funding
+- ga_version_id: GA278655-V3
+  ga_id: GA278655
+  publish_date: '2026-07-02'
+  value: 178003.65
+  reason: Increase in funding

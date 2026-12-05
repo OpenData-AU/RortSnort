@@ -1,0 +1,32 @@
+award:
+  ga_id: GA578403
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: One-off/Ad hoc
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2026-05-12'
+  publish_date: '2026-09-02'
+  start_date: '2026-07-22'
+  end_date: '2027-07-31'
+  value: 11065.99
+  variation_value: 309.85
+  recipient_name: Guide Dogs NSW/ACT
+  recipient_abn: '52000399744'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11375.84
+revisions:
+- ga_version_id: GA578403-V1
+  ga_id: GA578403
+  publish_date: '2026-11-27'
+  value: 309.85
+  reason: Increase in funding

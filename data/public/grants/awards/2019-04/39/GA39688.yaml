@@ -1,0 +1,31 @@
+award:
+  ga_id: GA39688
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Supporting Younger Veterans
+  sub_program: Supporting Younger Veterans
+  category: Veterans
+  go_id: GO1360
+  selection_process: Open Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements
+  approval_date: '2019-01-25'
+  publish_date: '2019-04-10'
+  start_date: '2019-03-25'
+  end_date: '2020-01-24'
+  value: 147516.73
+  variation_value: null
+  recipient_name: Team Rubicon Australia
+  recipient_abn: '44614474010'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA39688-V1
+  ga_id: GA39688
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

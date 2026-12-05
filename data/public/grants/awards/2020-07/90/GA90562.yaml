@@ -1,0 +1,45 @@
+award:
+  ga_id: GA90562
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Family Violence Training and Pilot
+  sub_program: Family Violence Training and Pilot
+  category: Public Health Services
+  go_id: GO3420
+  selection_process: Targeted or Restricted Competitive
+  purpose: Health Information Access & Counsel
+  approval_date: '2020-03-13'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-24'
+  end_date: '2022-06-30'
+  value: 1164594.2
+  variation_value: 1342000.0
+  recipient_name: Melbourne Primary Care Network Limited
+  recipient_abn: '93153323436'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2506594.2
+revisions:
+- ga_version_id: GA90562-V1
+  ga_id: GA90562
+  publish_date: '2022-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90562-V2
+  ga_id: GA90562
+  publish_date: '2022-11-09'
+  value: 1342000.0
+  reason: Increase in funding
+- ga_version_id: GA90562-V3
+  ga_id: GA90562
+  publish_date: '2022-12-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90562-V4
+  ga_id: GA90562
+  publish_date: '2025-06-18'
+  value: null
+  reason: Change to End Date

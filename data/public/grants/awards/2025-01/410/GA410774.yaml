@@ -1,0 +1,37 @@
+award:
+  ga_id: GA410774
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2024-12-05'
+  publish_date: '2025-01-03'
+  start_date: '2024-12-06'
+  end_date: '2026-11-30'
+  value: 946278.56
+  variation_value: -94435.61
+  recipient_name: Edge Early Education Proprietary Limited ATF Edge Early Education
+    Trust
+  recipient_abn: '96308425009'
+  recipient_suburb: Southport
+  recipient_postcode: '4215'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 851842.9500000001
+revisions:
+- ga_version_id: GA410774-V2
+  ga_id: GA410774
+  publish_date: '2025-01-15'
+  value: null
+  reason: Update to start dates of grant due to workplace instrument re-signing
+- ga_version_id: GA410774-V3
+  ga_id: GA410774
+  publish_date: '2026-10-08'
+  value: -94435.61
+  reason: Grant Agreement Cancellation - CCS Cancelled Provider

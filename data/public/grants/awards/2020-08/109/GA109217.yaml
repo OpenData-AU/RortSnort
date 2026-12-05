@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109217
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 24160.0
+  variation_value: 15440.0
+  recipient_name: Gulgong Hostel Association Inc.
+  recipient_abn: '12954086227'
+  recipient_suburb: GULGONG
+  recipient_postcode: '2852'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 39600.0
+revisions:
+- ga_version_id: GA109217-V1
+  ga_id: GA109217
+  publish_date: '2020-09-16'
+  value: 1680.0
+  reason: Increase in funding
+- ga_version_id: GA109217-V2
+  ga_id: GA109217
+  publish_date: '2021-02-11'
+  value: 13760.0
+  reason: Increase in funding
+- ga_version_id: GA109217-V3
+  ga_id: GA109217
+  publish_date: '2021-02-16'
+  value: null
+  reason: Change to End Date

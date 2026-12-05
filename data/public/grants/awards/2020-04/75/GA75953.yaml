@@ -1,0 +1,80 @@
+award:
+  ga_id: GA75953
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Regional Airline Network Support
+  sub_program: Provision of services on each RPT route as set out in the Grant Agreement
+  category: Transport
+  go_id: GO3880
+  selection_process: Closed Non-Competitive
+  purpose: To assist domestic commercial airlines operating services at the Regular
+    Public Transport (RPT) aviation safety standard to regional locations to maintain
+    a basic level of connectivity across their network of regional routes. The program
+    supports critical air services to connect regional Australia to freight, medical
+    testing, supplies and essential personnel.
+  approval_date: '2020-04-20'
+  publish_date: '2020-04-28'
+  start_date: '2020-03-28'
+  end_date: '2020-05-09'
+  value: 57600.0
+  variation_value: 370400.0
+  recipient_name: Eastern Air Services Pty Ltd
+  recipient_abn: '66601488242'
+  recipient_suburb: Port Macquarie
+  recipient_postcode: '2444'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 428000.0
+revisions:
+- ga_version_id: GA75953-V1
+  ga_id: GA75953
+  publish_date: '2020-05-06'
+  value: null
+  reason: Correction
+- ga_version_id: GA75953-V10
+  ga_id: GA75953
+  publish_date: '2022-06-20'
+  value: 30000.0
+  reason: Increased amount
+- ga_version_id: GA75953-V2
+  ga_id: GA75953
+  publish_date: '2020-05-14'
+  value: 67200.0
+  reason: Increase to end date and value
+- ga_version_id: GA75953-V3
+  ga_id: GA75953
+  publish_date: '2020-07-16'
+  value: 203385.34
+  reason: Increase to value, extension to end date
+- ga_version_id: GA75953-V4
+  ga_id: GA75953
+  publish_date: '2020-09-07'
+  value: null
+  reason: Correction to end date
+- ga_version_id: GA75953-V5
+  ga_id: GA75953
+  publish_date: '2020-10-13'
+  value: 210137.73
+  reason: Extension to end date, increase to value
+- ga_version_id: GA75953-V6
+  ga_id: GA75953
+  publish_date: '2021-04-21'
+  value: null
+  reason: Extension to end date
+- ga_version_id: GA75953-V7
+  ga_id: GA75953
+  publish_date: '2021-09-30'
+  value: null
+  reason: Extend end date.
+- ga_version_id: GA75953-V8
+  ga_id: GA75953
+  publish_date: '2022-01-06'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA75953-V9
+  ga_id: GA75953
+  publish_date: '2022-04-08'
+  value: -140323.07
+  reason: Decreased amount, extend end date

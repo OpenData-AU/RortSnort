@@ -1,0 +1,30 @@
+award:
+  ga_id: GA256498
+  uuid: null
+  agency: Department of Social Services
+  program: National Disability Advocacy Program non SACS
+  sub_program: National Disability Advocacy Program
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: National Disability Advocacy Program
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 66000.0
+  variation_value: 4978.71
+  recipient_name: Darwin Community Legal Service Incorporated
+  recipient_abn: '42840626724'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 70978.71
+revisions:
+- ga_version_id: GA256498-V1
+  ga_id: GA256498
+  publish_date: '2023-02-23'
+  value: 4978.71
+  reason: Increase in funding

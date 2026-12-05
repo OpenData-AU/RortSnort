@@ -1,0 +1,53 @@
+award:
+  ga_id: GA55601
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 10821.81
+  variation_value: 22649.65
+  recipient_name: Orbost Regional Health
+  recipient_abn: '13010280446'
+  recipient_suburb: ORBOST
+  recipient_postcode: '3888'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33471.46
+revisions:
+- ga_version_id: GA55601-V1
+  ga_id: GA55601
+  publish_date: '2019-11-01'
+  value: 162.33
+  reason: Increase in funding
+- ga_version_id: GA55601-V2
+  ga_id: GA55601
+  publish_date: '2020-04-20'
+  value: 11148.89
+  reason: Increase in funding
+- ga_version_id: GA55601-V3
+  ga_id: GA55601
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55601-V4
+  ga_id: GA55601
+  publish_date: '2021-01-28'
+  value: 11338.43
+  reason: Increase in funding
+- ga_version_id: GA55601-V5
+  ga_id: GA55601
+  publish_date: '2021-02-16'
+  value: null
+  reason: Change to End Date

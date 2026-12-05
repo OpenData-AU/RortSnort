@@ -1,0 +1,53 @@
+award:
+  ga_id: GA168160
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-20'
+  publish_date: '2021-06-01'
+  start_date: '2021-05-28'
+  end_date: '2022-06-30'
+  value: 110457.67
+  variation_value: 177683.49
+  recipient_name: Stryder Incorporated
+  recipient_abn: '22033281295'
+  recipient_suburb: HENLEY
+  recipient_postcode: '2111'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 288141.16
+revisions:
+- ga_version_id: GA168160-V1
+  ga_id: GA168160
+  publish_date: '2022-03-11'
+  value: 56280.59
+  reason: Increase in funding
+- ga_version_id: GA168160-V2
+  ga_id: GA168160
+  publish_date: '2022-05-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA168160-V3
+  ga_id: GA168160
+  publish_date: '2023-01-30'
+  value: 59657.45
+  reason: Increase in funding
+- ga_version_id: GA168160-V4
+  ga_id: GA168160
+  publish_date: '2023-03-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA168160-V5
+  ga_id: GA168160
+  publish_date: '2024-05-31'
+  value: 61745.45
+  reason: Change to End Date

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA102882
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-24'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 184199.67
+  variation_value: 32746.61
+  recipient_name: Guardian Community Early Learning Centres Pty Ltd
+  recipient_abn: '83116020887'
+  recipient_suburb: Bondi Junction
+  recipient_postcode: '2022'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3141
+  total_value: 216946.28000000003
+revisions:
+- ga_version_id: GA102882-V1
+  ga_id: GA102882
+  publish_date: '2020-09-01'
+  value: 24559.96
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA102882-V2
+  ga_id: GA102882
+  publish_date: '2020-09-07'
+  value: 122799.78
+  reason: Additional support payment eligibility
+- ga_version_id: GA102882-V3
+  ga_id: GA102882
+  publish_date: '2020-09-29'
+  value: 8186.65
+  reason: Two Week Extension Victoria
+- ga_version_id: GA102882-V4
+  ga_id: GA102882
+  publish_date: '2021-10-07'
+  value: -122799.78
+  reason: Change in Service Eligibility

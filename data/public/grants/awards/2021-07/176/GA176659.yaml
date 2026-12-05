@@ -1,0 +1,30 @@
+award:
+  ga_id: GA176659
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial assistance towards legal costs and related expenses
+  sub_program: Legal financial assistance
+  category: Legal Services
+  go_id: GO247
+  selection_process: Demand Driven
+  purpose: Legal financial assistance
+  approval_date: '2021-06-25'
+  publish_date: '2021-07-12'
+  start_date: '2021-06-29'
+  end_date: '2022-05-09'
+  value: 580800.0
+  variation_value: 100320.0
+  recipient_name: N/A
+  recipient_abn: null
+  recipient_suburb: N/A
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: 681120.0
+revisions:
+- ga_version_id: GA176659-V1
+  ga_id: GA176659
+  publish_date: '2022-01-20'
+  value: 100320.0
+  reason: Grant amount varied

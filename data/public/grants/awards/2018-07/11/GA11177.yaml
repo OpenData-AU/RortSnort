@@ -1,0 +1,73 @@
+award:
+  ga_id: GA11177
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 118394.36
+  variation_value: 284751.2
+  recipient_name: Tennant Creek Transport Incorporated
+  recipient_abn: '42167898644'
+  recipient_suburb: TENNANT CREEK
+  recipient_postcode: 0860
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 403145.56
+revisions:
+- ga_version_id: GA11177-V1
+  ga_id: GA11177
+  publish_date: '2018-11-21'
+  value: 8024.44
+  reason: Increase in funding
+- ga_version_id: GA11177-V2
+  ga_id: GA11177
+  publish_date: '2019-03-19'
+  value: 1896.29
+  reason: Increase in funding
+- ga_version_id: GA11177-V3
+  ga_id: GA11177
+  publish_date: '2020-08-26'
+  value: 134279.43
+  reason: Change to End Date
+- ga_version_id: GA11177-V4
+  ga_id: GA11177
+  publish_date: '2022-03-18'
+  value: 68228.65
+  reason: Increase in funding
+- ga_version_id: GA11177-V5
+  ga_id: GA11177
+  publish_date: '2022-05-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA11177-V6
+  ga_id: GA11177
+  publish_date: '2023-01-30'
+  value: 72322.39
+  reason: Increase in funding
+- ga_version_id: GA11177-V7
+  ga_id: GA11177
+  publish_date: '2023-03-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA11177-V8
+  ga_id: GA11177
+  publish_date: '2024-05-15'
+  value: 74853.67
+  reason: Change to End Date
+- ga_version_id: GA11177-V9
+  ga_id: GA11177
+  publish_date: '2024-09-26'
+  value: -74853.67
+  reason: Decrease in funding

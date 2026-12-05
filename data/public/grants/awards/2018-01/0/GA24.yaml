@@ -1,0 +1,31 @@
+award:
+  ga_id: GA24
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Portable brain scanner for early strokedetection and monitoring
+  category: Industry Innovation
+  go_id: GO999
+  selection_process: Open Competitive
+  purpose: The project will deliver a portable, non–invasive and non–ionising device
+    to support early on–site diagnosis and ongoing monitoring for stroke patients.
+  approval_date: '2017-12-04'
+  publish_date: '2018-01-02'
+  start_date: '2017-12-06'
+  end_date: '2020-12-05'
+  value: 2860000.0
+  variation_value: null
+  recipient_name: EMVISION MEDICAL DEVICES LTD
+  recipient_abn: '38620388230'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4001'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: WA 6009
+  total_value: null
+revisions:
+- ga_version_id: GA24-V1
+  ga_id: GA24
+  publish_date: '2020-09-10'
+  value: null
+  reason: Variation to extend end date

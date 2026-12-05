@@ -1,0 +1,61 @@
+award:
+  ga_id: GA406598
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Integrated Team Care PRG (prev CCSS)
+  sub_program: Integrated Team Care
+  category: Indigenous Health
+  go_id: GO6837
+  selection_process: Closed Non-Competitive
+  purpose: Integrated Team Care Program
+  approval_date: '2016-04-15'
+  publish_date: '2024-11-22'
+  start_date: '2016-07-01'
+  end_date: '2021-10-30'
+  value: 8125370.18
+  variation_value: 19028606.990000002
+  recipient_name: Darling Downs and West Moreton Primary Health Network Limited
+  recipient_abn: '51605975602'
+  recipient_suburb: TOOWOOMBA
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27153977.17
+revisions:
+- ga_version_id: GA406598-V1
+  ga_id: GA406598
+  publish_date: '2024-11-22'
+  value: 8617480.3
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406598-V2
+  ga_id: GA406598
+  publish_date: '2024-11-22'
+  value: -4206144.05
+  reason: Variation to reduce funding
+- ga_version_id: GA406598-V3
+  ga_id: GA406598
+  publish_date: '2024-11-22'
+  value: 2616137.3
+  reason: Variation to add funding
+- ga_version_id: GA406598-V4
+  ga_id: GA406598
+  publish_date: '2024-11-22'
+  value: 2192086.05
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406598-V5
+  ga_id: GA406598
+  publish_date: '2025-07-21'
+  value: 2244696.11
+  reason: Variation to add funding
+- ga_version_id: GA406598-V6
+  ga_id: GA406598
+  publish_date: '2025-08-05'
+  value: 5268027.16
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA406598-V7
+  ga_id: GA406598
+  publish_date: '2026-01-21'
+  value: 2296324.12
+  reason: Change to End Date

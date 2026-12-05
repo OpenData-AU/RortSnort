@@ -1,0 +1,45 @@
+award:
+  ga_id: GA1882
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Infrastructure, Equipment and Facilities
+  sub_program: Confocal and single molecule microscopes for systems microscopy
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to establish Australia’s first system microscopy facility
+    with dedicated live-cell confocal and single-molecule fluorescence microscopes.
+    In systems microscopy, the imaging workflow is automated so that large and unbiased
+    data sets of the spatiotemporal organisation of molecules and cells can be generated.
+    Combined with statistical and bioinformatics analyses, image-derived data provides
+    system-wide information that is not easily obtainable with other approaches. The
+    project will enable Australian researchers to image and analyse the full complexity
+    of biological systems, potentially transforming cell biology, drug development
+    and understanding the molecular basis of disease. It will also demonstrate how
+    the capacity of microscopy facilities can be enhanced and bias in imaging data
+    reduced by automating data acquisition and mining of image-based data.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2018-12-31'
+  value: 600000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA1882-V1
+  ga_id: GA1882
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA1882-V2
+  ga_id: GA1882
+  publish_date: '2021-10-19'
+  value: null
+  reason: Variation to Grant

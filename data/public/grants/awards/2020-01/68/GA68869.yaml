@@ -1,0 +1,36 @@
+award:
+  ga_id: GA68869
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Health Outreach
+  sub_program: Rural Health Outreach
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: To support the delivery of health outreach services in rural, regional
+    and remote Australia.
+  approval_date: '2019-10-30'
+  publish_date: '2020-01-06'
+  start_date: '2019-12-11'
+  end_date: '2021-06-30'
+  value: 450120.0
+  variation_value: -113410.0
+  recipient_name: Northern Territory of Australia
+  recipient_abn: '84085734992'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 336710.0
+revisions:
+- ga_version_id: GA68869-V1
+  ga_id: GA68869
+  publish_date: '2021-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA68869-V2
+  ga_id: GA68869
+  publish_date: '2021-06-23'
+  value: -113410.0
+  reason: Decrease in funding

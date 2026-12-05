@@ -1,0 +1,50 @@
+award:
+  ga_id: GA64075
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-11-29'
+  start_date: '2019-11-11'
+  end_date: '2020-06-30'
+  value: 110000.0
+  variation_value: 55824.99999999999
+  recipient_name: Coffs Harbour Home Modification & Maintenance Service Inc
+  recipient_abn: '13624760627'
+  recipient_suburb: COFFS HARBOUR
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 165825.0
+revisions:
+- ga_version_id: GA64075-V1
+  ga_id: GA64075
+  publish_date: '2020-04-20'
+  value: 225198.05
+  reason: Increase in funding
+- ga_version_id: GA64075-V2
+  ga_id: GA64075
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA64075-V3
+  ga_id: GA64075
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA64075-V4
+  ga_id: GA64075
+  publish_date: '2020-11-11'
+  value: -169374.15
+  reason: Decrease in funding
+- ga_version_id: GA64075-V5
+  ga_id: GA64075
+  publish_date: '2020-12-09'
+  value: null
+  reason: Change to End Date

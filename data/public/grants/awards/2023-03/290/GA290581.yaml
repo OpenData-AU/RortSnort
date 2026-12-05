@@ -1,0 +1,42 @@
+award:
+  ga_id: GA290581
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Suicide Prevention Initiatives
+  sub_program: Suicide Prevention Initiatives
+  category: Mental Health
+  go_id: GO5973
+  selection_process: One-off/Ad hoc
+  purpose: National Suicide Prevention activities funded under the National Suicide
+    Prevention Program (NSPP) for at-risk groups such as men, Indigenous people, people
+    in rural and remote Australia and those bereaved by suicide.
+  approval_date: '2023-02-23'
+  publish_date: '2023-03-24'
+  start_date: '2023-03-21'
+  end_date: '2025-06-30'
+  value: 825000.0
+  variation_value: 865890.58
+  recipient_name: MATES in Construction (AUST) Limited
+  recipient_abn: '99166347539'
+  recipient_suburb: SPRING HILL
+  recipient_postcode: '4004'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1690890.58
+revisions:
+- ga_version_id: GA290581-V1
+  ga_id: GA290581
+  publish_date: '2024-05-23'
+  value: 21090.58
+  reason: Increase in funding
+- ga_version_id: GA290581-V2
+  ga_id: GA290581
+  publish_date: '2025-05-01'
+  value: 275000.0
+  reason: Change to End Date
+- ga_version_id: GA290581-V3
+  ga_id: GA290581
+  publish_date: '2026-06-18'
+  value: 569800.0
+  reason: Change to End Date

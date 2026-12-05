@@ -1,0 +1,35 @@
+award:
+  ga_id: GA121456
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 3259600.0
+  variation_value: 1629800.0
+  recipient_name: Queensland Health
+  recipient_abn: '66329169412'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4001'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4889400.0
+revisions:
+- ga_version_id: GA121456-V1
+  ga_id: GA121456
+  publish_date: '2021-02-11'
+  value: 1629800.0
+  reason: Increase in funding
+- ga_version_id: GA121456-V2
+  ga_id: GA121456
+  publish_date: '2021-04-09'
+  value: null
+  reason: Change to End Date

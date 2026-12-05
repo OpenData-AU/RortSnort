@@ -1,0 +1,41 @@
+award:
+  ga_id: GA129854
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Individual Capacity Building Grant Round 2020-21
+  sub_program: Individual Capacity Building (ICB) - Information, Linkages and Capacity
+    Building (ILC) Grant Round 2020-21
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: To increase social and community participation for people with disability.
+  approval_date: '2020-08-17'
+  publish_date: '2020-10-20'
+  start_date: '2020-10-19'
+  end_date: '2022-06-30'
+  value: 487789.5
+  variation_value: 0.0
+  recipient_name: Hutt Street Centre
+  recipient_abn: '75055179354'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 487789.5
+revisions:
+- ga_version_id: GA129854-V1
+  ga_id: GA129854
+  publish_date: '2022-02-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA129854-V2
+  ga_id: GA129854
+  publish_date: '2022-11-01'
+  value: 331100.0
+  reason: Increase in funding
+- ga_version_id: GA129854-V3
+  ga_id: GA129854
+  publish_date: '2022-11-21'
+  value: -331100.0
+  reason: Decrease in funding

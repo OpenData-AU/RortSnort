@@ -1,0 +1,47 @@
+award:
+  ga_id: GA413092
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parent Support Services
+  sub_program: Children and Parent Support Services
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Provides funding to early intervention and prevention services and resources
+    that are aimed at improving children's development and wellbeing and supporting
+    the capacity of those in a parenting role.
+  approval_date: '2023-02-02'
+  publish_date: '2025-01-17'
+  start_date: '2025-01-01'
+  end_date: '2026-06-30'
+  value: 372823.9
+  variation_value: 469589.22
+  recipient_name: Unitingcare Queensland Limited
+  recipient_abn: '84675001493'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 842413.12
+revisions:
+- ga_version_id: GA413092-V1
+  ga_id: GA413092
+  publish_date: '2025-08-27'
+  value: 47983.93
+  reason: Increase in funding
+- ga_version_id: GA413092-V2
+  ga_id: GA413092
+  publish_date: '2026-01-14'
+  value: 222265.18
+  reason: Change to End Date
+- ga_version_id: GA413092-V3
+  ga_id: GA413092
+  publish_date: '2026-05-20'
+  value: 158760.85
+  reason: Change to End Date
+- ga_version_id: GA413092-V4
+  ga_id: GA413092
+  publish_date: '2026-09-24'
+  value: 40579.26
+  reason: Increase in funding

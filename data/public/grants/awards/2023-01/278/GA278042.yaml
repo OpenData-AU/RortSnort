@@ -1,0 +1,42 @@
+award:
+  ga_id: GA278042
+  uuid: null
+  agency: Department of Education
+  program: National Aboriginal and Torres Strait Islander Education Council
+  sub_program: National Aboriginal and Torres Strait Islander Education Council
+  category: Primary and Secondary Schools
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Support, through seed funding, the standing up of the National Aboriginal
+    and Torres Strait Islander Education Council (NATSIEC) as a new organisation.
+  approval_date: '2022-11-01'
+  publish_date: '2023-01-06'
+  start_date: '2022-12-23'
+  end_date: '2023-12-30'
+  value: 1162700.0
+  variation_value: 715000.0
+  recipient_name: South Australian Aboriginal Education and Training Consultative
+    Council (Aborigi
+  recipient_abn: '62886370371'
+  recipient_suburb: PORT ADELAIDE
+  recipient_postcode: '5015'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1877700.0
+revisions:
+- ga_version_id: GA278042-V1
+  ga_id: GA278042
+  publish_date: '2023-05-01'
+  value: 715000.0
+  reason: Increase in funding
+- ga_version_id: GA278042-V2
+  ga_id: GA278042
+  publish_date: '2023-07-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA278042-V3
+  ga_id: GA278042
+  publish_date: '2024-09-19'
+  value: null
+  reason: Change to End Date

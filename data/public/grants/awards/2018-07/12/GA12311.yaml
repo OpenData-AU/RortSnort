@@ -1,0 +1,38 @@
+award:
+  ga_id: GA12311
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 71063.89
+  variation_value: -62180.91
+  recipient_name: Kyogle District Care Connections Incorporated
+  recipient_abn: '87503797578'
+  recipient_suburb: KYOGLE
+  recipient_postcode: '2474'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8882.979999999996
+revisions:
+- ga_version_id: GA12311-V1
+  ga_id: GA12311
+  publish_date: '2018-09-28'
+  value: -62180.91
+  reason: Decrease in funding
+- ga_version_id: GA12311-V2
+  ga_id: GA12311
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to End Date

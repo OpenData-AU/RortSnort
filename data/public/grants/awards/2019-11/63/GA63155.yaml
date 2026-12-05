@@ -1,0 +1,35 @@
+award:
+  ga_id: GA63155
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Junior Doctor Training - Private Hospital Stream
+  sub_program: Junior Dr Training - Private Hospital Stream
+  category: Public Health Services
+  go_id: GO2337
+  selection_process: Open Competitive
+  purpose: Junior Dr Training - Private Hospital Stream
+  approval_date: '2019-09-27'
+  publish_date: '2019-11-21'
+  start_date: '2019-11-08'
+  end_date: '2023-03-31'
+  value: 16942028.13
+  variation_value: -8292850.45
+  recipient_name: Mercy Health and Aged Care Central Queensland Limited
+  recipient_abn: '34096724033'
+  recipient_suburb: ROCKHAMPTON
+  recipient_postcode: '4700'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8649177.68
+revisions:
+- ga_version_id: GA63155-V1
+  ga_id: GA63155
+  publish_date: '2021-06-09'
+  value: -8292850.45
+  reason: Decrease in funding
+- ga_version_id: GA63155-V2
+  ga_id: GA63155
+  publish_date: '2021-07-28'
+  value: null
+  reason: Change to End Date

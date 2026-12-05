@@ -1,0 +1,68 @@
+award:
+  ga_id: GA55046
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2019-04-05'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-28'
+  end_date: '2020-10-31'
+  value: 43972659.88
+  variation_value: 33201023.98
+  recipient_name: Department of Health & Human Services
+  recipient_abn: '74410330756'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 77173683.86
+revisions:
+- ga_version_id: GA55046-V1
+  ga_id: GA55046
+  publish_date: '2020-01-15'
+  value: 12174660.61
+  reason: Increase in funding
+- ga_version_id: GA55046-V2
+  ga_id: GA55046
+  publish_date: '2020-02-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55046-V3
+  ga_id: GA55046
+  publish_date: '2020-08-26'
+  value: -182361.86
+  reason: Decrease in funding
+- ga_version_id: GA55046-V4
+  ga_id: GA55046
+  publish_date: '2020-10-22'
+  value: 1320459.44
+  reason: Increase in funding
+- ga_version_id: GA55046-V5
+  ga_id: GA55046
+  publish_date: '2020-11-25'
+  value: 8602813.79
+  reason: Increase in funding
+- ga_version_id: GA55046-V6
+  ga_id: GA55046
+  publish_date: '2020-11-27'
+  value: -101572.4
+  reason: Decrease in funding
+- ga_version_id: GA55046-V7
+  ga_id: GA55046
+  publish_date: '2020-12-02'
+  value: 0.01
+  reason: '-'
+- ga_version_id: GA55046-V8
+  ga_id: GA55046
+  publish_date: '2021-06-09'
+  value: 11387024.39
+  reason: Increase in funding

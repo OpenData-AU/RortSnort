@@ -1,0 +1,33 @@
+award:
+  ga_id: GA319874
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre Based Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-06-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2024-07-31'
+  value: 2328135.26
+  variation_value: 2409619.99
+  recipient_name: Omnicare Alliance Ltd.
+  recipient_abn: '55611814003'
+  recipient_suburb: PORT MACQUARIE
+  recipient_postcode: '2444'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4737755.25
+revisions:
+- ga_version_id: GA319874-V1
+  ga_id: GA319874
+  publish_date: '2024-05-17'
+  value: 2409619.99
+  reason: Change to End Date

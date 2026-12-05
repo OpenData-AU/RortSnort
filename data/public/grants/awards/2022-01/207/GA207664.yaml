@@ -1,0 +1,40 @@
+award:
+  ga_id: GA207664
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Emerging Child and Maternal Priorities
+  sub_program: Emerging Child and Maternal Priorities
+  category: Indigenous Health
+  go_id: GO5183
+  selection_process: Closed Non-Competitive
+  purpose: Emerging Child and Maternal Priorities
+  approval_date: '2021-11-19'
+  publish_date: '2022-01-04'
+  start_date: '2022-01-01'
+  end_date: '2024-06-30'
+  value: 4730000.0
+  variation_value: 102025.0
+  recipient_name: Central Australian Aboriginal Congress Aboriginal Corporation
+  recipient_abn: '76210591710'
+  recipient_suburb: THE GAP
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4832025.0
+revisions:
+- ga_version_id: GA207664-V1
+  ga_id: GA207664
+  publish_date: '2024-05-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA207664-V2
+  ga_id: GA207664
+  publish_date: '2025-02-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA207664-V3
+  ga_id: GA207664
+  publish_date: '2025-07-30'
+  value: 102025.0
+  reason: Increase in funding

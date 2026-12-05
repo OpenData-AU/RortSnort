@@ -1,0 +1,44 @@
+award:
+  ga_id: GA268671
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Fast, lightweight and live nanopore sequencing analysis
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to address limitations in nanopore sequencing (latest
+    emerging technology in genomics) by applying advanced computational methods. This
+    project expects to create new knowledge in bioinformatics and computer science
+    through innovative approaches that leverage the live data streaming capability
+    of nanopore devices to deliver results rapidly, or in real-time. Expected outcomes
+    include improved, highly efficient analysis methods and designs for future creation
+    of custom computer hardware for nanopore analysis. This will facilitate widespread
+    adoption of nanopore technology in bioscience research and applied domains (health,
+    agriculture, ecology, biosecurity and forensics), including for portable in-the-field
+    applications.
+  approval_date: '2022-09-29'
+  publish_date: '2022-10-05'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 453913.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA268671-V1
+  ga_id: GA268671
+  publish_date: '2023-01-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA268671-V2
+  ga_id: GA268671
+  publish_date: '2026-03-24'
+  value: null
+  reason: Variation to Grant

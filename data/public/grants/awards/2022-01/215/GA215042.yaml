@@ -1,0 +1,44 @@
+award:
+  ga_id: GA215042
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Proppant transport in non-Darcy fracture flow for reservoir integrity/yield
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: Hydro-fracking of a typical gas well in Australia consumes around 3000
+    tonnes of proppants to keep open the created fractures, costing over $1.5 million.
+    This project investigates proppant transport behaviour in non-Darcy turbulent
+    flow during fracking of underground reservoir rock by combining Hele-Shaw-cell
+    experiments with Particle Image Velocimetry and conceptual/numeric modelling.
+    The generating advanced proppant transport knowledge is expected to be more accurate
+    than laminar flow-based theories currently relied on. Expected outcomes include
+    more efficient/safer proppant-assisted fracking strategies to reduce wasteful
+    proppant disposition and inform industry/government management of fracking based
+    on the reservoir geological features.
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 270041.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA215042-V1
+  ga_id: GA215042
+  publish_date: '2023-05-30'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215042-V2
+  ga_id: GA215042
+  publish_date: '2025-03-25'
+  value: null
+  reason: Variation to Grant

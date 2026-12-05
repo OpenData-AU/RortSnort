@@ -1,0 +1,37 @@
+award:
+  ga_id: GA55448
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO4288
+  selection_process: Closed Non-Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2019-03-05'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-10'
+  end_date: '2021-06-30'
+  value: 5041788.4
+  variation_value: 2520894.2
+  recipient_name: Wesley Community Services Limited
+  recipient_abn: '42164655145'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7562682.600000001
+revisions:
+- ga_version_id: GA55448-V1
+  ga_id: GA55448
+  publish_date: '2021-02-26'
+  value: 2520894.2
+  reason: Increase in funding
+- ga_version_id: GA55448-V2
+  ga_id: GA55448
+  publish_date: '2021-06-01'
+  value: null
+  reason: Change to End Date

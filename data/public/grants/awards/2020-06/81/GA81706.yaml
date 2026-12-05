@@ -1,0 +1,31 @@
+award:
+  ga_id: GA81706
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial assistance towards legal costs and related expenses
+  sub_program: Financial Assistance
+  category: Legal Services
+  go_id: GO247
+  selection_process: Demand Driven
+  purpose: Financial Assistance
+  approval_date: '2020-05-24'
+  publish_date: '2020-06-03'
+  start_date: '2020-05-29'
+  end_date: '2020-10-21'
+  value: 46700.0
+  variation_value: null
+  recipient_name: N/A
+  recipient_abn: null
+  recipient_suburb: N/A
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: null
+revisions:
+- ga_version_id: GA81706-V1
+  ga_id: GA81706
+  publish_date: '2020-11-13'
+  value: null
+  reason: Grant variation was approved by the department and signed by the grantee
+    to extend the grant end date because matter is ongoing.

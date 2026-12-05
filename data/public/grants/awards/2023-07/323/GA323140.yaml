@@ -1,0 +1,31 @@
+award:
+  ga_id: GA323140
+  uuid: null
+  agency: Department of Defence
+  program: Department of Defence Departmental Program 2.1
+  sub_program: Skilling Australia's Defence Industry
+  category: Defence
+  go_id: GO4147
+  selection_process: Open Non-competitive
+  purpose: A Skilling Australia's Defence Industry Grants Program grant was awarded
+    to provide Technical and Trade Skills training (TTS).
+  approval_date: '2023-07-05'
+  publish_date: '2023-07-12'
+  start_date: '2023-07-10'
+  end_date: '2025-03-18'
+  value: 33528.0
+  variation_value: 496.1
+  recipient_name: ATHENA ARTIFICIAL INTELLIGENCE PTY LTD
+  recipient_abn: '15642024404'
+  recipient_suburb: MURARRIE
+  recipient_postcode: '4172'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4172
+  total_value: 34024.1
+revisions:
+- ga_version_id: GA323140-V1
+  ga_id: GA323140
+  publish_date: '2023-08-04'
+  value: 496.1
+  reason: Increase in grant value

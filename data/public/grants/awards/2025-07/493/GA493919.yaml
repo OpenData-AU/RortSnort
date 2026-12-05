@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493919
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home or community general respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 975041.06
+  variation_value: 35337.97
+  recipient_name: Cooma Challenge Limited
+  recipient_abn: '16060284460'
+  recipient_suburb: COOMA
+  recipient_postcode: '2630'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1010379.03
+revisions:
+- ga_version_id: GA493919-V1
+  ga_id: GA493919
+  publish_date: '2026-01-29'
+  value: 21375.36
+  reason: Increase in funding
+- ga_version_id: GA493919-V2
+  ga_id: GA493919
+  publish_date: '2026-11-27'
+  value: 13962.61
+  reason: Increase in funding

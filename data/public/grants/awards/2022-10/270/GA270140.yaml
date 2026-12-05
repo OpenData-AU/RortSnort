@@ -1,0 +1,43 @@
+award:
+  ga_id: GA270140
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Computational Design of Defect-Free Additive Manufactured Ceramic Structure
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: Despite its importance and potential, ceramic additive manufacturing (AM)
+    is facing significant challenge for its inherent material characteristics prone
+    to shrinkage and fracture during fabrication process. This project aims to fill
+    a knowledge gap by developing a new computational design framework for a commonly-used
+    indirect AM process. It will address a range of AM issues, such as residual stress/distortion,
+    cracks, and uncertainty in a nondeterministic context. The study is expected to
+    establish novel design methodologies for ceramic AM with process modelling, robust/reliable
+    optimisation, and fracture-based design. It will provide ceramic industry with
+    a new framework for biomedical, aerospace and mechanical applications.
+  approval_date: '2022-10-18'
+  publish_date: '2022-10-19'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 448354.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '2753'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2753
+  total_value: null
+revisions:
+- ga_version_id: GA270140-V1
+  ga_id: GA270140
+  publish_date: '2023-01-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA270140-V2
+  ga_id: GA270140
+  publish_date: '2023-10-04'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA55202
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 61246.86
+  variation_value: -30164.079999999998
+  recipient_name: Murrindindi Shire Council
+  recipient_abn: '83600647004'
+  recipient_suburb: ALEXANDRA
+  recipient_postcode: '3714'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 31082.780000000002
+revisions:
+- ga_version_id: GA55202-V1
+  ga_id: GA55202
+  publish_date: '2019-11-18'
+  value: 918.7
+  reason: Increase in funding
+- ga_version_id: GA55202-V2
+  ga_id: GA55202
+  publish_date: '2019-12-16'
+  value: -31082.78
+  reason: Decrease in funding

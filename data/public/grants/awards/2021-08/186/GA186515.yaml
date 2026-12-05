@@ -1,0 +1,35 @@
+award:
+  ga_id: GA186515
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Prevention and Early Intervention
+  sub_program: Drug and Alcohol - Prevention and Early Intervention
+  category: Addiction and Substance Abuse
+  go_id: GO4901
+  selection_process: Closed Non-Competitive
+  purpose: Prevention and Early Intervention
+  approval_date: '2021-07-21'
+  publish_date: '2021-08-19'
+  start_date: '2021-08-18'
+  end_date: '2022-06-30'
+  value: 1650000.0
+  variation_value: 1650000.0
+  recipient_name: Hello Sunday Morning
+  recipient_abn: '82145512125'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3300000.0
+revisions:
+- ga_version_id: GA186515-V1
+  ga_id: GA186515
+  publish_date: '2022-05-18'
+  value: 1650000.0
+  reason: Increase in funding
+- ga_version_id: GA186515-V2
+  ga_id: GA186515
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date

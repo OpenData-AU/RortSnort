@@ -1,0 +1,48 @@
+award:
+  ga_id: GA299693
+  uuid: null
+  agency: Department of Social Services
+  program: Community-led Local Partners Transition Project
+  sub_program: Local Partners Transition Project
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The purpose of the Local Partners Transition Project grant opportunity
+    is to provide continued support in former Cashless Debit Card (CDC) sites to assist
+    income support recipients transitioning off the CDC or onto Voluntary Income Management
+    (VIM).
+  approval_date: '2023-03-24'
+  publish_date: '2023-05-08'
+  start_date: '2023-05-05'
+  end_date: '2024-06-30'
+  value: 408711.09
+  variation_value: 7084.33
+  recipient_name: Shire of Coolgardie
+  recipient_abn: '89883388617'
+  recipient_suburb: KAMBALDA
+  recipient_postcode: '6442'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 415795.42000000004
+revisions:
+- ga_version_id: GA299693-V1
+  ga_id: GA299693
+  publish_date: '2024-08-19'
+  value: 272474.06
+  reason: Change to End Date
+- ga_version_id: GA299693-V2
+  ga_id: GA299693
+  publish_date: '2024-11-20'
+  value: 7084.33
+  reason: Increase in funding
+- ga_version_id: GA299693-V3
+  ga_id: GA299693
+  publish_date: '2025-04-28'
+  value: 272474.06
+  reason: Change to End Date
+- ga_version_id: GA299693-V4
+  ga_id: GA299693
+  publish_date: '2025-07-08'
+  value: -544948.12
+  reason: Decrease in funding

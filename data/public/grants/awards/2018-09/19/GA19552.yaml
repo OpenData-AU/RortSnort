@@ -1,0 +1,35 @@
+award:
+  ga_id: GA19552
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: New Directions - Expansion
+  sub_program: New Directions - Expansion
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: New Directions - Expansion
+  approval_date: '2018-05-28'
+  publish_date: '2018-09-03'
+  start_date: '2018-06-18'
+  end_date: '2018-12-31'
+  value: 259104.6
+  variation_value: -23554.96
+  recipient_name: Aboriginal Health Council of Western Australia
+  recipient_abn: '48114220478'
+  recipient_suburb: HIGHGATE
+  recipient_postcode: '6003'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 235549.64
+revisions:
+- ga_version_id: GA19552-V1
+  ga_id: GA19552
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA19552-V2
+  ga_id: GA19552
+  publish_date: '2018-11-21'
+  value: -23554.96
+  reason: Decrease in funding

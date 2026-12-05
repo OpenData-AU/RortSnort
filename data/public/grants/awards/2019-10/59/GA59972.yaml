@@ -1,0 +1,50 @@
+award:
+  ga_id: GA59972
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-25'
+  start_date: '2019-10-17'
+  end_date: '2020-06-30'
+  value: 167211.0
+  variation_value: 84859.59
+  recipient_name: Westmont Aged Care Services Limited
+  recipient_abn: '87112051457'
+  recipient_suburb: BARANDUDA
+  recipient_postcode: '3691'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 252070.59
+revisions:
+- ga_version_id: GA59972-V1
+  ga_id: GA59972
+  publish_date: '2020-04-20'
+  value: 342323.55
+  reason: Increase in funding
+- ga_version_id: GA59972-V2
+  ga_id: GA59972
+  publish_date: '2020-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA59972-V3
+  ga_id: GA59972
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA59972-V4
+  ga_id: GA59972
+  publish_date: '2020-11-11'
+  value: -257465.06
+  reason: Decrease in funding
+- ga_version_id: GA59972-V5
+  ga_id: GA59972
+  publish_date: '2020-12-09'
+  value: null
+  reason: Change to End Date

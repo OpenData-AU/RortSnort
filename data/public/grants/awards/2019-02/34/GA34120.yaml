@@ -1,0 +1,45 @@
+award:
+  ga_id: GA34120
+  uuid: null
+  agency: National Blood Authority
+  program: National Blood Sector Research and Development Program
+  sub_program: Patient Blood Management Project Grant:Deferred Cord Clamping to Reduce
+    Need for Neonatal Blood Transfusion
+  category: Medical Research
+  go_id: GO1155
+  selection_process: Targeted or Restricted Competitive
+  purpose: "This study aims to utilise the existing Australian Placental Transfusion
+    Study (APTS) dataset and collect additional data from all APTS sites to determine
+    whether, after adjustment for prior risk factors (gestation, birth weight, etc),
+    the:\r\n \r\n1) timing of cord clamping, and APTS group allocation predicts the
+    number of blood tests and calculated cumulative sample volume throughout hospital
+    stay;\r\n \r\n2) average haemoglobin in the first week and each subsequent week
+    predicts calculated cumulative sample volume throughout the hospital stay; and\r\n3)
+    cumulative sample volume (independent of APTS group allocation and time to cord
+    clamping) predicts the likelihood of an infant receiving a red cell transfusion
+    and the time to first transfusion (if given)."
+  approval_date: '2018-10-26'
+  publish_date: '2019-02-20'
+  start_date: '2018-12-24'
+  end_date: '2020-03-31'
+  value: 161151.1
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: Camperdown
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA34120-V1
+  ga_id: GA34120
+  publish_date: '2021-07-26'
+  value: null
+  reason: in the process of a variation to the funding agreement
+- ga_version_id: GA34120-V2
+  ga_id: GA34120
+  publish_date: '2023-04-26'
+  value: null
+  reason: Delays due to Covid-19

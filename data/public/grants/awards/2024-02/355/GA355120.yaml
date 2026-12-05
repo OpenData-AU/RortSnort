@@ -1,0 +1,37 @@
+award:
+  ga_id: GA355120
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: ART Storage Funding Program
+  sub_program: Providing eligible cryostorage services to eligible patients
+  category: Reproductive Health
+  go_id: GO6427
+  selection_process: Demand Driven
+  purpose: "The Assisted Reproductive Technology (ART) Storage Funding Program aims
+    to reduce eligible patients' costs for preserving eggs, sperm, or embryos through
+    cryostorage (freezing). The purpose of this program is to support patients from
+    two population groups who face extra costs associated with fertility preservation:\r\n\r\npeople
+    who require fertility treatment, including fertility preservation, due to a cancer
+    diagnosis, and\r\npeople at risk of passing on genetic conditions who have undergone
+    pre-implantation genetic testing funded by the Medicare Benefit Schedule (MBS),
+    as described in MBS items 13207, 73384, 73385, 73386 or 73387."
+  approval_date: '2024-01-22'
+  publish_date: '2024-02-01'
+  start_date: '2024-01-30'
+  end_date: '2027-06-30'
+  value: 71400.0
+  variation_value: 152700.0
+  recipient_name: TasIVF
+  recipient_abn: '77122826939'
+  recipient_suburb: Hobart
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 224100.0
+revisions:
+- ga_version_id: GA355120-V1
+  ga_id: GA355120
+  publish_date: '2025-03-21'
+  value: 152700.0
+  reason: Increase Funding

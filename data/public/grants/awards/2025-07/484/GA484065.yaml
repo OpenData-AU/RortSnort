@@ -1,0 +1,32 @@
+award:
+  ga_id: GA484065
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 49004.14
+  variation_value: 1074.31
+  recipient_name: Baralaba Community Aged Care Association Inc
+  recipient_abn: '89133974241'
+  recipient_suburb: BARALABA
+  recipient_postcode: '4702'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 50078.45
+revisions:
+- ga_version_id: GA484065-V1
+  ga_id: GA484065
+  publish_date: '2026-02-04'
+  value: 1074.31
+  reason: Increase in funding

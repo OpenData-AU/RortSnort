@@ -1,0 +1,32 @@
+award:
+  ga_id: GA188483
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: GO4595
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2021-07-01'
+  publish_date: '2021-09-13'
+  start_date: '2021-09-09'
+  end_date: '2024-06-30'
+  value: 33132.0
+  variation_value: -23122.0
+  recipient_name: The Lake Primary School
+  recipient_abn: '67326859398'
+  recipient_suburb: CABARITA
+  recipient_postcode: '3505'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10010.0
+revisions:
+- ga_version_id: GA188483-V1
+  ga_id: GA188483
+  publish_date: '2023-03-14'
+  value: -23122.0
+  reason: Decrease in funding

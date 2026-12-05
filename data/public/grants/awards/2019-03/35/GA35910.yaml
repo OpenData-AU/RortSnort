@@ -1,0 +1,45 @@
+award:
+  ga_id: GA35910
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Supply of Overseas Trained Doctors
+  sub_program: Supply of Overseas Trained Doctors
+  category: Public Health Services
+  go_id: GO1961
+  selection_process: Closed Non-Competitive
+  purpose: Supply of Overseas Trained Doctors
+  approval_date: '2019-01-15'
+  publish_date: '2019-03-18'
+  start_date: '2019-03-07'
+  end_date: '2022-06-30'
+  value: 4514400.0
+  variation_value: 1435676.0
+  recipient_name: General Practice Workforce Inc
+  recipient_abn: '33922612254'
+  recipient_suburb: LAUNCESTON
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5950076.0
+revisions:
+- ga_version_id: GA35910-V1
+  ga_id: GA35910
+  publish_date: '2021-07-28'
+  value: 1309000.0
+  reason: Increase in funding
+- ga_version_id: GA35910-V2
+  ga_id: GA35910
+  publish_date: '2021-09-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA35910-V3
+  ga_id: GA35910
+  publish_date: '2023-08-28'
+  value: 126676.0
+  reason: Increase in funding
+- ga_version_id: GA35910-V4
+  ga_id: GA35910
+  publish_date: '2023-10-03'
+  value: null
+  reason: Change to End Date

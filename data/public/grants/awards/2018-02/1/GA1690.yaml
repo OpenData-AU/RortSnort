@@ -1,0 +1,49 @@
+award:
+  ga_id: GA1690
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Heavy Vehicle Safety Initiative
+  sub_program: To deliver implementable, value-for-money projects that deliver tangible
+    improvements to heavy vehicle safety.
+  category: Transport
+  go_id: null
+  selection_process: Open Competitive
+  purpose: To provide funding to the National Heavy Vehicle Regulator to implement
+    safety initiatives with the aim of improving safety for heavy vehicle industry
+    and other road users.
+  approval_date: '2016-04-13'
+  publish_date: '2018-02-20'
+  start_date: '2016-10-18'
+  end_date: '2020-06-30'
+  value: 17151200.0
+  variation_value: 29951800.0
+  recipient_name: National Heavy Vehicle Regulator
+  recipient_abn: '48557596718'
+  recipient_suburb: Newstead
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47103000.0
+revisions:
+- ga_version_id: GA1690-V1
+  ga_id: GA1690
+  publish_date: '2019-01-11'
+  value: -1559200.0
+  reason: incorrect value
+- ga_version_id: GA1690-V2
+  ga_id: GA1690
+  publish_date: '2020-07-09'
+  value: 1439000.0
+  reason: Change to the value of the agreement
+- ga_version_id: GA1690-V3
+  ga_id: GA1690
+  publish_date: '2020-07-10'
+  value: 16657000.0
+  reason: Increase to value of agreement and extension of the agreement term
+- ga_version_id: GA1690-V4
+  ga_id: GA1690
+  publish_date: '2023-01-05'
+  value: 13415000.0
+  reason: Increase grant value and project end date

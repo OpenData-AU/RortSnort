@@ -1,0 +1,38 @@
+award:
+  ga_id: GA364
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Recreation/Holiday Programs
+  sub_program: Recreation/Holiday Programs
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These aim to facilitate the integration and participation of people with
+    disability in recreation and leisure activities available in the community and
+    may enhance the capacity of mainstream organisations to provide for people with
+    disability.
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 16948.14
+  variation_value: 28760.059999999998
+  recipient_name: Access Recreation Inc
+  recipient_abn: '58616549788'
+  recipient_suburb: WEST ROCKHAMPTON
+  recipient_postcode: '4700'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 45708.2
+revisions:
+- ga_version_id: GA364-V1
+  ga_id: GA364
+  publish_date: '2018-03-02'
+  value: 2136.3
+  reason: GST
+- ga_version_id: GA364-V2
+  ga_id: GA364
+  publish_date: '2020-08-26'
+  value: 26623.76
+  reason: Change to End Date

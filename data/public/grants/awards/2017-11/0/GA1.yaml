@@ -1,0 +1,33 @@
+award:
+  ga_id: GA1
+  uuid: null
+  agency: Department of Foreign Affairs and Trade
+  program: Australia-China Council
+  sub_program: Australia-China Council 40th Anniversary Project
+  category: Public Diplomacy
+  go_id: GO29
+  selection_process: Open Competitive
+  purpose: This project is to highlight the forty years of activities and achievements
+    of the Australia-China Council and its unique contribution to Australia-China
+    relations.
+  approval_date: '2017-11-06'
+  publish_date: '2017-11-24'
+  start_date: '2017-11-08'
+  end_date: '2018-11-08'
+  value: 44967.79
+  variation_value: 8138.0
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '0200'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 53105.79
+revisions:
+- ga_version_id: GA1-V1
+  ga_id: GA1
+  publish_date: '2018-08-24'
+  value: 8138.0
+  reason: Additional funding was provided to cover extra printing costs for the publication
+    to allow for extra pages (Chinese translation, etc).

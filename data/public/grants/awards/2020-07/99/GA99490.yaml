@@ -1,0 +1,38 @@
+award:
+  ga_id: GA99490
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 22837.5
+  variation_value: 4060.0
+  recipient_name: Learning Matters Pty Ltd Atf Being 3
+  recipient_abn: '70946020330'
+  recipient_suburb: Mount Waverley
+  recipient_postcode: '3149'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3175
+  total_value: 26897.5
+revisions:
+- ga_version_id: GA99490-V1
+  ga_id: GA99490
+  publish_date: '2020-09-01'
+  value: 3045.0
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA99490-V2
+  ga_id: GA99490
+  publish_date: '2020-09-29'
+  value: 1015.0
+  reason: Two Week Extension Victoria

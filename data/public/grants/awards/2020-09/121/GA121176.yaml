@@ -1,0 +1,40 @@
+award:
+  ga_id: GA121176
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 MH - Add Gaps Serv for Vul Pop
+  sub_program: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  category: Mental Health
+  go_id: GO5145
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  approval_date: '2020-08-11'
+  publish_date: '2020-09-07'
+  start_date: '2020-09-04'
+  end_date: '2021-12-31'
+  value: 4075437.38
+  variation_value: 1147511.95
+  recipient_name: Gippsland Health Network Limited
+  recipient_abn: '52155514702'
+  recipient_suburb: MOE
+  recipient_postcode: '3825'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5222949.33
+revisions:
+- ga_version_id: GA121176-V1
+  ga_id: GA121176
+  publish_date: '2021-09-06'
+  value: 1147511.95
+  reason: Increase in funding
+- ga_version_id: GA121176-V2
+  ga_id: GA121176
+  publish_date: '2021-09-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA121176-V3
+  ga_id: GA121176
+  publish_date: '2021-12-09'
+  value: null
+  reason: Increase in funding

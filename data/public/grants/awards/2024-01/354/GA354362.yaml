@@ -1,0 +1,40 @@
+award:
+  ga_id: GA354362
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-13'
+  publish_date: '2024-01-23'
+  start_date: '2024-01-17'
+  end_date: '2026-06-30'
+  value: 1666339.11
+  variation_value: -457741.02
+  recipient_name: Tulgeen Group
+  recipient_abn: '23001616100'
+  recipient_suburb: BEGA
+  recipient_postcode: '2550'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1208598.09
+revisions:
+- ga_version_id: GA354362-V1
+  ga_id: GA354362
+  publish_date: '2024-08-20'
+  value: 37876.17
+  reason: Increase in funding
+- ga_version_id: GA354362-V2
+  ga_id: GA354362
+  publish_date: '2025-03-13'
+  value: -506533.74
+  reason: Decrease in funding
+- ga_version_id: GA354362-V3
+  ga_id: GA354362
+  publish_date: '2025-09-15'
+  value: 10916.55
+  reason: Increase in funding

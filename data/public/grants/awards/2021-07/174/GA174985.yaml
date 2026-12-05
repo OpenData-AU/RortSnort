@@ -1,0 +1,60 @@
+award:
+  ga_id: GA174985
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 1815005.15
+  variation_value: 244747.89999999997
+  recipient_name: Samaritans Foundation-Diocese of Newcastle
+  recipient_abn: '38574464524'
+  recipient_suburb: WARABROOK
+  recipient_postcode: '2304'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2059753.0499999998
+revisions:
+- ga_version_id: GA174985-V1
+  ga_id: GA174985
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174985-V2
+  ga_id: GA174985
+  publish_date: '2022-03-18'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174985-V3
+  ga_id: GA174985
+  publish_date: '2022-08-11'
+  value: 13269.2
+  reason: Increase in funding
+- ga_version_id: GA174985-V4
+  ga_id: GA174985
+  publish_date: '2022-10-10'
+  value: -60276.18
+  reason: Decrease in funding
+- ga_version_id: GA174985-V5
+  ga_id: GA174985
+  publish_date: '2022-10-28'
+  value: 284474.41
+  reason: Increase in funding
+- ga_version_id: GA174985-V6
+  ga_id: GA174985
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174985-V7
+  ga_id: GA174985
+  publish_date: '2023-07-31'
+  value: 7280.47
+  reason: Increase in funding

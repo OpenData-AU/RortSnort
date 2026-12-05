@@ -1,0 +1,32 @@
+award:
+  ga_id: GA6100
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2018-01-22'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 10120.29
+  variation_value: 2230.53
+  recipient_name: The Trustee for The Salvation Army (NSW) Property Trust
+  recipient_abn: '57507607457'
+  recipient_suburb: REDFERN
+  recipient_postcode: '2016'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12350.820000000002
+revisions:
+- ga_version_id: GA6100-V1
+  ga_id: GA6100
+  publish_date: '2020-08-26'
+  value: 2230.53
+  reason: Change to End Date

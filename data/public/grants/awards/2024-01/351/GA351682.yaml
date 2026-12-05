@@ -1,0 +1,30 @@
+award:
+  ga_id: GA351682
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-20'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2024-12-31'
+  value: 10493.45
+  variation_value: -2199.31
+  recipient_name: Connections Inc
+  recipient_abn: '28307942106'
+  recipient_suburb: CABOOLTURE
+  recipient_postcode: '4510'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8294.140000000001
+revisions:
+- ga_version_id: GA351682-V1
+  ga_id: GA351682
+  publish_date: '2024-09-23'
+  value: -2199.31
+  reason: Decrease in funding

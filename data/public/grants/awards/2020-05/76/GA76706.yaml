@@ -1,0 +1,35 @@
+award:
+  ga_id: GA76706
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health Early Intervention
+  sub_program: COVID-19 Mental Health Early Intervention
+  category: Mental Health
+  go_id: GO3879
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Mental Health Early Intervention
+  approval_date: '2020-04-02'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-30'
+  end_date: '2021-06-30'
+  value: 1650000.0
+  variation_value: null
+  recipient_name: Independent Community Living Australia Limited
+  recipient_abn: '97146618733'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA76706-V1
+  ga_id: GA76706
+  publish_date: '2021-07-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76706-V2
+  ga_id: GA76706
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date

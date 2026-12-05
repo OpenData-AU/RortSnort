@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319704
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: ACVVS Aged Care Volunteer Visitor Scheme
+  sub_program: ACVVS Aged Care Volunteer Visitor Scheme
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 8512371.45
+  variation_value: 147479.02
+  recipient_name: Australian Red Cross Society
+  recipient_abn: '50169561394'
+  recipient_suburb: NORTH MELBOURNE
+  recipient_postcode: '3051'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8659850.469999999
+revisions:
+- ga_version_id: GA319704-V1
+  ga_id: GA319704
+  publish_date: '2024-10-31'
+  value: 50215.65
+  reason: Increase in funding
+- ga_version_id: GA319704-V2
+  ga_id: GA319704
+  publish_date: '2025-10-02'
+  value: 97263.37
+  reason: Increase in funding

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA190097
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Next Generation Long Term BrainMonitoring Electrodes
+  category: Industry Innovation
+  go_id: GO4636
+  selection_process: Open Competitive
+  purpose: Long term brain monitoring (EEG) is a crucial component in the diagnosis
+    of epilepsy. This monitoring requires sticking dozens of electrodes to the patient's
+    scalp. Old solutions lead to skin irritation, are labour intensive, and do not
+    last the duration of monitoring. Seer has made progress through development of
+    a product called WaterTabs that solves some of these issues, but still uses old
+    electrodes. This is manufactured in our ISO14485 facility in Melbourne. There
+    is a large global opportunity to develop an integrated electrode based on new
+    materials and manufacturing methods, improving patient experience. This project
+    will develop integrated, manufacturable, and easy-to-apply electrode interfaces.
+  approval_date: '2021-08-09'
+  publish_date: '2021-09-24'
+  start_date: '2022-01-31'
+  end_date: '2023-01-30'
+  value: 511701.3
+  variation_value: null
+  recipient_name: SEER MEDICAL PTY LTD
+  recipient_abn: '46615849986'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA190097-V1
+  ga_id: GA190097
+  publish_date: '2023-02-23'
+  value: null
+  reason: Extending end date

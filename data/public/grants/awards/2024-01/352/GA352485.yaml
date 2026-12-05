@@ -1,0 +1,35 @@
+award:
+  ga_id: GA352485
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-13'
+  publish_date: '2024-01-09'
+  start_date: '2024-01-04'
+  end_date: '2026-06-30'
+  value: 36513.32
+  variation_value: -4746.6
+  recipient_name: Sunshine Welfare and Remedial Association Inc.
+  recipient_abn: '88451564744'
+  recipient_suburb: WOOLLOONGABBA
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 31766.72
+revisions:
+- ga_version_id: GA352485-V1
+  ga_id: GA352485
+  publish_date: '2024-08-20'
+  value: -3608.85
+  reason: Decrease in funding
+- ga_version_id: GA352485-V2
+  ga_id: GA352485
+  publish_date: '2024-12-19'
+  value: -1137.75
+  reason: Decrease in funding

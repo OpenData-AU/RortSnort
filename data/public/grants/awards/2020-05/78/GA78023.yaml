@@ -1,0 +1,75 @@
+award:
+  ga_id: GA78023
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Prim Care Respiratory Clinics
+  sub_program: COVID-19 Prim Care Respiratory Clinics
+  category: Health Promotion and Prevention Programs
+  go_id: GO6901
+  selection_process: Closed Non-Competitive
+  purpose: Primary Care COVID-19
+  approval_date: '2020-03-26'
+  publish_date: '2020-05-13'
+  start_date: '2020-05-08'
+  end_date: '2021-12-31'
+  value: 330000.0
+  variation_value: 4168743.7
+  recipient_name: SA Rural Health Network Limited
+  recipient_abn: '27152430914'
+  recipient_suburb: NURIOOTPA
+  recipient_postcode: '5355'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4498743.7
+revisions:
+- ga_version_id: GA78023-V1
+  ga_id: GA78023
+  publish_date: '2020-10-21'
+  value: 330000.0
+  reason: Increase in funding
+- ga_version_id: GA78023-V10
+  ga_id: GA78023
+  publish_date: '2025-06-26'
+  value: 239470.0
+  reason: Change to End Date
+- ga_version_id: GA78023-V2
+  ga_id: GA78023
+  publish_date: '2021-03-22'
+  value: 880000.0
+  reason: Increase in funding
+- ga_version_id: GA78023-V3
+  ga_id: GA78023
+  publish_date: '2021-08-11'
+  value: 275000.0
+  reason: Increase in funding
+- ga_version_id: GA78023-V4
+  ga_id: GA78023
+  publish_date: '2022-04-28'
+  value: 1458187.5
+  reason: Increase in funding
+- ga_version_id: GA78023-V5
+  ga_id: GA78023
+  publish_date: '2022-05-27'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA78023-V6
+  ga_id: GA78023
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA78023-V7
+  ga_id: GA78023
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA78023-V8
+  ga_id: GA78023
+  publish_date: '2023-05-01'
+  value: 581385.2
+  reason: Increase in funding
+- ga_version_id: GA78023-V9
+  ga_id: GA78023
+  publish_date: '2024-09-15'
+  value: 404701.0
+  reason: Change to End Date

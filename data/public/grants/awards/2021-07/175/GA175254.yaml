@@ -1,0 +1,37 @@
+award:
+  ga_id: GA175254
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parent Support Services
+  sub_program: Children and Parent Support Services
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides funding to early intervention and prevention services and resources
+    that are aimed at improving children?s development and wellbeing and supporting
+    the capacity of those in a parenting role.
+  approval_date: '2021-04-12'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 1167648.59
+  variation_value: -282279.05
+  recipient_name: Centacare New England North West
+  recipient_abn: '73522479291'
+  recipient_suburb: TAMWORTH
+  recipient_postcode: '2340'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 885369.54
+revisions:
+- ga_version_id: GA175254-V1
+  ga_id: GA175254
+  publish_date: '2021-12-16'
+  value: 12844.13
+  reason: Increase in funding
+- ga_version_id: GA175254-V2
+  ga_id: GA175254
+  publish_date: '2022-11-10'
+  value: -295123.18
+  reason: Decrease in funding

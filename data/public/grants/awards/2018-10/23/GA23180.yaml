@@ -1,0 +1,37 @@
+award:
+  ga_id: GA23180
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2018-07-01'
+  publish_date: '2018-10-17'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 20204.51
+  variation_value: 20709.63
+  recipient_name: Australian Foundation for Disability
+  recipient_abn: '99000112729'
+  recipient_suburb: MINCHINBURY
+  recipient_postcode: '2770'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 40914.14
+revisions:
+- ga_version_id: GA23180-V1
+  ga_id: GA23180
+  publish_date: '2019-05-31'
+  value: 20709.63
+  reason: Increase in funding
+- ga_version_id: GA23180-V2
+  ga_id: GA23180
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

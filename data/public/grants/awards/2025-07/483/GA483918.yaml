@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483918
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 2170295.47
+  variation_value: 78657.04000000001
+  recipient_name: Myrtle Cottage Group Limited
+  recipient_abn: '12670770135'
+  recipient_suburb: INGLEBURN
+  recipient_postcode: '2565'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2248952.5100000002
+revisions:
+- ga_version_id: GA483918-V1
+  ga_id: GA483918
+  publish_date: '2026-02-04'
+  value: 47578.36
+  reason: Increase in funding
+- ga_version_id: GA483918-V2
+  ga_id: GA483918
+  publish_date: '2026-11-27'
+  value: 31078.68
+  reason: Increase in funding

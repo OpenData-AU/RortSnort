@@ -1,0 +1,35 @@
+award:
+  ga_id: GA107007
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 119680.0
+  variation_value: 59600.0
+  recipient_name: May Shaw Health Centre Inc.
+  recipient_abn: '97442336082'
+  recipient_suburb: SWANSEA
+  recipient_postcode: '7190'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 179280.0
+revisions:
+- ga_version_id: GA107007-V1
+  ga_id: GA107007
+  publish_date: '2021-02-26'
+  value: 59600.0
+  reason: Increase in funding
+- ga_version_id: GA107007-V2
+  ga_id: GA107007
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

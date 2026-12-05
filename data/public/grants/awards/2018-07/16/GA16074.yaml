@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16074
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO2869
+  selection_process: Open Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-15'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 2909201.13
+  variation_value: 741472.6
+  recipient_name: Flinders Island Aboriginal Association Incorporated
+  recipient_abn: '22604123914'
+  recipient_suburb: LADY BARRON
+  recipient_postcode: '7255'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3650673.73
+revisions:
+- ga_version_id: GA16074-V1
+  ga_id: GA16074
+  publish_date: '2022-04-28'
+  value: 741472.6
+  reason: Increase in funding
+- ga_version_id: GA16074-V2
+  ga_id: GA16074
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date

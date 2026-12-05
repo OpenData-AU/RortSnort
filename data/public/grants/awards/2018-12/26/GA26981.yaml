@@ -1,0 +1,40 @@
+award:
+  ga_id: GA26981
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Medicines Disposal
+  sub_program: National Medicines Disposal
+  category: Medical Research
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Research Capacity and Quality
+  approval_date: '2018-10-30'
+  publish_date: '2018-12-06'
+  start_date: '2018-12-01'
+  end_date: '2022-06-30'
+  value: 14533750.0
+  variation_value: 4334484.0
+  recipient_name: National Return and Disposal of Unwanted Medicines Limited
+  recipient_abn: '79082871663'
+  recipient_suburb: CHELTENHAM
+  recipient_postcode: '3192'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18868234.0
+revisions:
+- ga_version_id: GA26981-V1
+  ga_id: GA26981
+  publish_date: '2019-06-25'
+  value: 181984.0
+  reason: Increase in funding
+- ga_version_id: GA26981-V2
+  ga_id: GA26981
+  publish_date: '2022-02-11'
+  value: 4152500.0
+  reason: Increase in funding
+- ga_version_id: GA26981-V3
+  ga_id: GA26981
+  publish_date: '2022-03-04'
+  value: null
+  reason: Change to End Date

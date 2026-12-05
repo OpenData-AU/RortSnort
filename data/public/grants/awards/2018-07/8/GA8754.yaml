@@ -1,0 +1,38 @@
+award:
+  ga_id: GA8754
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Recreation/Holiday Programs
+  sub_program: Recreation/Holiday Programs
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These aim to facilitate the integration and participation of people with
+    disability in recreation and leisure activities available in the community and
+    may enhance the capacity of mainstream organisations to provide for people with
+    disability.
+  approval_date: '2018-05-31'
+  publish_date: '2018-07-04'
+  start_date: '2018-06-01'
+  end_date: '2019-06-30'
+  value: 519.92
+  variation_value: 369.23
+  recipient_name: Muscular Dystrophy Association Incorporated
+  recipient_abn: '99457704211'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 889.15
+revisions:
+- ga_version_id: GA8754-V1
+  ga_id: GA8754
+  publish_date: '2019-04-18'
+  value: -0.01
+  reason: Increase in funding
+- ga_version_id: GA8754-V2
+  ga_id: GA8754
+  publish_date: '2020-08-26'
+  value: 369.24
+  reason: Change to End Date

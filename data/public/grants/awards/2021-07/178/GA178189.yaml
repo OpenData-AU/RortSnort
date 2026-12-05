@@ -1,0 +1,38 @@
+award:
+  ga_id: GA178189
+  uuid: null
+  agency: Department of Social Services
+  program: Keeping Women Safe in Homes
+  sub_program: Keeping Women Safe in Homes
+  category: Women
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Keep Women Safer At Home measure is designed to undertake risk assessment,
+    safety planning and security upgrades for women and children experiencing domestic
+    and family violence so that they can stay in their own homes, or a home of their
+    choice.
+  approval_date: '2019-04-01'
+  publish_date: '2021-07-26'
+  start_date: '2021-07-23'
+  end_date: '2022-06-30'
+  value: 848488.0
+  variation_value: 0.0
+  recipient_name: Department of Justice and Attorney-General
+  recipient_abn: '13846673994'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 848488.0
+revisions:
+- ga_version_id: GA178189-V1
+  ga_id: GA178189
+  publish_date: '2022-05-24'
+  value: 848488.0
+  reason: Increase in funding
+- ga_version_id: GA178189-V2
+  ga_id: GA178189
+  publish_date: '2023-08-01'
+  value: -848488.0
+  reason: Decrease in funding

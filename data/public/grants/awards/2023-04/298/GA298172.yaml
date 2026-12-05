@@ -1,0 +1,32 @@
+award:
+  ga_id: GA298172
+  uuid: null
+  agency: Department of Education
+  program: Cheung Kong Exchange
+  sub_program: Destination Australia Cheung Kong Exchange
+  category: Higher Education
+  go_id: GO5903
+  selection_process: Demand Driven
+  purpose: The purpose of the program is to provide funding to subsidise the cost
+    of short-term mobility opportunities for university students, including outgoing
+    Australian students and incoming overseas students, between Australia and Asia.
+  approval_date: '2023-03-03'
+  publish_date: '2023-04-28'
+  start_date: '2023-04-21'
+  end_date: '2024-06-30'
+  value: 48000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: MULGRAVE
+  recipient_postcode: '3170'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA298172-V1
+  ga_id: GA298172
+  publish_date: '2024-12-19'
+  value: null
+  reason: Change to End Date

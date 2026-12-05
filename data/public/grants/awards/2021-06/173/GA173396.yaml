@@ -1,0 +1,42 @@
+award:
+  ga_id: GA173396
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Perinatal Mental Health and Wellbeing
+  sub_program: Perinatal Mental Health and Wellbeing
+  category: Mental Health
+  go_id: GO4213
+  selection_process: Open Competitive
+  purpose: The Australian Government supports specialist organisations to provide
+    telephone-based peer support for women experiencing post or antenatal depression,
+    or grief following the loss of a baby.
+  approval_date: '2021-05-26'
+  publish_date: '2021-06-25'
+  start_date: '2021-06-24'
+  end_date: '2024-06-30'
+  value: 649913.29
+  variation_value: 231253.34
+  recipient_name: Western Sydney University
+  recipient_abn: '53014069881'
+  recipient_suburb: WERRINGTON
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 881166.63
+revisions:
+- ga_version_id: GA173396-V1
+  ga_id: GA173396
+  publish_date: '2024-05-02'
+  value: 1253.34
+  reason: Increase in funding
+- ga_version_id: GA173396-V2
+  ga_id: GA173396
+  publish_date: '2024-09-20'
+  value: 95000.0
+  reason: Change to End Date
+- ga_version_id: GA173396-V3
+  ga_id: GA173396
+  publish_date: '2025-06-05'
+  value: 135000.0
+  reason: Change to End Date

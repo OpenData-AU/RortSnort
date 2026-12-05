@@ -1,0 +1,40 @@
+award:
+  ga_id: GA19531
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2018-05-31'
+  publish_date: '2018-09-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 14635.28
+  variation_value: 30377.36
+  recipient_name: The Corporation Of The Synod Of The Diocese Of Brisbane
+  recipient_abn: '39906010979'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 45012.64
+revisions:
+- ga_version_id: GA19531-V1
+  ga_id: GA19531
+  publish_date: '2019-03-29'
+  value: 15001.16
+  reason: Increase in funding
+- ga_version_id: GA19531-V2
+  ga_id: GA19531
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA19531-V3
+  ga_id: GA19531
+  publish_date: '2020-08-26'
+  value: 15376.2
+  reason: Change to End Date

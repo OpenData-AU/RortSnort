@@ -1,0 +1,44 @@
+award:
+  ga_id: GA350818
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Inference for Hawkes processes with challenging data
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Hawkes processes are statistical models for the analysis of high-impact
+    event sequences, such as bushfires, earthquakes, infectious diseases, and cyber
+    attacks. When the times and/or marks are missing for some events or when the data
+    is otherwise incomplete, it is challenging to fit these models and perform diagnostic
+    checks on the fitted models. This project aims to develop novel statistical methods
+    to fit these models in the presence of incomplete data and to check the goodness-of-fit
+    of the fitted models. The expected outcomes include publications documenting these
+    methods and software packages implementing them. The primary benefits include
+    the advancement of statistical methodology and the training of junior research
+    personnel.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 463452.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA350818-V1
+  ga_id: GA350818
+  publish_date: '2024-02-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA350818-V2
+  ga_id: GA350818
+  publish_date: '2026-03-24'
+  value: null
+  reason: Variation to Grant

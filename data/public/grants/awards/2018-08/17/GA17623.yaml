@@ -1,0 +1,52 @@
+award:
+  ga_id: GA17623
+  uuid: null
+  agency: Department of the Treasury
+  program: Australian Small Business Advisory Services
+  sub_program: Provision of digital advisory servicesto small business in QLD, the
+    NT and WA
+  category: Small Business
+  go_id: GO968
+  selection_process: Open Competitive
+  purpose: The project will provide digital advisory services to small businesses
+    in Queensland, the Northern Territory and Western Australia. These services will
+    be delivered through a combination of channels and formats, including face to
+    face and remote delivery methods such as video calls online, webchats, interactive
+    webinars or phone calls. The services will include assessment of small businesses
+    needs, tailored digital engagement plans where required, and advisory support
+    in relation to digital capabilities.
+  approval_date: '2018-05-17'
+  publish_date: '2018-08-06'
+  start_date: '2018-06-21'
+  end_date: '2021-10-31'
+  value: 6248000.0
+  variation_value: 990000.0
+  recipient_name: SMALL BUSINESS CENTRE SOUTH EAST METRO
+  recipient_abn: '70323405275'
+  recipient_suburb: GOSNELLS
+  recipient_postcode: '6990'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6110
+  total_value: 7238000.0
+revisions:
+- ga_version_id: GA17623-V1
+  ga_id: GA17623
+  publish_date: '2020-12-07'
+  value: null
+  reason: Additional funding
+- ga_version_id: GA17623-V2
+  ga_id: GA17623
+  publish_date: '2021-07-15'
+  value: null
+  reason: Increase value
+- ga_version_id: GA17623-V3
+  ga_id: GA17623
+  publish_date: '2021-09-30'
+  value: null
+  reason: Extension
+- ga_version_id: GA17623-V4
+  ga_id: GA17623
+  publish_date: '2022-11-08'
+  value: 990000.0
+  reason: extending end date and updating value

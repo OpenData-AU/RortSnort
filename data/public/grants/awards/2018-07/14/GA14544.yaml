@@ -1,0 +1,36 @@
+award:
+  ga_id: GA14544
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Partners in Culturally Appropriate Care
+  sub_program: Partners in Culturally Appropriate Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Supporting aged care providers to deliver culturally appropriate care to
+    older people from Culturally and Linguistically Diverse (CLAD) backgrounds.
+  approval_date: '2018-05-21'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 111367.7
+  variation_value: 111367.69
+  recipient_name: Migrant Resource Centre (Southern Tasmania) Inc.
+  recipient_abn: '63028115942'
+  recipient_suburb: GLENORCHY
+  recipient_postcode: '7010'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 222735.39
+revisions:
+- ga_version_id: GA14544-V1
+  ga_id: GA14544
+  publish_date: '2019-03-29'
+  value: 111367.69
+  reason: Increase in funding
+- ga_version_id: GA14544-V2
+  ga_id: GA14544
+  publish_date: '2019-05-24'
+  value: null
+  reason: Change to End Date

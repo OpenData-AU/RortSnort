@@ -1,0 +1,35 @@
+award:
+  ga_id: GA385985
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Outreach Indigenous Chronic Disease Programme
+  sub_program: Medical Outreach Indigenous Chronic Disease Programme
+  category: Indigenous Health
+  go_id: GO6766
+  selection_process: Closed Non-Competitive
+  purpose: Medical Outreach Indigenous Chronic Disease
+  approval_date: '2024-03-15'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2025-06-30'
+  value: 1983834.6
+  variation_value: 2035414.7
+  recipient_name: Rural Workforce Agency, Victoria Limited
+  recipient_abn: '31081163519'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3005'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4019249.3
+revisions:
+- ga_version_id: GA385985-V1
+  ga_id: GA385985
+  publish_date: '2024-12-05'
+  value: 2035414.7
+  reason: Increase in funding
+- ga_version_id: GA385985-V2
+  ga_id: GA385985
+  publish_date: '2024-12-19'
+  value: null
+  reason: Change to End Date

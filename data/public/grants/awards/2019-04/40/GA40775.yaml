@@ -1,0 +1,30 @@
+award:
+  ga_id: GA40775
+  uuid: null
+  agency: Department of Education
+  program: Communirty Child Care Fund
+  sub_program: Gujaga MACS - Major Capital Works
+  category: Child Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Re-development of MACS centre and Pre-school
+  approval_date: '2018-04-24'
+  publish_date: '2019-04-26'
+  start_date: '2019-04-16'
+  end_date: '2019-12-24'
+  value: 1230000.0
+  variation_value: 123000.0
+  recipient_name: Eastern Zone Gujaga Aboriginal Corporation
+  recipient_abn: '28023435902'
+  recipient_suburb: La Perouse
+  recipient_postcode: '2034'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2034
+  total_value: 1353000.0
+revisions:
+- ga_version_id: GA40775-V1
+  ga_id: GA40775
+  publish_date: '2019-11-20'
+  value: 123000.0
+  reason: Variation showing GST inclusive value

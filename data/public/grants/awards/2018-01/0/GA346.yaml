@@ -1,0 +1,32 @@
+award:
+  ga_id: GA346
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: GP Procedural Training Support Program
+  sub_program: General Practice Procedural Training Support Program
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Improve access to obstetric and anaesthetic services for women in rural
+    and remote communities by supporting GPs to attain procedural skills that will
+    equip them to practice independently of specialist obstetricians or anaesthetists.
+  approval_date: '2017-07-19'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2018-12-31'
+  value: 89375.0
+  variation_value: 8937.5
+  recipient_name: Royal Australian and New Zealand College of Obstetricians and Gynaecologists
+  recipient_abn: '34100268969'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 98312.5
+revisions:
+- ga_version_id: GA346-V1
+  ga_id: GA346
+  publish_date: '2018-03-02'
+  value: 8937.5
+  reason: GST

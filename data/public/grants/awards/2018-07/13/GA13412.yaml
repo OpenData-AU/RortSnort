@@ -1,0 +1,34 @@
+award:
+  ga_id: GA13412
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Volunteers Reducing Social Exclusion for Australians in Residential
+    Care Facilities
+  sub_program: Individual Volunteers Reducing Social Exclusion for Australians in
+    Residential Care Facilities
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Visitors Scheme provides volunteer visitors to recipients
+    of Australian Government subsidised aged care services who are socially isolated
+    and whose quality of life would be improved by friendship and companionship.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2018-12-31'
+  value: 53911.64
+  variation_value: 11727.69
+  recipient_name: Uniting (Victoria and Tasmania) Limited
+  recipient_abn: '81098317125'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3001'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 65639.33
+revisions:
+- ga_version_id: GA13412-V1
+  ga_id: GA13412
+  publish_date: '2019-03-29'
+  value: 11727.69
+  reason: Change to End Date

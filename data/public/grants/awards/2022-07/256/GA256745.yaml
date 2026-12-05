@@ -1,0 +1,48 @@
+award:
+  ga_id: GA256745
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Assistance with Care and Housing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: One-off/Ad hoc
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-04-01'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-07-31'
+  value: 83789.24
+  variation_value: 110761.42
+  recipient_name: Offenders Aid and Rehabilitation Services of South Australia Incorporated
+  recipient_abn: '28020001923'
+  recipient_suburb: HINDMARSH
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 194550.66
+revisions:
+- ga_version_id: GA256745-V1
+  ga_id: GA256745
+  publish_date: '2023-03-27'
+  value: 87978.72
+  reason: Increase in funding
+- ga_version_id: GA256745-V2
+  ga_id: GA256745
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256745-V3
+  ga_id: GA256745
+  publish_date: '2024-05-03'
+  value: 91057.97
+  reason: Increase in funding
+- ga_version_id: GA256745-V4
+  ga_id: GA256745
+  publish_date: '2024-09-13'
+  value: -68275.27
+  reason: Decrease in funding

@@ -1,0 +1,54 @@
+award:
+  ga_id: GA54683
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Privacy preservation for personalised smart devices
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO887
+  selection_process: Targeted or Restricted Competitive
+  purpose: The goal of this project is to build a privacy preservation framework for
+    personalised smart devices with both immediate and long-term applications in a
+    range of industries. The novel theoretical contributions include a privacy-preservation
+    mechanism that guards against attacks by intelligent tools, a model and metrics
+    that distinguish between object detection and object recognition, and allowing
+    users to specify their desired level of privacy guarantee. Practically, these
+    solutions have clear economic and public-safety benefits. The solutions will accelerate
+    AI device development, advance smart technologies based on individual behaviours,
+    and guarantee personal data privacy against both human attackers and adversarial
+    algorithms.
+  approval_date: '2019-07-05'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-05'
+  end_date: '2022-06-30'
+  value: 320000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA54683-V1
+  ga_id: GA54683
+  publish_date: '2020-04-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA54683-V2
+  ga_id: GA54683
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA54683-V3
+  ga_id: GA54683
+  publish_date: '2021-10-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA54683-V4
+  ga_id: GA54683
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant

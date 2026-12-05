@@ -1,0 +1,65 @@
+award:
+  ga_id: GA204193
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-06'
+  start_date: '2021-12-01'
+  end_date: '2022-12-31'
+  value: 2868633.58
+  variation_value: 2070308.77
+  recipient_name: Brightwater Care Group Limited
+  recipient_abn: '23445460050'
+  recipient_suburb: INGLEWOOD
+  recipient_postcode: '6052'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4938942.35
+revisions:
+- ga_version_id: GA204193-V1
+  ga_id: GA204193
+  publish_date: '2022-02-01'
+  value: 3115.16
+  reason: Increase in funding
+- ga_version_id: GA204193-V2
+  ga_id: GA204193
+  publish_date: '2022-06-21'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA204193-V3
+  ga_id: GA204193
+  publish_date: '2022-08-05'
+  value: 35608.46
+  reason: Increase in funding
+- ga_version_id: GA204193-V4
+  ga_id: GA204193
+  publish_date: '2022-10-19'
+  value: 1983856.67
+  reason: Increase in funding
+- ga_version_id: GA204193-V5
+  ga_id: GA204193
+  publish_date: '2022-10-28'
+  value: -65.3
+  reason: Decrease in funding
+- ga_version_id: GA204193-V6
+  ga_id: GA204193
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA204193-V7
+  ga_id: GA204193
+  publish_date: '2023-07-31'
+  value: 44167.49
+  reason: Increase in funding
+- ga_version_id: GA204193-V8
+  ga_id: GA204193
+  publish_date: '2023-08-22'
+  value: 3626.29
+  reason: Increase in funding

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA121851
+  uuid: null
+  agency: Department of Defence
+  program: Department of Defence Departmental Program 2.9
+  sub_program: Capability Improvement Grant
+  category: Small Business
+  go_id: GO224
+  selection_process: Open Non-competitive
+  purpose: A Capability Improvement Grant was awarded to improve financial management
+    systems and internal systems.
+  approval_date: '2020-07-01'
+  publish_date: '2020-09-11'
+  start_date: '2020-07-13'
+  end_date: '2021-06-14'
+  value: 76275.1
+  variation_value: null
+  recipient_name: THE TRUSTEE FOR MARINE TECHNICIANS AUSTRALIA UNIT TRUST
+  recipient_abn: '47083462495'
+  recipient_suburb: HENDERSON
+  recipient_postcode: '6166'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6166
+  total_value: null
+revisions:
+- ga_version_id: GA121851-V1
+  ga_id: GA121851
+  publish_date: '2020-12-15'
+  value: null
+  reason: Incorrect end date in original
+- ga_version_id: GA121851-V2
+  ga_id: GA121851
+  publish_date: '2021-10-26'
+  value: null
+  reason: Decommitment – project underspend

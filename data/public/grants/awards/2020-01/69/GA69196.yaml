@@ -1,0 +1,30 @@
+award:
+  ga_id: GA69196
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cancer Controls
+  sub_program: Cancer Support, Prevention and Management
+  category: Cancer
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Cancer Controls
+  approval_date: '2019-10-28'
+  publish_date: '2020-01-14'
+  start_date: '2019-12-11'
+  end_date: '2020-06-30'
+  value: 500000.0
+  variation_value: null
+  recipient_name: Nelune Foundation Limited
+  recipient_abn: null
+  recipient_suburb: MOSMAN
+  recipient_postcode: '2088'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA69196-V1
+  ga_id: GA69196
+  publish_date: '2020-03-10'
+  value: null
+  reason: Change to End Date

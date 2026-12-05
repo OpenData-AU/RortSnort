@@ -1,0 +1,30 @@
+award:
+  ga_id: GA256844
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Disease Programs
+  sub_program: Chronic Disease Programs
+  category: Indigenous Health
+  go_id: GO5462
+  selection_process: Closed Non-Competitive
+  purpose: Chronic Disease Programs
+  approval_date: '2022-03-18'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2025-06-30'
+  value: 9900000.0
+  variation_value: 112200.0
+  recipient_name: South Australian Health and Medical Research Institute Limited
+  recipient_abn: '54141228346'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10012200.0
+revisions:
+- ga_version_id: GA256844-V1
+  ga_id: GA256844
+  publish_date: '2025-03-05'
+  value: 112200.0
+  reason: Change to End Date

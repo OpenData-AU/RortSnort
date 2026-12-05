@@ -1,0 +1,42 @@
+award:
+  ga_id: GA5258
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-13'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 187824.55
+  variation_value: 248590.06
+  recipient_name: Wallara Australia Ltd.
+  recipient_abn: '16007039536'
+  recipient_suburb: DANDENONG
+  recipient_postcode: '3175'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 436414.61
+revisions:
+- ga_version_id: GA5258-V1
+  ga_id: GA5258
+  publish_date: '2018-11-06'
+  value: -12582.98
+  reason: Decrease in funding
+- ga_version_id: GA5258-V2
+  ga_id: GA5258
+  publish_date: '2019-02-26'
+  value: 128974.34
+  reason: Increase in funding
+- ga_version_id: GA5258-V3
+  ga_id: GA5258
+  publish_date: '2020-08-26'
+  value: 132198.7
+  reason: Change to End Date

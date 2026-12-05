@@ -1,0 +1,52 @@
+award:
+  ga_id: GA71642
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-12-10'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-01'
+  end_date: '2020-06-30'
+  value: 30773.55
+  variation_value: 142179.57
+  recipient_name: Staffing Options For Community Services Pty Ltd
+  recipient_abn: '15099462638'
+  recipient_suburb: NEW FARM
+  recipient_postcode: '4005'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 172953.12
+revisions:
+- ga_version_id: GA71642-V1
+  ga_id: GA71642
+  publish_date: '2020-03-10'
+  value: 19381.05
+  reason: Increase in funding
+- ga_version_id: GA71642-V2
+  ga_id: GA71642
+  publish_date: '2020-04-20'
+  value: 51408.47
+  reason: Increase in funding
+- ga_version_id: GA71642-V3
+  ga_id: GA71642
+  publish_date: '2020-05-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71642-V4
+  ga_id: GA71642
+  publish_date: '2020-08-26'
+  value: -9874.81
+  reason: Decrease in funding
+- ga_version_id: GA71642-V5
+  ga_id: GA71642
+  publish_date: '2021-04-13'
+  value: 81264.86
+  reason: Increase in funding

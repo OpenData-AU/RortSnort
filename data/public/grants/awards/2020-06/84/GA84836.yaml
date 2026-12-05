@@ -1,0 +1,31 @@
+award:
+  ga_id: GA84836
+  uuid: null
+  agency: Department of Social Services
+  program: Temporary Viability Support
+  sub_program: Disability Employment Assistance - Temporary Viability Support (Crisis
+    Intervention)
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Temporary Viability Support
+  approval_date: '2020-04-24'
+  publish_date: '2020-06-18'
+  start_date: '2020-06-15'
+  end_date: '2021-03-31'
+  value: 20977.0
+  variation_value: null
+  recipient_name: Trustees of the Roman Catholic Church for the Diocese of Lismore
+  recipient_abn: '72863788198'
+  recipient_suburb: LISMORE
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA84836-V1
+  ga_id: GA84836
+  publish_date: '2021-03-22'
+  value: null
+  reason: Change to End Date

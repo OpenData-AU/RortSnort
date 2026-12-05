@@ -1,0 +1,53 @@
+award:
+  ga_id: GA174575
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-08'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2022-06-30'
+  value: 16500.0
+  variation_value: 79160.82
+  recipient_name: Corumbene Nursing Home for the Aged Inc.
+  recipient_abn: '98544704858'
+  recipient_suburb: NEW NORFOLK
+  recipient_postcode: '7140'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 95660.82
+revisions:
+- ga_version_id: GA174575-V1
+  ga_id: GA174575
+  publish_date: '2022-04-11'
+  value: 16747.5
+  reason: Increase in funding
+- ga_version_id: GA174575-V2
+  ga_id: GA174575
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174575-V3
+  ga_id: GA174575
+  publish_date: '2023-05-16'
+  value: 17584.88
+  reason: Increase in funding
+- ga_version_id: GA174575-V4
+  ga_id: GA174575
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174575-V5
+  ga_id: GA174575
+  publish_date: '2024-09-10'
+  value: 44828.44
+  reason: Change to End Date

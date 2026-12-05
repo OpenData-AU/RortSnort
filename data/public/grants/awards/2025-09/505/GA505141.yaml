@@ -1,0 +1,35 @@
+award:
+  ga_id: GA505141
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2025-07-01'
+  publish_date: '2025-09-04'
+  start_date: '2025-08-26'
+  end_date: '2026-06-30'
+  value: 1276531.6
+  variation_value: -87726.56
+  recipient_name: Kanda Healthcare Pty Ltd
+  recipient_abn: '77151293515'
+  recipient_suburb: AVOCA
+  recipient_postcode: '4670'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1188805.04
+revisions:
+- ga_version_id: GA505141-V1
+  ga_id: GA505141
+  publish_date: '2025-10-02'
+  value: -87711.33
+  reason: Decrease in funding
+- ga_version_id: GA505141-V2
+  ga_id: GA505141
+  publish_date: '2025-11-21'
+  value: -15.23
+  reason: Decrease in funding

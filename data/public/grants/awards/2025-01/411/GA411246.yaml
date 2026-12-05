@@ -1,0 +1,39 @@
+award:
+  ga_id: GA411246
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Next Generation Newton-type Methods with Minimum Residual Solver
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: Optimisation methods play a crucial role in many applications. Among them,
+    Newton-type algorithms hold a special place due to their desirable properties.
+    However, the underlying challenge remains effective solution of their complex
+    subproblems. Leveraging recent advances in numerical linear algebra, this project
+    aims to address this challenge directly and revolutionise Newton-type algorithms
+    for diverse optimisation scenarios. The project is expected to pioneer new theory
+    and open-source implementations that hold the potential to reshape the landscape
+    of optimisation research. Among the benefits are facilitating the development
+    of effective optimisation algorithms for machine learning and enhancing knowledge
+    extraction from modern datasets.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 435000.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA411246-V1
+  ga_id: GA411246
+  publish_date: '2025-11-04'
+  value: null
+  reason: Variation to Grant

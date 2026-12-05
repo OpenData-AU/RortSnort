@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319732
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: ACVVS Aged Care Volunteer Visitor Scheme
+  sub_program: ACVVS Aged Care Volunteer Visitor Scheme
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 215049.38
+  variation_value: 3725.79
+  recipient_name: Colac Area Health
+  recipient_abn: '39087165191'
+  recipient_suburb: COLAC
+  recipient_postcode: '3250'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 218775.17
+revisions:
+- ga_version_id: GA319732-V1
+  ga_id: GA319732
+  publish_date: '2024-10-31'
+  value: 1268.61
+  reason: Increase in funding
+- ga_version_id: GA319732-V2
+  ga_id: GA319732
+  publish_date: '2025-10-02'
+  value: 2457.18
+  reason: Increase in funding

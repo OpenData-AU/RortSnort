@@ -1,0 +1,31 @@
+award:
+  ga_id: GA495061
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-17'
+  publish_date: '2025-07-24'
+  start_date: '2025-07-22'
+  end_date: '2026-11-30'
+  value: 149000.0
+  variation_value: 85000.0
+  recipient_name: New Horizons OSHC Proprietary Limited
+  recipient_abn: '70663113433'
+  recipient_suburb: Yanchep
+  recipient_postcode: '6035'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 234000.0
+revisions:
+- ga_version_id: GA495061-V1
+  ga_id: GA495061
+  publish_date: '2026-04-13'
+  value: 85000.0
+  reason: Updates to Maximum Cap values

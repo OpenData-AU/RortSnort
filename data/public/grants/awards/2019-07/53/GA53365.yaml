@@ -1,0 +1,40 @@
+award:
+  ga_id: GA53365
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHHP - Health Infrastructure
+  sub_program: Community Health & Hospitals Program - Health Infrastructure
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Community Health & Hospitals Program - Health Infrastructure
+  approval_date: '2019-06-11'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-30'
+  end_date: '2020-06-30'
+  value: 6600000.0
+  variation_value: null
+  recipient_name: Lifehouse Australia
+  recipient_abn: '57100492644'
+  recipient_suburb: CAMPERDOWN
+  recipient_postcode: '2050'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA53365-V1
+  ga_id: GA53365
+  publish_date: '2019-09-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53365-V2
+  ga_id: GA53365
+  publish_date: '2020-03-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53365-V3
+  ga_id: GA53365
+  publish_date: '2023-12-13'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,49 @@
+award:
+  ga_id: GA22418
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Regionalisation and Structural Reform
+  sub_program: Indigenous Regionalisation and Structural Reform
+  category: Indigenous Health
+  go_id: GO3636
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2018-07-01'
+  publish_date: '2018-10-02'
+  start_date: '2018-08-03'
+  end_date: '2019-06-30'
+  value: 590733.02
+  variation_value: 2480852.8400000003
+  recipient_name: Aboriginal Medical Services Alliance Northern Territory Aboriginal
+    Corporation
+  recipient_abn: '26263401676'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3071585.8600000003
+revisions:
+- ga_version_id: GA22418-V1
+  ga_id: GA22418
+  publish_date: '2019-04-16'
+  value: 56725.35
+  reason: Change to Start Date
+- ga_version_id: GA22418-V2
+  ga_id: GA22418
+  publish_date: '2020-08-26'
+  value: 3042877.49
+  reason: Change to End Date
+- ga_version_id: GA22418-V3
+  ga_id: GA22418
+  publish_date: '2022-09-16'
+  value: -618750.0
+  reason: Decrease in funding
+- ga_version_id: GA22418-V4
+  ga_id: GA22418
+  publish_date: '2022-10-10'
+  value: null
+  reason: Change to End Date

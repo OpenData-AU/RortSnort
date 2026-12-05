@@ -1,0 +1,46 @@
+award:
+  ga_id: GA53421
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian Nurse Family Partnership Programme (ANFPP)
+  sub_program: Australian Nurse Family Partnership Programme (ANFPP)
+  category: Indigenous Health
+  go_id: GO5421
+  selection_process: Closed Non-Competitive
+  purpose: Health at Home Plus
+  approval_date: '2019-03-26'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 5840514.0
+  variation_value: 8405056.669999998
+  recipient_name: Danila Dilba Biluru Butji Binnilutlum Health Service Aboriginal
+    Corporation
+  recipient_abn: '57024747460'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14245570.669999998
+revisions:
+- ga_version_id: GA53421-V1
+  ga_id: GA53421
+  publish_date: '2022-03-18'
+  value: 6191012.97
+  reason: Increase in funding
+- ga_version_id: GA53421-V2
+  ga_id: GA53421
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53421-V3
+  ga_id: GA53421
+  publish_date: '2025-06-26'
+  value: 8997462.1
+  reason: Change to End Date
+- ga_version_id: GA53421-V4
+  ga_id: GA53421
+  publish_date: '2026-06-03'
+  value: -6783418.4
+  reason: Decrease in funding

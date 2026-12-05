@@ -1,0 +1,32 @@
+award:
+  ga_id: GA9842
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-07-17'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 56253.45
+  variation_value: -47755.95
+  recipient_name: Baranduda Primary Outside School Hours Care
+  recipient_abn: '14833971093'
+  recipient_suburb: BARANDUDA
+  recipient_postcode: '3691'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8497.5
+revisions:
+- ga_version_id: GA9842-V1
+  ga_id: GA9842
+  publish_date: '2018-12-17'
+  value: -47755.95
+  reason: Decrease in funding

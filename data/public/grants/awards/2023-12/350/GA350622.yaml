@@ -1,0 +1,44 @@
+award:
+  ga_id: GA350622
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Rigorous Privacy Compliance in Modern Application Ecosystems
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: Modern network applications such as mobile applications and browser extensions
+    have become the primary gateways for consumers to access the Internet in today’s
+    digital landscape. This project aims to address privacy issues in these ecosystems
+    by developing a new privacy-compliance assessment framework. The framework will
+    evaluate the current privacy practices of application ecosystems, enabling users
+    and developers in Australia and worldwide to reliably identify potential privacy
+    risks and issues on their applications. The intended outcomes should endow data
+    controllers with the capability of evidencing their compliance of data protection
+    legislations such as Australia Privacy Act 1988 and EU General Data Protection
+    Regulation (GDPR).
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 500610.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA350622-V1
+  ga_id: GA350622
+  publish_date: '2024-05-22'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA350622-V2
+  ga_id: GA350622
+  publish_date: '2026-04-28'
+  value: null
+  reason: Variation to Grant

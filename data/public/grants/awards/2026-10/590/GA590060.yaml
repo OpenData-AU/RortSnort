@@ -1,0 +1,38 @@
+award:
+  ga_id: GA590060
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Constructing artificial agents operating with unmeasurable uncertainty
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7921
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project aims to develop new methods to help digital systems make decisions
+    when there is too little data to rely solely on probabilities. This kind of uncertainty
+    occurs, for instance, where human behaviour or unfamiliar terrain is unpredictable.
+    Expected outcomes of this project include tools for building and checking decision-making
+    systems using ideas from mathematics and computer science. This should provide
+    a unique benefit for the automatic design of systems that do not have access to
+    enormous amounts of data --- a critical aspect that few AI approaches can handle
+    --- and so should support advances in robotics and automated planning, and strengthen
+    Australia’s contribution to foundational research in intelligent systems.
+  approval_date: '2026-10-16'
+  publish_date: '2026-10-20'
+  start_date: '2026-10-16'
+  end_date: '2030-06-30'
+  value: 1028963.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA590060-V1
+  ga_id: GA590060
+  publish_date: '2026-11-10'
+  value: null
+  reason: Variation to Grant

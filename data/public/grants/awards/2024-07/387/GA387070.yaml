@@ -1,0 +1,35 @@
+award:
+  ga_id: GA387070
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Disease Programs
+  sub_program: Chronic Disease Programs
+  category: Indigenous Health
+  go_id: GO6747
+  selection_process: Closed Non-Competitive
+  purpose: Chronic Disease Programs
+  approval_date: '2024-03-19'
+  publish_date: '2024-07-16'
+  start_date: '2024-07-01'
+  end_date: '2025-06-30'
+  value: 630992.37
+  variation_value: 1311628.7200000002
+  recipient_name: Grand Pacific Health Limited
+  recipient_abn: '49062587071'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1942621.0900000003
+revisions:
+- ga_version_id: GA387070-V1
+  ga_id: GA387070
+  publish_date: '2025-05-20'
+  value: 647398.18
+  reason: Change to End Date
+- ga_version_id: GA387070-V2
+  ga_id: GA387070
+  publish_date: '2026-07-23'
+  value: 664230.54
+  reason: Change to End Date

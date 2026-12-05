@@ -1,0 +1,60 @@
+award:
+  ga_id: GA137767
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug CHHP Projects
+  sub_program: Alcohol and Other Drug CHHP Projects
+  category: Addiction and Substance Abuse
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Alcohol and Other Drug CHHP Projects
+  approval_date: '2019-06-11'
+  publish_date: '2020-11-24'
+  start_date: '2020-11-18'
+  end_date: '2024-09-01'
+  value: 2200000.0
+  variation_value: 16872.46
+  recipient_name: St Vincent de Paul Society Queensland
+  recipient_abn: '14211506904'
+  recipient_suburb: SOUTH BRISBANE
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2216872.46
+revisions:
+- ga_version_id: GA137767-V1
+  ga_id: GA137767
+  publish_date: '2021-06-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA137767-V2
+  ga_id: GA137767
+  publish_date: '2022-02-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA137767-V3
+  ga_id: GA137767
+  publish_date: '2023-07-31'
+  value: 16872.46
+  reason: Increase in funding
+- ga_version_id: GA137767-V4
+  ga_id: GA137767
+  publish_date: '2024-02-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA137767-V5
+  ga_id: GA137767
+  publish_date: '2024-03-28'
+  value: 1320000.0
+  reason: Increase in funding
+- ga_version_id: GA137767-V6
+  ga_id: GA137767
+  publish_date: '2024-05-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA137767-V7
+  ga_id: GA137767
+  publish_date: '2024-10-01'
+  value: -1320000.0
+  reason: Decrease in funding

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA79553
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Community Development Grants Sport
+  sub_program: Community Development Grants Sport
+  category: Recreation and Sport
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Development Grants Sport
+  approval_date: '2019-12-11'
+  publish_date: '2020-05-25'
+  start_date: '2020-05-20'
+  end_date: '2023-12-30'
+  value: 550000.0
+  variation_value: 0.0
+  recipient_name: Torquay Surf Life Saving Club Inc.
+  recipient_abn: '95834027136'
+  recipient_suburb: TORQUAY
+  recipient_postcode: '3228'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 550000.0
+revisions:
+- ga_version_id: GA79553-V1
+  ga_id: GA79553
+  publish_date: '2021-06-28'
+  value: -412500.0
+  reason: Decrease in funding
+- ga_version_id: GA79553-V2
+  ga_id: GA79553
+  publish_date: '2021-07-26'
+  value: 412500.0
+  reason: Increase in funding
+- ga_version_id: GA79553-V3
+  ga_id: GA79553
+  publish_date: '2022-04-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA79553-V4
+  ga_id: GA79553
+  publish_date: '2023-04-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA79553-V5
+  ga_id: GA79553
+  publish_date: '2023-10-20'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA387525
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: GO6796
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2024-06-18'
+  publish_date: '2024-07-23'
+  start_date: '2024-07-01'
+  end_date: '2026-06-30'
+  value: 297653.95
+  variation_value: -73744.27
+  recipient_name: Northern Rivers Community Gateway Incorporated
+  recipient_abn: '76023582425'
+  recipient_suburb: COFFEE CAMP
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 223909.68
+revisions:
+- ga_version_id: GA387525-V1
+  ga_id: GA387525
+  publish_date: '2024-08-21'
+  value: null
+  reason: Incorrect Start Date provided
+- ga_version_id: GA387525-V2
+  ga_id: GA387525
+  publish_date: '2025-07-10'
+  value: null
+  reason: Correcting Start Date
+- ga_version_id: GA387525-V3
+  ga_id: GA387525
+  publish_date: '2026-10-19'
+  value: -73744.27
+  reason: Decrease in funding

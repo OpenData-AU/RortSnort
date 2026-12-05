@@ -1,0 +1,37 @@
+award:
+  ga_id: GA8998
+  uuid: null
+  agency: Attorney-General's Department
+  program: Protecting the Rights of Older Australians - Elder Abuse Action Australia
+    Limited
+  sub_program: Protecting the rights of older Australians
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Protecting the rights of older Australians
+  approval_date: '2018-05-01'
+  publish_date: '2018-07-11'
+  start_date: '2018-06-22'
+  end_date: '2020-06-30'
+  value: 550000.0
+  variation_value: 550000.0
+  recipient_name: Elder Abuse Action Australia Limited
+  recipient_abn: '58625915835'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1100000.0
+revisions:
+- ga_version_id: GA8998-V1
+  ga_id: GA8998
+  publish_date: '2020-07-07'
+  value: 550000.0
+  reason: Additional funding was approved by the AG from 2020 to 22 to fund EAAA to
+    support its ongoing work as a national peak body on elder abuse
+- ga_version_id: GA8998-V2
+  ga_id: GA8998
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

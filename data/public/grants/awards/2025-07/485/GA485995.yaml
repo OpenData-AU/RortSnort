@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485995
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 211972.77
+  variation_value: 7682.45
+  recipient_name: Indigo North Health Inc.
+  recipient_abn: '24413439986'
+  recipient_suburb: RUTHERGLEN
+  recipient_postcode: '3685'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 219655.22
+revisions:
+- ga_version_id: GA485995-V1
+  ga_id: GA485995
+  publish_date: '2026-01-29'
+  value: 4646.99
+  reason: Increase in funding
+- ga_version_id: GA485995-V2
+  ga_id: GA485995
+  publish_date: '2026-11-27'
+  value: 3035.46
+  reason: Increase in funding

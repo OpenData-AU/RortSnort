@@ -1,0 +1,32 @@
+award:
+  ga_id: GA590370
+  uuid: null
+  agency: Department of Social Services
+  program: Individual Capacity Building ICB - Information Linkages and Capacity Building
+    ILC Grant Round 2019-20
+  sub_program: NDIS Individual Capacity Building Grant Round 2019-20
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To increase social and community participation for people with disability.
+  approval_date: '2019-12-07'
+  publish_date: '2026-10-22'
+  start_date: '2022-03-31'
+  end_date: '2022-10-31'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Deaf Australia National Incorporated
+  recipient_abn: '65174780885'
+  recipient_suburb: EAGLEHAWK
+  recipient_postcode: '3556'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590370-V1
+  ga_id: GA590370
+  publish_date: '2026-10-22'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA135102.

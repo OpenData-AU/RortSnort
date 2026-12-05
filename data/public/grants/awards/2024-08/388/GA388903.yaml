@@ -1,0 +1,36 @@
+award:
+  ga_id: GA388903
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Veterans' and Families' Hubs
+  sub_program: Southwest Perth Veterans' and Families' Hub
+  category: Veterans
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The establishment of a Veterans' and Families' Hub in Southwest Perth,
+    Western Australia.
+  approval_date: '2023-11-27'
+  publish_date: '2024-08-09'
+  start_date: '2024-08-02'
+  end_date: '2026-09-30'
+  value: 5445000.0
+  variation_value: 7059.38
+  recipient_name: The Returned & Services League of Australia WA Branch Incorporated
+  recipient_abn: '59263172184'
+  recipient_suburb: Perth
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6168
+  total_value: 5452059.38
+revisions:
+- ga_version_id: GA388903-V1
+  ga_id: GA388903
+  publish_date: '2025-07-14'
+  value: 7059.38
+  reason: Wage Cost Indexation Supplementation Payment
+- ga_version_id: GA388903-V2
+  ga_id: GA388903
+  publish_date: '2026-06-29'
+  value: null
+  reason: Amendment to end date to align with approved financial acquittal changes

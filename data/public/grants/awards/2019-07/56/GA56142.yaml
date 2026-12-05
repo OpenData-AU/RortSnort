@@ -1,0 +1,35 @@
+award:
+  ga_id: GA56142
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Encouraging Innovation in Advanced Manufacturing
+  sub_program: Advanced Integrated Photonics Circuits for Future Navigation Systems
+  category: Industry Innovation
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Autonomous vehicles rely inherently on knowing where they are and where
+    they are going at any point in time.  Usually, location information is obtained
+    via GPS and trajectory is inferred from speed and the direction that the car is
+    travelling.  This is not really fast or accurate enough in order to avoid collisions
+    and hence the autonomous system must rely on sensing road markings and other cues,
+    but then becomes dependent on well maintained markings, for example becoming confused
+    by road works.  This project will explore the use of high precision optical gyroscopes
+    of the sort used to create maps of our roads and integrate these onto photonic
+    micro chips so that they can be small enough and cheap enough to be deployed in
+    every self driving car.  This will make sure these vehicles know where they are
+    and where they are going regardless of the condition of their environment.
+  approval_date: '2019-06-24'
+  publish_date: '2019-07-16'
+  start_date: '2019-06-26'
+  end_date: '2021-12-07'
+  value: 202572.0
+  variation_value: null
+  recipient_name: ROYAL MELBOURNE INSTITUTE OF TECHNOLOGY
+  recipient_abn: '49781030034'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: 202572.0
+revisions: []

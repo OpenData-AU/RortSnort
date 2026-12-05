@@ -1,0 +1,37 @@
+award:
+  ga_id: GA248187
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Networks Operational and Flexible Funding
+  sub_program: Primary Health Networks Operational & Flexible Funding
+  category: Public Health Services
+  go_id: GO4954
+  selection_process: Closed Non-Competitive
+  purpose: Operational funding is for administration, governance, core functions,
+    stakeholder management, practice support, conducting needs assessments and population
+    health planning. Flexible funding addresses identified national and local priorities.
+  approval_date: '2022-03-31'
+  publish_date: '2022-06-16'
+  start_date: '2022-06-01'
+  end_date: '2024-12-31'
+  value: 7680200.0
+  variation_value: -1172600.0
+  recipient_name: WentWest Limited
+  recipient_abn: '80099255106'
+  recipient_suburb: BLACKTOWN
+  recipient_postcode: '2148'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6507600.0
+revisions:
+- ga_version_id: GA248187-V1
+  ga_id: GA248187
+  publish_date: '2022-10-28'
+  value: -1172600.0
+  reason: Decrease in funding
+- ga_version_id: GA248187-V2
+  ga_id: GA248187
+  publish_date: '2022-11-09'
+  value: null
+  reason: Change to End Date

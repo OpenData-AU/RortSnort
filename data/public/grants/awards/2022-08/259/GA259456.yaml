@@ -1,0 +1,42 @@
+award:
+  ga_id: GA259456
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO5248
+  selection_process: Open Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2022-03-31'
+  publish_date: '2022-08-04'
+  start_date: '2022-07-18'
+  end_date: '2025-06-30'
+  value: 2115516.98
+  variation_value: 2361182.76
+  recipient_name: Parents Beyond Breakup Ltd
+  recipient_abn: '30606982343'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4476699.74
+revisions:
+- ga_version_id: GA259456-V1
+  ga_id: GA259456
+  publish_date: '2023-06-30'
+  value: 81122.67
+  reason: Increase in funding
+- ga_version_id: GA259456-V2
+  ga_id: GA259456
+  publish_date: '2024-05-02'
+  value: 18279.69
+  reason: Increase in funding
+- ga_version_id: GA259456-V3
+  ga_id: GA259456
+  publish_date: '2025-04-28'
+  value: 2261780.4
+  reason: Change to End Date

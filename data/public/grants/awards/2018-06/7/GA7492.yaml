@@ -1,0 +1,42 @@
+award:
+  ga_id: GA7492
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 93912.86
+  variation_value: 123507.35
+  recipient_name: Connect GV
+  recipient_abn: '92086054195'
+  recipient_suburb: SHEPPARTON
+  recipient_postcode: '3630'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 217420.21000000002
+revisions:
+- ga_version_id: GA7492-V1
+  ga_id: GA7492
+  publish_date: '2018-09-18'
+  value: 10020.6
+  reason: Incerase in funding
+- ga_version_id: GA7492-V2
+  ga_id: GA7492
+  publish_date: '2019-02-26'
+  value: 87656.42
+  reason: Increase in funding
+- ga_version_id: GA7492-V3
+  ga_id: GA7492
+  publish_date: '2020-08-26'
+  value: 25830.33
+  reason: Change to End Date

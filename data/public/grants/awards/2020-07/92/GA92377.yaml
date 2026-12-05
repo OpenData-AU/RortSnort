@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92377
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 140400.0
+  variation_value: 70200.0
+  recipient_name: Kooweerup Regional Health Service
+  recipient_abn: '36069036918'
+  recipient_suburb: KOO WEE RUP
+  recipient_postcode: '3981'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 210600.0
+revisions:
+- ga_version_id: GA92377-V1
+  ga_id: GA92377
+  publish_date: '2021-02-11'
+  value: 70200.0
+  reason: Increase in funding
+- ga_version_id: GA92377-V2
+  ga_id: GA92377
+  publish_date: '2021-03-15'
+  value: null
+  reason: Change to End Date

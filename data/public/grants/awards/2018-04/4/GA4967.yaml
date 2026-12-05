@@ -1,0 +1,40 @@
+award:
+  ga_id: GA4967
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual�s own home.
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 11458.13
+  variation_value: 19119.5
+  recipient_name: Gippsland Southern Health Service
+  recipient_abn: '55344811591'
+  recipient_suburb: LEONGATHA
+  recipient_postcode: '3953'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 30577.629999999997
+revisions:
+- ga_version_id: GA4967-V1
+  ga_id: GA4967
+  publish_date: '2019-02-26'
+  value: 9441.73
+  reason: Increase in funding
+- ga_version_id: GA4967-V2
+  ga_id: GA4967
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA4967-V3
+  ga_id: GA4967
+  publish_date: '2020-08-26'
+  value: 9677.77
+  reason: Change to End Date

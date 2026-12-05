@@ -1,0 +1,50 @@
+award:
+  ga_id: GA234843
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: MPS Minor Capital Grants
+  sub_program: Multi-Purpose Services (MPS) Minor Capital Grants
+  category: Aged Care
+  go_id: GO4856
+  selection_process: Targeted or Restricted Competitive
+  purpose: Multi-Purpose Services (MPS) Minor Capital Grants
+  approval_date: '2022-01-07'
+  publish_date: '2022-05-04'
+  start_date: '2022-03-31'
+  end_date: '2022-06-30'
+  value: 555157.82
+  variation_value: 138789.45
+  recipient_name: Huon Eldercare Limited
+  recipient_abn: '63683694146'
+  recipient_suburb: FRANKLIN
+  recipient_postcode: '7113'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 693947.27
+revisions:
+- ga_version_id: GA234843-V1
+  ga_id: GA234843
+  publish_date: '2022-06-21'
+  value: 138789.45
+  reason: Increase in funding
+- ga_version_id: GA234843-V2
+  ga_id: GA234843
+  publish_date: '2022-06-23'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA234843-V3
+  ga_id: GA234843
+  publish_date: '2022-06-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA234843-V4
+  ga_id: GA234843
+  publish_date: '2023-10-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA234843-V5
+  ga_id: GA234843
+  publish_date: '2023-12-04'
+  value: null
+  reason: Change to End Date

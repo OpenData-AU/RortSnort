@@ -1,0 +1,32 @@
+award:
+  ga_id: GA485530
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-06-13'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 519550.11
+  variation_value: 11389.85
+  recipient_name: Uniting AgeWell Limited
+  recipient_abn: '19628178816'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 530939.96
+revisions:
+- ga_version_id: GA485530-V1
+  ga_id: GA485530
+  publish_date: '2026-07-02'
+  value: 11389.85
+  reason: Increase in funding

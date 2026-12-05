@@ -1,0 +1,37 @@
+award:
+  ga_id: GA343459
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: GO418
+  selection_process: One-off/Ad hoc
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2021-07-01'
+  publish_date: '2023-11-10'
+  start_date: '2023-11-07'
+  end_date: '2024-06-30'
+  value: 55000.0
+  variation_value: -27500.0
+  recipient_name: Wanslea Early Learning and Development Limited
+  recipient_abn: '35530687121'
+  recipient_suburb: KOJONUP
+  recipient_postcode: '6395'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27500.0
+revisions:
+- ga_version_id: GA343459-V1
+  ga_id: GA343459
+  publish_date: '2024-05-07'
+  value: -27500.0
+  reason: Decrease in funding
+- ga_version_id: GA343459-V2
+  ga_id: GA343459
+  publish_date: '2024-06-14'
+  value: null
+  reason: Change to End Date

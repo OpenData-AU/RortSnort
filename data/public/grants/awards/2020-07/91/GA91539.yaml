@@ -1,0 +1,35 @@
+award:
+  ga_id: GA91539
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Support - Alcohol & Drug Abuse Treatment
+  sub_program: Support - Alcohol & Drug Abuse Treatment
+  category: Addiction and Substance Abuse
+  go_id: GO3982
+  selection_process: One-off/Ad hoc
+  purpose: Support - Alcohol & Drug Abuse Treatment
+  approval_date: '2020-01-01'
+  publish_date: '2020-07-06'
+  start_date: '2020-06-24'
+  end_date: '2021-06-30'
+  value: 142560.0
+  variation_value: null
+  recipient_name: Melbourne Primary Care Network Limited
+  recipient_abn: '93153323436'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA91539-V1
+  ga_id: GA91539
+  publish_date: '2021-04-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA91539-V2
+  ga_id: GA91539
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date

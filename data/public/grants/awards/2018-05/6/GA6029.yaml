@@ -1,0 +1,36 @@
+award:
+  ga_id: GA6029
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Business Management
+  sub_program: Business Growth Grant
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: A Business Growth Grant has been awarded to undertake strategic business
+    activities.
+  approval_date: '2018-03-28'
+  publish_date: '2018-05-02'
+  start_date: '2018-04-20'
+  end_date: '2018-09-28'
+  value: 3437.5
+  variation_value: 1028.5
+  recipient_name: HEALTH AT WORK PTY LTD
+  recipient_abn: '90092329256'
+  recipient_suburb: SOUTH WHARF
+  recipient_postcode: '3006'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3006
+  total_value: 4466.0
+revisions:
+- ga_version_id: GA6029-V1
+  ga_id: GA6029
+  publish_date: '2018-09-03'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA6029-V2
+  ga_id: GA6029
+  publish_date: '2018-11-30'
+  value: 1028.5
+  reason: Extend end date + increase of funds

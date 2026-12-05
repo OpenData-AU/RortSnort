@@ -1,0 +1,36 @@
+award:
+  ga_id: GA506830
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO7846
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2025-08-25'
+  publish_date: '2025-09-26'
+  start_date: '2025-09-12'
+  end_date: '2028-06-30'
+  value: 7889936.2
+  variation_value: 11669838.120000001
+  recipient_name: Healthy North Coast Ltd
+  recipient_abn: '18154252132'
+  recipient_suburb: BALLINA
+  recipient_postcode: '2478'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 19559774.32
+revisions:
+- ga_version_id: GA506830-V1
+  ga_id: GA506830
+  publish_date: '2026-06-10'
+  value: 11539031.9
+  reason: Increase in funding
+- ga_version_id: GA506830-V2
+  ga_id: GA506830
+  publish_date: '2026-08-19'
+  value: 130806.22
+  reason: Increase in funding

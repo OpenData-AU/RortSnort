@@ -1,0 +1,40 @@
+award:
+  ga_id: GA218157
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5231
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-10-21'
+  publish_date: '2022-02-17'
+  start_date: '2022-02-16'
+  end_date: '2024-06-30'
+  value: 1109538.96
+  variation_value: 1162541.55
+  recipient_name: Gippsland Health Network Limited
+  recipient_abn: '52155514702'
+  recipient_suburb: TRARALGON
+  recipient_postcode: '3844'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2272080.51
+revisions:
+- ga_version_id: GA218157-V1
+  ga_id: GA218157
+  publish_date: '2022-05-02'
+  value: 380003.15
+  reason: Increase in funding
+- ga_version_id: GA218157-V2
+  ga_id: GA218157
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA218157-V3
+  ga_id: GA218157
+  publish_date: '2025-06-26'
+  value: 782538.4
+  reason: Change to End Date

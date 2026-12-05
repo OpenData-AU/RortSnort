@@ -1,0 +1,30 @@
+award:
+  ga_id: GA312633
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drugs Research and Data
+  sub_program: Drug and Alcohol - Research and Data
+  category: Addiction and Substance Abuse
+  go_id: GO5917
+  selection_process: Closed Non-Competitive
+  purpose: Alcohol and Other Drugs Research and Data
+  approval_date: '2023-03-10'
+  publish_date: '2023-06-19'
+  start_date: '2023-06-16'
+  end_date: '2026-06-30'
+  value: 8185000.0
+  variation_value: 2093000.0
+  recipient_name: University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10278000.0
+revisions:
+- ga_version_id: GA312633-V1
+  ga_id: GA312633
+  publish_date: '2025-06-26'
+  value: 2093000.0
+  reason: Change to End Date

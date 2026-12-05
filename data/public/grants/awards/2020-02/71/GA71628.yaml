@@ -1,0 +1,45 @@
+award:
+  ga_id: GA71628
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Aust Clinical Trials Network Trial Hub
+  sub_program: Aust Clinical Trials Network Trial Hub
+  category: Medical Research
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Aust Clinical Trials Network Trial Hub
+  approval_date: '2019-06-11'
+  publish_date: '2020-02-25'
+  start_date: '2019-12-19'
+  end_date: '2019-12-19'
+  value: 9000000.0
+  variation_value: 7000000.0
+  recipient_name: Alfred Health
+  recipient_abn: '27318956319'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 16000000.0
+revisions:
+- ga_version_id: GA71628-V1
+  ga_id: GA71628
+  publish_date: '2020-03-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71628-V2
+  ga_id: GA71628
+  publish_date: '2020-03-19'
+  value: 10400000.0
+  reason: Increase in funding
+- ga_version_id: GA71628-V3
+  ga_id: GA71628
+  publish_date: '2020-03-31'
+  value: 5200000.0
+  reason: Increase in funding
+- ga_version_id: GA71628-V4
+  ga_id: GA71628
+  publish_date: '2024-05-23'
+  value: -8600000.0
+  reason: Decrease in funding

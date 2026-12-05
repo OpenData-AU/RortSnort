@@ -1,0 +1,43 @@
+award:
+  ga_id: GA400432
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Support Plantation Establishment Program
+  sub_program: Support Plantation Establishment
+  category: Business Development
+  go_id: GO6728
+  selection_process: Demand Driven
+  purpose: The SPE program will run over 4 years from 2023-24 to 2026-27. The funding
+    will support the establishment of new long-rotation plantation forests and assist
+    the sector  respond to the projected growth in demand for domestically sourced
+    timber.
+  approval_date: '2024-08-13'
+  publish_date: '2024-10-30'
+  start_date: '2024-10-29'
+  end_date: '2026-10-30'
+  value: 81160.0
+  variation_value: 42320.0
+  recipient_name: Forestry Corporation of New South Wales
+  recipient_abn: '43141857613'
+  recipient_suburb: WEST PENNANT HILLS
+  recipient_postcode: '2125'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 123480.0
+revisions:
+- ga_version_id: GA400432-V1
+  ga_id: GA400432
+  publish_date: '2026-03-20'
+  value: 21160.0
+  reason: Extended the agreement end date and varied the total funding value.
+- ga_version_id: GA400432-V2
+  ga_id: GA400432
+  publish_date: '2026-05-27'
+  value: 21160.0
+  reason: Varied to reinstate the total funding value to the original amount of $81,160.00.
+- ga_version_id: GA400432-V3
+  ga_id: GA400432
+  publish_date: '2026-07-17'
+  value: null
+  reason: Amending End Date to match Activity End Date on Agreement

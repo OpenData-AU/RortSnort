@@ -1,0 +1,38 @@
+award:
+  ga_id: GA12123
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied Health and Therapy Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 66380.89
+  variation_value: -15595.800000000001
+  recipient_name: Mackellar Care Services Ltd
+  recipient_abn: '76132878678'
+  recipient_suburb: GUNNEDAH
+  recipient_postcode: '2380'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 50785.09
+revisions:
+- ga_version_id: GA12123-V1
+  ga_id: GA12123
+  publish_date: '2019-03-19'
+  value: 995.72
+  reason: Increase in funding
+- ga_version_id: GA12123-V2
+  ga_id: GA12123
+  publish_date: '2020-08-26'
+  value: -16591.52
+  reason: Decrease in funding

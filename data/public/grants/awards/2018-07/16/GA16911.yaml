@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16911
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian General Practice Training Program - Selection
+  sub_program: Australian General Practice
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Australian General Practice Training Program - Selection
+  approval_date: '2018-05-31'
+  publish_date: '2018-07-26'
+  start_date: '2018-06-27'
+  end_date: '2022-06-30'
+  value: 220000.0
+  variation_value: -104574.8
+  recipient_name: The Royal Australian College of General Practitioners
+  recipient_abn: '34000223807'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 115425.2
+revisions:
+- ga_version_id: GA16911-V1
+  ga_id: GA16911
+  publish_date: '2019-06-20'
+  value: -104574.8
+  reason: Decrease in funding
+- ga_version_id: GA16911-V2
+  ga_id: GA16911
+  publish_date: '2021-09-30'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,65 @@
+award:
+  ga_id: GA442072
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2024-07-01'
+  publish_date: '2025-03-17'
+  start_date: '2025-03-13'
+  end_date: '2026-06-30'
+  value: 11567748.58
+  variation_value: -567709.9299999999
+  recipient_name: Department of Child Safety, Seniors and Disability Services
+  recipient_abn: '75563721098'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11000038.65
+revisions:
+- ga_version_id: GA442072-V1
+  ga_id: GA442072
+  publish_date: '2025-04-02'
+  value: -176.96
+  reason: Decrease in funding
+- ga_version_id: GA442072-V2
+  ga_id: GA442072
+  publish_date: '2025-05-07'
+  value: 66119.71
+  reason: Change to Start Date
+- ga_version_id: GA442072-V3
+  ga_id: GA442072
+  publish_date: '2025-06-05'
+  value: -275964.8
+  reason: Decrease in funding
+- ga_version_id: GA442072-V4
+  ga_id: GA442072
+  publish_date: '2025-10-10'
+  value: -296885.49
+  reason: Decrease in funding
+- ga_version_id: GA442072-V5
+  ga_id: GA442072
+  publish_date: '2025-11-12'
+  value: -42.09
+  reason: Decrease in funding
+- ga_version_id: GA442072-V6
+  ga_id: GA442072
+  publish_date: '2025-12-23'
+  value: -114674.29
+  reason: Decrease in funding
+- ga_version_id: GA442072-V7
+  ga_id: GA442072
+  publish_date: '2026-01-28'
+  value: -31.87
+  reason: Decrease in funding
+- ga_version_id: GA442072-V8
+  ga_id: GA442072
+  publish_date: '2026-05-01'
+  value: 53945.86
+  reason: Increase in funding

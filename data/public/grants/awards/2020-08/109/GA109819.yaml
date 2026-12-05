@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109819
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 18560.0
+  variation_value: 9280.0
+  recipient_name: Allambi Elderly Peoples Home Inc.
+  recipient_abn: '77481049785'
+  recipient_suburb: DIMBOOLA
+  recipient_postcode: '3414'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27840.0
+revisions:
+- ga_version_id: GA109819-V1
+  ga_id: GA109819
+  publish_date: '2021-02-11'
+  value: 9280.0
+  reason: Increase in funding
+- ga_version_id: GA109819-V2
+  ga_id: GA109819
+  publish_date: '2021-04-01'
+  value: null
+  reason: Change to End Date

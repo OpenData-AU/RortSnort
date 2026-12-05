@@ -1,0 +1,36 @@
+award:
+  ga_id: GA441811
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-08'
+  publish_date: '2025-03-13'
+  start_date: '2025-03-12'
+  end_date: '2026-11-30'
+  value: 86210591.15
+  variation_value: 2177000.0
+  recipient_name: Guardian Community Early Learning Centres Proprietary Limited
+  recipient_abn: '83116020887'
+  recipient_suburb: Milsons Point
+  recipient_postcode: '2061'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 88387591.15
+revisions:
+- ga_version_id: GA441811-V1
+  ga_id: GA441811
+  publish_date: '2025-07-28'
+  value: 2042000.0
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA441811-V2
+  ga_id: GA441811
+  publish_date: '2026-04-29'
+  value: 135000.0
+  reason: Updates to Maximum Cap values

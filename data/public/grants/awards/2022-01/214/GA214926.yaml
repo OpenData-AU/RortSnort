@@ -1,0 +1,57 @@
+award:
+  ga_id: GA214926
+  uuid: null
+  agency: Attorney-General's Department
+  program: Expensive Commonwealth Criminal Cases Fund Payments
+  sub_program: Expensive Commonwealth Criminal Cases Fund
+  category: Legal Services
+  go_id: GO5086
+  selection_process: Closed Non-Competitive
+  purpose: The Expensive Commonwealth Criminal Cases Fund provides funding to support
+    legal aid commissions for costs incurred defending clients in serious, high cost,
+    Commonwealth criminal matters.
+  approval_date: '2021-12-02'
+  publish_date: '2022-01-24'
+  start_date: '2021-12-02'
+  end_date: '2022-06-30'
+  value: 3300000.0
+  variation_value: 3700000.0
+  recipient_name: Legal Aid Commission of New South Wales
+  recipient_abn: '81173463438'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7000000.0
+revisions:
+- ga_version_id: GA214926-V1
+  ga_id: GA214926
+  publish_date: '2022-02-09'
+  value: null
+  reason: Change to start date
+- ga_version_id: GA214926-V2
+  ga_id: GA214926
+  publish_date: '2022-06-28'
+  value: null
+  reason: Change to end date
+- ga_version_id: GA214926-V3
+  ga_id: GA214926
+  publish_date: '2024-01-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA214926-V4
+  ga_id: GA214926
+  publish_date: '2024-05-09'
+  value: 1000000.0
+  reason: Increase in funding
+- ga_version_id: GA214926-V5
+  ga_id: GA214926
+  publish_date: '2025-07-08'
+  value: 500000.0
+  reason: Extend grant time and funding
+- ga_version_id: GA214926-V6
+  ga_id: GA214926
+  publish_date: '2026-01-07'
+  value: 2200000.0
+  reason: Increase in funding

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA205007
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-09'
+  start_date: '2021-12-07'
+  end_date: '2022-12-31'
+  value: 1584966.12
+  variation_value: 1389561.23
+  recipient_name: L'Arche NSW Incorporated
+  recipient_abn: '47638387615'
+  recipient_suburb: HOMEBUSH
+  recipient_postcode: '2140'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2974527.35
+revisions:
+- ga_version_id: GA205007-V1
+  ga_id: GA205007
+  publish_date: '2022-08-11'
+  value: 29189.27
+  reason: Increase in funding
+- ga_version_id: GA205007-V2
+  ga_id: GA205007
+  publish_date: '2022-10-19'
+  value: 1326469.98
+  reason: Increase in funding
+- ga_version_id: GA205007-V3
+  ga_id: GA205007
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA205007-V4
+  ga_id: GA205007
+  publish_date: '2023-07-31'
+  value: 33901.98
+  reason: Increase in funding

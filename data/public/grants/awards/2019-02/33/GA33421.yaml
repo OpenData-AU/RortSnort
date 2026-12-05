@@ -1,0 +1,55 @@
+award:
+  ga_id: GA33421
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-02-08'
+  start_date: '2019-01-23'
+  end_date: '2021-06-30'
+  value: 57750.0
+  variation_value: 68669.9
+  recipient_name: Macedonian Community Welfare Association Inc.
+  recipient_abn: '32429763569'
+  recipient_suburb: MARIBYRNONG
+  recipient_postcode: '3032'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 126419.9
+revisions:
+- ga_version_id: GA33421-V1
+  ga_id: GA33421
+  publish_date: '2020-08-26'
+  value: 11550.0
+  reason: Increase in funding
+- ga_version_id: GA33421-V2
+  ga_id: GA33421
+  publish_date: '2021-04-12'
+  value: 27137.64
+  reason: Increase in funding
+- ga_version_id: GA33421-V3
+  ga_id: GA33421
+  publish_date: '2021-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA33421-V4
+  ga_id: GA33421
+  publish_date: '2022-05-02'
+  value: 28875.0
+  reason: Increase in funding
+- ga_version_id: GA33421-V5
+  ga_id: GA33421
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA33421-V6
+  ga_id: GA33421
+  publish_date: '2023-07-07'
+  value: 1107.26
+  reason: Increase in funding

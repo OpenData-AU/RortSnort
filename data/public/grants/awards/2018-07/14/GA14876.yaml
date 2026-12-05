@@ -1,0 +1,73 @@
+award:
+  ga_id: GA14876
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 360101.43
+  variation_value: 953774.29
+  recipient_name: Masonic Care Tasmania Inc.
+  recipient_abn: '21590239241'
+  recipient_suburb: NORWOOD
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1313875.72
+revisions:
+- ga_version_id: GA14876-V1
+  ga_id: GA14876
+  publish_date: '2018-10-29'
+  value: 66165.73
+  reason: Increase in funding
+- ga_version_id: GA14876-V2
+  ga_id: GA14876
+  publish_date: '2018-11-21'
+  value: 67709.07
+  reason: Increase in funding
+- ga_version_id: GA14876-V3
+  ga_id: GA14876
+  publish_date: '2019-03-19'
+  value: 7409.64
+  reason: Increase in funding
+- ga_version_id: GA14876-V4
+  ga_id: GA14876
+  publish_date: '2020-08-26'
+  value: 538747.24
+  reason: Change to End Date
+- ga_version_id: GA14876-V5
+  ga_id: GA14876
+  publish_date: '2022-03-18'
+  value: 273742.61
+  reason: Increase in funding
+- ga_version_id: GA14876-V6
+  ga_id: GA14876
+  publish_date: '2022-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14876-V7
+  ga_id: GA14876
+  publish_date: '2023-06-20'
+  value: 242435.31
+  reason: Increase in funding
+- ga_version_id: GA14876-V8
+  ga_id: GA14876
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14876-V9
+  ga_id: GA14876
+  publish_date: '2023-07-31'
+  value: -242435.31
+  reason: Decrease in funding

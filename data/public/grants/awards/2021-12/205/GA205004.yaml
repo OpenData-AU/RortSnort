@@ -1,0 +1,55 @@
+award:
+  ga_id: GA205004
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-09'
+  start_date: '2021-12-07'
+  end_date: '2022-12-31'
+  value: 1372600.3
+  variation_value: 1215161.71
+  recipient_name: UnitingCare West
+  recipient_abn: '75467729203'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2587762.01
+revisions:
+- ga_version_id: GA205004-V1
+  ga_id: GA205004
+  publish_date: '2022-02-01'
+  value: 9345.46
+  reason: Increase in funding
+- ga_version_id: GA205004-V2
+  ga_id: GA205004
+  publish_date: '2022-08-04'
+  value: 23996.47
+  reason: Increase in funding
+- ga_version_id: GA205004-V3
+  ga_id: GA205004
+  publish_date: '2022-10-19'
+  value: 1189671.3
+  reason: Increase in funding
+- ga_version_id: GA205004-V4
+  ga_id: GA205004
+  publish_date: '2022-10-28'
+  value: -33730.62
+  reason: Decrease in funding
+- ga_version_id: GA205004-V5
+  ga_id: GA205004
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA205004-V6
+  ga_id: GA205004
+  publish_date: '2023-07-31'
+  value: 25879.1
+  reason: Increase in funding

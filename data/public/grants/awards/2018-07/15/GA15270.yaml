@@ -1,0 +1,37 @@
+award:
+  ga_id: GA15270
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 9199.26
+  variation_value: 4714.62
+  recipient_name: The Salvation Army (Qld) Property Trust
+  recipient_abn: '32234126186'
+  recipient_suburb: REDFERN
+  recipient_postcode: '2016'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13913.880000000001
+revisions:
+- ga_version_id: GA15270-V1
+  ga_id: GA15270
+  publish_date: '2019-03-29'
+  value: 9429.23
+  reason: Change to End Date
+- ga_version_id: GA15270-V2
+  ga_id: GA15270
+  publish_date: '2020-08-26'
+  value: -4714.61
+  reason: Decrease in funding

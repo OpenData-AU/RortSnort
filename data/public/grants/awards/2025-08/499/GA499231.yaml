@@ -1,0 +1,31 @@
+award:
+  ga_id: GA499231
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-08-12'
+  publish_date: '2025-08-22'
+  start_date: '2025-08-21'
+  end_date: '2026-11-30'
+  value: 164378.11
+  variation_value: 142291.82
+  recipient_name: Yalbillinga Boori Day Care Centre
+  recipient_abn: '49974983227'
+  recipient_suburb: Cowra
+  recipient_postcode: '2794'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 306669.93
+revisions:
+- ga_version_id: GA499231-V1
+  ga_id: GA499231
+  publish_date: '2026-01-22'
+  value: 142291.82
+  reason: Updates to Maximum Cap values

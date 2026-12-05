@@ -1,0 +1,63 @@
+award:
+  ga_id: GA11664
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 12439.64
+  variation_value: 32596.66
+  recipient_name: Shire of Dowerin
+  recipient_abn: '35939977194'
+  recipient_suburb: DOWERIN
+  recipient_postcode: '6461'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 45036.3
+revisions:
+- ga_version_id: GA11664-V1
+  ga_id: GA11664
+  publish_date: '2019-03-29'
+  value: 186.6
+  reason: Increase in funding
+- ga_version_id: GA11664-V2
+  ga_id: GA11664
+  publish_date: '2020-08-26'
+  value: 13213.15
+  reason: Change to End Date
+- ga_version_id: GA11664-V3
+  ga_id: GA11664
+  publish_date: '2022-05-26'
+  value: 6120.0
+  reason: Increase in funding
+- ga_version_id: GA11664-V4
+  ga_id: GA11664
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA11664-V5
+  ga_id: GA11664
+  publish_date: '2023-03-27'
+  value: 6426.0
+  reason: Increase in funding
+- ga_version_id: GA11664-V6
+  ga_id: GA11664
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA11664-V7
+  ga_id: GA11664
+  publish_date: '2024-06-25'
+  value: 6650.91
+  reason: Change to End Date

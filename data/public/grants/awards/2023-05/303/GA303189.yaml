@@ -1,0 +1,35 @@
+award:
+  ga_id: GA303189
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Taking Melanoma Nurses National
+  sub_program: Taking Melanoma Nurses National
+  category: Health Promotion and Prevention Programs
+  go_id: GO6122
+  selection_process: Closed Non-Competitive
+  purpose: Funding to support the establishment of a National Melanoma Nurses Program
+  approval_date: '2023-03-23'
+  publish_date: '2023-05-19'
+  start_date: '2023-05-15'
+  end_date: '2026-06-30'
+  value: 16280000.0
+  variation_value: -2507176.1
+  recipient_name: Melanoma Institute of Australia
+  recipient_abn: '35123321148'
+  recipient_suburb: WOLLSTONECRAFT
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13772823.9
+revisions:
+- ga_version_id: GA303189-V1
+  ga_id: GA303189
+  publish_date: '2024-03-28'
+  value: -2507176.1
+  reason: Decrease in funding
+- ga_version_id: GA303189-V2
+  ga_id: GA303189
+  publish_date: '2026-06-10'
+  value: null
+  reason: Change to End Date

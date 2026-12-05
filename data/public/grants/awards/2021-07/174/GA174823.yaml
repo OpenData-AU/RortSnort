@@ -1,0 +1,60 @@
+award:
+  ga_id: GA174823
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 1399112.66
+  variation_value: 885582.65
+  recipient_name: Golden City Support Services Inc.
+  recipient_abn: '33586321325'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2284695.31
+revisions:
+- ga_version_id: GA174823-V1
+  ga_id: GA174823
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174823-V2
+  ga_id: GA174823
+  publish_date: '2022-08-31'
+  value: 6662.83
+  reason: Increase in funding
+- ga_version_id: GA174823-V3
+  ga_id: GA174823
+  publish_date: '2022-10-19'
+  value: 881342.84
+  reason: Increase in funding
+- ga_version_id: GA174823-V4
+  ga_id: GA174823
+  publish_date: '2022-10-28'
+  value: -13174.88
+  reason: Decrease in funding
+- ga_version_id: GA174823-V5
+  ga_id: GA174823
+  publish_date: '2022-11-01'
+  value: -2155.25
+  reason: Decrease in funding
+- ga_version_id: GA174823-V6
+  ga_id: GA174823
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174823-V7
+  ga_id: GA174823
+  publish_date: '2023-07-31'
+  value: 12907.11
+  reason: Increase in funding

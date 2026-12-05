@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109607
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 42880.0
+  variation_value: 21440.0
+  recipient_name: Fitzgerald Memorial Aged Care Facility Limited
+  recipient_abn: '14135898421'
+  recipient_suburb: WINDSOR
+  recipient_postcode: '2756'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 64320.0
+revisions:
+- ga_version_id: GA109607-V1
+  ga_id: GA109607
+  publish_date: '2021-02-11'
+  value: 21440.0
+  reason: Increase in funding
+- ga_version_id: GA109607-V2
+  ga_id: GA109607
+  publish_date: '2021-03-10'
+  value: null
+  reason: Change to End Date

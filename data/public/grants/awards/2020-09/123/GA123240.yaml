@@ -1,0 +1,40 @@
+award:
+  ga_id: GA123240
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2020-07-01'
+  publish_date: '2020-09-24'
+  start_date: '2020-09-22'
+  end_date: '2021-06-30'
+  value: 14937.23
+  variation_value: 56548.090000000004
+  recipient_name: S.C.O.P.E Inc.
+  recipient_abn: '73534715669'
+  recipient_suburb: BURPENGARY
+  recipient_postcode: '4505'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 71485.32
+revisions:
+- ga_version_id: GA123240-V1
+  ga_id: GA123240
+  publish_date: '2020-09-25'
+  value: 49079.47
+  reason: Increase in funding
+- ga_version_id: GA123240-V2
+  ga_id: GA123240
+  publish_date: '2021-07-19'
+  value: 7468.62
+  reason: Increase in funding
+- ga_version_id: GA123240-V3
+  ga_id: GA123240
+  publish_date: '2021-08-18'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA41396
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual�s own home.
+  approval_date: '2019-03-20'
+  publish_date: '2019-05-08'
+  start_date: '2019-04-30'
+  end_date: '2020-06-30'
+  value: 122308.03
+  variation_value: 57942.149999999994
+  recipient_name: Independence Australia Group
+  recipient_abn: '80973805243'
+  recipient_suburb: WEST FOOTSCRAY
+  recipient_postcode: '3012'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 180250.18
+revisions:
+- ga_version_id: GA41396-V1
+  ga_id: GA41396
+  publish_date: '2019-06-18'
+  value: -14046.58
+  reason: Decrease in funding
+- ga_version_id: GA41396-V2
+  ga_id: GA41396
+  publish_date: '2019-06-25'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA41396-V3
+  ga_id: GA41396
+  publish_date: '2020-08-26'
+  value: 71988.73
+  reason: Change to End Date

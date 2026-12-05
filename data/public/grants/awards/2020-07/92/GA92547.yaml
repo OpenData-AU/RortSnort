@@ -1,0 +1,37 @@
+award:
+  ga_id: GA92547
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Investigator
+  sub_program: Targeting epigenetic mechanisms of immune evasion in cancer
+  category: Health and Medical Research
+  go_id: GO3005
+  selection_process: Targeted or Restricted Competitive
+  purpose: Proteins called MHC class I and II on the surface of cancer cells act as
+    sensors that allow the immune system to recognise cancer cells as abnormal and
+    destroy them. However, cancer cells have developed ways to hide from the immune
+    system by silencing MHC class I and II. This project aims to identify ways to
+    overcome this silencing and restore MHC class I and II to the surface of the cancer
+    cells, allowing them to be treated with therapies that activate immune cells to
+    eradicate the tumour.
+  approval_date: '2020-04-19'
+  publish_date: '2020-07-20'
+  start_date: '2021-01-01'
+  end_date: '2025-12-31'
+  value: 1425280.14
+  variation_value: null
+  recipient_name: University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: Canberra City
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA92547-V1
+  ga_id: GA92547
+  publish_date: '2025-12-22'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

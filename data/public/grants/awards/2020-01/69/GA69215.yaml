@@ -1,0 +1,30 @@
+award:
+  ga_id: GA69215
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tobacco Harm Minimisation
+  sub_program: Tobacco Harm Minimisation
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Tobacco Harm Minimisation
+  approval_date: '2019-09-26'
+  publish_date: '2020-01-14'
+  start_date: '2019-12-13'
+  end_date: '2022-09-30'
+  value: 1060484.0
+  variation_value: null
+  recipient_name: Cancer Council Victoria
+  recipient_abn: '61426486715'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA69215-V1
+  ga_id: GA69215
+  publish_date: '2022-02-28'
+  value: null
+  reason: Change to End Date

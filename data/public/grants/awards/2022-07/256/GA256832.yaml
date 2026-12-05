@@ -1,0 +1,48 @@
+award:
+  ga_id: GA256832
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-04-08'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-07-31'
+  value: 25286.46
+  variation_value: 55516.39
+  recipient_name: Italian Australian Welfare Association (Granite Belt) Incorporated
+  recipient_abn: '30913308861'
+  recipient_suburb: STANTHORPE
+  recipient_postcode: '4380'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 80802.85
+revisions:
+- ga_version_id: GA256832-V1
+  ga_id: GA256832
+  publish_date: '2023-01-30'
+  value: 26803.66
+  reason: Increase in funding
+- ga_version_id: GA256832-V2
+  ga_id: GA256832
+  publish_date: '2023-03-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256832-V3
+  ga_id: GA256832
+  publish_date: '2024-06-03'
+  value: 28712.73
+  reason: Increase in funding
+- ga_version_id: GA256832-V4
+  ga_id: GA256832
+  publish_date: '2024-09-13'
+  value: null
+  reason: Change to End Date

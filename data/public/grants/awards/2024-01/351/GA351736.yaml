@@ -1,0 +1,30 @@
+award:
+  ga_id: GA351736
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 142662.77
+  variation_value: -1091.43
+  recipient_name: Anglicare NSW South, NSW West and ACT
+  recipient_abn: '69198255076'
+  recipient_suburb: CIVIC
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 141571.34
+revisions:
+- ga_version_id: GA351736-V1
+  ga_id: GA351736
+  publish_date: '2024-12-19'
+  value: -1091.43
+  reason: Decrease in funding

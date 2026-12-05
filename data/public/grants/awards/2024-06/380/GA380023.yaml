@@ -1,0 +1,51 @@
+award:
+  ga_id: GA380023
+  uuid: null
+  agency: Attorney-General's Department
+  program: Justice Policy Partnership
+  sub_program: Justice Policy Partnership
+  category: Legal Services
+  go_id: GO5596
+  selection_process: One-off/Ad hoc
+  purpose: JPP aims to develop a joined-up approach to Aboriginal and Torres Strait
+    Islander justice policy, with a focus on reducing adult and youth incarceration.
+  approval_date: '2022-06-02'
+  publish_date: '2024-06-11'
+  start_date: '2024-01-04'
+  end_date: '2024-06-30'
+  value: 905300.0
+  variation_value: 8703004.2
+  recipient_name: Aboriginal Legal Service (NSW/ACT) Limited
+  recipient_abn: '93118431066'
+  recipient_suburb: REDFERN
+  recipient_postcode: '2016'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9608304.2
+revisions:
+- ga_version_id: GA380023-V1
+  ga_id: GA380023
+  publish_date: '2024-07-08'
+  value: 2200000.0
+  reason: Additional funding and extend end date
+- ga_version_id: GA380023-V2
+  ga_id: GA380023
+  publish_date: '2024-07-17'
+  value: null
+  reason: Update end date
+- ga_version_id: GA380023-V3
+  ga_id: GA380023
+  publish_date: '2025-01-17'
+  value: 3997400.0
+  reason: alteration to dollar value
+- ga_version_id: GA380023-V4
+  ga_id: GA380023
+  publish_date: '2025-10-03'
+  value: 6012165.5
+  reason: Change to End Date
+- ga_version_id: GA380023-V5
+  ga_id: GA380023
+  publish_date: '2026-12-01'
+  value: -3506561.3
+  reason: Decrease in funding

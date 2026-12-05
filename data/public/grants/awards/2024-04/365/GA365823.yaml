@@ -1,0 +1,36 @@
+award:
+  ga_id: GA365823
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Mgt of YourIVF Success Website & tool
+  sub_program: YourIVF Success Website
+  category: Public Health Services
+  go_id: GO6569
+  selection_process: Closed Non-Competitive
+  purpose: YourIVFSuccess Website - Ongoing management and updating of YourIVFSuccess
+    and IVF success calculation tool
+  approval_date: '2024-03-08'
+  publish_date: '2024-04-30'
+  start_date: '2024-04-29'
+  end_date: '2025-04-30'
+  value: 1154820.0
+  variation_value: 1800000.0
+  recipient_name: University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2954820.0
+revisions:
+- ga_version_id: GA365823-V1
+  ga_id: GA365823
+  publish_date: '2025-07-08'
+  value: 600000.0
+  reason: Change to End Date
+- ga_version_id: GA365823-V2
+  ga_id: GA365823
+  publish_date: '2026-07-02'
+  value: 1200000.0
+  reason: Change to End Date

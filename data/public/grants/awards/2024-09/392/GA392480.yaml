@@ -1,0 +1,41 @@
+award:
+  ga_id: GA392480
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC 1st Nations AC Infrastructure Sppt
+  sub_program: RC 1st Nations AC Infrastructure Sppt
+  category: Aged Care
+  go_id: GO6593
+  selection_process: Open Competitive
+  purpose: Royal Commission First Nations People and Special Needs Aged Care Infrastructure
+    Support
+  approval_date: '2024-05-16'
+  publish_date: '2024-09-02'
+  start_date: '2024-09-02'
+  end_date: '2025-06-30'
+  value: 2744560.5
+  variation_value: -122985.5
+  recipient_name: Aged Care Monto Inc.
+  recipient_abn: '44351654945'
+  recipient_suburb: MONTO
+  recipient_postcode: '4630'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2621575.0
+revisions:
+- ga_version_id: GA392480-V1
+  ga_id: GA392480
+  publish_date: '2025-06-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA392480-V2
+  ga_id: GA392480
+  publish_date: '2026-04-14'
+  value: -122985.5
+  reason: Decrease in funding
+- ga_version_id: GA392480-V3
+  ga_id: GA392480
+  publish_date: '2026-07-16'
+  value: null
+  reason: Change to End Date

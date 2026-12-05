@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493962
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-03'
+  end_date: '2027-07-31'
+  value: 140012.2
+  variation_value: 5074.389999999999
+  recipient_name: Circular Head Aboriginal Corporation
+  recipient_abn: '77644522576'
+  recipient_suburb: SMITHTON
+  recipient_postcode: '7330'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 145086.59000000003
+revisions:
+- ga_version_id: GA493962-V1
+  ga_id: GA493962
+  publish_date: '2026-01-29'
+  value: 3069.41
+  reason: Increase in funding
+- ga_version_id: GA493962-V2
+  ga_id: GA493962
+  publish_date: '2026-11-27'
+  value: 2004.98
+  reason: Increase in funding

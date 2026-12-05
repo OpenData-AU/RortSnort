@@ -1,0 +1,38 @@
+award:
+  ga_id: GA186441
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Domestic Airports Security Costs Support
+  sub_program: The objective of the DASCS program is to assist eligible domestic airports
+    receiving Regular Public Transport (RPT) services to maintain regulated security
+    screening obligations that must be met regardless of the reduced volume of aviation
+    activity.
+  category: Transport
+  go_id: GO4747
+  selection_process: Demand Driven
+  purpose: The Domestic Airports Security Costs Support (DASCS) program is part of
+    the Australian Government's continued economic response to the Novel Coronavirus
+    (COVID-19) pandemic, providing financial assistance to Australia's eligible domestic
+    airports for eligible costs related to security screening as the aviation sector
+    recovers from the COVID-19 pandemic.
+  approval_date: '2021-07-15'
+  publish_date: '2021-08-19'
+  start_date: '2021-07-19'
+  end_date: '2022-01-31'
+  value: 600000.0
+  variation_value: 850000.0
+  recipient_name: Shire of East Pilbara (Newman Airport)
+  recipient_abn: '47854334350'
+  recipient_suburb: Newman
+  recipient_postcode: '6753'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6753
+  total_value: 1450000.0
+revisions:
+- ga_version_id: GA186441-V1
+  ga_id: GA186441
+  publish_date: '2022-04-01'
+  value: 850000.0
+  reason: Extend end date, increased funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA145372
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: NT RSAS - Data and Support
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2019-03-12'
+  publish_date: '2021-01-04'
+  start_date: '2019-03-12'
+  end_date: '2022-06-30'
+  value: 524100.98
+  variation_value: -233941.34
+  recipient_name: Northern Territory Department of Education
+  recipient_abn: '84085734992'
+  recipient_suburb: ALICE SPRINGS
+  recipient_postcode: 0871
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 290159.64
+revisions:
+- ga_version_id: GA145372-V1
+  ga_id: GA145372
+  publish_date: '2021-06-15'
+  value: -233941.34
+  reason: Decrease of the grant value.
+- ga_version_id: GA145372-V2
+  ga_id: GA145372
+  publish_date: '2025-02-04'
+  value: null
+  reason: Reduction to the grant term.

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA219335
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Fetal Alcohol Spectrum Disorder
+  sub_program: Fetal Alcohol Spectrum Disorder
+  category: Addiction and Substance Abuse
+  go_id: GO4765
+  selection_process: Open Competitive
+  purpose: Fetal Alcohol Spectrum Disorder
+  approval_date: '2021-10-15'
+  publish_date: '2022-03-02'
+  start_date: '2022-03-01'
+  end_date: '2025-02-01'
+  value: 1723304.0
+  variation_value: 1162180.8
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4072'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2885484.8
+revisions:
+- ga_version_id: GA219335-V1
+  ga_id: GA219335
+  publish_date: '2022-07-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA219335-V2
+  ga_id: GA219335
+  publish_date: '2025-11-12'
+  value: 574200.0
+  reason: Change to End Date
+- ga_version_id: GA219335-V3
+  ga_id: GA219335
+  publish_date: '2026-05-14'
+  value: 587980.8
+  reason: Change to End Date

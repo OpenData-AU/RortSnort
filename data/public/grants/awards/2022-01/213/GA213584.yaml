@@ -1,0 +1,52 @@
+award:
+  ga_id: GA213584
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Family Intensive Support
+  sub_program: Children and Family Intensive Support
+  category: Child Health, Development and Wellbeing
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Children and Family Intensive Support is an early intervention, intensive
+    home and community-based family support service for highly vulnerable families
+    in selected communities in the Northern Territory and the APY Lands, South Australia.
+  approval_date: '2021-11-09'
+  publish_date: '2022-01-11'
+  start_date: '2021-11-18'
+  end_date: '2026-06-30'
+  value: 3481873.18
+  variation_value: 7033349.97
+  recipient_name: Anyinginyi Health Aboriginal Corporation
+  recipient_abn: '97329483372'
+  recipient_suburb: TENNANT CREEK
+  recipient_postcode: 0860
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10515223.15
+revisions:
+- ga_version_id: GA213584-V1
+  ga_id: GA213584
+  publish_date: '2022-01-20'
+  value: 348187.32
+  reason: Grant Value Amount Corrected to Include GST
+- ga_version_id: GA213584-V2
+  ga_id: GA213584
+  publish_date: '2025-08-18'
+  value: 575639.32
+  reason: Increase in funding
+- ga_version_id: GA213584-V3
+  ga_id: GA213584
+  publish_date: '2025-12-04'
+  value: 1000495.1
+  reason: Change to End Date
+- ga_version_id: GA213584-V4
+  ga_id: GA213584
+  publish_date: '2026-09-24'
+  value: 106552.73
+  reason: Increase in funding
+- ga_version_id: GA213584-V5
+  ga_id: GA213584
+  publish_date: '2026-11-20'
+  value: 5002475.5
+  reason: Change to End Date

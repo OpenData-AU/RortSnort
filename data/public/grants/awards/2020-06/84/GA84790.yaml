@@ -1,0 +1,44 @@
+award:
+  ga_id: GA84790
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-05-28'
+  publish_date: '2020-06-17'
+  start_date: '2020-06-09'
+  end_date: '2020-09-30'
+  value: 160000.0
+  variation_value: 24500.0
+  recipient_name: Toll Aviation Pty Ltd
+  recipient_abn: '71056645820'
+  recipient_suburb: South Melbourne
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 184500.0
+revisions:
+- ga_version_id: GA84790-V1
+  ga_id: GA84790
+  publish_date: '2020-10-15'
+  value: null
+  reason: Extension to end date
+- ga_version_id: GA84790-V2
+  ga_id: GA84790
+  publish_date: '2020-12-03'
+  value: 24500.0
+  reason: Increase to value.

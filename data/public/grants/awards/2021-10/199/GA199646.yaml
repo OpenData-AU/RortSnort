@@ -1,0 +1,50 @@
+award:
+  ga_id: GA199646
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-10-27'
+  start_date: '2021-10-21'
+  end_date: '2022-12-31'
+  value: 174965.6
+  variation_value: 140964.16999999998
+  recipient_name: The G.E. Unit Trust
+  recipient_abn: '53389011673'
+  recipient_suburb: MASCOT
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 315929.77
+revisions:
+- ga_version_id: GA199646-V1
+  ga_id: GA199646
+  publish_date: '2022-08-11'
+  value: 320.24
+  reason: Increase in funding
+- ga_version_id: GA199646-V2
+  ga_id: GA199646
+  publish_date: '2022-10-19'
+  value: 140571.15
+  reason: Increase in funding
+- ga_version_id: GA199646-V3
+  ga_id: GA199646
+  publish_date: '2022-11-01'
+  value: -70.2
+  reason: Decrease in funding
+- ga_version_id: GA199646-V4
+  ga_id: GA199646
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA199646-V5
+  ga_id: GA199646
+  publish_date: '2023-07-31'
+  value: 142.98
+  reason: Increase in funding

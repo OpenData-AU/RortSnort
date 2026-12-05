@@ -1,0 +1,73 @@
+award:
+  ga_id: GA14982
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO2731
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 152021.94
+  variation_value: 43179.090000000004
+  recipient_name: UnitingCare Wesley Port Adelaide Ltd
+  recipient_abn: '29335570988'
+  recipient_suburb: PORT ADELAIDE
+  recipient_postcode: '5015'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 195201.03
+revisions:
+- ga_version_id: GA14982-V1
+  ga_id: GA14982
+  publish_date: '2019-05-13'
+  value: 2280.32
+  reason: Increase in funding
+- ga_version_id: GA14982-V2
+  ga_id: GA14982
+  publish_date: '2020-08-26'
+  value: 161474.51
+  reason: Change to End Date
+- ga_version_id: GA14982-V3
+  ga_id: GA14982
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14982-V4
+  ga_id: GA14982
+  publish_date: '2020-11-24'
+  value: 2.2
+  reason: Increase in funding
+- ga_version_id: GA14982-V5
+  ga_id: GA14982
+  publish_date: '2020-11-25'
+  value: -120577.94
+  reason: Decrease in funding
+- ga_version_id: GA14982-V6
+  ga_id: GA14982
+  publish_date: '2020-12-15'
+  value: 120575.74
+  reason: Increase in funding
+- ga_version_id: GA14982-V7
+  ga_id: GA14982
+  publish_date: '2020-12-16'
+  value: -120575.74
+  reason: Decrease in funding
+- ga_version_id: GA14982-V8
+  ga_id: GA14982
+  publish_date: '2020-12-17'
+  value: 120575.74
+  reason: Increase in funding
+- ga_version_id: GA14982-V9
+  ga_id: GA14982
+  publish_date: '2020-12-18'
+  value: -120575.74
+  reason: Decrease in funding

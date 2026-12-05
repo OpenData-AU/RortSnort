@@ -1,0 +1,36 @@
+award:
+  ga_id: GA191382
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: Terminated.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: Terminated.
+  approval_date: '2021-03-24'
+  publish_date: '2021-10-13'
+  start_date: '2021-09-22'
+  end_date: '2023-07-03'
+  value: 3300000.0
+  variation_value: null
+  recipient_name: Nu-Rock Australia Pty Ltd
+  recipient_abn: '14166070462'
+  recipient_suburb: Breakfast Point
+  recipient_postcode: '2137'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: SA 5600
+  total_value: null
+revisions:
+- ga_version_id: GA191382-V1
+  ga_id: GA191382
+  publish_date: '2022-05-23'
+  value: null
+  reason: Extend end date, update grant activity
+- ga_version_id: GA191382-V2
+  ga_id: GA191382
+  publish_date: '2025-12-11'
+  value: null
+  reason: Termination of Project

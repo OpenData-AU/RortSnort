@@ -1,0 +1,50 @@
+award:
+  ga_id: GA107070
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 202160.0
+  variation_value: 101080.0
+  recipient_name: Sapphire Coast Community Aged Care Ltd
+  recipient_abn: '34002554636'
+  recipient_suburb: BEGA
+  recipient_postcode: '2550'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 303240.0
+revisions:
+- ga_version_id: GA107070-V1
+  ga_id: GA107070
+  publish_date: '2020-09-16'
+  value: 5120.0
+  reason: Increase in funding
+- ga_version_id: GA107070-V2
+  ga_id: GA107070
+  publish_date: '2021-02-11'
+  value: 106200.0
+  reason: Increase in funding
+- ga_version_id: GA107070-V3
+  ga_id: GA107070
+  publish_date: '2021-03-04'
+  value: -106200.0
+  reason: Decrease in funding
+- ga_version_id: GA107070-V4
+  ga_id: GA107070
+  publish_date: '2021-04-21'
+  value: 95960.0
+  reason: Increase in funding
+- ga_version_id: GA107070-V5
+  ga_id: GA107070
+  publish_date: '2021-05-27'
+  value: null
+  reason: Change to End Date

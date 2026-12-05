@@ -1,0 +1,38 @@
+award:
+  ga_id: GA350800
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Beyond Query: Exploratory Subgraph Discovery and Search System'
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: Exploring co-working user groups in dynamic network data is a vital challenge
+    in many applications, for example, in online education. This project aims to discover
+    new relationships of users and compute their co-working performance in continuous
+    time periods. The outcomes of the project are to design effective subgraph exploratory
+    models, three novel types of subgraph search solutions, and devise a friendly
+    exploratory subgraph search system for supporting the real-time network data analytics.
+    The success of the project will make a significant contribution to the scientific
+    foundation of graph data mining and its applications in data engineering domains,
+    as well as benefiting co-working performance of people in Australian labor markets.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 484000.0
+  variation_value: null
+  recipient_name: Deakin University
+  recipient_abn: '56721584203'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6027
+  total_value: null
+revisions:
+- ga_version_id: GA350800-V1
+  ga_id: GA350800
+  publish_date: '2024-04-03'
+  value: null
+  reason: Variation to Grant

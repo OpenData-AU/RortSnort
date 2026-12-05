@@ -1,0 +1,35 @@
+award:
+  ga_id: GA89097
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program (SPGP)
+  sub_program: Strategic Policy Grants
+  category: Defence
+  go_id: GO2981
+  selection_process: Open Competitive
+  purpose: UWA Defence and Security Program
+  approval_date: '2020-04-02'
+  publish_date: '2020-06-25'
+  start_date: '2020-06-08'
+  end_date: '2020-06-15'
+  value: 1336500.0
+  variation_value: null
+  recipient_name: University of Western Australia - Laurence Coleman
+  recipient_abn: '37882817280'
+  recipient_suburb: Crawley
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA89097-V1
+  ga_id: GA89097
+  publish_date: '2020-07-03'
+  value: null
+  reason: Correction end date
+- ga_version_id: GA89097-V2
+  ga_id: GA89097
+  publish_date: '2023-06-02'
+  value: null
+  reason: Bulk upload given from SPGP

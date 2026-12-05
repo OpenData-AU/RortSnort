@@ -1,0 +1,55 @@
+award:
+  ga_id: GA145253
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2020-10-09'
+  publish_date: '2021-01-04'
+  start_date: '2021-01-01'
+  end_date: '2022-06-30'
+  value: 161693.21
+  variation_value: 423666.6
+  recipient_name: Sunbury Community Health Centre Limited
+  recipient_abn: '32084682579'
+  recipient_suburb: SUNBURY
+  recipient_postcode: '3429'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 585359.8099999999
+revisions:
+- ga_version_id: GA145253-V1
+  ga_id: GA145253
+  publish_date: '2022-03-15'
+  value: 112408.71
+  reason: Increase in funding
+- ga_version_id: GA145253-V2
+  ga_id: GA145253
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA145253-V3
+  ga_id: GA145253
+  publish_date: '2023-06-13'
+  value: 118904.28
+  reason: Increase in funding
+- ga_version_id: GA145253-V4
+  ga_id: GA145253
+  publish_date: '2023-07-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA145253-V5
+  ga_id: GA145253
+  publish_date: '2024-05-31'
+  value: 123065.93
+  reason: Change to End Date
+- ga_version_id: GA145253-V6
+  ga_id: GA145253
+  publish_date: '2024-12-05'
+  value: 69287.68
+  reason: Increase in funding

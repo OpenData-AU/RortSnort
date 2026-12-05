@@ -1,0 +1,41 @@
+award:
+  ga_id: GA75740
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: COVID-19 Regional Airlines Funding Assistance
+  sub_program: Regional Airline Funding Assistance - Pelican Airlines
+  category: Transport
+  go_id: GO3876
+  selection_process: Closed Non-Competitive
+  purpose: "To support minimum cash flow for Regular Passenger Transport (RPT) air
+    operator providing flights to / from regional and / or remote locations, that
+    has been impacted by the COVID-19 crisis. Funding will support the Grantee to
+    sustain its RPT business from April to December 2020.\r\nFunding is subject to
+    assessment of financial need, with claims to be submitted by the grant recipient
+    not more than monthly."
+  approval_date: '2020-04-12'
+  publish_date: '2020-04-23'
+  start_date: '2020-04-14'
+  end_date: '2020-09-30'
+  value: 950000.0
+  variation_value: 215000.0
+  recipient_name: Pelican Airlines Pty Ltd
+  recipient_abn: '62167249729'
+  recipient_suburb: Williamtown
+  recipient_postcode: '2318'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2318
+  total_value: 1165000.0
+revisions:
+- ga_version_id: GA75740-V1
+  ga_id: GA75740
+  publish_date: '2020-07-24'
+  value: 215000.0
+  reason: Increase to the value of the grant.
+- ga_version_id: GA75740-V2
+  ga_id: GA75740
+  publish_date: '2020-10-06'
+  value: null
+  reason: Extension to end date

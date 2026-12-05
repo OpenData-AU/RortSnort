@@ -1,0 +1,31 @@
+award:
+  ga_id: GA254396
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NSW & SEQ Flood Support
+  sub_program: NSW & SEQ Flood Support
+  category: Mental Health
+  go_id: GO5594
+  selection_process: One-off/Ad hoc
+  purpose: To deliver mental health support services for Australians impacted by the
+    floods in South East Queensland and New South Wales.
+  approval_date: '2022-03-29'
+  publish_date: '2022-06-27'
+  start_date: '2022-06-23'
+  end_date: '2023-12-31'
+  value: 550000.0
+  variation_value: 10545.29
+  recipient_name: The Australian Psychological Society Limited
+  recipient_abn: '23000543788'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 560545.29
+revisions:
+- ga_version_id: GA254396-V1
+  ga_id: GA254396
+  publish_date: '2023-08-01'
+  value: 10545.29
+  reason: Increase in funding

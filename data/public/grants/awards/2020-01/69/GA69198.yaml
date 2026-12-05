@@ -1,0 +1,45 @@
+award:
+  ga_id: GA69198
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHHP - Primary Care
+  sub_program: Primary Health Care Development
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Community Health & Hospitals Program - Primary Care
+  approval_date: '2019-11-20'
+  publish_date: '2020-01-14'
+  start_date: '2019-12-20'
+  end_date: '2021-03-03'
+  value: 555500.0
+  variation_value: null
+  recipient_name: Shire of Katanning
+  recipient_abn: '37965647680'
+  recipient_suburb: KATANNING
+  recipient_postcode: '6317'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA69198-V1
+  ga_id: GA69198
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA69198-V2
+  ga_id: GA69198
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA69198-V3
+  ga_id: GA69198
+  publish_date: '2020-12-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA69198-V4
+  ga_id: GA69198
+  publish_date: '2021-03-26'
+  value: null
+  reason: Change to End Date

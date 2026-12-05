@@ -1,0 +1,31 @@
+award:
+  ga_id: GA318663
+  uuid: null
+  agency: Organ and Tissue Authority
+  program: National Program
+  sub_program: Funding Agreement
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Funding to support the agreed national program to improve the opportunities
+    for transplantation through increased organ and tissue donation.
+  approval_date: '2023-05-24'
+  publish_date: '2023-07-03'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 4000636.0
+  variation_value: 6000.0
+  recipient_name: Australian Capital Territory as represented by Canberra Health Services
+  recipient_abn: '82049056234'
+  recipient_suburb: Garran
+  recipient_postcode: '2605'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2605
+  total_value: 4006636.0
+revisions:
+- ga_version_id: GA318663-V1
+  ga_id: GA318663
+  publish_date: '2025-05-08'
+  value: 6000.0
+  reason: funding variation

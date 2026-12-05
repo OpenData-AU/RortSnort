@@ -1,0 +1,40 @@
+award:
+  ga_id: GA572943
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-23'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 24237906.26
+  variation_value: -696052.4700000002
+  recipient_name: Sunnyfield
+  recipient_abn: '72000415127'
+  recipient_suburb: FRENCHS FOREST
+  recipient_postcode: '2086'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23541853.790000003
+revisions:
+- ga_version_id: GA572943-V1
+  ga_id: GA572943
+  publish_date: '2026-07-16'
+  value: -674030.5
+  reason: Decrease in funding
+- ga_version_id: GA572943-V2
+  ga_id: GA572943
+  publish_date: '2026-09-02'
+  value: 1075784.38
+  reason: Increase in funding
+- ga_version_id: GA572943-V3
+  ga_id: GA572943
+  publish_date: '2026-11-04'
+  value: -1097806.35
+  reason: Decrease in funding

@@ -1,0 +1,60 @@
+award:
+  ga_id: GA204203
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-06'
+  start_date: '2021-12-02'
+  end_date: '2022-12-31'
+  value: 1176456.04
+  variation_value: 1179486.76
+  recipient_name: Dare Disability Support
+  recipient_abn: '15000692366'
+  recipient_suburb: SPRINGWOOD
+  recipient_postcode: '2777'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2355942.8
+revisions:
+- ga_version_id: GA204203-V1
+  ga_id: GA204203
+  publish_date: '2022-06-09'
+  value: 1624.06
+  reason: Increase in funding
+- ga_version_id: GA204203-V2
+  ga_id: GA204203
+  publish_date: '2022-08-31'
+  value: 49396.32
+  reason: Increase in funding
+- ga_version_id: GA204203-V3
+  ga_id: GA204203
+  publish_date: '2022-10-19'
+  value: 1030786.83
+  reason: Increase in funding
+- ga_version_id: GA204203-V4
+  ga_id: GA204203
+  publish_date: '2022-10-28'
+  value: -47002.3
+  reason: Decrease in funding
+- ga_version_id: GA204203-V5
+  ga_id: GA204203
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA204203-V6
+  ga_id: GA204203
+  publish_date: '2023-06-09'
+  value: 125102.01
+  reason: Increase in funding
+- ga_version_id: GA204203-V7
+  ga_id: GA204203
+  publish_date: '2023-07-31'
+  value: 19579.84
+  reason: Increase in funding

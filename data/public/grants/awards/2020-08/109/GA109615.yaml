@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109615
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 88960.0
+  variation_value: 43200.0
+  recipient_name: St Mary's Villa
+  recipient_abn: '80910110919'
+  recipient_suburb: CONCORD
+  recipient_postcode: '2137'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 132160.0
+revisions:
+- ga_version_id: GA109615-V1
+  ga_id: GA109615
+  publish_date: '2020-09-21'
+  value: -640.0
+  reason: Decrease in funding
+- ga_version_id: GA109615-V2
+  ga_id: GA109615
+  publish_date: '2021-02-11'
+  value: 43840.0
+  reason: Increase in funding
+- ga_version_id: GA109615-V3
+  ga_id: GA109615
+  publish_date: '2021-02-26'
+  value: null
+  reason: Change to End Date

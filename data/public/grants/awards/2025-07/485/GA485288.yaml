@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485288
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home or community general respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 2673202.11
+  variation_value: -1308550.16
+  recipient_name: Carer Support and Respite Centre Incorporated
+  recipient_abn: '52419670903'
+  recipient_suburb: UNLEY
+  recipient_postcode: '5061'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1364651.95
+revisions:
+- ga_version_id: GA485288-V1
+  ga_id: GA485288
+  publish_date: '2026-01-29'
+  value: 58603.34
+  reason: Increase in funding
+- ga_version_id: GA485288-V2
+  ga_id: GA485288
+  publish_date: '2026-07-02'
+  value: -1367153.5
+  reason: Decrease in funding

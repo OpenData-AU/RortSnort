@@ -1,0 +1,30 @@
+award:
+  ga_id: GA336068
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-08-29'
+  publish_date: '2023-09-22'
+  start_date: '2023-09-13'
+  end_date: '2023-12-30'
+  value: 99722.22
+  variation_value: 793.23
+  recipient_name: Donwood Community Aged Care Services Inc.
+  recipient_abn: '78285019708'
+  recipient_suburb: CROYDON
+  recipient_postcode: '3136'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 100515.45
+revisions:
+- ga_version_id: GA336068-V1
+  ga_id: GA336068
+  publish_date: '2023-10-03'
+  value: 793.23
+  reason: Change to End Date

@@ -1,0 +1,55 @@
+award:
+  ga_id: GA175763
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-07'
+  publish_date: '2021-07-05'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 16540.06
+  variation_value: 13990.42
+  recipient_name: Extended Community Help Organisation Incorporated
+  recipient_abn: '44202237906'
+  recipient_suburb: BAYSWATER
+  recipient_postcode: '6053'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 30530.480000000003
+revisions:
+- ga_version_id: GA175763-V1
+  ga_id: GA175763
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA175763-V2
+  ga_id: GA175763
+  publish_date: '2022-03-24'
+  value: 411.31
+  reason: Increase in funding
+- ga_version_id: GA175763-V3
+  ga_id: GA175763
+  publish_date: '2022-08-05'
+  value: 454.85
+  reason: Increase in funding
+- ga_version_id: GA175763-V4
+  ga_id: GA175763
+  publish_date: '2022-10-19'
+  value: 12874.95
+  reason: Increase in funding
+- ga_version_id: GA175763-V5
+  ga_id: GA175763
+  publish_date: '2023-04-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA175763-V6
+  ga_id: GA175763
+  publish_date: '2023-07-31'
+  value: 249.31
+  reason: Increase in funding

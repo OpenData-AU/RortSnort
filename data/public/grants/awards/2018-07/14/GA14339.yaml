@@ -1,0 +1,37 @@
+award:
+  ga_id: GA14339
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Collaboration and Complex Conditions
+  sub_program: Primary Health Collaboration and Complex Conditions
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Activity aims to help people living with chronic and complex conditions
+    maintain good health and quality of life by supporting primary health care organisations
+    and health care providers to improve care and collaboration.
+  approval_date: '2018-06-18'
+  publish_date: '2018-07-24'
+  start_date: '2018-06-26'
+  end_date: '2019-06-30'
+  value: 407000.0
+  variation_value: 726000.0
+  recipient_name: Emerge Australia Inc.
+  recipient_abn: '22385438041'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1133000.0
+revisions:
+- ga_version_id: GA14339-V1
+  ga_id: GA14339
+  publish_date: '2019-06-11'
+  value: 726000.0
+  reason: Increase in funding
+- ga_version_id: GA14339-V2
+  ga_id: GA14339
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

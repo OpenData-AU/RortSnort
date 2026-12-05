@@ -1,0 +1,30 @@
+award:
+  ga_id: GA243108
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Viability Fund Expansion
+  sub_program: COVID-19 Viability Fund Expansion
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 Viability Fund Expansion
+  approval_date: '2022-03-24'
+  publish_date: '2022-06-02'
+  start_date: '2022-03-30'
+  end_date: '2022-10-31'
+  value: 1760000.0
+  variation_value: -106887.0
+  recipient_name: Lee Hostel Committee Limited
+  recipient_abn: '61318998219'
+  recipient_suburb: BLAYNEY
+  recipient_postcode: '2799'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1653113.0
+revisions:
+- ga_version_id: GA243108-V1
+  ga_id: GA243108
+  publish_date: '2023-08-28'
+  value: -106887.0
+  reason: Decrease in funding

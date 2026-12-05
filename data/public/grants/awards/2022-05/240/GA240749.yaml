@@ -1,0 +1,36 @@
+award:
+  ga_id: GA240749
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-05-12'
+  publish_date: '2022-05-26'
+  start_date: '2022-05-20'
+  end_date: '2022-06-30'
+  value: 95120.0
+  variation_value: 3880.0
+  recipient_name: Trustees of the Roman Catholic Church for the Diocese of Lismore
+    (St Joseph's Ag
+  recipient_abn: '59818669239'
+  recipient_suburb: LISMORE
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 99000.0
+revisions:
+- ga_version_id: GA240749-V1
+  ga_id: GA240749
+  publish_date: '2022-08-05'
+  value: 3880.0
+  reason: Increase in funding
+- ga_version_id: GA240749-V2
+  ga_id: GA240749
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

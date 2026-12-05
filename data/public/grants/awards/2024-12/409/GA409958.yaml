@@ -1,0 +1,34 @@
+award:
+  ga_id: GA409958
+  uuid: null
+  agency: Department of Defence
+  program: Department of Defence Departmental Program 2.9
+  sub_program: Joint Strike Fighter Industry Support Program - Production and Modernisation
+  category: Defence
+  go_id: GO4992
+  selection_process: Open Non-competitive
+  purpose: Grant funding has supported the acquisition of advanced machinery to increase
+    manufacturing capabilities for high-precision aerospace components. This will
+    result in the installation, and commissioning of new equipment, along with operator
+    training. This meets the objectives of the program by enhancing the ability to
+    win work in the production and modernisation phases of the aerospace program.
+  approval_date: '2024-11-06'
+  publish_date: '2024-12-23'
+  start_date: '2024-12-19'
+  end_date: '2026-10-27'
+  value: 534773.8
+  variation_value: 454238.0
+  recipient_name: ROSEBANK ENGINEERING PTY LTD
+  recipient_abn: '37005285101'
+  recipient_suburb: BAYSWATER
+  recipient_postcode: '3153'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3153
+  total_value: 989011.8
+revisions:
+- ga_version_id: GA409958-V1
+  ga_id: GA409958
+  publish_date: '2026-05-08'
+  value: 454238.0
+  reason: Decreasing value

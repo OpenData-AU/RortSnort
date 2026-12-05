@@ -1,0 +1,50 @@
+award:
+  ga_id: GA351595
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-20'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 1709072.33
+  variation_value: 15467.390000000005
+  recipient_name: Phylos Incorporated
+  recipient_abn: '27441047149'
+  recipient_suburb: CLOVERDALE
+  recipient_postcode: '6015'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1724539.72
+revisions:
+- ga_version_id: GA351595-V1
+  ga_id: GA351595
+  publish_date: '2024-08-20'
+  value: 39013.19
+  reason: Increase in funding
+- ga_version_id: GA351595-V2
+  ga_id: GA351595
+  publish_date: '2024-12-19'
+  value: -2470.82
+  reason: Decrease in funding
+- ga_version_id: GA351595-V3
+  ga_id: GA351595
+  publish_date: '2025-09-26'
+  value: 23230.25
+  reason: Increase in funding
+- ga_version_id: GA351595-V4
+  ga_id: GA351595
+  publish_date: '2026-01-07'
+  value: -14353.13
+  reason: Decrease in funding
+- ga_version_id: GA351595-V5
+  ga_id: GA351595
+  publish_date: '2026-01-14'
+  value: -29952.1
+  reason: Decrease in funding

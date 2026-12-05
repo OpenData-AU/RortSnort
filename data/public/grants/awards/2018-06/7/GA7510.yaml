@@ -1,0 +1,36 @@
+award:
+  ga_id: GA7510
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 24482.5
+  variation_value: 40852.0
+  recipient_name: McCallum Disability Services Inc
+  recipient_abn: '65583429720'
+  recipient_suburb: ALFREDTON
+  recipient_postcode: '3350'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 65334.5
+revisions:
+- ga_version_id: GA7510-V1
+  ga_id: GA7510
+  publish_date: '2019-02-26'
+  value: 20173.83
+  reason: Increase in funding
+- ga_version_id: GA7510-V2
+  ga_id: GA7510
+  publish_date: '2020-08-26'
+  value: 20678.17
+  reason: Change to End Date

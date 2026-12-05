@@ -1,0 +1,35 @@
+award:
+  ga_id: GA133366
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 MH - Add Gaps Serv for Vul Pop
+  sub_program: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  category: Mental Health
+  go_id: GO4199
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  approval_date: '2020-08-11'
+  publish_date: '2020-10-27'
+  start_date: '2020-10-26'
+  end_date: '2021-12-31'
+  value: 755426.86
+  variation_value: 123262.41
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 878689.27
+revisions:
+- ga_version_id: GA133366-V1
+  ga_id: GA133366
+  publish_date: '2021-09-06'
+  value: 123262.41
+  reason: Increase in funding
+- ga_version_id: GA133366-V2
+  ga_id: GA133366
+  publish_date: '2021-11-15'
+  value: null
+  reason: Change to End Date

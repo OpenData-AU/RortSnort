@@ -1,0 +1,40 @@
+award:
+  ga_id: GA76827
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: CDC BBVs & STIs Surveillance
+  sub_program: Blood Borne Viruses and Sexually Transmissible Infections - Surveillance
+  category: Public Health and Safety
+  go_id: GO2867
+  selection_process: Closed Non-Competitive
+  purpose: Blood Borne Viruses & Sexually Transmissible Infections - Surveillance
+  approval_date: '2020-01-18'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-29'
+  end_date: '2023-06-30'
+  value: 1660000.0
+  variation_value: 1496075.0
+  recipient_name: Melbourne Health
+  recipient_abn: '73802706972'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3156075.0
+revisions:
+- ga_version_id: GA76827-V1
+  ga_id: GA76827
+  publish_date: '2023-03-28'
+  value: 1282350.0
+  reason: Increase in funding
+- ga_version_id: GA76827-V2
+  ga_id: GA76827
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76827-V3
+  ga_id: GA76827
+  publish_date: '2026-06-10'
+  value: 213725.0
+  reason: Change to End Date

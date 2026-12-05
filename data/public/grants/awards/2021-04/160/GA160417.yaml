@@ -1,0 +1,37 @@
+award:
+  ga_id: GA160417
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme - Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2021-02-17'
+  publish_date: '2021-04-13'
+  start_date: '2021-04-12'
+  end_date: '2022-04-30'
+  value: 50000.0
+  variation_value: 237.0
+  recipient_name: CURTIN UNIVERSITY OF TECHNOLOGY
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6017
+  total_value: 50237.0
+revisions:
+- ga_version_id: GA160417-V1
+  ga_id: GA160417
+  publish_date: '2021-11-24'
+  value: null
+  reason: Extension of grant term
+- ga_version_id: GA160417-V2
+  ga_id: GA160417
+  publish_date: '2022-07-12'
+  value: 237.0
+  reason: Decrease in grant award value

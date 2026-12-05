@@ -1,0 +1,30 @@
+award:
+  ga_id: GA442927
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: GO5304
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2024-11-08'
+  publish_date: '2025-03-24'
+  start_date: '2025-03-21'
+  end_date: '2029-06-30'
+  value: 5799451.24
+  variation_value: 68707.25
+  recipient_name: Martin Luther Homes Boronia Inc.
+  recipient_abn: '23273262009'
+  recipient_suburb: THE BASIN
+  recipient_postcode: '3154'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5868158.49
+revisions:
+- ga_version_id: GA442927-V1
+  ga_id: GA442927
+  publish_date: '2026-06-10'
+  value: 68707.25
+  reason: Increase in funding

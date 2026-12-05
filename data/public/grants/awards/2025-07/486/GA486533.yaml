@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486533
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 4139977.97
+  variation_value: 150043.34999999998
+  recipient_name: The Meals on Wheels Association of Tasmania Inc.
+  recipient_abn: '38422135443'
+  recipient_suburb: GLENORCHY
+  recipient_postcode: '7010'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4290021.32
+revisions:
+- ga_version_id: GA486533-V1
+  ga_id: GA486533
+  publish_date: '2026-01-29'
+  value: 90758.79
+  reason: Increase in funding
+- ga_version_id: GA486533-V2
+  ga_id: GA486533
+  publish_date: '2026-11-27'
+  value: 59284.56
+  reason: Increase in funding

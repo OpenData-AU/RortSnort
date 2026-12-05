@@ -1,0 +1,31 @@
+award:
+  ga_id: GA40007
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Murray-Darling Medical Schools Network
+  sub_program: Murray-Darling Medical Schools Network
+  category: Higher Education
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Establish a Murray-Darling medical schools network to support an end to
+    end  training continuum for students to study medicine in the region.
+  approval_date: '2018-11-09'
+  publish_date: '2019-04-16'
+  start_date: '2019-03-16'
+  end_date: '2021-12-31'
+  value: 2461000.0
+  variation_value: -641402.81
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1819597.19
+revisions:
+- ga_version_id: GA40007-V1
+  ga_id: GA40007
+  publish_date: '2020-11-10'
+  value: -641402.81
+  reason: Decrease in funding

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA349
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: GP Procedural Training Support Program
+  sub_program: General Practice Procedural Training Support Program
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Improve access to obstetric and anaesthetic services for women in rural
+    and remote communities by supporting GPs to attain procedural skills that will
+    equip them to practice independently of specialist obstetricians or anaesthetists.
+  approval_date: '2017-07-19'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2018-12-31'
+  value: 56525.6
+  variation_value: 5652.56
+  recipient_name: Australian College of Rural and Remote Medicine
+  recipient_abn: '12078081848'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 62178.159999999996
+revisions:
+- ga_version_id: GA349-V1
+  ga_id: GA349
+  publish_date: '2018-03-02'
+  value: 5652.56
+  reason: GST

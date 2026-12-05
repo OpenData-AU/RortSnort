@@ -1,0 +1,37 @@
+award:
+  ga_id: GA126084
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Sikh Temple - Bennett Springs project will construct three classrooms
+    and two seminar rooms at the Sikh Gurdwara in Bennett Springs.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The purpose is to provide educational programs and classes to the community.
+  approval_date: '2020-07-23'
+  publish_date: '2020-10-02'
+  start_date: '2020-09-21'
+  end_date: '2021-12-31'
+  value: 275000.0
+  variation_value: 107150.37
+  recipient_name: Sikh Gurdwara Perth Inc.
+  recipient_abn: '78147661415'
+  recipient_suburb: Bennett Springs
+  recipient_postcode: '6063'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6063
+  total_value: 382150.37
+revisions:
+- ga_version_id: GA126084-V1
+  ga_id: GA126084
+  publish_date: '2025-08-25'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA126084-V2
+  ga_id: GA126084
+  publish_date: '2026-07-08'
+  value: 107150.37
+  reason: Project terminated

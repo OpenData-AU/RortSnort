@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494623
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-23'
+  start_date: '2025-07-15'
+  end_date: '2027-07-31'
+  value: 8292.86
+  variation_value: 300.54
+  recipient_name: Morven Progress Association Incorporated
+  recipient_abn: '16107969052'
+  recipient_suburb: MORVEN
+  recipient_postcode: '4468'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8593.400000000001
+revisions:
+- ga_version_id: GA494623-V1
+  ga_id: GA494623
+  publish_date: '2026-02-04'
+  value: 181.78
+  reason: Increase in funding
+- ga_version_id: GA494623-V2
+  ga_id: GA494623
+  publish_date: '2026-11-27'
+  value: 118.76
+  reason: Increase in funding

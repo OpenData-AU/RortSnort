@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493985
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 154814.66
+  variation_value: 5610.87
+  recipient_name: Byron-Ballina Home Modification and Maintenance Service Inc.
+  recipient_abn: '93924880810'
+  recipient_suburb: BYRON BAY
+  recipient_postcode: '2481'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 160425.53
+revisions:
+- ga_version_id: GA493985-V1
+  ga_id: GA493985
+  publish_date: '2026-01-21'
+  value: 3393.92
+  reason: Increase in funding
+- ga_version_id: GA493985-V2
+  ga_id: GA493985
+  publish_date: '2026-11-27'
+  value: 2216.95
+  reason: Increase in funding

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA68522
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: How do patterns of brain activity emerge during early life?
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project uses theory and experiment to investigate how neural coding
+    emerges in the developing brain. It adopts the larval zebrafish as a model system,
+    because neural activity can be recorded at whole-brain scale but with single neuron
+    resolution. The project expects to generate new knowledge regarding how neural
+    activity comes to represent sensory stimuli, and new statistical models for interpreting
+    large-scale patterns of neural activity. This will provide significant benefits
+    including greater insight into normal brain development, and the formulation of
+    new concepts potentially relevant for brain-inspired computing. The expected outcomes
+    also include enhanced capacity at the interface between neuroscience and computation.
+  approval_date: '2019-12-20'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 610000.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA68522-V1
+  ga_id: GA68522
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68522-V2
+  ga_id: GA68522
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68522-V3
+  ga_id: GA68522
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant

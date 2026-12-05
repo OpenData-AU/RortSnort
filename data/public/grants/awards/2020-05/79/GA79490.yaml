@@ -1,0 +1,45 @@
+award:
+  ga_id: GA79490
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Family Violence Training and Pilot
+  sub_program: Family Violence Training and Pilot
+  category: Public Health Services
+  go_id: GO3420
+  selection_process: Targeted or Restricted Competitive
+  purpose: Health Information Access & Counsel
+  approval_date: '2020-03-13'
+  publish_date: '2020-05-25'
+  start_date: '2020-05-19'
+  end_date: '2022-06-30'
+  value: 1567500.0
+  variation_value: 1804000.0
+  recipient_name: Western Victoria Primary Health Network Limited
+  recipient_abn: '87061300918'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3371500.0
+revisions:
+- ga_version_id: GA79490-V1
+  ga_id: GA79490
+  publish_date: '2022-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA79490-V2
+  ga_id: GA79490
+  publish_date: '2022-11-09'
+  value: 1804000.0
+  reason: Increase in funding
+- ga_version_id: GA79490-V3
+  ga_id: GA79490
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA79490-V4
+  ga_id: GA79490
+  publish_date: '2025-07-08'
+  value: null
+  reason: Change to End Date

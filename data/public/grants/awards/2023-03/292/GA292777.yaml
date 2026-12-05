@@ -1,0 +1,37 @@
+award:
+  ga_id: GA292777
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Physical Activity Projects
+  sub_program: Physical Activity Projects
+  category: Recreation and Sport
+  go_id: GO5860
+  selection_process: Closed Non-Competitive
+  purpose: The provision of this funding for Community Street Soccer Programme will
+    build on participation levels at existing sites and will provide consistency in
+    programme delivery to those identified as most in need within the community.
+  approval_date: '2023-01-17'
+  publish_date: '2023-03-29'
+  start_date: '2023-03-27'
+  end_date: '2024-02-28'
+  value: 1100000.0
+  variation_value: 1128600.0
+  recipient_name: The Royal Australian College of General Practitioners Limited
+  recipient_abn: '34000223807'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2228600.0
+revisions:
+- ga_version_id: GA292777-V1
+  ga_id: GA292777
+  publish_date: '2024-02-09'
+  value: 1128600.0
+  reason: Increase in funding
+- ga_version_id: GA292777-V2
+  ga_id: GA292777
+  publish_date: '2024-03-28'
+  value: null
+  reason: Change to End Date

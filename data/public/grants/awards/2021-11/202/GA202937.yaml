@@ -1,0 +1,70 @@
+award:
+  ga_id: GA202937
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-24'
+  start_date: '2021-11-22'
+  end_date: '2022-12-31'
+  value: 586940.07
+  variation_value: 398048.68999999994
+  recipient_name: Noweyung Ltd
+  recipient_abn: '21114659415'
+  recipient_suburb: BAIRNSDALE
+  recipient_postcode: '3875'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 984988.7599999999
+revisions:
+- ga_version_id: GA202937-V1
+  ga_id: GA202937
+  publish_date: '2022-06-09'
+  value: 34980.82
+  reason: Increase in funding
+- ga_version_id: GA202937-V2
+  ga_id: GA202937
+  publish_date: '2022-06-27'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA202937-V3
+  ga_id: GA202937
+  publish_date: '2022-08-22'
+  value: 7095.7
+  reason: Increase in funding
+- ga_version_id: GA202937-V4
+  ga_id: GA202937
+  publish_date: '2022-11-01'
+  value: 473783.97
+  reason: Increase in funding
+- ga_version_id: GA202937-V5
+  ga_id: GA202937
+  publish_date: '2022-12-07'
+  value: -5433.31
+  reason: Decrease in funding
+- ga_version_id: GA202937-V6
+  ga_id: GA202937
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202937-V7
+  ga_id: GA202937
+  publish_date: '2023-07-31'
+  value: 11247.45
+  reason: Increase in funding
+- ga_version_id: GA202937-V8
+  ga_id: GA202937
+  publish_date: '2023-10-16'
+  value: -123625.94
+  reason: Decrease in funding
+- ga_version_id: GA202937-V9
+  ga_id: GA202937
+  publish_date: '2023-10-20'
+  value: null
+  reason: Change to End Date

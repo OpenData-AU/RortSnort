@@ -1,0 +1,40 @@
+award:
+  ga_id: GA354390
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2024-01-01'
+  publish_date: '2024-01-23'
+  start_date: '2024-01-19'
+  end_date: '2026-06-30'
+  value: 1679834.29
+  variation_value: -834367.58
+  recipient_name: Claro Disability Services Pty Ltd
+  recipient_abn: '19082554630'
+  recipient_suburb: BELMONT
+  recipient_postcode: '6104'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 845466.7100000001
+revisions:
+- ga_version_id: GA354390-V1
+  ga_id: GA354390
+  publish_date: '2024-08-20'
+  value: 35647.87
+  reason: Increase in funding
+- ga_version_id: GA354390-V2
+  ga_id: GA354390
+  publish_date: '2024-12-19'
+  value: -4733.48
+  reason: Decrease in funding
+- ga_version_id: GA354390-V3
+  ga_id: GA354390
+  publish_date: '2025-05-13'
+  value: -865281.97
+  reason: Decrease in funding

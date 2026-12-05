@@ -1,0 +1,39 @@
+award:
+  ga_id: GA27801
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Energy Special Account
+  sub_program: 'National Energy Efficiency Building Project (NEEBP) Phase 4: Project
+    1: Electronic Building Passport, Stage 1'
+  category: Sustainable Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Phase 4 of the NEEBP will support, among other things, the development
+    of an Electronic Building Passport compliance verification system (EBP system).
+    The development of the EBP system will occur over three stages. The EBP system
+    will address all energy efficiency compliance aspects of residential construction.
+  approval_date: '2018-09-13'
+  publish_date: '2018-12-12'
+  start_date: '2018-10-09'
+  end_date: '2019-09-30'
+  value: 30000.0
+  variation_value: null
+  recipient_name: Department for Energy and Mining
+  recipient_abn: '83768683934'
+  recipient_suburb: Adelaide
+  recipient_postcode: '5001'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5001
+  total_value: null
+revisions:
+- ga_version_id: GA27801-V1
+  ga_id: GA27801
+  publish_date: '2019-10-03'
+  value: null
+  reason: Change to Project End Date.
+- ga_version_id: GA27801-V2
+  ga_id: GA27801
+  publish_date: '2020-03-03'
+  value: null
+  reason: Change to Project End Date.

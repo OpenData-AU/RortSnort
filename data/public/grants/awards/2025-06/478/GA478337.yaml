@@ -1,0 +1,36 @@
+award:
+  ga_id: GA478337
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-07'
+  publish_date: '2025-06-20'
+  start_date: '2025-06-18'
+  end_date: '2026-11-30'
+  value: 248599.19
+  variation_value: 122000.0
+  recipient_name: Treasured Tots Early Education Bennett Springs Proprietary Limited
+  recipient_abn: '46648958758'
+  recipient_suburb: Bennett Springs
+  recipient_postcode: '6063'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 370599.19
+revisions:
+- ga_version_id: GA478337-V1
+  ga_id: GA478337
+  publish_date: '2026-01-14'
+  value: 80293.92
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA478337-V2
+  ga_id: GA478337
+  publish_date: '2026-10-20'
+  value: 41706.08
+  reason: Updates to Maximum Cap values

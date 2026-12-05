@@ -1,0 +1,37 @@
+award:
+  ga_id: GA6097
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-01-16'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 142437.53
+  variation_value: 291884.41
+  recipient_name: All Parental Care Australia Pty Ltd
+  recipient_abn: '60077096283'
+  recipient_suburb: KAREELA
+  recipient_postcode: '2232'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 434321.93999999994
+revisions:
+- ga_version_id: GA6097-V1
+  ga_id: GA6097
+  publish_date: '2018-12-06'
+  value: 13532.69
+  reason: Increase in funding
+- ga_version_id: GA6097-V2
+  ga_id: GA6097
+  publish_date: '2020-08-26'
+  value: 278351.72
+  reason: Change to End Date

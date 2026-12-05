@@ -1,0 +1,49 @@
+award:
+  ga_id: GA215087
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'High-resolution multiscale modelling of pandemics: COVID-19 and beyond'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project aims to develop high-resolution computational models for pandemic
+    mitigation and control, focussing on the novel coronavirus and its emerging variants,
+    and leveraging demographic, genomic and epidemiological data. It expects to rigorously
+    compare multi-scale effects of complex vaccination and social distancing strategies
+    and quantify optimal responses under the COVID-19 induced uncertainty. The intended
+    outcomes include computational models of how the most infectious viral variants
+    emerge and spread in presence of interventions, how to predict the outbreaks,
+    and which are the most vulnerable communities. This should make a significant
+    economic and social impact, improving population health while maintaining a resilient
+    economy.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 412000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA215087-V1
+  ga_id: GA215087
+  publish_date: '2022-04-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215087-V2
+  ga_id: GA215087
+  publish_date: '2022-08-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215087-V3
+  ga_id: GA215087
+  publish_date: '2025-08-27'
+  value: null
+  reason: Variation to Grant

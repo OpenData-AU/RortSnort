@@ -1,0 +1,43 @@
+award:
+  ga_id: GA274394
+  uuid: null
+  agency: Department of Education
+  program: Connected Beginnings
+  sub_program: Connected Beginnings for Doonside, NSW
+  category: Indigenous Communities
+  go_id: GO6172
+  selection_process: Targeted or Restricted Competitive
+  purpose: The objective of the Connected Beginnings program is to support the integration
+    of early childhood, maternal and child health and family support services with
+    schools in a number of Indigenous communities experiencing disadvantage so that
+    children are well prepared for school
+  approval_date: '2017-07-26'
+  publish_date: '2022-12-01'
+  start_date: '2017-07-26'
+  end_date: '2020-06-30'
+  value: 1348229.3
+  variation_value: 441474.0
+  recipient_name: Growing Potential Limited trading as Children First
+  recipient_abn: '90689711509'
+  recipient_suburb: Blacktown
+  recipient_postcode: '2148'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1789703.3
+revisions:
+- ga_version_id: GA274394-V1
+  ga_id: GA274394
+  publish_date: '2022-12-01'
+  value: -631422.0
+  reason: Reducing overall agreement value due to termination of grant activity
+- ga_version_id: GA274394-V2
+  ga_id: GA274394
+  publish_date: '2023-08-22'
+  value: 631422.0
+  reason: Rectifying value discrepancy
+- ga_version_id: GA274394-V3
+  ga_id: GA274394
+  publish_date: '2023-08-22'
+  value: 441474.0
+  reason: Rectifying value and end date discrepancy

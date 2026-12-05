@@ -1,0 +1,42 @@
+award:
+  ga_id: GA311
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Large Residential/Institutions
+  sub_program: Large Residential/Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Large residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate setting of more than
+    20 beds.
+  approval_date: '2017-12-01'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 209430.0
+  variation_value: 9465992.989999998
+  recipient_name: Minda Incorporated
+  recipient_abn: '37020000711'
+  recipient_suburb: NORTH BRIGHTON
+  recipient_postcode: '5048'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9675422.989999998
+revisions:
+- ga_version_id: GA311-V1
+  ga_id: GA311
+  publish_date: '2018-03-02'
+  value: 24782.55
+  reason: GST
+- ga_version_id: GA311-V2
+  ga_id: GA311
+  publish_date: '2020-08-26'
+  value: 9444391.04
+  reason: Change to End Date
+- ga_version_id: GA311-V3
+  ga_id: GA311
+  publish_date: '2020-11-16'
+  value: -3180.6
+  reason: Decrease in funding

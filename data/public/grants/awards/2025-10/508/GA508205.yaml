@@ -1,0 +1,42 @@
+award:
+  ga_id: GA508205
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO7242
+  selection_process: Open Competitive
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2030-09-30'
+  value: 1841015.0
+  variation_value: 155843.02
+  recipient_name: Community Support Frankston Inc.
+  recipient_abn: '95426151625'
+  recipient_suburb: FRANKSTON
+  recipient_postcode: '3199'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1996858.02
+revisions:
+- ga_version_id: GA508205-V1
+  ga_id: GA508205
+  publish_date: '2026-04-21'
+  value: 55231.0
+  reason: Increase in funding
+- ga_version_id: GA508205-V2
+  ga_id: GA508205
+  publish_date: '2026-09-25'
+  value: 45381.02
+  reason: Increase in funding
+- ga_version_id: GA508205-V3
+  ga_id: GA508205
+  publish_date: '2026-11-11'
+  value: 55231.0
+  reason: Increase in funding

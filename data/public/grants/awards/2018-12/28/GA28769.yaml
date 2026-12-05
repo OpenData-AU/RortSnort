@@ -1,0 +1,53 @@
+award:
+  ga_id: GA28769
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Brillouin microscopy for high-speed imaging of rigidity within cells
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO896
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to improve the sensitivity and speed of Brillouin microscopes.
+    Brillouin microscopes use light to measure the stiffness of samples in 3D without
+    requiring physical access, allowing their use in inaccessible locations such as
+    the interior of cells or within intact tissue. However, Brillouin microscopes
+    are too slow to be used in most research. This project introduces a new approach
+    based on different optical physics that is expected to enable faster and more
+    precise imaging. The microscope will be used to study the movement of amoeba,
+    where it is expected to reveal the controlled stiffening and fluidising of the
+    different regions of protoplasm believed to underlie the cell mobility.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 422079.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA28769-V1
+  ga_id: GA28769
+  publish_date: '2019-02-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28769-V2
+  ga_id: GA28769
+  publish_date: '2020-04-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28769-V3
+  ga_id: GA28769
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28769-V4
+  ga_id: GA28769
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

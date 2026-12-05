@@ -1,0 +1,65 @@
+award:
+  ga_id: GA174803
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 133570.16
+  variation_value: 6499.699999999995
+  recipient_name: Windarring Limited
+  recipient_abn: '11868616092'
+  recipient_suburb: KYNETON
+  recipient_postcode: '3444'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 140069.86
+revisions:
+- ga_version_id: GA174803-V1
+  ga_id: GA174803
+  publish_date: '2021-11-19'
+  value: 24366.97
+  reason: Increase in funding
+- ga_version_id: GA174803-V2
+  ga_id: GA174803
+  publish_date: '2021-12-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174803-V3
+  ga_id: GA174803
+  publish_date: '2022-08-31'
+  value: 292.9
+  reason: Increase in funding
+- ga_version_id: GA174803-V4
+  ga_id: GA174803
+  publish_date: '2022-10-10'
+  value: -23396.7
+  reason: Decrease in funding
+- ga_version_id: GA174803-V5
+  ga_id: GA174803
+  publish_date: '2022-11-01'
+  value: 66785.09
+  reason: Increase in funding
+- ga_version_id: GA174803-V6
+  ga_id: GA174803
+  publish_date: '2022-12-07'
+  value: -28156.01
+  reason: Decrease in funding
+- ga_version_id: GA174803-V7
+  ga_id: GA174803
+  publish_date: '2022-12-11'
+  value: -33392.55
+  reason: Decrease in funding
+- ga_version_id: GA174803-V8
+  ga_id: GA174803
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA55627
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 19443.47
+  variation_value: 291.65
+  recipient_name: Barwon Health
+  recipient_abn: '45877249165'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 19735.120000000003
+revisions:
+- ga_version_id: GA55627-V1
+  ga_id: GA55627
+  publish_date: '2019-11-18'
+  value: 291.65
+  reason: Increase in funding

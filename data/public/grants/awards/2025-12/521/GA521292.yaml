@@ -1,0 +1,35 @@
+award:
+  ga_id: GA521292
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Trustworthy Model Reprogramming: Learning with Imperfect Pre-trained
+    Models'
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7575
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'Large pre-trained machine learning models can be tailored to specific
+    tasks through a process called fine-tuning. However, existing fine-tuning methods
+    face significant challenges when applied to models that are unfair or insecure.
+    This project seeks to develop a responsible model reprogramming methodology to
+    address these issues. The proposed approach involves: (i) establishing a new learning
+    theory for model reprogramming that prioritises addressing unfairness and backdoors,
+    and (ii) developing techniques to eliminate inheriting these vulnerabilities from
+    pre-trained models. These innovations aim to enhance user trust in fine-tuned
+    models, promoting their broader adoption in the pursuit of responsible AI and
+    machine learning.'
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-09'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 625997.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: 625997.0
+revisions: []

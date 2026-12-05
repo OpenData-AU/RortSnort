@@ -1,0 +1,52 @@
+award:
+  ga_id: GA37284
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Drought Communities Program
+  sub_program: Drought support in the UnincorporatedArea
+  category: Drought
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: A grant has been awarded to support local community infrastructure and
+    other drought relief projects for communities who have been impacted by drought.
+  approval_date: '2019-03-15'
+  publish_date: '2019-03-22'
+  start_date: '2019-03-21'
+  end_date: '2019-12-07'
+  value: 1019730.0
+  variation_value: -92703.0
+  recipient_name: Regional Development Australia – Far West
+  recipient_abn: '39391813076'
+  recipient_suburb: BROKEN HILL
+  recipient_postcode: '2880'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2880
+  total_value: 927027.0
+revisions:
+- ga_version_id: GA37284-V1
+  ga_id: GA37284
+  publish_date: '2019-07-30'
+  value: -46351.0
+  reason: Amend GST code and relevant amounts
+- ga_version_id: GA37284-V2
+  ga_id: GA37284
+  publish_date: '2019-08-23'
+  value: null
+  reason: Change end date
+- ga_version_id: GA37284-V3
+  ga_id: GA37284
+  publish_date: '2019-10-10'
+  value: -46352.0
+  reason: Variation to reduce award value in line with the funding agreement.
+- ga_version_id: GA37284-V4
+  ga_id: GA37284
+  publish_date: '2020-04-16'
+  value: 46352.0
+  reason: Decommitment of un–utilised funds
+- ga_version_id: GA37284-V5
+  ga_id: GA37284
+  publish_date: '2022-01-13'
+  value: -46352.0
+  reason: Amendment to correct value

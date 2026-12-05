@@ -1,0 +1,35 @@
+award:
+  ga_id: GA234829
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Establish New Regional Forestry Hubs Program
+  sub_program: Regional Forestry Hubs
+  category: Business Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Forestry and Fisheries ? establish new Regional Forestry Hubs
+  approval_date: '2021-11-09'
+  publish_date: '2022-05-04'
+  start_date: '2021-12-20'
+  end_date: '2025-06-30'
+  value: 995866.3
+  variation_value: 860000.0
+  recipient_name: Softwoods Working Group Incorporated
+  recipient_abn: '33241194030'
+  recipient_suburb: LAVINGTON
+  recipient_postcode: '2641'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1855866.3
+revisions:
+- ga_version_id: GA234829-V1
+  ga_id: GA234829
+  publish_date: '2025-02-13'
+  value: 860000.0
+  reason: Increase to grant value and extend grant term.
+- ga_version_id: GA234829-V2
+  ga_id: GA234829
+  publish_date: '2025-10-03'
+  value: null
+  reason: Change to End Date

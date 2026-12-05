@@ -1,0 +1,41 @@
+award:
+  ga_id: GA40952
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO1622
+  selection_process: Open Competitive
+  purpose: Review and reporting by a reviewing liquidator of companies in external
+    administration involving suspected illegal phoenix activity
+  approval_date: '2019-04-16'
+  publish_date: '2019-05-01'
+  start_date: '2019-05-10'
+  end_date: '2019-08-05'
+  value: 42200.0
+  variation_value: 87058.0
+  recipient_name: Robyn Erskine
+  recipient_abn: '58233056973'
+  recipient_suburb: Camberwell
+  recipient_postcode: '3124'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3124
+  total_value: 129258.0
+revisions:
+- ga_version_id: GA40952-V1
+  ga_id: GA40952
+  publish_date: '2019-11-20'
+  value: 24558.0
+  reason: Funding increase
+- ga_version_id: GA40952-V2
+  ga_id: GA40952
+  publish_date: '2020-03-09'
+  value: 35000.0
+  reason: Increase funding
+- ga_version_id: GA40952-V3
+  ga_id: GA40952
+  publish_date: '2020-04-09'
+  value: 27500.0
+  reason: Increase funding

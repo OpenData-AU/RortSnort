@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486245
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 140868.11
+  variation_value: 6585.22
+  recipient_name: Uniting Communities Incorporated
+  recipient_abn: '33174490373'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 147453.33
+revisions:
+- ga_version_id: GA486245-V1
+  ga_id: GA486245
+  publish_date: '2025-11-21'
+  value: 2977.61
+  reason: Increase in funding
+- ga_version_id: GA486245-V2
+  ga_id: GA486245
+  publish_date: '2026-09-02'
+  value: 1544.56
+  reason: Increase in funding
+- ga_version_id: GA486245-V3
+  ga_id: GA486245
+  publish_date: '2026-11-27'
+  value: 2063.05
+  reason: Increase in funding

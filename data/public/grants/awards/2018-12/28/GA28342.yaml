@@ -1,0 +1,55 @@
+award:
+  ga_id: GA28342
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Sensor stream pattern mining for automatic anomaly recognition and
+    intervention
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project will develop a general framework of accurate automatic recognition
+    of meaningful anomalies in multivariate sensor data streams that require action
+    to avoid detrimental events and allow automatic intervention for efficient mitigation.
+    Existing anomaly recognition algorithms miss many patterns and manually relating
+    co-occurring stream patterns to an anomaly is inefficient and error-prone. The
+    project expects to develop methods for intercepting a combination of co-occurring
+    patterns to ascertain what an anomaly is and identify the anomaly and its stages
+    that indicate the necessity of intervention. This project will advance techniques
+    for sensor stream data mining and enable general applications of sensor surveillance
+    and automatic mechanical intervention.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 351725.0
+  variation_value: null
+  recipient_name: Deakin University
+  recipient_abn: '56721584203'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3220
+  total_value: null
+revisions:
+- ga_version_id: GA28342-V1
+  ga_id: GA28342
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28342-V2
+  ga_id: GA28342
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28342-V3
+  ga_id: GA28342
+  publish_date: '2022-04-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28342-V4
+  ga_id: GA28342
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant

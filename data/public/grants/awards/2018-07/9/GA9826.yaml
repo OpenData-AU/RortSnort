@@ -1,0 +1,37 @@
+award:
+  ga_id: GA9826
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-07-17'
+  start_date: '2018-07-01'
+  end_date: '2023-06-30'
+  value: 115500.0
+  variation_value: 24200.0
+  recipient_name: Port Augusta West Primary School OSHC
+  recipient_abn: '92170375762'
+  recipient_suburb: PORT AUGUSTA
+  recipient_postcode: '5700'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 139700.0
+revisions:
+- ga_version_id: GA9826-V1
+  ga_id: GA9826
+  publish_date: '2018-11-02'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA9826-V2
+  ga_id: GA9826
+  publish_date: '2023-08-28'
+  value: 24200.0
+  reason: Change to End Date

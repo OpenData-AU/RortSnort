@@ -1,0 +1,36 @@
+award:
+  ga_id: GA175133
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2021-02-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 138127.79
+  variation_value: 7908.38
+  recipient_name: Family Services Illawarra Limited
+  recipient_abn: '47907536122'
+  recipient_suburb: SHELLHARBOUR CITY CENTRE
+  recipient_postcode: '2529'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 146036.17
+revisions:
+- ga_version_id: GA175133-V1
+  ga_id: GA175133
+  publish_date: '2021-12-16'
+  value: 1657.53
+  reason: Increase in funding
+- ga_version_id: GA175133-V2
+  ga_id: GA175133
+  publish_date: '2023-02-10'
+  value: 6250.85
+  reason: Increase in funding

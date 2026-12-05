@@ -1,0 +1,39 @@
+award:
+  ga_id: GA503612
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Multi-modal generative models of brain function
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7167
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project will advance brain mapping by developing innovative models
+    to understand how different brain regions interact to process information. Current
+    techniques, such as functional magnetic resonance imaging, offer limited insights
+    as they provide only indirect measurements of brain activity. Using a combination
+    of imaging methods"”functional magnetic resonance imaging, diffusion imaging,
+    and electromagnetic recordings"”this project will create models to measure brain
+    connectivity with greater accuracy. Its goals are to integrate anatomical data
+    with functional imaging, enhance mapping through electrical activity data, and
+    validate these models by predicting behaviours, offering new insights into brain
+    function and connectivity.
+  approval_date: '2025-08-14'
+  publish_date: '2025-08-27'
+  start_date: '2025-08-14'
+  end_date: '2029-06-30'
+  value: 1285285.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA503612-V1
+  ga_id: GA503612
+  publish_date: '2026-01-20'
+  value: null
+  reason: Variation to Grant

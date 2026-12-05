@@ -1,0 +1,30 @@
+award:
+  ga_id: GA359443
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-03-17'
+  start_date: '2024-03-13'
+  end_date: '2026-06-30'
+  value: 123336.62
+  variation_value: -74001.97
+  recipient_name: Headway ABI Australia Limited.
+  recipient_abn: '64639044056'
+  recipient_suburb: MOLENDINAR
+  recipient_postcode: '4214'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 49334.649999999994
+revisions:
+- ga_version_id: GA359443-V1
+  ga_id: GA359443
+  publish_date: '2024-12-05'
+  value: -74001.97
+  reason: Decrease in funding

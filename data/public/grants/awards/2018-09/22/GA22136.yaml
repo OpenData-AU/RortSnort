@@ -1,0 +1,42 @@
+award:
+  ga_id: GA22136
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Safety and Wellbeing
+  sub_program: Addiction Specialist Tamworth
+  category: Indigenous Communities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that are about ensuring the ordinary law of the land
+    applies in Indigenous communities, and that Indigenous people enjoy similar levels
+    of physical, emotional and social wellbeing enjoyed by other Australians.
+  approval_date: '2018-06-21'
+  publish_date: '2018-09-24'
+  start_date: '2018-09-10'
+  end_date: '2020-06-30'
+  value: 176000.0
+  variation_value: 0.0
+  recipient_name: Tamworth Aboriginal Medical Service Inc
+  recipient_abn: '59485533822'
+  recipient_suburb: TAMWORTH
+  recipient_postcode: '2340'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 176000.0
+revisions:
+- ga_version_id: GA22136-V1
+  ga_id: GA22136
+  publish_date: '2020-06-09'
+  value: 176000.0
+  reason: Increase of the grant value.
+- ga_version_id: GA22136-V2
+  ga_id: GA22136
+  publish_date: '2020-06-22'
+  value: -88000.0
+  reason: Extension to the grant term.
+- ga_version_id: GA22136-V3
+  ga_id: GA22136
+  publish_date: '2020-08-24'
+  value: -88000.0
+  reason: Decrease of the grant value.

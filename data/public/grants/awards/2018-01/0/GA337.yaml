@@ -1,0 +1,46 @@
+award:
+  ga_id: GA337
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-01-01'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 32460.0
+  variation_value: 257500.59
+  recipient_name: HenderCare Pty Ltd ATF the HenderCare Trust
+  recipient_abn: '19087520254'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 289960.58999999997
+revisions:
+- ga_version_id: GA337-V1
+  ga_id: GA337
+  publish_date: '2018-03-02'
+  value: 3841.1
+  reason: GST
+- ga_version_id: GA337-V2
+  ga_id: GA337
+  publish_date: '2018-04-11'
+  value: 36256.31
+  reason: Funding increase
+- ga_version_id: GA337-V3
+  ga_id: GA337
+  publish_date: '2018-10-29'
+  value: 20774.81
+  reason: Increase in funding
+- ga_version_id: GA337-V4
+  ga_id: GA337
+  publish_date: '2020-08-26'
+  value: 196628.37
+  reason: Change to End Date

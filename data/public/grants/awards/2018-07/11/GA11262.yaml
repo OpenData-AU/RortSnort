@@ -1,0 +1,44 @@
+award:
+  ga_id: GA11262
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 60392.92
+  variation_value: 905.89
+  recipient_name: Townsville Aboriginal and Torres Strait Islander Corporation for
+    Women
+  recipient_abn: '35247907885'
+  recipient_suburb: GULLIVER
+  recipient_postcode: '4814'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 61298.81
+revisions:
+- ga_version_id: GA11262-V1
+  ga_id: GA11262
+  publish_date: '2018-12-06'
+  value: 19087.25
+  reason: Increase in funding
+- ga_version_id: GA11262-V2
+  ga_id: GA11262
+  publish_date: '2018-12-24'
+  value: -19087.25
+  reason: Decrease in funding
+- ga_version_id: GA11262-V3
+  ga_id: GA11262
+  publish_date: '2019-05-13'
+  value: 905.89
+  reason: Increase in funding

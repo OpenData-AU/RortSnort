@@ -1,0 +1,38 @@
+award:
+  ga_id: GA76065
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2020-03-20'
+  publish_date: '2020-04-29'
+  start_date: '2020-04-28'
+  end_date: '2020-06-30'
+  value: 1030.29
+  variation_value: 4224.2
+  recipient_name: Community Living Options Incorporated
+  recipient_abn: '60857492274'
+  recipient_suburb: VICTOR HARBOR
+  recipient_postcode: '5211'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5254.49
+revisions:
+- ga_version_id: GA76065-V1
+  ga_id: GA76065
+  publish_date: '2020-05-19'
+  value: 4224.2
+  reason: Increase in funding
+- ga_version_id: GA76065-V2
+  ga_id: GA76065
+  publish_date: '2020-05-25'
+  value: null
+  reason: Change to End Date

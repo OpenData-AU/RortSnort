@@ -1,0 +1,30 @@
+award:
+  ga_id: GA91584
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-07-06'
+  start_date: '2020-06-17'
+  end_date: '2020-10-31'
+  value: 5232.0
+  variation_value: null
+  recipient_name: Help at Home Incorporated
+  recipient_abn: '83377896070'
+  recipient_suburb: MAYLANDS
+  recipient_postcode: '5069'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA91584-V1
+  ga_id: GA91584
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

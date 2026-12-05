@@ -1,0 +1,31 @@
+award:
+  ga_id: GA478374
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-17'
+  publish_date: '2025-06-20'
+  start_date: '2025-06-19'
+  end_date: '2026-11-30'
+  value: 228127.02
+  variation_value: 82000.0
+  recipient_name: Little Feet Early Learning and Childcare Centre Double Bay
+  recipient_abn: '53481510714'
+  recipient_suburb: Double Bay
+  recipient_postcode: '2028'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 310127.02
+revisions:
+- ga_version_id: GA478374-V1
+  ga_id: GA478374
+  publish_date: '2026-10-20'
+  value: 82000.0
+  reason: Updates to Maximum Cap values

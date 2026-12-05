@@ -1,0 +1,43 @@
+award:
+  ga_id: GA258468
+  uuid: null
+  agency: Office of National Intelligence
+  program: National Intelligence and Security Discovery Research Grants
+  sub_program: Robust and autonomous machine learning on board a miniature satellite
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5098
+  selection_process: Targeted or Restricted Competitive
+  purpose: The advent of miniature satellites (CubeSats) orbiting in space is a new
+    and exciting frontier. There is an emerging opportunity for CubeSats to use adaptable
+    machine learning models to perform on board analysis and processing of data.     This
+    proposal aims to research, develop and deliver state of the art approaches that
+    tackle autonomy and robustness challenges for machine learning within a CubeSat.  This
+    will enable machine learning models to operate in the hostile and low resource
+    environment of space.  A distinguishing benefit of this project is our plan to
+    deploy and evaluate new machine learning approaches on board a soon to be launched
+    CubeSat, demonstrating Australia’s leadership at an international level.
+  approval_date: '2022-06-15'
+  publish_date: '2022-07-19'
+  start_date: '2022-06-15'
+  end_date: '2025-06-14'
+  value: 589974.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA258468-V1
+  ga_id: GA258468
+  publish_date: '2022-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA258468-V2
+  ga_id: GA258468
+  publish_date: '2025-02-11'
+  value: null
+  reason: Variation to Grant

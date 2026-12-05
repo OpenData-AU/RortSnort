@@ -1,0 +1,32 @@
+award:
+  ga_id: GA110064
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: JV Day Club
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO2385
+  selection_process: Open Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2020-06-19'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-20'
+  end_date: '2021-06-18'
+  value: 10450.0
+  variation_value: null
+  recipient_name: Returned & Services League of Australia (Queensland Branch) Currumbin
+    Palm Beach
+  recipient_abn: '67812037567'
+  recipient_suburb: CURRUMBIN
+  recipient_postcode: '4223'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA110064-V1
+  ga_id: GA110064
+  publish_date: '2021-06-10'
+  value: null
+  reason: Change to End Date

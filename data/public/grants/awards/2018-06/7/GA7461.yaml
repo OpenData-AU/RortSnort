@@ -1,0 +1,42 @@
+award:
+  ga_id: GA7461
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-03-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 820060.57
+  variation_value: 1115797.7000000002
+  recipient_name: Alkira Centre - Box Hill Inc.
+  recipient_abn: '47368869748'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1935858.27
+revisions:
+- ga_version_id: GA7461-V1
+  ga_id: GA7461
+  publish_date: '2018-07-13'
+  value: -19738.12
+  reason: Decrease in funding
+- ga_version_id: GA7461-V2
+  ga_id: GA7461
+  publish_date: '2020-08-26'
+  value: 1156648.09
+  reason: Change to End Date
+- ga_version_id: GA7461-V3
+  ga_id: GA7461
+  publish_date: '2020-12-15'
+  value: -21112.27
+  reason: Decrease in funding

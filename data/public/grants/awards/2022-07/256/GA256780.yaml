@@ -1,0 +1,40 @@
+award:
+  ga_id: GA256780
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Male Health Projects
+  sub_program: Male Health Initiative
+  category: Public Health Services
+  go_id: GO5591
+  selection_process: One-off/Ad hoc
+  purpose: Male Health Projects
+  approval_date: '2022-05-11'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 1650000.0
+  variation_value: 8366600.0
+  recipient_name: Healthy Male Limited
+  recipient_abn: '14633307249'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10016600.0
+revisions:
+- ga_version_id: GA256780-V1
+  ga_id: GA256780
+  publish_date: '2023-08-01'
+  value: 1650000.0
+  reason: Change to End Date
+- ga_version_id: GA256780-V2
+  ga_id: GA256780
+  publish_date: '2024-09-20'
+  value: 3300000.0
+  reason: Change to End Date
+- ga_version_id: GA256780-V3
+  ga_id: GA256780
+  publish_date: '2026-05-20'
+  value: 3416600.0
+  reason: Change to End Date

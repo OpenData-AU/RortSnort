@@ -1,0 +1,30 @@
+award:
+  ga_id: GA21868
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Northern Territory Jobs Package
+  sub_program: Northern Territory Jobs Package
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Northern Territory Jobs Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-18'
+  start_date: '2018-08-23'
+  end_date: '2019-06-30'
+  value: 76648.06
+  variation_value: 77721.12
+  recipient_name: Pintupi Homelands Health Service (Aboriginal Corporation)
+  recipient_abn: '56005261226'
+  recipient_suburb: KINTORE
+  recipient_postcode: 0872
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 154369.18
+revisions:
+- ga_version_id: GA21868-V1
+  ga_id: GA21868
+  publish_date: '2020-08-26'
+  value: 77721.12
+  reason: Change to End Date

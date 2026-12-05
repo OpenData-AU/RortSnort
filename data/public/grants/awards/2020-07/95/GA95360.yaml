@@ -1,0 +1,43 @@
+award:
+  ga_id: GA95360
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 1476.0
+  variation_value: 852.8
+  recipient_name: Annunciation Primary School Brooklyn
+  recipient_abn: '61334223163'
+  recipient_suburb: Brooklyn
+  recipient_postcode: '3012'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3012
+  total_value: 2328.8
+revisions:
+- ga_version_id: GA95360-V1
+  ga_id: GA95360
+  publish_date: '2020-09-01'
+  value: 196.8
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA95360-V2
+  ga_id: GA95360
+  publish_date: '2020-09-29'
+  value: 65.6
+  reason: Two Week Extension Victoria
+- ga_version_id: GA95360-V3
+  ga_id: GA95360
+  publish_date: '2020-10-16'
+  value: 590.4
+  reason: OSHC Extension

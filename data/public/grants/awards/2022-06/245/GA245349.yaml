@@ -1,0 +1,35 @@
+award:
+  ga_id: GA245349
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Stillbirth Activities
+  sub_program: Stillbirth Activities
+  category: Reproductive Health
+  go_id: GO5351
+  selection_process: Targeted or Restricted Competitive
+  purpose: Stillbirth Activities
+  approval_date: '2022-03-18'
+  publish_date: '2022-06-09'
+  start_date: '2022-06-01'
+  end_date: '2024-06-30'
+  value: 608300.0
+  variation_value: 130950.2
+  recipient_name: The Social Policy Group
+  recipient_abn: '81158840325'
+  recipient_suburb: KINGSTON
+  recipient_postcode: '2604'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 739250.2
+revisions:
+- ga_version_id: GA245349-V1
+  ga_id: GA245349
+  publish_date: '2024-05-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA245349-V2
+  ga_id: GA245349
+  publish_date: '2025-06-26'
+  value: 130950.2
+  reason: Change to End Date

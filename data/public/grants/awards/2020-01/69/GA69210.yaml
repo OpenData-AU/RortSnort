@@ -1,0 +1,52 @@
+award:
+  ga_id: GA69210
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Aboriginal and Torres Strait Islander Flexible Aged Care Program
+  sub_program: National Aboriginal and Torres Strait Islander Flexible Aged Care Program
+  category: Indigenous Health
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: The National Aboriginal and Torres Strait Islander Flexible Aged Care Program
+    funds organisations to provide flexible, culturally appropriate aged care to older
+    Aboriginal and Torres Strait Islander people close to their home and/or community.
+  approval_date: '2019-10-23'
+  publish_date: '2020-01-14'
+  start_date: '2019-12-20'
+  end_date: '2023-06-30'
+  value: 2649276.97
+  variation_value: 1577024.62
+  recipient_name: Uniting Church Homes
+  recipient_abn: '15360992349'
+  recipient_suburb: BALCATTA
+  recipient_postcode: '6021'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4226301.59
+revisions:
+- ga_version_id: GA69210-V1
+  ga_id: GA69210
+  publish_date: '2020-05-19'
+  value: 62559.32
+  reason: Increase in funding
+- ga_version_id: GA69210-V2
+  ga_id: GA69210
+  publish_date: '2022-03-31'
+  value: 1514465.3
+  reason: Increase in funding
+- ga_version_id: GA69210-V3
+  ga_id: GA69210
+  publish_date: '2022-04-08'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA69210-V4
+  ga_id: GA69210
+  publish_date: '2022-05-04'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA69210-V5
+  ga_id: GA69210
+  publish_date: '2022-07-19'
+  value: null
+  reason: Change to End Date

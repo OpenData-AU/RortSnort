@@ -1,0 +1,31 @@
+award:
+  ga_id: GA380494
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - SA Postgraduate
+  category: Education Support
+  go_id: GO6611
+  selection_process: Demand Driven
+  purpose: Round 1 Commonwealth Teaching Scholarships
+  approval_date: '2024-06-11'
+  publish_date: '2024-06-13'
+  start_date: '2024-06-11'
+  end_date: '2035-06-30'
+  value: 15000.0
+  variation_value: 5000.0
+  recipient_name: Commonwealth Teaching Scholarships Recipient
+  recipient_abn: null
+  recipient_suburb: NA
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20000.0
+revisions:
+- ga_version_id: GA380494-V1
+  ga_id: GA380494
+  publish_date: '2025-02-18'
+  value: 5000.0
+  reason: PG24-00283 Official grant end date extended from June 2035 to December 2035.
+    Additional funding for $5000 payable for Semester 2 of 2025.

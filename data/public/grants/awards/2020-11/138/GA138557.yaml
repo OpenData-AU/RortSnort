@@ -1,0 +1,48 @@
+award:
+  ga_id: GA138557
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Coupling Techniques for Reasoning about Quantum Programs
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: Quantum software is indispensable for unleashing the super-power of quantum
+    computing. This project aims to develop, for the first time, effective techniques
+    for reasoning about the equivalence of quantum programs, with applications for
+    verifying quantum compilers and quantum cryptographic protocols. The successful
+    development of the outcomes and tools proposed in this project will significantly
+    advance the knowledge on logical and mathematical foundations of quantum programming
+    theory and thereby help Australian industries to build frontier technologies for
+    quantum software engineering "“ in particular for quantum compilers "“ as well
+    as establish and preserve their competitive status in the quantum computing era.
+  approval_date: '2020-11-24'
+  publish_date: '2020-11-25'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 405000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA138557-V1
+  ga_id: GA138557
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138557-V2
+  ga_id: GA138557
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138557-V3
+  ga_id: GA138557
+  publish_date: '2023-02-08'
+  value: null
+  reason: Variation to Grant

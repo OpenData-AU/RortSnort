@@ -1,0 +1,40 @@
+award:
+  ga_id: GA107178
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 188880.0
+  variation_value: 102120.0
+  recipient_name: Alwyndor Aged Care - City of Holdfast Bay
+  recipient_abn: '66219253940'
+  recipient_suburb: HOVE
+  recipient_postcode: '5048'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 291000.0
+revisions:
+- ga_version_id: GA107178-V1
+  ga_id: GA107178
+  publish_date: '2020-09-16'
+  value: 3840.0
+  reason: Increase in funding
+- ga_version_id: GA107178-V2
+  ga_id: GA107178
+  publish_date: '2021-02-11'
+  value: 98280.0
+  reason: Increase in funding
+- ga_version_id: GA107178-V3
+  ga_id: GA107178
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date

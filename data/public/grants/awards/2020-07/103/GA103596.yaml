@@ -1,0 +1,53 @@
+award:
+  ga_id: GA103596
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-24'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 10628.73
+  variation_value: 25745.15
+  recipient_name: TheirCare Pty Ltd
+  recipient_abn: '40617970475'
+  recipient_suburb: Glen Iris
+  recipient_postcode: '3146'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3083
+  total_value: 36373.880000000005
+revisions:
+- ga_version_id: GA103596-V1
+  ga_id: GA103596
+  publish_date: '2020-08-20'
+  value: 5668.66
+  reason: Additional Viability Support Payment
+- ga_version_id: GA103596-V2
+  ga_id: GA103596
+  publish_date: '2020-09-01'
+  value: 1417.16
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA103596-V3
+  ga_id: GA103596
+  publish_date: '2020-09-29'
+  value: 1889.56
+  reason: Two Week Extension Victoria
+- ga_version_id: GA103596-V4
+  ga_id: GA103596
+  publish_date: '2020-10-16'
+  value: 10392.53
+  reason: Low Charged Hours
+- ga_version_id: GA103596-V5
+  ga_id: GA103596
+  publish_date: '2020-10-16'
+  value: 6377.24
+  reason: OSHC Extension

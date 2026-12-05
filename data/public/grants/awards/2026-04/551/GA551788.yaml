@@ -1,0 +1,31 @@
+award:
+  ga_id: GA551788
+  uuid: null
+  agency: Department of Education
+  program: ECEC Worker Retention Payment
+  sub_program: Early Childhood Worker Retention Payment (WRP) Year 2
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2026-03-25'
+  publish_date: '2026-04-13'
+  start_date: '2026-04-07'
+  end_date: '2026-11-30'
+  value: 148000.0
+  variation_value: 54000.0
+  recipient_name: Moorefield Park Childcare Centre
+  recipient_abn: '56686195611'
+  recipient_suburb: West Wodonga
+  recipient_postcode: '3690'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3690
+  total_value: 202000.0
+revisions:
+- ga_version_id: GA551788-V1
+  ga_id: GA551788
+  publish_date: '2026-10-20'
+  value: 54000.0
+  reason: Updates to Maximum Cap values

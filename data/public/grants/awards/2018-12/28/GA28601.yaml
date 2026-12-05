@@ -1,0 +1,54 @@
+award:
+  ga_id: GA28601
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Drift learning for decision-making in dynamic multi-stream environments
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to provide application-ready real-time decision support
+    systems for big data situations. Real-time support for organisational decisions
+    is crucial in fast-changing environments that are highly dependent on data from
+    multiple large streams. Unforeseen changes in data distribution (drift) are inevitable.
+    The ability to learn drift in dynamic environments with multiple large data streams
+    will benefit innovation and decision quality in challenging data situations. The
+    project will have wide applications, such as in cybersecurity, telecommunications,
+    bushfire control and logistics. The project will advance machine learning knowledge,
+    providing a foundation and technologies to support real-time decision-making in
+    big data environments.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 467000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA28601-V1
+  ga_id: GA28601
+  publish_date: '2020-05-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28601-V2
+  ga_id: GA28601
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28601-V3
+  ga_id: GA28601
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28601-V4
+  ga_id: GA28601
+  publish_date: '2022-05-18'
+  value: null
+  reason: Variation to Grant

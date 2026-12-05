@@ -1,0 +1,40 @@
+award:
+  ga_id: GA224768
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Eating Disorders
+  sub_program: Eating Disorders
+  category: Mental Health
+  go_id: GO5101
+  selection_process: Open Competitive
+  purpose: Eating Disorders
+  approval_date: '2022-01-12'
+  publish_date: '2022-04-01'
+  start_date: '2022-04-01'
+  end_date: '2025-06-30'
+  value: 14300000.0
+  variation_value: 16280000.0
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: CAMPERDOWN
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 30580000.0
+revisions:
+- ga_version_id: GA224768-V1
+  ga_id: GA224768
+  publish_date: '2023-07-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA224768-V2
+  ga_id: GA224768
+  publish_date: '2025-07-08'
+  value: 7480000.0
+  reason: Increase in funding
+- ga_version_id: GA224768-V3
+  ga_id: GA224768
+  publish_date: '2026-08-19'
+  value: 8800000.0
+  reason: Change to End Date

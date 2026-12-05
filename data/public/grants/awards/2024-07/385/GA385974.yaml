@@ -1,0 +1,35 @@
+award:
+  ga_id: GA385974
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: GP Training Support Activities
+  sub_program: General Practice Training Support Activities
+  category: Public Health Services
+  go_id: GO5838
+  selection_process: One-off/Ad hoc
+  purpose: General Practice Training Support Activities
+  approval_date: '2024-06-04'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2025-12-31'
+  value: 977900.0
+  variation_value: 443300.0
+  recipient_name: Indigenous General Practice Trainee Network
+  recipient_abn: '87856536449'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1421200.0
+revisions:
+- ga_version_id: GA385974-V1
+  ga_id: GA385974
+  publish_date: '2025-02-13'
+  value: 215600.0
+  reason: Increase in funding
+- ga_version_id: GA385974-V2
+  ga_id: GA385974
+  publish_date: '2025-07-30'
+  value: 227700.0
+  reason: Increase in funding

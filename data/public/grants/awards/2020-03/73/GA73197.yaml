@@ -1,0 +1,38 @@
+award:
+  ga_id: GA73197
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2019-07-01'
+  publish_date: '2020-03-31'
+  start_date: '2020-03-23'
+  end_date: '2020-10-31'
+  value: 8580.0
+  variation_value: 8794.5
+  recipient_name: Coastal Residential Service Inc
+  recipient_abn: '79005891072'
+  recipient_suburb: SOUTH BURNIE
+  recipient_postcode: '7320'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17374.5
+revisions:
+- ga_version_id: GA73197-V1
+  ga_id: GA73197
+  publish_date: '2020-04-09'
+  value: 8794.5
+  reason: Increase in funding
+- ga_version_id: GA73197-V2
+  ga_id: GA73197
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

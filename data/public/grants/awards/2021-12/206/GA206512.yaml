@@ -1,0 +1,36 @@
+award:
+  ga_id: GA206512
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Agriculture Biodiversity Stewardship
+  sub_program: Carbon + Biodiversity Pilot (Round 1)
+  category: Farming
+  go_id: GO4757
+  selection_process: Targeted or Restricted Competitive
+  purpose: To undertake plantings for carbon sequestration and biodiversity outcomes
+    and other actions in accordance with the funding agreement.
+  approval_date: '2021-07-13'
+  publish_date: '2021-12-17'
+  start_date: '2021-11-25'
+  end_date: '2047-09-25'
+  value: 187701.0
+  variation_value: -4999.9
+  recipient_name: CE Russell & NR Russell
+  recipient_abn: '79138214373'
+  recipient_suburb: LILYDALE
+  recipient_postcode: '7268'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7268
+  total_value: 182701.1
+revisions:
+- ga_version_id: GA206512-V1
+  ga_id: GA206512
+  publish_date: '2023-02-10'
+  value: -5000.0
+  reason: Incorrect grant value and end date originally published
+- ga_version_id: GA206512-V2
+  ga_id: GA206512
+  publish_date: '2024-02-21'
+  value: 0.1
+  reason: Fixing a rounding error.

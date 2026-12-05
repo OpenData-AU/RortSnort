@@ -1,0 +1,45 @@
+award:
+  ga_id: GA92307
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 29440.0
+  variation_value: 19840.0
+  recipient_name: Coptic Village Hostel Inc.
+  recipient_abn: '66674941618'
+  recipient_suburb: HALLAM
+  recipient_postcode: '3805'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 49280.0
+revisions:
+- ga_version_id: GA92307-V1
+  ga_id: GA92307
+  publish_date: '2020-09-16'
+  value: 1600.0
+  reason: Increase in funding
+- ga_version_id: GA92307-V2
+  ga_id: GA92307
+  publish_date: '2020-09-21'
+  value: 960.0
+  reason: Increase in funding
+- ga_version_id: GA92307-V3
+  ga_id: GA92307
+  publish_date: '2021-02-11'
+  value: 17280.0
+  reason: Increase in funding
+- ga_version_id: GA92307-V4
+  ga_id: GA92307
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date

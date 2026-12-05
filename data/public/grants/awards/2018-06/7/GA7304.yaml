@@ -1,0 +1,35 @@
+award:
+  ga_id: GA7304
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: SFSE - NABS - Indigenous Rangers
+  sub_program: SFSE - NABS - Indigenous Rangers
+  category: Business Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Support SFSE - NABS - Indigenous Rangers
+  approval_date: '2018-05-10'
+  publish_date: '2018-06-19'
+  start_date: '2018-05-23'
+  end_date: '2019-06-30'
+  value: 100000.0
+  variation_value: null
+  recipient_name: Northern Territory of Australia
+  recipient_abn: '84085734992'
+  recipient_suburb: BERRIMAH
+  recipient_postcode: 0828
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA7304-V1
+  ga_id: GA7304
+  publish_date: '2019-01-08'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA7304-V2
+  ga_id: GA7304
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

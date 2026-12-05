@@ -1,0 +1,45 @@
+award:
+  ga_id: GA22008
+  uuid: null
+  agency: Department of Home Affairs
+  program: National Aerial Firefighting Program
+  sub_program: National Aerial Firefighting Program
+  category: Disaster Relief
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: National Aerial Firefighting Program
+  approval_date: '2018-06-27'
+  publish_date: '2018-09-18'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 49269000.0
+  variation_value: 1960442000.0
+  recipient_name: NATIONAL AERIAL FIREFIGHTING CENTRE
+  recipient_abn: '96105736392'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3002
+  total_value: 2009711000.0
+revisions:
+- ga_version_id: GA22008-V1
+  ga_id: GA22008
+  publish_date: '2018-12-18'
+  value: 12100000.0
+  reason: Extension of funds approved by DoF
+- ga_version_id: GA22008-V2
+  ga_id: GA22008
+  publish_date: '2020-01-06'
+  value: null
+  reason: Increase Funds
+- ga_version_id: GA22008-V3
+  ga_id: GA22008
+  publish_date: '2020-10-28'
+  value: 980221000.0
+  reason: Additional funding
+- ga_version_id: GA22008-V4
+  ga_id: GA22008
+  publish_date: '2020-12-22'
+  value: 968121000.0
+  reason: Correction to funding amount

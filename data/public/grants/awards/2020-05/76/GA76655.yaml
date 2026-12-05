@@ -1,0 +1,55 @@
+award:
+  ga_id: GA76655
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health Early Intervention
+  sub_program: COVID-19 Mental Health Early Intervention
+  category: Mental Health
+  go_id: GO5329
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Mental Health Early Intervention
+  approval_date: '2020-04-09'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-29'
+  end_date: '2021-06-30'
+  value: 2200000.0
+  variation_value: 8135452.89
+  recipient_name: yourtown
+  recipient_abn: '11102379386'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10335452.89
+revisions:
+- ga_version_id: GA76655-V1
+  ga_id: GA76655
+  publish_date: '2020-09-16'
+  value: 2200000.0
+  reason: Increase in funding
+- ga_version_id: GA76655-V2
+  ga_id: GA76655
+  publish_date: '2021-11-08'
+  value: 3080000.0
+  reason: Increase in funding
+- ga_version_id: GA76655-V3
+  ga_id: GA76655
+  publish_date: '2022-01-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76655-V4
+  ga_id: GA76655
+  publish_date: '2022-08-04'
+  value: 1540000.0
+  reason: Change to End Date
+- ga_version_id: GA76655-V5
+  ga_id: GA76655
+  publish_date: '2023-02-13'
+  value: 1210000.0
+  reason: Change to End Date
+- ga_version_id: GA76655-V6
+  ga_id: GA76655
+  publish_date: '2023-08-01'
+  value: 105452.89
+  reason: Increase in funding

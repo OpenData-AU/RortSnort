@@ -1,0 +1,47 @@
+award:
+  ga_id: GA17204
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-08-01'
+  start_date: '2018-07-01'
+  end_date: '2023-06-30'
+  value: 419851.9
+  variation_value: 74917.97
+  recipient_name: Shire of Leonora
+  recipient_abn: '15961454076'
+  recipient_suburb: LEONORA
+  recipient_postcode: '6438'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 494769.87
+revisions:
+- ga_version_id: GA17204-V1
+  ga_id: GA17204
+  publish_date: '2018-09-18'
+  value: 0.01
+  reason: Adjustment
+- ga_version_id: GA17204-V2
+  ga_id: GA17204
+  publish_date: '2018-11-02'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA17204-V3
+  ga_id: GA17204
+  publish_date: '2023-08-28'
+  value: 74917.96
+  reason: Increase in funding
+- ga_version_id: GA17204-V4
+  ga_id: GA17204
+  publish_date: '2023-11-29'
+  value: null
+  reason: Change to End Date

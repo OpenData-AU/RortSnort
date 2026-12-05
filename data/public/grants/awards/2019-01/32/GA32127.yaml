@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32127
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 192500.0
+  variation_value: 231594.65
+  recipient_name: Chabad Institutions of Victoria Limited
+  recipient_abn: '50325485686'
+  recipient_suburb: ST KILDA EAST
+  recipient_postcode: '3183'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 424094.65
+revisions:
+- ga_version_id: GA32127-V1
+  ga_id: GA32127
+  publish_date: '2020-08-26'
+  value: 38500.0
+  reason: Increase in funding
+- ga_version_id: GA32127-V2
+  ga_id: GA32127
+  publish_date: '2021-04-12'
+  value: 93153.8
+  reason: Increase in funding
+- ga_version_id: GA32127-V3
+  ga_id: GA32127
+  publish_date: '2021-06-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32127-V4
+  ga_id: GA32127
+  publish_date: '2022-05-04'
+  value: 96250.0
+  reason: Increase in funding
+- ga_version_id: GA32127-V5
+  ga_id: GA32127
+  publish_date: '2022-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32127-V6
+  ga_id: GA32127
+  publish_date: '2023-06-30'
+  value: 3690.85
+  reason: Increase in funding

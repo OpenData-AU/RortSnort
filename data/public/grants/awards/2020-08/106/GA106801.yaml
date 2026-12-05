@@ -1,0 +1,65 @@
+award:
+  ga_id: GA106801
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 1101360.0
+  variation_value: 1139640.0
+  recipient_name: The Bethanie Group Inc
+  recipient_abn: '60992323648'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2241000.0
+revisions:
+- ga_version_id: GA106801-V1
+  ga_id: GA106801
+  publish_date: '2020-09-16'
+  value: 37280.0
+  reason: Increase in funding
+- ga_version_id: GA106801-V2
+  ga_id: GA106801
+  publish_date: '2020-11-17'
+  value: 62560.0
+  reason: Increase in funding
+- ga_version_id: GA106801-V3
+  ga_id: GA106801
+  publish_date: '2020-11-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA106801-V4
+  ga_id: GA106801
+  publish_date: '2021-02-11'
+  value: 587960.0
+  reason: Increase in funding
+- ga_version_id: GA106801-V5
+  ga_id: GA106801
+  publish_date: '2021-02-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA106801-V6
+  ga_id: GA106801
+  publish_date: '2022-02-18'
+  value: 230840.0
+  reason: Increase in funding
+- ga_version_id: GA106801-V7
+  ga_id: GA106801
+  publish_date: '2022-02-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA106801-V8
+  ga_id: GA106801
+  publish_date: '2022-06-28'
+  value: 221000.0
+  reason: Change to End Date

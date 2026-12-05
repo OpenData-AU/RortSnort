@@ -1,0 +1,32 @@
+award:
+  ga_id: GA572632
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2026-05-26'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2027-07-31'
+  value: 42478.27
+  variation_value: 1189.4
+  recipient_name: Proveda Limited
+  recipient_abn: '43282211503'
+  recipient_suburb: FRENCHS FOREST
+  recipient_postcode: '2086'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 43667.67
+revisions:
+- ga_version_id: GA572632-V1
+  ga_id: GA572632
+  publish_date: '2026-11-27'
+  value: 1189.4
+  reason: Increase in funding

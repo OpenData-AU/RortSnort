@@ -1,0 +1,36 @@
+award:
+  ga_id: GA107706
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate
+  approval_date: '2020-08-03'
+  publish_date: '2020-08-12'
+  start_date: '2020-08-04'
+  end_date: '2020-12-31'
+  value: 5500.0
+  variation_value: -2153.74
+  recipient_name: UC Aviation
+  recipient_abn: '33051621133'
+  recipient_suburb: Essendon Airport
+  recipient_postcode: '3041'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3041
+  total_value: 3346.26
+revisions:
+- ga_version_id: GA107706-V1
+  ga_id: GA107706
+  publish_date: '2021-07-28'
+  value: -2153.74
+  reason: Reduce amount, extend date

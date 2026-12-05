@@ -1,0 +1,41 @@
+award:
+  ga_id: GA7375
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Support
+  sub_program: Other Community Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community support services other than those outlined in other community
+    support service types.
+  approval_date: '2018-04-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 3270.21
+  variation_value: 5456.79
+  recipient_name: The Paraplegic and Quadriplegic Association of South Australia Incorporated
+  recipient_abn: '92713327348'
+  recipient_suburb: DULWICH
+  recipient_postcode: '5056'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8727.0
+revisions:
+- ga_version_id: GA7375-V1
+  ga_id: GA7375
+  publish_date: '2018-07-13'
+  value: 1613.43
+  reason: Increase in funding
+- ga_version_id: GA7375-V2
+  ga_id: GA7375
+  publish_date: '2018-11-06'
+  value: -1613.43
+  reason: Decrease in funding
+- ga_version_id: GA7375-V3
+  ga_id: GA7375
+  publish_date: '2020-08-26'
+  value: 5456.79
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA78849
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-04-24'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-15'
+  end_date: '2021-06-30'
+  value: 434077.6
+  variation_value: 409429.68
+  recipient_name: TransitCare Limited
+  recipient_abn: '17156534513'
+  recipient_suburb: LOGANLEA
+  recipient_postcode: '4131'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 843507.28
+revisions:
+- ga_version_id: GA78849-V1
+  ga_id: GA78849
+  publish_date: '2020-12-24'
+  value: 217039.68
+  reason: Increase in funding
+- ga_version_id: GA78849-V2
+  ga_id: GA78849
+  publish_date: '2021-01-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA78849-V3
+  ga_id: GA78849
+  publish_date: '2021-11-01'
+  value: 192390.0
+  reason: Increase in funding

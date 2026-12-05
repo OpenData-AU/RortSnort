@@ -1,0 +1,38 @@
+award:
+  ga_id: GA386078
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Comprehensive Primary Health Care
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: GO6742
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2024-05-10'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2028-06-30'
+  value: 36826822.52
+  variation_value: 64442917.38
+  recipient_name: Mount Isa Aboriginal Community Controlled Health Services Limited
+  recipient_abn: '96130300355'
+  recipient_suburb: MOUNT ISA CITY
+  recipient_postcode: '4825'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 101269739.9
+revisions:
+- ga_version_id: GA386078-V1
+  ga_id: GA386078
+  publish_date: '2026-07-30'
+  value: 80630962.2
+  reason: Change to End Date
+- ga_version_id: GA386078-V2
+  ga_id: GA386078
+  publish_date: '2026-11-11'
+  value: -16188044.82
+  reason: Decrease in funding

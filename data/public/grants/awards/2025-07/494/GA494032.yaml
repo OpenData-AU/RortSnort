@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494032
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 546114.04
+  variation_value: 19792.56
+  recipient_name: Boroondara City Council
+  recipient_abn: '83441314965'
+  recipient_suburb: CAMBERWELL
+  recipient_postcode: '3124'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 565906.6000000001
+revisions:
+- ga_version_id: GA494032-V1
+  ga_id: GA494032
+  publish_date: '2026-01-29'
+  value: 11972.19
+  reason: Increase in funding
+- ga_version_id: GA494032-V2
+  ga_id: GA494032
+  publish_date: '2026-11-27'
+  value: 7820.37
+  reason: Increase in funding

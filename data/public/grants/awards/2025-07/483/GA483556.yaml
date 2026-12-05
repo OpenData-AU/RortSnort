@@ -1,0 +1,38 @@
+award:
+  ga_id: GA483556
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 186863.34
+  variation_value: 6772.41
+  recipient_name: Bidgerdii Aboriginal and Torres Strait Islanders Corporation Community
+    Health Service Central Queensland Region
+  recipient_abn: '47739918372'
+  recipient_suburb: KAWANA
+  recipient_postcode: '4701'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 193635.75
+revisions:
+- ga_version_id: GA483556-V1
+  ga_id: GA483556
+  publish_date: '2026-01-28'
+  value: 4096.52
+  reason: Increase in funding
+- ga_version_id: GA483556-V2
+  ga_id: GA483556
+  publish_date: '2026-11-27'
+  value: 2675.89
+  reason: Increase in funding

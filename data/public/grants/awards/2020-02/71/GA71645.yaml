@@ -1,0 +1,47 @@
+award:
+  ga_id: GA71645
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Respite
+  sub_program: Other Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This describes all other respite not included in other service types, including
+    crisis respite and holidays for the person with disability where the primary aim
+    is to provide respite.
+  approval_date: '2019-10-01'
+  publish_date: '2020-02-25'
+  start_date: '2019-10-01'
+  end_date: '2020-06-30'
+  value: 14401.56
+  variation_value: -3420.3599999999997
+  recipient_name: Calvary Home Care Services Limited
+  recipient_abn: '44118225559'
+  recipient_suburb: MOUNT WAVERLEY
+  recipient_postcode: '3149'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10981.2
+revisions:
+- ga_version_id: GA71645-V1
+  ga_id: GA71645
+  publish_date: '2020-04-29'
+  value: 14761.6
+  reason: Increase in funding
+- ga_version_id: GA71645-V2
+  ga_id: GA71645
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71645-V3
+  ga_id: GA71645
+  publish_date: '2020-08-26'
+  value: -10801.17
+  reason: Decrease in funding
+- ga_version_id: GA71645-V4
+  ga_id: GA71645
+  publish_date: '2020-10-21'
+  value: -7380.79
+  reason: Decrease in funding

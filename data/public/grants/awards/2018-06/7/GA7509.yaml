@@ -1,0 +1,36 @@
+award:
+  ga_id: GA7509
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre-based Respite/Respite Homes
+  sub_program: Centre-based Respite/Respite Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in a home-like environment in the community. This
+    service type is for overnight respite stays.
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 31838.14
+  variation_value: 53126.85
+  recipient_name: McCallum Disability Services Inc
+  recipient_abn: '65583429720'
+  recipient_suburb: ALFREDTON
+  recipient_postcode: '3350'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 84964.98999999999
+revisions:
+- ga_version_id: GA7509-V1
+  ga_id: GA7509
+  publish_date: '2019-02-26'
+  value: 26235.48
+  reason: Increase in funding
+- ga_version_id: GA7509-V2
+  ga_id: GA7509
+  publish_date: '2020-08-26'
+  value: 26891.37
+  reason: Change to End Date

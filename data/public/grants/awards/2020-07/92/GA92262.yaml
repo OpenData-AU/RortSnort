@@ -1,0 +1,45 @@
+award:
+  ga_id: GA92262
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 47360.0
+  variation_value: 27360.0
+  recipient_name: Kellock Lodge - Alexandra Inc.
+  recipient_abn: '82586866464'
+  recipient_suburb: ALEXANDRA
+  recipient_postcode: '3714'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 74720.0
+revisions:
+- ga_version_id: GA92262-V1
+  ga_id: GA92262
+  publish_date: '2020-09-16'
+  value: 2720.0
+  reason: Increase in funding
+- ga_version_id: GA92262-V2
+  ga_id: GA92262
+  publish_date: '2021-02-26'
+  value: 24160.0
+  reason: Increase in funding
+- ga_version_id: GA92262-V3
+  ga_id: GA92262
+  publish_date: '2021-05-17'
+  value: 480.0
+  reason: Increase in funding
+- ga_version_id: GA92262-V4
+  ga_id: GA92262
+  publish_date: '2021-05-26'
+  value: null
+  reason: Change to End Date

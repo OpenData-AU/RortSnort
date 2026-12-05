@@ -1,0 +1,42 @@
+award:
+  ga_id: GA688
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: Flexible Learning Centre Parental and Student Engagement
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2017-11-13'
+  publish_date: '2018-01-19'
+  start_date: '2018-01-01'
+  end_date: '2018-12-31'
+  value: 110000.0
+  variation_value: 55000.0
+  recipient_name: Trustees of Edmund Rice Education Australia
+  recipient_abn: '96372268340'
+  recipient_suburb: WEST WOLLONGONG
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 165000.0
+revisions:
+- ga_version_id: GA688-V1
+  ga_id: GA688
+  publish_date: '2019-06-17'
+  value: 55000.0
+  reason: Increase of the grant value.
+- ga_version_id: GA688-V2
+  ga_id: GA688
+  publish_date: '2019-06-25'
+  value: null
+  reason: Extension to the grant term.
+- ga_version_id: GA688-V3
+  ga_id: GA688
+  publish_date: '2020-02-04'
+  value: null
+  reason: Extension to the grant term.

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA400810
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6888
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-08-30'
+  publish_date: '2024-11-04'
+  start_date: '2024-11-01'
+  end_date: '2025-07-31'
+  value: 33961.46
+  variation_value: -17944.600000000002
+  recipient_name: Waminda South Coast Women's Health and Wellbeing Aboriginal Corporation
+  recipient_abn: '97639372729'
+  recipient_suburb: NOWRA
+  recipient_postcode: '2541'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 16016.859999999997
+revisions:
+- ga_version_id: GA400810-V1
+  ga_id: GA400810
+  publish_date: '2025-01-21'
+  value: 3281.3
+  reason: Increase in funding
+- ga_version_id: GA400810-V2
+  ga_id: GA400810
+  publish_date: '2025-07-08'
+  value: -21225.9
+  reason: Decrease in funding

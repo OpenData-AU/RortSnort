@@ -1,0 +1,31 @@
+award:
+  ga_id: GA177485
+  uuid: null
+  agency: Organ and Tissue Authority
+  program: Community Awareness and Education Program
+  sub_program: Funding Agreement
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Deliver sustained and measurable community awareness activities that target
+    priority audiences about the importance of organ and tissue donation
+  approval_date: '2021-04-22'
+  publish_date: '2021-07-19'
+  start_date: '2021-07-01'
+  end_date: '2024-06-30'
+  value: 660000.0
+  variation_value: 352000.0
+  recipient_name: pixel42
+  recipient_abn: '89932285784'
+  recipient_suburb: Kew East
+  recipient_postcode: '3102'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1012000.0
+revisions:
+- ga_version_id: GA177485-V1
+  ga_id: GA177485
+  publish_date: '2023-04-26'
+  value: 352000.0
+  reason: Change end date and funding amount.

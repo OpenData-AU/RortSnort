@@ -1,0 +1,33 @@
+award:
+  ga_id: GA92478
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: Regional Tourism Bushfire Recovery Grant Program
+  sub_program: Murray River Splash Festival
+  category: Disaster Relief
+  go_id: GO3689
+  selection_process: One-off/Ad hoc
+  purpose: The Murray River Splash Festival is a month long family festival held at
+    Stuart Reserve, Murray Bridge. Grant funding for this event will be used to extend
+    the range of of program activities and to promote the festival to people outside
+    the region.
+  approval_date: '2020-07-09'
+  publish_date: '2020-07-16'
+  start_date: '2020-12-31'
+  end_date: '2021-01-26'
+  value: 30000.0
+  variation_value: 3000.0
+  recipient_name: Rural City of Murray Bridge
+  recipient_abn: '90501266817'
+  recipient_suburb: Murray Bridge
+  recipient_postcode: '5253'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5253
+  total_value: 33000.0
+revisions:
+- ga_version_id: GA92478-V1
+  ga_id: GA92478
+  publish_date: '2020-08-12'
+  value: 3000.0
+  reason: Category and date change.

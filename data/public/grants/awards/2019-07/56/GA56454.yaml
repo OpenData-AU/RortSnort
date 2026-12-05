@@ -1,0 +1,38 @@
+award:
+  ga_id: GA56454
+  uuid: null
+  agency: Department of Education
+  program: Regional Employment Trials
+  sub_program: Helping Burnie Work
+  category: Employment Services
+  go_id: GO1707
+  selection_process: Targeted or Restricted Competitive
+  purpose: An industry lead pre–employment program focusing on employability skills
+    as identified by Industry in the Tasmanian Chamber of Commerce and Industry document,
+    funded by the Tasmanian Department of State Growth titled, "Employer Validated
+    Work Readiness Project".
+  approval_date: '2019-07-04'
+  publish_date: '2019-07-24'
+  start_date: '2019-07-16'
+  end_date: '2020-09-05'
+  value: 58700.0
+  variation_value: 587.0
+  recipient_name: BERNIE CHAMBER OF COMMERCE & INDUSTRY INC
+  recipient_abn: '77896127563'
+  recipient_suburb: BURNIE
+  recipient_postcode: '7320'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7320
+  total_value: 59287.0
+revisions:
+- ga_version_id: GA56454-V1
+  ga_id: GA56454
+  publish_date: '2020-06-26'
+  value: null
+  reason: Change end date and reprofile funds
+- ga_version_id: GA56454-V2
+  ga_id: GA56454
+  publish_date: '2021-03-25'
+  value: 587.0
+  reason: Change in GST status

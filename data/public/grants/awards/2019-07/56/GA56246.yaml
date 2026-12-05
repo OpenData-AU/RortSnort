@@ -1,0 +1,35 @@
+award:
+  ga_id: GA56246
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Compassion Focused Therapy (ABCFT)
+  sub_program: Compassion Focused Therapy
+  category: Indigenous Health
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Compassion Focused Therapy
+  approval_date: '2019-06-05'
+  publish_date: '2019-07-18'
+  start_date: '2019-07-17'
+  end_date: '2021-12-31'
+  value: 800000.0
+  variation_value: null
+  recipient_name: University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: CAMPERDOWN
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA56246-V1
+  ga_id: GA56246
+  publish_date: '2021-12-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA56246-V2
+  ga_id: GA56246
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date

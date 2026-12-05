@@ -1,0 +1,39 @@
+award:
+  ga_id: GA589946
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Brain-Inspired Positioning for Fast, Energy-Efficient, Resilient Robotics
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7921
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project will develop the world’s first sub-millisecond, energy-efficient
+    robot positioning system for reliable positioning in complex and resource-limited
+    environments. It develops a novel brain-inspired approach where sensing and computation
+    occur only when the scene changes, mirroring how neurons fire on meaningful events
+    to maximise efficiency. By combining event-driven sensing with spectral processing,
+    the system will achieve cooperative, ultra-low-latency positioning in challenging
+    domains such as coral reefs, space, mine sites, and defence. Expected outcomes
+    include new algorithms, open benchmarks, demonstrator platforms, and a national
+    roadmap, strengthening Australia’s capability in safe, low-emission, long-duration
+    autonomy.
+  approval_date: '2026-10-16'
+  publish_date: '2026-10-20'
+  start_date: '2026-10-16'
+  end_date: '2030-06-30'
+  value: 1166546.0
+  variation_value: null
+  recipient_name: Queensland University of Technology
+  recipient_abn: '83791724622'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: null
+revisions:
+- ga_version_id: GA589946-V1
+  ga_id: GA589946
+  publish_date: '2026-11-17'
+  value: null
+  reason: Variation to Grant

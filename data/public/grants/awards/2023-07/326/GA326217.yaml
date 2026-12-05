@@ -1,0 +1,45 @@
+award:
+  ga_id: GA326217
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Rural Generalist Pathway
+  sub_program: National Rural Generalist Pathway
+  category: Public Health Services
+  go_id: GO6262
+  selection_process: Closed Non-Competitive
+  purpose: National Rural Generalist Pathway
+  approval_date: '2023-05-31'
+  publish_date: '2023-07-21'
+  start_date: '2023-07-11'
+  end_date: '2026-06-30'
+  value: 4107000.0
+  variation_value: 2323404.54
+  recipient_name: WA Country Health Service
+  recipient_abn: '28680145816'
+  recipient_suburb: SHENTON PARK
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6430404.54
+revisions:
+- ga_version_id: GA326217-V1
+  ga_id: GA326217
+  publish_date: '2024-09-20'
+  value: 47915.0
+  reason: Increase in funding
+- ga_version_id: GA326217-V2
+  ga_id: GA326217
+  publish_date: '2024-11-20'
+  value: 94649.92
+  reason: Increase in funding
+- ga_version_id: GA326217-V3
+  ga_id: GA326217
+  publish_date: '2025-07-08'
+  value: 30737.14
+  reason: Increase in funding
+- ga_version_id: GA326217-V4
+  ga_id: GA326217
+  publish_date: '2026-07-16'
+  value: 2150102.48
+  reason: Change to End Date

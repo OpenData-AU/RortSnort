@@ -1,0 +1,51 @@
+award:
+  ga_id: GA406715
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Integrated Team Care PRG (prev CCSS)
+  sub_program: Integrated Team Care
+  category: Indigenous Health
+  go_id: GO6837
+  selection_process: Closed Non-Competitive
+  purpose: Integrated Team Care Program
+  approval_date: '2016-04-15'
+  publish_date: '2024-11-25'
+  start_date: '2016-07-01'
+  end_date: '2021-10-30'
+  value: 4177238.51
+  variation_value: 11909570.0
+  recipient_name: Western Queensland Primary Care Collaborative Limited
+  recipient_abn: '86604686660'
+  recipient_suburb: WINTON
+  recipient_postcode: '4735'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 16086808.51
+revisions:
+- ga_version_id: GA406715-V1
+  ga_id: GA406715
+  publish_date: '2024-11-25'
+  value: 4429944.2
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406715-V2
+  ga_id: GA406715
+  publish_date: '2024-11-25'
+  value: 1553397.87
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406715-V3
+  ga_id: GA406715
+  publish_date: '2025-07-21'
+  value: 1590679.41
+  reason: Variation to add funding
+- ga_version_id: GA406715-V4
+  ga_id: GA406715
+  publish_date: '2025-08-05'
+  value: 2708283.48
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA406715-V5
+  ga_id: GA406715
+  publish_date: '2026-01-07'
+  value: 1627265.04
+  reason: Change to End Date

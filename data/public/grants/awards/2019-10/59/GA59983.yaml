@@ -1,0 +1,35 @@
+award:
+  ga_id: GA59983
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-25'
+  start_date: '2019-10-17'
+  end_date: '2020-06-30'
+  value: 474813.9
+  variation_value: 0.0
+  recipient_name: BaptistCare NSW & ACT
+  recipient_abn: '90000049525'
+  recipient_suburb: BAULKHAM HILLS
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 474813.9
+revisions:
+- ga_version_id: GA59983-V1
+  ga_id: GA59983
+  publish_date: '2020-03-19'
+  value: 972065.14
+  reason: Increase in funding
+- ga_version_id: GA59983-V2
+  ga_id: GA59983
+  publish_date: '2020-03-31'
+  value: -972065.14
+  reason: Decrease in funding

@@ -1,0 +1,53 @@
+award:
+  ga_id: GA164299
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-08'
+  publish_date: '2021-05-17'
+  start_date: '2021-05-12'
+  end_date: '2022-06-30'
+  value: 21999.65
+  variation_value: 36537.1
+  recipient_name: Accessible Diversity Services Initiative Limited
+  recipient_abn: '43504682209'
+  recipient_suburb: AUBURN
+  recipient_postcode: '2144'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 58536.75
+revisions:
+- ga_version_id: GA164299-V1
+  ga_id: GA164299
+  publish_date: '2022-03-11'
+  value: 11209.31
+  reason: Increase in funding
+- ga_version_id: GA164299-V2
+  ga_id: GA164299
+  publish_date: '2022-04-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA164299-V3
+  ga_id: GA164299
+  publish_date: '2023-01-30'
+  value: 11769.78
+  reason: Increase in funding
+- ga_version_id: GA164299-V4
+  ga_id: GA164299
+  publish_date: '2023-03-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA164299-V5
+  ga_id: GA164299
+  publish_date: '2024-05-16'
+  value: 13558.01
+  reason: Change to End Date

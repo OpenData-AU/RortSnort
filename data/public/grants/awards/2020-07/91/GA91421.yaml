@@ -1,0 +1,64 @@
+award:
+  ga_id: GA91421
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Comprehensive Primary Health Care
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: GO2884
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2020-03-18'
+  publish_date: '2020-07-06'
+  start_date: '2020-07-03'
+  end_date: '2023-06-30'
+  value: 20791612.61
+  variation_value: 4275475.1899999995
+  recipient_name: Aboriginal and Torres Strait Islander Community Health Service Brisbane
+    Limited
+  recipient_abn: '40084136508'
+  recipient_suburb: WOOLLOONGABBA
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 25067087.799999997
+revisions:
+- ga_version_id: GA91421-V1
+  ga_id: GA91421
+  publish_date: '2020-10-21'
+  value: 270290.96
+  reason: Increase in funding
+- ga_version_id: GA91421-V2
+  ga_id: GA91421
+  publish_date: '2021-09-30'
+  value: 91268.25
+  reason: Increase in funding
+- ga_version_id: GA91421-V3
+  ga_id: GA91421
+  publish_date: '2021-10-21'
+  value: 91268.25
+  reason: Increase in funding
+- ga_version_id: GA91421-V4
+  ga_id: GA91421
+  publish_date: '2022-12-21'
+  value: 177797.57
+  reason: Increase in funding
+- ga_version_id: GA91421-V5
+  ga_id: GA91421
+  publish_date: '2023-06-09'
+  value: 7289700.34
+  reason: Increase in funding
+- ga_version_id: GA91421-V6
+  ga_id: GA91421
+  publish_date: '2023-07-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA91421-V7
+  ga_id: GA91421
+  publish_date: '2023-12-04'
+  value: -3644850.18
+  reason: Decrease in funding

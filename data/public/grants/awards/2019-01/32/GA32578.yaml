@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32578
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-07'
+  end_date: '2021-06-30'
+  value: 231000.0
+  variation_value: 160545.0
+  recipient_name: Link Health and Community Limited
+  recipient_abn: '12136877702'
+  recipient_suburb: MULGRAVE
+  recipient_postcode: '3170'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 391545.0
+revisions:
+- ga_version_id: GA32578-V1
+  ga_id: GA32578
+  publish_date: '2019-06-25'
+  value: 46200.0
+  reason: Increase in funding
+- ga_version_id: GA32578-V2
+  ga_id: GA32578
+  publish_date: '2020-08-26'
+  value: -30030.0
+  reason: Decrease in funding
+- ga_version_id: GA32578-V3
+  ga_id: GA32578
+  publish_date: '2021-04-12'
+  value: 119871.07
+  reason: Increase in funding
+- ga_version_id: GA32578-V4
+  ga_id: GA32578
+  publish_date: '2021-05-21'
+  value: -119871.07
+  reason: Decrease in funding
+- ga_version_id: GA32578-V5
+  ga_id: GA32578
+  publish_date: '2022-05-04'
+  value: 144375.0
+  reason: Increase in funding

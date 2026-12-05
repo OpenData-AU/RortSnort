@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487628
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 4964544.31
+  variation_value: 4045032.51
+  recipient_name: Kirinari Community Services Ltd.
+  recipient_abn: '34090653946'
+  recipient_suburb: LAVINGTON
+  recipient_postcode: '2641'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9009576.82
+revisions:
+- ga_version_id: GA487628-V1
+  ga_id: GA487628
+  publish_date: '2026-02-04'
+  value: 108835.36
+  reason: Increase in funding
+- ga_version_id: GA487628-V2
+  ga_id: GA487628
+  publish_date: '2026-11-04'
+  value: 3936197.15
+  reason: Increase in funding

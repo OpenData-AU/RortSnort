@@ -1,0 +1,31 @@
+award:
+  ga_id: GA244063
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: MyGP - Voluntary Patient Registration
+  sub_program: MyGP-Voluntary Patient Registration
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Demand Driven
+  purpose: A platform to reinforce continuity of care between general practices and
+    their patients.
+  approval_date: '2022-03-30'
+  publish_date: '2022-06-03'
+  start_date: '2022-05-31'
+  end_date: '2022-06-30'
+  value: 48398.61
+  variation_value: null
+  recipient_name: The Western Australian Deputising Medical Service (Inc.)
+  recipient_abn: '67475694782'
+  recipient_suburb: WEST PERTH
+  recipient_postcode: '6005'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA244063-V1
+  ga_id: GA244063
+  publish_date: '2022-08-15'
+  value: null
+  reason: Change to End Date

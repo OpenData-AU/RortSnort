@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109956
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 46080.0
+  variation_value: 26640.0
+  recipient_name: St John's Community Care Limited
+  recipient_abn: '12080135986'
+  recipient_suburb: REDLYNCH
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 72720.0
+revisions:
+- ga_version_id: GA109956-V1
+  ga_id: GA109956
+  publish_date: '2020-09-16'
+  value: 360.0
+  reason: Increase in funding
+- ga_version_id: GA109956-V2
+  ga_id: GA109956
+  publish_date: '2021-02-26'
+  value: 26280.0
+  reason: Increase in funding
+- ga_version_id: GA109956-V3
+  ga_id: GA109956
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

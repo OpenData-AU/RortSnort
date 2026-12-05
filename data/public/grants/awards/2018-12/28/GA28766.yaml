@@ -1,0 +1,54 @@
+award:
+  ga_id: GA28766
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Phylogenetic methods for genome surveillance of microbial pathogens
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO896
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop phylogenetic approaches to harness the potential
+    evolution of bacterial and virus pathogens data and to improve early detection
+    of infectious outbreaks. Genome surveillance programs consist in routine sequencing
+    of particular organisms to track their evolution over time. Such programs currently
+    exist for important bacterial and virus pathogens. This project expects to develop
+    computational methods to improve our understanding of pathogen outbreak emergence
+    and infectious spread using genome data. This project will expand our knowledge
+    base and research capability in the evolution and epidemiology of infectious agents,
+    and aid in the prevention and control strategies of infectious disease benefiting
+    the research priorities of food and health.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 382656.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA28766-V1
+  ga_id: GA28766
+  publish_date: '2020-04-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28766-V2
+  ga_id: GA28766
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28766-V3
+  ga_id: GA28766
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28766-V4
+  ga_id: GA28766
+  publish_date: '2022-04-29'
+  value: null
+  reason: Variation to Grant

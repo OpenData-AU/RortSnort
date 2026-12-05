@@ -1,0 +1,63 @@
+award:
+  ga_id: GA54721
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Real-time phylogenetics for food-borne outbreak surveillance
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO887
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project aims to introduce, for the first time, real-time evolutionary
+    analysis of agricultural pathogens so that outbreaks affecting crops and the food
+    supply can be managed precisely and rapidly. An expert team will implement a large-scale
+    data analytics framework in user-friendly software that integrates Australian
+    infectious disease genomics data with global data. Underpinning this work are
+    new theory and algorithms that apply Sequential Monte Carlo to update phylogenetic
+    analyses continuously as new data arrives. Expected outcomes include new knowledge
+    of statistical algorithms for evolutionary analysis, relevant to biological disciplines
+    beyond infectious disease; and enhanced capacity for infectious disease analysis.
+  approval_date: '2019-07-05'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-05'
+  end_date: '2022-06-30'
+  value: 496349.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA54721-V1
+  ga_id: GA54721
+  publish_date: '2020-04-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA54721-V2
+  ga_id: GA54721
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA54721-V3
+  ga_id: GA54721
+  publish_date: '2021-10-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA54721-V4
+  ga_id: GA54721
+  publish_date: '2022-09-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA54721-V5
+  ga_id: GA54721
+  publish_date: '2023-10-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA54721-V6
+  ga_id: GA54721
+  publish_date: '2025-09-09'
+  value: null
+  reason: Variation to Grant

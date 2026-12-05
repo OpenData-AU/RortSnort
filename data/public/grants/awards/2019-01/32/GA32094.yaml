@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32094
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 219450.0
+  variation_value: 229984.92
+  recipient_name: Hunter Volunteer Centre Inc
+  recipient_abn: '66410172911'
+  recipient_suburb: MAYFIELD
+  recipient_postcode: '2303'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 449434.92000000004
+revisions:
+- ga_version_id: GA32094-V1
+  ga_id: GA32094
+  publish_date: '2020-08-26'
+  value: 43890.0
+  reason: Increase in funding
+- ga_version_id: GA32094-V2
+  ga_id: GA32094
+  publish_date: '2021-04-12'
+  value: 92150.52
+  reason: Increase in funding
+- ga_version_id: GA32094-V3
+  ga_id: GA32094
+  publish_date: '2021-05-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32094-V4
+  ga_id: GA32094
+  publish_date: '2022-05-04'
+  value: 90475.0
+  reason: Increase in funding
+- ga_version_id: GA32094-V5
+  ga_id: GA32094
+  publish_date: '2022-06-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32094-V6
+  ga_id: GA32094
+  publish_date: '2023-06-30'
+  value: 3469.4
+  reason: Increase in funding

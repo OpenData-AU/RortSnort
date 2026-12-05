@@ -1,0 +1,35 @@
+award:
+  ga_id: GA107048
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 264720.0
+  variation_value: 132360.0
+  recipient_name: Mercy Health and Aged Care Central Queensland Limited
+  recipient_abn: '34096724033'
+  recipient_suburb: ROCKHAMPTON
+  recipient_postcode: '4700'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 397080.0
+revisions:
+- ga_version_id: GA107048-V1
+  ga_id: GA107048
+  publish_date: '2021-02-11'
+  value: 132360.0
+  reason: Increase in funding
+- ga_version_id: GA107048-V2
+  ga_id: GA107048
+  publish_date: '2021-05-12'
+  value: null
+  reason: Change to End Date

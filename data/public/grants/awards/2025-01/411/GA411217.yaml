@@ -1,0 +1,39 @@
+award:
+  ga_id: GA411217
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: New mathematical models for brain tissue microstructure imaging
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: Diffusion MRI is a modern workhorse for neuroscientists to non-invasively
+    study the brain. However, the mechanism underlying diffusion MRI signal formation,
+    due to the movement of water molecules in complex brain tissue, is still unclear.
+    This project aims to develop the next generation mathematical framework to interpret
+    and model diffusion-weighted MRI signals, surpassing the capability of conventional
+    mathematical models. Expected outcomes include novel mathematical and computational
+    approaches enabling more sensitive and specific imaging markers for characterising
+    brain tissue microstructure. The mathematical tools developed will advance the
+    state of the art in diffusion MRI data analysis and benefit both researchers and
+    clinicians.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 592000.0
+  variation_value: null
+  recipient_name: Queensland University of Technology
+  recipient_abn: '83791724622'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: null
+revisions:
+- ga_version_id: GA411217-V1
+  ga_id: GA411217
+  publish_date: '2025-11-11'
+  value: null
+  reason: Variation to Grant

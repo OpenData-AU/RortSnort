@@ -1,0 +1,40 @@
+award:
+  ga_id: GA174860
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 34201.62
+  variation_value: 17100.82
+  recipient_name: Pinarc Disability Support Inc.
+  recipient_abn: '42761925547'
+  recipient_suburb: ALFREDTON
+  recipient_postcode: '3350'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 51302.44
+revisions:
+- ga_version_id: GA174860-V1
+  ga_id: GA174860
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174860-V2
+  ga_id: GA174860
+  publish_date: '2022-10-19'
+  value: 17100.82
+  reason: Increase in funding
+- ga_version_id: GA174860-V3
+  ga_id: GA174860
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date

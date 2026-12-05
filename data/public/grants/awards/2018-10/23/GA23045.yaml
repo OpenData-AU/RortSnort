@@ -1,0 +1,40 @@
+award:
+  ga_id: GA23045
+  uuid: null
+  agency: Department of Social Services
+  program: National Disability Advocacy Program
+  sub_program: National Disability Advocacy Program
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: National Disability Advocacy Program
+  approval_date: '2018-07-19'
+  publish_date: '2018-10-12'
+  start_date: '2018-09-27'
+  end_date: '2020-06-30'
+  value: 1052262.2
+  variation_value: null
+  recipient_name: TASC National Limited
+  recipient_abn: '14611777087'
+  recipient_suburb: SOUTH TOOWOOMBA
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA23045-V1
+  ga_id: GA23045
+  publish_date: '2020-06-29'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA23045-V2
+  ga_id: GA23045
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA23045-V3
+  ga_id: GA23045
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding

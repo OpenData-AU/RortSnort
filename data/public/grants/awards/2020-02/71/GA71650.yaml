@@ -1,0 +1,45 @@
+award:
+  ga_id: GA71650
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Rural Generalist Pathway
+  sub_program: National Rural Generalist Pathway
+  category: Public Health Services
+  go_id: GO2742
+  selection_process: Closed Non-Competitive
+  purpose: National Rural Generalist Pathway
+  approval_date: '2019-12-04'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-06'
+  end_date: '2021-12-30'
+  value: 1100000.0
+  variation_value: null
+  recipient_name: Australian College of Rural and Remote Medicine
+  recipient_abn: '12078081848'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA71650-V1
+  ga_id: GA71650
+  publish_date: '2021-05-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71650-V2
+  ga_id: GA71650
+  publish_date: '2022-11-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71650-V3
+  ga_id: GA71650
+  publish_date: '2023-12-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71650-V4
+  ga_id: GA71650
+  publish_date: '2024-12-05'
+  value: null
+  reason: Change to End Date

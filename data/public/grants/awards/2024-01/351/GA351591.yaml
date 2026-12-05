@@ -1,0 +1,50 @@
+award:
+  ga_id: GA351591
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 944917.93
+  variation_value: -92775.13
+  recipient_name: Deaf Services Limited
+  recipient_abn: '62118664298'
+  recipient_suburb: SOUTH BRISBANE
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 852142.8
+revisions:
+- ga_version_id: GA351591-V1
+  ga_id: GA351591
+  publish_date: '2024-08-20'
+  value: 3591.97
+  reason: Increase in funding
+- ga_version_id: GA351591-V2
+  ga_id: GA351591
+  publish_date: '2024-12-05'
+  value: -42483.48
+  reason: Decrease in funding
+- ga_version_id: GA351591-V3
+  ga_id: GA351591
+  publish_date: '2024-12-19'
+  value: -27264.26
+  reason: Decrease in funding
+- ga_version_id: GA351591-V4
+  ga_id: GA351591
+  publish_date: '2025-09-15'
+  value: 12599.83
+  reason: Increase in funding
+- ga_version_id: GA351591-V5
+  ga_id: GA351591
+  publish_date: '2025-12-11'
+  value: -39219.19
+  reason: Decrease in funding

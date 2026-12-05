@@ -1,0 +1,65 @@
+award:
+  ga_id: GA266377
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2022-06-23'
+  publish_date: '2022-08-31'
+  start_date: '2022-08-23'
+  end_date: '2022-12-31'
+  value: 124874.52
+  variation_value: 1118098.8900000001
+  recipient_name: ResicareSA Pty Ltd
+  recipient_abn: null
+  recipient_suburb: MODBURY
+  recipient_postcode: '5092'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1242973.4100000001
+revisions:
+- ga_version_id: GA266377-V1
+  ga_id: GA266377
+  publish_date: '2022-12-07'
+  value: 311831.33
+  reason: Increase in funding
+- ga_version_id: GA266377-V2
+  ga_id: GA266377
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA266377-V3
+  ga_id: GA266377
+  publish_date: '2022-12-21'
+  value: 239407.24
+  reason: Increase in funding
+- ga_version_id: GA266377-V4
+  ga_id: GA266377
+  publish_date: '2023-02-10'
+  value: 187381.57
+  reason: Increase in funding
+- ga_version_id: GA266377-V5
+  ga_id: GA266377
+  publish_date: '2023-04-05'
+  value: 194707.11
+  reason: Increase in funding
+- ga_version_id: GA266377-V6
+  ga_id: GA266377
+  publish_date: '2023-06-09'
+  value: 21398.99
+  reason: Increase in funding
+- ga_version_id: GA266377-V7
+  ga_id: GA266377
+  publish_date: '2023-07-04'
+  value: -21398.99
+  reason: Decrease in funding
+- ga_version_id: GA266377-V8
+  ga_id: GA266377
+  publish_date: '2023-10-03'
+  value: 184771.64
+  reason: Increase in funding

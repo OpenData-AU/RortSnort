@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92178
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 81920.0
+  variation_value: 40960.0
+  recipient_name: Prom Country Aged Care Inc.
+  recipient_abn: '95527897647'
+  recipient_suburb: FOSTER
+  recipient_postcode: '3960'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 122880.0
+revisions:
+- ga_version_id: GA92178-V1
+  ga_id: GA92178
+  publish_date: '2021-02-11'
+  value: 40960.0
+  reason: Increase in funding
+- ga_version_id: GA92178-V2
+  ga_id: GA92178
+  publish_date: '2021-03-16'
+  value: null
+  reason: Change to End Date

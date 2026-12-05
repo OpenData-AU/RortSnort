@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486782
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Sector Support and Development
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-06-30'
+  value: 598316.26
+  variation_value: 598316.25
+  recipient_name: Carers NSW Limited
+  recipient_abn: '45461578851'
+  recipient_suburb: NORTH SYDNEY
+  recipient_postcode: '2060'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1196632.51
+revisions:
+- ga_version_id: GA486782-V1
+  ga_id: GA486782
+  publish_date: '2026-08-19'
+  value: 598316.25
+  reason: Change to End Date

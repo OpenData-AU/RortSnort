@@ -1,0 +1,36 @@
+award:
+  ga_id: GA76307
+  uuid: null
+  agency: Department of Defence
+  program: Centre for Defence Industry Capability Program
+  sub_program: Capability Improvement Grant
+  category: Defence
+  go_id: GO224
+  selection_process: Open Non-competitive
+  purpose: A Capability Improvement Grant was awarded to undertake strategic production
+    and operational improvements.
+  approval_date: '2020-03-27'
+  publish_date: '2020-05-05'
+  start_date: '2020-04-15'
+  end_date: '2021-03-29'
+  value: 47789.0
+  variation_value: null
+  recipient_name: Origin Engineering Pty Ltd
+  recipient_abn: '24109759382'
+  recipient_suburb: Welshpool
+  recipient_postcode: '6106'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6106
+  total_value: null
+revisions:
+- ga_version_id: GA76307-V1
+  ga_id: GA76307
+  publish_date: '2020-05-12'
+  value: null
+  reason: Correction amount
+- ga_version_id: GA76307-V2
+  ga_id: GA76307
+  publish_date: '2020-05-26'
+  value: null
+  reason: Correction date

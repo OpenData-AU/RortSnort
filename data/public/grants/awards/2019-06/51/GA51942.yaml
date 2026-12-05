@@ -1,0 +1,88 @@
+award:
+  ga_id: GA51942
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-29'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-22'
+  end_date: '2020-06-30'
+  value: 227363.36
+  variation_value: 1873801.6
+  recipient_name: Calvary Home Care Services Limited
+  recipient_abn: '44118225559'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2101164.96
+revisions:
+- ga_version_id: GA51942-V1
+  ga_id: GA51942
+  publish_date: '2019-07-31'
+  value: -34104.5
+  reason: Decrease in funding
+- ga_version_id: GA51942-V10
+  ga_id: GA51942
+  publish_date: '2023-05-16'
+  value: 191644.36
+  reason: Increase in funding
+- ga_version_id: GA51942-V11
+  ga_id: GA51942
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51942-V12
+  ga_id: GA51942
+  publish_date: '2024-09-13'
+  value: 332168.9
+  reason: Change to End Date
+- ga_version_id: GA51942-V2
+  ga_id: GA51942
+  publish_date: '2019-08-09'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA51942-V3
+  ga_id: GA51942
+  publish_date: '2019-11-18'
+  value: 2898.88
+  reason: Increase in funding
+- ga_version_id: GA51942-V4
+  ga_id: GA51942
+  publish_date: '2020-03-19'
+  value: 904382.0
+  reason: Increase in funding
+- ga_version_id: GA51942-V5
+  ga_id: GA51942
+  publish_date: '2020-04-20'
+  value: 19226.15
+  reason: Increase in funding
+- ga_version_id: GA51942-V6
+  ga_id: GA51942
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51942-V7
+  ga_id: GA51942
+  publish_date: '2020-09-22'
+  value: 49775.03
+  reason: Increase in funding
+- ga_version_id: GA51942-V8
+  ga_id: GA51942
+  publish_date: '2022-05-24'
+  value: 407810.78
+  reason: Increase in funding
+- ga_version_id: GA51942-V9
+  ga_id: GA51942
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA35665
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Community Care
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2018-06-18'
+  publish_date: '2019-03-13'
+  start_date: '2018-07-02'
+  end_date: '2019-11-30'
+  value: 25942.0
+  variation_value: null
+  recipient_name: Pinnaroo Returned and Services League Sub Branch
+  recipient_abn: '94602409267'
+  recipient_suburb: PINNAROO
+  recipient_postcode: '5304'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA35665-V1
+  ga_id: GA35665
+  publish_date: '2019-04-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA35665-V2
+  ga_id: GA35665
+  publish_date: '2019-06-21'
+  value: null
+  reason: Change to Start Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA71629
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2019-07-01'
+  publish_date: '2020-02-25'
+  start_date: '2019-12-24'
+  end_date: '2020-06-30'
+  value: 29862.6
+  variation_value: 13921.14
+  recipient_name: Help at Home Incorporated
+  recipient_abn: '83377896070'
+  recipient_suburb: MAYLANDS
+  recipient_postcode: '5069'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 43783.74
+revisions:
+- ga_version_id: GA71629-V1
+  ga_id: GA71629
+  publish_date: '2020-04-23'
+  value: 13921.14
+  reason: Increase in funding
+- ga_version_id: GA71629-V2
+  ga_id: GA71629
+  publish_date: '2020-05-13'
+  value: null
+  reason: Change to End Date

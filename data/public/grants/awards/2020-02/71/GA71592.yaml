@@ -1,0 +1,35 @@
+award:
+  ga_id: GA71592
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2020-01-10'
+  publish_date: '2020-02-25'
+  start_date: '2020-02-03'
+  end_date: '2024-06-30'
+  value: 4028530.0
+  variation_value: -43508.44
+  recipient_name: Wintringham
+  recipient_abn: '97007293478'
+  recipient_suburb: FLEMINGTON
+  recipient_postcode: '3031'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3985021.56
+revisions:
+- ga_version_id: GA71592-V1
+  ga_id: GA71592
+  publish_date: '2020-05-25'
+  value: -225390.0
+  reason: Decrease in funding
+- ga_version_id: GA71592-V2
+  ga_id: GA71592
+  publish_date: '2024-03-28'
+  value: 181881.56
+  reason: Increase in funding

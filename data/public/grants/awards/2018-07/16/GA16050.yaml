@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16050
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 6349577.3
+  variation_value: 1615209.2
+  recipient_name: Miwatj Health Aboriginal Corporation
+  recipient_abn: '96843428729'
+  recipient_suburb: NHULUNBUY
+  recipient_postcode: 0881
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7964786.5
+revisions:
+- ga_version_id: GA16050-V1
+  ga_id: GA16050
+  publish_date: '2022-05-26'
+  value: 1615209.2
+  reason: Increase in funding
+- ga_version_id: GA16050-V2
+  ga_id: GA16050
+  publish_date: '2022-06-29'
+  value: null
+  reason: Change to End Date

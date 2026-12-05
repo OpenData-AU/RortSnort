@@ -1,0 +1,39 @@
+award:
+  ga_id: GA521143
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Accelerating Bayesian Computations with Generative Diffusion Models
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7575
+  selection_process: Targeted or Restricted Competitive
+  purpose: In many real-world situations it is necessary to make decisions based on
+    uncertain outcomes. The bottleneck however is executing the highly complex calculations
+    to find the possible outcomes and their probabilities, as it entails interrogating
+    scientific models with thousands of variables. This project will develop a new
+    computational approach for rapid and accurate prediction for highly-granular real-world
+    scientific models. To do so, it will exploit state-of-the-art diffusion based
+    generative models, which are immensely effective in similar highly granular image
+    generation tasks. This project will then address a decision problem of national
+    importance, namely optimising flight paths for drone-based early detection of
+    bushfires.
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-09'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 607109.0
+  variation_value: null
+  recipient_name: University of Wollongong
+  recipient_abn: '61060567686'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2522'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2522
+  total_value: null
+revisions:
+- ga_version_id: GA521143-V1
+  ga_id: GA521143
+  publish_date: '2026-10-01'
+  value: null
+  reason: Variation to Grant

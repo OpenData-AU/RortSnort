@@ -1,0 +1,45 @@
+award:
+  ga_id: GA117483
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Youth Service Delivery
+  sub_program: PHN Youth Service Delivery
+  category: Public Health Services
+  go_id: GO3462
+  selection_process: Targeted or Restricted Competitive
+  purpose: PHN Youth Service Delivery
+  approval_date: '2020-06-11'
+  publish_date: '2020-08-31'
+  start_date: '2020-08-26'
+  end_date: '2023-06-30'
+  value: 1299501.1
+  variation_value: 3565170.3200000003
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4864671.42
+revisions:
+- ga_version_id: GA117483-V1
+  ga_id: GA117483
+  publish_date: '2021-07-19'
+  value: 2592294.74
+  reason: Increase in funding
+- ga_version_id: GA117483-V2
+  ga_id: GA117483
+  publish_date: '2021-08-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA117483-V3
+  ga_id: GA117483
+  publish_date: '2022-12-11'
+  value: 972875.58
+  reason: Increase in funding
+- ga_version_id: GA117483-V4
+  ga_id: GA117483
+  publish_date: '2023-03-02'
+  value: null
+  reason: Change to End Date

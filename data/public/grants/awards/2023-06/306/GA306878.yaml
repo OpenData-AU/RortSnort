@@ -1,0 +1,38 @@
+award:
+  ga_id: GA306878
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2023-06-09'
+  start_date: '2023-05-22'
+  end_date: '2024-07-31'
+  value: 123123.0
+  variation_value: 65270.21
+  recipient_name: Ku-Ring-Gai Neighbourhood Centre Ltd
+  recipient_abn: '22874067312'
+  recipient_suburb: ST IVES
+  recipient_postcode: '2075'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 188393.21
+revisions:
+- ga_version_id: GA306878-V1
+  ga_id: GA306878
+  publish_date: '2024-05-17'
+  value: 65270.21
+  reason: Increase in funding
+- ga_version_id: GA306878-V2
+  ga_id: GA306878
+  publish_date: '2024-05-31'
+  value: null
+  reason: Change to End Date

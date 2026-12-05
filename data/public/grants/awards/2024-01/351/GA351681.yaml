@@ -1,0 +1,40 @@
+award:
+  ga_id: GA351681
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 885413.35
+  variation_value: -23527.949999999997
+  recipient_name: Cooinda-Terang Inc.
+  recipient_abn: '76787282761'
+  recipient_suburb: TERANG
+  recipient_postcode: '3264'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 861885.4
+revisions:
+- ga_version_id: GA351681-V1
+  ga_id: GA351681
+  publish_date: '2024-08-20'
+  value: 20038.57
+  reason: Increase in funding
+- ga_version_id: GA351681-V2
+  ga_id: GA351681
+  publish_date: '2025-09-04'
+  value: 12462.9
+  reason: Increase in funding
+- ga_version_id: GA351681-V3
+  ga_id: GA351681
+  publish_date: '2026-03-19'
+  value: -56029.42
+  reason: Decrease in funding

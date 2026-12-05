@@ -1,0 +1,33 @@
+award:
+  ga_id: GA5015
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 299371.29
+  variation_value: 499540.93
+  recipient_name: Annecto Inc.
+  recipient_abn: '69045491808'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 798912.22
+revisions:
+- ga_version_id: GA5015-V1
+  ga_id: GA5015
+  publish_date: '2020-08-26'
+  value: 499540.93
+  reason: Change to End Date

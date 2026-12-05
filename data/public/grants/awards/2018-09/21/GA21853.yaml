@@ -1,0 +1,30 @@
+award:
+  ga_id: GA21853
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health National Jobs Creation Package
+  sub_program: National Jobs Creation Package
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Open Competitive
+  purpose: National Jobs Creation Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-18'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 80386.88
+  variation_value: 81512.3
+  recipient_name: Pika Wiya Health Service Aboriginal Corporation
+  recipient_abn: '81986001126'
+  recipient_suburb: PORT AUGUSTA
+  recipient_postcode: '5700'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 161899.18
+revisions:
+- ga_version_id: GA21853-V1
+  ga_id: GA21853
+  publish_date: '2020-08-26'
+  value: 81512.3
+  reason: Change to End Date

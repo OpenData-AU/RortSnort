@@ -1,0 +1,45 @@
+award:
+  ga_id: GA202260
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-18'
+  start_date: '2021-11-17'
+  end_date: '2022-12-31'
+  value: 738773.32
+  variation_value: 652607.64
+  recipient_name: Orange City Council
+  recipient_abn: '85985402386'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1391380.96
+revisions:
+- ga_version_id: GA202260-V1
+  ga_id: GA202260
+  publish_date: '2022-08-15'
+  value: 14897.28
+  reason: Increase in funding
+- ga_version_id: GA202260-V2
+  ga_id: GA202260
+  publish_date: '2022-10-19'
+  value: 621381.96
+  reason: Increase in funding
+- ga_version_id: GA202260-V3
+  ga_id: GA202260
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202260-V4
+  ga_id: GA202260
+  publish_date: '2023-07-31'
+  value: 16328.4
+  reason: Increase in funding

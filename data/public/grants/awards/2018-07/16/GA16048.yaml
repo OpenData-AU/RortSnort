@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16048
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 7215826.2
+  variation_value: 1835647.0
+  recipient_name: Aboriginal Health Council Of South Australia Limited
+  recipient_abn: '89287854542'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9051473.2
+revisions:
+- ga_version_id: GA16048-V1
+  ga_id: GA16048
+  publish_date: '2022-04-26'
+  value: 1835647.0
+  reason: Increase in funding
+- ga_version_id: GA16048-V2
+  ga_id: GA16048
+  publish_date: '2022-06-28'
+  value: null
+  reason: Change to End Date

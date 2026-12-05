@@ -1,0 +1,48 @@
+award:
+  ga_id: GA68322
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Australian Antarctic Science Program 2018-19
+  sub_program: Microstructure and rheological changes in experimentally deformed ice
+    from the Law Dome, Antarctica
+  category: Natural Resources - Conservation and Protection
+  go_id: GO1539
+  selection_process: Targeted or Restricted Competitive
+  purpose: Laboratory experiments, using ice from Law Dome ice cores, will replicate
+    the microstructural changes previously identified in fast flowing ice streams.
+    We will systematically measure the effects of deformation on natural polycrystalline
+    ice and compare this to patterns observed in ice cores. Using a fabric analyser
+    microscope we are able to continuously record stress, strain distributions, crystallographic
+    preferred orientation(CPO)and grain size evolution at incremental strain steps
+    up to 50% shortening. Such data sets have the advantage that they allow for the
+    continuous assessment of the relationships between the changing microstructure,
+    CPO and rheology in a material that traditionally has only been experimentally
+    deformed to <20% shortening. Comparisons will also be made to neutron diffraction
+    observations obtained from synthetic ice experimentally deformed at ANSTO. Results
+    will significantly advance our understanding of constraints on strain localization
+    in dynamic ice systems.
+  approval_date: '2019-09-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-02'
+  end_date: '2022-12-31'
+  value: 13800.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: Clayton
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA68322-V1
+  ga_id: GA68322
+  publish_date: '2022-01-17'
+  value: null
+  reason: Completion date has been extended.
+- ga_version_id: GA68322-V2
+  ga_id: GA68322
+  publish_date: '2026-01-19'
+  value: null
+  reason: Extending end date

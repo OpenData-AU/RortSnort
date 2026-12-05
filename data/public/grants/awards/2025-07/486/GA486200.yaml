@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486200
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 50695.37
+  variation_value: 2369.88
+  recipient_name: Tabulam and Templer Homes for the Aged Inc.
+  recipient_abn: '45949886423'
+  recipient_suburb: BAYSWATER
+  recipient_postcode: '3153'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 53065.25
+revisions:
+- ga_version_id: GA486200-V1
+  ga_id: GA486200
+  publish_date: '2025-11-21'
+  value: 1071.58
+  reason: Increase in funding
+- ga_version_id: GA486200-V2
+  ga_id: GA486200
+  publish_date: '2026-09-02'
+  value: 555.85
+  reason: Increase in funding
+- ga_version_id: GA486200-V3
+  ga_id: GA486200
+  publish_date: '2026-11-27'
+  value: 742.45
+  reason: Increase in funding

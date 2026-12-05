@@ -1,0 +1,31 @@
+award:
+  ga_id: GA531157
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2026-01-09'
+  publish_date: '2026-01-16'
+  start_date: '2026-01-13'
+  end_date: '2026-11-30'
+  value: 798998.97
+  variation_value: 38000.0
+  recipient_name: Arkie Early Education
+  recipient_abn: '91650992331'
+  recipient_suburb: Wahroonga
+  recipient_postcode: '2076'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 836998.97
+revisions:
+- ga_version_id: GA531157-V1
+  ga_id: GA531157
+  publish_date: '2026-09-03'
+  value: 38000.0
+  reason: Updates to Maximum Cap values

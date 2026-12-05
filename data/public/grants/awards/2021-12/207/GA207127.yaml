@@ -1,0 +1,45 @@
+award:
+  ga_id: GA207127
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-22'
+  start_date: '2021-12-21'
+  end_date: '2022-12-31'
+  value: 74315.33
+  variation_value: 63729.72
+  recipient_name: Headstart Acquired Brain Injury Service Inc
+  recipient_abn: '75057986026'
+  recipient_suburb: HAMILTON
+  recipient_postcode: '2303'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 138045.05
+revisions:
+- ga_version_id: GA207127-V1
+  ga_id: GA207127
+  publish_date: '2022-08-11'
+  value: 1171.62
+  reason: Increase in funding
+- ga_version_id: GA207127-V2
+  ga_id: GA207127
+  publish_date: '2022-10-28'
+  value: 61795.51
+  reason: Increase in funding
+- ga_version_id: GA207127-V3
+  ga_id: GA207127
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA207127-V4
+  ga_id: GA207127
+  publish_date: '2023-07-31'
+  value: 762.59
+  reason: Increase in funding

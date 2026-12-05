@@ -1,0 +1,30 @@
+award:
+  ga_id: GA505709
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AC Viability Sppt Prog Mkt Adj Program
+  sub_program: AC Viability Sppt Prog Mkt Adj Program
+  category: Aged Care
+  go_id: GO6241
+  selection_process: Closed Non-Competitive
+  purpose: Aged Care Viability Support Programs - Market Adjustment Program
+  approval_date: '2025-08-22'
+  publish_date: '2025-09-15'
+  start_date: '2025-09-05'
+  end_date: '2026-05-31'
+  value: 4950000.0
+  variation_value: null
+  recipient_name: Esperance Aged Care Facility Inc.
+  recipient_abn: '41784956769'
+  recipient_suburb: ESPERANCE
+  recipient_postcode: '6450'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA505709-V1
+  ga_id: GA505709
+  publish_date: '2026-05-14'
+  value: null
+  reason: Change to End Date

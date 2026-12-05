@@ -1,0 +1,30 @@
+award:
+  ga_id: GA319641
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 1493398.5
+  variation_value: -1003967.25
+  recipient_name: Central Bayside Community Health Services Limited
+  recipient_abn: '50362120798'
+  recipient_suburb: PARKDALE
+  recipient_postcode: '3195'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 489431.25
+revisions:
+- ga_version_id: GA319641-V1
+  ga_id: GA319641
+  publish_date: '2024-08-20'
+  value: -1003967.25
+  reason: Decrease in funding

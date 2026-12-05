@@ -1,0 +1,37 @@
+award:
+  ga_id: GA508008
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Commonwealth Financial Counselling and Financial Capability
+  sub_program: Commonwealth Financial Counselling and Financial Capability
+  category: Social Inclusion
+  go_id: GO7241
+  selection_process: Open Competitive
+  purpose: The CFCFC program provides free, confidential and non-judgmental financial
+    counselling and financial capability services, including information, advice and
+    advocacy to eligible people experiencing financial difficulty.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2030-09-30'
+  value: 904744.5
+  variation_value: 413473.3
+  recipient_name: Regional Housing Limited
+  recipient_abn: '14139284647'
+  recipient_suburb: BUNDABERG CENTRAL
+  recipient_postcode: '4670'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1318217.8
+revisions:
+- ga_version_id: GA508008-V1
+  ga_id: GA508008
+  publish_date: '2026-04-21'
+  value: 363000.0
+  reason: Increase in funding
+- ga_version_id: GA508008-V2
+  ga_id: GA508008
+  publish_date: '2026-09-25'
+  value: 50473.3
+  reason: Increase in funding

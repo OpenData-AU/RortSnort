@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487274
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 402345.5
+  variation_value: 14582.04
+  recipient_name: Sydney Multicultural Community Services Limited
+  recipient_abn: '68421560915'
+  recipient_suburb: DACEYVILLE
+  recipient_postcode: '2032'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 416927.54
+revisions:
+- ga_version_id: GA487274-V1
+  ga_id: GA487274
+  publish_date: '2026-02-04'
+  value: 8820.44
+  reason: Increase in funding
+- ga_version_id: GA487274-V2
+  ga_id: GA487274
+  publish_date: '2026-11-27'
+  value: 5761.6
+  reason: Increase in funding

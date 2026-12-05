@@ -1,0 +1,31 @@
+award:
+  ga_id: GA472431
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2024-12-02'
+  publish_date: '2025-05-09'
+  start_date: '2025-05-08'
+  end_date: '2026-11-30'
+  value: 289478.67
+  variation_value: -242310.49
+  recipient_name: KIDS CAVE ABERGLASSLYN PTY LTD
+  recipient_abn: '36668072197'
+  recipient_suburb: Aberglasslyn
+  recipient_postcode: '2320'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47168.17999999999
+revisions:
+- ga_version_id: GA472431-V1
+  ga_id: GA472431
+  publish_date: '2026-10-08'
+  value: -242310.49
+  reason: Grant Agreement Cancellation - Provider Opt Out

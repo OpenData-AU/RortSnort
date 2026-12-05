@@ -1,0 +1,53 @@
+award:
+  ga_id: GA165414
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Food Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-08'
+  publish_date: '2021-05-20'
+  start_date: '2021-05-19'
+  end_date: '2022-06-30'
+  value: 101436.93
+  variation_value: 162120.85
+  recipient_name: Anglican Care
+  recipient_abn: '94273103460'
+  recipient_suburb: BOORAGUL
+  recipient_postcode: '2284'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 263557.78
+revisions:
+- ga_version_id: GA165414-V1
+  ga_id: GA165414
+  publish_date: '2022-04-11'
+  value: 51684.34
+  reason: Increase in funding
+- ga_version_id: GA165414-V2
+  ga_id: GA165414
+  publish_date: '2022-06-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA165414-V3
+  ga_id: GA165414
+  publish_date: '2023-04-20'
+  value: 54268.55
+  reason: Increase in funding
+- ga_version_id: GA165414-V4
+  ga_id: GA165414
+  publish_date: '2023-06-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA165414-V5
+  ga_id: GA165414
+  publish_date: '2024-05-16'
+  value: 56167.96
+  reason: Change to End Date

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA51901
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPT - Streamlining GP Training
+  sub_program: AGPT - Streamlining GP Training
+  category: Public Health Services
+  go_id: GO5280
+  selection_process: Targeted or Restricted Competitive
+  purpose: Australian General Practice Training (AGPT) Program - Streamlining GP Training
+  approval_date: '2019-03-18'
+  publish_date: '2019-06-25'
+  start_date: '2019-04-08'
+  end_date: '2021-12-31'
+  value: 16923830.0
+  variation_value: 20589850.6
+  recipient_name: The Royal Australian College of General Practitioners
+  recipient_abn: '34000223807'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 37513680.6
+revisions:
+- ga_version_id: GA51901-V1
+  ga_id: GA51901
+  publish_date: '2020-01-31'
+  value: -155049.4
+  reason: Decrease in funding
+- ga_version_id: GA51901-V2
+  ga_id: GA51901
+  publish_date: '2021-12-15'
+  value: 6862900.0
+  reason: Increase in funding
+- ga_version_id: GA51901-V3
+  ga_id: GA51901
+  publish_date: '2022-01-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51901-V4
+  ga_id: GA51901
+  publish_date: '2022-06-23'
+  value: 13882000.0
+  reason: Increase in funding
+- ga_version_id: GA51901-V5
+  ga_id: GA51901
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date

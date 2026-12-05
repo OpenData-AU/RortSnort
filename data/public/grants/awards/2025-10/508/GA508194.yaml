@@ -1,0 +1,42 @@
+award:
+  ga_id: GA508194
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO7242
+  selection_process: Open Competitive
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2030-09-30'
+  value: 526009.0
+  variation_value: 55047.72
+  recipient_name: BCYF - Bethany Limited
+  recipient_abn: '98057582733'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 581056.72
+revisions:
+- ga_version_id: GA508194-V1
+  ga_id: GA508194
+  publish_date: '2026-02-25'
+  value: 26301.0
+  reason: Increase in funding
+- ga_version_id: GA508194-V2
+  ga_id: GA508194
+  publish_date: '2026-05-01'
+  value: 15780.6
+  reason: Increase in funding
+- ga_version_id: GA508194-V3
+  ga_id: GA508194
+  publish_date: '2026-09-25'
+  value: 12966.12
+  reason: Increase in funding

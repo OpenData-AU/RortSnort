@@ -1,0 +1,53 @@
+award:
+  ga_id: GA64649
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Adversarial Learning of Hybrid Representation
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to design and implement a foundational deep representation
+    learning framework for early detection, classification and defense of emerging
+    malware by capturing their underlying behaviours via structured and unstructured
+    heterogeneous information through hybrid representation learning, behaviour graph
+    mining, and symbolic adversarial learning to discover and defend unknown malware
+    families, thereby significantly boosting the accuracy and robustness of existing
+    classifiers and detectors. The resulting representation learning framework will
+    enhance the national security to protect user privacy, reducing the multi-million-dollar
+    loss caused by fraudulent transactions, and defending against cyber attacks.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 390000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA64649-V1
+  ga_id: GA64649
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64649-V2
+  ga_id: GA64649
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64649-V3
+  ga_id: GA64649
+  publish_date: '2023-03-29'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64649-V4
+  ga_id: GA64649
+  publish_date: '2024-05-22'
+  value: null
+  reason: Variation to Grant

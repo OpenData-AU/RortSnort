@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484059
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 434192.77
+  variation_value: 15736.25
+  recipient_name: Mentis Assist Limited
+  recipient_abn: '26026044692'
+  recipient_suburb: MORNINGTON
+  recipient_postcode: '3931'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 449929.02
+revisions:
+- ga_version_id: GA484059-V1
+  ga_id: GA484059
+  publish_date: '2026-01-28'
+  value: 9518.6
+  reason: Increase in funding
+- ga_version_id: GA484059-V2
+  ga_id: GA484059
+  publish_date: '2026-11-27'
+  value: 6217.65
+  reason: Increase in funding

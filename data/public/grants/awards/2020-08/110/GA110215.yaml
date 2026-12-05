@@ -1,0 +1,31 @@
+award:
+  ga_id: GA110215
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Saluting Their Service Commemorations Grants
+  sub_program: Saluting Their Service Commemorations
+  category: Veterans
+  go_id: GO3172
+  selection_process: Open Competitive
+  purpose: To acknowledge and commemorate the service and sacrifice of the men and
+    women who served Australia and its allies in wars, conflicts and peace operations.
+  approval_date: '2020-05-28'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-21'
+  end_date: '2021-05-27'
+  value: 5500.0
+  variation_value: null
+  recipient_name: Battle for Australia Foundation in Victoria
+  recipient_abn: '43138435444'
+  recipient_suburb: EAST HAWTHORN
+  recipient_postcode: '3123'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA110215-V1
+  ga_id: GA110215
+  publish_date: '2020-09-07'
+  value: null
+  reason: Change to End Date

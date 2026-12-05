@@ -1,0 +1,52 @@
+award:
+  ga_id: GA326009
+  uuid: null
+  agency: Department of the Treasury
+  program: TRSY Reconnect Program Funding
+  sub_program: Reconnect
+  category: Homelessness
+  go_id: GO1047
+  selection_process: Closed Non-Competitive
+  purpose: A community-based early intervention and prevention program supporting
+    young people aged 12 to 18 years (and 12 to 21 years for young people newly arrived
+    to Australia) who are homeless or at risk of homelessness and their families.
+  approval_date: '2023-04-02'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 680424.95
+  variation_value: 390706.2
+  recipient_name: Barnardos Australia
+  recipient_abn: '18068557906'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1071131.15
+revisions:
+- ga_version_id: GA326009-V1
+  ga_id: GA326009
+  publish_date: '2023-11-29'
+  value: 45916.45
+  reason: Increase in funding
+- ga_version_id: GA326009-V2
+  ga_id: GA326009
+  publish_date: '2024-11-14'
+  value: 37961.88
+  reason: Increase in funding
+- ga_version_id: GA326009-V3
+  ga_id: GA326009
+  publish_date: '2025-08-15'
+  value: 31405.85
+  reason: Increase in funding
+- ga_version_id: GA326009-V4
+  ga_id: GA326009
+  publish_date: '2026-04-14'
+  value: 256990.57
+  reason: Change to End Date
+- ga_version_id: GA326009-V5
+  ga_id: GA326009
+  publish_date: '2026-11-20'
+  value: 18431.45
+  reason: Increase in funding

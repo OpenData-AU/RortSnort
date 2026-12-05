@@ -1,0 +1,41 @@
+award:
+  ga_id: GA426545
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-02-05'
+  publish_date: '2025-02-12'
+  start_date: '2025-02-11'
+  end_date: '2026-11-30'
+  value: 13426835.43
+  variation_value: 897000.0
+  recipient_name: Helping Hands Network Proprietary Limited
+  recipient_abn: '49134154162'
+  recipient_suburb: Upper Mount Gravatt
+  recipient_postcode: '4122'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14323835.43
+revisions:
+- ga_version_id: GA426545-V1
+  ga_id: GA426545
+  publish_date: '2025-10-01'
+  value: 709000.0
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA426545-V2
+  ga_id: GA426545
+  publish_date: '2026-03-24'
+  value: 153000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA426545-V3
+  ga_id: GA426545
+  publish_date: '2026-05-28'
+  value: 35000.0
+  reason: Updates to Maximum Cap values

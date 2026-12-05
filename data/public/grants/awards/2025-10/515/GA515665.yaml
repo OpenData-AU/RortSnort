@@ -1,0 +1,41 @@
+award:
+  ga_id: GA515665
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-10-08'
+  publish_date: '2025-10-24'
+  start_date: '2025-10-23'
+  end_date: '2026-11-30'
+  value: 120000.0
+  variation_value: 1324000.0
+  recipient_name: North Star Early Education
+  recipient_abn: '58660275150'
+  recipient_suburb: South Melbourne
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1444000.0
+revisions:
+- ga_version_id: GA515665-V1
+  ga_id: GA515665
+  publish_date: '2025-12-11'
+  value: 387000.0
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA515665-V2
+  ga_id: GA515665
+  publish_date: '2026-03-23'
+  value: 235000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA515665-V3
+  ga_id: GA515665
+  publish_date: '2026-08-17'
+  value: 702000.0
+  reason: Variation to add service

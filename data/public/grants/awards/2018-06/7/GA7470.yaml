@@ -1,0 +1,31 @@
+award:
+  ga_id: GA7470
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Host Family Respite/Peer Support Respite
+  sub_program: Host Family Respite/Peer Support Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Host family respite provides a network of �host families� matched to the
+    age, interests and background of the client and their carer.
+  approval_date: '2018-02-09'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 19621.53
+  variation_value: 32740.33
+  recipient_name: Uniting Communities Incorporated
+  recipient_abn: '33174490373'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 52361.86
+revisions:
+- ga_version_id: GA7470-V1
+  ga_id: GA7470
+  publish_date: '2020-08-26'
+  value: 32740.33
+  reason: Change to End Date

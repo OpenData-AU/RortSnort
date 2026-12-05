@@ -1,0 +1,68 @@
+award:
+  ga_id: GA15679
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO2731
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 14775.62
+  variation_value: 81024.42999999998
+  recipient_name: The Deaf Society
+  recipient_abn: '21952195236'
+  recipient_suburb: PARRAMATTA
+  recipient_postcode: '2124'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 95800.04999999997
+revisions:
+- ga_version_id: GA15679-V1
+  ga_id: GA15679
+  publish_date: '2018-09-28'
+  value: 68288.79
+  reason: Increase in funding
+- ga_version_id: GA15679-V2
+  ga_id: GA15679
+  publish_date: '2019-02-26'
+  value: 1245.97
+  reason: Increase in funding
+- ga_version_id: GA15679-V3
+  ga_id: GA15679
+  publish_date: '2019-04-18'
+  value: -778.72
+  reason: Decrease in funding
+- ga_version_id: GA15679-V4
+  ga_id: GA15679
+  publish_date: '2019-05-13'
+  value: 1252.97
+  reason: Increase in funding
+- ga_version_id: GA15679-V5
+  ga_id: GA15679
+  publish_date: '2019-05-31'
+  value: -474.24
+  reason: Decrease in funding
+- ga_version_id: GA15679-V6
+  ga_id: GA15679
+  publish_date: '2020-08-26'
+  value: 88229.29
+  reason: Change to End Date
+- ga_version_id: GA15679-V7
+  ga_id: GA15679
+  publish_date: '2020-09-07'
+  value: -76739.63
+  reason: Decrease in funding
+- ga_version_id: GA15679-V8
+  ga_id: GA15679
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

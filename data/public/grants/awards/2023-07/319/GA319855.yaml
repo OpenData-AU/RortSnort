@@ -1,0 +1,33 @@
+award:
+  ga_id: GA319855
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2023-03-14'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2024-07-31'
+  value: 13860.0
+  variation_value: 73860.67
+  recipient_name: Gladstone Community Linking Agency Ltd
+  recipient_abn: '49376131348'
+  recipient_suburb: GLADSTONE
+  recipient_postcode: '4680'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 87720.67
+revisions:
+- ga_version_id: GA319855-V1
+  ga_id: GA319855
+  publish_date: '2024-05-17'
+  value: 73860.67
+  reason: Change to End Date

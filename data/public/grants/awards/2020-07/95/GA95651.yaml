@@ -1,0 +1,38 @@
+award:
+  ga_id: GA95651
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 54135.81
+  variation_value: 9624.14
+  recipient_name: Kids Learning FDC Pty Ltd
+  recipient_abn: '88154601162'
+  recipient_suburb: Ascot Vale
+  recipient_postcode: '3032'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3032
+  total_value: 63759.95
+revisions:
+- ga_version_id: GA95651-V1
+  ga_id: GA95651
+  publish_date: '2020-09-01'
+  value: 7218.11
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA95651-V2
+  ga_id: GA95651
+  publish_date: '2020-09-29'
+  value: 2406.03
+  reason: Two Week Extension Victoria

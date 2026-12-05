@@ -1,0 +1,37 @@
+award:
+  ga_id: GA56466
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Media and Communications Strategies
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO4288
+  selection_process: Closed Non-Competitive
+  purpose: Reduce the stigma around suicide and raise awareness of suicide prevention
+    through population based campaigns and web-based resources as well as reduce inappropriate
+    media coverage of suicide.
+  approval_date: '2019-03-05'
+  publish_date: '2019-07-25'
+  start_date: '2019-07-22'
+  end_date: '2021-06-30'
+  value: 880000.0
+  variation_value: 440000.0
+  recipient_name: Orygen
+  recipient_abn: '85098918686'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1320000.0
+revisions:
+- ga_version_id: GA56466-V1
+  ga_id: GA56466
+  publish_date: '2021-02-26'
+  value: 440000.0
+  reason: Increase in funding
+- ga_version_id: GA56466-V2
+  ga_id: GA56466
+  publish_date: '2021-04-22'
+  value: null
+  reason: Change to End Date

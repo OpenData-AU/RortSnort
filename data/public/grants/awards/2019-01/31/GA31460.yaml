@@ -1,0 +1,42 @@
+award:
+  ga_id: GA31460
+  uuid: null
+  agency: Department of Social Services
+  program: Microfinance
+  sub_program: Financial Resilience
+  category: Community Development
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Financial Resilience provides financially vulnerable people with access
+    to safe and affordable financial products including no interest loans, low interest
+    loans or other appropriate loans, and matched savings.
+  approval_date: '2018-09-25'
+  publish_date: '2019-01-08'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 10485642.75
+  variation_value: null
+  recipient_name: Good Shepherd Microfinance
+  recipient_abn: '36151124408'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA31460-V1
+  ga_id: GA31460
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA31460-V2
+  ga_id: GA31460
+  publish_date: '2020-12-15'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA31460-V3
+  ga_id: GA31460
+  publish_date: '2021-01-19'
+  value: null
+  reason: Decrease in funding

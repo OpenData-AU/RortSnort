@@ -1,0 +1,36 @@
+award:
+  ga_id: GA91123
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Kokoda Track Memorial Walkway
+  sub_program: Kokoda Track Memorial Walkway
+  category: Commemorative
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To provide a living memorial to all veterans who served in World War Two
+    with a particular focus on the South West Pacific area.
+  approval_date: '2020-05-07'
+  publish_date: '2020-07-04'
+  start_date: '2020-06-26'
+  end_date: '2022-06-30'
+  value: 266000.0
+  variation_value: null
+  recipient_name: Kokoda Track Memorial Walkway Limited
+  recipient_abn: '43081954592'
+  recipient_suburb: CONCORD
+  recipient_postcode: '2137'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA91123-V1
+  ga_id: GA91123
+  publish_date: '2020-12-07'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA91123-V2
+  ga_id: GA91123
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding

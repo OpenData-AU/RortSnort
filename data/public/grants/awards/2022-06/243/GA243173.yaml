@@ -1,0 +1,53 @@
+award:
+  ga_id: GA243173
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-03-01'
+  publish_date: '2022-06-02'
+  start_date: '2022-05-27'
+  end_date: '2023-07-31'
+  value: 46437.0
+  variation_value: 50389.78
+  recipient_name: Shire of Wagin
+  recipient_abn: '84132233744'
+  recipient_suburb: WAGIN
+  recipient_postcode: '6315'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 96826.78
+revisions:
+- ga_version_id: GA243173-V1
+  ga_id: GA243173
+  publish_date: '2023-03-27'
+  value: 24608.85
+  reason: Increase in funding
+- ga_version_id: GA243173-V2
+  ga_id: GA243173
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA243173-V3
+  ga_id: GA243173
+  publish_date: '2024-06-21'
+  value: 25470.16
+  reason: Increase in funding
+- ga_version_id: GA243173-V4
+  ga_id: GA243173
+  publish_date: '2024-09-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA243173-V5
+  ga_id: GA243173
+  publish_date: '2025-04-28'
+  value: 310.77
+  reason: Increase in funding

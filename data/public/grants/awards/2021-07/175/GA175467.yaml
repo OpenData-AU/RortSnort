@@ -1,0 +1,30 @@
+award:
+  ga_id: GA175467
+  uuid: null
+  agency: Department of Social Services
+  program: National Disability Conference Initiative
+  sub_program: National Disability Conference Initiative
+  category: Services for People with Disabilities
+  go_id: GO4539
+  selection_process: Open Competitive
+  purpose: National Disability Conference Initiative
+  approval_date: '2021-04-01'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2022-06-30'
+  value: 10000.0
+  variation_value: null
+  recipient_name: NeuroEmploy Pty Ltd
+  recipient_abn: '35638454985'
+  recipient_suburb: SOUTHSIDE
+  recipient_postcode: '4570'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA175467-V1
+  ga_id: GA175467
+  publish_date: '2022-05-04'
+  value: null
+  reason: Change to End Date

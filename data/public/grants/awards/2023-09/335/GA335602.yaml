@@ -1,0 +1,38 @@
+award:
+  ga_id: GA335602
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Social and Community Participation Stream Grant Round 2020-21
+  sub_program: Social and Community Participation Stream 2020-21
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The purpose of the Social and Community Participation Stream is to build
+    the capacity of the community for people with disability to participate in and
+    contribute to community life across Australia.
+  approval_date: '2021-03-08'
+  publish_date: '2023-09-14'
+  start_date: '2023-09-11'
+  end_date: '2024-11-30'
+  value: 127189.06
+  variation_value: 15192.23
+  recipient_name: The Trustees of the Roman Catholic Church for the Archdiocese of
+    Canberra and Go
+  recipient_abn: '90046512373'
+  recipient_suburb: RED HILL
+  recipient_postcode: '2603'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 142381.29
+revisions:
+- ga_version_id: GA335602-V1
+  ga_id: GA335602
+  publish_date: '2023-09-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA335602-V2
+  ga_id: GA335602
+  publish_date: '2023-10-16'
+  value: 15192.23
+  reason: Increase in funding

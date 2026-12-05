@@ -1,0 +1,35 @@
+award:
+  ga_id: GA78826
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-14'
+  end_date: '2020-10-31'
+  value: 230040.0
+  variation_value: 538185.65
+  recipient_name: Life Without Barriers
+  recipient_abn: '15101252171'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 768225.65
+revisions:
+- ga_version_id: GA78826-V1
+  ga_id: GA78826
+  publish_date: '2020-06-11'
+  value: 538185.65
+  reason: Increase in funding
+- ga_version_id: GA78826-V2
+  ga_id: GA78826
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

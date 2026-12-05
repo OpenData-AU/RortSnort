@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32215
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 192500.0
+  variation_value: 180774.65
+  recipient_name: Living Stone Foundation Inc
+  recipient_abn: '43517756699'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 373274.65
+revisions:
+- ga_version_id: GA32215-V1
+  ga_id: GA32215
+  publish_date: '2021-04-12'
+  value: 80833.8
+  reason: Increase in funding
+- ga_version_id: GA32215-V2
+  ga_id: GA32215
+  publish_date: '2021-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32215-V3
+  ga_id: GA32215
+  publish_date: '2022-05-02'
+  value: 96250.0
+  reason: Increase in funding
+- ga_version_id: GA32215-V4
+  ga_id: GA32215
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32215-V5
+  ga_id: GA32215
+  publish_date: '2023-07-07'
+  value: 3690.85
+  reason: Increase in funding

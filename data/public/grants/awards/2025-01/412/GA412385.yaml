@@ -1,0 +1,36 @@
+award:
+  ga_id: GA412385
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Natural Heritage Trust Indigenous Protected Areas - Round 1
+  sub_program: Natural Heritage Trust Indigenous Protected Areas - Round 1
+  category: Natural Resources - Conservation and Protection
+  go_id: GO6357
+  selection_process: Closed Non-Competitive
+  purpose: To strengthen the conservation and protection of Australia's environmental
+    and cultural values through establishing and managing Indigenous Protected Areas
+  approval_date: '2024-04-29'
+  publish_date: '2025-01-10'
+  start_date: '2025-01-09'
+  end_date: '2028-06-30'
+  value: 2231959.4
+  variation_value: -776381.3999999999
+  recipient_name: Northern Land Council
+  recipient_abn: '56327515336'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1455578.0
+revisions:
+- ga_version_id: GA412385-V1
+  ga_id: GA412385
+  publish_date: '2025-06-24'
+  value: 178105.8
+  reason: Funding total decreased as IPA project is GST exclusive
+- ga_version_id: GA412385-V2
+  ga_id: GA412385
+  publish_date: '2026-08-05'
+  value: -954487.2
+  reason: Decrease in funding

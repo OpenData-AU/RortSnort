@@ -1,0 +1,61 @@
+award:
+  ga_id: GA34256
+  uuid: null
+  agency: Department of Social Services
+  program: Problem Gambling
+  sub_program: Problem Gambling
+  category: Community Development
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: To offer targeted assistance for the delivery of financial counselling
+    to support people affected by problem gambling.
+  approval_date: '2018-09-25'
+  publish_date: '2019-02-25'
+  start_date: '2019-02-12'
+  end_date: '2020-06-30'
+  value: 176808.5
+  variation_value: -94403.61
+  recipient_name: Latrobe Community Health Service Limited
+  recipient_abn: '74136502022'
+  recipient_suburb: MORWELL
+  recipient_postcode: '3840'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 82404.89
+revisions:
+- ga_version_id: GA34256-V1
+  ga_id: GA34256
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA34256-V2
+  ga_id: GA34256
+  publish_date: '2020-12-15'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA34256-V3
+  ga_id: GA34256
+  publish_date: '2021-03-22'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA34256-V4
+  ga_id: GA34256
+  publish_date: '2021-04-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA34256-V5
+  ga_id: GA34256
+  publish_date: '2022-02-01'
+  value: 2666.32
+  reason: Increase in funding
+- ga_version_id: GA34256-V6
+  ga_id: GA34256
+  publish_date: '2023-02-10'
+  value: -61264.5
+  reason: Decrease in funding
+- ga_version_id: GA34256-V7
+  ga_id: GA34256
+  publish_date: '2023-08-01'
+  value: -35805.43
+  reason: Decrease in funding

@@ -1,0 +1,44 @@
+award:
+  ga_id: GA397721
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: DHDA Information Linkages and Capacity Building - Individual Capacity Building
+    2024-25
+  sub_program: Information, Linkages and Capacity Building - Individual Capacity Building
+    2024-25
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: ICB seeks to enable access to services activities such as peer support
+    and self-advocacy, mentoring and  other skills building for people with disability,
+    carers and families.
+  approval_date: '2024-07-17'
+  publish_date: '2024-09-26'
+  start_date: '2024-09-10'
+  end_date: '2025-06-30'
+  value: 475200.0
+  variation_value: 306599.04
+  recipient_name: South West Autism Network Inc.
+  recipient_abn: '60399882817'
+  recipient_suburb: WEST BUSSELTON
+  recipient_postcode: '6280'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 781799.04
+revisions:
+- ga_version_id: GA397721-V1
+  ga_id: GA397721
+  publish_date: '2025-07-08'
+  value: 475200.0
+  reason: Change to End Date
+- ga_version_id: GA397721-V2
+  ga_id: GA397721
+  publish_date: '2025-09-17'
+  value: 21479.04
+  reason: Increase in funding
+- ga_version_id: GA397721-V3
+  ga_id: GA397721
+  publish_date: '2026-01-21'
+  value: -190080.0
+  reason: Decrease in funding

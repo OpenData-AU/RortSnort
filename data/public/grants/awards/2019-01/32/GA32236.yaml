@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32236
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 38500.0
+  variation_value: 36154.92
+  recipient_name: Footprints in Brisbane Inc.
+  recipient_abn: '15100277492'
+  recipient_suburb: FORTITUDE VALLEY
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 74654.92
+revisions:
+- ga_version_id: GA32236-V1
+  ga_id: GA32236
+  publish_date: '2021-04-12'
+  value: 16166.76
+  reason: Increase in funding
+- ga_version_id: GA32236-V2
+  ga_id: GA32236
+  publish_date: '2021-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32236-V3
+  ga_id: GA32236
+  publish_date: '2022-05-03'
+  value: 19250.0
+  reason: Increase in funding
+- ga_version_id: GA32236-V4
+  ga_id: GA32236
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32236-V5
+  ga_id: GA32236
+  publish_date: '2023-07-07'
+  value: 738.16
+  reason: Increase in funding

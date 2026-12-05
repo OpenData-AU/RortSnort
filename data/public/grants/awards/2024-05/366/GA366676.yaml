@@ -1,0 +1,35 @@
+award:
+  ga_id: GA366676
+  uuid: null
+  agency: Department of Social Services
+  program: Social Enterprise Development Initiative
+  sub_program: Social Enterprise Development Initiative
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Social Enterprise Development Initiative
+  approval_date: '2024-02-12'
+  publish_date: '2024-05-06'
+  start_date: '2024-05-04'
+  end_date: '2026-06-30'
+  value: 3300000.0
+  variation_value: 931700.0
+  recipient_name: Social Enterprise Australia Ltd
+  recipient_abn: '33657619139'
+  recipient_suburb: MILLERS POINT
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4231700.0
+revisions:
+- ga_version_id: GA366676-V1
+  ga_id: GA366676
+  publish_date: '2025-01-30'
+  value: 436700.0
+  reason: Increase in funding
+- ga_version_id: GA366676-V2
+  ga_id: GA366676
+  publish_date: '2026-06-03'
+  value: 495000.0
+  reason: Change to End Date

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA380109
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Ntnl Cancer Nursing and Nvgtn Prog
+  sub_program: National Cancer Nursing and Navigation Program
+  category: Cancer
+  go_id: GO6807
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding to support grant agreements to deliver the National
+    Cancer Nursing and Navigation Program.
+  approval_date: '2024-03-19'
+  publish_date: '2024-06-11'
+  start_date: '2024-06-04'
+  end_date: '2027-06-30'
+  value: 55575300.0
+  variation_value: 2548700.0
+  recipient_name: McGrath Foundation Ltd
+  recipient_abn: '23115566624'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 58124000.0
+revisions:
+- ga_version_id: GA380109-V1
+  ga_id: GA380109
+  publish_date: '2024-09-15'
+  value: 18700.0
+  reason: Increase in funding
+- ga_version_id: GA380109-V2
+  ga_id: GA380109
+  publish_date: '2025-03-19'
+  value: 2530000.0
+  reason: Increase in funding

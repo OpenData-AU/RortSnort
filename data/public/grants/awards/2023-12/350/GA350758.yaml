@@ -1,0 +1,43 @@
+award:
+  ga_id: GA350758
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 3D Diffusion Models for Generating and Understanding 3D Scenes
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: Diffusion models, such as DALL-E2 and Imagen, have achieved remarkable
+    success in generating photorealistic images and hold promise to solve long-standing
+    computer vision problems. However, 3D scene generation remains unexplored. This
+    research project aims to bridge the gap by developing 3D diffusion models capable
+    of generating complete 3D scenes. This will advance our theoretical understanding
+    of diffusion in complex 3D environments and open up new possibilities for applications
+    in fields such as virtual reality, architecture, and city planning. The proposed
+    3D diffusion models will also enhance the accuracy of computer vision tasks related
+    to 3D scene understanding, such as object detection, tracking, and semantic segmentation.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 501000.0
+  variation_value: null
+  recipient_name: The University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: NEDLANDS
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6009
+  total_value: null
+revisions:
+- ga_version_id: GA350758-V1
+  ga_id: GA350758
+  publish_date: '2025-05-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA350758-V2
+  ga_id: GA350758
+  publish_date: '2026-05-26'
+  value: null
+  reason: Variation to Grant

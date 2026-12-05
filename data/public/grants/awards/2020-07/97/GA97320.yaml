@@ -1,0 +1,63 @@
+award:
+  ga_id: GA97320
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-22'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 5281.92
+  variation_value: 19249.66
+  recipient_name: Deutsche Schule Melbourne Inc
+  recipient_abn: '52936931854'
+  recipient_suburb: Fitzroy North
+  recipient_postcode: '3068'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3068
+  total_value: 24531.58
+revisions:
+- ga_version_id: GA97320-V1
+  ga_id: GA97320
+  publish_date: '2020-08-20'
+  value: 2817.02
+  reason: Additional Viability Support Payment
+- ga_version_id: GA97320-V2
+  ga_id: GA97320
+  publish_date: '2020-09-01'
+  value: 704.26
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA97320-V3
+  ga_id: GA97320
+  publish_date: '2020-09-07'
+  value: 1408.51
+  reason: Additional support payment eligibility
+- ga_version_id: GA97320-V4
+  ga_id: GA97320
+  publish_date: '2020-09-29'
+  value: 1408.51
+  reason: Two Week Extension Victoria
+- ga_version_id: GA97320-V5
+  ga_id: GA97320
+  publish_date: '2020-10-16'
+  value: 9037.96
+  reason: Low Charged Hours
+- ga_version_id: GA97320-V6
+  ga_id: GA97320
+  publish_date: '2020-10-16'
+  value: 3169.15
+  reason: OSHC Extension
+- ga_version_id: GA97320-V7
+  ga_id: GA97320
+  publish_date: '2021-10-06'
+  value: 704.25
+  reason: Change in Service Eligibility

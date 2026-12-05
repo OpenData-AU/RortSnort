@@ -1,0 +1,48 @@
+award:
+  ga_id: GA101164
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-24'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 48215.88
+  variation_value: 25715.14
+  recipient_name: City Of Port Phillip
+  recipient_abn: '21762977945'
+  recipient_suburb: St Kilda
+  recipient_postcode: '3182'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3184
+  total_value: 73931.01999999999
+revisions:
+- ga_version_id: GA101164-V1
+  ga_id: GA101164
+  publish_date: '2020-09-01'
+  value: 6428.78
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA101164-V2
+  ga_id: GA101164
+  publish_date: '2020-09-07'
+  value: 32143.92
+  reason: Additional support payment eligibility
+- ga_version_id: GA101164-V3
+  ga_id: GA101164
+  publish_date: '2020-09-29'
+  value: 6428.79
+  reason: Two Week Extension Victoria
+- ga_version_id: GA101164-V4
+  ga_id: GA101164
+  publish_date: '2021-10-07'
+  value: -19286.35
+  reason: Change in Service Eligibility

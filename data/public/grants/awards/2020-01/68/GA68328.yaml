@@ -1,0 +1,60 @@
+award:
+  ga_id: GA68328
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Quantum-Inspired Machine Learning
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'This project aims to develop new machine learning techniques based around
+    the close correspondence between
+
+    neural networks used in deep learning, and tensor networks used in quantum physics.
+    Tensor networks are a form of information compression that is useful in machine
+    learning to construct a compact representation of a large data set in a way that
+    is more amenable to understanding the internal structure than a deep neural network.
+    Expected outcomes of this project include more resilient algorithms for machine
+    learning, and new ways to represent quantum states that will impact fundamental
+    physics. The resulting benefits include enhanced capacity for cross-discipline
+    collaboration, and improved methods for future industrial applications.'
+  approval_date: '2019-12-20'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 405000.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA68328-V1
+  ga_id: GA68328
+  publish_date: '2020-08-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68328-V2
+  ga_id: GA68328
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68328-V3
+  ga_id: GA68328
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68328-V4
+  ga_id: GA68328
+  publish_date: '2023-07-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68328-V5
+  ga_id: GA68328
+  publish_date: '2024-01-30'
+  value: null
+  reason: Variation to Grant

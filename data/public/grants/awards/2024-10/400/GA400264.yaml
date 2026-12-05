@@ -1,0 +1,41 @@
+award:
+  ga_id: GA400264
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Integrated Team Care PRG (prev CCSS)
+  sub_program: Integrated Team Care
+  category: Indigenous Health
+  go_id: GO6837
+  selection_process: Closed Non-Competitive
+  purpose: Integrated Team Care Program
+  approval_date: '2016-04-15'
+  publish_date: '2024-10-25'
+  start_date: '2016-07-01'
+  end_date: '2021-10-30'
+  value: 6248419.21
+  variation_value: 15435808.420000002
+  recipient_name: Adelaide Primary Health Network Limited
+  recipient_abn: '18155472067'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 21684227.630000003
+revisions:
+- ga_version_id: GA400264-V1
+  ga_id: GA400264
+  publish_date: '2025-07-01'
+  value: 2379506.24
+  reason: Variation to add funding
+- ga_version_id: GA400264-V2
+  ga_id: GA400264
+  publish_date: '2025-08-05'
+  value: 10622067.3
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA400264-V3
+  ga_id: GA400264
+  publish_date: '2025-12-23'
+  value: 2434234.88
+  reason: Change to End Date

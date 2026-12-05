@@ -1,0 +1,37 @@
+award:
+  ga_id: GA157499
+  uuid: null
+  agency: Department of Education
+  program: CCCF Restricted Non-Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Restricted Non-Competitive
+  category: Child Care
+  go_id: GO697
+  selection_process: Closed Non-Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2020-10-20'
+  publish_date: '2021-03-25'
+  start_date: '2020-10-29'
+  end_date: '2023-10-31'
+  value: 1274089.96
+  variation_value: -115909.2
+  recipient_name: Milikapiti Creche
+  recipient_abn: '61507431031'
+  recipient_suburb: MILIKAPITI
+  recipient_postcode: 0822
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1158180.76
+revisions:
+- ga_version_id: GA157499-V1
+  ga_id: GA157499
+  publish_date: '2021-06-23'
+  value: -118035.83
+  reason: Decrease in funding
+- ga_version_id: GA157499-V2
+  ga_id: GA157499
+  publish_date: '2023-02-16'
+  value: 2126.63
+  reason: Increase in funding

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA78829
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Retrieval & Evac for Potential COVID-19
+  sub_program: Retrieval & Evac for Potential COVID-19
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Retrieval & Evac for Potential COVID-19
+  approval_date: '2020-04-17'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-15'
+  end_date: '2021-06-30'
+  value: 600000.0
+  variation_value: null
+  recipient_name: State of Tasmania acting through the Department of Health
+  recipient_abn: '11255872006'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA78829-V1
+  ga_id: GA78829
+  publish_date: '2021-06-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA78829-V2
+  ga_id: GA78829
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA78829-V3
+  ga_id: GA78829
+  publish_date: '2023-01-15'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA472320
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-04-24'
+  publish_date: '2025-05-09'
+  start_date: '2025-05-08'
+  end_date: '2026-11-30'
+  value: 24000.0
+  variation_value: 14000.0
+  recipient_name: ASHLEA MAY NEWMAN
+  recipient_abn: '70688360339'
+  recipient_suburb: Shoalhaven Heads
+  recipient_postcode: '2535'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 38000.0
+revisions:
+- ga_version_id: GA472320-V1
+  ga_id: GA472320
+  publish_date: '2026-05-22'
+  value: 4000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA472320-V2
+  ga_id: GA472320
+  publish_date: '2026-08-20'
+  value: 10000.0
+  reason: Max Cap Update

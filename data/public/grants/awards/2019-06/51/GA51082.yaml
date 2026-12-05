@@ -1,0 +1,40 @@
+award:
+  ga_id: GA51082
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO5455
+  selection_process: Targeted or Restricted Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2019-04-09'
+  publish_date: '2019-06-20'
+  start_date: '2019-05-24'
+  end_date: '2031-01-29'
+  value: 4009412.0
+  variation_value: -3007059.0
+  recipient_name: Mulungu Aboriginal Corporation Primary Health Care Service
+  recipient_abn: '83709684565'
+  recipient_suburb: MAREEBA
+  recipient_postcode: '4880'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1002353.0
+revisions:
+- ga_version_id: GA51082-V1
+  ga_id: GA51082
+  publish_date: '2019-11-18'
+  value: -3007059.0
+  reason: Decrease in funding
+- ga_version_id: GA51082-V2
+  ga_id: GA51082
+  publish_date: '2021-04-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51082-V3
+  ga_id: GA51082
+  publish_date: '2022-08-15'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486611
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 149287.62
+  variation_value: 5410.56
+  recipient_name: Burrum Districts Respite Association Inc.
+  recipient_abn: '36517966156'
+  recipient_suburb: HOWARD
+  recipient_postcode: '4659'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 154698.18
+revisions:
+- ga_version_id: GA486611-V1
+  ga_id: GA486611
+  publish_date: '2026-01-29'
+  value: 3272.76
+  reason: Increase in funding
+- ga_version_id: GA486611-V2
+  ga_id: GA486611
+  publish_date: '2026-11-27'
+  value: 2137.8
+  reason: Increase in funding

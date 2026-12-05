@@ -1,0 +1,31 @@
+award:
+  ga_id: GA67839
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO1622
+  selection_process: Open Competitive
+  purpose: Review and reporting by a reviewing liquidator of companies in external
+    administration involving suspected illegal phoenix activity
+  approval_date: '2019-12-19'
+  publish_date: '2019-12-24'
+  start_date: '2020-01-15'
+  end_date: '2020-04-23'
+  value: 40000.0
+  variation_value: 5000.0
+  recipient_name: Nigel Markey
+  recipient_abn: '58144064946'
+  recipient_suburb: Brisbane
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 45000.0
+revisions:
+- ga_version_id: GA67839-V1
+  ga_id: GA67839
+  publish_date: '2020-04-28'
+  value: 5000.0
+  reason: Increase funding

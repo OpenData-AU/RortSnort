@@ -1,0 +1,49 @@
+award:
+  ga_id: GA28805
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Decimetre-level indoor positioning on Wi-Fi
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to exploit both spatial and frequency diversities based
+    on the multiple-input, multiple-out and frequency hopping techniques to achieve
+    the goal of decimetre-level position accuracy by significantly increasing Wi-Fi
+    bandwidth. Wi-Fi positioning is utilised in locations where GPS is blocked, typically
+    this is within a structure. The project will design a set of mechanisms to facilitate
+    Wi-Fi positioning, discover key principles to guide practical design, and develop
+    advanced algorithms to push the performance limit to decimetre-level accuracy.
+    The project will develop key fundamental technologies which are expected to promote
+    innovative, practical, and cost-effective applications to local industry and service
+    sectors and contribute to Australia's long-term economic growth.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 280000.0
+  variation_value: null
+  recipient_name: Macquarie University
+  recipient_abn: '90952801237'
+  recipient_suburb: MACQUARIE UNIVERSITY
+  recipient_postcode: '2109'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2109
+  total_value: null
+revisions:
+- ga_version_id: GA28805-V1
+  ga_id: GA28805
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28805-V2
+  ga_id: GA28805
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28805-V3
+  ga_id: GA28805
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant

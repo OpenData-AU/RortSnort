@@ -1,0 +1,32 @@
+award:
+  ga_id: GA580294
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Enroute Scheme
+  sub_program: Enroute Scheme
+  category: Transport
+  go_id: GO6105
+  selection_process: Demand Driven
+  purpose: To provide financial assistance to certain air service operators in respect
+    of the cost of enroute charges imposed by Airservices Australia.
+  approval_date: '2026-08-21'
+  publish_date: '2026-09-25'
+  start_date: '2026-09-16'
+  end_date: '2027-11-30'
+  value: 50000.0
+  variation_value: null
+  recipient_name: Capiteq Pty Ltd T/A Airnorth
+  recipient_abn: '24008137559'
+  recipient_suburb: MARRARA
+  recipient_postcode: 0812
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA580294-V1
+  ga_id: GA580294
+  publish_date: '2026-11-05'
+  value: null
+  reason: Amending End Date to match Activity End Date on Agreement

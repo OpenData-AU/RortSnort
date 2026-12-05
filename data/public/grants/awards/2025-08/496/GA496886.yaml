@@ -1,0 +1,42 @@
+award:
+  ga_id: GA496886
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Family Intensive Support
+  sub_program: Children and Family Intensive Support
+  category: Child Health, Development and Wellbeing
+  go_id: GO7688
+  selection_process: Closed Non-Competitive
+  purpose: Children and Family Intensive Support is an early intervention, intensive
+    home and community-based family support service for highly vulnerable families
+    in selected communities in the Northern Territory and the APY Lands, South Australia.
+  approval_date: '2025-06-25'
+  publish_date: '2025-08-12'
+  start_date: '2025-08-05'
+  end_date: '2026-06-30'
+  value: 858000.0
+  variation_value: 5194417.8
+  recipient_name: Southern Tanami Kurdiji Indigenous Corporation
+  recipient_abn: '67702970187'
+  recipient_suburb: YUENDUMU
+  recipient_postcode: 0872
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6052417.8
+revisions:
+- ga_version_id: GA496886-V1
+  ga_id: GA496886
+  publish_date: '2025-11-12'
+  value: 858000.0
+  reason: Change to End Date
+- ga_version_id: GA496886-V2
+  ga_id: GA496886
+  publish_date: '2026-09-25'
+  value: 46417.8
+  reason: Increase in funding
+- ga_version_id: GA496886-V3
+  ga_id: GA496886
+  publish_date: '2026-10-28'
+  value: 4290000.0
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA536849
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program (SPGP)
+  sub_program: Strategic policy research
+  category: Defence
+  go_id: GO4308
+  selection_process: Open Competitive
+  purpose: To support the Australian strategic debate by supporting independent research,
+    events and activities. Lead researcher transferred from the University of Newcastle
+    - GA169996.
+  approval_date: '2021-03-03'
+  publish_date: '2026-02-10'
+  start_date: '2025-01-09'
+  end_date: '2025-11-30'
+  value: 13516.15
+  variation_value: null
+  recipient_name: University of NSW
+  recipient_abn: '57195873179'
+  recipient_suburb: Kensington
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA536849-V1
+  ga_id: GA536849
+  publish_date: '2026-02-12'
+  value: null
+  reason: Correction to End date
+- ga_version_id: GA536849-V2
+  ga_id: GA536849
+  publish_date: '2026-11-09'
+  value: null
+  reason: Variation to end date

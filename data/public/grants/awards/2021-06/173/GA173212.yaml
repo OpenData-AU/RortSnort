@@ -1,0 +1,53 @@
+award:
+  ga_id: GA173212
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Food Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-05-19'
+  publish_date: '2021-06-24'
+  start_date: '2021-06-22'
+  end_date: '2022-06-30'
+  value: 22167.52
+  variation_value: 35429.09
+  recipient_name: Corporation of the City of Marion
+  recipient_abn: '37372162294'
+  recipient_suburb: STURT
+  recipient_postcode: '5047'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 57596.61
+revisions:
+- ga_version_id: GA173212-V1
+  ga_id: GA173212
+  publish_date: '2022-05-24'
+  value: 11294.83
+  reason: Increase in funding
+- ga_version_id: GA173212-V2
+  ga_id: GA173212
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA173212-V3
+  ga_id: GA173212
+  publish_date: '2023-05-16'
+  value: 11859.59
+  reason: Increase in funding
+- ga_version_id: GA173212-V4
+  ga_id: GA173212
+  publish_date: '2023-06-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA173212-V5
+  ga_id: GA173212
+  publish_date: '2024-09-13'
+  value: 12274.67
+  reason: Change to End Date

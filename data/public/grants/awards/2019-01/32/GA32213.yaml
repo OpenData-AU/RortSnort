@@ -1,0 +1,60 @@
+award:
+  ga_id: GA32213
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 77000.0
+  variation_value: 88788.8
+  recipient_name: Manning Support Services Incorporated
+  recipient_abn: '88845915950'
+  recipient_suburb: TAREE
+  recipient_postcode: '2430'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 165788.8
+revisions:
+- ga_version_id: GA32213-V1
+  ga_id: GA32213
+  publish_date: '2019-02-26'
+  value: 888.46
+  reason: Increase in funding
+- ga_version_id: GA32213-V2
+  ga_id: GA32213
+  publish_date: '2020-08-26'
+  value: 15577.69
+  reason: Increase in funding
+- ga_version_id: GA32213-V3
+  ga_id: GA32213
+  publish_date: '2021-04-12'
+  value: 32346.31
+  reason: Increase in funding
+- ga_version_id: GA32213-V4
+  ga_id: GA32213
+  publish_date: '2021-05-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32213-V5
+  ga_id: GA32213
+  publish_date: '2022-05-03'
+  value: 38500.0
+  reason: Increase in funding
+- ga_version_id: GA32213-V6
+  ga_id: GA32213
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32213-V7
+  ga_id: GA32213
+  publish_date: '2023-07-07'
+  value: 1476.34
+  reason: Increase in funding

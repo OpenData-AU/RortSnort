@@ -1,0 +1,37 @@
+award:
+  ga_id: GA133810
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2020-07-01'
+  publish_date: '2020-10-29'
+  start_date: '2020-10-28'
+  end_date: '2021-06-30'
+  value: 897275.0
+  variation_value: 0.0
+  recipient_name: Mental Health Commission
+  recipient_abn: '98703990883'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 897275.0
+revisions:
+- ga_version_id: GA133810-V1
+  ga_id: GA133810
+  publish_date: '2021-03-26'
+  value: 16000.0
+  reason: Increase in funding
+- ga_version_id: GA133810-V2
+  ga_id: GA133810
+  publish_date: '2021-04-09'
+  value: -16000.0
+  reason: Decrease in funding

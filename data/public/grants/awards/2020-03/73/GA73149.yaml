@@ -1,0 +1,38 @@
+award:
+  ga_id: GA73149
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cottage Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-12-23'
+  publish_date: '2020-03-31'
+  start_date: '2020-03-20'
+  end_date: '2020-06-30'
+  value: 126588.0
+  variation_value: 259157.92
+  recipient_name: Presbyterian Aged Care
+  recipient_abn: '70282579844'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 385745.92000000004
+revisions:
+- ga_version_id: GA73149-V1
+  ga_id: GA73149
+  publish_date: '2020-05-07'
+  value: 259157.92
+  reason: Increase in funding
+- ga_version_id: GA73149-V2
+  ga_id: GA73149
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date

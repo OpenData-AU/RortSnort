@@ -1,0 +1,50 @@
+award:
+  ga_id: GA367605
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - WA Postgraduate
+  category: Education Support
+  go_id: GO6611
+  selection_process: Demand Driven
+  purpose: Round 1 Commonwealth Teaching Scholarships
+  approval_date: '2024-05-08'
+  publish_date: '2024-05-09'
+  start_date: '2024-05-08'
+  end_date: '2035-12-31'
+  value: 400000.0
+  variation_value: -100000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6000
+  total_value: 300000.0
+revisions:
+- ga_version_id: GA367605-V1
+  ga_id: GA367605
+  publish_date: '2025-01-28'
+  value: -20000.0
+  reason: Withdrawal UG24-00981
+- ga_version_id: GA367605-V2
+  ga_id: GA367605
+  publish_date: '2025-02-28'
+  value: -20000.0
+  reason: Withdrawal PG24-00478
+- ga_version_id: GA367605-V3
+  ga_id: GA367605
+  publish_date: '2025-04-22'
+  value: -20000.0
+  reason: Withdrawal PG24-00861
+- ga_version_id: GA367605-V4
+  ga_id: GA367605
+  publish_date: '2025-10-27'
+  value: -20000.0
+  reason: Recipient withdrawal
+- ga_version_id: GA367605-V5
+  ga_id: GA367605
+  publish_date: '2026-01-29'
+  value: -20000.0
+  reason: Recipient Withdrawal

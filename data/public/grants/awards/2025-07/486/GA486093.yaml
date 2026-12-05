@@ -1,0 +1,47 @@
+award:
+  ga_id: GA486093
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 3433904.92
+  variation_value: 436079.70999999996
+  recipient_name: Western District Health Service
+  recipient_abn: '47616976917'
+  recipient_suburb: HAMILTON
+  recipient_postcode: '3300'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3869984.63
+revisions:
+- ga_version_id: GA486093-V1
+  ga_id: GA486093
+  publish_date: '2025-11-21'
+  value: 72584.45
+  reason: Increase in funding
+- ga_version_id: GA486093-V2
+  ga_id: GA486093
+  publish_date: '2026-07-02'
+  value: 262429.25
+  reason: Increase in funding
+- ga_version_id: GA486093-V3
+  ga_id: GA486093
+  publish_date: '2026-09-02'
+  value: 43270.27
+  reason: Increase in funding
+- ga_version_id: GA486093-V4
+  ga_id: GA486093
+  publish_date: '2026-11-27'
+  value: 57795.74
+  reason: Increase in funding

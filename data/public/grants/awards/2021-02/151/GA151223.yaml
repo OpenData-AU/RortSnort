@@ -1,0 +1,58 @@
+award:
+  ga_id: GA151223
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Detecting Asynchronous Event-Driven Order Violations in Android Apps
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop an event-interleaving analysis for detecting
+    asynchronous event-driven order violations in Android apps. This project therefore
+    expects to deliver a program analysis foundation that can provide stronger security
+    guarantees than the state of the art against advanced exploits that abuse such
+    asynchronous vulnerabilities. The intended outcomes of this project are a new
+    program analysis technology and an industrial-strength open-source framework that
+    can significantly raise the bar on mobile software quality and security for Android,
+    the dominant smartphone platform accounting a current market share at 87.0% with
+    2.9 million apps at Google Play in December 2019.
+  approval_date: '2021-02-10'
+  publish_date: '2021-02-16'
+  start_date: '2021-02-10'
+  end_date: '2023-12-31'
+  value: 315000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA151223-V1
+  ga_id: GA151223
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA151223-V2
+  ga_id: GA151223
+  publish_date: '2021-08-17'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA151223-V3
+  ga_id: GA151223
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA151223-V4
+  ga_id: GA151223
+  publish_date: '2022-05-24'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA151223-V5
+  ga_id: GA151223
+  publish_date: '2025-03-18'
+  value: null
+  reason: Variation to Grant

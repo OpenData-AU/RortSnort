@@ -1,0 +1,33 @@
+award:
+  ga_id: GA54196
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Food Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 1103.87
+  variation_value: 16.56
+  recipient_name: Moreland City Council
+  recipient_abn: '46202010737'
+  recipient_suburb: COBURG
+  recipient_postcode: '3058'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1120.4299999999998
+revisions:
+- ga_version_id: GA54196-V1
+  ga_id: GA54196
+  publish_date: '2019-11-18'
+  value: 16.56
+  reason: Increase in funding

@@ -1,0 +1,55 @@
+award:
+  ga_id: GA55274
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 923785.1
+  variation_value: 284708.44000000006
+  recipient_name: Brotherhood of St Laurence
+  recipient_abn: '24603467024'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1208493.54
+revisions:
+- ga_version_id: GA55274-V1
+  ga_id: GA55274
+  publish_date: '2019-11-18'
+  value: 13856.78
+  reason: Increase in funding
+- ga_version_id: GA55274-V2
+  ga_id: GA55274
+  publish_date: '2020-04-20'
+  value: 1092615.61
+  reason: Increase in funding
+- ga_version_id: GA55274-V3
+  ga_id: GA55274
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55274-V4
+  ga_id: GA55274
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA55274-V5
+  ga_id: GA55274
+  publish_date: '2020-11-11'
+  value: -821765.05
+  reason: Decrease in funding
+- ga_version_id: GA55274-V6
+  ga_id: GA55274
+  publish_date: '2020-12-10'
+  value: null
+  reason: Change to End Date

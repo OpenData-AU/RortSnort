@@ -1,0 +1,37 @@
+award:
+  ga_id: GA481928
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Flexible Mental Health
+  sub_program: PHN Flexible Mental Health
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: PHNs plan and commission regionally appropriate primary mental health services
+    to address the prioritised primary mental health care needs in their community,
+    and improve the efficiency effectiveness and coordination of care.
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-06-30'
+  value: 18810388.65
+  variation_value: 17640047.94
+  recipient_name: Partners 4 Health Limited
+  recipient_abn: '55150102257'
+  recipient_suburb: LUTWYCHE
+  recipient_postcode: '4030'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 36450436.59
+revisions:
+- ga_version_id: GA481928-V1
+  ga_id: GA481928
+  publish_date: '2026-05-14'
+  value: 280500.0
+  reason: Increase in funding
+- ga_version_id: GA481928-V2
+  ga_id: GA481928
+  publish_date: '2026-07-09'
+  value: 17359547.94
+  reason: Change to End Date

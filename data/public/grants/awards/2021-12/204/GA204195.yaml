@@ -1,0 +1,40 @@
+award:
+  ga_id: GA204195
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-06'
+  start_date: '2021-12-02'
+  end_date: '2022-12-31'
+  value: 67376.01
+  variation_value: 5775.530000000001
+  recipient_name: Milife-Victoria Inc.
+  recipient_abn: '36405794753'
+  recipient_suburb: FRANKSTON
+  recipient_postcode: '3199'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 73151.54
+revisions:
+- ga_version_id: GA204195-V1
+  ga_id: GA204195
+  publish_date: '2022-08-31'
+  value: -9625.06
+  reason: Decrease in funding
+- ga_version_id: GA204195-V2
+  ga_id: GA204195
+  publish_date: '2022-11-01'
+  value: 15400.59
+  reason: Increase in funding
+- ga_version_id: GA204195-V3
+  ga_id: GA204195
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date

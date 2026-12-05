@@ -1,0 +1,37 @@
+award:
+  ga_id: GA7403
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-03-21'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 143287.24
+  variation_value: -6417.940000000002
+  recipient_name: Community Accommodation and Respite Agency Inc
+  recipient_abn: '22813645129'
+  recipient_suburb: HINDMARSH
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 136869.3
+revisions:
+- ga_version_id: GA7403-V1
+  ga_id: GA7403
+  publish_date: '2018-10-23'
+  value: -26784.33
+  reason: Funding decrease
+- ga_version_id: GA7403-V2
+  ga_id: GA7403
+  publish_date: '2020-08-26'
+  value: 20366.39
+  reason: Change to End Date

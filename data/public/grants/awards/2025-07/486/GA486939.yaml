@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486939
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 322169.25
+  variation_value: 11676.24
+  recipient_name: Goodwin Aged Care Services Limited
+  recipient_abn: '82120298946'
+  recipient_suburb: FARRER
+  recipient_postcode: '2607'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 333845.49
+revisions:
+- ga_version_id: GA486939-V1
+  ga_id: GA486939
+  publish_date: '2026-01-29'
+  value: 7062.76
+  reason: Increase in funding
+- ga_version_id: GA486939-V2
+  ga_id: GA486939
+  publish_date: '2026-11-27'
+  value: 4613.48
+  reason: Increase in funding

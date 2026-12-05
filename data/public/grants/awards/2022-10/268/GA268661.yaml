@@ -1,0 +1,44 @@
+award:
+  ga_id: GA268661
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: An Efficient Computational Solver for Complex Engineering Problems
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to address significant gaps in the existing knowledge
+    about solving complex engineering problems that involve conflicting objectives
+    and unquantifiable features. In these problems, the decision-maker is interested
+    in knowing high-quality and dissimilar solutions that determine the trade-off
+    between the problem objectives. The intended outcomes of this project include
+    a novel robust computational solver that can automatically find such solutions.
+    The decision-makers can then choose the final solution based on their expertise
+    and preferences. This expects to offer significant benefits to diverse engineering
+    disciplines by finding superior and more practical solutions to their complex
+    multidisciplinary problems.
+  approval_date: '2022-09-29'
+  publish_date: '2022-10-05'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 329278.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA268661-V1
+  ga_id: GA268661
+  publish_date: '2023-03-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA268661-V2
+  ga_id: GA268661
+  publish_date: '2023-08-23'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA303561
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Optimising the Mental Health Workforce
+  sub_program: Optimising the Mental Health Workforce
+  category: Mental Health
+  go_id: GO6019
+  selection_process: Open Competitive
+  purpose: Optimising the Mental Health Workforce
+  approval_date: '2023-03-21'
+  publish_date: '2023-05-22'
+  start_date: '2023-05-17'
+  end_date: '2025-06-30'
+  value: 4715700.0
+  variation_value: 5150200.0
+  recipient_name: Prostate Survival Alliance Inc
+  recipient_abn: '19231156786'
+  recipient_suburb: WARATAH
+  recipient_postcode: '2298'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9865900.0
+revisions:
+- ga_version_id: GA303561-V1
+  ga_id: GA303561
+  publish_date: '2025-02-19'
+  value: 2503600.0
+  reason: Change to End Date
+- ga_version_id: GA303561-V2
+  ga_id: GA303561
+  publish_date: '2026-05-20'
+  value: 2646600.0
+  reason: Change to End Date

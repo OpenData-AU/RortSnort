@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32141
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 288750.0
+  variation_value: 328911.97000000003
+  recipient_name: Baptistcare Incorporated
+  recipient_abn: '17138445819'
+  recipient_suburb: BELMONT
+  recipient_postcode: '6104'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 617661.97
+revisions:
+- ga_version_id: GA32141-V1
+  ga_id: GA32141
+  publish_date: '2020-08-26'
+  value: 57750.0
+  reason: Increase in funding
+- ga_version_id: GA32141-V2
+  ga_id: GA32141
+  publish_date: '2021-04-12'
+  value: 121250.69
+  reason: Increase in funding
+- ga_version_id: GA32141-V3
+  ga_id: GA32141
+  publish_date: '2021-05-12'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32141-V4
+  ga_id: GA32141
+  publish_date: '2022-05-03'
+  value: 144375.0
+  reason: Increase in funding
+- ga_version_id: GA32141-V5
+  ga_id: GA32141
+  publish_date: '2022-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32141-V6
+  ga_id: GA32141
+  publish_date: '2023-06-30'
+  value: 5536.28
+  reason: Increase in funding

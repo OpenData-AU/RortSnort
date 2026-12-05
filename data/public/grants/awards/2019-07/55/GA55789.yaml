@@ -1,0 +1,37 @@
+award:
+  ga_id: GA55789
+  uuid: null
+  agency: Attorney-General's Department
+  program: Family Relationship Centres
+  sub_program: Family Relationship Centres
+  category: Legal Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Family Relationship Centres assist separating or separated parents to focus
+    on their children�s needs and to reach agreement on safe workable parenting arrangements,
+    in the best interests of their children, outside of the court system.
+  approval_date: '2019-03-20'
+  publish_date: '2019-07-15'
+  start_date: '2019-07-05'
+  end_date: '2024-06-30'
+  value: 6695657.16
+  variation_value: null
+  recipient_name: Uniting (NSW.ACT)
+  recipient_abn: '78722539923'
+  recipient_suburb: NORTH PARRAMATTA
+  recipient_postcode: '2151'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA55789-V1
+  ga_id: GA55789
+  publish_date: '2019-08-09'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA55789-V2
+  ga_id: GA55789
+  publish_date: '2019-08-14'
+  value: null
+  reason: Change to End Date

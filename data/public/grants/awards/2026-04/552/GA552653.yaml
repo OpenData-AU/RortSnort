@@ -1,0 +1,40 @@
+award:
+  ga_id: GA552653
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships - Round 3 - Qld
+  sub_program: Commonwealth Teaching Scholarships - Round 3 - QLD - UG
+  category: Education Support
+  go_id: GO8055
+  selection_process: Demand Driven
+  purpose: Commonwealth Teaching Scholarships - Round 3
+  approval_date: '2025-05-07'
+  publish_date: '2026-04-23'
+  start_date: '2026-04-07'
+  end_date: '2039-12-31'
+  value: 3240000.0
+  variation_value: -90000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3150000.0
+revisions:
+- ga_version_id: GA552653-V1
+  ga_id: GA552653
+  publish_date: '2026-09-08'
+  value: -40000.0
+  reason: Recipient Withdrawal
+- ga_version_id: GA552653-V2
+  ga_id: GA552653
+  publish_date: '2026-10-30'
+  value: -40000.0
+  reason: Recipient withdrawal
+- ga_version_id: GA552653-V3
+  ga_id: GA552653
+  publish_date: '2026-11-17'
+  value: -10000.0
+  reason: Early Completion - Funding Reduced

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA342550
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Headspace Enhancement
+  sub_program: National Agreement and Bilateral Schedules - headspace Enhancement
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for headspace Enhancement. Excludes headspace Primary Health Network funding
+    under the Primary Mental Health Care schedule.
+  approval_date: '2023-03-29'
+  publish_date: '2023-11-01'
+  start_date: '2023-08-07'
+  end_date: '2026-06-30'
+  value: 4846190.48
+  variation_value: 2423483.2199999997
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7269673.7
+revisions:
+- ga_version_id: GA342550-V1
+  ga_id: GA342550
+  publish_date: '2024-05-20'
+  value: 80518.67
+  reason: Increase in funding
+- ga_version_id: GA342550-V2
+  ga_id: GA342550
+  publish_date: '2026-07-02'
+  value: 2342964.55
+  reason: Change to End Date

@@ -1,0 +1,63 @@
+award:
+  ga_id: GA12909
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cottage Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 22286.0
+  variation_value: 178049.6
+  recipient_name: Morrissey Homestead Incorporated
+  recipient_abn: '59533891022'
+  recipient_suburb: GLEN IRIS
+  recipient_postcode: '6230'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 200335.6
+revisions:
+- ga_version_id: GA12909-V1
+  ga_id: GA12909
+  publish_date: '2019-05-13'
+  value: 334.29
+  reason: Increase in funding
+- ga_version_id: GA12909-V2
+  ga_id: GA12909
+  publish_date: '2020-08-26'
+  value: 94752.83
+  reason: Change to End Date
+- ga_version_id: GA12909-V3
+  ga_id: GA12909
+  publish_date: '2020-10-26'
+  value: 3435.99
+  reason: Increase in funding
+- ga_version_id: GA12909-V4
+  ga_id: GA12909
+  publish_date: '2022-03-15'
+  value: 51893.05
+  reason: Increase in funding
+- ga_version_id: GA12909-V5
+  ga_id: GA12909
+  publish_date: '2022-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12909-V6
+  ga_id: GA12909
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12909-V7
+  ga_id: GA12909
+  publish_date: '2024-06-25'
+  value: 27633.44
+  reason: Change to End Date

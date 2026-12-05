@@ -1,0 +1,47 @@
+award:
+  ga_id: GA199913
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Health Workforce Support Activity
+  sub_program: Rural Health Workforce Support Activity
+  category: Health Promotion and Prevention Programs
+  go_id: GO4795
+  selection_process: Closed Non-Competitive
+  purpose: 'The program delivers a range of activities aimed at addressing the maldistribution
+    of the health workforce through the following program elements: Access; Quality;
+    and Sustainability.'
+  approval_date: '2021-09-03'
+  publish_date: '2021-11-01'
+  start_date: '2021-10-28'
+  end_date: '2023-06-30'
+  value: 7501691.09
+  variation_value: 5378968.07
+  recipient_name: Health Network Northern Territory Ltd
+  recipient_abn: '17158970480'
+  recipient_suburb: WINNELLIE
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12880659.16
+revisions:
+- ga_version_id: GA199913-V1
+  ga_id: GA199913
+  publish_date: '2022-03-31'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA199913-V2
+  ga_id: GA199913
+  publish_date: '2022-04-11'
+  value: 5378968.07
+  reason: Increase in funding
+- ga_version_id: GA199913-V3
+  ga_id: GA199913
+  publish_date: '2022-05-03'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA199913-V4
+  ga_id: GA199913
+  publish_date: '2022-07-12'
+  value: null
+  reason: Change to End Date

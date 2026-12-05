@@ -1,0 +1,41 @@
+award:
+  ga_id: GA342576
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: Non-establishment costs such as communications, branding and evaluation
+    to support implementation of the AMHCs and satellites.
+  approval_date: '2023-03-29'
+  publish_date: '2023-11-01'
+  start_date: '2023-06-30'
+  end_date: '2026-06-30'
+  value: 3809529.05
+  variation_value: 25077993.13
+  recipient_name: SA Rural Health Network Limited
+  recipient_abn: '27152430914'
+  recipient_suburb: NURIOOTPA
+  recipient_postcode: '5355'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 28887522.18
+revisions:
+- ga_version_id: GA342576-V1
+  ga_id: GA342576
+  publish_date: '2024-09-15'
+  value: 17296792.47
+  reason: Increase in funding
+- ga_version_id: GA342576-V2
+  ga_id: GA342576
+  publish_date: '2025-06-18'
+  value: 334638.74
+  reason: Increase in funding
+- ga_version_id: GA342576-V3
+  ga_id: GA342576
+  publish_date: '2026-07-02'
+  value: 7446561.92
+  reason: Change to End Date

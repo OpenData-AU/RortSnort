@@ -1,0 +1,32 @@
+award:
+  ga_id: GA265630
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: AgUP Grants
+  sub_program: AgUP
+  category: Business Development
+  go_id: GO5256
+  selection_process: Targeted or Restricted Competitive
+  purpose: Part of the Agriculture 2030 package to improve employment opportunities
+    in the agriculture industry through a pilot AgUP program to co-fund industry initiatives
+    that build skills and enhance career progression pathways.
+  approval_date: '2022-04-04'
+  publish_date: '2022-08-16'
+  start_date: '2022-07-18'
+  end_date: '2024-12-31'
+  value: 208266.3
+  variation_value: -147400.0
+  recipient_name: Northern Territory Farmers Association Incorporated
+  recipient_abn: '44597157586'
+  recipient_suburb: COOLALINGA
+  recipient_postcode: 0839
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 60866.29999999999
+revisions:
+- ga_version_id: GA265630-V1
+  ga_id: GA265630
+  publish_date: '2023-11-30'
+  value: -147400.0
+  reason: Decrease in funding

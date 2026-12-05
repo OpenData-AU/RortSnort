@@ -1,0 +1,73 @@
+award:
+  ga_id: GA14242
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1216359.6
+  variation_value: 3252306.87
+  recipient_name: The Hills Shire Council
+  recipient_abn: '25034494656'
+  recipient_suburb: NORWEST
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4468666.470000001
+revisions:
+- ga_version_id: GA14242-V1
+  ga_id: GA14242
+  publish_date: '2019-03-19'
+  value: 18245.4
+  reason: Increase in funding
+- ga_version_id: GA14242-V2
+  ga_id: GA14242
+  publish_date: '2020-08-26'
+  value: 1291991.81
+  reason: Change to End Date
+- ga_version_id: GA14242-V3
+  ga_id: GA14242
+  publish_date: '2021-10-12'
+  value: 45689.93
+  reason: Increase in funding
+- ga_version_id: GA14242-V4
+  ga_id: GA14242
+  publish_date: '2021-12-22'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA14242-V5
+  ga_id: GA14242
+  publish_date: '2022-03-11'
+  value: 656473.38
+  reason: Increase in funding
+- ga_version_id: GA14242-V6
+  ga_id: GA14242
+  publish_date: '2022-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14242-V7
+  ga_id: GA14242
+  publish_date: '2023-03-23'
+  value: 526483.9
+  reason: Increase in funding
+- ga_version_id: GA14242-V8
+  ga_id: GA14242
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14242-V9
+  ga_id: GA14242
+  publish_date: '2024-06-03'
+  value: 713422.45
+  reason: Change to End Date

@@ -1,0 +1,43 @@
+award:
+  ga_id: GA99803
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 883.17
+  variation_value: 196.26
+  recipient_name: Mount Beauty Primary School
+  recipient_abn: '57380834692'
+  recipient_suburb: Mount Beauty
+  recipient_postcode: '3699'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3691
+  total_value: 1079.4299999999998
+revisions:
+- ga_version_id: GA99803-V1
+  ga_id: GA99803
+  publish_date: '2020-09-24'
+  value: 353.27
+  reason: Additional Viability Support Payment Regional Victoria
+- ga_version_id: GA99803-V2
+  ga_id: GA99803
+  publish_date: '2020-10-16'
+  value: 314.01
+  reason: OSHC Extension
+- ga_version_id: GA99803-V3
+  ga_id: GA99803
+  publish_date: '2021-10-06'
+  value: -471.02
+  reason: Change in Service Eligibility

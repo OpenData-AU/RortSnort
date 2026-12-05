@@ -1,0 +1,39 @@
+award:
+  ga_id: GA398251
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: 'Worlds Unseen: Inferring Hidden Structure with Generative Vision Models'
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6506
+  selection_process: Targeted or Restricted Competitive
+  purpose: When observing the 3D world, the unseen part can only be surmised from
+    experience. This project aims to infer the hidden structure of the 3D world by
+    learning from generative computer vision models trained on large image datasets.
+    This will facilitate the reconstruction of realistic and complete 3D models from
+    images. It will generate new knowledge in computer vision using innovative techniques
+    from differential geometry. Expected outcomes include open-source software for
+    intelligent agents, such as robots, that better understand the 3D world in order
+    to perform more useful tasks. Significant benefits to the manufacturing, aged
+    care and transportation sectors are expected, with applications in robotics, smart
+    homes and autonomous vehicles.
+  approval_date: '2024-09-27'
+  publish_date: '2024-10-01'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 472431.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA398251-V1
+  ga_id: GA398251
+  publish_date: '2026-06-09'
+  value: null
+  reason: Variation to Grant

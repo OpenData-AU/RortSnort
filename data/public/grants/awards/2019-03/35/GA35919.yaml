@@ -1,0 +1,35 @@
+award:
+  ga_id: GA35919
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Quality Use of Pathology
+  sub_program: Quality Use of Pathology
+  category: Medical Research
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Pathology Reform Implementation
+  approval_date: '2019-01-07'
+  publish_date: '2019-03-18'
+  start_date: '2019-02-26'
+  end_date: '2019-08-31'
+  value: 378825.7
+  variation_value: -113647.6
+  recipient_name: The Royal College of Pathologists of Australasia
+  recipient_abn: '52000173231'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 265178.1
+revisions:
+- ga_version_id: GA35919-V1
+  ga_id: GA35919
+  publish_date: '2019-07-09'
+  value: -95480.0
+  reason: Decrease in funding
+- ga_version_id: GA35919-V2
+  ga_id: GA35919
+  publish_date: '2019-11-18'
+  value: -18167.6
+  reason: Decrease in funding

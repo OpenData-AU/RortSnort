@@ -1,0 +1,50 @@
+award:
+  ga_id: GA199929
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-01'
+  start_date: '2021-10-29'
+  end_date: '2022-12-31'
+  value: 462120.65
+  variation_value: 386134.39999999997
+  recipient_name: Autism Association of Western Australia (Inc)
+  recipient_abn: '54354917843'
+  recipient_suburb: SHENTON PARK
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 848255.05
+revisions:
+- ga_version_id: GA199929-V1
+  ga_id: GA199929
+  publish_date: '2022-08-05'
+  value: 7051.25
+  reason: Increase in funding
+- ga_version_id: GA199929-V2
+  ga_id: GA199929
+  publish_date: '2022-10-19'
+  value: 375603.16
+  reason: Increase in funding
+- ga_version_id: GA199929-V3
+  ga_id: GA199929
+  publish_date: '2022-12-07'
+  value: -4310.46
+  reason: Decrease in funding
+- ga_version_id: GA199929-V4
+  ga_id: GA199929
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA199929-V5
+  ga_id: GA199929
+  publish_date: '2023-07-31'
+  value: 7790.45
+  reason: Increase in funding

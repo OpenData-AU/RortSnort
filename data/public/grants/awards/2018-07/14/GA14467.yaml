@@ -1,0 +1,45 @@
+award:
+  ga_id: GA14467
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Psychosocial Support
+  sub_program: Partners in Recovery and Day
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Partners in Recovery and Day to Day Living
+  approval_date: '2018-05-14'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2021-10-31'
+  value: 4950188.1
+  variation_value: 7756292.800000001
+  recipient_name: South Eastern Melbourne Primary Health Network Ltd.
+  recipient_abn: '65603858751'
+  recipient_suburb: HEATHERTON
+  recipient_postcode: '3202'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12706480.9
+revisions:
+- ga_version_id: GA14467-V1
+  ga_id: GA14467
+  publish_date: '2019-03-29'
+  value: 6789360.74
+  reason: Change to End Date
+- ga_version_id: GA14467-V2
+  ga_id: GA14467
+  publish_date: '2020-08-26'
+  value: 695191.93
+  reason: Increase in funding
+- ga_version_id: GA14467-V3
+  ga_id: GA14467
+  publish_date: '2020-11-11'
+  value: 271740.13
+  reason: Increase in funding
+- ga_version_id: GA14467-V4
+  ga_id: GA14467
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

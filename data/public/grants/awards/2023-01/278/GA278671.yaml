@@ -1,0 +1,35 @@
+award:
+  ga_id: GA278671
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO2790
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2022-12-01'
+  publish_date: '2023-01-15'
+  start_date: '2022-12-21'
+  end_date: '2023-12-31'
+  value: 393927.13
+  variation_value: 130779.59999999999
+  recipient_name: Innovate Consultancy Services Pty Ltd
+  recipient_abn: '64619437482'
+  recipient_suburb: LEUMEAH
+  recipient_postcode: '2560'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 524706.73
+revisions:
+- ga_version_id: GA278671-V1
+  ga_id: GA278671
+  publish_date: '2023-04-05'
+  value: 112864.73
+  reason: Increase in funding
+- ga_version_id: GA278671-V2
+  ga_id: GA278671
+  publish_date: '2023-07-31'
+  value: 17914.87
+  reason: Increase in funding

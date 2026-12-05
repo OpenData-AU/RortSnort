@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485381
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1343246.67
+  variation_value: 48682.67
+  recipient_name: Brunswick Valley Meals on Wheels Service Incorporated
+  recipient_abn: '18462402630'
+  recipient_suburb: BRUNSWICK HEADS
+  recipient_postcode: '2483'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1391929.3399999999
+revisions:
+- ga_version_id: GA485381-V1
+  ga_id: GA485381
+  publish_date: '2026-01-29'
+  value: 29447.36
+  reason: Increase in funding
+- ga_version_id: GA485381-V2
+  ga_id: GA485381
+  publish_date: '2026-11-27'
+  value: 19235.31
+  reason: Increase in funding

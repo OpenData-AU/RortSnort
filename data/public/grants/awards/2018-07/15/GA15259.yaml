@@ -1,0 +1,42 @@
+award:
+  ga_id: GA15259
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 98571.41
+  variation_value: 204597.28
+  recipient_name: Access Incorporated
+  recipient_abn: '92635635685'
+  recipient_suburb: GRACEVILLE
+  recipient_postcode: '4075'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 303168.69
+revisions:
+- ga_version_id: GA15259-V1
+  ga_id: GA15259
+  publish_date: '2019-03-19'
+  value: 101035.69
+  reason: Increase in funding
+- ga_version_id: GA15259-V2
+  ga_id: GA15259
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15259-V3
+  ga_id: GA15259
+  publish_date: '2020-08-26'
+  value: 103561.59
+  reason: Change to End Date

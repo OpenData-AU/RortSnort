@@ -1,0 +1,44 @@
+award:
+  ga_id: GA188707
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Distinguished Geometric Structures with Symmetry in Four Dimensions
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4383
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Ricci flow is a geometric evolution equation having significant applications
+    in geometry, topology, as well as in physics, biology and image processing. This
+    project aims to provide a complete description and classification of highly symmetric,
+    self-similar solutions to the Ricci Flow in four dimensions. Such a classification
+    is essential to understanding the behaviour of the flow, but has so far evaded
+    discovery. This project intends to combine techniques from pure mathematics with
+    computational techniques to complete this classification. Such an outcome would
+    greatly improve the understanding of the geometry of four-dimensional manifolds,
+    potentially leading to applications in several areas of science as well as image
+    processing.
+  approval_date: '2021-09-09'
+  publish_date: '2021-09-14'
+  start_date: '2022-01-01'
+  end_date: '2024-12-31'
+  value: 379500.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA188707-V1
+  ga_id: GA188707
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA188707-V2
+  ga_id: GA188707
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant

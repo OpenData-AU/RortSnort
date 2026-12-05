@@ -1,0 +1,36 @@
+award:
+  ga_id: GA341317
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: Australian Centre for Targeted Therapeutics
+  category: Medical Research
+  go_id: GO3551
+  selection_process: Open Competitive
+  purpose: MRFF 2021 Frontier Health and Medical Research Stage Two - Australian Centre
+    for Targeted Therapeutics
+  approval_date: '2023-05-10'
+  publish_date: '2023-10-25'
+  start_date: '2023-06-05'
+  end_date: '2025-11-30'
+  value: 16500000.0
+  variation_value: null
+  recipient_name: THE WALTER AND ELIZA HALL INSTITUTE OF MEDICAL RESEARCH
+  recipient_abn: '12004251423'
+  recipient_suburb: Parkville
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3052
+  total_value: null
+revisions:
+- ga_version_id: GA341317-V1
+  ga_id: GA341317
+  publish_date: '2025-05-21'
+  value: null
+  reason: Amending grant end date and novation of grantee
+- ga_version_id: GA341317-V2
+  ga_id: GA341317
+  publish_date: '2025-11-24'
+  value: null
+  reason: Extending end date

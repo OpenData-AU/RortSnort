@@ -1,0 +1,37 @@
+award:
+  ga_id: GA59206
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2019-08-28'
+  publish_date: '2019-10-10'
+  start_date: '2019-10-03'
+  end_date: '2020-09-12'
+  value: 55000.0
+  variation_value: null
+  recipient_name: COMMONWEALTH STEEL COMPANY PTY LIMITED
+  recipient_abn: '58000007698'
+  recipient_suburb: WARATAH
+  recipient_postcode: '2298'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2298
+  total_value: null
+revisions:
+- ga_version_id: GA59206-V1
+  ga_id: GA59206
+  publish_date: '2020-09-15'
+  value: null
+  reason: Extend end date, move funds into 22FY
+- ga_version_id: GA59206-V2
+  ga_id: GA59206
+  publish_date: '2021-07-27'
+  value: null
+  reason: Extend end date

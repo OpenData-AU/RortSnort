@@ -1,0 +1,47 @@
+award:
+  ga_id: GA2001
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Improving cereal grain quality using epigenetic regulators
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project aims to determine the epigenetic regulatory mechanisms that
+    control cereal grain quality and yield under water-deficit and heat stress. The
+    project will use next-generation sequencing to identify key epigenetic regulators  and
+    their functional target genes, which confer superior grain quality to elite genotypes
+    under adverse environments. Project outcomes will benefit cereal breeding by providing
+    more-tailored screening strategies and superior parental germplasm with enhanced
+    quality and yield. The development of nutritionally improved crops will benefit
+    the Australian cereal industry and export opportunities.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 365058.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA2001-V1
+  ga_id: GA2001
+  publish_date: '2019-08-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2001-V2
+  ga_id: GA2001
+  publish_date: '2021-07-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2001-V3
+  ga_id: GA2001
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

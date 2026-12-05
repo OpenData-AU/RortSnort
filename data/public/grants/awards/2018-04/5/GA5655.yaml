@@ -1,0 +1,42 @@
+award:
+  ga_id: GA5655
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-03-21'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 32569.41
+  variation_value: 160760.02000000002
+  recipient_name: St. Michaels Association Incorporated
+  recipient_abn: '17850072308'
+  recipient_suburb: NEWSTEAD
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 193329.43000000002
+revisions:
+- ga_version_id: GA5655-V1
+  ga_id: GA5655
+  publish_date: '2019-01-14'
+  value: 126870.99
+  reason: Increase in funding
+- ga_version_id: GA5655-V2
+  ga_id: GA5655
+  publish_date: '2019-01-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA5655-V3
+  ga_id: GA5655
+  publish_date: '2020-08-26'
+  value: 33889.03
+  reason: Change to End Date

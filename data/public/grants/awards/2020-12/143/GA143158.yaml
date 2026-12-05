@@ -1,0 +1,30 @@
+award:
+  ga_id: GA143158
+  uuid: null
+  agency: Department of Defence
+  program: Family Support Funding Program
+  sub_program: Support for Defence personnel, their families and local communities
+  category: Defence
+  go_id: GO4429
+  selection_process: Targeted or Restricted Competitive
+  purpose: Support the Rocket into Richmond RAAF program.
+  approval_date: '2020-12-03'
+  publish_date: '2020-12-18'
+  start_date: '2021-01-01'
+  end_date: '2021-06-30'
+  value: 20000.0
+  variation_value: 9000.0
+  recipient_name: One Giant Leap Foundation Limited
+  recipient_abn: '72614468594'
+  recipient_suburb: South Windsor
+  recipient_postcode: '2756'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2756
+  total_value: 29000.0
+revisions:
+- ga_version_id: GA143158-V1
+  ga_id: GA143158
+  publish_date: '2021-02-10'
+  value: 9000.0
+  reason: Amount was incorrect and now adjusted to reflect the agreement

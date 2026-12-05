@@ -1,0 +1,54 @@
+award:
+  ga_id: GA141220
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Cross-layer Design for Ultra-reliable Low-latency Communications
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3074
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop fundamental theories and practical technologies
+    for ultra-reliable low-latency communications "“ one of the grand challenges in
+    5G cellular networks. Due to the dynamic nature of wireless networks, existing
+    approaches dividing networks into multiple layers cannot guarantee a hard deadline
+    with high reliability. The outcomes of the project will be cross-layer models
+    for characterising the end-to-end performance, a prediction and communication
+    co-design framework for improving the delay-reliability trade-off, and an online
+    architecture for implementing model-based algorithms in real networks. They will
+    underpin the development of remote control and advancing automation in manufacturing,
+    transportation, mining, etc.
+  approval_date: '2020-12-01'
+  publish_date: '2020-12-08'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 432483.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA141220-V1
+  ga_id: GA141220
+  publish_date: '2021-04-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141220-V2
+  ga_id: GA141220
+  publish_date: '2021-06-29'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141220-V3
+  ga_id: GA141220
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141220-V4
+  ga_id: GA141220
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

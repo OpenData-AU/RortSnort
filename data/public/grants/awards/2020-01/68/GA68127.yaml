@@ -1,0 +1,36 @@
+award:
+  ga_id: GA68127
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Dementia Support - Building Capacity in Dementia Care
+  sub_program: National Dementia Support - Building Capacity in Dementia Care
+  category: Dementia
+  go_id: GO1777
+  selection_process: Open Competitive
+  purpose: This activity provides support services to people living with dementia,
+    their families, carers, health professionals and the wider community.
+  approval_date: '2019-08-22'
+  publish_date: '2020-01-02'
+  start_date: '2019-12-01'
+  end_date: '2022-06-30'
+  value: 36459731.0
+  variation_value: 609730.0
+  recipient_name: Dementia & Alzheimer's Australia Ltd
+  recipient_abn: '79625582771'
+  recipient_suburb: GRIFFITH
+  recipient_postcode: '2603'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 37069461.0
+revisions:
+- ga_version_id: GA68127-V1
+  ga_id: GA68127
+  publish_date: '2020-12-01'
+  value: 609730.0
+  reason: Increase in funding
+- ga_version_id: GA68127-V2
+  ga_id: GA68127
+  publish_date: '2022-06-24'
+  value: null
+  reason: Decrease in funding

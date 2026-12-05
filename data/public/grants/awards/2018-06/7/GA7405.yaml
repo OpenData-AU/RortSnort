@@ -1,0 +1,37 @@
+award:
+  ga_id: GA7405
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-03-29'
+  publish_date: '2018-06-22'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 127428.73
+  variation_value: 321333.50999999995
+  recipient_name: Achieve Australia Limited
+  recipient_abn: '49133306902'
+  recipient_suburb: NORTH RYDE
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 448762.23999999993
+revisions:
+- ga_version_id: GA7405-V1
+  ga_id: GA7405
+  publish_date: '2018-09-18'
+  value: 10454.22
+  reason: Increase in funding
+- ga_version_id: GA7405-V2
+  ga_id: GA7405
+  publish_date: '2020-08-26'
+  value: 310879.29
+  reason: Change to End Date

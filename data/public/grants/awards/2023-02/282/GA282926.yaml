@@ -1,0 +1,37 @@
+award:
+  ga_id: GA282926
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Residential AC - AN-ACC Transition Fund
+  sub_program: Residential AC Services and Sustainability Final Agreement for AN ACC
+    Transition Fund
+  category: Aged Care
+  go_id: GO5670
+  selection_process: Demand Driven
+  purpose: Residential AC Services and Sustainability Final Agreement for AN ACC Transition
+    Fund
+  approval_date: '2022-11-02'
+  publish_date: '2023-02-10'
+  start_date: '2023-01-24'
+  end_date: '2024-09-30'
+  value: 312390.0
+  variation_value: -285066.37
+  recipient_name: Daylesford Aged Care Services Pty Ltd
+  recipient_abn: '11114217024'
+  recipient_suburb: DAYLESFORD
+  recipient_postcode: '3460'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27323.630000000005
+revisions:
+- ga_version_id: GA282926-V1
+  ga_id: GA282926
+  publish_date: '2023-06-13'
+  value: -262390.0
+  reason: Decrease in funding
+- ga_version_id: GA282926-V2
+  ga_id: GA282926
+  publish_date: '2025-01-28'
+  value: -22676.37
+  reason: Decrease in funding

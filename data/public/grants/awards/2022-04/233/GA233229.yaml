@@ -1,0 +1,39 @@
+award:
+  ga_id: GA233229
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: Supporting Australia's Exhibiting Zoos and Aquariums program
+  sub_program: Animal care, Animal health care, Animal welfare related utilities
+  category: Disaster Relief
+  go_id: GO4778
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Supporting Australia’s Exhibiting Zoos and Aquariums Program provides
+    funding to eligible exhibiting zoos, aquariums and wildlife parks feeding and
+    actively caring for animals. Grant funds can only be used for the operating costs
+    associated with animal welfare during the Grant period.
+  approval_date: '2022-04-12'
+  publish_date: '2022-04-29'
+  start_date: '2022-04-12'
+  end_date: '2022-11-30'
+  value: 58561.0
+  variation_value: 9864.0
+  recipient_name: The Trustee for The Koala Park Sydney Unit Trust T/A Koala Park
+    Day Tours
+  recipient_abn: '95989331121'
+  recipient_suburb: WEST PENNANT HILLS
+  recipient_postcode: '2125'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2125
+  total_value: 68425.0
+revisions:
+- ga_version_id: GA233229-V1
+  ga_id: GA233229
+  publish_date: '2022-07-05'
+  value: 8807.0
+  reason: Variation added for Payment 2 for P8043
+- ga_version_id: GA233229-V2
+  ga_id: GA233229
+  publish_date: '2022-08-09'
+  value: 1057.0
+  reason: Adding the last variation amount to the total

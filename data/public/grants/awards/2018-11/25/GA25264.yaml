@@ -1,0 +1,31 @@
+award:
+  ga_id: GA25264
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Community Care
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2018-06-14'
+  publish_date: '2018-11-19'
+  start_date: '2018-07-02'
+  end_date: '2019-11-30'
+  value: 8164.73
+  variation_value: null
+  recipient_name: Returned and Services League of Australia Moonta Sub Branch
+  recipient_abn: '59449251756'
+  recipient_suburb: MOONTA
+  recipient_postcode: '5558'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA25264-V1
+  ga_id: GA25264
+  publish_date: '2019-03-26'
+  value: null
+  reason: Change to Start Date

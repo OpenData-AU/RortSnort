@@ -1,0 +1,35 @@
+award:
+  ga_id: GA169591
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2021-04-08'
+  publish_date: '2021-06-07'
+  start_date: '2021-06-04'
+  end_date: '2022-06-30'
+  value: 94757.52
+  variation_value: 48281.04
+  recipient_name: Blackall Range Care Group Limited
+  recipient_abn: '79727336591'
+  recipient_suburb: FLAXTON
+  recipient_postcode: '4560'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 143038.56
+revisions:
+- ga_version_id: GA169591-V1
+  ga_id: GA169591
+  publish_date: '2022-04-11'
+  value: 48281.04
+  reason: Increase in funding
+- ga_version_id: GA169591-V2
+  ga_id: GA169591
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date

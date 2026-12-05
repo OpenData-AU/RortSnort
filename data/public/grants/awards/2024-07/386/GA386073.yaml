@@ -1,0 +1,33 @@
+award:
+  ga_id: GA386073
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Comprehensive Primary Health Care
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: GO6742
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2024-05-10'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2028-06-30'
+  value: 18241033.76
+  variation_value: 38535058.14
+  recipient_name: Mulungu Aboriginal Corporation Primary Health Care Service
+  recipient_abn: '83709684565'
+  recipient_suburb: MAREEBA
+  recipient_postcode: '4880'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 56776091.900000006
+revisions:
+- ga_version_id: GA386073-V1
+  ga_id: GA386073
+  publish_date: '2026-07-02'
+  value: 38535058.14
+  reason: Change to End Date

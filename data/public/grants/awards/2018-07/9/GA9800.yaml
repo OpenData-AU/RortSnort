@@ -1,0 +1,42 @@
+award:
+  ga_id: GA9800
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-07-17'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 67100.0
+  variation_value: -56650.0
+  recipient_name: Stawell YMCA School's Out
+  recipient_abn: '57895303752'
+  recipient_suburb: STAWELL
+  recipient_postcode: '3380'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10450.0
+revisions:
+- ga_version_id: GA9800-V1
+  ga_id: GA9800
+  publish_date: '2018-11-02'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA9800-V2
+  ga_id: GA9800
+  publish_date: '2019-04-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA9800-V3
+  ga_id: GA9800
+  publish_date: '2019-06-13'
+  value: -56650.0
+  reason: Decrease in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA91596
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Building a Sustainable Workforce
+  sub_program: Building a Sustainable Workforce
+  category: Public Health Services
+  go_id: GO3423
+  selection_process: Targeted or Restricted Competitive
+  purpose: The objective of the Rural Health Workforce Support Activity is to contribute
+    to addressing health workforce shortages and maldistribution in regional, rural
+    and remote Australia.
+  approval_date: '2020-05-15'
+  publish_date: '2020-07-06'
+  start_date: '2020-07-01'
+  end_date: '2021-06-30'
+  value: 930821.1
+  variation_value: 125892.25
+  recipient_name: Rural Doctors Workforce Agency Incorporated
+  recipient_abn: '68063926518'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1056713.35
+revisions:
+- ga_version_id: GA91596-V1
+  ga_id: GA91596
+  publish_date: '2021-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA91596-V2
+  ga_id: GA91596
+  publish_date: '2021-07-05'
+  value: 125892.25
+  reason: Increase in funding

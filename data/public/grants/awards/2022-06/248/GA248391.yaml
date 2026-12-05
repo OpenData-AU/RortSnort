@@ -1,0 +1,37 @@
+award:
+  ga_id: GA248391
+  uuid: null
+  agency: Cancer Australia
+  program: 2021 Priority-driven Collaborative Cancer Research Scheme
+  sub_program: Applying artificial intelligence, epidemiological thinking and the
+    perspectives of women and their radiologists to address the problem of dense breasts
+  category: Cancer
+  go_id: GO4813
+  selection_process: Targeted or Restricted Competitive
+  purpose: Women with dense breasts (i.e. whose mammograms are mostly white) are more
+    likely to have an ‘interval’ breast cancer diagnosed before their next screen.
+    Artificial intelligence (computer systems able to perform tasks normally requiring
+    human intelligence) will be used to predict a woman’s risk of interval breast
+    cancer based on aspects of her mammogram and other information. The investigators
+    will use focus groups and surveys to find out how women feel about being given
+    such risk information so as to help plan implementation.
+  approval_date: '2022-04-07'
+  publish_date: '2022-06-17'
+  start_date: '2022-06-30'
+  end_date: '2024-06-29'
+  value: 369837.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: Melbourne
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA248391-V1
+  ga_id: GA248391
+  publish_date: '2026-09-11'
+  value: null
+  reason: No-cost extension

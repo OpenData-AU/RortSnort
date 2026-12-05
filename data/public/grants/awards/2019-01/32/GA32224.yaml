@@ -1,0 +1,65 @@
+award:
+  ga_id: GA32224
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 173250.0
+  variation_value: 129649.11
+  recipient_name: Inclusion Melbourne Inc.
+  recipient_abn: '67568450949'
+  recipient_suburb: ARMADALE
+  recipient_postcode: '3143'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 302899.11
+revisions:
+- ga_version_id: GA32224-V1
+  ga_id: GA32224
+  publish_date: '2019-02-26'
+  value: 888.46
+  reason: Increase in funding
+- ga_version_id: GA32224-V2
+  ga_id: GA32224
+  publish_date: '2019-12-19'
+  value: -34650.0
+  reason: Decrease in funding
+- ga_version_id: GA32224-V3
+  ga_id: GA32224
+  publish_date: '2020-08-26'
+  value: 27897.69
+  reason: Increase in funding
+- ga_version_id: GA32224-V4
+  ga_id: GA32224
+  publish_date: '2021-04-12'
+  value: 60557.32
+  reason: Increase in funding
+- ga_version_id: GA32224-V5
+  ga_id: GA32224
+  publish_date: '2021-05-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32224-V6
+  ga_id: GA32224
+  publish_date: '2022-05-03'
+  value: 72187.5
+  reason: Increase in funding
+- ga_version_id: GA32224-V7
+  ga_id: GA32224
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32224-V8
+  ga_id: GA32224
+  publish_date: '2023-07-07'
+  value: 2768.14
+  reason: Increase in funding

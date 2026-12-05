@@ -1,0 +1,35 @@
+award:
+  ga_id: GA334253
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-08-16'
+  publish_date: '2023-09-05'
+  start_date: '2023-09-01'
+  end_date: '2023-12-30'
+  value: 40653.58
+  variation_value: 10362.44
+  recipient_name: Prestige Inhome Care Pty Ltd
+  recipient_abn: '70146617807'
+  recipient_suburb: MOORABBIN
+  recipient_postcode: '3189'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 51016.020000000004
+revisions:
+- ga_version_id: GA334253-V1
+  ga_id: GA334253
+  publish_date: '2023-10-13'
+  value: 10362.44
+  reason: Increase in funding
+- ga_version_id: GA334253-V2
+  ga_id: GA334253
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

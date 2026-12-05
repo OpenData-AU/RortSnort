@@ -1,0 +1,39 @@
+award:
+  ga_id: GA319453
+  uuid: null
+  agency: Department of Education
+  program: National Collaborative Research Infrastructure Strategy (NCRIS) - National
+    Deuteration Facility (NDF) project
+  sub_program: National Deuteration Facility (NDF) project.
+  category: Higher Education
+  go_id: GO6102
+  selection_process: Closed Non-Competitive
+  purpose: National Collaborative Research Infrastructure Strategy (NCRIS) - continue
+    to support operations to 30 June 2028 for the National Deuteration Facility (NDF)
+    project.
+  approval_date: '2023-03-28'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2028-12-31'
+  value: 3693385.0
+  variation_value: 3725000.0
+  recipient_name: Australian Nuclear Science and Technology Organisation
+  recipient_abn: '47956969590'
+  recipient_suburb: Sydney
+  recipient_postcode: '2234'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2234
+  total_value: 7418385.0
+revisions:
+- ga_version_id: GA319453-V1
+  ga_id: GA319453
+  publish_date: '2023-11-21'
+  value: 2725000.0
+  reason: National Deuteration Facility (NDF) National Collaborative Research Infrastructure
+    Strategy (NCRIS) project - 2023 Submission funding
+- ga_version_id: GA319453-V2
+  ga_id: GA319453
+  publish_date: '2026-06-15'
+  value: 1000000.0
+  reason: Funding Increase

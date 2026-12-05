@@ -1,0 +1,53 @@
+award:
+  ga_id: GA166424
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cottage Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-20'
+  publish_date: '2021-05-25'
+  start_date: '2021-05-24'
+  end_date: '2022-06-30'
+  value: 416648.88
+  variation_value: 951919.94
+  recipient_name: MYASSIST-A PTY. LTD.
+  recipient_abn: '39618901901'
+  recipient_suburb: PIMPAMA
+  recipient_postcode: '4210'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1368568.8199999998
+revisions:
+- ga_version_id: GA166424-V1
+  ga_id: GA166424
+  publish_date: '2022-03-11'
+  value: 303473.31
+  reason: Increase in funding
+- ga_version_id: GA166424-V2
+  ga_id: GA166424
+  publish_date: '2022-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA166424-V3
+  ga_id: GA166424
+  publish_date: '2023-01-30'
+  value: 318646.99
+  reason: Increase in funding
+- ga_version_id: GA166424-V4
+  ga_id: GA166424
+  publish_date: '2023-03-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA166424-V5
+  ga_id: GA166424
+  publish_date: '2024-09-13'
+  value: 329799.64
+  reason: Change to End Date

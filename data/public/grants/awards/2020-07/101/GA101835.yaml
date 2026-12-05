@@ -1,0 +1,37 @@
+award:
+  ga_id: GA101835
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: Regional Tourism Bushfire Recovery Grant Program
+  sub_program: Bungendore Street Party
+  category: Disaster Relief
+  go_id: GO3689
+  selection_process: One-off/Ad hoc
+  purpose: This event will be free for those in the region; it will include a barbecue,
+    market stalls and other entertainment. Grant funding will be used for marketing
+    and promotion of the event.
+  approval_date: '2020-07-20'
+  publish_date: '2020-07-24'
+  start_date: '2020-10-24'
+  end_date: '2020-11-20'
+  value: 5500.0
+  variation_value: null
+  recipient_name: Queanbeyan-Palerang Regional Council
+  recipient_abn: '95933070982'
+  recipient_suburb: Queanbeyan
+  recipient_postcode: '2620'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2620
+  total_value: null
+revisions:
+- ga_version_id: GA101835-V1
+  ga_id: GA101835
+  publish_date: '2020-08-12'
+  value: null
+  reason: Category change.
+- ga_version_id: GA101835-V2
+  ga_id: GA101835
+  publish_date: '2020-09-29'
+  value: null
+  reason: Date change due to COVID-19.

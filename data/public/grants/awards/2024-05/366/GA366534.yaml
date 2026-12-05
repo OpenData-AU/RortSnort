@@ -1,0 +1,40 @@
+award:
+  ga_id: GA366534
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CALD PASTT Program
+  sub_program: CALD - Program of Assistance for Survivors of Torture and Trauma
+  category: Mental Health
+  go_id: GO6711
+  selection_process: One-off/Ad hoc
+  purpose: CALD - Program of Assistance for Survivors of Torture and Trauma
+  approval_date: '2024-03-08'
+  publish_date: '2024-05-06'
+  start_date: '2024-04-30'
+  end_date: '2025-06-30'
+  value: 759350.92
+  variation_value: 692725.86
+  recipient_name: The Victorian Foundation For Survivors of Torture Inc.
+  recipient_abn: '52783974656'
+  recipient_suburb: BRUNSWICK
+  recipient_postcode: '3056'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1452076.78
+revisions:
+- ga_version_id: GA366534-V1
+  ga_id: GA366534
+  publish_date: '2024-09-15'
+  value: 29545.76
+  reason: Increase in funding
+- ga_version_id: GA366534-V2
+  ga_id: GA366534
+  publish_date: '2025-07-08'
+  value: 327658.1
+  reason: Change to End Date
+- ga_version_id: GA366534-V3
+  ga_id: GA366534
+  publish_date: '2026-06-25'
+  value: 335522.0
+  reason: Change to End Date

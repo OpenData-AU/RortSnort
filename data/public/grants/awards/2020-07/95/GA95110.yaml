@@ -1,0 +1,58 @@
+award:
+  ga_id: GA95110
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 24654.42
+  variation_value: 68484.5
+  recipient_name: Epping Views Primary School Council
+  recipient_abn: '52577411518'
+  recipient_suburb: Epping
+  recipient_postcode: '3076'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3076
+  total_value: 93138.92
+revisions:
+- ga_version_id: GA95110-V1
+  ga_id: GA95110
+  publish_date: '2020-09-01'
+  value: 3287.26
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA95110-V2
+  ga_id: GA95110
+  publish_date: '2020-09-25'
+  value: 9861.76
+  reason: Additional Viability Support
+- ga_version_id: GA95110-V3
+  ga_id: GA95110
+  publish_date: '2020-09-29'
+  value: 1095.76
+  reason: Two Week Extension Victoria
+- ga_version_id: GA95110-V4
+  ga_id: GA95110
+  publish_date: '2020-10-16'
+  value: 54239.72
+  reason: Low Charged Hours
+- ga_version_id: GA95110-V5
+  ga_id: GA95110
+  publish_date: '2020-10-16'
+  value: 14792.65
+  reason: OSHC Extension
+- ga_version_id: GA95110-V6
+  ga_id: GA95110
+  publish_date: '2021-10-06'
+  value: -14792.65
+  reason: Change in Service Eligibility

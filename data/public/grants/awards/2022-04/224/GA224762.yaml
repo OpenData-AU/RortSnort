@@ -1,0 +1,65 @@
+award:
+  ga_id: GA224762
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Eating Disorders
+  sub_program: Eating Disorders
+  category: Mental Health
+  go_id: GO5350
+  selection_process: Closed Non-Competitive
+  purpose: Eating Disorders
+  approval_date: '2021-11-22'
+  publish_date: '2022-04-01'
+  start_date: '2022-04-01'
+  end_date: '2023-12-31'
+  value: 288750.0
+  variation_value: 861049.18
+  recipient_name: Eating Disorders Families Australia Limited
+  recipient_abn: '82613590588'
+  recipient_suburb: PULLENVALE
+  recipient_postcode: '4069'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1149799.1800000002
+revisions:
+- ga_version_id: GA224762-V1
+  ga_id: GA224762
+  publish_date: '2023-08-01'
+  value: 6327.18
+  reason: Increase in funding
+- ga_version_id: GA224762-V2
+  ga_id: GA224762
+  publish_date: '2023-08-28'
+  value: 165000.0
+  reason: Increase in funding
+- ga_version_id: GA224762-V3
+  ga_id: GA224762
+  publish_date: '2023-10-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA224762-V4
+  ga_id: GA224762
+  publish_date: '2024-09-20'
+  value: 165000.0
+  reason: Change to End Date
+- ga_version_id: GA224762-V5
+  ga_id: GA224762
+  publish_date: '2025-05-20'
+  value: 165000.0
+  reason: Change to End Date
+- ga_version_id: GA224762-V6
+  ga_id: GA224762
+  publish_date: '2025-06-05'
+  value: 6319.5
+  reason: Increase in funding
+- ga_version_id: GA224762-V7
+  ga_id: GA224762
+  publish_date: '2025-12-11'
+  value: 4702.5
+  reason: Increase in funding
+- ga_version_id: GA224762-V8
+  ga_id: GA224762
+  publish_date: '2026-07-30'
+  value: 348700.0
+  reason: Change to End Date

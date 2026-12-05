@@ -1,0 +1,36 @@
+award:
+  ga_id: GA55815
+  uuid: null
+  agency: Department of Social Services
+  program: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  sub_program: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  approval_date: '2019-03-31'
+  publish_date: '2019-07-15'
+  start_date: '2019-07-05'
+  end_date: '2020-06-30'
+  value: 93500.0
+  variation_value: null
+  recipient_name: Chameleon Regional Community Housing, Accommodation and Welfare
+    Association Inc.
+  recipient_abn: '22443504700'
+  recipient_suburb: REDCLIFFE
+  recipient_postcode: '4020'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA55815-V1
+  ga_id: GA55815
+  publish_date: '2020-06-11'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA55815-V2
+  ga_id: GA55815
+  publish_date: '2020-06-25'
+  value: null
+  reason: Change to End Date

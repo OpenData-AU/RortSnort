@@ -1,0 +1,44 @@
+award:
+  ga_id: GA521014
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Buidling Generative Models for 3D Reconstruction and Visual Perception
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7575
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop frameworks that interpret images by generating
+    them. The project expect to create a domain-specific geometric knowledge base
+    to ground image generation process, using large number of videos and minimal annotations.
+    The generation will allow for meaningful interventions, such as changes in the
+    location, orientation, and shape of objects within a scene. This will enable robotic
+    agents to plan and execute desired actions with precision. The focus on in-situ
+    learning to build low-cost generative models will strengthen Australian AI sovereignty.
+    The project is expected to aid efficient 3D asset creation, enhance virtual reality
+    applications, and accelerate adaption of generative models in autonomous decision
+    making.
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-09'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 623090.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA521014-V1
+  ga_id: GA521014
+  publish_date: '2026-01-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA521014-V2
+  ga_id: GA521014
+  publish_date: '2026-01-13'
+  value: null
+  reason: Variation to Grant

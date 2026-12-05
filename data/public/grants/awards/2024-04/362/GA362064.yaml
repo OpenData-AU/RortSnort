@@ -1,0 +1,33 @@
+award:
+  ga_id: GA362064
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-02-07'
+  publish_date: '2024-04-02'
+  start_date: '2024-03-27'
+  end_date: '2024-07-31'
+  value: 48648.6
+  variation_value: 100702.6
+  recipient_name: Gallipoli Health Services Limited
+  recipient_abn: '52167462213'
+  recipient_suburb: AUBURN
+  recipient_postcode: '2144'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 149351.2
+revisions:
+- ga_version_id: GA362064-V1
+  ga_id: GA362064
+  publish_date: '2024-09-10'
+  value: 100702.6
+  reason: Change to End Date

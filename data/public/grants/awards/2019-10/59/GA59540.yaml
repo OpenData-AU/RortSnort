@@ -1,0 +1,47 @@
+award:
+  ga_id: GA59540
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Small Residential Institutions
+  sub_program: Small Residential Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Small residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate or cluster setting
+    of 7 to 20 beds.
+  approval_date: '2018-05-11'
+  publish_date: '2019-10-21'
+  start_date: '2019-10-02'
+  end_date: '2020-06-30'
+  value: 431126.88
+  variation_value: 552263.92
+  recipient_name: Royal Rehab
+  recipient_abn: '34000025794'
+  recipient_suburb: RYDE
+  recipient_postcode: '2112'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 983390.8
+revisions:
+- ga_version_id: GA59540-V1
+  ga_id: GA59540
+  publish_date: '2020-04-22'
+  value: 589206.74
+  reason: Increase in funding
+- ga_version_id: GA59540-V2
+  ga_id: GA59540
+  publish_date: '2020-05-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA59540-V3
+  ga_id: GA59540
+  publish_date: '2020-06-02'
+  value: 66877.63
+  reason: Increase in funding
+- ga_version_id: GA59540-V4
+  ga_id: GA59540
+  publish_date: '2020-12-09'
+  value: -103820.45
+  reason: Decrease in funding

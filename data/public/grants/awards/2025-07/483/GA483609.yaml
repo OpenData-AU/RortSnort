@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483609
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Hoarding and squalor assistance
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 346457.91
+  variation_value: 12556.529999999999
+  recipient_name: Resthaven Incorporated
+  recipient_abn: '79976580833'
+  recipient_suburb: WAYVILLE
+  recipient_postcode: '5034'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 359014.43999999994
+revisions:
+- ga_version_id: GA483609-V1
+  ga_id: GA483609
+  publish_date: '2026-02-04'
+  value: 7595.24
+  reason: Increase in funding
+- ga_version_id: GA483609-V2
+  ga_id: GA483609
+  publish_date: '2026-11-27'
+  value: 4961.29
+  reason: Increase in funding

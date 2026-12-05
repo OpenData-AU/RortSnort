@@ -1,0 +1,32 @@
+award:
+  ga_id: GA60118
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Support Activity
+  sub_program: National Service Delivery - National Suicide Prevention
+  category: Mental Health
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: National Suicide Prevention activities funded under the National Suicide
+    Prevention Program (NSPP) for at-risk groups such as men, Indigenous people, people
+    in rural and remote Australia and those bereaved by suicide.
+  approval_date: '2019-06-20'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-18'
+  end_date: '2021-06-30'
+  value: 600000.0
+  variation_value: null
+  recipient_name: Beyond Blue Limited
+  recipient_abn: '87093865840'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA60118-V1
+  ga_id: GA60118
+  publish_date: '2021-02-03'
+  value: null
+  reason: Change to End Date

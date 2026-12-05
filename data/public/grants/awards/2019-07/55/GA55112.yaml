@@ -1,0 +1,43 @@
+award:
+  ga_id: GA55112
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 191324.19
+  variation_value: 400434.6
+  recipient_name: Mornington Peninsula Shire Council
+  recipient_abn: '53159890143'
+  recipient_suburb: HASTINGS
+  recipient_postcode: '3915'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 591758.79
+revisions:
+- ga_version_id: GA55112-V1
+  ga_id: GA55112
+  publish_date: '2019-11-18'
+  value: 2869.86
+  reason: Increase in funding
+- ga_version_id: GA55112-V2
+  ga_id: GA55112
+  publish_date: '2020-05-07'
+  value: 397564.74
+  reason: Increase in funding
+- ga_version_id: GA55112-V3
+  ga_id: GA55112
+  publish_date: '2020-06-03'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA239669
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-05-12'
+  publish_date: '2022-05-24'
+  start_date: '2022-05-20'
+  end_date: '2022-06-30'
+  value: 8280.0
+  variation_value: 480.0
+  recipient_name: TGCA Pty Ltd
+  recipient_abn: '28625162389'
+  recipient_suburb: BLACKBURN
+  recipient_postcode: '3130'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8760.0
+revisions:
+- ga_version_id: GA239669-V1
+  ga_id: GA239669
+  publish_date: '2022-08-11'
+  value: 480.0
+  reason: Increase in funding
+- ga_version_id: GA239669-V2
+  ga_id: GA239669
+  publish_date: '2022-09-13'
+  value: null
+  reason: Change to End Date

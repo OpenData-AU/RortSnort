@@ -1,0 +1,41 @@
+award:
+  ga_id: GA158353
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Est Pest Animal and Weed Pipeline
+  sub_program: SFSE - Pest Animal and Weed Management
+  category: Rural Development
+  go_id: GO4210
+  selection_process: Open Competitive
+  purpose: To support development and implementation of new or improved control tools
+    or technologies for established pest animals and weeds.
+  approval_date: '2021-01-27'
+  publish_date: '2021-04-01'
+  start_date: '2021-03-31'
+  end_date: '2023-06-30'
+  value: 2198321.4
+  variation_value: 0.0
+  recipient_name: The University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: CRAWLEY
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2198321.4
+revisions:
+- ga_version_id: GA158353-V1
+  ga_id: GA158353
+  publish_date: '2023-03-16'
+  value: -360085.66
+  reason: Decrease in funding
+- ga_version_id: GA158353-V2
+  ga_id: GA158353
+  publish_date: '2023-05-01'
+  value: 360085.66
+  reason: Change to End Date
+- ga_version_id: GA158353-V3
+  ga_id: GA158353
+  publish_date: '2024-08-19'
+  value: null
+  reason: Change to End Date

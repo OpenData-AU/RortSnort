@@ -1,0 +1,31 @@
+award:
+  ga_id: GA511879
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-10-08'
+  publish_date: '2025-10-13'
+  start_date: '2025-10-09'
+  end_date: '2026-11-30'
+  value: 279000.0
+  variation_value: 55000.0
+  recipient_name: Aspiring Early Learners
+  recipient_abn: '61663592194'
+  recipient_suburb: Dubbo
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 334000.0
+revisions:
+- ga_version_id: GA511879-V1
+  ga_id: GA511879
+  publish_date: '2026-10-20'
+  value: 55000.0
+  reason: Updates to Maximum Cap values

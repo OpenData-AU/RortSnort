@@ -1,0 +1,32 @@
+award:
+  ga_id: GA494653
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-23'
+  start_date: '2025-07-16'
+  end_date: '2027-07-31'
+  value: 238966.51
+  variation_value: -189153.96
+  recipient_name: Carealot Home Health Services Pty Ltd
+  recipient_abn: '37070028401'
+  recipient_suburb: CLAREMONT
+  recipient_postcode: '6010'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 49812.55000000002
+revisions:
+- ga_version_id: GA494653-V1
+  ga_id: GA494653
+  publish_date: '2026-01-07'
+  value: -189153.96
+  reason: Decrease in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA19190
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Remote Area Workforce Support
+  sub_program: Remote Area Workforce Support
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Remote Area Workforce Support provides a range of programs supporting rural
+    and remote health professionals and their families. This includes support , education
+    and training for Rural and Remote Health Workforce .
+  approval_date: '2018-06-07'
+  publish_date: '2018-08-29'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 13691504.2
+  variation_value: 902000.0
+  recipient_name: Cranaplus Incorporated
+  recipient_abn: '31601433502'
+  recipient_suburb: CAIRNS
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14593504.2
+revisions:
+- ga_version_id: GA19190-V1
+  ga_id: GA19190
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA19190-V2
+  ga_id: GA19190
+  publish_date: '2020-08-26'
+  value: 902000.0
+  reason: Increase in funding

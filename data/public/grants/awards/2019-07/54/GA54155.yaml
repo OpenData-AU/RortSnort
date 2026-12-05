@@ -1,0 +1,73 @@
+award:
+  ga_id: GA54155
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 44072.11
+  variation_value: 172569.73
+  recipient_name: Gannawarra Shire Council
+  recipient_abn: '98993182937'
+  recipient_suburb: KERANG
+  recipient_postcode: '3579'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 216641.84000000003
+revisions:
+- ga_version_id: GA54155-V1
+  ga_id: GA54155
+  publish_date: '2019-11-18'
+  value: 661.08
+  reason: Increase in funding
+- ga_version_id: GA54155-V2
+  ga_id: GA54155
+  publish_date: '2020-04-20'
+  value: 91580.25
+  reason: Increase in funding
+- ga_version_id: GA54155-V3
+  ga_id: GA54155
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54155-V4
+  ga_id: GA54155
+  publish_date: '2022-05-04'
+  value: 46868.7
+  reason: Increase in funding
+- ga_version_id: GA54155-V5
+  ga_id: GA54155
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54155-V6
+  ga_id: GA54155
+  publish_date: '2022-11-09'
+  value: 5798.4
+  reason: Increase in funding
+- ga_version_id: GA54155-V7
+  ga_id: GA54155
+  publish_date: '2023-03-20'
+  value: 55300.46
+  reason: Increase in funding
+- ga_version_id: GA54155-V8
+  ga_id: GA54155
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54155-V9
+  ga_id: GA54155
+  publish_date: '2023-10-03'
+  value: -27639.16
+  reason: Decrease in funding

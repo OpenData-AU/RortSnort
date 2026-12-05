@@ -1,0 +1,33 @@
+award:
+  ga_id: GA11894
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-04-01'
+  publish_date: '2018-07-23'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 14078.55
+  variation_value: 11601.0
+  recipient_name: Minister for Human Services as represented by the Department of
+    Human Services
+  recipient_abn: '11525031744'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 25679.55
+revisions:
+- ga_version_id: GA11894-V1
+  ga_id: GA11894
+  publish_date: '2020-08-26'
+  value: 11601.0
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA314392
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-05-01'
+  publish_date: '2023-06-21'
+  start_date: '2023-06-15'
+  end_date: '2023-06-29'
+  value: 502315.69
+  variation_value: 1388.54
+  recipient_name: Lollies Management Pty. Ltd.
+  recipient_abn: '40010533589'
+  recipient_suburb: FOREST LAKE
+  recipient_postcode: '4078'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 503704.23
+revisions:
+- ga_version_id: GA314392-V1
+  ga_id: GA314392
+  publish_date: '2023-06-30'
+  value: 1388.54
+  reason: Increase in funding
+- ga_version_id: GA314392-V2
+  ga_id: GA314392
+  publish_date: '2023-07-31'
+  value: null
+  reason: Change to End Date

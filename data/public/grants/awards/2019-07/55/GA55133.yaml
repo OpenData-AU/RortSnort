@@ -1,0 +1,35 @@
+award:
+  ga_id: GA55133
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Interface
+  sub_program: Psychosocial Program Support
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Psychosocial Support Interface
+  approval_date: '2019-03-20'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-25'
+  end_date: '2020-06-30'
+  value: 1031355.13
+  variation_value: 125302.76
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1156657.89
+revisions:
+- ga_version_id: GA55133-V1
+  ga_id: GA55133
+  publish_date: '2020-11-09'
+  value: 125302.76
+  reason: Increase in funding
+- ga_version_id: GA55133-V2
+  ga_id: GA55133
+  publish_date: '2021-01-13'
+  value: null
+  reason: Change to End Date

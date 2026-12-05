@@ -1,0 +1,55 @@
+award:
+  ga_id: GA33411
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-02-08'
+  start_date: '2019-01-24'
+  end_date: '2021-06-30'
+  value: 24500.0
+  variation_value: 27907.68
+  recipient_name: Spanish Community Care Association Incorporated
+  recipient_abn: '70472667615'
+  recipient_suburb: WATERLOO
+  recipient_postcode: '2017'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 52407.68
+revisions:
+- ga_version_id: GA33411-V1
+  ga_id: GA33411
+  publish_date: '2020-08-26'
+  value: 4900.0
+  reason: Increase in funding
+- ga_version_id: GA33411-V2
+  ga_id: GA33411
+  publish_date: '2021-04-12'
+  value: 10287.94
+  reason: Increase in funding
+- ga_version_id: GA33411-V3
+  ga_id: GA33411
+  publish_date: '2021-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA33411-V4
+  ga_id: GA33411
+  publish_date: '2022-05-04'
+  value: 12250.0
+  reason: Increase in funding
+- ga_version_id: GA33411-V5
+  ga_id: GA33411
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA33411-V6
+  ga_id: GA33411
+  publish_date: '2023-07-07'
+  value: 469.74
+  reason: Increase in funding

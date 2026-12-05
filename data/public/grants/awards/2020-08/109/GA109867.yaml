@@ -1,0 +1,60 @@
+award:
+  ga_id: GA109867
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 49280.0
+  variation_value: 17280.0
+  recipient_name: Far West Local Health District
+  recipient_abn: '71030541064'
+  recipient_suburb: BROKEN HILL
+  recipient_postcode: '2880'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 66560.0
+revisions:
+- ga_version_id: GA109867-V1
+  ga_id: GA109867
+  publish_date: '2020-09-21'
+  value: -3360.0
+  reason: Decrease in funding
+- ga_version_id: GA109867-V2
+  ga_id: GA109867
+  publish_date: '2021-02-11'
+  value: 21280.0
+  reason: Increase in funding
+- ga_version_id: GA109867-V3
+  ga_id: GA109867
+  publish_date: '2021-03-04'
+  value: -21280.0
+  reason: Decrease in funding
+- ga_version_id: GA109867-V4
+  ga_id: GA109867
+  publish_date: '2021-03-26'
+  value: 19840.0
+  reason: Increase in funding
+- ga_version_id: GA109867-V5
+  ga_id: GA109867
+  publish_date: '2021-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA109867-V6
+  ga_id: GA109867
+  publish_date: '2022-02-18'
+  value: 800.0
+  reason: Increase in funding
+- ga_version_id: GA109867-V7
+  ga_id: GA109867
+  publish_date: '2022-02-28'
+  value: null
+  reason: Change to End Date

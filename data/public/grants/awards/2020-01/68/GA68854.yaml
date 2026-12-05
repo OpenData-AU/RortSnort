@@ -1,0 +1,36 @@
+award:
+  ga_id: GA68854
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2019-07-01'
+  publish_date: '2020-01-06'
+  start_date: '2019-12-18'
+  end_date: '2020-06-30'
+  value: 80034.24
+  variation_value: 82035.1
+  recipient_name: Dare Disability Support
+  recipient_abn: '15000692366'
+  recipient_suburb: SPRINGWOOD
+  recipient_postcode: '2777'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 162069.34000000003
+revisions:
+- ga_version_id: GA68854-V1
+  ga_id: GA68854
+  publish_date: '2020-04-22'
+  value: 82035.1
+  reason: Increase in funding
+- ga_version_id: GA68854-V2
+  ga_id: GA68854
+  publish_date: '2020-05-06'
+  value: null
+  reason: Change to End Date

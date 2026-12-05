@@ -1,0 +1,47 @@
+award:
+  ga_id: GA396359
+  uuid: null
+  agency: Office of National Intelligence
+  program: National Intelligence and Security Discovery Research Grants
+  sub_program: Unsupervised User Identification At-Scale Using Multi-Modal Behavioural
+    Biometrics
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6544
+  selection_process: Targeted or Restricted Competitive
+  purpose: "With the pervasive deployment of the Internet of Things and advances in
+    sensing technology and end-user devices, individuals interact with their surroundings
+    digitally. This enables the collection of behavioural biometrics data from disparate
+    sources. However, all the available information cannot be used to provide accurate
+    and robust person identification due to unlabelled, noisy, incomplete data streams
+    coming from these disparate sources. \n\nThis project aims to develop techniques
+    to use incomplete data for person identification and tracking without necessarily
+    knowing the person's identity. This will be achieved by developing new machine
+    learning models, that take into account the multi-modality and unreliability of
+    data. It will advance the fundamental understanding of the capabilities of using
+    new machine learnign techniques and create algorithms, and system mechanisms to
+    develop new person identification applications  that will enhance national security."
+  approval_date: '2024-09-10'
+  publish_date: '2024-09-16'
+  start_date: '2024-09-10'
+  end_date: '2027-06-30'
+  value: 799706.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA396359-V1
+  ga_id: GA396359
+  publish_date: '2024-11-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA396359-V2
+  ga_id: GA396359
+  publish_date: '2025-03-31'
+  value: null
+  reason: Variation to Grant

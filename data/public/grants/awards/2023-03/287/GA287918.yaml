@@ -1,0 +1,53 @@
+award:
+  ga_id: GA287918
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-11-29'
+  publish_date: '2023-03-10'
+  start_date: '2023-03-02'
+  end_date: '2023-07-31'
+  value: 85800.0
+  variation_value: 383812.28
+  recipient_name: Palm Beach Share-n-care Centre Incorporated
+  recipient_abn: '71643380255'
+  recipient_suburb: PALM BEACH
+  recipient_postcode: '4221'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 469612.28
+revisions:
+- ga_version_id: GA287918-V1
+  ga_id: GA287918
+  publish_date: '2023-04-05'
+  value: 90090.0
+  reason: Increase in funding
+- ga_version_id: GA287918-V2
+  ga_id: GA287918
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA287918-V3
+  ga_id: GA287918
+  publish_date: '2024-02-09'
+  value: 58987.5
+  reason: Increase in funding
+- ga_version_id: GA287918-V4
+  ga_id: GA287918
+  publish_date: '2024-03-28'
+  value: 19387.5
+  reason: Increase in funding
+- ga_version_id: GA287918-V5
+  ga_id: GA287918
+  publish_date: '2024-09-13'
+  value: 215347.28
+  reason: Change to End Date

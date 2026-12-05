@@ -1,0 +1,42 @@
+award:
+  ga_id: GA484398
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 2244480.88
+  variation_value: 134715.82
+  recipient_name: Silver Chain Group Limited
+  recipient_abn: '77119417018'
+  recipient_suburb: OSBORNE PARK
+  recipient_postcode: '6017'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2379196.6999999997
+revisions:
+- ga_version_id: GA484398-V1
+  ga_id: GA484398
+  publish_date: '2026-07-02'
+  value: 160519.98
+  reason: Increase in funding
+- ga_version_id: GA484398-V2
+  ga_id: GA484398
+  publish_date: '2026-09-02'
+  value: -59398.83
+  reason: Decrease in funding
+- ga_version_id: GA484398-V3
+  ga_id: GA484398
+  publish_date: '2026-11-27'
+  value: 33594.67
+  reason: Increase in funding

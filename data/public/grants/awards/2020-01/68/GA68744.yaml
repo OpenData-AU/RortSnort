@@ -1,0 +1,54 @@
+award:
+  ga_id: GA68744
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Data synthesis to quantitatively understand and improve vision systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1742
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to build high-fidelity synthetic data, to understand
+    how a machine vision system reacts to environmental factors and consequently improve
+    the ability of the system to generalise in the real world. This project expects
+    to generate new knowledge in the area of computer vision using innovative techniques
+    of data synthesis, analysis, and domain adaptation. The expected outcomes include
+    new scientific discoveries and domain adaptation algorithms derived from synthetic
+    data for real-world applications. The benefits are expected to be widespread across
+    sectors such as transportation, security, and manufacturing, including safer robotic
+    navigation, defect detection, and smart video surveillance to improve community
+    safety.
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 400998.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA68744-V1
+  ga_id: GA68744
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68744-V2
+  ga_id: GA68744
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68744-V3
+  ga_id: GA68744
+  publish_date: '2022-07-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68744-V4
+  ga_id: GA68744
+  publish_date: '2023-04-19'
+  value: null
+  reason: Variation to Grant

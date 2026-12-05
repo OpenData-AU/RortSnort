@@ -1,0 +1,31 @@
+award:
+  ga_id: GA5908
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Business Management
+  sub_program: Business Growth Grant
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: A Business Growth Grant has been awarded to undertake strategic business
+    activities.
+  approval_date: '2018-03-26'
+  publish_date: '2018-04-30'
+  start_date: '2018-04-16'
+  end_date: '2019-04-18'
+  value: 12031.25
+  variation_value: 11000.0
+  recipient_name: SHEARWATER SOLUTIONS PTY LTD
+  recipient_abn: '96083648524'
+  recipient_suburb: CHATSWOOD
+  recipient_postcode: '2057'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2067
+  total_value: 23031.25
+revisions:
+- ga_version_id: GA5908-V1
+  ga_id: GA5908
+  publish_date: '2018-07-16'
+  value: 11000.0
+  reason: Update finish date and payment amount

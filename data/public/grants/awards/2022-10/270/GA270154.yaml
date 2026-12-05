@@ -1,0 +1,43 @@
+award:
+  ga_id: GA270154
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Scalable and Lightweight On-Device Recommender Systems
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to address the resource-intensive and non-resilient nature
+    of existing cloud-based personalised recommendation services. This project expects
+    to generate new knowledge in the intersection of on-device machine learning and
+    recommender systems. The expected outcomes include a novel auto-deployment platform
+    that can efficiently customise a model for each user device's configuration, supporting
+    on-device recommendation and model updates with tiny computational footprints.
+    The benefits of these outcomes will position Australia at the forefront of AI
+    and give numerous businesses the tools needed to deploy innovative business systems
+    with a secure and cost-effective advantage.
+  approval_date: '2022-10-14'
+  publish_date: '2022-10-19'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 420154.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA270154-V1
+  ga_id: GA270154
+  publish_date: '2023-01-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA270154-V2
+  ga_id: GA270154
+  publish_date: '2026-06-09'
+  value: null
+  reason: Variation to Grant

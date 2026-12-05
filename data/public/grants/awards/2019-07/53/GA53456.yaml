@@ -1,0 +1,68 @@
+award:
+  ga_id: GA53456
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Assistance with Care and Housing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-05-02'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 1159322.09
+  variation_value: 2641493.4099999997
+  recipient_name: Australian Red Cross Society
+  recipient_abn: '50169561394'
+  recipient_suburb: NORTH MELBOURNE
+  recipient_postcode: '3051'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3800815.5
+revisions:
+- ga_version_id: GA53456-V1
+  ga_id: GA53456
+  publish_date: '2019-11-18'
+  value: 17389.83
+  reason: Increase in funding
+- ga_version_id: GA53456-V2
+  ga_id: GA53456
+  publish_date: '2020-06-11'
+  value: 2250441.59
+  reason: Increase in funding
+- ga_version_id: GA53456-V3
+  ga_id: GA53456
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53456-V4
+  ga_id: GA53456
+  publish_date: '2020-09-17'
+  value: -669458.42
+  reason: Decrease in funding
+- ga_version_id: GA53456-V5
+  ga_id: GA53456
+  publish_date: '2022-05-04'
+  value: 594125.75
+  reason: Increase in funding
+- ga_version_id: GA53456-V6
+  ga_id: GA53456
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53456-V7
+  ga_id: GA53456
+  publish_date: '2023-05-16'
+  value: 448994.66
+  reason: Increase in funding
+- ga_version_id: GA53456-V8
+  ga_id: GA53456
+  publish_date: '2023-08-22'
+  value: null
+  reason: Change to End Date

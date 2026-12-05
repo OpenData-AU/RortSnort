@@ -1,0 +1,45 @@
+award:
+  ga_id: GA28780
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Cell types and cell states revealed by single-cell regulatory networks
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO896
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to use single-cell gene regulation networks to predict
+    cell types. Computational approaches are needed to recapitulate how the over 37
+    trillion cells program the shared genome sequence in a human body to create astoundingly
+    diverse forms and functions. This project integrates millions of high-resolution
+    single-cell gene expression profiles with large-scale population regulatory data
+    to systematically reconstruct gene regulatory networks. These networks are the
+    molecular basis for understanding human cells. This projects outcomes intend to
+    include the first reference single-cell regulatory database and novel methods
+    and software to predict individual cells. This project will contribute to advancing
+    Australia's capabilities in single-cell, precision medicine, and big biological
+    data analysis leading to significant scientific, societal and commercial benefits.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 415737.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA28780-V1
+  ga_id: GA28780
+  publish_date: '2021-07-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28780-V2
+  ga_id: GA28780
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

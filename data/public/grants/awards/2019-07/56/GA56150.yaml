@@ -1,0 +1,35 @@
+award:
+  ga_id: GA56150
+  uuid: null
+  agency: Department of Defence
+  program: New Air Combat Capability - Industry Support Program
+  sub_program: New Air Combat Capability - Industry Grant
+  category: Defence
+  go_id: GO601
+  selection_process: Open Competitive
+  purpose: Driving Advanced Production Technologies for JSF Weapons Adapter Systems.
+  approval_date: '2019-02-01'
+  publish_date: '2019-07-17'
+  start_date: '2019-05-01'
+  end_date: '2020-01-31'
+  value: 1100000.0
+  variation_value: null
+  recipient_name: Ferra Engineering Pty Ltd
+  recipient_abn: '88060996465'
+  recipient_suburb: Tingalpa
+  recipient_postcode: '4173'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA56150-V1
+  ga_id: GA56150
+  publish_date: '2020-05-15'
+  value: null
+  reason: Variation dates
+- ga_version_id: GA56150-V2
+  ga_id: GA56150
+  publish_date: '2023-07-12'
+  value: null
+  reason: Advised of change from NACC

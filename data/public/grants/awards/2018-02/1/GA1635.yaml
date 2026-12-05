@@ -1,0 +1,40 @@
+award:
+  ga_id: GA1635
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Advanced Manufacturing Growth Fund
+  sub_program: Advanced GMP Manufacture of Polymer Microfluidic Devices
+  category: Industry Innovation
+  go_id: null
+  selection_process: Open Competitive
+  purpose: MiniFAB is a contract manufacturer of advanced polymer microfluidic devices
+    that exports all of its product to customers in the medtech, health, medical diagnostic
+    and drug discovery industries. The planned manufacturing expansion uses GMP cleanrooms
+    for injection moulding, bio–surface modification, laser micromaching and precision
+    assembly, and expands the range of fabrication materials to include new polymers,
+    membranes, elastomers and bio–functionalised surfaces.
+  approval_date: '2017-10-11'
+  publish_date: '2018-02-16'
+  start_date: '2018-01-15'
+  end_date: '2020-01-06'
+  value: 1297000.0
+  variation_value: 129700.0
+  recipient_name: MINIFAB (AUST) PTY LTD
+  recipient_abn: '53100768474'
+  recipient_suburb: SCORESBY
+  recipient_postcode: '3179'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3179
+  total_value: 1426700.0
+revisions:
+- ga_version_id: GA1635-V1
+  ga_id: GA1635
+  publish_date: '2018-02-16'
+  value: 129700.0
+  reason: Amending value to add GST
+- ga_version_id: GA1635-V2
+  ga_id: GA1635
+  publish_date: '2018-07-25'
+  value: null
+  reason: Grant End Date amended

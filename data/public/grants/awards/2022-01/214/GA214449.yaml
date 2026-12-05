@@ -1,0 +1,44 @@
+award:
+  ga_id: GA214449
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'MemberGuard: Protecting Machine Learning Privacy from Membership Inference'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: Machine Learning has become a core part of many real-world applications.
+    However, machine learning models are vulnerable to membership inference attacks.
+    In these attacks, an adversary can infer if a given data record has been part
+    of the model's training data. In this project, the team aims to develop new techniques
+    that can be used to counter these attacks, such as 1) new analytical models for
+    membership leakage, 2) new methods for susceptibility diagnosis, 3) new defences
+    that leverage privacy and utility. Data-oriented services are estimated to be
+    valuable assets in the future. These techniques can help Australia gain cutting
+    edge advantage in machine learning security and privacy and protect its intellectual
+    property on these services.
+  approval_date: '2022-01-14'
+  publish_date: '2022-01-20'
+  start_date: '2022-01-14'
+  end_date: '2024-12-31'
+  value: 450000.0
+  variation_value: null
+  recipient_name: Swinburne University of Technology
+  recipient_abn: '13628586699'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3122
+  total_value: null
+revisions:
+- ga_version_id: GA214449-V1
+  ga_id: GA214449
+  publish_date: '2024-05-29'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214449-V2
+  ga_id: GA214449
+  publish_date: '2025-11-04'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA213941
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Ultrasensitive indicators to track decontamination in healthcare facilities
+  category: Industry Innovation
+  go_id: GO4636
+  selection_process: Open Competitive
+  purpose: Patients remain at risk of cross-contamination with potential serious consequences
+    due to poor sensitivity and subjectivity of current protocols for decontamination
+    of medical instruments. Currently no integrated system exists to detect and remove
+    pathogenic proteins which are associated with clinical conditions including neurodegenerative
+    disorders.  This project develops a solution comprising of a new indicator, a
+    highly sensitive detector and new enzyme formulations for the cleaning and deactivation
+    of pathogenic proteins. These will be manufactured locally and brought to global
+    markets by Nanosonics, an Australian ASX 200 company with a successful track record
+    of manufacturing and commercialisation of decontamination products.
+  approval_date: '2021-08-25'
+  publish_date: '2022-01-14'
+  start_date: '2022-01-01'
+  end_date: '2025-06-09'
+  value: 3192244.0
+  variation_value: null
+  recipient_name: NOVAPHARM RESEARCH (AUSTRALIA) PTY LTD
+  recipient_abn: '83003086637'
+  recipient_suburb: ROSEBERY
+  recipient_postcode: '2018'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2066
+  total_value: null
+revisions:
+- ga_version_id: GA213941-V1
+  ga_id: GA213941
+  publish_date: '2024-11-14'
+  value: null
+  reason: Extending end date

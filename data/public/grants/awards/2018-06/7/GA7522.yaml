@@ -1,0 +1,32 @@
+award:
+  ga_id: GA7522
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Behaviour/Specialist Intervention
+  sub_program: Behaviour/Specialist Intervention
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These include the range of services relating to supporting people with
+    challenging behaviours and include intensive intervention support, training and
+    education in positive behaviour support and consultancy services for other professionals.
+  approval_date: '2018-01-22'
+  publish_date: '2018-06-22'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 10356.06
+  variation_value: 15843.65
+  recipient_name: Multitask Human Resource Foundation Limited
+  recipient_abn: '48738917341'
+  recipient_suburb: EAST LISMORE
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 26199.71
+revisions:
+- ga_version_id: GA7522-V1
+  ga_id: GA7522
+  publish_date: '2020-08-26'
+  value: 15843.65
+  reason: Change to End Date

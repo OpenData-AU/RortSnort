@@ -1,0 +1,60 @@
+award:
+  ga_id: GA199642
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-10-27'
+  start_date: '2021-10-21'
+  end_date: '2022-12-31'
+  value: 648284.89
+  variation_value: 547441.08
+  recipient_name: Gellibrand Support Services Inc.
+  recipient_abn: '16025675584'
+  recipient_suburb: SUNSHINE
+  recipient_postcode: '3020'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1195725.97
+revisions:
+- ga_version_id: GA199642-V1
+  ga_id: GA199642
+  publish_date: '2021-12-06'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA199642-V2
+  ga_id: GA199642
+  publish_date: '2022-08-31'
+  value: 7931.0
+  reason: Increase in funding
+- ga_version_id: GA199642-V3
+  ga_id: GA199642
+  publish_date: '2022-10-10'
+  value: -20672.49
+  reason: Decrease in funding
+- ga_version_id: GA199642-V4
+  ga_id: GA199642
+  publish_date: '2022-11-21'
+  value: 348197.17
+  reason: Increase in funding
+- ga_version_id: GA199642-V5
+  ga_id: GA199642
+  publish_date: '2023-01-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA199642-V6
+  ga_id: GA199642
+  publish_date: '2023-02-10'
+  value: 199756.3
+  reason: Increase in funding
+- ga_version_id: GA199642-V7
+  ga_id: GA199642
+  publish_date: '2023-07-31'
+  value: 12229.1
+  reason: Increase in funding

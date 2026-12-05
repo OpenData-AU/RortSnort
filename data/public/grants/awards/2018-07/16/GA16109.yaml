@@ -1,0 +1,38 @@
+award:
+  ga_id: GA16109
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 139909.2
+  variation_value: -68905.28
+  recipient_name: Blind Welfare Association of S.A. Incorporated
+  recipient_abn: '73095200204'
+  recipient_suburb: GILLES PLAINS
+  recipient_postcode: '5086'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 71003.92000000001
+revisions:
+- ga_version_id: GA16109-V1
+  ga_id: GA16109
+  publish_date: '2019-05-13'
+  value: 2098.64
+  reason: Increase in funding
+- ga_version_id: GA16109-V2
+  ga_id: GA16109
+  publish_date: '2020-08-26'
+  value: -71003.92
+  reason: Decrease in funding

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA82832
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Operational - AOD Treatment
+  sub_program: Non Government Organisation Treatment Grants Program
+  category: Addiction and Substance Abuse
+  go_id: GO3535
+  selection_process: Closed Non-Competitive
+  purpose: PHN AOD Operational - AOD Treatment
+  approval_date: '2020-01-20'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-05'
+  end_date: '2021-06-30'
+  value: 946657.58
+  variation_value: null
+  recipient_name: North Queensland Primary Healthcare Network Limited
+  recipient_abn: '35605757640'
+  recipient_suburb: CAIRNS
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA82832-V1
+  ga_id: GA82832
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA82832-V2
+  ga_id: GA82832
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date

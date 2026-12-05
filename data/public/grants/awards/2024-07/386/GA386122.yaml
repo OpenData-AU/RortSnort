@@ -1,0 +1,33 @@
+award:
+  ga_id: GA386122
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Comprehensive Primary Health Care
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: GO6742
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2024-05-10'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2028-06-30'
+  value: 8986935.99
+  variation_value: 18958601.31
+  recipient_name: Katungul Aboriginal Corporation Regional Health and Community Services
+  recipient_abn: '35679076545'
+  recipient_suburb: NAROOMA
+  recipient_postcode: '2546'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27945537.299999997
+revisions:
+- ga_version_id: GA386122-V1
+  ga_id: GA386122
+  publish_date: '2026-07-16'
+  value: 18958601.31
+  reason: Change to End Date

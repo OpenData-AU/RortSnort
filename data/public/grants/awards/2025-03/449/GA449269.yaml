@@ -1,0 +1,36 @@
+award:
+  ga_id: GA449269
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-26'
+  publish_date: '2025-03-31'
+  start_date: '2025-03-27'
+  end_date: '2026-11-30'
+  value: 254478.13
+  variation_value: 194000.0
+  recipient_name: Bilingual By Five Canning Vale
+  recipient_abn: '96658046265'
+  recipient_suburb: Canning Vale
+  recipient_postcode: '6155'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 448478.13
+revisions:
+- ga_version_id: GA449269-V1
+  ga_id: GA449269
+  publish_date: '2026-06-03'
+  value: 128000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA449269-V2
+  ga_id: GA449269
+  publish_date: '2026-09-30'
+  value: 66000.0
+  reason: Updates to Maximum Cap values

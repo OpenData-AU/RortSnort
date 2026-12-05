@@ -1,0 +1,43 @@
+award:
+  ga_id: GA5014
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 195745.57
+  variation_value: 326628.35
+  recipient_name: Mirridong Services Inc.
+  recipient_abn: '34210703350'
+  recipient_suburb: YARRAM
+  recipient_postcode: '3971'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 522373.92
+revisions:
+- ga_version_id: GA5014-V1
+  ga_id: GA5014
+  publish_date: '2019-02-26'
+  value: 161297.95
+  reason: Increase in funding
+- ga_version_id: GA5014-V2
+  ga_id: GA5014
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA5014-V3
+  ga_id: GA5014
+  publish_date: '2020-08-26'
+  value: 165330.4
+  reason: Change to End Date

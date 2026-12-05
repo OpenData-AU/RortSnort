@@ -1,0 +1,35 @@
+award:
+  ga_id: GA44358
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: South Australia AOD Treatment Support
+  sub_program: South Australia Alcohol and Other Drugs Treatment Support
+  category: Addiction and Substance Abuse
+  go_id: GO1706
+  selection_process: Targeted or Restricted Competitive
+  purpose: South Australia Alcohol and Other Drugs Treatment Support
+  approval_date: '2019-02-27'
+  publish_date: '2019-05-31'
+  start_date: '2019-05-24'
+  end_date: '2021-06-30'
+  value: 3296252.3
+  variation_value: null
+  recipient_name: Baptist Care (SA) Incorporated
+  recipient_abn: '81257754846'
+  recipient_suburb: WAYVILLE
+  recipient_postcode: '5034'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA44358-V1
+  ga_id: GA44358
+  publish_date: '2021-02-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA44358-V2
+  ga_id: GA44358
+  publish_date: '2022-07-08'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA15261
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-05-01'
+  publish_date: '2018-07-24'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 65624.8
+  variation_value: 117159.77
+  recipient_name: Accommodation Network Pty. Limited
+  recipient_abn: '75065087210'
+  recipient_suburb: ROBINA
+  recipient_postcode: '4226'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 182784.57
+revisions:
+- ga_version_id: GA15261-V1
+  ga_id: GA15261
+  publish_date: '2020-08-26'
+  value: 117159.77
+  reason: Change to End Date

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA175081
+  uuid: null
+  agency: Department of Social Services
+  program: Family Mental Health Support Services
+  sub_program: Family Mental Health Support Services
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provide intervention and support for children and young people through
+    strength-based and early intervention strategies that are holistic and family-centred.
+  approval_date: '2021-02-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2026-06-30'
+  value: 7266808.78
+  variation_value: -5062785.67
+  recipient_name: Centacare New England North West
+  recipient_abn: '73522479291'
+  recipient_suburb: TAMWORTH
+  recipient_postcode: '2340'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2204023.1100000003
+revisions:
+- ga_version_id: GA175081-V1
+  ga_id: GA175081
+  publish_date: '2021-12-16'
+  value: 63947.93
+  reason: Increase in funding
+- ga_version_id: GA175081-V2
+  ga_id: GA175081
+  publish_date: '2021-12-24'
+  value: 15986.98
+  reason: Increase in funding
+- ga_version_id: GA175081-V3
+  ga_id: GA175081
+  publish_date: '2022-11-10'
+  value: -5142720.58
+  reason: Decrease in funding

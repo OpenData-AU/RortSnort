@@ -1,0 +1,45 @@
+award:
+  ga_id: GA203749
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-23'
+  end_date: '2022-12-31'
+  value: 301949.13
+  variation_value: 215295.71999999997
+  recipient_name: Macleay Options Incorporated
+  recipient_abn: '68253640058'
+  recipient_suburb: WEST KEMPSEY
+  recipient_postcode: '2440'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 517244.85
+revisions:
+- ga_version_id: GA203749-V1
+  ga_id: GA203749
+  publish_date: '2022-08-11'
+  value: 10239.37
+  reason: Increase in funding
+- ga_version_id: GA203749-V2
+  ga_id: GA203749
+  publish_date: '2022-10-28'
+  value: 199741.11
+  reason: Increase in funding
+- ga_version_id: GA203749-V3
+  ga_id: GA203749
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203749-V4
+  ga_id: GA203749
+  publish_date: '2023-07-31'
+  value: 5315.24
+  reason: Increase in funding

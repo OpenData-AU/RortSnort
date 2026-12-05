@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484100
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 2239029.65
+  variation_value: 81148.13
+  recipient_name: Calvary Home Care Services Limited
+  recipient_abn: '44118225559'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2320177.78
+revisions:
+- ga_version_id: GA484100-V1
+  ga_id: GA484100
+  publish_date: '2026-02-25'
+  value: 49085.19
+  reason: Increase in funding
+- ga_version_id: GA484100-V2
+  ga_id: GA484100
+  publish_date: '2026-11-27'
+  value: 32062.94
+  reason: Increase in funding

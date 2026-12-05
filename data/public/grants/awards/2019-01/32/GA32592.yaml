@@ -1,0 +1,40 @@
+award:
+  ga_id: GA32592
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Network Members
+  sub_program: CVS Network Member
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Network Members
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-07'
+  end_date: '2021-06-30'
+  value: 41250.0
+  variation_value: -8250.0
+  recipient_name: Multiple Sclerosis Limited
+  recipient_abn: '66004942287'
+  recipient_suburb: BLACKBURN
+  recipient_postcode: '3130'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33000.0
+revisions:
+- ga_version_id: GA32592-V1
+  ga_id: GA32592
+  publish_date: '2020-08-26'
+  value: -8250.0
+  reason: Decrease in funding
+- ga_version_id: GA32592-V2
+  ga_id: GA32592
+  publish_date: '2021-04-12'
+  value: 473.41
+  reason: Increase in funding
+- ga_version_id: GA32592-V3
+  ga_id: GA32592
+  publish_date: '2021-05-25'
+  value: -473.41
+  reason: Decrease in funding

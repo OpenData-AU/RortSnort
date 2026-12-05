@@ -1,0 +1,30 @@
+award:
+  ga_id: GA51176
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Accommodation Management
+  sub_program: Continuity of Support Programme Accommodation Management
+  category: Aged Care
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Continuity of Support Programme Accommodation Management
+  approval_date: '2018-07-01'
+  publish_date: '2019-06-20'
+  start_date: '2019-06-18'
+  end_date: '2020-06-30'
+  value: 69437.86
+  variation_value: null
+  recipient_name: Hartley Lifecare Inc
+  recipient_abn: '94939893932'
+  recipient_suburb: PEARCE
+  recipient_postcode: '2607'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA51176-V1
+  ga_id: GA51176
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

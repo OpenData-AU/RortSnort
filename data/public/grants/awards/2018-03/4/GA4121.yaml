@@ -1,0 +1,47 @@
+award:
+  ga_id: GA4121
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Identifying technological trajectories using machine learning algorithms
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO505
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to improve our understanding of why scientific knowledge
+    progresses in certain directions and what causes it to grow faster or slower across
+    fields. The project will create new neural-network machine-learning algorithms
+    to scan patent and scientific article texts (specifications and claims) for natural
+    language concepts. The results will potentially be used by patent offices to improve
+    their own database search, by business analytics companies to reveal new technologies
+    and potential collaborators, and by academic economists to understand how knowledge
+    travels and accumulates.
+  approval_date: '2018-02-26'
+  publish_date: '2018-03-06'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 256551.0
+  variation_value: null
+  recipient_name: Swinburne University of Technology
+  recipient_abn: '13628586699'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3122
+  total_value: null
+revisions:
+- ga_version_id: GA4121-V1
+  ga_id: GA4121
+  publish_date: '2020-04-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA4121-V2
+  ga_id: GA4121
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA4121-V3
+  ga_id: GA4121
+  publish_date: '2021-10-19'
+  value: null
+  reason: Variation to Grant

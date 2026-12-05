@@ -1,0 +1,68 @@
+award:
+  ga_id: GA28858
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Quantification, optimisation, and application of deep uncertainty
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a framework for deep uncertainty quantification.
+    There is currently a fundamental gap between deep learning research and the methods
+    required to quantify and manage uncertainties. The research will propose a novel
+    distribution-free methodology to generate deep predictive uncertainty estimates
+    to avoid the assumptions of existing methods. The quality of estimates will be
+    enhanced by applying an interval-based adversarial training step. The project
+    is expected to help data-driven Australian organisations and industries to better
+    quantify and manage forecasting uncertainties. This project will provide them
+    with significant cost savings through better decision making and more robust planning.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 431709.0
+  variation_value: null
+  recipient_name: Deakin University
+  recipient_abn: '56721584203'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3122
+  total_value: null
+revisions:
+- ga_version_id: GA28858-V1
+  ga_id: GA28858
+  publish_date: '2019-06-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28858-V2
+  ga_id: GA28858
+  publish_date: '2020-04-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28858-V3
+  ga_id: GA28858
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28858-V4
+  ga_id: GA28858
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28858-V5
+  ga_id: GA28858
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28858-V6
+  ga_id: GA28858
+  publish_date: '2024-03-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28858-V7
+  ga_id: GA28858
+  publish_date: '2024-05-22'
+  value: null
+  reason: Variation to Grant

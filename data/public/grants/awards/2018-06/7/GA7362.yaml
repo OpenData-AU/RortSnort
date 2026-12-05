@@ -1,0 +1,32 @@
+award:
+  ga_id: GA7362
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-03-21'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 130997.99
+  variation_value: 218587.98
+  recipient_name: Community Accommodation and Respite Agency Inc
+  recipient_abn: '22813645129'
+  recipient_suburb: HINDMARSH
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 349585.97000000003
+revisions:
+- ga_version_id: GA7362-V1
+  ga_id: GA7362
+  publish_date: '2020-08-26'
+  value: 218587.98
+  reason: Change to End Date

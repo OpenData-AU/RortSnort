@@ -1,0 +1,33 @@
+award:
+  ga_id: GA23575
+  uuid: null
+  agency: Cancer Australia
+  program: 'Medical Research Future Fund: Australian Brain Cancer Mission'
+  sub_program: Expand the capacity of the Australian and New Zealand Children's Haematology/Oncology
+    Group
+  category: Medical Research
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The purpose is to improve treatments and outcomes for children with brain
+    cancer through increasing access to high quality international cancer clinical
+    trials.
+  approval_date: '2018-09-25'
+  publish_date: '2018-10-26'
+  start_date: '2018-09-25'
+  end_date: '2023-10-28'
+  value: 2500000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: Clayton
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA23575-V1
+  ga_id: GA23575
+  publish_date: '2018-10-26'
+  value: null
+  reason: Admin error on completion date

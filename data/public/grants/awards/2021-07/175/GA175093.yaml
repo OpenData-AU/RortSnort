@@ -1,0 +1,36 @@
+award:
+  ga_id: GA175093
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2021-02-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 1317441.03
+  variation_value: 75428.91
+  recipient_name: Uniting Church In Australia Property Trust (Q)
+  recipient_abn: '25548385225'
+  recipient_suburb: AUCHENFLOWER
+  recipient_postcode: '4066'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1392869.94
+revisions:
+- ga_version_id: GA175093-V1
+  ga_id: GA175093
+  publish_date: '2021-12-16'
+  value: 15809.28
+  reason: Increase in funding
+- ga_version_id: GA175093-V2
+  ga_id: GA175093
+  publish_date: '2023-02-10'
+  value: 59619.63
+  reason: Increase in funding

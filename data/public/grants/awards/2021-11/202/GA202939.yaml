@@ -1,0 +1,45 @@
+award:
+  ga_id: GA202939
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-09-27'
+  publish_date: '2021-11-24'
+  start_date: '2021-11-22'
+  end_date: '2022-12-31'
+  value: 71283.06
+  variation_value: 57987.719999999994
+  recipient_name: Bendigo Health
+  recipient_abn: '26875445912'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 129270.78
+revisions:
+- ga_version_id: GA202939-V1
+  ga_id: GA202939
+  publish_date: '2022-08-31'
+  value: 253.47
+  reason: Increase in funding
+- ga_version_id: GA202939-V2
+  ga_id: GA202939
+  publish_date: '2022-10-19'
+  value: 57569.27
+  reason: Increase in funding
+- ga_version_id: GA202939-V3
+  ga_id: GA202939
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202939-V4
+  ga_id: GA202939
+  publish_date: '2023-07-31'
+  value: 164.98
+  reason: Increase in funding

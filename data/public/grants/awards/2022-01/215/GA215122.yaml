@@ -1,0 +1,44 @@
+award:
+  ga_id: GA215122
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: The control of cell signalling by membrane remodelling
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: Cells secrete signalling molecules called growth factors to drive critical
+    developmental processes such as growth, differentiation and death. This project
+    aims to understand a new mechanism that we have discovered for the control of
+    growth factors by a protein family evolved to damage cell membranes. This is highly
+    novel since the usual role of these proteins is to kill pathogens targeted by
+    the immune system. By coupling innovative genetics, high-resolution imaging, and
+    advanced biochemical analyses, this project intends to provide key molecular insights
+    into how cell signalling can be regulated during animal development. We anticipate
+    that this will impact our general understanding of membrane biology and its influence
+    on cell signalling.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 464000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: BUNDOORA
+  recipient_postcode: '3083'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3083
+  total_value: null
+revisions:
+- ga_version_id: GA215122-V1
+  ga_id: GA215122
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215122-V2
+  ga_id: GA215122
+  publish_date: '2025-05-13'
+  value: null
+  reason: Variation to Grant

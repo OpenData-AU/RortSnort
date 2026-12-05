@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487568
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1758524.22
+  variation_value: 63733.4
+  recipient_name: City of Stirling
+  recipient_abn: '26744398382'
+  recipient_suburb: STIRLING
+  recipient_postcode: '6021'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1822257.6199999999
+revisions:
+- ga_version_id: GA487568-V1
+  ga_id: GA487568
+  publish_date: '2026-01-29'
+  value: 38551.3
+  reason: Increase in funding
+- ga_version_id: GA487568-V2
+  ga_id: GA487568
+  publish_date: '2026-11-27'
+  value: 25182.1
+  reason: Increase in funding

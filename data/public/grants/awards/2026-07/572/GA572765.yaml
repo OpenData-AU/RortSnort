@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572765
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-23'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 10393429.9
+  variation_value: 461504.52
+  recipient_name: Civic Disability Services Limited
+  recipient_abn: '16000744141'
+  recipient_suburb: CARINGBAH
+  recipient_postcode: '2229'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10854934.42
+revisions:
+- ga_version_id: GA572765-V1
+  ga_id: GA572765
+  publish_date: '2026-08-19'
+  value: 461504.52
+  reason: Increase in funding

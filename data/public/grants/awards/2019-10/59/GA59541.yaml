@@ -1,0 +1,47 @@
+award:
+  ga_id: GA59541
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Small Residential Institutions
+  sub_program: Small Residential Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Small residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate or cluster setting
+    of 7 to 20 beds.
+  approval_date: '2017-06-30'
+  publish_date: '2019-10-21'
+  start_date: '2019-10-10'
+  end_date: '2020-10-31'
+  value: 358175.44
+  variation_value: 403781.66000000003
+  recipient_name: Community Accommodation and Respite Agency Incorporated
+  recipient_abn: '22813645129'
+  recipient_suburb: HINDMARSH
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 761957.1000000001
+revisions:
+- ga_version_id: GA59541-V1
+  ga_id: GA59541
+  publish_date: '2020-01-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA59541-V2
+  ga_id: GA59541
+  publish_date: '2020-03-31'
+  value: 7055.15
+  reason: Increase in funding
+- ga_version_id: GA59541-V3
+  ga_id: GA59541
+  publish_date: '2020-04-29'
+  value: 396726.51
+  reason: Increase in funding
+- ga_version_id: GA59541-V4
+  ga_id: GA59541
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date

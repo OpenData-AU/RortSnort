@@ -1,0 +1,37 @@
+award:
+  ga_id: GA9133
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Entrepreneurs' Programme – Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-04-29'
+  publish_date: '2018-07-11'
+  start_date: '2018-07-09'
+  end_date: '2019-05-10'
+  value: 55000.0
+  variation_value: 5000.0
+  recipient_name: COMMONWEALTH SCIENTIFIC AND INDUSTRIAL RESEARCH ORGANISATION
+  recipient_abn: '41687119230'
+  recipient_suburb: INDOOROOPILLY
+  recipient_postcode: '4068'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4068
+  total_value: 60000.0
+revisions:
+- ga_version_id: GA9133-V1
+  ga_id: GA9133
+  publish_date: '2018-11-26'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA9133-V2
+  ga_id: GA9133
+  publish_date: '2019-01-16'
+  value: 5000.0
+  reason: Amend value to exclude GST

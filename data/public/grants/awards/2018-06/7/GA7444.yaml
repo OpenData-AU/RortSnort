@@ -1,0 +1,57 @@
+award:
+  ga_id: GA7444
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-03-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 1682113.65
+  variation_value: 3780278.1
+  recipient_name: Independence Australia Group
+  recipient_abn: '80973805243'
+  recipient_suburb: WEST FOOTSCRAY
+  recipient_postcode: '3012'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5462391.75
+revisions:
+- ga_version_id: GA7444-V1
+  ga_id: GA7444
+  publish_date: '2019-03-29'
+  value: 2523869.97
+  reason: Increase in funding
+- ga_version_id: GA7444-V2
+  ga_id: GA7444
+  publish_date: '2020-08-26'
+  value: 1333262.14
+  reason: Change to End Date
+- ga_version_id: GA7444-V3
+  ga_id: GA7444
+  publish_date: '2020-09-23'
+  value: -77280.45
+  reason: Decrease in funding
+- ga_version_id: GA7444-V4
+  ga_id: GA7444
+  publish_date: '2020-12-15'
+  value: -14636.32
+  reason: Decrease in funding
+- ga_version_id: GA7444-V5
+  ga_id: GA7444
+  publish_date: '2021-03-30'
+  value: -25145.37
+  reason: Decrease in funding
+- ga_version_id: GA7444-V6
+  ga_id: GA7444
+  publish_date: '2021-06-01'
+  value: 40208.13
+  reason: Increase in funding

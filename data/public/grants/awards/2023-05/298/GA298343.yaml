@@ -1,0 +1,32 @@
+award:
+  ga_id: GA298343
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Livng w COVID-19-Healthdirect Triage Srv
+  sub_program: Living with COVID-19 - Healthdirect Triage Service
+  category: Health Promotion and Prevention Programs
+  go_id: GO4413
+  selection_process: One-off/Ad hoc
+  purpose: To provide national COVID-19 triage, management and escalation infrastructure
+    to connect COVID-19 positive people to the appropriate levels of care as early
+    as possible.
+  approval_date: '2022-12-22'
+  publish_date: '2023-05-01'
+  start_date: '2023-01-01'
+  end_date: '2026-06-30'
+  value: 12868820.0
+  variation_value: -4936720.0
+  recipient_name: Healthdirect Australia Ltd
+  recipient_abn: '28118291044'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7932100.0
+revisions:
+- ga_version_id: GA298343-V1
+  ga_id: GA298343
+  publish_date: '2024-09-20'
+  value: -4936720.0
+  reason: Decrease in funding

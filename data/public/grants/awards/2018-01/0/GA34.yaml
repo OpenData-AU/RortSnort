@@ -1,0 +1,41 @@
+award:
+  ga_id: GA34
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Business Management
+  sub_program: Business Growth Grant
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: A Business Growth Grant has been awarded to undertake internal systems
+    activities.
+  approval_date: '2017-12-19'
+  publish_date: '2018-01-02'
+  start_date: '2017-12-21'
+  end_date: '2018-05-15'
+  value: 22000.0
+  variation_value: null
+  recipient_name: QUICKSILVER CONNECTIONS LIMITED
+  recipient_abn: '26010434269'
+  recipient_suburb: CAIRNS
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4870
+  total_value: null
+revisions:
+- ga_version_id: GA34-V1
+  ga_id: GA34
+  publish_date: '2018-05-15'
+  value: null
+  reason: Update finish date
+- ga_version_id: GA34-V2
+  ga_id: GA34
+  publish_date: '2018-05-18'
+  value: null
+  reason: extension of time
+- ga_version_id: GA34-V3
+  ga_id: GA34
+  publish_date: '2018-11-07'
+  value: null
+  reason: Extend end date

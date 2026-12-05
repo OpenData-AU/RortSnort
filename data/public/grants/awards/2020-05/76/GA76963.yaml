@@ -1,0 +1,40 @@
+award:
+  ga_id: GA76963
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health Early Intervention
+  sub_program: COVID-19 Mental Health Early Intervention
+  category: Mental Health
+  go_id: GO4260
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Mental Health Support Services
+  approval_date: '2020-04-06'
+  publish_date: '2020-05-07'
+  start_date: '2020-05-05'
+  end_date: '2020-09-30'
+  value: 10000000.0
+  variation_value: 2500000.0
+  recipient_name: Beyond Blue Limited
+  recipient_abn: '87093865840'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12500000.0
+revisions:
+- ga_version_id: GA76963-V1
+  ga_id: GA76963
+  publish_date: '2020-09-30'
+  value: 2500000.0
+  reason: Increase in funding
+- ga_version_id: GA76963-V2
+  ga_id: GA76963
+  publish_date: '2020-12-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76963-V3
+  ga_id: GA76963
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

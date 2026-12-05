@@ -1,0 +1,42 @@
+award:
+  ga_id: GA259452
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO5248
+  selection_process: Open Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2022-03-31'
+  publish_date: '2022-08-04'
+  start_date: '2022-07-18'
+  end_date: '2025-06-30'
+  value: 567953.1
+  variation_value: 433924.14999999997
+  recipient_name: Jesuit Social Services Limited
+  recipient_abn: '72005269554'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1001877.25
+revisions:
+- ga_version_id: GA259452-V1
+  ga_id: GA259452
+  publish_date: '2023-06-30'
+  value: 21779.01
+  reason: Increase in funding
+- ga_version_id: GA259452-V2
+  ga_id: GA259452
+  publish_date: '2024-05-02'
+  value: 4907.54
+  reason: Increase in funding
+- ga_version_id: GA259452-V3
+  ga_id: GA259452
+  publish_date: '2025-06-26'
+  value: 407237.6
+  reason: Change to End Date

@@ -1,0 +1,39 @@
+award:
+  ga_id: GA70863
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: 'Autism Spectrum Disorders and Comorbid Disorders: Diagnosis and Treatment'
+  category: Medical Research
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: "Autism spectrum disorders (ASDs) are persistent neurodevelopmental conditions
+    that frequently co-occur with other conditions such as ADHD.  This comorbidity
+    necessitates the identification of biomarkers across the ASD-ADHD spectrum that
+    may aid differential diagnosis or lead to the identification of novel treatment
+    options. \n\nThis project will: (1) establish a landmark cohort of 1200 families
+    across the ASD-ADHD spectrum and use cutting edge data science to identify novel
+    subgroups; (2) use brain imaging to understand common and unique brain signatures;
+    (3) apply cutting-edge genomics to identify common and unique genetic signatures;
+    (4) implement a novel cognitive training programme to boost attention and executive
+    function."
+  approval_date: '2020-01-13'
+  publish_date: '2020-02-10'
+  start_date: '2020-02-07'
+  end_date: '2024-12-07'
+  value: 2500000.0
+  variation_value: null
+  recipient_name: MONASH UNIVERSITY
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA70863-V1
+  ga_id: GA70863
+  publish_date: '2024-11-14'
+  value: null
+  reason: Extending end date

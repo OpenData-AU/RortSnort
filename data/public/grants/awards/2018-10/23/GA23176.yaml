@@ -1,0 +1,33 @@
+award:
+  ga_id: GA23176
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-07-18'
+  publish_date: '2018-10-17'
+  start_date: '2018-10-01'
+  end_date: '2019-06-30'
+  value: 39232.48
+  variation_value: 588.49
+  recipient_name: South West Do Care Inc
+  recipient_abn: '76706751556'
+  recipient_suburb: COLAC
+  recipient_postcode: '3250'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 39820.97
+revisions:
+- ga_version_id: GA23176-V1
+  ga_id: GA23176
+  publish_date: '2019-05-31'
+  value: 588.49
+  reason: Increase in funding

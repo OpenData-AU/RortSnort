@@ -1,0 +1,46 @@
+award:
+  ga_id: GA300606
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Support Informal Carers - DBMAS
+  sub_program: RC Support Informal Carers - DBMAS
+  category: Aged Care
+  go_id: GO5835
+  selection_process: Open Competitive
+  purpose: Royal Commission - Home Care - Support Informal Carers - Dementia Behaviour
+    Management Advisory Service (DBMAS)
+  approval_date: '2023-03-21'
+  publish_date: '2023-05-15'
+  start_date: '2023-05-15'
+  end_date: '2026-06-30'
+  value: 2865427.86
+  variation_value: 1020681.24
+  recipient_name: 3Bridges Community Limited
+  recipient_abn: '96039601269'
+  recipient_suburb: CARSS PARK
+  recipient_postcode: '2221'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3886109.0999999996
+revisions:
+- ga_version_id: GA300606-V1
+  ga_id: GA300606
+  publish_date: '2024-03-28'
+  value: 30097.4
+  reason: Increase in funding
+- ga_version_id: GA300606-V2
+  ga_id: GA300606
+  publish_date: '2025-04-02'
+  value: 30278.81
+  reason: Increase in funding
+- ga_version_id: GA300606-V3
+  ga_id: GA300606
+  publish_date: '2026-05-20'
+  value: 19751.62
+  reason: Increase in funding
+- ga_version_id: GA300606-V4
+  ga_id: GA300606
+  publish_date: '2026-07-30'
+  value: 940553.41
+  reason: Change to End Date

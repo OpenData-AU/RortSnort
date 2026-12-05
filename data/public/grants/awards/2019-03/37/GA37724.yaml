@@ -1,0 +1,66 @@
+award:
+  ga_id: GA37724
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-03-29'
+  start_date: '2019-03-01'
+  end_date: '2021-06-30'
+  value: 700700.0
+  variation_value: -120966.76
+  recipient_name: Lutheran Church of Australia, South Australia and Northern Territory
+    District In
+  recipient_abn: '84490129361'
+  recipient_suburb: NORTH ADELAIDE
+  recipient_postcode: '5006'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 579733.24
+revisions:
+- ga_version_id: GA37724-V1
+  ga_id: GA37724
+  publish_date: '2019-04-18'
+  value: -93940.0
+  reason: Decrease in funding
+- ga_version_id: GA37724-V2
+  ga_id: GA37724
+  publish_date: '2019-06-25'
+  value: -375760.0
+  reason: Decrease in funding
+- ga_version_id: GA37724-V3
+  ga_id: GA37724
+  publish_date: '2020-08-26'
+  value: 46200.0
+  reason: Increase in funding
+- ga_version_id: GA37724-V4
+  ga_id: GA37724
+  publish_date: '2021-04-12'
+  value: 146625.51
+  reason: Increase in funding
+- ga_version_id: GA37724-V5
+  ga_id: GA37724
+  publish_date: '2021-07-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA37724-V6
+  ga_id: GA37724
+  publish_date: '2022-05-02'
+  value: 150150.0
+  reason: Increase in funding
+- ga_version_id: GA37724-V7
+  ga_id: GA37724
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA37724-V8
+  ga_id: GA37724
+  publish_date: '2023-07-07'
+  value: 5757.73
+  reason: Increase in funding

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA106747
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 42880.0
+  variation_value: 21440.0
+  recipient_name: Gwydir Shire Council
+  recipient_abn: '11636419850'
+  recipient_suburb: BINGARA
+  recipient_postcode: '2404'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 64320.0
+revisions:
+- ga_version_id: GA106747-V1
+  ga_id: GA106747
+  publish_date: '2021-02-11'
+  value: 21440.0
+  reason: Increase in funding
+- ga_version_id: GA106747-V2
+  ga_id: GA106747
+  publish_date: '2021-02-17'
+  value: null
+  reason: Change to End Date

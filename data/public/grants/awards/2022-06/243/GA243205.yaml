@@ -1,0 +1,47 @@
+award:
+  ga_id: GA243205
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO5519
+  selection_process: Closed Non-Competitive
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2022-03-24'
+  publish_date: '2022-06-02'
+  start_date: '2022-06-01'
+  end_date: '2023-06-30'
+  value: 880000.0
+  variation_value: 566872.46
+  recipient_name: The Sax Institute
+  recipient_abn: '68095542886'
+  recipient_suburb: GLEBE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1446872.46
+revisions:
+- ga_version_id: GA243205-V1
+  ga_id: GA243205
+  publish_date: '2022-09-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA243205-V2
+  ga_id: GA243205
+  publish_date: '2023-08-01'
+  value: 16872.46
+  reason: Increase in funding
+- ga_version_id: GA243205-V3
+  ga_id: GA243205
+  publish_date: '2023-10-24'
+  value: 550000.0
+  reason: Increase in funding
+- ga_version_id: GA243205-V4
+  ga_id: GA243205
+  publish_date: '2023-12-04'
+  value: null
+  reason: Change to End Date

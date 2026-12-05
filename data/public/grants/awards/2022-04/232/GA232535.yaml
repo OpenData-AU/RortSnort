@@ -1,0 +1,35 @@
+award:
+  ga_id: GA232535
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-26'
+  start_date: '2022-04-19'
+  end_date: '2022-06-30'
+  value: 8040.0
+  variation_value: 540.0
+  recipient_name: Mid-Coast Council
+  recipient_abn: '44961208161'
+  recipient_suburb: FORSTER
+  recipient_postcode: '2428'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8580.0
+revisions:
+- ga_version_id: GA232535-V1
+  ga_id: GA232535
+  publish_date: '2022-08-05'
+  value: 540.0
+  reason: Increase in funding
+- ga_version_id: GA232535-V2
+  ga_id: GA232535
+  publish_date: '2022-09-16'
+  value: null
+  reason: Change to End Date

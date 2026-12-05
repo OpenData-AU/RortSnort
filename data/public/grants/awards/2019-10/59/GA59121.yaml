@@ -1,0 +1,30 @@
+award:
+  ga_id: GA59121
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHHP - Health Infrastructure
+  sub_program: Community Health & Hospitals Program - Health Infrastructure
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Community Health & Hospitals Program - Health Infrastructure
+  approval_date: '2019-06-11'
+  publish_date: '2019-10-10'
+  start_date: '2019-06-26'
+  end_date: '2026-09-30'
+  value: 25000000.0
+  variation_value: 55000000.0
+  recipient_name: Peter MacCallum Cancer Institute
+  recipient_abn: '42100504883'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 80000000.0
+revisions:
+- ga_version_id: GA59121-V1
+  ga_id: GA59121
+  publish_date: '2020-02-25'
+  value: 55000000.0
+  reason: Increase in funding

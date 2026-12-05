@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32067
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 61600.0
+  variation_value: 49675.270000000004
+  recipient_name: Inner West Neighbour Aid Incorporated
+  recipient_abn: '20500363056'
+  recipient_suburb: CROYDON PARK
+  recipient_postcode: '2133'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 111275.27
+revisions:
+- ga_version_id: GA32067-V1
+  ga_id: GA32067
+  publish_date: '2021-04-12'
+  value: 25689.47
+  reason: Increase in funding
+- ga_version_id: GA32067-V2
+  ga_id: GA32067
+  publish_date: '2021-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32067-V3
+  ga_id: GA32067
+  publish_date: '2022-05-03'
+  value: 23100.0
+  reason: Increase in funding
+- ga_version_id: GA32067-V4
+  ga_id: GA32067
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32067-V5
+  ga_id: GA32067
+  publish_date: '2023-07-07'
+  value: 885.8
+  reason: Increase in funding

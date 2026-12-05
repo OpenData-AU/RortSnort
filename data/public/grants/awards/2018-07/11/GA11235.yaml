@@ -1,0 +1,48 @@
+award:
+  ga_id: GA11235
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 74166.38
+  variation_value: -38342.36
+  recipient_name: Nundah Activity Centre Inc.
+  recipient_abn: '99597443698'
+  recipient_suburb: NUNDAH
+  recipient_postcode: '4012'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 35824.020000000004
+revisions:
+- ga_version_id: GA11235-V1
+  ga_id: GA11235
+  publish_date: '2018-11-21'
+  value: 21364.31
+  reason: Increase in funding
+- ga_version_id: GA11235-V2
+  ga_id: GA11235
+  publish_date: '2019-02-13'
+  value: -59706.67
+  reason: Decrease in funding
+- ga_version_id: GA11235-V3
+  ga_id: GA11235
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA11235-V4
+  ga_id: GA11235
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to Start Date

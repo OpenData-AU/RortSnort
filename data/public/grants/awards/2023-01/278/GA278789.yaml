@@ -1,0 +1,43 @@
+award:
+  ga_id: GA278789
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-03-12'
+  publish_date: '2023-01-15'
+  start_date: '2022-12-20'
+  end_date: '2023-07-31'
+  value: 110629.2
+  variation_value: 245716.46000000002
+  recipient_name: HenderCare Pty Ltd
+  recipient_abn: '35114965285'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 356345.66000000003
+revisions:
+- ga_version_id: GA278789-V1
+  ga_id: GA278789
+  publish_date: '2023-05-01'
+  value: 116160.66
+  reason: Increase in funding
+- ga_version_id: GA278789-V2
+  ga_id: GA278789
+  publish_date: '2023-06-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA278789-V3
+  ga_id: GA278789
+  publish_date: '2024-09-13'
+  value: 129555.8
+  reason: Change to End Date

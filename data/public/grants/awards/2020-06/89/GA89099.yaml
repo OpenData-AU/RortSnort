@@ -1,0 +1,36 @@
+award:
+  ga_id: GA89099
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program
+  sub_program: Strategic Policy Grant
+  category: Defence
+  go_id: GO2981
+  selection_process: Open Competitive
+  purpose: Strategic Diplomacy for Australian Defence and Statecraft
+  approval_date: '2020-03-22'
+  publish_date: '2020-06-25'
+  start_date: '2020-06-09'
+  end_date: '2022-07-31'
+  value: 211280.0
+  variation_value: null
+  recipient_name: Australian National University (Strategic and Defence Studies Centre)
+    - Evelyn Goh
+  recipient_abn: '52234063906'
+  recipient_suburb: Canberra
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA89099-V1
+  ga_id: GA89099
+  publish_date: '2023-06-07'
+  value: null
+  reason: Cassie Variation Bulk - June 2023
+- ga_version_id: GA89099-V2
+  ga_id: GA89099
+  publish_date: '2023-10-30'
+  value: null
+  reason: Variation approved DoD 27 Oct 23 to vary Activity Completion Date

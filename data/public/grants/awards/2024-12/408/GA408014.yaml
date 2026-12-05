@@ -1,0 +1,36 @@
+award:
+  ga_id: GA408014
+  uuid: null
+  agency: Department of Defence
+  program: Department of Defence Departmental Program 2.1
+  sub_program: Defence Industry Development Grants Program - Sovereign Industrial
+    Priorities St
+  category: Defence
+  go_id: GO6891
+  selection_process: Open Competitive
+  purpose: Grant funding will be used to install a Hydroform machine to manufacture
+    complex sheet metal components for new aircraft and maintenance requirements.
+    This will involve ordering and installing the equipment, modifying facilities
+    for installation, and training staff for safe operation. This meets the objectives
+    of the program by increasing industry capability to meet industrial priorities,
+    including aircraft maintenance, naval shipbuilding, and autonomous systems development.
+  approval_date: '2024-11-08'
+  publish_date: '2024-12-04'
+  start_date: '2024-11-21'
+  end_date: '2026-02-07'
+  value: 1100000.0
+  variation_value: null
+  recipient_name: NU METRIC MANUFACTURING PTY LTD
+  recipient_abn: '69008078626'
+  recipient_suburb: WINGFIELD
+  recipient_postcode: '5013'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5013
+  total_value: null
+revisions:
+- ga_version_id: GA408014-V1
+  ga_id: GA408014
+  publish_date: '2026-06-19'
+  value: null
+  reason: Extending end date

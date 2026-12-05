@@ -1,0 +1,32 @@
+award:
+  ga_id: GA482589
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied health and therapy services CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 2122091.47
+  variation_value: 29709.28
+  recipient_name: West Gippsland Healthcare Group
+  recipient_abn: '39261883406'
+  recipient_suburb: WARRAGUL
+  recipient_postcode: '3820'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2151800.75
+revisions:
+- ga_version_id: GA482589-V1
+  ga_id: GA482589
+  publish_date: '2026-11-26'
+  value: 29709.28
+  reason: Increase in funding

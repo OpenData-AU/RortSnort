@@ -1,0 +1,44 @@
+award:
+  ga_id: GA189820
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Elucidating the genesis of MAIT cell-mediated immunity
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4383
+  selection_process: Targeted or Restricted Competitive
+  purpose: T cells develop in the thymus and proceed to survey our body probing molecules
+    that signal if anything is abnormal. A specialised subset of T cells, mucosal
+    associated invariant T (MAIT) cells are crucial in detecting microbial molecules
+    and infection, yet their numbers vary widely between individuals. A key problem
+    is that the factors controlling their development and function are poorly understood.
+    This proposal aims to decode this critical issue in MAIT cell biology, using innovative
+    tools to investigate the molecular basis underpinning their development in the
+    thymus. This work will provide vital, fundamental discoveries into how MAIT cells
+    are produced and regulated, as we ultimately wish to harness MAIT cells to improve
+    human health.
+  approval_date: '2021-09-15'
+  publish_date: '2021-09-21'
+  start_date: '2022-01-01'
+  end_date: '2024-12-31'
+  value: 511420.8
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA189820-V1
+  ga_id: GA189820
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA189820-V2
+  ga_id: GA189820
+  publish_date: '2023-04-19'
+  value: null
+  reason: Variation to Grant

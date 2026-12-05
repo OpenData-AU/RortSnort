@@ -1,0 +1,36 @@
+award:
+  ga_id: GA176683
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Community Care
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO4499
+  selection_process: Targeted or Restricted Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2021-06-16'
+  publish_date: '2021-07-13'
+  start_date: '2021-07-09'
+  end_date: '2022-06-15'
+  value: 20000.0
+  variation_value: null
+  recipient_name: The Naval Association of Australia (Geelong Sub- Section) Inc.
+  recipient_abn: '44172780313'
+  recipient_suburb: NEWTOWN
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA176683-V1
+  ga_id: GA176683
+  publish_date: '2022-07-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA176683-V2
+  ga_id: GA176683
+  publish_date: '2023-03-30'
+  value: null
+  reason: Change to End Date

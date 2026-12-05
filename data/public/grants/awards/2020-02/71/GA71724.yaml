@@ -1,0 +1,58 @@
+award:
+  ga_id: GA71724
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-02-25'
+  start_date: '2020-02-21'
+  end_date: '2020-06-30'
+  value: 330000.0
+  variation_value: 845916.21
+  recipient_name: Candice Care Inc.
+  recipient_abn: '49195466491'
+  recipient_suburb: CALOUNDRA
+  recipient_postcode: '4551'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1175916.21
+revisions:
+- ga_version_id: GA71724-V1
+  ga_id: GA71724
+  publish_date: '2020-05-07'
+  value: 675594.15
+  reason: Increase in funding
+- ga_version_id: GA71724-V2
+  ga_id: GA71724
+  publish_date: '2020-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71724-V3
+  ga_id: GA71724
+  publish_date: '2021-12-06'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA71724-V4
+  ga_id: GA71724
+  publish_date: '2022-04-28'
+  value: 170322.06
+  reason: Increase in funding
+- ga_version_id: GA71724-V5
+  ga_id: GA71724
+  publish_date: '2022-05-02'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA71724-V6
+  ga_id: GA71724
+  publish_date: '2022-05-16'
+  value: null
+  reason: Change to End Date

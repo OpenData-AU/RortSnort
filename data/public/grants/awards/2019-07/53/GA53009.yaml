@@ -1,0 +1,35 @@
+award:
+  ga_id: GA53009
+  uuid: null
+  agency: Department of Social Services
+  program: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  sub_program: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  approval_date: '2019-05-04'
+  publish_date: '2019-07-08'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 234994.1
+  variation_value: null
+  recipient_name: Mt Gravatt Community Centre Inc.
+  recipient_abn: '64764139090'
+  recipient_suburb: UPPER MT GRAVATT
+  recipient_postcode: '4122'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA53009-V1
+  ga_id: GA53009
+  publish_date: '2020-06-11'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA53009-V2
+  ga_id: GA53009
+  publish_date: '2020-06-25'
+  value: null
+  reason: Change to End Date

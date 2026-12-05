@@ -1,0 +1,32 @@
+award:
+  ga_id: GA91336
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Smart Farms Small Grants
+  sub_program: Smart Farms Small Grants
+  category: Farming
+  go_id: GO3123
+  selection_process: Open Competitive
+  purpose: Smart Farms Small Grants is an open, competitive grants to fund short-term
+    projects to support farming communities to increase awareness, knowledge, skills
+    and capacity to adopt best management practices.
+  approval_date: '2020-04-17'
+  publish_date: '2020-07-06'
+  start_date: '2020-06-25'
+  end_date: '2022-06-30'
+  value: 18535.0
+  variation_value: null
+  recipient_name: Australian Controlled Traffic Farming Association Inc.
+  recipient_abn: '78463876186'
+  recipient_suburb: BUNINYONG
+  recipient_postcode: '3357'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA91336-V1
+  ga_id: GA91336
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date

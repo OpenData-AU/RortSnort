@@ -1,0 +1,45 @@
+award:
+  ga_id: GA351598
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-13'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 1855312.15
+  variation_value: 3510.01
+  recipient_name: Southern Cross Care Services Pty Limited
+  recipient_abn: '76107689234'
+  recipient_suburb: PARRAMATTA
+  recipient_postcode: '2150'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1858822.16
+revisions:
+- ga_version_id: GA351598-V1
+  ga_id: GA351598
+  publish_date: '2024-08-20'
+  value: 24614.84
+  reason: Increase in funding
+- ga_version_id: GA351598-V2
+  ga_id: GA351598
+  publish_date: '2024-12-19'
+  value: -11487.12
+  reason: Decrease in funding
+- ga_version_id: GA351598-V3
+  ga_id: GA351598
+  publish_date: '2025-09-15'
+  value: 25447.61
+  reason: Increase in funding
+- ga_version_id: GA351598-V4
+  ga_id: GA351598
+  publish_date: '2025-12-18'
+  value: -35065.32
+  reason: Decrease in funding

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA314511
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-03-22'
+  publish_date: '2023-06-21'
+  start_date: '2023-06-07'
+  end_date: '2023-06-30'
+  value: 78123.23
+  variation_value: 16746.729999999996
+  recipient_name: Morshead Home for Veterans and Other Aged Persons Limited
+  recipient_abn: '60532803617'
+  recipient_suburb: LYNEHAM
+  recipient_postcode: '2602'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 94869.95999999999
+revisions:
+- ga_version_id: GA314511-V1
+  ga_id: GA314511
+  publish_date: '2023-10-13'
+  value: 78123.23
+  reason: Increase in funding
+- ga_version_id: GA314511-V2
+  ga_id: GA314511
+  publish_date: '2023-10-21'
+  value: -61376.5
+  reason: Decrease in funding
+- ga_version_id: GA314511-V3
+  ga_id: GA314511
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486217
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 3224606.59
+  variation_value: 254771.40999999997
+  recipient_name: St. Vincent's Hospital (Melbourne) Limited
+  recipient_abn: '22052110755'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3479378.0
+revisions:
+- ga_version_id: GA486217-V1
+  ga_id: GA486217
+  publish_date: '2025-11-21'
+  value: 68160.39
+  reason: Increase in funding
+- ga_version_id: GA486217-V2
+  ga_id: GA486217
+  publish_date: '2026-09-02'
+  value: 35356.34
+  reason: Increase in funding
+- ga_version_id: GA486217-V3
+  ga_id: GA486217
+  publish_date: '2026-11-04'
+  value: 151254.68
+  reason: Increase in funding

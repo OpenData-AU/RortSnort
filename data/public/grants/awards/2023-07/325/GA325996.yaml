@@ -1,0 +1,52 @@
+award:
+  ga_id: GA325996
+  uuid: null
+  agency: Department of the Treasury
+  program: TRSY Reconnect Program Funding
+  sub_program: Reconnect
+  category: Homelessness
+  go_id: GO1047
+  selection_process: Closed Non-Competitive
+  purpose: A community-based early intervention and prevention program supporting
+    young people aged 12 to 18 years (and 12 to 21 years for young people newly arrived
+    to Australia) who are homeless or at risk of homelessness and their families.
+  approval_date: '2023-04-02'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 723700.59
+  variation_value: 415555.42
+  recipient_name: EACH
+  recipient_abn: '46197549317'
+  recipient_suburb: RINGWOOD
+  recipient_postcode: '3134'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1139256.01
+revisions:
+- ga_version_id: GA325996-V1
+  ga_id: GA325996
+  publish_date: '2023-10-24'
+  value: 48836.76
+  reason: Increase in funding
+- ga_version_id: GA325996-V2
+  ga_id: GA325996
+  publish_date: '2024-11-14'
+  value: 40376.28
+  reason: Increase in funding
+- ga_version_id: GA325996-V3
+  ga_id: GA325996
+  publish_date: '2025-08-15'
+  value: 33403.29
+  reason: Increase in funding
+- ga_version_id: GA325996-V4
+  ga_id: GA325996
+  publish_date: '2026-03-25'
+  value: 273335.38
+  reason: Change to End Date
+- ga_version_id: GA325996-V5
+  ga_id: GA325996
+  publish_date: '2026-11-20'
+  value: 19603.71
+  reason: Increase in funding

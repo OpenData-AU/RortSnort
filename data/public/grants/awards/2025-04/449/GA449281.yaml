@@ -1,0 +1,32 @@
+award:
+  ga_id: GA449281
+  uuid: null
+  agency: Attorney-General's Department
+  program: Expensive Commonwealth Criminal Cases Fund Payments
+  sub_program: Expensive Commonwealth Criminal Cases Fund
+  category: Legal Services
+  go_id: GO7330
+  selection_process: Closed Non-Competitive
+  purpose: The Expensive Commonwealth Criminal Cases Fund provides funding to support
+    legal aid commissions for costs incurred defending clients in serious, high cost,
+    Commonwealth criminal matters.
+  approval_date: '2025-02-21'
+  publish_date: '2025-04-01'
+  start_date: '2025-03-27'
+  end_date: '2025-12-31'
+  value: 360857.5
+  variation_value: null
+  recipient_name: Legal Aid Western Australia
+  recipient_abn: '96166412580'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA449281-V1
+  ga_id: GA449281
+  publish_date: '2026-01-07'
+  value: null
+  reason: Change to End Date

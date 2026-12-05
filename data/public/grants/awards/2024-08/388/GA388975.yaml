@@ -1,0 +1,36 @@
+award:
+  ga_id: GA388975
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Veterans' and Families' Hubs
+  sub_program: Queanbeyan Veterans' and Families' Hub
+  category: Veterans
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The establishment of a Veterans' and Families' Hub in Queanbeyan, New South
+    Wales.
+  approval_date: '2024-01-16'
+  publish_date: '2024-08-13'
+  start_date: '2024-08-06'
+  end_date: '2026-09-15'
+  value: 5445000.0
+  variation_value: 7059.38
+  recipient_name: RSL LifeCare Limited
+  recipient_abn: '43000048957'
+  recipient_suburb: St Leonards
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2620
+  total_value: 5452059.38
+revisions:
+- ga_version_id: GA388975-V1
+  ga_id: GA388975
+  publish_date: '2025-05-22'
+  value: 7059.38
+  reason: Wage Cost Indexation Supplementation Payment
+- ga_version_id: GA388975-V2
+  ga_id: GA388975
+  publish_date: '2026-06-29'
+  value: null
+  reason: Amendment to end date to align with approved financial acquittal changes

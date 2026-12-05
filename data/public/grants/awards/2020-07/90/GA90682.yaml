@@ -1,0 +1,52 @@
+award:
+  ga_id: GA90682
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Physical Activity Projects
+  sub_program: Physical Activity Projects
+  category: Recreation and Sport
+  go_id: GO4838
+  selection_process: One-off/Ad hoc
+  purpose: The provision of this funding for Community Street Soccer Programme will
+    build on participation levels at existing sites and will provide consistency in
+    programme delivery to those identified as most in need within the community.
+  approval_date: '2020-05-01'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-17'
+  end_date: '2020-06-30'
+  value: 1100000.0
+  variation_value: 3342181.15
+  recipient_name: The Big Issue in Australia Limited
+  recipient_abn: '61071598439'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4442181.15
+revisions:
+- ga_version_id: GA90682-V1
+  ga_id: GA90682
+  publish_date: '2020-12-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90682-V2
+  ga_id: GA90682
+  publish_date: '2021-06-16'
+  value: 2200000.0
+  reason: Increase in funding
+- ga_version_id: GA90682-V3
+  ga_id: GA90682
+  publish_date: '2021-06-18'
+  value: 1100000.0
+  reason: Increase in funding
+- ga_version_id: GA90682-V4
+  ga_id: GA90682
+  publish_date: '2021-07-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90682-V5
+  ga_id: GA90682
+  publish_date: '2023-07-31'
+  value: 42181.15
+  reason: Increase in funding

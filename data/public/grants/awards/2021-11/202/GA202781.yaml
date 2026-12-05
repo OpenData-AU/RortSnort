@@ -1,0 +1,42 @@
+award:
+  ga_id: GA202781
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Aged Care Advocacy Programme
+  sub_program: National Aged Care Advocacy Programme
+  category: Aged Care
+  go_id: GO5012
+  selection_process: Closed Non-Competitive
+  purpose: The NACAP provides free, independent and confidential advocacy to consumers
+    or potential consumers of Australian Government subsidised aged care (including
+    residential care and community care), their representatives and their families.
+  approval_date: '2021-10-22'
+  publish_date: '2021-11-23'
+  start_date: '2021-11-19'
+  end_date: '2025-06-30'
+  value: 16461500.0
+  variation_value: 3651617.41
+  recipient_name: Older Persons Advocacy Network Ltd
+  recipient_abn: '81618261859'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20113117.41
+revisions:
+- ga_version_id: GA202781-V1
+  ga_id: GA202781
+  publish_date: '2023-07-31'
+  value: 631240.96
+  reason: Increase in funding
+- ga_version_id: GA202781-V2
+  ga_id: GA202781
+  publish_date: '2024-09-20'
+  value: 3020376.45
+  reason: Increase in funding
+- ga_version_id: GA202781-V3
+  ga_id: GA202781
+  publish_date: '2025-05-13'
+  value: null
+  reason: Change to End Date

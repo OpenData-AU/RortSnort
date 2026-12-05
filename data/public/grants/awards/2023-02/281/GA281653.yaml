@@ -1,0 +1,39 @@
+award:
+  ga_id: GA281653
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Internet Timing for the Ages: Establishing the New Timekeeping System'
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: All computers incorporate a software clock, essential to myriad software
+    applications. An economic way to synchronize such clocks is over a network, however
+    the approach the Internet currently depends upon is unreliable and vulnerable.
+    This project aims to establish a new architecture for networked timekeeping, built
+    on future-proofed fundamentals, that will for the first time address each of accuracy,
+    reliability, and trust. The expected outcome is a national prototype, serving
+    the public with accurate and trusted time, that will form the basis of the next
+    generation timekeeping system for the Internet and the Internet of Things. Expected
+    benefits include enhanced productivity across the digital economy, and resilience
+    to GPS failures.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 457079.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA281653-V1
+  ga_id: GA281653
+  publish_date: '2024-06-26'
+  value: null
+  reason: Variation to Grant

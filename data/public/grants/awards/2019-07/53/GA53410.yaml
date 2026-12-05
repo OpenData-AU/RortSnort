@@ -1,0 +1,45 @@
+award:
+  ga_id: GA53410
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian Nurse Family Partnership Programme (ANFPP)
+  sub_program: Australian Nurse Family Partnership Programme (ANFPP)
+  category: Indigenous Health
+  go_id: GO5421
+  selection_process: Closed Non-Competitive
+  purpose: Health at Home Plus
+  approval_date: '2019-03-26'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 7317050.0
+  variation_value: 10278027.04
+  recipient_name: Central Australian Aboriginal Congress Aboriginal Corporation
+  recipient_abn: '76210591710'
+  recipient_suburb: THE GAP
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17595077.04
+revisions:
+- ga_version_id: GA53410-V1
+  ga_id: GA53410
+  publish_date: '2022-03-18'
+  value: 7651280.94
+  reason: Increase in funding
+- ga_version_id: GA53410-V2
+  ga_id: GA53410
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53410-V3
+  ga_id: GA53410
+  publish_date: '2025-07-08'
+  value: 10891046.1
+  reason: Change to End Date
+- ga_version_id: GA53410-V4
+  ga_id: GA53410
+  publish_date: '2026-04-14'
+  value: -8264300.0
+  reason: Decrease in funding

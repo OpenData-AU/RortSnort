@@ -1,0 +1,32 @@
+award:
+  ga_id: GA69299
+  uuid: null
+  agency: Department of Social Services
+  program: Volunteer Management Activity
+  sub_program: Volunteer Management
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Volunteer Management supports the delivery of volunteer support services
+    and one-off innovation and collaboration projects to encourage, support and increase
+    participation in volunteering.
+  approval_date: '2019-11-22'
+  publish_date: '2020-01-15'
+  start_date: '2020-01-10'
+  end_date: '2020-06-30'
+  value: 80000.0
+  variation_value: null
+  recipient_name: Volunteering Australia
+  recipient_abn: '23062806464'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA69299-V1
+  ga_id: GA69299
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA25189
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-09-07'
+  publish_date: '2018-11-13'
+  start_date: '2018-11-09'
+  end_date: '2019-09-21'
+  value: 52052.0
+  variation_value: 4732.0
+  recipient_name: ROYAL MELBOURNE INSTITUTE OF TECHNOLOGY
+  recipient_abn: '49781030034'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3001'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3122
+  total_value: 56784.0
+revisions:
+- ga_version_id: GA25189-V1
+  ga_id: GA25189
+  publish_date: '2019-01-25'
+  value: 4732.0
+  reason: Amend values to exclude GST

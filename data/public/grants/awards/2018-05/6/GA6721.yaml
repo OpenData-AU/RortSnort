@@ -1,0 +1,30 @@
+award:
+  ga_id: GA6721
+  uuid: null
+  agency: Attorney-General's Department
+  program: Native Title Respondents Scheme
+  sub_program: Financial Assistance
+  category: Legal Services
+  go_id: GO358
+  selection_process: Demand Driven
+  purpose: Financial Assistance
+  approval_date: '2018-05-25'
+  publish_date: '2018-05-30'
+  start_date: '2018-05-25'
+  end_date: '2018-10-31'
+  value: 640.91
+  variation_value: 64.09
+  recipient_name: n/a
+  recipient_abn: null
+  recipient_suburb: n/a
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 705.0
+revisions:
+- ga_version_id: GA6721-V1
+  ga_id: GA6721
+  publish_date: '2018-05-30'
+  value: 64.09
+  reason: GST added to value

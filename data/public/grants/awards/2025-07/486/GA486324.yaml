@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486324
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal preparation
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 114498.91
+  variation_value: 2510.11
+  recipient_name: Mercy Community Services Limited
+  recipient_abn: '96487116582'
+  recipient_suburb: WEST PERTH
+  recipient_postcode: '6005'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 117009.02
+revisions:
+- ga_version_id: GA486324-V1
+  ga_id: GA486324
+  publish_date: '2026-02-04'
+  value: 2510.11
+  reason: Increase in funding

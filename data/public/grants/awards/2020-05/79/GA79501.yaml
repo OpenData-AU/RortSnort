@@ -1,0 +1,35 @@
+award:
+  ga_id: GA79501
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-05-25'
+  start_date: '2020-05-20'
+  end_date: '2020-10-31'
+  value: 20294.4
+  variation_value: 11100.0
+  recipient_name: Karingal St Laurence Limited
+  recipient_abn: '74614366031'
+  recipient_suburb: HIGHTON
+  recipient_postcode: '3216'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 31394.4
+revisions:
+- ga_version_id: GA79501-V1
+  ga_id: GA79501
+  publish_date: '2020-06-02'
+  value: 11100.0
+  reason: Increase in funding
+- ga_version_id: GA79501-V2
+  ga_id: GA79501
+  publish_date: '2020-10-23'
+  value: null
+  reason: Change to End Date

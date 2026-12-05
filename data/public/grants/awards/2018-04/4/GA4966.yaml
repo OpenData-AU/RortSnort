@@ -1,0 +1,40 @@
+award:
+  ga_id: GA4966
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual�s own home.
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 36620.39
+  variation_value: 15833.140000000001
+  recipient_name: Skills Innovative Training Enterprises Incorporated
+  recipient_abn: '26689352818'
+  recipient_suburb: WODONGA
+  recipient_postcode: '3690'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 52453.53
+revisions:
+- ga_version_id: GA4966-V1
+  ga_id: GA4966
+  publish_date: '2018-05-17'
+  value: -14719.96
+  reason: Value decrease
+- ga_version_id: GA4966-V2
+  ga_id: GA4966
+  publish_date: '2019-02-26'
+  value: 15087.95
+  reason: Increase in funding
+- ga_version_id: GA4966-V3
+  ga_id: GA4966
+  publish_date: '2020-08-26'
+  value: 15465.15
+  reason: Change to End Date

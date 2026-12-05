@@ -1,0 +1,55 @@
+award:
+  ga_id: GA205915
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-15'
+  start_date: '2021-12-14'
+  end_date: '2022-12-31'
+  value: 1291378.43
+  variation_value: 588835.2200000001
+  recipient_name: Alkira Centre - Box Hill Inc.
+  recipient_abn: '47368869748'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1880213.65
+revisions:
+- ga_version_id: GA205915-V1
+  ga_id: GA205915
+  publish_date: '2022-08-22'
+  value: 18303.91
+  reason: Increase in funding
+- ga_version_id: GA205915-V2
+  ga_id: GA205915
+  publish_date: '2022-10-10'
+  value: -170535.14
+  reason: Decrease in funding
+- ga_version_id: GA205915-V3
+  ga_id: GA205915
+  publish_date: '2022-10-19'
+  value: 651359.8
+  reason: Increase in funding
+- ga_version_id: GA205915-V4
+  ga_id: GA205915
+  publish_date: '2022-11-01'
+  value: 77000.47
+  reason: Increase in funding
+- ga_version_id: GA205915-V5
+  ga_id: GA205915
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA205915-V6
+  ga_id: GA205915
+  publish_date: '2023-07-31'
+  value: 12706.18
+  reason: Increase in funding

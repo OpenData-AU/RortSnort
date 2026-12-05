@@ -1,0 +1,38 @@
+award:
+  ga_id: GA71662
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2019-11-26'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-01'
+  end_date: '2020-06-30'
+  value: 104683.16
+  variation_value: 214600.49
+  recipient_name: Vivability Limited
+  recipient_abn: '75628890237'
+  recipient_suburb: BATHURST
+  recipient_postcode: '2795'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 319283.65
+revisions:
+- ga_version_id: GA71662-V1
+  ga_id: GA71662
+  publish_date: '2020-04-22'
+  value: 214600.49
+  reason: Increase in funding
+- ga_version_id: GA71662-V2
+  ga_id: GA71662
+  publish_date: '2020-05-13'
+  value: null
+  reason: Change to End Date

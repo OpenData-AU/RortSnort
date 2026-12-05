@@ -1,0 +1,32 @@
+award:
+  ga_id: GA248753
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC CSA Care Finder
+  sub_program: Royal Commission Connecting Senior Australians to Aged Care Services
+    - Care Finder
+  category: Aged Care
+  go_id: GO7205
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Connecting Senior Australians to Aged Care Services -
+    Care Finder
+  approval_date: '2021-11-01'
+  publish_date: '2022-06-21'
+  start_date: '2022-06-16'
+  end_date: '2025-06-30'
+  value: 8843397.54
+  variation_value: 14402663.94
+  recipient_name: Partners 4 Health Limited
+  recipient_abn: '55150102257'
+  recipient_suburb: LUTWYCHE
+  recipient_postcode: '4030'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23246061.479999997
+revisions:
+- ga_version_id: GA248753-V1
+  ga_id: GA248753
+  publish_date: '2025-03-05'
+  value: 14402663.94
+  reason: Change to End Date

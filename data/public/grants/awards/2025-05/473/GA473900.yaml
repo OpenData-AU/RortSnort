@@ -1,0 +1,30 @@
+award:
+  ga_id: GA473900
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: GO5304
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2025-03-20'
+  publish_date: '2025-05-20'
+  start_date: '2025-05-13'
+  end_date: '2029-06-30'
+  value: 5203084.95
+  variation_value: 45232.51
+  recipient_name: The Mount Isa Memorial Garden Settlement for the Aged
+  recipient_abn: '50424852615'
+  recipient_suburb: MOUNT ISA
+  recipient_postcode: '4825'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5248317.46
+revisions:
+- ga_version_id: GA473900-V1
+  ga_id: GA473900
+  publish_date: '2026-05-27'
+  value: 45232.51
+  reason: Increase in funding

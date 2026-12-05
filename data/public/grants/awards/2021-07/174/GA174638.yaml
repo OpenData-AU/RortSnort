@@ -1,0 +1,40 @@
+award:
+  ga_id: GA174638
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-06-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2021-09-30'
+  value: 62865.92
+  variation_value: 47263.56
+  recipient_name: Direct Care (Australia) Pty. Ltd.
+  recipient_abn: '25133753563'
+  recipient_suburb: CAMPBELLTOWN
+  recipient_postcode: '5074'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 110129.48
+revisions:
+- ga_version_id: GA174638-V1
+  ga_id: GA174638
+  publish_date: '2021-08-16'
+  value: 41650.0
+  reason: Increase in funding
+- ga_version_id: GA174638-V2
+  ga_id: GA174638
+  publish_date: '2022-06-09'
+  value: 5613.56
+  reason: Increase in funding
+- ga_version_id: GA174638-V3
+  ga_id: GA174638
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date

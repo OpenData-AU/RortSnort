@@ -1,0 +1,52 @@
+award:
+  ga_id: GA175245
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parent Support Services
+  sub_program: Children and Parent Support Services
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides funding to early intervention and prevention services and resources
+    that are aimed at improving children?s development and wellbeing and supporting
+    the capacity of those in a parenting role.
+  approval_date: '2021-04-12'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 421080.07
+  variation_value: 131161.24000000005
+  recipient_name: Kangaroo Island Children's Services Centre Incorporated
+  recipient_abn: '45569770460'
+  recipient_suburb: KINGSCOTE
+  recipient_postcode: '5223'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 552241.31
+revisions:
+- ga_version_id: GA175245-V1
+  ga_id: GA175245
+  publish_date: '2021-12-16'
+  value: 4631.88
+  reason: Increase in funding
+- ga_version_id: GA175245-V2
+  ga_id: GA175245
+  publish_date: '2023-02-23'
+  value: 20101.06
+  reason: Increase in funding
+- ga_version_id: GA175245-V3
+  ga_id: GA175245
+  publish_date: '2023-03-30'
+  value: 638569.8
+  reason: Increase in funding
+- ga_version_id: GA175245-V4
+  ga_id: GA175245
+  publish_date: '2023-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA175245-V5
+  ga_id: GA175245
+  publish_date: '2023-08-28'
+  value: -532141.5
+  reason: Decrease in funding

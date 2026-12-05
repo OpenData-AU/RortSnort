@@ -1,0 +1,36 @@
+award:
+  ga_id: GA304107
+  uuid: null
+  agency: Attorney-General's Department
+  program: My Blue Sky
+  sub_program: My Blue Sky
+  category: Victims of Crime
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: My Blue Sky aims to continue to provide best practice support and advice
+    to the increasing number of individuals in, or at risk of forced marriage.
+  approval_date: '2023-03-30'
+  publish_date: '2023-05-30'
+  start_date: '2023-05-30'
+  end_date: '2026-06-30'
+  value: 578633.0
+  variation_value: 521552.0
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1100185.0
+revisions:
+- ga_version_id: GA304107-V1
+  ga_id: GA304107
+  publish_date: '2025-06-04'
+  value: 379552.0
+  reason: Increase in funding
+- ga_version_id: GA304107-V2
+  ga_id: GA304107
+  publish_date: '2026-08-26'
+  value: 142000.0
+  reason: Change to End Date

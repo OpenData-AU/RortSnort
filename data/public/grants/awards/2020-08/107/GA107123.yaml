@@ -1,0 +1,35 @@
+award:
+  ga_id: GA107123
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 29760.0
+  variation_value: 19440.0
+  recipient_name: Village Glen Flexicare Pty Ltd
+  recipient_abn: null
+  recipient_suburb: CAPEL SOUND
+  recipient_postcode: '3940'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 49200.0
+revisions:
+- ga_version_id: GA107123-V1
+  ga_id: GA107123
+  publish_date: '2021-02-26'
+  value: 19440.0
+  reason: Increase in funding
+- ga_version_id: GA107123-V2
+  ga_id: GA107123
+  publish_date: '2021-03-02'
+  value: null
+  reason: Change to End Date

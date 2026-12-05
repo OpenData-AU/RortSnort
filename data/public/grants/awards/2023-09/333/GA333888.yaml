@@ -1,0 +1,30 @@
+award:
+  ga_id: GA333888
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Emergency Funding
+  sub_program: Dementia and Aged Care Services Fund (DACS)
+  category: Dementia
+  go_id: GO6391
+  selection_process: One-off/Ad hoc
+  purpose: Dementia and Aged Care Services Fund (DACS)
+  approval_date: '2023-07-08'
+  publish_date: '2023-09-05'
+  start_date: '2023-09-01'
+  end_date: '2024-01-15'
+  value: 693000.0
+  variation_value: null
+  recipient_name: Rumbalara Aboriginal Co-operative Limited
+  recipient_abn: '84530647942'
+  recipient_suburb: MOOROOPNA
+  recipient_postcode: '3629'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA333888-V1
+  ga_id: GA333888
+  publish_date: '2024-05-23'
+  value: null
+  reason: Change to End Date

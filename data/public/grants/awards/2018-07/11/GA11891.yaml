@@ -1,0 +1,42 @@
+award:
+  ga_id: GA11891
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 67140.04
+  variation_value: 125244.95999999999
+  recipient_name: FNQ Independent Living Support Association, Inc.
+  recipient_abn: '89010918036'
+  recipient_suburb: PARRAMATTA PARK
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 192385.0
+revisions:
+- ga_version_id: GA11891-V1
+  ga_id: GA11891
+  publish_date: '2019-03-19'
+  value: 68818.54
+  reason: Increase in funding
+- ga_version_id: GA11891-V2
+  ga_id: GA11891
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA11891-V3
+  ga_id: GA11891
+  publish_date: '2020-08-26'
+  value: 56426.42
+  reason: Change to End Date

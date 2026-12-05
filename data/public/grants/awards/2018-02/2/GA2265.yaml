@@ -1,0 +1,41 @@
+award:
+  ga_id: GA2265
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Efficient processing of large scale multi-dimensional graphs
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop novel approaches to process large scale multi-dimensional
+    graphs. The project will focus on the three most representative types of problems
+    against multi-dimensional graphs, namely cohesive subgraph computation, frequent
+    subgraph mining, and subgraph matching. The project outcome will include a set
+    of new theories, novel indexing and data processing techniques, including distributed
+    and single node computation. The success of the project will significantly contribute
+    to the technology development and the scientific foundation of big graph processing.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 407947.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA2265-V1
+  ga_id: GA2265
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2265-V2
+  ga_id: GA2265
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

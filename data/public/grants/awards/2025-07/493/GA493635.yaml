@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493635
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 95125.54
+  variation_value: 3447.6000000000004
+  recipient_name: Rural City of Murray Bridge
+  recipient_abn: '90501266817'
+  recipient_suburb: MURRAY BRIDGE
+  recipient_postcode: '5253'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 98573.14
+revisions:
+- ga_version_id: GA493635-V1
+  ga_id: GA493635
+  publish_date: '2026-02-04'
+  value: 2085.4
+  reason: Increase in funding
+- ga_version_id: GA493635-V2
+  ga_id: GA493635
+  publish_date: '2026-11-27'
+  value: 1362.2
+  reason: Increase in funding

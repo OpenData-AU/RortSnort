@@ -1,0 +1,30 @@
+award:
+  ga_id: GA37703
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Northern Territory Jobs Package
+  sub_program: Northern Territory Jobs Package
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Northern Territory Jobs Package
+  approval_date: '2018-06-07'
+  publish_date: '2019-03-29'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 975520.73
+  variation_value: 989178.02
+  recipient_name: MacDonnell Regional Council
+  recipient_abn: '21340804903'
+  recipient_suburb: ALICE SPRINGS
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1964698.75
+revisions:
+- ga_version_id: GA37703-V1
+  ga_id: GA37703
+  publish_date: '2020-08-26'
+  value: 989178.02
+  reason: Change to End Date

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA317422
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Youth & Adolescent
+  sub_program: Indigenous Youth and Adolescent
+  category: Indigenous Health
+  go_id: GO6281
+  selection_process: One-off/Ad hoc
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2023-05-25'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-28'
+  end_date: '2026-06-30'
+  value: 20265300.0
+  variation_value: 6930000.0
+  recipient_name: Central Australian Aboriginal Congress Aboriginal Corporation
+  recipient_abn: '76210591710'
+  recipient_suburb: THE GAP
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27195300.0
+revisions:
+- ga_version_id: GA317422-V1
+  ga_id: GA317422
+  publish_date: '2026-01-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA317422-V2
+  ga_id: GA317422
+  publish_date: '2026-07-09'
+  value: 6930000.0
+  reason: Change to End Date

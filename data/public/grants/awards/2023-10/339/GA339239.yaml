@@ -1,0 +1,37 @@
+award:
+  ga_id: GA339239
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Social and Community Participation Stream Grant Round 2020-21
+  sub_program: Social and Community Participation Stream 2020-21
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The purpose of the Social and Community Participation Stream is to build
+    the capacity of the community for people with disability to participate in and
+    contribute to community life across Australia.
+  approval_date: '2021-03-08'
+  publish_date: '2023-10-16'
+  start_date: '2023-10-10'
+  end_date: '2024-06-30'
+  value: 65697.06
+  variation_value: 7847.25
+  recipient_name: Huntington's Australia Limited
+  recipient_abn: '29663438971'
+  recipient_suburb: NEDLANDS
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 73544.31
+revisions:
+- ga_version_id: GA339239-V1
+  ga_id: GA339239
+  publish_date: '2023-12-14'
+  value: 7847.25
+  reason: Increase in funding
+- ga_version_id: GA339239-V2
+  ga_id: GA339239
+  publish_date: '2024-08-19'
+  value: null
+  reason: Change to End Date

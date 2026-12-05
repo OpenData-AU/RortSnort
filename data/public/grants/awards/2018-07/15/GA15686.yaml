@@ -1,0 +1,63 @@
+award:
+  ga_id: GA15686
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO2731
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 12889.51
+  variation_value: 28949.489999999998
+  recipient_name: Community Accommodation & Support Agency Inc.
+  recipient_abn: '46983683369'
+  recipient_suburb: MACKAY
+  recipient_postcode: '4740'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 41839.0
+revisions:
+- ga_version_id: GA15686-V1
+  ga_id: GA15686
+  publish_date: '2019-02-26'
+  value: 193.34
+  reason: Increase in funding
+- ga_version_id: GA15686-V2
+  ga_id: GA15686
+  publish_date: '2019-04-18'
+  value: -193.34
+  reason: Decrease in funding
+- ga_version_id: GA15686-V3
+  ga_id: GA15686
+  publish_date: '2019-05-13'
+  value: 193.34
+  reason: Increase in funding
+- ga_version_id: GA15686-V4
+  ga_id: GA15686
+  publish_date: '2020-08-26'
+  value: 13690.96
+  reason: Change to End Date
+- ga_version_id: GA15686-V5
+  ga_id: GA15686
+  publish_date: '2020-11-24'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA15686-V6
+  ga_id: GA15686
+  publish_date: '2020-11-24'
+  value: 170.09
+  reason: Increase in funding
+- ga_version_id: GA15686-V7
+  ga_id: GA15686
+  publish_date: '2021-01-22'
+  value: 14894.0
+  reason: Increase in funding

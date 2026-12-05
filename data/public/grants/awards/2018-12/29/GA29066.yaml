@@ -1,0 +1,55 @@
+award:
+  ga_id: GA29066
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Next generation garbage collection: discovery, design, and development'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to improve the performance of programming languages used
+    by millions of Australians every day, such as Java, JavaScript and PHP by developing
+    improved memory-management algorithms. These languages use what is referred to
+    as "garbage collection"� to ensure memory is managed without data loss, but do
+    so conservatively and consequently cause performance challenges and energy overheads.
+    This project expects to provide these languages with improved memory-management
+    algorithms, and provides researchers and industry with a framework for innovation.
+    This project will enable safe software that is more efficient on today's hardware
+    and able to exploit emerging hardware. This project should lead to better performance
+    and energy savings for server applications, phones, watches, and smart appliances,
+    while ensuring memory safety.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 440000.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA29066-V1
+  ga_id: GA29066
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29066-V2
+  ga_id: GA29066
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29066-V3
+  ga_id: GA29066
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29066-V4
+  ga_id: GA29066
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA215936
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Service Delivery
+  sub_program: Psychosocial Support Service Delivery
+  category: Mental Health
+  go_id: GO5217
+  selection_process: One-off/Ad hoc
+  purpose: Psychosocial Program Support
+  approval_date: '2021-11-12'
+  publish_date: '2022-02-01'
+  start_date: '2022-01-12'
+  end_date: '2023-06-30'
+  value: 330000.0
+  variation_value: 675119.23
+  recipient_name: Mental Illness Fellowship of Australia
+  recipient_abn: '73204129543'
+  recipient_suburb: WEST END
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1005119.23
+revisions:
+- ga_version_id: GA215936-V1
+  ga_id: GA215936
+  publish_date: '2023-07-31'
+  value: 330000.0
+  reason: Change to End Date
+- ga_version_id: GA215936-V2
+  ga_id: GA215936
+  publish_date: '2024-05-02'
+  value: 4119.23
+  reason: Increase in funding
+- ga_version_id: GA215936-V3
+  ga_id: GA215936
+  publish_date: '2025-02-24'
+  value: 341000.0
+  reason: Change to End Date

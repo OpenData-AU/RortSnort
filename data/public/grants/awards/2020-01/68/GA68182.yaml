@@ -1,0 +1,32 @@
+award:
+  ga_id: GA68182
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2019-11-13'
+  publish_date: '2020-01-02'
+  start_date: '2019-12-24'
+  end_date: '2020-10-07'
+  value: 42030.0
+  variation_value: null
+  recipient_name: JAMES COOK UNIVERSITY
+  recipient_abn: '46253211955'
+  recipient_suburb: TOWNSVILLE
+  recipient_postcode: '4811'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4007
+  total_value: null
+revisions:
+- ga_version_id: GA68182-V1
+  ga_id: GA68182
+  publish_date: '2020-08-12'
+  value: null
+  reason: Extend end date

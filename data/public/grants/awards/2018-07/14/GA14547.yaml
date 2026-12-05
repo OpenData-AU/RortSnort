@@ -1,0 +1,40 @@
+award:
+  ga_id: GA14547
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual�s own home.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 46572.79
+  variation_value: 96667.64
+  recipient_name: Disability Matters Inc.
+  recipient_abn: '71168476100'
+  recipient_suburb: ATHERTON
+  recipient_postcode: '4883'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 143240.43
+revisions:
+- ga_version_id: GA14547-V1
+  ga_id: GA14547
+  publish_date: '2019-03-19'
+  value: 47737.11
+  reason: Increase in funding
+- ga_version_id: GA14547-V2
+  ga_id: GA14547
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14547-V3
+  ga_id: GA14547
+  publish_date: '2020-08-26'
+  value: 48930.53
+  reason: Change to End Date

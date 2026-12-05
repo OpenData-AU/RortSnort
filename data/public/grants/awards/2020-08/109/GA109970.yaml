@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109970
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 43680.0
+  variation_value: 21960.0
+  recipient_name: OzPol Community Care Association Inc.
+  recipient_abn: '63073804278'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 65640.0
+revisions:
+- ga_version_id: GA109970-V1
+  ga_id: GA109970
+  publish_date: '2021-04-21'
+  value: 21960.0
+  reason: Increase in funding
+- ga_version_id: GA109970-V2
+  ga_id: GA109970
+  publish_date: '2021-04-28'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,55 @@
+award:
+  ga_id: GA206592
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-17'
+  start_date: '2021-12-16'
+  end_date: '2022-12-31'
+  value: 907164.71
+  variation_value: 163109.10000000003
+  recipient_name: Villa Maria Catholic Homes Limited
+  recipient_abn: '32004364103'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1070273.81
+revisions:
+- ga_version_id: GA206592-V1
+  ga_id: GA206592
+  publish_date: '2022-08-31'
+  value: -24237.71
+  reason: Decrease in funding
+- ga_version_id: GA206592-V2
+  ga_id: GA206592
+  publish_date: '2022-10-19'
+  value: -156270.61
+  reason: Decrease in funding
+- ga_version_id: GA206592-V3
+  ga_id: GA206592
+  publish_date: '2022-12-11'
+  value: 321764.01
+  reason: Increase in funding
+- ga_version_id: GA206592-V4
+  ga_id: GA206592
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA206592-V5
+  ga_id: GA206592
+  publish_date: '2023-07-31'
+  value: 14550.58
+  reason: Increase in funding
+- ga_version_id: GA206592-V6
+  ga_id: GA206592
+  publish_date: '2023-08-22'
+  value: 7302.83
+  reason: Increase in funding

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA272327
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Agriculture Stewardship Package
+  sub_program: Carbon + Biodiversity Pilot (Round 2)
+  category: Farming
+  go_id: GO5335
+  selection_process: Targeted or Restricted Competitive
+  purpose: To undertake plantings for carbon sequestration and biodiversity outcomes
+    and other actions in accordance with the funding agreement.
+  approval_date: '2022-04-04'
+  publish_date: '2022-11-09'
+  start_date: '2022-08-29'
+  end_date: '2048-02-29'
+  value: 131989.0
+  variation_value: 10892.2
+  recipient_name: PS Nottle & Son Pty Ltd ATF PS Nottle & Son Family Trust
+  recipient_abn: '39347453183'
+  recipient_suburb: LOCHIEL
+  recipient_postcode: '5510'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5510
+  total_value: 142881.2
+revisions:
+- ga_version_id: GA272327-V1
+  ga_id: GA272327
+  publish_date: '2023-03-17'
+  value: 13198.9
+  reason: Updating the grant value to reflect the GST inclusive amount.
+- ga_version_id: GA272327-V2
+  ga_id: GA272327
+  publish_date: '2023-07-31'
+  value: -2306.7
+  reason: Project variation.

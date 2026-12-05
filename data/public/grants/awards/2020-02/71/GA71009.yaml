@@ -1,0 +1,44 @@
+award:
+  ga_id: GA71009
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Cooperative Research Centres Projects (CRC-P) Grants Round 8
+  category: Industry Innovation
+  go_id: GO2882
+  selection_process: Open Competitive
+  purpose: This project enables the acceleration and optimisation of Vertiia, a passenger
+    carrying and aeromedical electric vertical take-off and landing (eVTOL) aircraft,
+    to be the most efficient and longest range eVTOL aircraft globally. Once optimised
+    Vertiia will provide the lowest cost aeromedical and passenger transport solution
+    available. The low operating cost and high speed will reduce rural road trips,
+    facilitate greater connection in regional Australia, reduce transport fatalities
+    and reduce the cost of maintaining and building new transport infrastructure.
+    Vertiia's use of Hydrogen, will put us at the forefront of development globally
+    and provide air transport that is resistant to global oil price fluctuations and
+    interruptions.
+  approval_date: '2019-12-13'
+  publish_date: '2020-02-13'
+  start_date: '2020-02-12'
+  end_date: '2021-12-30'
+  value: 33000000.0
+  variation_value: 29700000.0
+  recipient_name: AMSL AERO PTY LTD
+  recipient_abn: '57619882530'
+  recipient_suburb: STANMORE
+  recipient_postcode: '2048'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2048
+  total_value: 62700000.0
+revisions:
+- ga_version_id: GA71009-V1
+  ga_id: GA71009
+  publish_date: '2020-08-10'
+  value: 29700000.0
+  reason: Error Amount
+- ga_version_id: GA71009-V2
+  ga_id: GA71009
+  publish_date: '2021-12-02'
+  value: null
+  reason: Extending end date

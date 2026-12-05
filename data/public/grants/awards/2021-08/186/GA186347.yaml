@@ -1,0 +1,38 @@
+award:
+  ga_id: GA186347
+  uuid: null
+  agency: Department of Defence
+  program: Department of Defence Departmental Program 2.9
+  sub_program: Joint Strike Fighter Industry Support Program - Sustainment Grant
+  category: Defence
+  go_id: GO4149
+  selection_process: Demand Driven
+  purpose: A JSF-ISP Sustainment Grant was awarded to develop and implement an approved
+    Depot Maintenance Activation plan in order to become a qualified F-35 Component
+    Depot Source of Repair for maintenance and repair activities for existing components
+    used in the JSF.
+  approval_date: '2021-07-30'
+  publish_date: '2021-08-17'
+  start_date: '2021-08-09'
+  end_date: '2023-01-09'
+  value: 275000.0
+  variation_value: null
+  recipient_name: RUAG AUSTRALIA PTY LTD
+  recipient_abn: '37005285101'
+  recipient_suburb: BAYSWATER
+  recipient_postcode: '3153'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3153
+  total_value: null
+revisions:
+- ga_version_id: GA186347-V1
+  ga_id: GA186347
+  publish_date: '2022-10-26'
+  value: null
+  reason: Extension of grant term
+- ga_version_id: GA186347-V2
+  ga_id: GA186347
+  publish_date: '2023-04-18'
+  value: null
+  reason: Extension of grant term

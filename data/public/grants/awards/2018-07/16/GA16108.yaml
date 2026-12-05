@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16108
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Global Health - Tackling AMR & DRTB
+  sub_program: Tackling Anti-Microbial Resistance
+  category: Medical Research
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Tackling anti-Microbial Resistance
+  approval_date: '2018-02-08'
+  publish_date: '2018-07-24'
+  start_date: '2018-06-26'
+  end_date: '2023-03-15'
+  value: 1142251.65
+  variation_value: null
+  recipient_name: University of South Australia
+  recipient_abn: '37191313308'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA16108-V1
+  ga_id: GA16108
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA16108-V2
+  ga_id: GA16108
+  publish_date: '2021-02-01'
+  value: null
+  reason: Decrease in funding

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA353397
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cottage Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-17'
+  publish_date: '2024-01-19'
+  start_date: '2024-01-16'
+  end_date: '2024-07-31'
+  value: 414118.91
+  variation_value: 750420.62
+  recipient_name: Royal District Nursing Service Limited
+  recipient_abn: '49052188717'
+  recipient_suburb: KELVIN GROVE
+  recipient_postcode: '4059'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1164539.53
+revisions:
+- ga_version_id: GA353397-V1
+  ga_id: GA353397
+  publish_date: '2024-06-21'
+  value: 750420.62
+  reason: Increase in funding
+- ga_version_id: GA353397-V2
+  ga_id: GA353397
+  publish_date: '2024-09-10'
+  value: null
+  reason: Change to End Date

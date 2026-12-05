@@ -1,0 +1,58 @@
+award:
+  ga_id: GA158443
+  uuid: null
+  agency: Department of Social Services
+  program: Disability Employment Continuity of Support
+  sub_program: Disability Employment Continuity of Support
+  category: Services for People with Disabilities
+  go_id: GO4515
+  selection_process: Closed Non-Competitive
+  purpose: To help supported employees who are confirmed to be ineligible for the
+    National Disability Insurance Scheme (NDIS) to achieve similar outcomes to those
+    they are currently receiving and are not disadvantaged in the transition to the
+    NDIS.
+  approval_date: '2021-01-29'
+  publish_date: '2021-04-01'
+  start_date: '2021-04-01'
+  end_date: '2023-06-30'
+  value: 35838.0
+  variation_value: 151937.44
+  recipient_name: West Wimmera Health Service
+  recipient_abn: '50275032704'
+  recipient_suburb: NHILL
+  recipient_postcode: '3418'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 187775.44
+revisions:
+- ga_version_id: GA158443-V1
+  ga_id: GA158443
+  publish_date: '2023-02-23'
+  value: 1262.78
+  reason: Increase in funding
+- ga_version_id: GA158443-V2
+  ga_id: GA158443
+  publish_date: '2023-05-01'
+  value: 52248.0
+  reason: Increase in funding
+- ga_version_id: GA158443-V3
+  ga_id: GA158443
+  publish_date: '2023-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA158443-V4
+  ga_id: GA158443
+  publish_date: '2024-04-30'
+  value: 1331.01
+  reason: Increase in funding
+- ga_version_id: GA158443-V5
+  ga_id: GA158443
+  publish_date: '2025-06-04'
+  value: 1328.62
+  reason: Increase in funding
+- ga_version_id: GA158443-V6
+  ga_id: GA158443
+  publish_date: '2026-05-27'
+  value: 95767.03
+  reason: Change to End Date

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA579568
+  uuid: null
+  agency: Attorney-General's Department
+  program: Afghanistan Inquiry Legal Assistance Scheme
+  sub_program: Financial assistance
+  category: Legal Services
+  go_id: GO5113
+  selection_process: Open Non-competitive
+  purpose: To provide legal financial assistance for eligible individuals facing legal
+    action, either in Australia or overseas
+  approval_date: '2026-09-09'
+  publish_date: '2026-09-14'
+  start_date: '2026-09-11'
+  end_date: '2027-07-14'
+  value: 69629.0
+  variation_value: 51207.729999999996
+  recipient_name: n/a
+  recipient_abn: null
+  recipient_suburb: n/a
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: 120836.73
+revisions:
+- ga_version_id: GA579568-V1
+  ga_id: GA579568
+  publish_date: '2026-11-04'
+  value: 36757.0
+  reason: Amendment to value, increase of value
+- ga_version_id: GA579568-V2
+  ga_id: GA579568
+  publish_date: '2026-11-30'
+  value: 14450.73
+  reason: Amendment to value, increase of value

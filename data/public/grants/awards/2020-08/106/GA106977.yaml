@@ -1,0 +1,40 @@
+award:
+  ga_id: GA106977
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 3360.0
+  variation_value: 2040.0
+  recipient_name: Whitehorse City Council
+  recipient_abn: '39549568822'
+  recipient_suburb: NUNAWADING
+  recipient_postcode: '3131'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5400.0
+revisions:
+- ga_version_id: GA106977-V1
+  ga_id: GA106977
+  publish_date: '2020-09-16'
+  value: 120.0
+  reason: Increase in funding
+- ga_version_id: GA106977-V2
+  ga_id: GA106977
+  publish_date: '2021-02-26'
+  value: 1920.0
+  reason: Increase in funding
+- ga_version_id: GA106977-V3
+  ga_id: GA106977
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

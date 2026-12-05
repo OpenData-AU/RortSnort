@@ -1,0 +1,32 @@
+award:
+  ga_id: GA480606
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-25'
+  publish_date: '2025-07-01'
+  start_date: '2025-06-30'
+  end_date: '2026-11-30'
+  value: 9394008.11
+  variation_value: 28000.0
+  recipient_name: Mulberry Tree Child Care and Kindy and Indigo Montessori Child Care
+    and Kindy
+  recipient_abn: '97009454942'
+  recipient_suburb: Balcatta
+  recipient_postcode: '6021'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9422008.11
+revisions:
+- ga_version_id: GA480606-V1
+  ga_id: GA480606
+  publish_date: '2026-06-03'
+  value: 28000.0
+  reason: Updates to Maximum Cap values

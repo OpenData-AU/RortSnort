@@ -1,0 +1,35 @@
+award:
+  ga_id: GA232208
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-21'
+  start_date: '2022-04-19'
+  end_date: '2022-06-30'
+  value: 50160.0
+  variation_value: 2920.0
+  recipient_name: Riverview Lutheran Rest Home Incorporated
+  recipient_abn: '95852868044'
+  recipient_suburb: LOXTON
+  recipient_postcode: '5333'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 53080.0
+revisions:
+- ga_version_id: GA232208-V1
+  ga_id: GA232208
+  publish_date: '2022-08-31'
+  value: 2920.0
+  reason: Increase in funding
+- ga_version_id: GA232208-V2
+  ga_id: GA232208
+  publish_date: '2022-09-14'
+  value: null
+  reason: Change to End Date

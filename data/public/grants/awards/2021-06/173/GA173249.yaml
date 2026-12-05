@@ -1,0 +1,41 @@
+award:
+  ga_id: GA173249
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Clinical Services Reform
+  sub_program: Private Mental Health Reform
+  category: Mental Health
+  go_id: GO4734
+  selection_process: One-off/Ad hoc
+  purpose: The Mental Health Interdisciplinary (MHIN) Project is part of the education
+    and training component of the Better Access initiative.
+  approval_date: '2021-05-04'
+  publish_date: '2021-06-24'
+  start_date: '2021-06-23'
+  end_date: '2023-06-30'
+  value: 1687327.4
+  variation_value: null
+  recipient_name: The Royal Australian College of General Practitioners Limited
+  recipient_abn: '34000223807'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA173249-V1
+  ga_id: GA173249
+  publish_date: '2021-12-06'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA173249-V2
+  ga_id: GA173249
+  publish_date: '2023-07-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA173249-V3
+  ga_id: GA173249
+  publish_date: '2023-10-03'
+  value: null
+  reason: Change to End Date

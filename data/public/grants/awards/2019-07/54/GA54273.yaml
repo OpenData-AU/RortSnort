@@ -1,0 +1,80 @@
+award:
+  ga_id: GA54273
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Monash Uni Peninsula Health Futures Hub
+  sub_program: Monash Uni Peninsula Health Futures Hub
+  category: Medical Research
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Monash Uni Peninsula Health Futures Hub
+  approval_date: '2019-06-20'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-25'
+  end_date: '2019-06-30'
+  value: 32000000.0
+  variation_value: 5000000.0
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 37000000.0
+revisions:
+- ga_version_id: GA54273-V1
+  ga_id: GA54273
+  publish_date: '2019-09-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54273-V10
+  ga_id: GA54273
+  publish_date: '2025-10-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54273-V11
+  ga_id: GA54273
+  publish_date: '2026-08-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54273-V2
+  ga_id: GA54273
+  publish_date: '2019-09-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54273-V3
+  ga_id: GA54273
+  publish_date: '2019-10-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54273-V4
+  ga_id: GA54273
+  publish_date: '2021-03-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54273-V5
+  ga_id: GA54273
+  publish_date: '2021-07-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54273-V6
+  ga_id: GA54273
+  publish_date: '2024-01-09'
+  value: 5000000.0
+  reason: Increase in funding
+- ga_version_id: GA54273-V7
+  ga_id: GA54273
+  publish_date: '2024-03-28'
+  value: -5000000.0
+  reason: Decrease in funding
+- ga_version_id: GA54273-V8
+  ga_id: GA54273
+  publish_date: '2024-10-01'
+  value: 5000000.0
+  reason: Increase in funding
+- ga_version_id: GA54273-V9
+  ga_id: GA54273
+  publish_date: '2025-06-11'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA218163
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5231
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-10-21'
+  publish_date: '2022-02-17'
+  start_date: '2022-02-16'
+  end_date: '2024-06-30'
+  value: 1019305.36
+  variation_value: 1067997.53
+  recipient_name: SA Rural Health Network Limited
+  recipient_abn: '27152430914'
+  recipient_suburb: NURIOOTPA
+  recipient_postcode: '5355'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2087302.8900000001
+revisions:
+- ga_version_id: GA218163-V1
+  ga_id: GA218163
+  publish_date: '2022-05-02'
+  value: 349099.28
+  reason: Increase in funding
+- ga_version_id: GA218163-V2
+  ga_id: GA218163
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA218163-V3
+  ga_id: GA218163
+  publish_date: '2025-06-26'
+  value: 718898.25
+  reason: Change to End Date

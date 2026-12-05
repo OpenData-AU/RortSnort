@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90459
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-06-09'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-23'
+  end_date: '2021-06-30'
+  value: 119540.52
+  variation_value: 130433.6
+  recipient_name: Ngambaga Bindarry Girrwaa Community Service Aboriginal Corporation
+  recipient_abn: '19746606729'
+  recipient_suburb: BOWRAVILLE
+  recipient_postcode: '2449'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 249974.12
+revisions:
+- ga_version_id: GA90459-V1
+  ga_id: GA90459
+  publish_date: '2020-10-21'
+  value: 130433.6
+  reason: Increase in funding
+- ga_version_id: GA90459-V2
+  ga_id: GA90459
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

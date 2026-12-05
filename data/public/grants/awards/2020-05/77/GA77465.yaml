@@ -1,0 +1,35 @@
+award:
+  ga_id: GA77465
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program
+  sub_program: Strategic Policy Grant
+  category: Defence
+  go_id: GO2412
+  selection_process: Open Competitive
+  purpose: Strategic policy grant.
+  approval_date: '2018-12-14'
+  publish_date: '2020-05-09'
+  start_date: '2019-07-03'
+  end_date: '2022-06-30'
+  value: 325289.03
+  variation_value: null
+  recipient_name: National Bureau of Asian Research
+  recipient_abn: null
+  recipient_suburb: Overseas
+  recipient_postcode: null
+  recipient_state: OVERSEAS
+  recipient_country: UNITED STATES
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA77465-V1
+  ga_id: GA77465
+  publish_date: '2020-09-21'
+  value: null
+  reason: Adjust amount to refect currency
+- ga_version_id: GA77465-V2
+  ga_id: GA77465
+  publish_date: '2023-06-07'
+  value: null
+  reason: Cassie Variation Bulk - June 2023

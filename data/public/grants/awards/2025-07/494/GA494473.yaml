@@ -1,0 +1,36 @@
+award:
+  ga_id: GA494473
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Integrated Team Care PRG (prev CCSS)
+  sub_program: Integrated Team Care
+  category: Indigenous Health
+  go_id: GO6837
+  selection_process: Closed Non-Competitive
+  purpose: Integrated Team Care Program
+  approval_date: '2016-04-15'
+  publish_date: '2025-07-21'
+  start_date: '2016-07-01'
+  end_date: '2026-06-30'
+  value: 15237387.69
+  variation_value: 7938097.17
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: MASCOT
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23175484.86
+revisions:
+- ga_version_id: GA494473-V1
+  ga_id: GA494473
+  publish_date: '2025-08-05'
+  value: 5559924.62
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA494473-V2
+  ga_id: GA494473
+  publish_date: '2026-01-07'
+  value: 2378172.55
+  reason: Change to End Date

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA60921
+  uuid: null
+  agency: Department of Social Services
+  program: Disability Royal Commission Advocacy Support
+  sub_program: Disability Royal Commission Advocacy Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Disability Royal Commission Advocacy Support
+  approval_date: '2019-08-27'
+  publish_date: '2019-11-15'
+  start_date: '2019-11-11'
+  end_date: '2022-06-30'
+  value: 456436.2
+  variation_value: 239150.81
+  recipient_name: Independent Advocacy SA Incorporated
+  recipient_abn: '77655354410'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 695587.01
+revisions:
+- ga_version_id: GA60921-V1
+  ga_id: GA60921
+  publish_date: '2021-05-03'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA60921-V2
+  ga_id: GA60921
+  publish_date: '2022-03-24'
+  value: 219518.2
+  reason: Increase in funding
+- ga_version_id: GA60921-V3
+  ga_id: GA60921
+  publish_date: '2022-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60921-V4
+  ga_id: GA60921
+  publish_date: '2023-02-23'
+  value: 19632.61
+  reason: Increase in funding

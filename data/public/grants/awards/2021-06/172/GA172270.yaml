@@ -1,0 +1,53 @@
+award:
+  ga_id: GA172270
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: One-off/Ad hoc
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2021-06-18'
+  start_date: '2021-06-17'
+  end_date: '2022-06-30'
+  value: 413487.36
+  variation_value: 660853.23
+  recipient_name: Multicultural Services Centre of Western Australia Incorporated
+  recipient_abn: '18563729871'
+  recipient_suburb: NORTH PERTH
+  recipient_postcode: '6006'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1074340.5899999999
+revisions:
+- ga_version_id: GA172270-V1
+  ga_id: GA172270
+  publish_date: '2022-03-15'
+  value: 210680.87
+  reason: Increase in funding
+- ga_version_id: GA172270-V2
+  ga_id: GA172270
+  publish_date: '2022-05-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA172270-V3
+  ga_id: GA172270
+  publish_date: '2023-04-20'
+  value: 221214.91
+  reason: Increase in funding
+- ga_version_id: GA172270-V4
+  ga_id: GA172270
+  publish_date: '2023-05-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA172270-V5
+  ga_id: GA172270
+  publish_date: '2024-05-31'
+  value: 228957.45
+  reason: Change to End Date

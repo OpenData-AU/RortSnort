@@ -1,0 +1,30 @@
+award:
+  ga_id: GA175570
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Rural Generalist Pathway
+  sub_program: National Rural Generalist Pathway
+  category: Public Health Services
+  go_id: GO4629
+  selection_process: Targeted or Restricted Competitive
+  purpose: National Rural Generalist Pathway
+  approval_date: '2021-05-24'
+  publish_date: '2021-07-02'
+  start_date: '2021-06-29'
+  end_date: '2023-06-30'
+  value: 930000.0
+  variation_value: -116250.0
+  recipient_name: Department of Health
+  recipient_abn: '74410330756'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 813750.0
+revisions:
+- ga_version_id: GA175570-V1
+  ga_id: GA175570
+  publish_date: '2023-07-31'
+  value: -116250.0
+  reason: Decrease in funding

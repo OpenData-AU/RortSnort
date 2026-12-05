@@ -1,0 +1,49 @@
+award:
+  ga_id: GA215230
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Sensing and Communications for Tactical Radio: Mapping the RF Weather'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'This project investigates sensing, localisation and communication strategies
+    to improve the performance of modern tactical radio networks. Such networks face
+    all of the well-known design challenges of mobile ad-hoc networks (MANETs) but
+    with added complication of a contested and adversarial operating environment.
+    By exploiting the power of radio nodes to sense the radio spectrum, as well as
+    to communicate over it, a distributed network of nodes can create a detailed picture
+    of the surrounding radio-frequency (RF) environment: the nodes can work together
+    to map the “RF weather”. In this project we will design advanced sensing and localisation
+    methods to accurately map the RF spectrum, and then exploit this map in communication
+    system design.'
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 420000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA215230-V1
+  ga_id: GA215230
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215230-V2
+  ga_id: GA215230
+  publish_date: '2025-06-24'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215230-V3
+  ga_id: GA215230
+  publish_date: '2026-05-12'
+  value: null
+  reason: Variation to Grant

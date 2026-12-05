@@ -1,0 +1,35 @@
+award:
+  ga_id: GA40035
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CT Grant Activity - Low Survival Cancers
+  sub_program: CT Grant Activity - Low Survival Cancers
+  category: Medical Research
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: CT Grant Activity - Low Survival Cancers
+  approval_date: '2018-08-31'
+  publish_date: '2019-04-16'
+  start_date: '2019-03-28'
+  end_date: '2024-02-15'
+  value: 1658626.31
+  variation_value: null
+  recipient_name: La Trobe University
+  recipient_abn: '64804735113'
+  recipient_suburb: BUNDOORA
+  recipient_postcode: '3086'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA40035-V1
+  ga_id: GA40035
+  publish_date: '2020-03-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA40035-V2
+  ga_id: GA40035
+  publish_date: '2021-02-22'
+  value: null
+  reason: Decrease in funding

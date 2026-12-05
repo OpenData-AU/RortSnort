@@ -1,0 +1,37 @@
+award:
+  ga_id: GA284410
+  uuid: null
+  agency: Department of Home Affairs
+  program: Economic Pathways to Integration Grants
+  sub_program: Economic Pathways to Integration Grants
+  category: Employment Services
+  go_id: GO5453
+  selection_process: Open Competitive
+  purpose: The Economic Pathways to Refugee Integration program will fund evidence-based
+    initiatives to create opportunities for employment, including self-employment,
+    for refugees and humanitarian entrants. Social enterprises are encouraged to apply.
+  approval_date: '2022-11-08'
+  publish_date: '2023-02-17'
+  start_date: '2023-02-13'
+  end_date: '2025-06-30'
+  value: 751297.8
+  variation_value: 226799.16999999998
+  recipient_name: Dismantle Inc
+  recipient_abn: '67419921660'
+  recipient_suburb: BURSWOOD
+  recipient_postcode: '6110'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 978096.97
+revisions:
+- ga_version_id: GA284410-V1
+  ga_id: GA284410
+  publish_date: '2025-06-04'
+  value: 302398.91
+  reason: Change to End Date
+- ga_version_id: GA284410-V2
+  ga_id: GA284410
+  publish_date: '2026-07-02'
+  value: -75599.74
+  reason: Decrease in funding

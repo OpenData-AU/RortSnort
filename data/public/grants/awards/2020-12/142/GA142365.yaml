@@ -1,0 +1,54 @@
+award:
+  ga_id: GA142365
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Demographic and evolutionary inferences from large, whole-genome datasets
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'A new data structure for genome-wide datasets has allowed great improvements
+    in the efficiency of genomic data storage and in population genomics simulations,
+    which are crucial to developing and testing mathematical models of population
+    history and species evolution.  We will take these advances in new directions,
+    using efficient data structures to dramatically improve inferences about: the
+    demographic histories of populations, rates of genome change, and phylogenetic
+    networks, and we will develop the first inference methods for the multispecies
+    coalescent with recombination.  Outcomes will include advances in understanding
+    the evolutionary histories of humans and other species, including pathogens of
+    importance for global health.'
+  approval_date: '2020-12-11'
+  publish_date: '2020-12-15'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 405816.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA142365-V1
+  ga_id: GA142365
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142365-V2
+  ga_id: GA142365
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142365-V3
+  ga_id: GA142365
+  publish_date: '2022-05-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142365-V4
+  ga_id: GA142365
+  publish_date: '2024-05-22'
+  value: null
+  reason: Variation to Grant

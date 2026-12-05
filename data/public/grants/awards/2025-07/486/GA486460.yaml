@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486460
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 76632.94
+  variation_value: 2777.38
+  recipient_name: Hungarian Caritas Society in South Australia Incorporated
+  recipient_abn: '82550902987'
+  recipient_suburb: NORWOOD
+  recipient_postcode: '5067'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 79410.32
+revisions:
+- ga_version_id: GA486460-V1
+  ga_id: GA486460
+  publish_date: '2026-02-04'
+  value: 1679.99
+  reason: Increase in funding
+- ga_version_id: GA486460-V2
+  ga_id: GA486460
+  publish_date: '2026-11-27'
+  value: 1097.39
+  reason: Increase in funding

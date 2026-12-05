@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484889
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-06-12'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 171971.16
+  variation_value: -113485.16
+  recipient_name: Soundfair Australia Ltd
+  recipient_abn: '16984530754'
+  recipient_suburb: MOUNT WAVERLEY
+  recipient_postcode: '3149'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 58486.0
+revisions:
+- ga_version_id: GA484889-V1
+  ga_id: GA484889
+  publish_date: '2026-01-29'
+  value: 3770.05
+  reason: Increase in funding
+- ga_version_id: GA484889-V2
+  ga_id: GA484889
+  publish_date: '2026-06-10'
+  value: -117255.21
+  reason: Decrease in funding

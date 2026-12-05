@@ -1,0 +1,43 @@
+award:
+  ga_id: GA281559
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Build competency aware and assuring machine learning systems
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: Recent development in machine learning (ML) has seen ML models with extremely
+    high prediction accuracy. However, to support human-machine partnership in decision-making
+    in complex environments, beyond accuracy, it is essential for ML systems to be
+    competency aware and reliable, and at the same time be exploratory. This project
+    aims to develop novel techniques to equip a ML system with the ability to identify
+    own competency, to justify its competency and decisions, to explore unknown situations
+    and fully utilise existing expertise to deal with unknowns. The expected outcomes
+    of the project will enable ML systems to become truely intelligent and reliable
+    machine partners for human decision makers in a wide range of applications.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 420000.0
+  variation_value: null
+  recipient_name: University of South Australia
+  recipient_abn: '37191313308'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA281559-V1
+  ga_id: GA281559
+  publish_date: '2025-03-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281559-V2
+  ga_id: GA281559
+  publish_date: '2026-03-03'
+  value: null
+  reason: Variation to Grant

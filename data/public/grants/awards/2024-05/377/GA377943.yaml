@@ -1,0 +1,30 @@
+award:
+  ga_id: GA377943
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - TAS Postgraduate
+  category: Education Support
+  go_id: GO6611
+  selection_process: Demand Driven
+  purpose: Round 1 Commonwealth Teaching Scholarships
+  approval_date: '2024-05-30'
+  publish_date: '2024-05-31'
+  start_date: '2024-05-30'
+  end_date: '2035-07-31'
+  value: 15000.0
+  variation_value: 5000.0
+  recipient_name: Commonwealth Teaching Scholarship Recipient
+  recipient_abn: null
+  recipient_suburb: NA
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7000
+  total_value: 20000.0
+revisions:
+- ga_version_id: GA377943-V1
+  ga_id: GA377943
+  publish_date: '2025-08-11'
+  value: 5000.0
+  reason: Extension to completion date

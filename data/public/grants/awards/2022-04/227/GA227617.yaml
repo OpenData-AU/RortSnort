@@ -1,0 +1,35 @@
+award:
+  ga_id: GA227617
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-30'
+  publish_date: '2022-04-08'
+  start_date: '2022-04-08'
+  end_date: '2022-06-30'
+  value: 621700.0
+  variation_value: 16530.0
+  recipient_name: The Baptist Union of Queensland - Carinity
+  recipient_abn: '46909844617'
+  recipient_suburb: GAYTHORNE
+  recipient_postcode: '4051'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 638230.0
+revisions:
+- ga_version_id: GA227617-V1
+  ga_id: GA227617
+  publish_date: '2022-08-05'
+  value: 16530.0
+  reason: Increase in funding
+- ga_version_id: GA227617-V2
+  ga_id: GA227617
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA317549
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-05-24'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-28'
+  end_date: '2023-06-30'
+  value: 10113.4
+  variation_value: 1940.1399999999994
+  recipient_name: Bupa Aged Care Australia Pty Ltd
+  recipient_abn: '74082931575'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12053.539999999999
+revisions:
+- ga_version_id: GA317549-V1
+  ga_id: GA317549
+  publish_date: '2023-10-13'
+  value: 10113.4
+  reason: Increase in funding
+- ga_version_id: GA317549-V2
+  ga_id: GA317549
+  publish_date: '2023-10-21'
+  value: -8173.26
+  reason: Decrease in funding
+- ga_version_id: GA317549-V3
+  ga_id: GA317549
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

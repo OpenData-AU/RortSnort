@@ -1,0 +1,46 @@
+award:
+  ga_id: GA79957
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme - Accelerating Commercialisation
+  sub_program: Accelerating Commercialisation
+  category: Business Development
+  go_id: GO110
+  selection_process: Open Competitive
+  purpose: C&J Lab has developed a Green Feed Additive (GFA) to replace the use of
+    antibiotics in the livestock and aquaculture feed industries. Reducing the use
+    of antibiotics in the stock feed will limit antibiotic resistance and food safety
+    issues while benefiting agricultural sustainability and animal welfare. Accelerating
+    Commercialisation support will be used to help C&J Lab to commence regulatory
+    compliance within Australia, to optimise production processes and prepare for
+    market.
+  approval_date: '2020-04-09'
+  publish_date: '2020-05-28'
+  start_date: '2020-05-26'
+  end_date: '2026-08-31'
+  value: 275000.0
+  variation_value: null
+  recipient_name: C and J Lab Pty Ltd
+  recipient_abn: '59626525700'
+  recipient_suburb: LINDFIELD
+  recipient_postcode: '2070'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2750
+  total_value: null
+revisions:
+- ga_version_id: GA79957-V1
+  ga_id: GA79957
+  publish_date: '2021-08-03'
+  value: null
+  reason: Correct end date
+- ga_version_id: GA79957-V2
+  ga_id: GA79957
+  publish_date: '2021-10-25'
+  value: null
+  reason: Extend end date, split funds
+- ga_version_id: GA79957-V3
+  ga_id: GA79957
+  publish_date: '2021-12-21'
+  value: null
+  reason: Correction to end date

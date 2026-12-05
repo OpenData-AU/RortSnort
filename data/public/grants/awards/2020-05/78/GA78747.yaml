@@ -1,0 +1,40 @@
+award:
+  ga_id: GA78747
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Rural Generalist Pathway
+  sub_program: National Rural Generalist Pathway
+  category: Public Health Services
+  go_id: GO2747
+  selection_process: Targeted or Restricted Competitive
+  purpose: National Rural Generalist Pathway
+  approval_date: '2020-02-18'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-15'
+  end_date: '2020-08-31'
+  value: 406000.0
+  variation_value: 2030000.0
+  recipient_name: State of Tasmania acting through the Department of Health
+  recipient_abn: '11255872006'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2436000.0
+revisions:
+- ga_version_id: GA78747-V1
+  ga_id: GA78747
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA78747-V2
+  ga_id: GA78747
+  publish_date: '2020-11-25'
+  value: 2030000.0
+  reason: Increase in funding
+- ga_version_id: GA78747-V3
+  ga_id: GA78747
+  publish_date: '2020-12-24'
+  value: null
+  reason: Change to End Date

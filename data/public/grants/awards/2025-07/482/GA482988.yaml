@@ -1,0 +1,37 @@
+award:
+  ga_id: GA482988
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 643475.27
+  variation_value: 23321.190000000002
+  recipient_name: Hesse Rural Health Service
+  recipient_abn: '12766864906'
+  recipient_suburb: WINCHELSEA
+  recipient_postcode: '3241'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 666796.46
+revisions:
+- ga_version_id: GA482988-V1
+  ga_id: GA482988
+  publish_date: '2026-02-04'
+  value: 14106.61
+  reason: Increase in funding
+- ga_version_id: GA482988-V2
+  ga_id: GA482988
+  publish_date: '2026-11-27'
+  value: 9214.58
+  reason: Increase in funding

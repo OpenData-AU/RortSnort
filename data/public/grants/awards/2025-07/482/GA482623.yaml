@@ -1,0 +1,32 @@
+award:
+  ga_id: GA482623
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied health and therapy services CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2026-07-31'
+  value: 142619.08
+  variation_value: -130724.65
+  recipient_name: Muntuza Consult Pty. Ltd.
+  recipient_abn: '52168251590'
+  recipient_suburb: BALCATTA
+  recipient_postcode: '6021'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11894.429999999993
+revisions:
+- ga_version_id: GA482623-V1
+  ga_id: GA482623
+  publish_date: '2026-03-03'
+  value: -130724.65
+  reason: Decrease in funding

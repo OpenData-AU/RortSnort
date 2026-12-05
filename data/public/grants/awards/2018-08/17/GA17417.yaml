@@ -1,0 +1,42 @@
+award:
+  ga_id: GA17417
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-08-01'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 198000.0
+  variation_value: -165000.0
+  recipient_name: Trinity Occasional Care Centre
+  recipient_abn: '63392359318'
+  recipient_suburb: SOUTHPORT
+  recipient_postcode: '4215'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33000.0
+revisions:
+- ga_version_id: GA17417-V1
+  ga_id: GA17417
+  publish_date: '2018-11-02'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA17417-V2
+  ga_id: GA17417
+  publish_date: '2019-02-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA17417-V3
+  ga_id: GA17417
+  publish_date: '2019-04-08'
+  value: -165000.0
+  reason: Decrease in funding

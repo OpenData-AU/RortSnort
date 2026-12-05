@@ -1,0 +1,37 @@
+award:
+  ga_id: GA508125
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO7242
+  selection_process: Open Competitive
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2030-09-30'
+  value: 2153558.0
+  variation_value: 117691.49
+  recipient_name: UnitingCare West
+  recipient_abn: '75467729203'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2271249.49
+revisions:
+- ga_version_id: GA508125-V1
+  ga_id: GA508125
+  publish_date: '2026-05-01'
+  value: 64606.3
+  reason: Increase in funding
+- ga_version_id: GA508125-V2
+  ga_id: GA508125
+  publish_date: '2026-09-25'
+  value: 53085.19
+  reason: Increase in funding

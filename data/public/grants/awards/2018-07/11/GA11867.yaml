@@ -1,0 +1,43 @@
+award:
+  ga_id: GA11867
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2018-05-24'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 408320.0
+  variation_value: -237827.4
+  recipient_name: The Benevolent Society
+  recipient_abn: '95084695045'
+  recipient_suburb: GLEBE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 170492.6
+revisions:
+- ga_version_id: GA11867-V1
+  ga_id: GA11867
+  publish_date: '2019-03-29'
+  value: -52213.33
+  reason: Decrease in funding
+- ga_version_id: GA11867-V2
+  ga_id: GA11867
+  publish_date: '2020-08-26'
+  value: -182435.61
+  reason: Decrease in funding
+- ga_version_id: GA11867-V3
+  ga_id: GA11867
+  publish_date: '2021-06-18'
+  value: -3178.46
+  reason: Decrease in funding

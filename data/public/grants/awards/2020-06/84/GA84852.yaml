@@ -1,0 +1,37 @@
+award:
+  ga_id: GA84852
+  uuid: null
+  agency: Department of Social Services
+  program: National Find and Connect
+  sub_program: National Find and Connect
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To provide support services or web resources to assist people adversely
+    affected by past institutional and child-welfare practices to locate and access
+    records and reconnect with family members (where possible).
+  approval_date: '2019-09-24'
+  publish_date: '2020-06-18'
+  start_date: '2020-06-15'
+  end_date: '2021-06-30'
+  value: 220000.0
+  variation_value: null
+  recipient_name: The Alliance for Forgotten Australians
+  recipient_abn: '31955480765'
+  recipient_suburb: BARTON
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA84852-V1
+  ga_id: GA84852
+  publish_date: '2021-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA84852-V2
+  ga_id: GA84852
+  publish_date: '2021-12-16'
+  value: null
+  reason: Change to End Date

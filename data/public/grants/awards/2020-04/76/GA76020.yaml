@@ -1,0 +1,30 @@
+award:
+  ga_id: GA76020
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-04-29'
+  start_date: '2020-04-27'
+  end_date: '2020-10-31'
+  value: 141192.0
+  variation_value: null
+  recipient_name: Assisted Community Living Limited
+  recipient_abn: '60114099928'
+  recipient_suburb: MCMAHONS POINT
+  recipient_postcode: '2060'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA76020-V1
+  ga_id: GA76020
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

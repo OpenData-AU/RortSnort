@@ -1,0 +1,50 @@
+award:
+  ga_id: GA572968
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-05-01'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 77243662.67
+  variation_value: 3252929.7800000003
+  recipient_name: Home@scope Pty Ltd
+  recipient_abn: '73628264460'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 80496592.45
+revisions:
+- ga_version_id: GA572968-V1
+  ga_id: GA572968
+  publish_date: '2026-07-23'
+  value: 5028964.03
+  reason: Increase in funding
+- ga_version_id: GA572968-V2
+  ga_id: GA572968
+  publish_date: '2026-08-19'
+  value: 3416252.9
+  reason: Increase in funding
+- ga_version_id: GA572968-V3
+  ga_id: GA572968
+  publish_date: '2026-09-17'
+  value: -3871548.3
+  reason: Decrease in funding
+- ga_version_id: GA572968-V4
+  ga_id: GA572968
+  publish_date: '2026-09-30'
+  value: -3044747.26
+  reason: Decrease in funding
+- ga_version_id: GA572968-V5
+  ga_id: GA572968
+  publish_date: '2026-11-26'
+  value: 1724008.41
+  reason: Increase in funding

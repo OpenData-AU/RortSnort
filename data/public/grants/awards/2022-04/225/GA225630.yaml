@@ -1,0 +1,32 @@
+award:
+  ga_id: GA225630
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-02-24'
+  publish_date: '2022-04-04'
+  start_date: '2022-02-24'
+  end_date: '2024-08-29'
+  value: 33000.0
+  variation_value: -3000.0
+  recipient_name: NUVOE PTY LTD
+  recipient_abn: '86647556358'
+  recipient_suburb: Enmore
+  recipient_postcode: '2042'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2042
+  total_value: 30000.0
+revisions:
+- ga_version_id: GA225630-V1
+  ga_id: GA225630
+  publish_date: '2022-08-08'
+  value: -3000.0
+  reason: Remove GST from Grant Amount

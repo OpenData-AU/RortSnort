@@ -1,0 +1,35 @@
+award:
+  ga_id: GA337845
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-09-19'
+  publish_date: '2023-10-06'
+  start_date: '2023-10-03'
+  end_date: '2023-12-30'
+  value: 37333.89
+  variation_value: 6261.52
+  recipient_name: Ashfield Baptist Homes Ltd
+  recipient_abn: '27002925153'
+  recipient_suburb: ASHFIELD
+  recipient_postcode: '2131'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 43595.41
+revisions:
+- ga_version_id: GA337845-V1
+  ga_id: GA337845
+  publish_date: '2023-10-20'
+  value: 6261.52
+  reason: Increase in funding
+- ga_version_id: GA337845-V2
+  ga_id: GA337845
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

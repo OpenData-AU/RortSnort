@@ -1,0 +1,53 @@
+award:
+  ga_id: GA2075
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Statistics for manifold-valued data
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop, and then implement, a new suite of fully
+    flexible, interpretable and tractable models for manifold-valued data, along with
+    robust and accurate estimation techniques for their parameters. Multivariate data
+    with complicated constraints, such as manifold-valued data, is frequently encountered
+    in the physical, biological and medical sciences, however it is difficult to define
+    tractable statistical models and estimate their parameters due to the curvature
+    and nonlinear geometry of the sample space. The outcomes of the project are of
+    direct mathematical interest as well as having significant interest to science
+    and business disciplines where manifold-valued data is commonly observed.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 369075.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA2075-V1
+  ga_id: GA2075
+  publish_date: '2019-07-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2075-V2
+  ga_id: GA2075
+  publish_date: '2021-07-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2075-V3
+  ga_id: GA2075
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2075-V4
+  ga_id: GA2075
+  publish_date: '2022-03-28'
+  value: null
+  reason: Variation to Grant

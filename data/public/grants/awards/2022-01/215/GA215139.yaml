@@ -1,0 +1,50 @@
+award:
+  ga_id: GA215139
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Democratisation of Deep Learning: Neural Architecture Search at Low
+    Cost'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: The need to manually design Deep Learning-based Neural Networks (DNNs)
+    limits their usage to AI experts and hinders the exploitation of their true potential
+    more broadly, e.g., in farming, humanities. We aim to replace this tedious process
+    through novel AI methods capable of generating DNNs that can perform significantly
+    better and at a lower computational cost than manually designed DNNs. We further
+    expand this idea to solve complex real-world problems with both labelled and unlabelled
+    data found in various applications including energy and climate change. The expected
+    outcomes include the novel AI methods, highly trained AI researchers and a number
+    of critical applications that will bring significant benefits to Australia and
+    the world.
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 390000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA215139-V1
+  ga_id: GA215139
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215139-V2
+  ga_id: GA215139
+  publish_date: '2025-03-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215139-V3
+  ga_id: GA215139
+  publish_date: '2026-05-06'
+  value: null
+  reason: Variation to Grant

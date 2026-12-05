@@ -1,0 +1,32 @@
+award:
+  ga_id: GA230735
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC CSA Care Finder
+  sub_program: Royal Commission Connecting Senior Australians to Aged Care Services
+    - Care Finder
+  category: Aged Care
+  go_id: GO7205
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Connecting Senior Australians to Aged Care Services -
+    Care Finder
+  approval_date: '2021-11-01'
+  publish_date: '2022-04-13'
+  start_date: '2022-04-12'
+  end_date: '2025-06-30'
+  value: 7924075.19
+  variation_value: 12277209.88
+  recipient_name: SA Rural Health Network Limited
+  recipient_abn: '27152430914'
+  recipient_suburb: NURIOOTPA
+  recipient_postcode: '5355'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20201285.07
+revisions:
+- ga_version_id: GA230735-V1
+  ga_id: GA230735
+  publish_date: '2025-03-17'
+  value: 12277209.88
+  reason: Change to End Date

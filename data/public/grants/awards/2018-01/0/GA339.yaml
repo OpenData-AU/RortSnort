@@ -1,0 +1,41 @@
+award:
+  ga_id: GA339
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 3075.0
+  variation_value: 956.16
+  recipient_name: G C Ingham & S L Ingham
+  recipient_abn: '83490193320'
+  recipient_suburb: UPPER STURT
+  recipient_postcode: '5156'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4031.16
+revisions:
+- ga_version_id: GA339-V1
+  ga_id: GA339
+  publish_date: '2018-03-02'
+  value: 307.5
+  reason: GST
+- ga_version_id: GA339-V2
+  ga_id: GA339
+  publish_date: '2018-06-04'
+  value: 56.38
+  reason: Value increase
+- ga_version_id: GA339-V3
+  ga_id: GA339
+  publish_date: '2020-08-26'
+  value: 592.28
+  reason: Change to End Date

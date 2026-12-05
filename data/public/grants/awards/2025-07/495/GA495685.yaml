@@ -1,0 +1,30 @@
+award:
+  ga_id: GA495685
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Connected Beginnings Program
+  sub_program: Connected Beginnings Program
+  category: Indigenous Health
+  go_id: GO5511
+  selection_process: One-off/Ad hoc
+  purpose: Connected Beginnings Program
+  approval_date: '2025-03-03'
+  publish_date: '2025-07-30'
+  start_date: '2025-07-21'
+  end_date: '2028-06-30'
+  value: 825000.0
+  variation_value: -481250.0
+  recipient_name: Wellington Aboriginal Corporation Health Service
+  recipient_abn: '21471474869'
+  recipient_suburb: WELLINGTON
+  recipient_postcode: '2820'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 343750.0
+revisions:
+- ga_version_id: GA495685-V1
+  ga_id: GA495685
+  publish_date: '2026-08-26'
+  value: -481250.0
+  reason: Decrease in funding

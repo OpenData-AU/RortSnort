@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485559
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 555533.15
+  variation_value: 20133.940000000002
+  recipient_name: Logan West Meals on Wheels Incorporated
+  recipient_abn: '28025326523'
+  recipient_suburb: HILLCREST
+  recipient_postcode: '4118'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 575667.0900000001
+revisions:
+- ga_version_id: GA485559-V1
+  ga_id: GA485559
+  publish_date: '2026-01-29'
+  value: 12178.7
+  reason: Increase in funding
+- ga_version_id: GA485559-V2
+  ga_id: GA485559
+  publish_date: '2026-11-27'
+  value: 7955.24
+  reason: Increase in funding

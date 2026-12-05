@@ -1,0 +1,50 @@
+award:
+  ga_id: GA60114
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-18'
+  end_date: '2020-06-30'
+  value: 176332.2
+  variation_value: 89488.59
+  recipient_name: Ballina Shire Meals on Wheels Incorporated
+  recipient_abn: '71897731379'
+  recipient_suburb: BALLINA
+  recipient_postcode: '2478'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 265820.79000000004
+revisions:
+- ga_version_id: GA60114-V1
+  ga_id: GA60114
+  publish_date: '2020-04-20'
+  value: 360996.98
+  reason: Increase in funding
+- ga_version_id: GA60114-V2
+  ga_id: GA60114
+  publish_date: '2020-05-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60114-V3
+  ga_id: GA60114
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA60114-V4
+  ga_id: GA60114
+  publish_date: '2020-11-11'
+  value: -271509.49
+  reason: Decrease in funding
+- ga_version_id: GA60114-V5
+  ga_id: GA60114
+  publish_date: '2020-12-02'
+  value: null
+  reason: Change to End Date

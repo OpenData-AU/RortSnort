@@ -1,0 +1,42 @@
+award:
+  ga_id: GA317666
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Aftercare Services
+  sub_program: National Agreement and Bilateral Schedules - Aftercare Services
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for Aftercare services. Excludes Aftercare Trial and Way Back Support
+    Services under the Primary Mental Health Care schedule.
+  approval_date: '2023-03-29'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-28'
+  end_date: '2026-06-30'
+  value: 3201014.32
+  variation_value: 5142412.0600000005
+  recipient_name: WentWest Limited
+  recipient_abn: '80099255106'
+  recipient_suburb: WESTMEAD
+  recipient_postcode: '2145'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8343426.380000001
+revisions:
+- ga_version_id: GA317666-V1
+  ga_id: GA317666
+  publish_date: '2024-09-15'
+  value: 2730083.75
+  reason: Increase in funding
+- ga_version_id: GA317666-V2
+  ga_id: GA317666
+  publish_date: '2025-06-05'
+  value: 525241.96
+  reason: Increase in funding
+- ga_version_id: GA317666-V3
+  ga_id: GA317666
+  publish_date: '2026-07-02'
+  value: 1887086.35
+  reason: Change to End Date

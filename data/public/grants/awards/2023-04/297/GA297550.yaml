@@ -1,0 +1,32 @@
+award:
+  ga_id: GA297550
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Aged Care Medication Management
+  sub_program: Supporting Medication Management in Residential Aged Care
+  category: Health Promotion and Prevention Programs
+  go_id: GO5666
+  selection_process: Demand Driven
+  purpose: Funding to address poor medication management in residential aged care
+    including improving linkages across settings through the use of electronic National
+    Residential Medication Charts and My Health Record
+  approval_date: '2023-03-03'
+  publish_date: '2023-04-24'
+  start_date: '2023-04-18'
+  end_date: '2024-04-01'
+  value: 24200.0
+  variation_value: null
+  recipient_name: Cobar Shire Council
+  recipient_abn: '71579717155'
+  recipient_suburb: COBAR
+  recipient_postcode: '2835'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA297550-V1
+  ga_id: GA297550
+  publish_date: '2023-11-23'
+  value: null
+  reason: Change to End Date

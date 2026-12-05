@@ -1,0 +1,42 @@
+award:
+  ga_id: GA481441
+  uuid: null
+  agency: Attorney-General's Department
+  program: Family Law Counselling
+  sub_program: Family Law Counselling
+  category: Legal Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Family Law Counselling services help people with relationship difficulties
+    to better manage their personal or interpersonal issues to do with children and
+    family during separation.
+  approval_date: '2019-03-20'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2026-06-30'
+  value: 224682.81
+  variation_value: 461094.06
+  recipient_name: Centacare Geraldton Limited
+  recipient_abn: '35681095367'
+  recipient_suburb: GERALDTON
+  recipient_postcode: '6530'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 685776.87
+revisions:
+- ga_version_id: GA481441-V1
+  ga_id: GA481441
+  publish_date: '2025-11-21'
+  value: 4606.0
+  reason: Increase in funding
+- ga_version_id: GA481441-V2
+  ga_id: GA481441
+  publish_date: '2026-05-20'
+  value: 450511.5
+  reason: Change to End Date
+- ga_version_id: GA481441-V3
+  ga_id: GA481441
+  publish_date: '2026-08-11'
+  value: 5976.56
+  reason: Increase in funding

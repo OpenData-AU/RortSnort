@@ -1,0 +1,58 @@
+award:
+  ga_id: GA53870
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO2731
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 2188244.91
+  variation_value: 2287208.28
+  recipient_name: Knox City Council
+  recipient_abn: '24477480661'
+  recipient_suburb: WANTIRNA SOUTH
+  recipient_postcode: '3152'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4475453.1899999995
+revisions:
+- ga_version_id: GA53870-V1
+  ga_id: GA53870
+  publish_date: '2019-11-22'
+  value: 32823.67
+  reason: Increase in funding
+- ga_version_id: GA53870-V2
+  ga_id: GA53870
+  publish_date: '2020-04-20'
+  value: 4547093.76
+  reason: Increase in funding
+- ga_version_id: GA53870-V3
+  ga_id: GA53870
+  publish_date: '2020-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53870-V4
+  ga_id: GA53870
+  publish_date: '2021-04-30'
+  value: 1.0
+  reason: Increase in funding
+- ga_version_id: GA53870-V5
+  ga_id: GA53870
+  publish_date: '2021-05-04'
+  value: -2292710.15
+  reason: Decrease in funding
+- ga_version_id: GA53870-V6
+  ga_id: GA53870
+  publish_date: '2021-05-24'
+  value: null
+  reason: Change to End Date

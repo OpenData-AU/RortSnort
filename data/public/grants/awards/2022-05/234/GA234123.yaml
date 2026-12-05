@@ -1,0 +1,35 @@
+award:
+  ga_id: GA234123
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-02'
+  start_date: '2022-04-28'
+  end_date: '2022-06-30'
+  value: 2128580.0
+  variation_value: 29490.0
+  recipient_name: Catholic Healthcare Limited
+  recipient_abn: '69064946318'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2158070.0
+revisions:
+- ga_version_id: GA234123-V1
+  ga_id: GA234123
+  publish_date: '2022-08-11'
+  value: 29490.0
+  reason: Increase in funding
+- ga_version_id: GA234123-V2
+  ga_id: GA234123
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

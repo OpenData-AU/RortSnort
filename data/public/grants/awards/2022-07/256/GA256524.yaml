@@ -1,0 +1,40 @@
+award:
+  ga_id: GA256524
+  uuid: null
+  agency: Department of Social Services
+  program: 4AP1 Community led prevention
+  sub_program: 4AP1 Community led prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community led prevention
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 258671.8
+  variation_value: 318007.22000000003
+  recipient_name: Relationships Australia South Australia Limited
+  recipient_abn: '19119188500'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 576679.02
+revisions:
+- ga_version_id: GA256524-V1
+  ga_id: GA256524
+  publish_date: '2023-02-10'
+  value: 25462.36
+  reason: Increase in funding
+- ga_version_id: GA256524-V2
+  ga_id: GA256524
+  publish_date: '2023-06-09'
+  value: 258672.7
+  reason: Change to End Date
+- ga_version_id: GA256524-V3
+  ga_id: GA256524
+  publish_date: '2023-10-12'
+  value: 33872.16
+  reason: Increase in funding

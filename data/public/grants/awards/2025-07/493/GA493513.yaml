@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493513
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied health and therapy services CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 2444243.43
+  variation_value: 34219.41
+  recipient_name: Home & Driving OT Services Pty Ltd
+  recipient_abn: '33827987190'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2478462.8400000003
+revisions:
+- ga_version_id: GA493513-V1
+  ga_id: GA493513
+  publish_date: '2026-11-26'
+  value: 34219.41
+  reason: Increase in funding

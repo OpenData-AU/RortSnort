@@ -1,0 +1,63 @@
+award:
+  ga_id: GA166423
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-20'
+  publish_date: '2021-05-25'
+  start_date: '2021-05-24'
+  end_date: '2022-06-30'
+  value: 38940.0
+  variation_value: 126441.79999999999
+  recipient_name: Jovicare Pty Ltd
+  recipient_abn: '95155015535'
+  recipient_suburb: PENRITH
+  recipient_postcode: '2750'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 165381.8
+revisions:
+- ga_version_id: GA166423-V1
+  ga_id: GA166423
+  publish_date: '2022-03-11'
+  value: 39524.1
+  reason: Increase in funding
+- ga_version_id: GA166423-V2
+  ga_id: GA166423
+  publish_date: '2022-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA166423-V3
+  ga_id: GA166423
+  publish_date: '2023-05-16'
+  value: 41500.31
+  reason: Increase in funding
+- ga_version_id: GA166423-V4
+  ga_id: GA166423
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA166423-V5
+  ga_id: GA166423
+  publish_date: '2024-05-29'
+  value: 44869.92
+  reason: Increase in funding
+- ga_version_id: GA166423-V6
+  ga_id: GA166423
+  publish_date: '2024-09-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA166423-V7
+  ga_id: GA166423
+  publish_date: '2025-04-28'
+  value: 547.47
+  reason: Increase in funding

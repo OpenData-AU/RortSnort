@@ -1,0 +1,42 @@
+award:
+  ga_id: GA25974
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Safety and Wellbeing
+  sub_program: Custody Notification Service
+  category: Indigenous Communities
+  go_id: null
+  selection_process: Open Non-competitive
+  purpose: Strategic activities that are about ensuring the ordinary law of the land
+    applies in Indigenous communities, and that Indigenous people enjoy similar levels
+    of physical, emotional and social wellbeing enjoyed by other Australians.
+  approval_date: '2018-02-06'
+  publish_date: '2018-11-26'
+  start_date: '2018-11-12'
+  end_date: '2021-06-30'
+  value: 2475000.0
+  variation_value: 296365.3
+  recipient_name: North Australian Aboriginal Justice Agency
+  recipient_abn: '63118017842'
+  recipient_suburb: DARWIN CITY
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2771365.3
+revisions:
+- ga_version_id: GA25974-V1
+  ga_id: GA25974
+  publish_date: '2021-03-04'
+  value: 296365.3
+  reason: Increase of the grant value.
+- ga_version_id: GA25974-V2
+  ga_id: GA25974
+  publish_date: '2021-06-07'
+  value: 149009.3
+  reason: Increase of the grant value.
+- ga_version_id: GA25974-V3
+  ga_id: GA25974
+  publish_date: '2021-10-27'
+  value: -149009.3
+  reason: Decrease of the grant value.

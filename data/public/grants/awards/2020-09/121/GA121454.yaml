@@ -1,0 +1,35 @@
+award:
+  ga_id: GA121454
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 64640.0
+  variation_value: 22240.0
+  recipient_name: Menarock Aged Care Services (Highett) Pty Ltd
+  recipient_abn: null
+  recipient_suburb: MONT ALBERT
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 86880.0
+revisions:
+- ga_version_id: GA121454-V1
+  ga_id: GA121454
+  publish_date: '2021-02-26'
+  value: 22240.0
+  reason: Increase in funding
+- ga_version_id: GA121454-V2
+  ga_id: GA121454
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

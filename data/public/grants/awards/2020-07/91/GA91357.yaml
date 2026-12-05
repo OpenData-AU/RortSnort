@@ -1,0 +1,63 @@
+award:
+  ga_id: GA91357
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-04-17'
+  publish_date: '2020-07-06'
+  start_date: '2020-07-01'
+  end_date: '2022-06-30'
+  value: 6956.14
+  variation_value: 32357.870000000003
+  recipient_name: Hesse Rural Health Service
+  recipient_abn: '12766864906'
+  recipient_suburb: WINCHELSEA
+  recipient_postcode: '3241'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 39314.01
+revisions:
+- ga_version_id: GA91357-V1
+  ga_id: GA91357
+  publish_date: '2021-10-12'
+  value: 2639.13
+  reason: Increase in funding
+- ga_version_id: GA91357-V2
+  ga_id: GA91357
+  publish_date: '2022-04-11'
+  value: 9421.1
+  reason: Increase in funding
+- ga_version_id: GA91357-V3
+  ga_id: GA91357
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA91357-V4
+  ga_id: GA91357
+  publish_date: '2023-05-16'
+  value: 9974.27
+  reason: Increase in funding
+- ga_version_id: GA91357-V5
+  ga_id: GA91357
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA91357-V6
+  ga_id: GA91357
+  publish_date: '2024-05-31'
+  value: 10323.37
+  reason: Increase in funding
+- ga_version_id: GA91357-V7
+  ga_id: GA91357
+  publish_date: '2024-09-09'
+  value: null
+  reason: Change to End Date

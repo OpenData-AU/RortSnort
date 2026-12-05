@@ -1,0 +1,41 @@
+award:
+  ga_id: GA314839
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-05-24'
+  publish_date: '2023-06-23'
+  start_date: '2023-06-22'
+  end_date: '2023-06-30'
+  value: 677041.24
+  variation_value: 116027.94
+  recipient_name: Aged Care and Housing Group Incorporated
+  recipient_abn: '99437071895'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 793069.1799999999
+revisions:
+- ga_version_id: GA314839-V1
+  ga_id: GA314839
+  publish_date: '2023-12-05'
+  value: 92027.94
+  reason: Increase in funding
+- ga_version_id: GA314839-V2
+  ga_id: GA314839
+  publish_date: '2023-12-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA314839-V3
+  ga_id: GA314839
+  publish_date: '2024-05-23'
+  value: 24000.0
+  reason: Change to End Date

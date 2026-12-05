@@ -1,0 +1,36 @@
+award:
+  ga_id: GA400676
+  uuid: null
+  agency: Department of Social Services
+  program: Inclusive Communities Grants
+  sub_program: Strong and Resilient Communities - Inclusive Communities Grants
+  category: Community Development
+  go_id: GO6638
+  selection_process: Open Competitive
+  purpose: Inclusive Communities grants aim to improve the social and economic participation
+    of vulnerable and disadvantaged individuals.
+  approval_date: '2024-07-25'
+  publish_date: '2024-10-31'
+  start_date: '2024-10-29'
+  end_date: '2026-06-30'
+  value: 182600.0
+  variation_value: 4192.46
+  recipient_name: Life Without Barriers
+  recipient_abn: '15101252171'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 186792.46
+revisions:
+- ga_version_id: GA400676-V1
+  ga_id: GA400676
+  publish_date: '2025-01-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA400676-V2
+  ga_id: GA400676
+  publish_date: '2025-08-15'
+  value: 4192.46
+  reason: Increase in funding

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA243143
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: MyGP - Voluntary Patient Registration
+  sub_program: MyGP-Voluntary Patient Registration
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Demand Driven
+  purpose: A platform to reinforce continuity of care between general practices and
+    their patients.
+  approval_date: '2022-03-30'
+  publish_date: '2022-06-02'
+  start_date: '2022-05-26'
+  end_date: '2022-06-30'
+  value: 12565.38
+  variation_value: null
+  recipient_name: Health Services SA Pty Ltd
+  recipient_abn: '59633726664'
+  recipient_suburb: HINDMARSH
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA243143-V1
+  ga_id: GA243143
+  publish_date: '2022-08-15'
+  value: null
+  reason: Change to End Date

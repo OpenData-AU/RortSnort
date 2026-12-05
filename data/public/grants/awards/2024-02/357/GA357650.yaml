@@ -1,0 +1,37 @@
+award:
+  ga_id: GA357650
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Aged Care Medication Management
+  sub_program: Supporting Medication Management in Residential Aged Care
+  category: Health Promotion and Prevention Programs
+  go_id: GO6319
+  selection_process: Demand Driven
+  purpose: Funding to address poor medication management in residential aged care
+    including improving linkages across settings through the use of electronic National
+    Residential Medication Charts and My Health Record
+  approval_date: '2023-11-16'
+  publish_date: '2024-02-26'
+  start_date: '2024-02-19'
+  end_date: '2025-01-26'
+  value: 20000.0
+  variation_value: null
+  recipient_name: Alpine Health
+  recipient_abn: '14484712285'
+  recipient_suburb: BRIGHT
+  recipient_postcode: '3741'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA357650-V1
+  ga_id: GA357650
+  publish_date: '2024-11-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA357650-V2
+  ga_id: GA357650
+  publish_date: '2025-05-07'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,39 @@
+award:
+  ga_id: GA304449
+  uuid: null
+  agency: Cancer Australia
+  program: 2022 Priority-driven Collaborative Cancer Research Scheme (PdCCRS)
+  sub_program: Linking routine health data to investigate variation and inequality
+    in care and survival to improve outcomes for women with cervical, uterine, vaginal
+    and vulvar cancer in Australia
+  category: Cancer
+  go_id: GO5481
+  selection_process: Targeted or Restricted Competitive
+  purpose: Many questions about gynaecological cancer can only be answered with information
+    from large, representative groups of affected women. The investigators will link
+    existing health data to create a national dataset with de-identified information
+    for all women with uterine, cervical, vaginal and vulvar cancers in Australia
+    since 1995. They will use this to answer questions about diagnosis, management,
+    and outcomes and to investigate variations by age, socioeconomic status, rurality
+    and migrant status.
+  approval_date: '2023-05-11'
+  publish_date: '2023-05-31'
+  start_date: '2023-05-15'
+  end_date: '2026-05-14'
+  value: 599307.0
+  variation_value: null
+  recipient_name: The Council of the Queensland Institute of Medical Research (QIMR
+    Berghofer)
+  recipient_abn: '31411813344'
+  recipient_suburb: Herston
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA304449-V1
+  ga_id: GA304449
+  publish_date: '2026-01-13'
+  value: null
+  reason: 12-month no-cost extension

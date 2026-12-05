@@ -1,0 +1,43 @@
+award:
+  ga_id: GA15317
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 361171.21
+  variation_value: 102584.20000000001
+  recipient_name: Prescare
+  recipient_abn: '85338603114'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 463755.41000000003
+revisions:
+- ga_version_id: GA15317-V1
+  ga_id: GA15317
+  publish_date: '2019-02-26'
+  value: 5417.56
+  reason: Increase in funding
+- ga_version_id: GA15317-V2
+  ga_id: GA15317
+  publish_date: '2020-08-26'
+  value: 383628.52
+  reason: Change to End Date
+- ga_version_id: GA15317-V3
+  ga_id: GA15317
+  publish_date: '2020-12-03'
+  value: -286461.88
+  reason: Decrease in funding

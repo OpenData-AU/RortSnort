@@ -1,0 +1,32 @@
+award:
+  ga_id: GA484257
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 752832.45
+  variation_value: -690046.23
+  recipient_name: Guardian Nursing Agency Pty Ltd
+  recipient_abn: '35633337756'
+  recipient_suburb: GOSNELLS
+  recipient_postcode: '6110'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 62786.21999999997
+revisions:
+- ga_version_id: GA484257-V1
+  ga_id: GA484257
+  publish_date: '2025-12-18'
+  value: -690046.23
+  reason: Decrease in funding

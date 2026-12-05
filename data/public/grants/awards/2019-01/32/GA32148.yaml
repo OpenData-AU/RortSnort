@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32148
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 157850.0
+  variation_value: 180144.71
+  recipient_name: Able Australia Services
+  recipient_abn: '83024339234'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 337994.70999999996
+revisions:
+- ga_version_id: GA32148-V1
+  ga_id: GA32148
+  publish_date: '2020-08-26'
+  value: 31570.0
+  reason: Increase in funding
+- ga_version_id: GA32148-V2
+  ga_id: GA32148
+  publish_date: '2021-04-12'
+  value: 66623.22
+  reason: Increase in funding
+- ga_version_id: GA32148-V3
+  ga_id: GA32148
+  publish_date: '2021-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32148-V4
+  ga_id: GA32148
+  publish_date: '2022-05-02'
+  value: 78925.0
+  reason: Increase in funding
+- ga_version_id: GA32148-V5
+  ga_id: GA32148
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32148-V6
+  ga_id: GA32148
+  publish_date: '2023-06-30'
+  value: 3026.49
+  reason: Increase in funding

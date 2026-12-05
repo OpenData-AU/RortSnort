@@ -1,0 +1,49 @@
+award:
+  ga_id: GA188656
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: A Bayesian Approach to Distributed Estimation for Multi-Object Systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4465
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop new signal processing techniques that facilitate
+    autonomous technologies for environmental perception, with the ability to efficiently
+    process large data volumes from multiple sensing modalities. Rapid advances in
+    sensors and networks have led to a digital data deluge, from which extracting
+    useful information presents new technological challenges and opportunities. To
+    address this development, this project seeks to develop new distributed solutions
+    for statistical estimation, which are specifically designed for dynamic systems
+    with multiple object states, and are inherently scalable and robust. The potential
+    benefits include new technologies for smart cities, autonomous infrastructure,
+    and digital productivity.
+  approval_date: '2021-09-08'
+  publish_date: '2021-09-14'
+  start_date: '2021-09-08'
+  end_date: '2025-06-30'
+  value: 1113036.1
+  variation_value: null
+  recipient_name: Curtin University
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6102
+  total_value: null
+revisions:
+- ga_version_id: GA188656-V1
+  ga_id: GA188656
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA188656-V2
+  ga_id: GA188656
+  publish_date: '2022-05-31'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA188656-V3
+  ga_id: GA188656
+  publish_date: '2026-03-24'
+  value: null
+  reason: Variation to Grant

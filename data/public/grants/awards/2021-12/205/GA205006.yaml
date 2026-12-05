@@ -1,0 +1,60 @@
+award:
+  ga_id: GA205006
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-09'
+  start_date: '2021-12-07'
+  end_date: '2022-12-31'
+  value: 1014252.6
+  variation_value: 230894.38999999996
+  recipient_name: Multiple Sclerosis Society of Queensland
+  recipient_abn: '56731473412'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1245146.99
+revisions:
+- ga_version_id: GA205006-V1
+  ga_id: GA205006
+  publish_date: '2022-08-15'
+  value: 18705.77
+  reason: Increase in funding
+- ga_version_id: GA205006-V2
+  ga_id: GA205006
+  publish_date: '2022-12-07'
+  value: 848754.5
+  reason: Increase in funding
+- ga_version_id: GA205006-V3
+  ga_id: GA205006
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA205006-V4
+  ga_id: GA205006
+  publish_date: '2023-04-20'
+  value: -212188.63
+  reason: Decrease in funding
+- ga_version_id: GA205006-V5
+  ga_id: GA205006
+  publish_date: '2023-07-04'
+  value: -267186.71
+  reason: Decrease in funding
+- ga_version_id: GA205006-V6
+  ga_id: GA205006
+  publish_date: '2023-07-31'
+  value: 22410.63
+  reason: Increase in funding
+- ga_version_id: GA205006-V7
+  ga_id: GA205006
+  publish_date: '2023-10-03'
+  value: -179601.17
+  reason: Decrease in funding

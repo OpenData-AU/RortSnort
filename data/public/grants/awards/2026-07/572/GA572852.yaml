@@ -1,0 +1,40 @@
+award:
+  ga_id: GA572852
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 4674892.02
+  variation_value: -2038091.9700000002
+  recipient_name: Independence Australia Group Limited
+  recipient_abn: '80973805243'
+  recipient_suburb: WEST FOOTSCRAY
+  recipient_postcode: '3012'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2636800.0499999993
+revisions:
+- ga_version_id: GA572852-V1
+  ga_id: GA572852
+  publish_date: '2026-07-23'
+  value: -36374.31
+  reason: Decrease in funding
+- ga_version_id: GA572852-V2
+  ga_id: GA572852
+  publish_date: '2026-08-26'
+  value: 208811.06
+  reason: Increase in funding
+- ga_version_id: GA572852-V3
+  ga_id: GA572852
+  publish_date: '2026-09-17'
+  value: -2210528.72
+  reason: Decrease in funding

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA37243
+  uuid: null
+  agency: Department of Home Affairs
+  program: Proceeds of Crime Act
+  sub_program: Neighbourhood Watch AustralasiaProceeds of Crime Act 2002
+  category: National Security
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Proceeds of Crime Act 2002 Ad Hoc Grant
+  approval_date: '2019-03-04'
+  publish_date: '2019-03-20'
+  start_date: '2019-03-04'
+  end_date: '2020-11-30'
+  value: 800000.0
+  variation_value: 240000.0
+  recipient_name: NEIGHBOURHOOD WATCH AUSTRALASIA LIMITED
+  recipient_abn: '66626788252'
+  recipient_suburb: SPRING HILL
+  recipient_postcode: '4004'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 1040000.0
+revisions:
+- ga_version_id: GA37243-V1
+  ga_id: GA37243
+  publish_date: '2019-04-16'
+  value: 80000.0
+  reason: Registration for GST
+- ga_version_id: GA37243-V2
+  ga_id: GA37243
+  publish_date: '2019-04-18'
+  value: 80000.0
+  reason: Registration for GST
+- ga_version_id: GA37243-V3
+  ga_id: GA37243
+  publish_date: '2019-04-30'
+  value: 80000.0
+  reason: Registration for GST

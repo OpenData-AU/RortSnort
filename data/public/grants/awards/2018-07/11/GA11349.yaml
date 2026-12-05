@@ -1,0 +1,58 @@
+award:
+  ga_id: GA11349
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 19491.5
+  variation_value: 23885.54
+  recipient_name: Community Centre Serbia and Montenegro SA Incorporated
+  recipient_abn: '46737052933'
+  recipient_suburb: CROYDON PARK
+  recipient_postcode: '5008'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 43377.04
+revisions:
+- ga_version_id: GA11349-V1
+  ga_id: GA11349
+  publish_date: '2019-05-13'
+  value: 292.38
+  reason: Increase in funding
+- ga_version_id: GA11349-V2
+  ga_id: GA11349
+  publish_date: '2020-08-26'
+  value: 20703.47
+  reason: Change to End Date
+- ga_version_id: GA11349-V3
+  ga_id: GA11349
+  publish_date: '2020-10-23'
+  value: 205.5
+  reason: Increase in funding
+- ga_version_id: GA11349-V4
+  ga_id: GA11349
+  publish_date: '2022-03-18'
+  value: 10728.22
+  reason: Increase in funding
+- ga_version_id: GA11349-V5
+  ga_id: GA11349
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA11349-V6
+  ga_id: GA11349
+  publish_date: '2022-10-28'
+  value: -8044.03
+  reason: Decrease in funding

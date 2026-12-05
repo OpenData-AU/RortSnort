@@ -1,0 +1,35 @@
+award:
+  ga_id: GA121458
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 272640.0
+  variation_value: 136320.0
+  recipient_name: St Basil's Homes for the Aged in South Australia (Vasileias) Incorporated
+  recipient_abn: '62788605234'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 408960.0
+revisions:
+- ga_version_id: GA121458-V1
+  ga_id: GA121458
+  publish_date: '2021-02-11'
+  value: 136320.0
+  reason: Increase in funding
+- ga_version_id: GA121458-V2
+  ga_id: GA121458
+  publish_date: '2021-03-15'
+  value: null
+  reason: Change to End Date

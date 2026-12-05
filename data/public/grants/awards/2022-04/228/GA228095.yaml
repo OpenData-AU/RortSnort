@@ -1,0 +1,32 @@
+award:
+  ga_id: GA228095
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-03-17'
+  publish_date: '2022-04-11'
+  start_date: '2022-03-17'
+  end_date: '2024-08-29'
+  value: 33000.0
+  variation_value: -3000.0
+  recipient_name: GO BEYOND GROUP PTY LTD
+  recipient_abn: '72653462367'
+  recipient_suburb: East Cannington
+  recipient_postcode: '6107'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6107
+  total_value: 30000.0
+revisions:
+- ga_version_id: GA228095-V1
+  ga_id: GA228095
+  publish_date: '2022-08-08'
+  value: -3000.0
+  reason: Remove GST from Grant Amount

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493996
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 759512.73
+  variation_value: 27526.67
+  recipient_name: Community Care NESB Inc
+  recipient_abn: '79671001075'
+  recipient_suburb: KINGS MEADOWS
+  recipient_postcode: '7249'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 787039.4
+revisions:
+- ga_version_id: GA493996-V1
+  ga_id: GA493996
+  publish_date: '2026-02-04'
+  value: 16650.43
+  reason: Increase in funding
+- ga_version_id: GA493996-V2
+  ga_id: GA493996
+  publish_date: '2026-11-27'
+  value: 10876.24
+  reason: Increase in funding

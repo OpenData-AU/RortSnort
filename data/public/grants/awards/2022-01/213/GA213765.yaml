@@ -1,0 +1,35 @@
+award:
+  ga_id: GA213765
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5258
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-11-01'
+  publish_date: '2022-01-13'
+  start_date: '2022-01-07'
+  end_date: '2025-06-30'
+  value: 2716496.2
+  variation_value: 875407.81
+  recipient_name: HNECC Limited
+  recipient_abn: '51604341362'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3591904.0100000002
+revisions:
+- ga_version_id: GA213765-V1
+  ga_id: GA213765
+  publish_date: '2023-08-28'
+  value: 286146.95
+  reason: Increase in funding
+- ga_version_id: GA213765-V2
+  ga_id: GA213765
+  publish_date: '2025-06-26'
+  value: 589260.86
+  reason: Change to End Date

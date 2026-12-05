@@ -1,0 +1,30 @@
+award:
+  ga_id: GA32269
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian General Practice Training Program - Salary Support
+  sub_program: Australian General Practice Training Program (AGPTP) - IHT Salary Support
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Australian General Practice Training Program Indigenous
+  approval_date: '2018-06-19'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 624650.25
+  variation_value: -18261.63
+  recipient_name: General Practice Training Tasmania Inc.
+  recipient_abn: '64297734572'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 606388.62
+revisions:
+- ga_version_id: GA32269-V1
+  ga_id: GA32269
+  publish_date: '2020-08-26'
+  value: -18261.63
+  reason: Decrease in funding

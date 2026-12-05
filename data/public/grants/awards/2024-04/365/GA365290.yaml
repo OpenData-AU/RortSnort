@@ -1,0 +1,33 @@
+award:
+  ga_id: GA365290
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Modifications
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-03-04'
+  publish_date: '2024-04-29'
+  start_date: '2024-04-23'
+  end_date: '2024-07-31'
+  value: 8250.0
+  variation_value: 17077.5
+  recipient_name: Brotherhood of St. Laurence
+  recipient_abn: '24603467024'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 25327.5
+revisions:
+- ga_version_id: GA365290-V1
+  ga_id: GA365290
+  publish_date: '2024-09-10'
+  value: 17077.5
+  reason: Change to End Date

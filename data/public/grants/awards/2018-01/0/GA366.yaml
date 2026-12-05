@@ -1,0 +1,36 @@
+award:
+  ga_id: GA366
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 66431.64
+  variation_value: 84344.52
+  recipient_name: Gladstone Community Linking Agency Inc
+  recipient_abn: '49376131348'
+  recipient_suburb: GLADSTONE
+  recipient_postcode: '4680'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 150776.16
+revisions:
+- ga_version_id: GA366-V1
+  ga_id: GA366
+  publish_date: '2018-03-02'
+  value: 8373.7
+  reason: GST
+- ga_version_id: GA366-V2
+  ga_id: GA366
+  publish_date: '2020-08-26'
+  value: 75970.82
+  reason: Change to End Date

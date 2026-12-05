@@ -1,0 +1,35 @@
+award:
+  ga_id: GA237224
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-17'
+  start_date: '2022-05-10'
+  end_date: '2022-06-30'
+  value: 598860.0
+  variation_value: 50420.0
+  recipient_name: Murto Pty Ltd
+  recipient_abn: '13149438371'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 649280.0
+revisions:
+- ga_version_id: GA237224-V1
+  ga_id: GA237224
+  publish_date: '2022-08-11'
+  value: 50420.0
+  reason: Increase in funding
+- ga_version_id: GA237224-V2
+  ga_id: GA237224
+  publish_date: '2022-09-13'
+  value: null
+  reason: Change to End Date

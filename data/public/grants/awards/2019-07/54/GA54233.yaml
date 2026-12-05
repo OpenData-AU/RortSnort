@@ -1,0 +1,33 @@
+award:
+  ga_id: GA54233
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Food Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 613.27
+  variation_value: 9.2
+  recipient_name: City of Darebin
+  recipient_abn: '75815980522'
+  recipient_suburb: PRESTON
+  recipient_postcode: '3071'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 622.47
+revisions:
+- ga_version_id: GA54233-V1
+  ga_id: GA54233
+  publish_date: '2019-11-18'
+  value: 9.2
+  reason: Increase in funding

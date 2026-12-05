@@ -1,0 +1,46 @@
+award:
+  ga_id: GA256513
+  uuid: null
+  agency: Department of Social Services
+  program: 3AP1 CALD Prevention
+  sub_program: 3AP CALD Prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: CALD Community leaders are engaged to take a role in changing attitudes
+    in their community to prevent violence.
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 60000.0
+  variation_value: 73762.86
+  recipient_name: South's Community Hub Inc.
+  recipient_abn: '69614719044'
+  recipient_suburb: MOOROOKA
+  recipient_postcode: '4105'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 133762.86
+revisions:
+- ga_version_id: GA256513-V1
+  ga_id: GA256513
+  publish_date: '2023-02-10'
+  value: 5906.1
+  reason: Increase in funding
+- ga_version_id: GA256513-V2
+  ga_id: GA256513
+  publish_date: '2023-06-09'
+  value: 60000.0
+  reason: Change to End Date
+- ga_version_id: GA256513-V3
+  ga_id: GA256513
+  publish_date: '2023-08-01'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA256513-V4
+  ga_id: GA256513
+  publish_date: '2023-10-06'
+  value: 7856.76
+  reason: Increase in funding

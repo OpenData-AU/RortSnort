@@ -1,0 +1,43 @@
+award:
+  ga_id: GA345123
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2023-11-20'
+  start_date: '2023-11-17'
+  end_date: '2024-07-31'
+  value: 299640.0
+  variation_value: 725366.4
+  recipient_name: MannaCare Inc.
+  recipient_abn: '15698364348'
+  recipient_suburb: DONCASTER
+  recipient_postcode: '3108'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1025006.4
+revisions:
+- ga_version_id: GA345123-V1
+  ga_id: GA345123
+  publish_date: '2024-05-31'
+  value: 366261.59
+  reason: Increase in funding
+- ga_version_id: GA345123-V2
+  ga_id: GA345123
+  publish_date: '2024-09-09'
+  value: 137223.21
+  reason: Change to End Date
+- ga_version_id: GA345123-V3
+  ga_id: GA345123
+  publish_date: '2024-09-23'
+  value: 221881.6
+  reason: Increase in funding

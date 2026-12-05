@@ -1,0 +1,50 @@
+award:
+  ga_id: GA64352
+  uuid: null
+  agency: Department of Education
+  program: Support for the Child Care System
+  sub_program: Connected Beginnings program for Port Augusta
+  category: Education Support
+  go_id: GO6172
+  selection_process: Targeted or Restricted Competitive
+  purpose: The objective of Connected Beginnings is to support the integration of
+    early childhood, maternal and child health, and family support services with schools
+    in a number if Indigenous communities experiencing disadvantage so that children
+    are well prepared for school.
+  approval_date: '2019-11-13'
+  publish_date: '2019-12-02'
+  start_date: '2019-11-13'
+  end_date: '2022-10-30'
+  value: 200000.0
+  variation_value: 2726142.81
+  recipient_name: Uniting Country SA Limited
+  recipient_abn: '32415186787'
+  recipient_suburb: Port Pirie
+  recipient_postcode: '5440'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5440
+  total_value: 2926142.81
+revisions:
+- ga_version_id: GA64352-V1
+  ga_id: GA64352
+  publish_date: '2020-06-24'
+  value: 2350000.0
+  reason: Amended agreement value
+- ga_version_id: GA64352-V2
+  ga_id: GA64352
+  publish_date: '2022-12-01'
+  value: 255000.0
+  reason: Amendment to variation 1 to include GST
+- ga_version_id: GA64352-V3
+  ga_id: GA64352
+  publish_date: '2022-12-01'
+  value: -374000.0
+  reason: To extend the Connected Beginnings Project in Port Augusta for 1 year (Variation
+    2).
+- ga_version_id: GA64352-V4
+  ga_id: GA64352
+  publish_date: '2023-08-15'
+  value: 495142.81
+  reason: To incorporate Community Sector Organisation (CSO) Support Payment and reinstate
+    milestone payment.

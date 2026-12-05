@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487547
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 972885.01
+  variation_value: 35259.82
+  recipient_name: Whittlesea Community Connections Inc.
+  recipient_abn: '49881724827'
+  recipient_suburb: EPPING
+  recipient_postcode: '3076'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1008144.83
+revisions:
+- ga_version_id: GA487547-V1
+  ga_id: GA487547
+  publish_date: '2026-01-29'
+  value: 21328.09
+  reason: Increase in funding
+- ga_version_id: GA487547-V2
+  ga_id: GA487547
+  publish_date: '2026-11-27'
+  value: 13931.73
+  reason: Increase in funding

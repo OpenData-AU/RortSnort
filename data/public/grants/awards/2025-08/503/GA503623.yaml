@@ -1,0 +1,39 @@
+award:
+  ga_id: GA503623
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Rethinking 4D Shape Statistics via Neural Functional Representations
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7167
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project will develop novel mathematical tools and machine learning
+    algorithms for the statistical modelling and analysis of how biological objects
+    develop their 3D shape, grow and deform as they interact with their environment.
+    It will generate new knowledge on how to mathematically model the 3D geometry,
+    deformations and growth using a novel generation of neural networks that are physically
+    motivated, compact and fast to train. These are crucial for understanding developmental
+    processes, natural growth and disease progression in biological objects. Expected
+    outcomes include innovative techniques and computational tools that operate directly
+    on RGB images and videos, with substantial benefits to biology, health and computer
+    vision.
+  approval_date: '2025-08-14'
+  publish_date: '2025-08-27'
+  start_date: '2025-08-14'
+  end_date: '2029-06-30'
+  value: 1276884.0
+  variation_value: null
+  recipient_name: Murdoch University
+  recipient_abn: '61616369313'
+  recipient_suburb: MURDOCH
+  recipient_postcode: '6150'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6150
+  total_value: null
+revisions:
+- ga_version_id: GA503623-V1
+  ga_id: GA503623
+  publish_date: '2025-08-27'
+  value: null
+  reason: Variation to Grant

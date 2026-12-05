@@ -1,0 +1,68 @@
+award:
+  ga_id: GA23221
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-08-27'
+  publish_date: '2018-10-17'
+  start_date: '2018-10-01'
+  end_date: '2020-06-30'
+  value: 205884.22
+  variation_value: 5865343.78
+  recipient_name: HammondCare
+  recipient_abn: '48000026219'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6071228.0
+revisions:
+- ga_version_id: GA23221-V1
+  ga_id: GA23221
+  publish_date: '2019-03-29'
+  value: 3088.26
+  reason: Increase in funding
+- ga_version_id: GA23221-V2
+  ga_id: GA23221
+  publish_date: '2020-08-26'
+  value: 2362680.08
+  reason: Change to End Date
+- ga_version_id: GA23221-V3
+  ga_id: GA23221
+  publish_date: '2022-05-04'
+  value: 853418.94
+  reason: Increase in funding
+- ga_version_id: GA23221-V4
+  ga_id: GA23221
+  publish_date: '2022-06-02'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA23221-V5
+  ga_id: GA23221
+  publish_date: '2023-06-13'
+  value: 896089.88
+  reason: Increase in funding
+- ga_version_id: GA23221-V6
+  ga_id: GA23221
+  publish_date: '2023-07-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA23221-V7
+  ga_id: GA23221
+  publish_date: '2024-05-29'
+  value: 1750066.62
+  reason: Increase in funding
+- ga_version_id: GA23221-V8
+  ga_id: GA23221
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date

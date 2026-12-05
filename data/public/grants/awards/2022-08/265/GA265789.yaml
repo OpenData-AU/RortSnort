@@ -1,0 +1,32 @@
+award:
+  ga_id: GA265789
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO4195
+  selection_process: Open Non-competitive
+  purpose: Funding to a liquidator of an assetless company to take action to recover
+    certain assets, or for compensation for loss, where misconduct in relation to
+    the company has occurred which caused assets of the company to dissipate.
+  approval_date: '2022-08-08'
+  publish_date: '2022-08-17'
+  start_date: '2022-08-17'
+  end_date: '2023-02-01'
+  value: 201151.0
+  variation_value: 60595.0
+  recipient_name: Glenn O'Kearney
+  recipient_abn: '54612428485'
+  recipient_suburb: Bundall
+  recipient_postcode: '4217'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4217
+  total_value: 261746.0
+revisions:
+- ga_version_id: GA265789-V1
+  ga_id: GA265789
+  publish_date: '2023-01-20'
+  value: 60595.0
+  reason: Funding increase

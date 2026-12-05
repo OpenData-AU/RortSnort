@@ -1,0 +1,30 @@
+award:
+  ga_id: GA5254
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Pharmacy Trial Program (PTP) - Tranche 2
+  sub_program: Pharmacy Trial Program (PTP)
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Pharmacy Trial Program (PTP) - Tranche 2
+  approval_date: '2018-02-06'
+  publish_date: '2018-04-13'
+  start_date: '2018-03-28'
+  end_date: '2020-05-01'
+  value: 2847927.0
+  variation_value: null
+  recipient_name: University of South Australia
+  recipient_abn: '37191313308'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA5254-V1
+  ga_id: GA5254
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

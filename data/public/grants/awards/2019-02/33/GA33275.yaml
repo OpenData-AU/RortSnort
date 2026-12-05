@@ -1,0 +1,45 @@
+award:
+  ga_id: GA33275
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Real-time NMR Data acquisition forrock mass characterisation
+  category: Industry Innovation
+  go_id: GO1436
+  selection_process: Open Competitive
+  purpose: This project will deliver a logging system capable of acquisition and transmission
+    of measurements during drilling of boreholes. The system can provide to mining
+    companies real-time information regarding borehole geophysical and trajectory
+    data, at a reduced acquisition cost, and can be used to optimise drilling programs.  The
+    development of this new, advanced logging system will support Australia in becoming
+    a world leader in the commercialization of mining technology and services.
+  approval_date: '2018-12-11'
+  publish_date: '2019-02-06'
+  start_date: '2019-05-01'
+  end_date: '2022-04-30'
+  value: 3128100.8
+  variation_value: 559730.3
+  recipient_name: THE EQNOMICS GROUP PTY LTD
+  recipient_abn: '47620043183'
+  recipient_suburb: MIDVALE
+  recipient_postcode: '6056'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 3687831.0999999996
+revisions:
+- ga_version_id: GA33275-V1
+  ga_id: GA33275
+  publish_date: '2019-02-15'
+  value: 284372.8
+  reason: Company not GST registered
+- ga_version_id: GA33275-V2
+  ga_id: GA33275
+  publish_date: '2020-10-28'
+  value: 185204.5
+  reason: Change of lead participant
+- ga_version_id: GA33275-V3
+  ga_id: GA33275
+  publish_date: '2022-11-10'
+  value: 90153.0
+  reason: Correction to grant award details

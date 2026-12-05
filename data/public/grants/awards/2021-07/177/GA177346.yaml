@@ -1,0 +1,36 @@
+award:
+  ga_id: GA177346
+  uuid: null
+  agency: Organ and Tissue Authority
+  program: National Program
+  sub_program: Funding Agreement
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Collaborative project to deliver best practice across the organ donation
+    and transplantation system
+  approval_date: '2021-06-28'
+  publish_date: '2021-07-19'
+  start_date: '2021-07-29'
+  end_date: '2023-06-30'
+  value: 330000.0
+  variation_value: null
+  recipient_name: Transplantation Society of Australia and New Zealand
+  recipient_abn: '90796930798'
+  recipient_suburb: Sydney
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA177346-V1
+  ga_id: GA177346
+  publish_date: '2023-04-26'
+  value: null
+  reason: Correct start and end dates.
+- ga_version_id: GA177346-V2
+  ga_id: GA177346
+  publish_date: '2024-03-19'
+  value: null
+  reason: Correction to end date.

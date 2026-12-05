@@ -1,0 +1,41 @@
+award:
+  ga_id: GA26548
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Saluting Their Service Commemorations Grants
+  sub_program: Saluting Their Service Commemorations
+  category: Veterans
+  go_id: GO1209
+  selection_process: Open Competitive
+  purpose: To acknowledge and commemorate the service and sacrifice of the men and
+    women who served Australia and its allies in wars, conflicts and peace operations.
+  approval_date: '2018-10-07'
+  publish_date: '2018-12-03'
+  start_date: '2018-10-07'
+  end_date: '2019-10-06'
+  value: 2787.0
+  variation_value: null
+  recipient_name: Returned and Services League SA Sub Branch Kapunda
+  recipient_abn: '34068324806'
+  recipient_suburb: KAPUNDA
+  recipient_postcode: '5373'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA26548-V1
+  ga_id: GA26548
+  publish_date: '2019-05-24'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA26548-V2
+  ga_id: GA26548
+  publish_date: '2019-07-04'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA26548-V3
+  ga_id: GA26548
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

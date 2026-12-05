@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485175
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home or community general respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 134613.3
+  variation_value: 4878.74
+  recipient_name: Town of East Fremantle
+  recipient_abn: '80052365032'
+  recipient_suburb: EAST FREMANTLE
+  recipient_postcode: '6158'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 139492.03999999998
+revisions:
+- ga_version_id: GA485175-V1
+  ga_id: GA485175
+  publish_date: '2026-02-04'
+  value: 2951.07
+  reason: Increase in funding
+- ga_version_id: GA485175-V2
+  ga_id: GA485175
+  publish_date: '2026-11-27'
+  value: 1927.67
+  reason: Increase in funding

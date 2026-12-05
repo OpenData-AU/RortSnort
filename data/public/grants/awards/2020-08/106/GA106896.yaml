@@ -1,0 +1,40 @@
+award:
+  ga_id: GA106896
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 25920.0
+  variation_value: 17400.0
+  recipient_name: ADSSI Limited
+  recipient_abn: '22119632825'
+  recipient_suburb: TUGGERAH
+  recipient_postcode: '2259'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 43320.0
+revisions:
+- ga_version_id: GA106896-V1
+  ga_id: GA106896
+  publish_date: '2020-09-16'
+  value: 720.0
+  reason: Increase in funding
+- ga_version_id: GA106896-V2
+  ga_id: GA106896
+  publish_date: '2021-02-26'
+  value: 16680.0
+  reason: Increase in funding
+- ga_version_id: GA106896-V3
+  ga_id: GA106896
+  publish_date: '2021-03-02'
+  value: null
+  reason: Change to End Date

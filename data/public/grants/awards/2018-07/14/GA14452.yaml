@@ -1,0 +1,48 @@
+award:
+  ga_id: GA14452
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Care Services
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2018-05-29'
+  publish_date: '2018-07-24'
+  start_date: '2018-06-18'
+  end_date: '2019-11-30'
+  value: 445390.0
+  variation_value: 222695.0
+  recipient_name: Queensland Aboriginal & Islander Health Council
+  recipient_abn: '97111116762'
+  recipient_suburb: SOUTH BRISBANE
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 668085.0
+revisions:
+- ga_version_id: GA14452-V1
+  ga_id: GA14452
+  publish_date: '2019-03-29'
+  value: 222695.0
+  reason: Increase in funding
+- ga_version_id: GA14452-V2
+  ga_id: GA14452
+  publish_date: '2019-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14452-V3
+  ga_id: GA14452
+  publish_date: '2020-12-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14452-V4
+  ga_id: GA14452
+  publish_date: '2021-10-27'
+  value: null
+  reason: Change to End Date

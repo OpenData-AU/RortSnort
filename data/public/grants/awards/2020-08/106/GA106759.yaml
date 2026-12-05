@@ -1,0 +1,40 @@
+award:
+  ga_id: GA106759
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 1645360.0
+  variation_value: 1257760.0
+  recipient_name: Ozcare
+  recipient_abn: '58072422925'
+  recipient_suburb: KANGAROO POINT
+  recipient_postcode: '4169'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2903120.0
+revisions:
+- ga_version_id: GA106759-V1
+  ga_id: GA106759
+  publish_date: '2020-09-16'
+  value: 135840.0
+  reason: Increase in funding
+- ga_version_id: GA106759-V2
+  ga_id: GA106759
+  publish_date: '2021-02-26'
+  value: 1121920.0
+  reason: Increase in funding
+- ga_version_id: GA106759-V3
+  ga_id: GA106759
+  publish_date: '2021-03-01'
+  value: null
+  reason: Change to End Date

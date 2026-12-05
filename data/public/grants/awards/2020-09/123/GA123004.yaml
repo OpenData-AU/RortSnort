@@ -1,0 +1,39 @@
+award:
+  ga_id: GA123004
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Dirranbandi Showgrounds Revitalisation project will upgrade Dirranbandi
+    Showgrounds in the Balonne Shire. This will include construction of a new shed
+    and horse stall, and installation of mushroom powerheads.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The purpose is to provide a safer environment for equestrian and general
+    events and activities.
+  approval_date: '2020-06-25'
+  publish_date: '2020-09-22'
+  start_date: '2020-09-08'
+  end_date: '2021-01-31'
+  value: 70000.0
+  variation_value: null
+  recipient_name: Balonne Shire Council
+  recipient_abn: '49655876831'
+  recipient_suburb: St George
+  recipient_postcode: '4487'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4486
+  total_value: null
+revisions:
+- ga_version_id: GA123004-V1
+  ga_id: GA123004
+  publish_date: '2022-06-10'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA123004-V2
+  ga_id: GA123004
+  publish_date: '2022-06-10'
+  value: null
+  reason: Extend end date, update Grant Activity

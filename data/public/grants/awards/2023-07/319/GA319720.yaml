@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319720
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: ACVVS Aged Care Volunteer Visitor Scheme
+  sub_program: ACVVS Aged Care Volunteer Visitor Scheme
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 358415.64
+  variation_value: 6209.64
+  recipient_name: Dutch Aged Care (Western Australia) Inc
+  recipient_abn: '24047869917'
+  recipient_suburb: BURSWOOD
+  recipient_postcode: '6100'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 364625.28
+revisions:
+- ga_version_id: GA319720-V1
+  ga_id: GA319720
+  publish_date: '2024-10-31'
+  value: 2114.34
+  reason: Increase in funding
+- ga_version_id: GA319720-V2
+  ga_id: GA319720
+  publish_date: '2025-10-02'
+  value: 4095.3
+  reason: Increase in funding

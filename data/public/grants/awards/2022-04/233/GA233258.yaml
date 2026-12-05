@@ -1,0 +1,40 @@
+award:
+  ga_id: GA233258
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-28'
+  start_date: '2022-04-20'
+  end_date: '2022-06-30'
+  value: 32240.0
+  variation_value: 2400.0
+  recipient_name: Trinity Care Pty. Ltd.
+  recipient_abn: '57091374944'
+  recipient_suburb: GREENSBOROUGH
+  recipient_postcode: '3088'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 34640.0
+revisions:
+- ga_version_id: GA233258-V1
+  ga_id: GA233258
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA233258-V2
+  ga_id: GA233258
+  publish_date: '2022-09-16'
+  value: 2400.0
+  reason: Increase in funding
+- ga_version_id: GA233258-V3
+  ga_id: GA233258
+  publish_date: '2022-10-10'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA14627
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Food Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 615.32
+  variation_value: 94.36
+  recipient_name: Mampu Maninja-Kurlangu Jarlu Patu-Ku Aboriginal Corporation
+  recipient_abn: '37001779820'
+  recipient_suburb: YUENDUMU
+  recipient_postcode: 0872
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 709.6800000000001
+revisions:
+- ga_version_id: GA14627-V1
+  ga_id: GA14627
+  publish_date: '2019-03-19'
+  value: 9.24
+  reason: Increase in funding
+- ga_version_id: GA14627-V2
+  ga_id: GA14627
+  publish_date: '2020-08-26'
+  value: 653.59
+  reason: Change to End Date
+- ga_version_id: GA14627-V3
+  ga_id: GA14627
+  publish_date: '2020-09-09'
+  value: -568.47
+  reason: Decrease in funding
+- ga_version_id: GA14627-V4
+  ga_id: GA14627
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

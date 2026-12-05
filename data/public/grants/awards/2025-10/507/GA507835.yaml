@@ -1,0 +1,36 @@
+award:
+  ga_id: GA507835
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO7846
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2025-08-25'
+  publish_date: '2025-10-02'
+  start_date: '2025-09-25'
+  end_date: '2028-06-30'
+  value: 17292539.09
+  variation_value: 13563638.55
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: MASCOT
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 30856177.64
+revisions:
+- ga_version_id: GA507835-V1
+  ga_id: GA507835
+  publish_date: '2026-06-18'
+  value: 13415969.05
+  reason: Increase in funding
+- ga_version_id: GA507835-V2
+  ga_id: GA507835
+  publish_date: '2026-09-02'
+  value: 147669.5
+  reason: Increase in funding

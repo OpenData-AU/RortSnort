@@ -1,0 +1,37 @@
+award:
+  ga_id: GA71720
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2020-01-01'
+  publish_date: '2020-02-25'
+  start_date: '2020-02-24'
+  end_date: '2020-06-30'
+  value: 66115.5
+  variation_value: 135536.78
+  recipient_name: Community Based Support Limited
+  recipient_abn: '91874273928'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 201652.28
+revisions:
+- ga_version_id: GA71720-V1
+  ga_id: GA71720
+  publish_date: '2020-04-09'
+  value: 135536.78
+  reason: Increase in funding
+- ga_version_id: GA71720-V2
+  ga_id: GA71720
+  publish_date: '2020-04-29'
+  value: null
+  reason: Change to End Date

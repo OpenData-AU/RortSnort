@@ -1,0 +1,35 @@
+award:
+  ga_id: GA141710
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-11-23'
+  publish_date: '2020-12-11'
+  start_date: '2020-12-11'
+  end_date: '2021-06-30'
+  value: 134840.0
+  variation_value: 2092.64
+  recipient_name: Penrith Skills for Jobs Limited
+  recipient_abn: '80082730210'
+  recipient_suburb: PENRITH
+  recipient_postcode: '2750'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 136932.64
+revisions:
+- ga_version_id: GA141710-V1
+  ga_id: GA141710
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA141710-V2
+  ga_id: GA141710
+  publish_date: '2022-03-24'
+  value: 2092.64
+  reason: Increase in funding

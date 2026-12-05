@@ -1,0 +1,36 @@
+award:
+  ga_id: GA315810
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-03-22'
+  publish_date: '2023-06-26'
+  start_date: '2023-06-14'
+  end_date: '2023-06-30'
+  value: 3351.36
+  variation_value: 814.19
+  recipient_name: Claremont & Southport Aged Care Limited
+  recipient_abn: '53142425527'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4165.55
+revisions:
+- ga_version_id: GA315810-V1
+  ga_id: GA315810
+  publish_date: '2023-10-03'
+  value: 814.19
+  reason: Increase in funding
+- ga_version_id: GA315810-V2
+  ga_id: GA315810
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

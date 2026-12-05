@@ -1,0 +1,35 @@
+award:
+  ga_id: GA259431
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Insulin Pumps
+  sub_program: Insulin Pumps
+  category: Public Health Services
+  go_id: GO5468
+  selection_process: Closed Non-Competitive
+  purpose: Insulin Pumps
+  approval_date: '2022-05-05'
+  publish_date: '2022-08-04'
+  start_date: '2022-07-22'
+  end_date: '2026-06-30'
+  value: 5340000.0
+  variation_value: 2157010.0
+  recipient_name: JDRF Australia
+  recipient_abn: '40002286553'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7497010.0
+revisions:
+- ga_version_id: GA259431-V1
+  ga_id: GA259431
+  publish_date: '2022-12-07'
+  value: 964000.0
+  reason: Increase in funding
+- ga_version_id: GA259431-V2
+  ga_id: GA259431
+  publish_date: '2024-09-15'
+  value: 1193010.0
+  reason: Increase in funding

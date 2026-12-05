@@ -1,0 +1,35 @@
+award:
+  ga_id: GA442053
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: CDC BBVSTI Strategies HIV
+  sub_program: BBVSTI Strategies HIV
+  category: Reproductive Health
+  go_id: GO7429
+  selection_process: Closed Non-Competitive
+  purpose: Sexually Transmissible Infections Programs
+  approval_date: '2025-02-06'
+  publish_date: '2025-03-17'
+  start_date: '2025-03-14'
+  end_date: '2026-06-30'
+  value: 4075500.0
+  variation_value: 7474645.2
+  recipient_name: Thorne Harbour Health Ltd
+  recipient_abn: '52907644835'
+  recipient_suburb: ABBOTSFORD
+  recipient_postcode: '3067'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11550145.2
+revisions:
+- ga_version_id: GA442053-V1
+  ga_id: GA442053
+  publish_date: '2025-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA442053-V2
+  ga_id: GA442053
+  publish_date: '2026-11-26'
+  value: 7474645.2
+  reason: Change to End Date

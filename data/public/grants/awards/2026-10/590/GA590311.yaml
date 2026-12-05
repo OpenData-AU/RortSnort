@@ -1,0 +1,32 @@
+award:
+  ga_id: GA590311
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO5736
+  selection_process: One-off/Ad hoc
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia.
+  approval_date: '2023-01-24'
+  publish_date: '2026-10-21'
+  start_date: '2026-04-08'
+  end_date: '2027-06-30'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Adelaide University
+  recipient_abn: '41202953738'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590311-V1
+  ga_id: GA590311
+  publish_date: '2026-10-21'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA292632.

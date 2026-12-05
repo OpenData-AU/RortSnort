@@ -1,0 +1,55 @@
+award:
+  ga_id: GA68117
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Junior Doctor Training - Private Hospital Stream
+  sub_program: Junior Dr Training - Private Hospital Stream
+  category: Public Health Services
+  go_id: GO5622
+  selection_process: One-off/Ad hoc
+  purpose: Junior Dr Training - Private Hospital Stream
+  approval_date: '2019-09-27'
+  publish_date: '2020-01-02'
+  start_date: '2019-12-04'
+  end_date: '2023-03-31'
+  value: 2079000.0
+  variation_value: 2036823.09
+  recipient_name: St Vincent's Private Hospitals Ltd
+  recipient_abn: '61083645505'
+  recipient_suburb: NORTH SYDNEY
+  recipient_postcode: '2060'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4115823.09
+revisions:
+- ga_version_id: GA68117-V1
+  ga_id: GA68117
+  publish_date: '2022-09-05'
+  value: 703892.68
+  reason: Increase in funding
+- ga_version_id: GA68117-V2
+  ga_id: GA68117
+  publish_date: '2022-10-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA68117-V3
+  ga_id: GA68117
+  publish_date: '2023-12-04'
+  value: 693000.0
+  reason: Increase in funding
+- ga_version_id: GA68117-V4
+  ga_id: GA68117
+  publish_date: '2023-12-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA68117-V5
+  ga_id: GA68117
+  publish_date: '2024-11-07'
+  value: 693000.0
+  reason: Change to End Date
+- ga_version_id: GA68117-V6
+  ga_id: GA68117
+  publish_date: '2025-03-03'
+  value: -53069.59
+  reason: Decrease in funding

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA41401
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2019-04-01'
+  publish_date: '2019-05-08'
+  start_date: '2019-04-30'
+  end_date: '2020-06-30'
+  value: 327309.36
+  variation_value: 269709.33
+  recipient_name: Dynamic Support Services PTY LTD
+  recipient_abn: '67618300164'
+  recipient_suburb: SYDNEY OLYMPIC PARK
+  recipient_postcode: '2127'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 597018.69
+revisions:
+- ga_version_id: GA41401-V1
+  ga_id: GA41401
+  publish_date: '2020-08-26'
+  value: 269709.33
+  reason: Change to End Date

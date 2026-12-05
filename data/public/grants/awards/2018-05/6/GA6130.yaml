@@ -1,0 +1,38 @@
+award:
+  ga_id: GA6130
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-03-09'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 307616.98
+  variation_value: 514446.73999999993
+  recipient_name: Caringa Enterprises Ltd
+  recipient_abn: '57250634865'
+  recipient_suburb: GRAFTON
+  recipient_postcode: '2460'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 822063.72
+revisions:
+- ga_version_id: GA6130-V1
+  ga_id: GA6130
+  publish_date: '2020-08-26'
+  value: 549195.2
+  reason: Change to End Date
+- ga_version_id: GA6130-V2
+  ga_id: GA6130
+  publish_date: '2021-02-11'
+  value: -34748.46
+  reason: Decrease in funding

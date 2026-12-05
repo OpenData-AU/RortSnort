@@ -1,0 +1,43 @@
+award:
+  ga_id: GA91217
+  uuid: null
+  agency: Attorney-General's Department
+  program: Community Legal Services Program
+  sub_program: Community Legal Services Program
+  category: Legal Services
+  go_id: GO3768
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Community Legal Services Programme contributes to achieving a national
+    legal assistance sector that is integrated, efficient and effective, and is focused
+    on improving access to justice for disadvantaged people and maximising service
+    delivery.
+  approval_date: '2020-05-06'
+  publish_date: '2020-07-06'
+  start_date: '2020-07-01'
+  end_date: '2025-06-30'
+  value: 690311.6
+  variation_value: 74280.29000000001
+  recipient_name: Arts Law Centre of Australia
+  recipient_abn: '71002706256'
+  recipient_suburb: WOOLLOOMOOLOO
+  recipient_postcode: '2011'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 764591.89
+revisions:
+- ga_version_id: GA91217-V1
+  ga_id: GA91217
+  publish_date: '2023-05-31'
+  value: 11997.7
+  reason: Increase in funding
+- ga_version_id: GA91217-V2
+  ga_id: GA91217
+  publish_date: '2024-03-18'
+  value: 55867.9
+  reason: Increase in funding
+- ga_version_id: GA91217-V3
+  ga_id: GA91217
+  publish_date: '2025-06-04'
+  value: 6414.69
+  reason: Change to End Date

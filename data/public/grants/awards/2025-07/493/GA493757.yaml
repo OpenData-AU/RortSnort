@@ -1,0 +1,42 @@
+award:
+  ga_id: GA493757
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-07'
+  end_date: '2027-07-31'
+  value: 185164.67
+  variation_value: 8655.97
+  recipient_name: Gunning District Community and Health Service Incorporated
+  recipient_abn: '76244514634'
+  recipient_suburb: GUNNING
+  recipient_postcode: '2581'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 193820.64
+revisions:
+- ga_version_id: GA493757-V1
+  ga_id: GA493757
+  publish_date: '2025-11-21'
+  value: 3913.93
+  reason: Increase in funding
+- ga_version_id: GA493757-V2
+  ga_id: GA493757
+  publish_date: '2026-09-02'
+  value: 2030.25
+  reason: Increase in funding
+- ga_version_id: GA493757-V3
+  ga_id: GA493757
+  publish_date: '2026-11-27'
+  value: 2711.79
+  reason: Increase in funding

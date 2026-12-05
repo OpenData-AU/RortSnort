@@ -1,0 +1,43 @@
+award:
+  ga_id: GA302993
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: Complete stage 1 and stage 2 of the project by expanding the existing
+    development by constructing a multi-use building.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The purpose of the project is to increase services and to focus on the
+    care, comfort and quality of life of a person with serious illness.
+  approval_date: '2023-04-14'
+  publish_date: '2023-05-17'
+  start_date: '2023-04-28'
+  end_date: '2025-05-01'
+  value: 1650000.0
+  variation_value: 657997.0
+  recipient_name: Katie Rose Hospice Cottage Limited
+  recipient_abn: '27615291293'
+  recipient_suburb: Doonan
+  recipient_postcode: '4562'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4562
+  total_value: 2307997.0
+revisions:
+- ga_version_id: GA302993-V1
+  ga_id: GA302993
+  publish_date: '2024-12-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA302993-V2
+  ga_id: GA302993
+  publish_date: '2025-08-25'
+  value: null
+  reason: Extended grant end date and updated grant activities.
+- ga_version_id: GA302993-V3
+  ga_id: GA302993
+  publish_date: '2026-05-15'
+  value: 657997.0
+  reason: Project Terminated

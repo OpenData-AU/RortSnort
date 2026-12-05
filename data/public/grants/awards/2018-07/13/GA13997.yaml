@@ -1,0 +1,63 @@
+award:
+  ga_id: GA13997
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 28670.28
+  variation_value: 157750.19
+  recipient_name: Flinders Shire Council
+  recipient_abn: '24420911643'
+  recipient_suburb: HUGHENDEN
+  recipient_postcode: '4821'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 186420.47
+revisions:
+- ga_version_id: GA13997-V1
+  ga_id: GA13997
+  publish_date: '2019-03-29'
+  value: 430.06
+  reason: Increase in funding
+- ga_version_id: GA13997-V2
+  ga_id: GA13997
+  publish_date: '2020-08-26'
+  value: 30452.98
+  reason: Change to End Date
+- ga_version_id: GA13997-V3
+  ga_id: GA13997
+  publish_date: '2022-05-04'
+  value: 18423.0
+  reason: Increase in funding
+- ga_version_id: GA13997-V4
+  ga_id: GA13997
+  publish_date: '2022-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13997-V5
+  ga_id: GA13997
+  publish_date: '2023-03-27'
+  value: 19344.15
+  reason: Increase in funding
+- ga_version_id: GA13997-V6
+  ga_id: GA13997
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13997-V7
+  ga_id: GA13997
+  publish_date: '2024-05-17'
+  value: 89100.0
+  reason: Change to End Date

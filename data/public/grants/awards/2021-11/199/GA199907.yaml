@@ -1,0 +1,55 @@
+award:
+  ga_id: GA199907
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-01'
+  start_date: '2021-10-27'
+  end_date: '2022-12-31'
+  value: 445654.02
+  variation_value: 409477.59
+  recipient_name: Anglicare WA Inc.
+  recipient_abn: '32797454970'
+  recipient_suburb: EAST PERTH
+  recipient_postcode: '6004'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 855131.6100000001
+revisions:
+- ga_version_id: GA199907-V1
+  ga_id: GA199907
+  publish_date: '2022-02-14'
+  value: 14018.2
+  reason: Increase in funding
+- ga_version_id: GA199907-V2
+  ga_id: GA199907
+  publish_date: '2022-08-05'
+  value: 10418.05
+  reason: Increase in funding
+- ga_version_id: GA199907-V3
+  ga_id: GA199907
+  publish_date: '2022-10-19'
+  value: 391428.27
+  reason: Increase in funding
+- ga_version_id: GA199907-V4
+  ga_id: GA199907
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA199907-V5
+  ga_id: GA199907
+  publish_date: '2023-07-04'
+  value: -12399.66
+  reason: Decrease in funding
+- ga_version_id: GA199907-V6
+  ga_id: GA199907
+  publish_date: '2023-07-31'
+  value: 6012.73
+  reason: Increase in funding

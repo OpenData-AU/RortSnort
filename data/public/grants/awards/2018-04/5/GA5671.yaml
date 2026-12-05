@@ -1,0 +1,37 @@
+award:
+  ga_id: GA5671
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Accommodation Support
+  sub_program: Other Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: These provide short-term, one-off instances of accommodation such as accommodation
+    provided so that individuals or families can access specialist services or further
+    education; emergency or crisis accommodation support and holiday accommodation.
+  approval_date: '2018-02-09'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 2312.45
+  variation_value: 2677.93
+  recipient_name: Direct Care (Australia) Pty. Ltd.
+  recipient_abn: '25133753563'
+  recipient_suburb: CAMPBELLTOWN
+  recipient_postcode: '5074'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4990.379999999999
+revisions:
+- ga_version_id: GA5671-V1
+  ga_id: GA5671
+  publish_date: '2018-05-17'
+  value: 771.92
+  reason: Value increase
+- ga_version_id: GA5671-V2
+  ga_id: GA5671
+  publish_date: '2020-08-26'
+  value: 1906.01
+  reason: Change to End Date

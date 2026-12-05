@@ -1,0 +1,65 @@
+award:
+  ga_id: GA23027
+  uuid: null
+  agency: Department of Social Services
+  program: National Disability Advocacy Program non SACS
+  sub_program: National Disability Advocacy Program
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: National Disability Advocacy Program
+  approval_date: '2018-08-10'
+  publish_date: '2018-10-12'
+  start_date: '2018-10-02'
+  end_date: '2019-06-30'
+  value: 80465.0
+  variation_value: 155789.21
+  recipient_name: Ethnic Disability Advocacy Centre Inc.
+  recipient_abn: '35913004810'
+  recipient_suburb: OSBORNE PARK
+  recipient_postcode: '6017'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 236254.21
+revisions:
+- ga_version_id: GA23027-V1
+  ga_id: GA23027
+  publish_date: '2018-11-07'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA23027-V2
+  ga_id: GA23027
+  publish_date: '2019-04-10'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA23027-V3
+  ga_id: GA23027
+  publish_date: '2019-07-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA23027-V4
+  ga_id: GA23027
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA23027-V5
+  ga_id: GA23027
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA23027-V6
+  ga_id: GA23027
+  publish_date: '2022-05-17'
+  value: 143000.0
+  reason: Increase in funding
+- ga_version_id: GA23027-V7
+  ga_id: GA23027
+  publish_date: '2022-05-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA23027-V8
+  ga_id: GA23027
+  publish_date: '2023-02-23'
+  value: 12789.21
+  reason: Increase in funding

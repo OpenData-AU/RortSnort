@@ -1,0 +1,46 @@
+award:
+  ga_id: GA51079
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2019-04-09'
+  publish_date: '2019-06-20'
+  start_date: '2019-06-12'
+  end_date: '2031-03-31'
+  value: 2687011.02
+  variation_value: 1527794.79
+  recipient_name: NPA Family and Community Services Aboriginal & Torres Strait Islander
+    Corp
+  recipient_abn: '71688394380'
+  recipient_suburb: BAMAGA
+  recipient_postcode: '4876'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4214805.8100000005
+revisions:
+- ga_version_id: GA51079-V1
+  ga_id: GA51079
+  publish_date: '2021-03-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51079-V2
+  ga_id: GA51079
+  publish_date: '2022-06-28'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA51079-V3
+  ga_id: GA51079
+  publish_date: '2022-09-08'
+  value: -1190258.27
+  reason: Decrease in funding
+- ga_version_id: GA51079-V4
+  ga_id: GA51079
+  publish_date: '2025-11-27'
+  value: 2718053.06
+  reason: Increase in funding

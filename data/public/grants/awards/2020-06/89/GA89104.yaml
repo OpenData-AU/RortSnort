@@ -1,0 +1,36 @@
+award:
+  ga_id: GA89104
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program
+  sub_program: Strategic Policy Grant
+  category: Defence
+  go_id: GO2981
+  selection_process: Open Competitive
+  purpose: Strengthening Australia’s Information Warfare Capabilities in Fighting
+    ForeignInterference and Propaganda
+  approval_date: '2020-03-22'
+  publish_date: '2020-06-25'
+  start_date: '2020-06-06'
+  end_date: '2021-07-30'
+  value: 98094.0
+  variation_value: null
+  recipient_name: University of Sydney - Dr Aim Sinpeng
+  recipient_abn: '15211513464'
+  recipient_suburb: Sydney
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA89104-V1
+  ga_id: GA89104
+  publish_date: '2020-07-06'
+  value: null
+  reason: Correction start date
+- ga_version_id: GA89104-V2
+  ga_id: GA89104
+  publish_date: '2023-06-02'
+  value: null
+  reason: Bulk upload given from SPGP

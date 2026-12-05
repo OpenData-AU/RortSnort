@@ -1,0 +1,32 @@
+award:
+  ga_id: GA22457
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-09-26'
+  publish_date: '2018-10-03'
+  start_date: '2018-10-02'
+  end_date: '2019-05-03'
+  value: 22051.7
+  variation_value: 10948.3
+  recipient_name: OPTISCAN PTY LTD
+  recipient_abn: '18060658764'
+  recipient_suburb: MULGRAVE
+  recipient_postcode: '3170'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: 33000.0
+revisions:
+- ga_version_id: GA22457-V1
+  ga_id: GA22457
+  publish_date: '2019-02-19'
+  value: 10948.3
+  reason: Extend end date, increase funds

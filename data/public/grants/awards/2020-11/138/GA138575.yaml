@@ -1,0 +1,54 @@
+award:
+  ga_id: GA138575
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Investigating the Pumpability and Extrudability of Concrete for 3D
+    Printing
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project aims to develop a new rheological model for 3D printable concrete
+    for construction. 3D concrete printing is an innovative and promising construction
+    technique, but the main impediment to progress is lack of suitable material technology.
+    In this study, a new stress and time dependent flow model will be formulated and
+    implemented as a computational model. The model will facilitate the study of the
+    effect of different concrete formulations, pumping and printer parameters on the
+    primary printing properties, namely, pumpability, extrudability and buildability.
+    The new model will also enable active control and modification of rheological
+    parameters on-the-fly during large-scale printing, which is not currently possible.
+  approval_date: '2020-11-24'
+  publish_date: '2020-11-25'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 250000.0
+  variation_value: null
+  recipient_name: Swinburne University of Technology
+  recipient_abn: '13628586699'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3122
+  total_value: null
+revisions:
+- ga_version_id: GA138575-V1
+  ga_id: GA138575
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138575-V2
+  ga_id: GA138575
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138575-V3
+  ga_id: GA138575
+  publish_date: '2022-05-24'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138575-V4
+  ga_id: GA138575
+  publish_date: '2024-12-10'
+  value: null
+  reason: Variation to Grant

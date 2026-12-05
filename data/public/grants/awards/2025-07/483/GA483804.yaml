@@ -1,0 +1,42 @@
+award:
+  ga_id: GA483804
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 878846.94
+  variation_value: 89106.23
+  recipient_name: Gateway Health Limited
+  recipient_abn: '76640576694'
+  recipient_suburb: WODONGA
+  recipient_postcode: '3690'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 967953.1699999999
+revisions:
+- ga_version_id: GA483804-V1
+  ga_id: GA483804
+  publish_date: '2026-02-04'
+  value: 19266.53
+  reason: Increase in funding
+- ga_version_id: GA483804-V2
+  ga_id: GA483804
+  publish_date: '2026-09-23'
+  value: 55695.13
+  reason: Increase in funding
+- ga_version_id: GA483804-V3
+  ga_id: GA483804
+  publish_date: '2026-11-27'
+  value: 14144.57
+  reason: Increase in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA40046
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care / Personal Care
+  sub_program: Attendant Care / Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-07-01'
+  publish_date: '2019-04-16'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 590.7
+  variation_value: 605.47
+  recipient_name: Nambucca Valley Disability Services Incorporated
+  recipient_abn: '58323585257'
+  recipient_suburb: NAMBUCCA HEADS
+  recipient_postcode: '2448'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1196.17
+revisions:
+- ga_version_id: GA40046-V1
+  ga_id: GA40046
+  publish_date: '2019-05-24'
+  value: 605.47
+  reason: Increase in funding
+- ga_version_id: GA40046-V2
+  ga_id: GA40046
+  publish_date: '2019-06-21'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA90775
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: National Taxonomy Research Grants Program
+  sub_program: National Taxonomy Research Grants Program
+  category: Natural Resources - Conservation and Protection
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Grants are awarded for research projects where the primary aim is to undertake
+    taxonomic research on the Australian biota or to develop products that aid in
+    the dissemination of taxonomic information.
+  approval_date: '2020-04-29'
+  publish_date: '2020-07-04'
+  start_date: '2020-06-22'
+  end_date: '2022-06-30'
+  value: 16500.0
+  variation_value: null
+  recipient_name: Australasian Systematic Botany Society Inc
+  recipient_abn: '22092454279'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90775-V1
+  ga_id: GA90775
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to End Date

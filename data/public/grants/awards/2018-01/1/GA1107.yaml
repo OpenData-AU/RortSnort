@@ -1,0 +1,32 @@
+award:
+  ga_id: GA1107
+  uuid: null
+  agency: Department of Education
+  program: Community Support Programme
+  sub_program: Community Support
+  category: Child Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community support delivers improved access to child care through support
+    for establishment of new services and maintenance of services, especially in areas
+    where the market would otherwise fail to provide child care services.
+  approval_date: '2017-05-31'
+  publish_date: '2018-01-30'
+  start_date: '2018-01-10'
+  end_date: '2018-08-16'
+  value: 7845.0
+  variation_value: 784.5
+  recipient_name: St John's Catholic School OSHC - Extend
+  recipient_abn: '99100681552'
+  recipient_suburb: FRANKSTON
+  recipient_postcode: '3199'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8629.5
+revisions:
+- ga_version_id: GA1107-V1
+  ga_id: GA1107
+  publish_date: '2018-03-06'
+  value: 784.5
+  reason: GST

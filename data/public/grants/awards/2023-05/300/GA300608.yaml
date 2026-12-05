@@ -1,0 +1,46 @@
+award:
+  ga_id: GA300608
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Support Informal Carers - DBMAS
+  sub_program: RC Support Informal Carers - DBMAS
+  category: Aged Care
+  go_id: GO5835
+  selection_process: Open Competitive
+  purpose: Royal Commission - Home Care - Support Informal Carers - Dementia Behaviour
+    Management Advisory Service (DBMAS)
+  approval_date: '2023-03-21'
+  publish_date: '2023-05-15'
+  start_date: '2023-05-15'
+  end_date: '2026-06-30'
+  value: 1141373.86
+  variation_value: 310739.04000000004
+  recipient_name: Belong Blue Mountains Incorporated
+  recipient_abn: '59334227797'
+  recipient_suburb: KATOOMBA
+  recipient_postcode: '2780'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1452112.9000000001
+revisions:
+- ga_version_id: GA300608-V1
+  ga_id: GA300608
+  publish_date: '2024-03-28'
+  value: 9987.02
+  reason: Increase in funding
+- ga_version_id: GA300608-V2
+  ga_id: GA300608
+  publish_date: '2025-04-02'
+  value: 9416.34
+  reason: Increase in funding
+- ga_version_id: GA300608-V3
+  ga_id: GA300608
+  publish_date: '2026-05-20'
+  value: 5992.22
+  reason: Increase in funding
+- ga_version_id: GA300608-V4
+  ga_id: GA300608
+  publish_date: '2026-07-16'
+  value: 285343.46
+  reason: Change to End Date

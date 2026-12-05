@@ -1,0 +1,43 @@
+award:
+  ga_id: GA340476
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-08'
+  publish_date: '2023-10-20'
+  start_date: '2023-10-12'
+  end_date: '2024-07-31'
+  value: 88550.0
+  variation_value: 106160.92
+  recipient_name: Southern Cross Care (TAS) Inc.
+  recipient_abn: '18773507851'
+  recipient_suburb: NEW TOWN
+  recipient_postcode: '7008'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 194710.91999999998
+revisions:
+- ga_version_id: GA340476-V1
+  ga_id: GA340476
+  publish_date: '2024-06-21'
+  value: 104881.24
+  reason: Increase in funding
+- ga_version_id: GA340476-V2
+  ga_id: GA340476
+  publish_date: '2024-09-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA340476-V3
+  ga_id: GA340476
+  publish_date: '2025-04-28'
+  value: 1279.68
+  reason: Increase in funding

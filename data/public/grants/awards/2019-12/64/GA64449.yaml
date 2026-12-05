@@ -1,0 +1,51 @@
+award:
+  ga_id: GA64449
+  uuid: null
+  agency: Department of Social Services
+  program: Disability Royal Commission counselling and referral services
+  sub_program: Disability Royal Commission counselling and referral services
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Royal Commission into Violence Abuse Neglect and Exploitation of People
+    with Disability - counselling and referral services
+  approval_date: '2019-10-23'
+  publish_date: '2019-12-02'
+  start_date: '2019-11-27'
+  end_date: '2022-06-30'
+  value: 3300000.0
+  variation_value: 2372693.53
+  recipient_name: Relationships Australia (NSW) Limited
+  recipient_abn: '73000509982'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5672693.529999999
+revisions:
+- ga_version_id: GA64449-V1
+  ga_id: GA64449
+  publish_date: '2022-03-02'
+  value: 2200000.0
+  reason: Increase in funding
+- ga_version_id: GA64449-V2
+  ga_id: GA64449
+  publish_date: '2022-03-21'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA64449-V3
+  ga_id: GA64449
+  publish_date: '2022-04-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA64449-V4
+  ga_id: GA64449
+  publish_date: '2023-02-23'
+  value: 106078.5
+  reason: Increase in funding
+- ga_version_id: GA64449-V5
+  ga_id: GA64449
+  publish_date: '2023-10-17'
+  value: 66615.03
+  reason: Increase in funding

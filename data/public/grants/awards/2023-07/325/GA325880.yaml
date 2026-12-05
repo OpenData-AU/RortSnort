@@ -1,0 +1,46 @@
+award:
+  ga_id: GA325880
+  uuid: null
+  agency: Department of Social Services
+  program: Problem Gambling
+  sub_program: Problem Gambling
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To offer targeted assistance for the delivery of financial counselling
+    to support people affected by problem gambling.
+  approval_date: '2022-09-14'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 249532.01
+  variation_value: -124766.01
+  recipient_name: Geelong Ethnic Communities Council Incorporated
+  recipient_abn: '29252806279'
+  recipient_suburb: GEELONG WEST
+  recipient_postcode: '3218'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 124766.00000000001
+revisions:
+- ga_version_id: GA325880-V1
+  ga_id: GA325880
+  publish_date: '2023-09-29'
+  value: 4242.04
+  reason: Increase in funding
+- ga_version_id: GA325880-V2
+  ga_id: GA325880
+  publish_date: '2023-12-14'
+  value: -4242.04
+  reason: Decrease in funding
+- ga_version_id: GA325880-V3
+  ga_id: GA325880
+  publish_date: '2024-01-09'
+  value: -124766.01
+  reason: Decrease in funding
+- ga_version_id: GA325880-V4
+  ga_id: GA325880
+  publish_date: '2024-01-19'
+  value: null
+  reason: Change to End Date

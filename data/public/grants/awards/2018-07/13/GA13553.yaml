@@ -1,0 +1,42 @@
+award:
+  ga_id: GA13553
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 29264.9
+  variation_value: 60742.94
+  recipient_name: Deaf Services Limited
+  recipient_abn: '62118664298'
+  recipient_suburb: MOOROOKA
+  recipient_postcode: '4105'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 90007.84
+revisions:
+- ga_version_id: GA13553-V1
+  ga_id: GA13553
+  publish_date: '2018-12-18'
+  value: 29996.51
+  reason: Increase in funding
+- ga_version_id: GA13553-V2
+  ga_id: GA13553
+  publish_date: '2019-01-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13553-V3
+  ga_id: GA13553
+  publish_date: '2020-08-26'
+  value: 30746.43
+  reason: Change to End Date

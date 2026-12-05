@@ -1,0 +1,43 @@
+award:
+  ga_id: GA361013
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-01-05'
+  publish_date: '2024-03-25'
+  start_date: '2024-03-14'
+  end_date: '2024-07-31'
+  value: 51455.25
+  variation_value: 259205.06
+  recipient_name: People First Healthcare Pty Ltd
+  recipient_abn: '23621550070'
+  recipient_suburb: ROXBURGH PARK
+  recipient_postcode: '3064'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 310660.31
+revisions:
+- ga_version_id: GA361013-V1
+  ga_id: GA361013
+  publish_date: '2024-06-03'
+  value: 106512.37
+  reason: Increase in funding
+- ga_version_id: GA361013-V2
+  ga_id: GA361013
+  publish_date: '2024-09-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA361013-V3
+  ga_id: GA361013
+  publish_date: '2024-09-29'
+  value: 152692.69
+  reason: Increase in funding

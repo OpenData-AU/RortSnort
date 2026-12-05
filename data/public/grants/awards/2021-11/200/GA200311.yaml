@@ -1,0 +1,60 @@
+award:
+  ga_id: GA200311
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-04'
+  start_date: '2021-11-01'
+  end_date: '2022-12-31'
+  value: 1052053.71
+  variation_value: 315823.29000000004
+  recipient_name: Southern Stay Disability Services Inc.
+  recipient_abn: '40293510471'
+  recipient_suburb: WARRNAMBOOL
+  recipient_postcode: '3280'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1367877.0
+revisions:
+- ga_version_id: GA200311-V1
+  ga_id: GA200311
+  publish_date: '2021-11-15'
+  value: 18867.7
+  reason: Increase in funding
+- ga_version_id: GA200311-V2
+  ga_id: GA200311
+  publish_date: '2022-03-24'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA200311-V3
+  ga_id: GA200311
+  publish_date: '2022-06-02'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA200311-V4
+  ga_id: GA200311
+  publish_date: '2022-10-28'
+  value: 332012.52
+  reason: Increase in funding
+- ga_version_id: GA200311-V5
+  ga_id: GA200311
+  publish_date: '2022-11-01'
+  value: -50151.11
+  reason: Decrease in funding
+- ga_version_id: GA200311-V6
+  ga_id: GA200311
+  publish_date: '2022-11-14'
+  value: 15094.18
+  reason: Increase in funding
+- ga_version_id: GA200311-V7
+  ga_id: GA200311
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date

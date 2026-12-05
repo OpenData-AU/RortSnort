@@ -1,0 +1,35 @@
+award:
+  ga_id: GA69200
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHHP - Health Infrastructure
+  sub_program: Community Health & Hospitals Program - Health Infrastructure
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Community Health & Hospitals Program - Health Infrastructure
+  approval_date: '2019-12-05'
+  publish_date: '2020-01-14'
+  start_date: '2019-12-23'
+  end_date: '2022-12-05'
+  value: 13200000.0
+  variation_value: null
+  recipient_name: Sunshine Coast Health Foundation
+  recipient_abn: '47370544251'
+  recipient_suburb: BIRTINYA
+  recipient_postcode: '4575'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA69200-V1
+  ga_id: GA69200
+  publish_date: '2021-03-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA69200-V2
+  ga_id: GA69200
+  publish_date: '2023-07-31'
+  value: null
+  reason: Change to End Date

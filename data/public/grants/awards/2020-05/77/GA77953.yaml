@@ -1,0 +1,50 @@
+award:
+  ga_id: GA77953
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2019-07-01'
+  publish_date: '2020-05-13'
+  start_date: '2020-05-08'
+  end_date: '2020-10-31'
+  value: 6185.43
+  variation_value: 13360.06
+  recipient_name: Unisson Disability Limited
+  recipient_abn: '28613272772'
+  recipient_suburb: PYMBLE
+  recipient_postcode: '2073'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 19545.489999999998
+revisions:
+- ga_version_id: GA77953-V1
+  ga_id: GA77953
+  publish_date: '2020-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA77953-V2
+  ga_id: GA77953
+  publish_date: '2021-05-06'
+  value: 6188.45
+  reason: Increase in funding
+- ga_version_id: GA77953-V3
+  ga_id: GA77953
+  publish_date: '2021-07-19'
+  value: 7171.61
+  reason: Change to End Date
+- ga_version_id: GA77953-V4
+  ga_id: GA77953
+  publish_date: '2021-07-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA77953-V5
+  ga_id: GA77953
+  publish_date: '2021-08-13'
+  value: null
+  reason: Change to End Date

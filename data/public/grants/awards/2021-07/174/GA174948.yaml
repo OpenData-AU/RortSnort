@@ -1,0 +1,45 @@
+award:
+  ga_id: GA174948
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-04-27'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 104957.18
+  variation_value: 11151.08
+  recipient_name: Valley Industries Limited
+  recipient_abn: '69001578301'
+  recipient_suburb: TAREE
+  recipient_postcode: '2430'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 116108.26
+revisions:
+- ga_version_id: GA174948-V1
+  ga_id: GA174948
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174948-V2
+  ga_id: GA174948
+  publish_date: '2022-10-10'
+  value: -8265.51
+  reason: Decrease in funding
+- ga_version_id: GA174948-V3
+  ga_id: GA174948
+  publish_date: '2022-11-01'
+  value: 19416.59
+  reason: Increase in funding
+- ga_version_id: GA174948-V4
+  ga_id: GA174948
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date

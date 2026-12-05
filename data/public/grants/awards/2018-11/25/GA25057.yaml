@@ -1,0 +1,43 @@
+award:
+  ga_id: GA25057
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-07-01'
+  publish_date: '2018-11-09'
+  start_date: '2018-07-01'
+  end_date: '2019-10-31'
+  value: 46671.61
+  variation_value: 329591.54
+  recipient_name: Kingston City Council
+  recipient_abn: '80640377247'
+  recipient_suburb: CHELTENHAM
+  recipient_postcode: '3192'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 376263.14999999997
+revisions:
+- ga_version_id: GA25057-V1
+  ga_id: GA25057
+  publish_date: '2018-12-18'
+  value: 324031.0
+  reason: Increase in funding
+- ga_version_id: GA25057-V2
+  ga_id: GA25057
+  publish_date: '2019-03-29'
+  value: 5560.54
+  reason: Increase in funding
+- ga_version_id: GA25057-V3
+  ga_id: GA25057
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

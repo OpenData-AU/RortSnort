@@ -1,0 +1,44 @@
+award:
+  ga_id: GA11587
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 52376.28
+  variation_value: 56970.82
+  recipient_name: Minister for Health and Wellbeing as represented by the Department
+    for Health
+  recipient_abn: '97643356590'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 109347.1
+revisions:
+- ga_version_id: GA11587-V1
+  ga_id: GA11587
+  publish_date: '2019-05-13'
+  value: 785.64
+  reason: Increase in funding
+- ga_version_id: GA11587-V2
+  ga_id: GA11587
+  publish_date: '2020-08-26'
+  value: 55632.98
+  reason: Change to End Date
+- ga_version_id: GA11587-V3
+  ga_id: GA11587
+  publish_date: '2020-10-22'
+  value: 552.2
+  reason: Increase in funding

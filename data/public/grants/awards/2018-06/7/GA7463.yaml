@@ -1,0 +1,43 @@
+award:
+  ga_id: GA7463
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-03-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 1891896.42
+  variation_value: 2878921.73
+  recipient_name: OC Connections  Limited
+  recipient_abn: '91480733899'
+  recipient_suburb: OAKLEIGH
+  recipient_postcode: '3166'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4770818.15
+revisions:
+- ga_version_id: GA7463-V1
+  ga_id: GA7463
+  publish_date: '2019-03-19'
+  value: 1558958.8
+  reason: Increase in funding
+- ga_version_id: GA7463-V2
+  ga_id: GA7463
+  publish_date: '2019-03-29'
+  value: -37009.06
+  reason: Decrease in funding
+- ga_version_id: GA7463-V3
+  ga_id: GA7463
+  publish_date: '2020-08-26'
+  value: 1356971.99
+  reason: Change to End Date

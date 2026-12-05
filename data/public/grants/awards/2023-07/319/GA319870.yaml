@@ -1,0 +1,38 @@
+award:
+  ga_id: GA319870
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre Based Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2024-07-31'
+  value: 29919.25
+  variation_value: 41601.45
+  recipient_name: Mid-Coast Council
+  recipient_abn: '44961208161'
+  recipient_suburb: TAREE
+  recipient_postcode: '2430'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 71520.7
+revisions:
+- ga_version_id: GA319870-V1
+  ga_id: GA319870
+  publish_date: '2024-05-02'
+  value: 166272.75
+  reason: Increase in funding
+- ga_version_id: GA319870-V2
+  ga_id: GA319870
+  publish_date: '2024-09-13'
+  value: -124671.3
+  reason: Decrease in funding

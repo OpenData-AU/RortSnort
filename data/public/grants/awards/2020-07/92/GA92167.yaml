@@ -1,0 +1,40 @@
+award:
+  ga_id: GA92167
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 90880.0
+  variation_value: 40760.0
+  recipient_name: Rural City of Murray Bridge
+  recipient_abn: '90501266817'
+  recipient_suburb: MURRAY BRIDGE
+  recipient_postcode: '5253'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 131640.0
+revisions:
+- ga_version_id: GA92167-V1
+  ga_id: GA92167
+  publish_date: '2020-09-21'
+  value: -4800.0
+  reason: Decrease in funding
+- ga_version_id: GA92167-V2
+  ga_id: GA92167
+  publish_date: '2021-02-26'
+  value: 45560.0
+  reason: Increase in funding
+- ga_version_id: GA92167-V3
+  ga_id: GA92167
+  publish_date: '2021-03-02'
+  value: null
+  reason: Change to End Date

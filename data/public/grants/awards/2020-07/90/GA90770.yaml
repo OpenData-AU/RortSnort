@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90770
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Agricultural Stewardship Package
+  sub_program: Agricultural Stewardship Package
+  category: Rural Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To develop and trial a farm biodiversity certification scheme.
+  approval_date: '2020-04-28'
+  publish_date: '2020-07-04'
+  start_date: '2020-06-22'
+  end_date: '2022-12-31'
+  value: 3740000.0
+  variation_value: 1504254.99
+  recipient_name: Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5244254.99
+revisions:
+- ga_version_id: GA90770-V1
+  ga_id: GA90770
+  publish_date: '2021-12-17'
+  value: 1504254.99
+  reason: Increase in funding
+- ga_version_id: GA90770-V2
+  ga_id: GA90770
+  publish_date: '2021-12-24'
+  value: null
+  reason: Change to End Date

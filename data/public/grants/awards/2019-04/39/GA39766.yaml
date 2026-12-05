@@ -1,0 +1,48 @@
+award:
+  ga_id: GA39766
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Regional Aviation Access
+  sub_program: Remote Airstrip Upgrade Program
+  category: Infrastructure
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The project will upgrade the Yorketown Airstrip from a gravel surface to
+    a bitumen sealed surface. The project will enhance the safety and accessibility
+    for airport users including the Royal Flying Doctor Service.
+  approval_date: '2019-03-28'
+  publish_date: '2019-04-10'
+  start_date: '2019-04-02'
+  end_date: '2020-11-19'
+  value: 334347.0
+  variation_value: 2271.999999999999
+  recipient_name: YORKE PENINSULA COUNCIL
+  recipient_abn: '82179825615'
+  recipient_suburb: MAITLAND
+  recipient_postcode: '5573'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5576
+  total_value: 336619.0
+revisions:
+- ga_version_id: GA39766-V1
+  ga_id: GA39766
+  publish_date: '2019-05-06'
+  value: 0.2
+  reason: Fix GST Inclusive rounding amount
+- ga_version_id: GA39766-V2
+  ga_id: GA39766
+  publish_date: '2019-05-07'
+  value: -24316.2
+  reason: Correct GST code and associated amounts
+- ga_version_id: GA39766-V3
+  ga_id: GA39766
+  publish_date: '2020-02-17'
+  value: 20509.0
+  reason: Increase in funding
+- ga_version_id: GA39766-V4
+  ga_id: GA39766
+  publish_date: '2022-01-13'
+  value: 6079.0
+  reason: Correction to grant value

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA190626
+  uuid: null
+  agency: Department of Education
+  program: Inclusion Support Programme
+  sub_program: Inclusion Support Programme
+  category: Education Support
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Inclusion Support Programme supports the participation of children
+    with additional needs in eligible child care and early learning services, alongside
+    their typical developing peers.
+  approval_date: '2016-05-24'
+  publish_date: '2021-10-01'
+  start_date: '2021-10-01'
+  end_date: '2022-09-30'
+  value: 1.1
+  variation_value: null
+  recipient_name: Early Childhood Australia Inc.
+  recipient_abn: '44950767752'
+  recipient_suburb: FYSHWICK
+  recipient_postcode: '2609'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA190626-V1
+  ga_id: GA190626
+  publish_date: '2022-09-16'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA90693
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO2648
+  selection_process: Open Competitive
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2020-03-23'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-28'
+  end_date: '2023-06-30'
+  value: 118798.0
+  variation_value: null
+  recipient_name: Griffith University
+  recipient_abn: '78106094461'
+  recipient_suburb: NATHAN
+  recipient_postcode: '4111'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90693-V1
+  ga_id: GA90693
+  publish_date: '2023-10-10'
+  value: null
+  reason: Change to End Date

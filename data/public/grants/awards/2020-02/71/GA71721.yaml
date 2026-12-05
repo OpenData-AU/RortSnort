@@ -1,0 +1,37 @@
+award:
+  ga_id: GA71721
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2020-01-01'
+  publish_date: '2020-02-25'
+  start_date: '2020-02-17'
+  end_date: '2020-06-30'
+  value: 31776.69
+  variation_value: 65142.22
+  recipient_name: The Leisure Company Disability Services Ltd
+  recipient_abn: '73633826730'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 96918.91
+revisions:
+- ga_version_id: GA71721-V1
+  ga_id: GA71721
+  publish_date: '2020-04-22'
+  value: 65142.22
+  reason: Increase in funding
+- ga_version_id: GA71721-V2
+  ga_id: GA71721
+  publish_date: '2020-05-06'
+  value: null
+  reason: Change to End Date

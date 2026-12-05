@@ -1,0 +1,35 @@
+award:
+  ga_id: GA150943
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Medical Research Institute Orange
+  sub_program: Health Medical Research Institute Orange
+  category: Medical Research
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Health Medical Research Institute Orange
+  approval_date: '2020-01-09'
+  publish_date: '2021-02-12'
+  start_date: '2020-02-12'
+  end_date: '2024-09-04'
+  value: 19800000.0
+  variation_value: -2200000.0
+  recipient_name: Charles Sturt University
+  recipient_abn: '83878708551'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17600000.0
+revisions:
+- ga_version_id: GA150943-V1
+  ga_id: GA150943
+  publish_date: '2023-12-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA150943-V2
+  ga_id: GA150943
+  publish_date: '2025-06-26'
+  value: -2200000.0
+  reason: Decrease in funding

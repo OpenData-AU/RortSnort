@@ -1,0 +1,32 @@
+award:
+  ga_id: GA378525
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Aged Care Medication Management
+  sub_program: Supporting Medication Management in Residential Aged Care
+  category: Health Promotion and Prevention Programs
+  go_id: GO6319
+  selection_process: Demand Driven
+  purpose: Funding to address poor medication management in residential aged care
+    including improving linkages across settings through the use of electronic National
+    Residential Medication Charts and My Health Record
+  approval_date: '2024-03-04'
+  publish_date: '2024-06-03'
+  start_date: '2024-05-31'
+  end_date: '2025-05-13'
+  value: 16500.0
+  variation_value: null
+  recipient_name: HammondCare
+  recipient_abn: '48000026219'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA378525-V1
+  ga_id: GA378525
+  publish_date: '2024-11-06'
+  value: null
+  reason: Change to End Date

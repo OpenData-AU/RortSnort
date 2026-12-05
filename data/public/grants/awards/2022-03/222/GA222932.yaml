@@ -1,0 +1,40 @@
+award:
+  ga_id: GA222932
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5231
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-10-21'
+  publish_date: '2022-03-21'
+  start_date: '2022-03-15'
+  end_date: '2024-06-30'
+  value: 1336793.92
+  variation_value: 1400652.48
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2737446.4
+revisions:
+- ga_version_id: GA222932-V1
+  ga_id: GA222932
+  publish_date: '2022-05-02'
+  value: 457835.11
+  reason: Increase in funding
+- ga_version_id: GA222932-V2
+  ga_id: GA222932
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA222932-V3
+  ga_id: GA222932
+  publish_date: '2025-07-08'
+  value: 942817.37
+  reason: Change to End Date

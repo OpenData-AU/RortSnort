@@ -1,0 +1,35 @@
+award:
+  ga_id: GA252413
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Diagnostic Imaging Management and Quality
+  sub_program: Diagnostic Imaging Management and Quality
+  category: Medical Research
+  go_id: GO5019
+  selection_process: Demand Driven
+  purpose: Diagnostic Imaging Management and Quality
+  approval_date: '2022-01-20'
+  publish_date: '2022-06-23'
+  start_date: '2022-06-18'
+  end_date: '2022-07-31'
+  value: 907500.0
+  variation_value: null
+  recipient_name: Jones Holding Co Pty Limited
+  recipient_abn: '90096196655'
+  recipient_suburb: EASTWOOD
+  recipient_postcode: '5063'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA252413-V1
+  ga_id: GA252413
+  publish_date: '2022-07-05'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA252413-V2
+  ga_id: GA252413
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date

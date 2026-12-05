@@ -1,0 +1,40 @@
+award:
+  ga_id: GA107130
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 28480.0
+  variation_value: 11520.0
+  recipient_name: Uralba (Carcoar) Incorporated
+  recipient_abn: '51406890713'
+  recipient_suburb: CARCOAR
+  recipient_postcode: '2791'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 40000.0
+revisions:
+- ga_version_id: GA107130-V1
+  ga_id: GA107130
+  publish_date: '2020-09-21'
+  value: -1600.0
+  reason: Decrease in funding
+- ga_version_id: GA107130-V2
+  ga_id: GA107130
+  publish_date: '2021-02-26'
+  value: 13120.0
+  reason: Increase in funding
+- ga_version_id: GA107130-V3
+  ga_id: GA107130
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

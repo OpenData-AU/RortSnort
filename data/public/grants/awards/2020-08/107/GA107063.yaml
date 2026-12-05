@@ -1,0 +1,40 @@
+award:
+  ga_id: GA107063
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 7257600.0
+  variation_value: 3860160.0
+  recipient_name: DPG Services Pty Ltd
+  recipient_abn: '38090007999'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11117760.0
+revisions:
+- ga_version_id: GA107063-V1
+  ga_id: GA107063
+  publish_date: '2020-09-16'
+  value: 77120.0
+  reason: Increase in funding
+- ga_version_id: GA107063-V2
+  ga_id: GA107063
+  publish_date: '2021-02-26'
+  value: 3783040.0
+  reason: Increase in funding
+- ga_version_id: GA107063-V3
+  ga_id: GA107063
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

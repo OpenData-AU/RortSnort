@@ -1,0 +1,36 @@
+award:
+  ga_id: GA314415
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-03-22'
+  publish_date: '2023-06-21'
+  start_date: '2023-06-07'
+  end_date: '2023-06-30'
+  value: 1756.05
+  variation_value: 419.09
+  recipient_name: Christadelphian Welfare Association (VIC.) Inc.
+  recipient_abn: '47986487998'
+  recipient_suburb: RINGWOOD
+  recipient_postcode: '3134'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2175.14
+revisions:
+- ga_version_id: GA314415-V1
+  ga_id: GA314415
+  publish_date: '2023-10-03'
+  value: 419.09
+  reason: Increase in funding
+- ga_version_id: GA314415-V2
+  ga_id: GA314415
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

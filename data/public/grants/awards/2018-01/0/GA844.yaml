@@ -1,0 +1,42 @@
+award:
+  ga_id: GA844
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: Stronger Communities for Children-Lajamanu
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2017-11-13'
+  publish_date: '2018-01-19'
+  start_date: '2018-01-01'
+  end_date: '2018-12-31'
+  value: 534223.84
+  variation_value: -269360.97
+  recipient_name: Life Without Barriers
+  recipient_abn: '15101252171'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 264862.87
+revisions:
+- ga_version_id: GA844-V1
+  ga_id: GA844
+  publish_date: '2019-03-26'
+  value: -269360.97
+  reason: Reduction to the grant term and decrease of value.
+- ga_version_id: GA844-V2
+  ga_id: GA844
+  publish_date: '2021-10-27'
+  value: 0.01
+  reason: Increase of the grant value.
+- ga_version_id: GA844-V3
+  ga_id: GA844
+  publish_date: '2021-11-04'
+  value: -0.01
+  reason: Decrease of the grant value.

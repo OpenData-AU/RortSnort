@@ -1,0 +1,35 @@
+award:
+  ga_id: GA234827
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Establish New Regional Forestry Hubs Program
+  sub_program: Regional Forestry Hubs
+  category: Business Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Forestry and Fisheries ? establish new Regional Forestry Hubs
+  approval_date: '2021-11-09'
+  publish_date: '2022-05-04'
+  start_date: '2021-12-20'
+  end_date: '2025-06-30'
+  value: 995866.3
+  variation_value: 860000.0
+  recipient_name: Gippsland Forestry Hub Inc.
+  recipient_abn: '68178105512'
+  recipient_suburb: CHURCHILL
+  recipient_postcode: '3842'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1855866.3
+revisions:
+- ga_version_id: GA234827-V1
+  ga_id: GA234827
+  publish_date: '2025-02-20'
+  value: 860000.0
+  reason: Increase to grant value and extend end date.
+- ga_version_id: GA234827-V2
+  ga_id: GA234827
+  publish_date: '2025-10-03'
+  value: null
+  reason: Change to End Date

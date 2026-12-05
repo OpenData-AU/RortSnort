@@ -1,0 +1,59 @@
+award:
+  ga_id: GA68368
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Personalised Learning for Per-pixel Prediction Tasks in Image Analysis
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: AI-assisted image segmentation & synthesis are very challenging and usually
+    require pixel-level labelling (per-pixel prediction) that is costly to obtain.
+    The small amount of labels makes it difficult to train an "optimal"� unified model
+    for varied data as conventional methods did. This project aims to develop a new
+    paradigm "personalised learning"� to tackle this problem, where each image could
+    be dealt with a model tailored to individual characteristics. The success of this
+    project could significantly advance the fundamental research in image analysis.
+    Expected outcomes include new knowledge and algorithms for image analysis, which
+    could benefit fields like biology and archaeology, where labeled images are hard
+    to attain and scarce.
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 396000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA68368-V1
+  ga_id: GA68368
+  publish_date: '2021-04-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68368-V2
+  ga_id: GA68368
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68368-V3
+  ga_id: GA68368
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68368-V4
+  ga_id: GA68368
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68368-V5
+  ga_id: GA68368
+  publish_date: '2024-03-06'
+  value: null
+  reason: Variation to Grant

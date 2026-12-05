@@ -1,0 +1,39 @@
+award:
+  ga_id: GA281748
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'AI in agriculture: hybrid machine learning models for nitrogen simulation'
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: Agricultural simulation models are used to guide nitrogen management to
+    reduce nitrogen loss and its environmental impact, but they were developed using
+    constrained datasets, which restricts them to site- or regional-specific simulations.
+    This project adopts a novel approach to addressing these problems by applying
+    machine learning-based data analytics. The project will refine the linkages between
+    nitrogen losses and their key drivers, and improve the existing agroecosystem
+    models through data imputation, parameter optimisation and module enhancement.
+    The outcomes of this project will lead to an accurate prediction of nitrogen losses
+    from agriculture, advancement in agroecosystem models and their adaptability to
+    a global context.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 476538.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA281748-V1
+  ga_id: GA281748
+  publish_date: '2024-06-26'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA508111
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO7242
+  selection_process: Open Competitive
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2030-09-30'
+  value: 404162.0
+  variation_value: 27406.41
+  recipient_name: Launch Housing Limited
+  recipient_abn: '20605113595'
+  recipient_suburb: COLLINGWOOD
+  recipient_postcode: '3066'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 431568.41
+revisions:
+- ga_version_id: GA508111-V1
+  ga_id: GA508111
+  publish_date: '2026-02-19'
+  value: 5318.5
+  reason: Increase in funding
+- ga_version_id: GA508111-V2
+  ga_id: GA508111
+  publish_date: '2026-04-21'
+  value: 12125.3
+  reason: Increase in funding
+- ga_version_id: GA508111-V3
+  ga_id: GA508111
+  publish_date: '2026-09-25'
+  value: 9962.61
+  reason: Increase in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487573
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 105637.44
+  variation_value: -51710.229999999996
+  recipient_name: Shire of Narrogin
+  recipient_abn: '46564581944'
+  recipient_suburb: NARROGIN
+  recipient_postcode: '6312'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 53927.21000000001
+revisions:
+- ga_version_id: GA487573-V1
+  ga_id: GA487573
+  publish_date: '2026-02-04'
+  value: 2315.84
+  reason: Increase in funding
+- ga_version_id: GA487573-V2
+  ga_id: GA487573
+  publish_date: '2026-06-18'
+  value: -54026.07
+  reason: Decrease in funding

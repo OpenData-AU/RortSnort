@@ -1,0 +1,31 @@
+award:
+  ga_id: GA427819
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: First Nations Hlth Sector Vacc Sprt Prog
+  sub_program: First Nations Hlth Sector Vacc Sprt Prog
+  category: Public Health Services
+  go_id: GO7218
+  selection_process: Closed Non-Competitive
+  purpose: First Nations Health Sector Vaccination Support Program - under Budget
+    Measure 2024-25 Standard Costing Agreement AA24/0125/ERC
+  approval_date: '2024-12-11'
+  publish_date: '2025-02-26'
+  start_date: '2025-02-24'
+  end_date: '2026-06-30'
+  value: 35004200.0
+  variation_value: null
+  recipient_name: National Aboriginal Community Controlled Health Organisation
+  recipient_abn: '89078949710'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA427819-V1
+  ga_id: GA427819
+  publish_date: '2026-07-02'
+  value: null
+  reason: Change to End Date

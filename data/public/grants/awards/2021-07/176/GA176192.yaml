@@ -1,0 +1,36 @@
+award:
+  ga_id: GA176192
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Supporting Younger Veterans
+  sub_program: Supporting Younger Veterans
+  category: Veterans
+  go_id: GO4537
+  selection_process: Targeted or Restricted Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2021-06-16'
+  publish_date: '2021-07-07'
+  start_date: '2021-07-01'
+  end_date: '2022-06-15'
+  value: 42000.0
+  variation_value: null
+  recipient_name: Carry on (Victoria)
+  recipient_abn: '67004508936'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA176192-V1
+  ga_id: GA176192
+  publish_date: '2022-09-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA176192-V2
+  ga_id: GA176192
+  publish_date: '2023-11-29'
+  value: null
+  reason: Change to End Date

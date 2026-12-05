@@ -1,0 +1,31 @@
+award:
+  ga_id: GA126930
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial assistance towards legal costs and related expenses
+  sub_program: Financial Assistance
+  category: Legal Services
+  go_id: GO247
+  selection_process: Demand Driven
+  purpose: Financial Assistance
+  approval_date: '2020-10-02'
+  publish_date: '2020-10-09'
+  start_date: '2020-10-06'
+  end_date: '2021-02-04'
+  value: 2727.0
+  variation_value: 190.91
+  recipient_name: N/A
+  recipient_abn: null
+  recipient_suburb: N/A
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2917.91
+revisions:
+- ga_version_id: GA126930-V1
+  ga_id: GA126930
+  publish_date: '2020-11-10'
+  value: 190.91
+  reason: The cost estimate provided that the report would be $2,100.00, however only
+    $1909.09 was approved (GST excl). An additional $190.91 is req.

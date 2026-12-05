@@ -1,0 +1,50 @@
+award:
+  ga_id: GA198849
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Service Delivery
+  sub_program: Psychosocial Support Service Delivery
+  category: Mental Health
+  go_id: GO6372
+  selection_process: Closed Non-Competitive
+  purpose: Psychosocial Program Support
+  approval_date: '2021-08-30'
+  publish_date: '2021-10-21'
+  start_date: '2021-10-15'
+  end_date: '2023-06-30'
+  value: 8043133.78
+  variation_value: 23658535.81
+  recipient_name: Partners 4 Health Limited
+  recipient_abn: '55150102257'
+  recipient_suburb: LUTWYCHE
+  recipient_postcode: '4030'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 31701669.59
+revisions:
+- ga_version_id: GA198849-V1
+  ga_id: GA198849
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA198849-V2
+  ga_id: GA198849
+  publish_date: '2023-08-28'
+  value: 11388157.0
+  reason: Increase in funding
+- ga_version_id: GA198849-V3
+  ga_id: GA198849
+  publish_date: '2023-12-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA198849-V4
+  ga_id: GA198849
+  publish_date: '2024-05-23'
+  value: 142930.73
+  reason: Increase in funding
+- ga_version_id: GA198849-V5
+  ga_id: GA198849
+  publish_date: '2025-03-17'
+  value: 12127448.08
+  reason: Change to End Date

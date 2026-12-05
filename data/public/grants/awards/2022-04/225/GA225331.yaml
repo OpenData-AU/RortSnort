@@ -1,0 +1,45 @@
+award:
+  ga_id: GA225331
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: MPS Minor Capital Grants
+  sub_program: Multi-Purpose Services (MPS) Minor Capital Grants
+  category: Aged Care
+  go_id: GO4856
+  selection_process: Targeted or Restricted Competitive
+  purpose: Multi-Purpose Services (MPS) Minor Capital Grants
+  approval_date: '2022-01-07'
+  publish_date: '2022-04-04'
+  start_date: '2022-04-02'
+  end_date: '2023-06-30'
+  value: 416823.0
+  variation_value: -171650.0
+  recipient_name: WA Country Health Service
+  recipient_abn: '28680145816'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 245173.0
+revisions:
+- ga_version_id: GA225331-V1
+  ga_id: GA225331
+  publish_date: '2022-10-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA225331-V2
+  ga_id: GA225331
+  publish_date: '2023-10-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA225331-V3
+  ga_id: GA225331
+  publish_date: '2023-12-04'
+  value: -171650.0
+  reason: Decrease in funding
+- ga_version_id: GA225331-V4
+  ga_id: GA225331
+  publish_date: '2023-12-24'
+  value: null
+  reason: Change to End Date

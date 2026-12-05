@@ -1,0 +1,52 @@
+award:
+  ga_id: GA13552
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 32041.92
+  variation_value: 124365.61000000002
+  recipient_name: Parent to Parent Association Queensland Inc.
+  recipient_abn: '91281161364'
+  recipient_suburb: WOOMBYE
+  recipient_postcode: '4559'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 156407.53000000003
+revisions:
+- ga_version_id: GA13552-V1
+  ga_id: GA13552
+  publish_date: '2019-01-18'
+  value: 132663.98
+  reason: Increase in funding
+- ga_version_id: GA13552-V2
+  ga_id: GA13552
+  publish_date: '2019-02-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13552-V3
+  ga_id: GA13552
+  publish_date: '2020-08-26'
+  value: 117.63
+  reason: Change to End Date
+- ga_version_id: GA13552-V4
+  ga_id: GA13552
+  publish_date: '2021-03-22'
+  value: -8416.0
+  reason: Decrease in funding
+- ga_version_id: GA13552-V5
+  ga_id: GA13552
+  publish_date: '2021-03-24'
+  value: null
+  reason: Change to End Date

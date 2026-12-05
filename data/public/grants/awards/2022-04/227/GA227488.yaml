@@ -1,0 +1,35 @@
+award:
+  ga_id: GA227488
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: 'National Farm Safety Education Fund: Improving Farm Safety Practices'
+  sub_program: 'National Farm Safety Education Fund: Improving Farm Safety Practices'
+  category: Farming
+  go_id: GO4880
+  selection_process: Open Competitive
+  purpose: 'National Farm Safety Education Fund: Improving Farm Safety Practices'
+  approval_date: '2021-11-16'
+  publish_date: '2022-04-08'
+  start_date: '2022-04-05'
+  end_date: '2023-06-30'
+  value: 287152.8
+  variation_value: -19960.6
+  recipient_name: Rural Edge Australia Inc.
+  recipient_abn: '11761803028'
+  recipient_suburb: INGLEWOOD
+  recipient_postcode: '6052'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 267192.2
+revisions:
+- ga_version_id: GA227488-V1
+  ga_id: GA227488
+  publish_date: '2023-07-27'
+  value: -19960.6
+  reason: Decrease in funding
+- ga_version_id: GA227488-V2
+  ga_id: GA227488
+  publish_date: '2023-08-28'
+  value: null
+  reason: Change to End Date

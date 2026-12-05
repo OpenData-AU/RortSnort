@@ -1,0 +1,42 @@
+award:
+  ga_id: GA92135
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Regional Agricultural Show Development Grants
+  sub_program: Regional Agricultural Show Development Program
+  category: Rural Development
+  go_id: GO3044
+  selection_process: Open Competitive
+  purpose: Provides funding for the maintenance and upgrade of existing infrastructure
+    and the building, purchasing and construction of new infrastructure related to
+    the running of an agricultural show
+  approval_date: '2020-04-01'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-06'
+  end_date: '2021-06-30'
+  value: 214310.0
+  variation_value: null
+  recipient_name: Oakey Agricultural ' Pastoral and Rodeo Society Incorporated
+  recipient_abn: '33727483583'
+  recipient_suburb: OAKEY
+  recipient_postcode: '4401'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA92135-V1
+  ga_id: GA92135
+  publish_date: '2020-11-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA92135-V2
+  ga_id: GA92135
+  publish_date: '2021-09-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA92135-V3
+  ga_id: GA92135
+  publish_date: '2021-09-21'
+  value: null
+  reason: Increase in funding

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA57637
+  uuid: null
+  agency: Department of Social Services
+  program: National Disability Conference Initiative
+  sub_program: National Disability Conference Initiative
+  category: Services for People with Disabilities
+  go_id: GO2140
+  selection_process: Open Competitive
+  purpose: National Disability Conference Initiative
+  approval_date: '2018-12-24'
+  publish_date: '2019-08-22'
+  start_date: '2019-08-20'
+  end_date: '2020-06-30'
+  value: 11000.0
+  variation_value: null
+  recipient_name: Children and Young People with Disability Australia
+  recipient_abn: '42140529273'
+  recipient_suburb: COLLINGWOOD
+  recipient_postcode: '3066'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA57637-V1
+  ga_id: GA57637
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA92117
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Plant Biosecurity Response Reform
+  sub_program: Plant Biosecurity & Response Reform
+  category: Business Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Support Plant Biosecurity & Response Reform
+  approval_date: '2020-06-14'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-10'
+  end_date: '2022-07-31'
+  value: 599999.4
+  variation_value: null
+  recipient_name: Plant Health Australia Limited
+  recipient_abn: '97092607997'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA92117-V1
+  ga_id: GA92117
+  publish_date: '2020-08-27'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA92117-V2
+  ga_id: GA92117
+  publish_date: '2020-10-23'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA92117-V3
+  ga_id: GA92117
+  publish_date: '2022-10-13'
+  value: null
+  reason: Change to End Date

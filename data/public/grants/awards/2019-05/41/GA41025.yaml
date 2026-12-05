@@ -1,0 +1,31 @@
+award:
+  ga_id: GA41025
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Community Care
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO1006
+  selection_process: Open Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2019-02-13'
+  publish_date: '2019-05-02'
+  start_date: '2019-04-12'
+  end_date: '2020-02-13'
+  value: 13849.0
+  variation_value: null
+  recipient_name: Dunkeld RSL Sub-Branch
+  recipient_abn: '91269938387'
+  recipient_suburb: DUNKELD
+  recipient_postcode: '3294'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA41025-V1
+  ga_id: GA41025
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

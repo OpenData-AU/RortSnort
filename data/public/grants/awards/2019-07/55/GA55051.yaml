@@ -1,0 +1,37 @@
+award:
+  ga_id: GA55051
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2019-06-20'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-04'
+  end_date: '2020-06-30'
+  value: 70495.98
+  variation_value: 31203.079999999994
+  recipient_name: Open Minds Australia Limited
+  recipient_abn: '19009687030'
+  recipient_suburb: WOOLLOONGABBA
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 101699.06
+revisions:
+- ga_version_id: GA55051-V1
+  ga_id: GA55051
+  publish_date: '2020-04-09'
+  value: 72258.37
+  reason: Increase in funding
+- ga_version_id: GA55051-V2
+  ga_id: GA55051
+  publish_date: '2020-08-26'
+  value: -41055.29
+  reason: Decrease in funding

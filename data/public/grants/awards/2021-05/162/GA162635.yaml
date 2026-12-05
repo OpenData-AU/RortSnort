@@ -1,0 +1,41 @@
+award:
+  ga_id: GA162635
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Est Pest Animal and Weed Pipeline
+  sub_program: SFSE - Pest Animal and Weed Management
+  category: Rural Development
+  go_id: GO4210
+  selection_process: Open Competitive
+  purpose: To support development and implementation of new or improved control tools
+    or technologies for established pest animals and weeds.
+  approval_date: '2021-01-27'
+  publish_date: '2021-05-03'
+  start_date: '2021-04-30'
+  end_date: '2023-06-30'
+  value: 389660.0
+  variation_value: 0.0
+  recipient_name: Department of Agriculture and Fisheries
+  recipient_abn: '66934348189'
+  recipient_suburb: DUTTON PARK
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 389660.0
+revisions:
+- ga_version_id: GA162635-V1
+  ga_id: GA162635
+  publish_date: '2023-03-16'
+  value: -66334.08
+  reason: Decrease in funding
+- ga_version_id: GA162635-V2
+  ga_id: GA162635
+  publish_date: '2023-05-01'
+  value: 66334.08
+  reason: Change to End Date
+- ga_version_id: GA162635-V3
+  ga_id: GA162635
+  publish_date: '2024-08-19'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,53 @@
+award:
+  ga_id: GA314302
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: CDC BBVSTI Natl Peaks Aust Resp
+  sub_program: BBVSTI National Peaks Australias response
+  category: Public Health and Safety
+  go_id: GO6161
+  selection_process: Closed Non-Competitive
+  purpose: The Activity will support the implementation of the five National BBV and
+    STI Strategies 2014-17 to reduce the prevalence and transmission risks of BBV
+    and STI and reduce the burden of disease on the Australian communities and affected
+    populations.
+  approval_date: '2023-04-12'
+  publish_date: '2023-06-21'
+  start_date: '2023-06-16'
+  end_date: '2026-06-30'
+  value: 3080000.0
+  variation_value: 12671958.2
+  recipient_name: Australian Federation of Aids Organisations Limited
+  recipient_abn: '91708310631'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15751958.2
+revisions:
+- ga_version_id: GA314302-V1
+  ga_id: GA314302
+  publish_date: '2023-12-04'
+  value: 825000.0
+  reason: Increase in funding
+- ga_version_id: GA314302-V2
+  ga_id: GA314302
+  publish_date: '2024-03-28'
+  value: 126500.0
+  reason: Increase in funding
+- ga_version_id: GA314302-V3
+  ga_id: GA314302
+  publish_date: '2024-09-20'
+  value: 2747800.0
+  reason: Increase in funding
+- ga_version_id: GA314302-V4
+  ga_id: GA314302
+  publish_date: '2025-10-02'
+  value: 220000.0
+  reason: Increase in funding
+- ga_version_id: GA314302-V5
+  ga_id: GA314302
+  publish_date: '2026-06-18'
+  value: 8752658.2
+  reason: Change to End Date

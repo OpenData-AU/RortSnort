@@ -1,0 +1,49 @@
+award:
+  ga_id: GA141165
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Data-Driven Code Reviews for Cost-Effective Software Quality Assurance
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3074
+  selection_process: Targeted or Restricted Competitive
+  purpose: This DECRA project aims to create advanced techniques that will enable
+    software engineers to effectively assure the highest quality of software systems
+    with minimal cost through data-driven recommendations. The current standard practices
+    in software quality assurance involve the manual and tedious process of code review,
+    which can lead to high costs and cause severe delays in software development.
+    The expected outcomes of this project include new theories, techniques, and an
+    automated system that provides insightful feedback, suitable reviewer recommendations,
+    and fine-grained effort prioritisation. Significant benefits are expected to improve
+    the production of Australia's software and the quality of safety-critical software
+    systems.
+  approval_date: '2020-12-01'
+  publish_date: '2020-12-08'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 402160.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA141165-V1
+  ga_id: GA141165
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141165-V2
+  ga_id: GA141165
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141165-V3
+  ga_id: GA141165
+  publish_date: '2022-01-20'
+  value: null
+  reason: Variation to Grant

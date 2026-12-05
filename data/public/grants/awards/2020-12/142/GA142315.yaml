@@ -1,0 +1,59 @@
+award:
+  ga_id: GA142315
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'When stabilization and optimization meet:  a codesign approach'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: The next generation of engineered systems need to perform complex tasks
+    with precision, and be robust, resilient and adaptive to their environment enabled
+    by the confluence of control, optimization, learning and computation Understanding
+    the interplay between robust stability and optimization is key to this endeavor.
+    Many techniques, such as model predictive control and reinforcement learning,
+    rely on an intricate interplay between an optimization-based control algorithm
+    and an optimization routine used to calculate the control law. This project aims
+    to develop a general design framework for stability, suboptimality and robustness
+    of such algorithms, that can be used in range of novel applications, such as driverless
+    cars and drones.
+  approval_date: '2020-12-11'
+  publish_date: '2020-12-15'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 493000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA142315-V1
+  ga_id: GA142315
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142315-V2
+  ga_id: GA142315
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142315-V3
+  ga_id: GA142315
+  publish_date: '2022-05-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142315-V4
+  ga_id: GA142315
+  publish_date: '2024-06-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142315-V5
+  ga_id: GA142315
+  publish_date: '2025-06-17'
+  value: null
+  reason: Variation to Grant

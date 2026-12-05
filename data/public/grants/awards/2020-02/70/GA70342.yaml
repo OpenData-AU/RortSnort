@@ -1,0 +1,34 @@
+award:
+  ga_id: GA70342
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Maddington Men's Shed Facilities Upgrade project will include a
+    staircase to mezzanine floor, concrete ramp, fencing and gates, plumbing, electrical
+    such as LED lighting, an outward opening front door, intruder alarm, and fire
+    detection.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To provide additional facilities and safety for member and community members.
+  approval_date: '2019-11-28'
+  publish_date: '2020-02-05'
+  start_date: '2020-01-21'
+  end_date: '2021-02-28'
+  value: 99000.0
+  variation_value: null
+  recipient_name: Restoration Incorporated
+  recipient_abn: '24443468302'
+  recipient_suburb: Maddington
+  recipient_postcode: '6107'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6109
+  total_value: null
+revisions:
+- ga_version_id: GA70342-V1
+  ga_id: GA70342
+  publish_date: '2022-02-10'
+  value: null
+  reason: Extend end date, added GO ID

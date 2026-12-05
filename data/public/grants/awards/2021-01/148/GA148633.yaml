@@ -1,0 +1,39 @@
+award:
+  ga_id: GA148633
+  uuid: null
+  agency: Department of Employment and Workplace Relations
+  program: National Careers Institute
+  sub_program: Defence to Civilian Transition Training(DCTT) Project
+  category: Employment Services
+  go_id: GO3828
+  selection_process: Open Competitive
+  purpose: This project offers a new way to provide training and career solutions
+    for Australian Defence Force (ADF) members transitioning to civilian life across
+    Australia. Transitioning ADF members can be faced with significant challenges
+    adapting into civilian life. The aim of the Defence to Civilian Transition Training
+    (DCTT) Project is to provide an informed, consistent and national approach to
+    address this challenge. This will be achieved by providing one point of contact,
+    a Defence Solutions Officer (DSO), for veteran and transition enquiries to TAFE
+    in Australia. To make the process even more effective, the DSO has a significant
+    background grounded in Defence, a personal ADF transition experience and has VET
+    trade teacher experience.
+  approval_date: '2020-11-26'
+  publish_date: '2021-01-29'
+  start_date: '2021-01-28'
+  end_date: '2023-11-07'
+  value: 770000.0
+  variation_value: -70000.0
+  recipient_name: TAFE QUEENSLAND
+  recipient_abn: '72898805093'
+  recipient_suburb: ARCHERFIELD
+  recipient_postcode: '4108'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4110
+  total_value: 700000.0
+revisions:
+- ga_version_id: GA148633-V1
+  ga_id: GA148633
+  publish_date: '2021-02-02'
+  value: -70000.0
+  reason: Change GST code to NA

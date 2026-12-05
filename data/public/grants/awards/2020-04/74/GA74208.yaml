@@ -1,0 +1,40 @@
+award:
+  ga_id: GA74208
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2019-07-01'
+  publish_date: '2020-04-20'
+  start_date: '2020-04-15'
+  end_date: '2020-06-30'
+  value: 12803.34
+  variation_value: 0.0
+  recipient_name: Lutheran Church of Australia Queensland District
+  recipient_abn: '47291464804'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12803.34
+revisions:
+- ga_version_id: GA74208-V1
+  ga_id: GA74208
+  publish_date: '2020-05-07'
+  value: 13123.43
+  reason: Increase in funding
+- ga_version_id: GA74208-V2
+  ga_id: GA74208
+  publish_date: '2020-05-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA74208-V3
+  ga_id: GA74208
+  publish_date: '2020-08-26'
+  value: -13123.43
+  reason: Decrease in funding

@@ -1,0 +1,44 @@
+award:
+  ga_id: GA270173
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Enabling solid state metal recycling with new numerical techniques
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project performs modelling to help develop an additive metal manufacturing
+    process that makes use of scrap as input feed. It will develop new understanding
+    of the key physical aspects of friction stir additive manufacturing and build
+    a new efficient yet accurate continuum thermo-mechanical model for its simulation.
+    This technology will enable metal deposition at rates an order of magnitude greater
+    than conventional powder additive manufacturing methods. The new computational
+    approach will be used to create processing and design maps. The work will facilitate
+    greater use of high metal scrap and pave the way for more robust supply chains
+    and new business models with application in automotive, mining, aerospace and
+    military sectors.
+  approval_date: '2022-10-14'
+  publish_date: '2022-10-19'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 448721.0
+  variation_value: null
+  recipient_name: Deakin University
+  recipient_abn: '56721584203'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3220
+  total_value: null
+revisions:
+- ga_version_id: GA270173-V1
+  ga_id: GA270173
+  publish_date: '2023-03-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA270173-V2
+  ga_id: GA270173
+  publish_date: '2025-08-27'
+  value: null
+  reason: Variation to Grant

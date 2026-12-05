@@ -1,0 +1,40 @@
+award:
+  ga_id: GA267815
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Preventive Health Policy CHHP Projects
+  sub_program: Preventative Health Policy CHHP Project
+  category: Health Promotion and Prevention Programs
+  go_id: GO5396
+  selection_process: One-off/Ad hoc
+  purpose: Preventive Health Policy CHHP Projects
+  approval_date: '2019-12-13'
+  publish_date: '2022-09-16'
+  start_date: '2022-09-13'
+  end_date: '2025-03-30'
+  value: 3300000.0
+  variation_value: 779350.0
+  recipient_name: HeartKids Limited
+  recipient_abn: '22613854336'
+  recipient_suburb: NORTH MELBOURNE
+  recipient_postcode: '3051'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4079350.0
+revisions:
+- ga_version_id: GA267815-V1
+  ga_id: GA267815
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA267815-V2
+  ga_id: GA267815
+  publish_date: '2025-04-02'
+  value: 550000.0
+  reason: Change to End Date
+- ga_version_id: GA267815-V3
+  ga_id: GA267815
+  publish_date: '2026-05-01'
+  value: 229350.0
+  reason: Change to End Date

@@ -1,0 +1,75 @@
+award:
+  ga_id: GA207126
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-22'
+  start_date: '2021-12-21'
+  end_date: '2022-12-31'
+  value: 6448207.33
+  variation_value: 6903043.26
+  recipient_name: Life Without Barriers
+  recipient_abn: '15101252171'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13351250.59
+revisions:
+- ga_version_id: GA207126-V1
+  ga_id: GA207126
+  publish_date: '2022-03-02'
+  value: 517198.35
+  reason: Increase in funding
+- ga_version_id: GA207126-V10
+  ga_id: GA207126
+  publish_date: '2023-10-03'
+  value: 151633.01
+  reason: Increase in funding
+- ga_version_id: GA207126-V2
+  ga_id: GA207126
+  publish_date: '2022-05-27'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA207126-V3
+  ga_id: GA207126
+  publish_date: '2022-06-09'
+  value: 8124.94
+  reason: Increase in funding
+- ga_version_id: GA207126-V4
+  ga_id: GA207126
+  publish_date: '2022-08-11'
+  value: -26543.04
+  reason: Decrease in funding
+- ga_version_id: GA207126-V5
+  ga_id: GA207126
+  publish_date: '2022-10-28'
+  value: 4850010.11
+  reason: Increase in funding
+- ga_version_id: GA207126-V6
+  ga_id: GA207126
+  publish_date: '2022-12-07'
+  value: 1687898.4
+  reason: Increase in funding
+- ga_version_id: GA207126-V7
+  ga_id: GA207126
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA207126-V8
+  ga_id: GA207126
+  publish_date: '2023-04-05'
+  value: -243520.36
+  reason: Decrease in funding
+- ga_version_id: GA207126-V9
+  ga_id: GA207126
+  publish_date: '2023-08-22'
+  value: -41758.15
+  reason: Decrease in funding

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA7505
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual�s own home.
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 50009.29
+  variation_value: 83446.1
+  recipient_name: Headway Gippsland Inc.
+  recipient_abn: '16523652920'
+  recipient_suburb: NEWBOROUGH
+  recipient_postcode: '3825'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 133455.39
+revisions:
+- ga_version_id: GA7505-V1
+  ga_id: GA7505
+  publish_date: '2019-02-26'
+  value: 41207.95
+  reason: Increase in funding
+- ga_version_id: GA7505-V2
+  ga_id: GA7505
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA7505-V3
+  ga_id: GA7505
+  publish_date: '2020-08-26'
+  value: 42238.15
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA63109
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-08-09'
+  publish_date: '2019-11-21'
+  start_date: '2019-11-01'
+  end_date: '2021-06-30'
+  value: 150411.12
+  variation_value: -45797.7
+  recipient_name: Kira Incorporated
+  recipient_abn: '77803352387'
+  recipient_suburb: CURRAMBINE
+  recipient_postcode: '6028'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 104613.42
+revisions:
+- ga_version_id: GA63109-V1
+  ga_id: GA63109
+  publish_date: '2020-10-22'
+  value: -3951.77
+  reason: Decrease in funding
+- ga_version_id: GA63109-V2
+  ga_id: GA63109
+  publish_date: '2021-05-25'
+  value: -41845.93
+  reason: Decrease in funding

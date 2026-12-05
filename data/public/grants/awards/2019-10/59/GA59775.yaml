@@ -1,0 +1,48 @@
+award:
+  ga_id: GA59775
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Deep Interaction Learning in Unlabelled Big Data and Complex Systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1740
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to effectively model intricate interactions deeply embedded
+    in unlabelled big data and complex systems, which are often hierarchical, heterogeneous,
+    contextual, dynamic or even contrastive. Learning such interactions is the keystone
+    of robust data science and for realizing the value of big data but it poses significant
+    challenges and knowledge gaps to existing data analytics and learning systems.
+    The expected outcomes include new-generation theories and methods for the unsupervised
+    learning of complex interactions in real-life big data, which are anticipated
+    to enable the intrinsic processing of big data complexities and substantially
+    enhance Australia’s leadership in frontier data science research and applications.
+  approval_date: '2019-10-17'
+  publish_date: '2019-10-22'
+  start_date: '2019-10-17'
+  end_date: '2023-06-30'
+  value: 1014000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: MACQUARIE UNIVERSITY
+  recipient_postcode: '2109'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2109
+  total_value: null
+revisions:
+- ga_version_id: GA59775-V1
+  ga_id: GA59775
+  publish_date: '2020-06-23'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59775-V2
+  ga_id: GA59775
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59775-V3
+  ga_id: GA59775
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

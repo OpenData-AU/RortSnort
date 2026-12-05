@@ -1,0 +1,37 @@
+award:
+  ga_id: GA442102
+  uuid: null
+  agency: Department of Social Services
+  program: Leaving Violence Program - Regional Trials
+  sub_program: Leaving Violence Program - Regional Trials
+  category: Women
+  go_id: GO7352
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Aboriginal and Torres Strait Islander regional trial of the Leaving
+    Violence Program will provide financial support to help victim-survivors of family,
+    domestic and sexual violence rebuild their lives after leaving a violent relationship.
+  approval_date: '2025-01-30'
+  publish_date: '2025-03-17'
+  start_date: '2025-03-13'
+  end_date: '2026-06-30'
+  value: 6958021.4
+  variation_value: 264318.19
+  recipient_name: Bunmabunmarra Service Pty Ltd
+  recipient_abn: '94680896815'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7222339.590000001
+revisions:
+- ga_version_id: GA442102-V1
+  ga_id: GA442102
+  publish_date: '2025-08-15'
+  value: 264318.19
+  reason: Increase in funding
+- ga_version_id: GA442102-V2
+  ga_id: GA442102
+  publish_date: '2026-04-21'
+  value: null
+  reason: Change to End Date

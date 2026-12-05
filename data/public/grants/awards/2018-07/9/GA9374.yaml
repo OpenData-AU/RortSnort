@@ -1,0 +1,43 @@
+award:
+  ga_id: GA9374
+  uuid: null
+  agency: Department of Social Services
+  program: Reconnect Program Funding
+  sub_program: Reconnect
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Uses community-based early intervention services to assist young people
+    aged 12 to 18 years who are homeless or at risk of homelessness and their families
+    (Reconnect-Newly Arrived Youth Specialist services assist young people aged 12
+    to 21)
+  approval_date: '2018-04-26'
+  publish_date: '2018-07-13'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 480553.32
+  variation_value: null
+  recipient_name: The Trustees of the Roman Catholic Church for the Diocese of Wilcannia-Forbes
+  recipient_abn: '50528718035'
+  recipient_suburb: FORBES
+  recipient_postcode: '2871'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA9374-V1
+  ga_id: GA9374
+  publish_date: '2018-09-18'
+  value: null
+  reason: Decrease
+- ga_version_id: GA9374-V2
+  ga_id: GA9374
+  publish_date: '2018-11-07'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA9374-V3
+  ga_id: GA9374
+  publish_date: '2019-02-25'
+  value: null
+  reason: Change to End Date

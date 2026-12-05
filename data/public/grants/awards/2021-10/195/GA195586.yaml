@@ -1,0 +1,45 @@
+award:
+  ga_id: GA195586
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The project will create a community and sporting hub, including a multi-sports
+    facility, resizing of the oval, gym, recovery facilities, community health facilities,
+    lighting upgrade, retention of scoreboard, lecture theatre, meeting rooms and
+    cafe
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To create a sustainable community and sporting hub, with cricket at its
+    heart.
+  approval_date: '2021-01-09'
+  publish_date: '2021-10-20'
+  start_date: '2021-10-06'
+  end_date: '2024-01-31'
+  value: 33000000.0
+  variation_value: 6600000.0
+  recipient_name: Western Australian Cricket Association Limited
+  recipient_abn: '44026744769'
+  recipient_suburb: East Perth
+  recipient_postcode: '6004'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6004
+  total_value: 39600000.0
+revisions:
+- ga_version_id: GA195586-V1
+  ga_id: GA195586
+  publish_date: '2023-02-08'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA195586-V2
+  ga_id: GA195586
+  publish_date: '2025-01-20'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA195586-V3
+  ga_id: GA195586
+  publish_date: '2025-02-06'
+  value: 6600000.0
+  reason: updating grant value

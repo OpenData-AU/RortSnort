@@ -1,0 +1,58 @@
+award:
+  ga_id: GA54345
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 26924.84
+  variation_value: 44318.159999999996
+  recipient_name: Southern Grampians Shire Council
+  recipient_abn: '55135536448'
+  recipient_suburb: HAMILTON
+  recipient_postcode: '3300'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 71243.0
+revisions:
+- ga_version_id: GA54345-V1
+  ga_id: GA54345
+  publish_date: '2019-11-22'
+  value: 403.87
+  reason: Increase in funding
+- ga_version_id: GA54345-V2
+  ga_id: GA54345
+  publish_date: '2019-12-12'
+  value: -3416.09
+  reason: Decrease in funding
+- ga_version_id: GA54345-V3
+  ga_id: GA54345
+  publish_date: '2020-04-22'
+  value: 41961.63
+  reason: Increase in funding
+- ga_version_id: GA54345-V4
+  ga_id: GA54345
+  publish_date: '2020-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54345-V5
+  ga_id: GA54345
+  publish_date: '2022-06-15'
+  value: 5368.75
+  reason: Increase in funding
+- ga_version_id: GA54345-V6
+  ga_id: GA54345
+  publish_date: '2022-07-19'
+  value: null
+  reason: Change to End Date

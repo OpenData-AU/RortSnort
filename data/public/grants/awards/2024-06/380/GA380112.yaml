@@ -1,0 +1,35 @@
+award:
+  ga_id: GA380112
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nat Mental Health Workforce Strategy
+  sub_program: Nat Mental Health Workforce Strategy
+  category: Mental Health
+  go_id: GO6626
+  selection_process: Open Competitive
+  purpose: Nat Mental Health Workforce Strategy
+  approval_date: '2024-03-14'
+  publish_date: '2024-06-11'
+  start_date: '2024-06-05'
+  end_date: '2028-04-01'
+  value: 4611209.9
+  variation_value: 907731.0
+  recipient_name: CatholicCare Victoria Tasmania
+  recipient_abn: '32150113947'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5518940.9
+revisions:
+- ga_version_id: GA380112-V1
+  ga_id: GA380112
+  publish_date: '2025-11-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA380112-V2
+  ga_id: GA380112
+  publish_date: '2026-03-12'
+  value: 907731.0
+  reason: Increase in funding

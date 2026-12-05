@@ -1,0 +1,32 @@
+award:
+  ga_id: GA386363
+  uuid: null
+  agency: Department of Education
+  program: First Nations Youth Engagement Grant
+  sub_program: First Nations Youth Engagement Grant
+  category: Youth Services
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Support First Nations young people to build a strong sense of self and
+    cultural identity, while also learning how to walk in, and navigate, two worlds
+    and increase their capacity and capability to engage on issues important to them.
+  approval_date: '2024-06-21'
+  publish_date: '2024-07-08'
+  start_date: '2024-06-21'
+  end_date: '2028-06-30'
+  value: 300000.0
+  variation_value: 330000.0
+  recipient_name: The Foundation for Young Australians
+  recipient_abn: '26092744968'
+  recipient_suburb: Melbourne
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 630000.0
+revisions:
+- ga_version_id: GA386363-V1
+  ga_id: GA386363
+  publish_date: '2024-07-08'
+  value: 330000.0
+  reason: To add the GST amount to the funding total

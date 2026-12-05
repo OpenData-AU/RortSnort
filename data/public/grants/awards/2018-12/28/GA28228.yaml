@@ -1,0 +1,37 @@
+award:
+  ga_id: GA28228
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-07-01'
+  publish_date: '2018-12-18'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 3845.79
+  variation_value: 7982.4
+  recipient_name: Greg and Kym Plunkett
+  recipient_abn: '35136434983'
+  recipient_suburb: WOODSIDE
+  recipient_postcode: '5244'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11828.189999999999
+revisions:
+- ga_version_id: GA28228-V1
+  ga_id: GA28228
+  publish_date: '2019-05-24'
+  value: 3941.92
+  reason: Increase in funding
+- ga_version_id: GA28228-V2
+  ga_id: GA28228
+  publish_date: '2020-08-26'
+  value: 4040.48
+  reason: Change to End Date

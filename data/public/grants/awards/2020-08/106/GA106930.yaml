@@ -1,0 +1,40 @@
+award:
+  ga_id: GA106930
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 83200.0
+  variation_value: 54880.0
+  recipient_name: Serbian Community Welfare Association of South Australia Incorporated
+  recipient_abn: '75521463841'
+  recipient_suburb: PENNINGTON
+  recipient_postcode: '5013'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 138080.0
+revisions:
+- ga_version_id: GA106930-V1
+  ga_id: GA106930
+  publish_date: '2020-09-16'
+  value: 5680.0
+  reason: Increase in funding
+- ga_version_id: GA106930-V2
+  ga_id: GA106930
+  publish_date: '2021-02-26'
+  value: 49200.0
+  reason: Increase in funding
+- ga_version_id: GA106930-V3
+  ga_id: GA106930
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

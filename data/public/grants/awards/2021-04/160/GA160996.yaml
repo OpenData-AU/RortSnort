@@ -1,0 +1,44 @@
+award:
+  ga_id: GA160996
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: 'META-GP: Delivering a Clinical Metagenomics Platform for Australia'
+  category: Medical Research
+  go_id: GO2481
+  selection_process: Open Competitive
+  purpose: Clinical metagenomic next-generation sequencing (mNGS) is a transformative
+    approach in microbial diagnostics and patient care, because it can be used to
+    detect and characterise all known pathogens - bacterial, viral, fungal, parasitic
+    - in one single test. The ability to detect all known infections within a matter
+    of hours is a paradigm shift in infectious diseases, and will ensure that clinical
+    care is rapidly targeted where, when and how it is needed.  The META-GP program
+    will develop and implement clinical metagenomic diagnostics for infectious diseases
+    in Australia. By the end of this programme, Australia will have the first accredited,
+    nationally-accessible network of laboratories that can apply metagenomic approaches
+    in patient care.
+  approval_date: '2020-10-01'
+  publish_date: '2021-04-20'
+  start_date: '2021-03-31'
+  end_date: '2024-06-30'
+  value: 6984369.0
+  variation_value: null
+  recipient_name: University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: University of Melbourne
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA160996-V1
+  ga_id: GA160996
+  publish_date: '2021-05-27'
+  value: null
+  reason: Correction to grant details
+- ga_version_id: GA160996-V2
+  ga_id: GA160996
+  publish_date: '2025-12-09'
+  value: null
+  reason: Updating end date to 07.12.2026

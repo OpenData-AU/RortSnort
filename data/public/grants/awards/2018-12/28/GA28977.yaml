@@ -1,0 +1,64 @@
+award:
+  ga_id: GA28977
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Cepstral methods of operational modal analysis to separate multiple
+    sources
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop new methods of operational modal analysis
+    in situations with multiple complex sources, such as rotating machines. The project
+    will obtain scaled mode shapes as well as separated scaled sources. One of the
+    main applications will be to improve the prognostics of machines by having separated
+    scaled estimates of the forcing functions to make it easier to find fault parameters
+    which trend monotonically towards failure, and thus greatly improve the estimates
+    of remaining useful equipment life. An additional benefit of the application will
+    be the ability to predict overall noise radiation from a machine or object if
+    both the sources and modal models are scaled.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 309934.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA28977-V1
+  ga_id: GA28977
+  publish_date: '2020-08-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28977-V2
+  ga_id: GA28977
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28977-V3
+  ga_id: GA28977
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28977-V4
+  ga_id: GA28977
+  publish_date: '2022-05-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28977-V5
+  ga_id: GA28977
+  publish_date: '2023-04-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28977-V6
+  ga_id: GA28977
+  publish_date: '2024-05-15'
+  value: null
+  reason: Variation to Grant

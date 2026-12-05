@@ -1,0 +1,43 @@
+award:
+  ga_id: GA13762
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1091451.42
+  variation_value: 231775.85
+  recipient_name: Volunteer Home Support Inc
+  recipient_abn: '57270983658'
+  recipient_suburb: O'CONNOR
+  recipient_postcode: '6163'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1323227.27
+revisions:
+- ga_version_id: GA13762-V1
+  ga_id: GA13762
+  publish_date: '2018-12-06'
+  value: 202516.0
+  reason: Increase in funding
+- ga_version_id: GA13762-V2
+  ga_id: GA13762
+  publish_date: '2019-05-13'
+  value: 19409.52
+  reason: Increase in funding
+- ga_version_id: GA13762-V3
+  ga_id: GA13762
+  publish_date: '2020-08-26'
+  value: 9850.33
+  reason: Increase in funding

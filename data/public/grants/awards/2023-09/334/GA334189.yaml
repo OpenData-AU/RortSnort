@@ -1,0 +1,35 @@
+award:
+  ga_id: GA334189
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-08-22'
+  publish_date: '2023-09-05'
+  start_date: '2023-09-05'
+  end_date: '2023-12-30'
+  value: 145938.7
+  variation_value: 13750.0
+  recipient_name: Holly Brae Holdings Pty Ltd
+  recipient_abn: '13626327928'
+  recipient_suburb: WANGARATTA
+  recipient_postcode: '3677'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 159688.7
+revisions:
+- ga_version_id: GA334189-V1
+  ga_id: GA334189
+  publish_date: '2024-02-09'
+  value: 13750.0
+  reason: Increase in funding
+- ga_version_id: GA334189-V2
+  ga_id: GA334189
+  publish_date: '2024-05-13'
+  value: null
+  reason: Change to End Date

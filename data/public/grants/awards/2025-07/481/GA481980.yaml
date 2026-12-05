@@ -1,0 +1,30 @@
+award:
+  ga_id: GA481980
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Mental Health Phone Service
+  sub_program: Medicare Mental Health Phone Service
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: Head to Health Assessment and Referral Phone Service
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2028-06-30'
+  value: 982203.01
+  variation_value: 1071775.9
+  recipient_name: Primary Care Gold Coast Limited
+  recipient_abn: '47152953092'
+  recipient_suburb: ROBINA
+  recipient_postcode: '4226'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2053978.91
+revisions:
+- ga_version_id: GA481980-V1
+  ga_id: GA481980
+  publish_date: '2026-05-01'
+  value: 1071775.9
+  reason: Change to End Date

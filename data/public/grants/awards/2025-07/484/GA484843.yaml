@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484843
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1817110.0
+  variation_value: 65856.68
+  recipient_name: Flexi Care Inc.
+  recipient_abn: '97895142957'
+  recipient_suburb: MANSFIELD
+  recipient_postcode: '4122'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1882966.68
+revisions:
+- ga_version_id: GA484843-V1
+  ga_id: GA484843
+  publish_date: '2026-02-04'
+  value: 39835.63
+  reason: Increase in funding
+- ga_version_id: GA484843-V2
+  ga_id: GA484843
+  publish_date: '2026-11-27'
+  value: 26021.05
+  reason: Increase in funding

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA475630
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-30'
+  publish_date: '2025-06-06'
+  start_date: '2025-06-06'
+  end_date: '2026-11-30'
+  value: 832234.62
+  variation_value: 109000.0
+  recipient_name: Whiz Kidz Early Learning Centre Caroline Springs
+  recipient_abn: '72644195157'
+  recipient_suburb: Caroline Springs
+  recipient_postcode: '3023'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 941234.62
+revisions:
+- ga_version_id: GA475630-V1
+  ga_id: GA475630
+  publish_date: '2026-07-02'
+  value: 109000.0
+  reason: Updates to Maximum Cap values

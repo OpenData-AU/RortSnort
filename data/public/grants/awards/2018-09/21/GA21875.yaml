@@ -1,0 +1,32 @@
+award:
+  ga_id: GA21875
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural and Remote Training Programme
+  sub_program: Rural and Remote Training Project -  Health Workforce
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Provides funding to registered training organisations to deliver accredited
+    aged care training to Aboriginal and Torres Strait Islander personal care workers
+    in remote areas of Queensland, Western Australia, and South Australia
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-18'
+  start_date: '2018-08-28'
+  end_date: '2019-06-30'
+  value: 1794780.0
+  variation_value: 1819906.92
+  recipient_name: TAFE Queensland
+  recipient_abn: '72898805093'
+  recipient_suburb: CAIRNS
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3614686.92
+revisions:
+- ga_version_id: GA21875-V1
+  ga_id: GA21875
+  publish_date: '2020-08-26'
+  value: 1819906.92
+  reason: Change to End Date

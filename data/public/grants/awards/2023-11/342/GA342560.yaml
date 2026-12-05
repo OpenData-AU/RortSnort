@@ -1,0 +1,42 @@
+award:
+  ga_id: GA342560
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Aftercare Services
+  sub_program: National Agreement and Bilateral Schedules - Aftercare Services
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for Aftercare services. Excludes Aftercare Trial and Way Back Support
+    Services under the Primary Mental Health Care schedule.
+  approval_date: '2023-03-29'
+  publish_date: '2023-11-01'
+  start_date: '2023-08-07'
+  end_date: '2026-06-30'
+  value: 5691327.4
+  variation_value: 1385703.26
+  recipient_name: Primary Health Tasmania Limited
+  recipient_abn: '47082572629'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7077030.66
+revisions:
+- ga_version_id: GA342560-V1
+  ga_id: GA342560
+  publish_date: '2024-05-20'
+  value: 67563.39
+  reason: Increase in funding
+- ga_version_id: GA342560-V2
+  ga_id: GA342560
+  publish_date: '2025-10-16'
+  value: -22605.0
+  reason: Decrease in funding
+- ga_version_id: GA342560-V3
+  ga_id: GA342560
+  publish_date: '2026-07-02'
+  value: 1340744.87
+  reason: Change to End Date

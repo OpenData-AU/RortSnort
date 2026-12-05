@@ -1,0 +1,47 @@
+award:
+  ga_id: GA72751
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Digital Mental Health Services
+  sub_program: e-Mental Health Teleweb
+  category: Mental Health
+  go_id: GO5071
+  selection_process: One-off/Ad hoc
+  purpose: Increase evidence-based phone and web-based counselling and online tools
+    for those with anxiety and depression or in psychosocial crisis.  These services
+    can either supplement or substitute for existing face to face services.
+  approval_date: '2020-02-12'
+  publish_date: '2020-03-19'
+  start_date: '2020-03-11'
+  end_date: '2021-02-12'
+  value: 1650000.0
+  variation_value: 4268000.0
+  recipient_name: Lifeline Australia
+  recipient_abn: '84081031263'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5918000.0
+revisions:
+- ga_version_id: GA72751-V1
+  ga_id: GA72751
+  publish_date: '2020-11-17'
+  value: 1518000.0
+  reason: Increase in funding
+- ga_version_id: GA72751-V2
+  ga_id: GA72751
+  publish_date: '2020-12-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72751-V3
+  ga_id: GA72751
+  publish_date: '2021-11-08'
+  value: 2750000.0
+  reason: Increase in funding
+- ga_version_id: GA72751-V4
+  ga_id: GA72751
+  publish_date: '2022-02-01'
+  value: null
+  reason: Change to End Date

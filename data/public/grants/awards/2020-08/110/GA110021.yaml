@@ -1,0 +1,30 @@
+award:
+  ga_id: GA110021
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-07-09'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2021-06-30'
+  value: 2046.0
+  variation_value: null
+  recipient_name: Western District Health Service
+  recipient_abn: '47616976917'
+  recipient_suburb: HAMILTON
+  recipient_postcode: '3300'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA110021-V1
+  ga_id: GA110021
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

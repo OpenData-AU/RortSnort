@@ -1,0 +1,41 @@
+award:
+  ga_id: GA135120
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Individual Capacity Building Grant Round 2020-21
+  sub_program: Individual Capacity Building (ICB) - Information, Linkages and Capacity
+    Building (ILC) Grant Round 2020-21
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: To increase social and community participation for people with disability.
+  approval_date: '2020-08-17'
+  publish_date: '2020-11-06'
+  start_date: '2020-11-05'
+  end_date: '2022-06-30'
+  value: 12000.0
+  variation_value: 9628.61
+  recipient_name: Aus Docc Inc.
+  recipient_abn: '54754767674'
+  recipient_suburb: SEAHOLME
+  recipient_postcode: '3018'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 21628.61
+revisions:
+- ga_version_id: GA135120-V1
+  ga_id: GA135120
+  publish_date: '2022-02-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA135120-V2
+  ga_id: GA135120
+  publish_date: '2023-06-09'
+  value: 9401.37
+  reason: Change to End Date
+- ga_version_id: GA135120-V3
+  ga_id: GA135120
+  publish_date: '2023-10-16'
+  value: 227.24
+  reason: Increase in funding

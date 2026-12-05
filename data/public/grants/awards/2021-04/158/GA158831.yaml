@@ -1,0 +1,44 @@
+award:
+  ga_id: GA158831
+  uuid: null
+  agency: National Blood Authority
+  program: National Blood Sector Research and Development Program
+  sub_program: 'Immunoglobulin Project:OPTIC trial: Intravenous immunoglobulin and
+    intravenous methylprednisolone as optimal induction treatment in CIDP (Chronic
+    Inflammatory Demyelinating Polyneuropathy)'
+  category: Medical Research
+  go_id: GO4146
+  selection_process: Targeted or Restricted Competitive
+  purpose: "This research project aims to:\r\n \r\n\r\n\r\ninclude Australia in an
+    international randomised double-blind placebo controlled trial, OPTIC, to determine
+    whether the addition of intravenous methylprednisolone (IVMP) to initial intravenous
+    immunoglobulin (IVIg) treatment of chronic inflammatory demyelinating polyneuropathy
+    (CIDP) for 18 weeks will result in substantially more CIDP patients being in remission
+    at one year than if they were using IVIg alone; and\r\n\r\n\r\nassess whether
+    IVIg and IVMP lead to more frequent and faster functional improvement compared
+    to IVIg alone."
+  approval_date: '2021-02-10'
+  publish_date: '2021-04-06'
+  start_date: '2021-03-19'
+  end_date: '2024-02-28'
+  value: 453238.59
+  variation_value: null
+  recipient_name: ANZAC Health and Medical Research Foundation
+  recipient_abn: '48066780005'
+  recipient_suburb: Concord
+  recipient_postcode: '2139'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2139
+  total_value: null
+revisions:
+- ga_version_id: GA158831-V1
+  ga_id: GA158831
+  publish_date: '2023-04-26'
+  value: null
+  reason: Delays due to COVID-19
+- ga_version_id: GA158831-V2
+  ga_id: GA158831
+  publish_date: '2025-02-06'
+  value: null
+  reason: Adverse effects of international arm of trial

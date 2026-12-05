@@ -1,0 +1,35 @@
+award:
+  ga_id: GA321257
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National MH Pathways to Practice Program
+  sub_program: National MH Pathways to Practice Program
+  category: Mental Health
+  go_id: GO6018
+  selection_process: Targeted or Restricted Competitive
+  purpose: National MH Pathways to Practice Program
+  approval_date: '2023-05-23'
+  publish_date: '2023-07-07'
+  start_date: '2023-06-29'
+  end_date: '2025-06-30'
+  value: 6261487.47
+  variation_value: 44484.85
+  recipient_name: Griffith University
+  recipient_abn: '78106094461'
+  recipient_suburb: SOUTHPORT
+  recipient_postcode: '4215'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6305972.319999999
+revisions:
+- ga_version_id: GA321257-V1
+  ga_id: GA321257
+  publish_date: '2023-12-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA321257-V2
+  ga_id: GA321257
+  publish_date: '2024-05-23'
+  value: 44484.85
+  reason: Increase in funding

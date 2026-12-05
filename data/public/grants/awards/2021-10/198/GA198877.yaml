@@ -1,0 +1,55 @@
+award:
+  ga_id: GA198877
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-10-21'
+  start_date: '2021-10-20'
+  end_date: '2022-12-31'
+  value: 52154.17
+  variation_value: 45820.740000000005
+  recipient_name: Enable WA Inc.
+  recipient_abn: '40673480698'
+  recipient_suburb: BUNBURY
+  recipient_postcode: '6230'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 97974.91
+revisions:
+- ga_version_id: GA198877-V1
+  ga_id: GA198877
+  publish_date: '2022-02-01'
+  value: 3337.66
+  reason: Increase in funding
+- ga_version_id: GA198877-V2
+  ga_id: GA198877
+  publish_date: '2022-06-14'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA198877-V3
+  ga_id: GA198877
+  publish_date: '2022-08-05'
+  value: 698.03
+  reason: Increase in funding
+- ga_version_id: GA198877-V4
+  ga_id: GA198877
+  publish_date: '2022-11-01'
+  value: 40708.76
+  reason: Increase in funding
+- ga_version_id: GA198877-V5
+  ga_id: GA198877
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA198877-V6
+  ga_id: GA198877
+  publish_date: '2023-07-31'
+  value: 1076.29
+  reason: Increase in funding

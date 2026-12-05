@@ -1,0 +1,39 @@
+award:
+  ga_id: GA8126
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Visions of Australia
+  sub_program: Sanyo Maru
+  category: Humanities
+  go_id: GO1028
+  selection_process: Open Competitive
+  purpose: The Sanyo Maru is a nationally significant Japanese pearling mother-ship
+    that sank off Arnhem Land in 1937. The exhibition will include personal items
+    such as dinnerware, lacquer ware, medical kit as well as items associated with
+    ship and dive operations.
+  approval_date: '2018-05-15'
+  publish_date: '2018-06-25'
+  start_date: '2018-06-18'
+  end_date: '2021-10-30'
+  value: 67500.0
+  variation_value: 13346.0
+  recipient_name: Australian National Maritime Museum
+  recipient_abn: '35023590988'
+  recipient_suburb: Pyrmont
+  recipient_postcode: '2009'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 80846.0
+revisions:
+- ga_version_id: GA8126-V1
+  ga_id: GA8126
+  publish_date: '2021-11-16'
+  value: null
+  reason: Contract end date extension
+- ga_version_id: GA8126-V2
+  ga_id: GA8126
+  publish_date: '2022-08-17'
+  value: 13346.0
+  reason: Variation to reflect underspend and returned funds.

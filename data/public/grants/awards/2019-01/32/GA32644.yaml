@@ -1,0 +1,32 @@
+award:
+  ga_id: GA32644
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-07-31'
+  publish_date: '2019-01-18'
+  start_date: '2018-09-17'
+  end_date: '2019-03-17'
+  value: 35522.3
+  variation_value: 770.0
+  recipient_name: TOUKANLABS PTY LIMITED
+  recipient_abn: '43131364559'
+  recipient_suburb: CROWS NEST
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2065
+  total_value: 36292.3
+revisions:
+- ga_version_id: GA32644-V1
+  ga_id: GA32644
+  publish_date: '2019-04-03'
+  value: 770.0
+  reason: Extend end date

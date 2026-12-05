@@ -1,0 +1,38 @@
+award:
+  ga_id: GA337522
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Open-world computer vision by detecting and tracking hierarchical objects
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5768
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project examines the problem of detecting and tracking objects using
+    computer vision. A fundamental limitation of current algorithms is that they require
+    labelled training data for every object class and therefore cannot be trusted
+    to operate in unconstrained environments. This project aims to address this limitation
+    using novel techniques that incorporate hierarchical relationships between object
+    classes. Expected outcomes include new paradigms for algorithm design and evaluation,
+    and establishing the problem as a focus of international research. The key practical
+    benefit would be to accelerate the wider deployment of visual perception in applications
+    such as autonomous vehicles, interactive robotics, and video analysis.
+  approval_date: '2023-09-28'
+  publish_date: '2023-10-04'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 366000.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA337522-V1
+  ga_id: GA337522
+  publish_date: '2024-11-12'
+  value: null
+  reason: Variation to Grant

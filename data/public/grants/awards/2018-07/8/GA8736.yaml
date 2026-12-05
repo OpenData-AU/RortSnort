@@ -1,0 +1,30 @@
+award:
+  ga_id: GA8736
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Prevention and Early Intervention
+  sub_program: Drug and Alcohol - Prevention and Early Intervention
+  category: Addiction and Substance Abuse
+  go_id: GO3608
+  selection_process: One-off/Ad hoc
+  purpose: Drug and Alcohol Prevention and Early Intervention
+  approval_date: '2018-05-30'
+  publish_date: '2018-07-04'
+  start_date: '2018-06-20'
+  end_date: '2019-12-31'
+  value: 380000.0
+  variation_value: 150000.0
+  recipient_name: University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: CAMPERDOWN
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 530000.0
+revisions:
+- ga_version_id: GA8736-V1
+  ga_id: GA8736
+  publish_date: '2020-08-26'
+  value: 150000.0
+  reason: Change to End Date

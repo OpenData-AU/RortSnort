@@ -1,0 +1,40 @@
+award:
+  ga_id: GA204996
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-09'
+  start_date: '2021-12-06'
+  end_date: '2022-12-31'
+  value: 42745.82
+  variation_value: 37391.99
+  recipient_name: West Wimmera Health Service
+  recipient_abn: '50275032704'
+  recipient_suburb: NHILL
+  recipient_postcode: '3418'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 80137.81
+revisions:
+- ga_version_id: GA204996-V1
+  ga_id: GA204996
+  publish_date: '2022-08-31'
+  value: 1065.11
+  reason: Increase in funding
+- ga_version_id: GA204996-V2
+  ga_id: GA204996
+  publish_date: '2022-11-01'
+  value: 36326.88
+  reason: Increase in funding
+- ga_version_id: GA204996-V3
+  ga_id: GA204996
+  publish_date: '2022-11-14'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA256899
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: MPS Minor Capital Grants
+  sub_program: Multi-Purpose Services (MPS) Minor Capital Grants
+  category: Aged Care
+  go_id: GO4856
+  selection_process: Targeted or Restricted Competitive
+  purpose: Multi-Purpose Services (MPS) Minor Capital Grants
+  approval_date: '2022-01-07'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 436364.0
+  variation_value: null
+  recipient_name: Corryong Health
+  recipient_abn: '46293595391'
+  recipient_suburb: CORRYONG
+  recipient_postcode: '3707'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA256899-V1
+  ga_id: GA256899
+  publish_date: '2022-11-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256899-V2
+  ga_id: GA256899
+  publish_date: '2023-10-17'
+  value: null
+  reason: Change to End Date

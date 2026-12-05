@@ -1,0 +1,38 @@
+award:
+  ga_id: GA411001
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Vicinal learning for model calibration and distribution modelling
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to address the overconfidence of current highly accurate
+    large deep neural networks, ie., incorrect predictions frequently have high confidence.
+    This project expects to develop new theoretical models of vicinal model calibration,
+    that can be implemented as efficient fine-tuning, ensuring that confidence reduces
+    away from ground truth data, to a uniform distribution for far away images. Expected
+    outcomes are new model-calibration theory and techniques, for classification and
+    dense prediction, improving out-of-distribution detection while ensuring adversarial
+    robustness. This should provide significant benefits in reducing risk in vision
+    systems, including safety-critical applications, e.g. bushfire detection.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 450000.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA411001-V1
+  ga_id: GA411001
+  publish_date: '2026-04-08'
+  value: null
+  reason: Variation to Grant

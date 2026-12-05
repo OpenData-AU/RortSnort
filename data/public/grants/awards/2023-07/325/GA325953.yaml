@@ -1,0 +1,52 @@
+award:
+  ga_id: GA325953
+  uuid: null
+  agency: Department of the Treasury
+  program: TRSY Reconnect Program Funding
+  sub_program: Reconnect
+  category: Homelessness
+  go_id: GO1047
+  selection_process: Closed Non-Competitive
+  purpose: A community-based early intervention and prevention program supporting
+    young people aged 12 to 18 years (and 12 to 21 years for young people newly arrived
+    to Australia) who are homeless or at risk of homelessness and their families.
+  approval_date: '2023-04-02'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 853796.49
+  variation_value: 490257.68
+  recipient_name: Parkerville Children and Youth Care Incorporated
+  recipient_abn: '86437092401'
+  recipient_suburb: MIDLAND
+  recipient_postcode: '6056'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1344054.17
+revisions:
+- ga_version_id: GA325953-V1
+  ga_id: GA325953
+  publish_date: '2023-10-24'
+  value: 57615.9
+  reason: Increase in funding
+- ga_version_id: GA325953-V2
+  ga_id: GA325953
+  publish_date: '2024-11-14'
+  value: 47634.52
+  reason: Increase in funding
+- ga_version_id: GA325953-V3
+  ga_id: GA325953
+  publish_date: '2025-08-15'
+  value: 39408.03
+  reason: Increase in funding
+- ga_version_id: GA325953-V4
+  ga_id: GA325953
+  publish_date: '2026-04-01'
+  value: 322471.47
+  reason: Change to End Date
+- ga_version_id: GA325953-V5
+  ga_id: GA325953
+  publish_date: '2026-11-20'
+  value: 23127.76
+  reason: Increase in funding

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA494000
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home adjustments
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 466687.44
+  variation_value: 107688.19
+  recipient_name: Barossa Hills Fleurieu Local Health Network Incorporated
+  recipient_abn: '51528663451'
+  recipient_suburb: GAWLER EAST
+  recipient_postcode: '5118'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 574375.63
+revisions:
+- ga_version_id: GA494000-V1
+  ga_id: GA494000
+  publish_date: '2026-09-30'
+  value: 107688.19
+  reason: Increase in funding

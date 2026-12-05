@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16066
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 3306924.5
+  variation_value: 841672.7
+  recipient_name: Maari Ma Health Aboriginal Corporation
+  recipient_abn: '39056645930'
+  recipient_suburb: BROKEN HILL
+  recipient_postcode: '2880'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4148597.2
+revisions:
+- ga_version_id: GA16066-V1
+  ga_id: GA16066
+  publish_date: '2022-05-02'
+  value: 841672.7
+  reason: Increase in funding
+- ga_version_id: GA16066-V2
+  ga_id: GA16066
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date

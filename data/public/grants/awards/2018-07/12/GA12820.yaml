@@ -1,0 +1,58 @@
+award:
+  ga_id: GA12820
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 20133.28
+  variation_value: 84563.68000000001
+  recipient_name: Bucaan Community House Inc.
+  recipient_abn: '31306230012'
+  recipient_suburb: CHIGWELL
+  recipient_postcode: '7011'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 104696.96
+revisions:
+- ga_version_id: GA12820-V1
+  ga_id: GA12820
+  publish_date: '2019-05-13'
+  value: 301.99
+  reason: Increase in funding
+- ga_version_id: GA12820-V2
+  ga_id: GA12820
+  publish_date: '2020-08-26'
+  value: 21385.14
+  reason: Change to End Date
+- ga_version_id: GA12820-V3
+  ga_id: GA12820
+  publish_date: '2020-11-24'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA12820-V4
+  ga_id: GA12820
+  publish_date: '2020-11-24'
+  value: 210.72
+  reason: Increase in funding
+- ga_version_id: GA12820-V5
+  ga_id: GA12820
+  publish_date: '2022-04-12'
+  value: 62664.73
+  reason: Increase in funding
+- ga_version_id: GA12820-V6
+  ga_id: GA12820
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date

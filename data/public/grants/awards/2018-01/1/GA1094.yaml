@@ -1,0 +1,32 @@
+award:
+  ga_id: GA1094
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2017-12-21'
+  publish_date: '2018-01-30'
+  start_date: '2018-01-25'
+  end_date: '2018-08-31'
+  value: 55000.0
+  variation_value: null
+  recipient_name: BANLAW PTY LIMITED
+  recipient_abn: '88062044071'
+  recipient_suburb: GATESHEAD
+  recipient_postcode: '2290'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2290
+  total_value: null
+revisions:
+- ga_version_id: GA1094-V1
+  ga_id: GA1094
+  publish_date: '2018-03-22'
+  value: null
+  reason: update end date

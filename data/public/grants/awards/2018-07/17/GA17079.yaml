@@ -1,0 +1,32 @@
+award:
+  ga_id: GA17079
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-06-12'
+  publish_date: '2018-07-30'
+  start_date: '2018-07-27'
+  end_date: '2019-03-03'
+  value: 50120.4
+  variation_value: 2278.2
+  recipient_name: UNIVERSITY OF WOLLONGONG
+  recipient_abn: '61060567686'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2522'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2541
+  total_value: 52398.6
+revisions:
+- ga_version_id: GA17079-V1
+  ga_id: GA17079
+  publish_date: '2019-01-24'
+  value: 2278.2
+  reason: Amend value to exclude GST

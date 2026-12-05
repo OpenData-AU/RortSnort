@@ -1,0 +1,40 @@
+award:
+  ga_id: GA317424
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National MH Pathways to Practice Program
+  sub_program: National MH Pathways to Practice Program
+  category: Mental Health
+  go_id: GO6018
+  selection_process: Targeted or Restricted Competitive
+  purpose: National MH Pathways to Practice Program
+  approval_date: '2023-05-23'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-28'
+  end_date: '2025-06-30'
+  value: 828102.56
+  variation_value: 345899.71
+  recipient_name: Charles Darwin University
+  recipient_abn: '54093513649'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1174002.27
+revisions:
+- ga_version_id: GA317424-V1
+  ga_id: GA317424
+  publish_date: '2024-05-23'
+  value: 8238.44
+  reason: Increase in funding
+- ga_version_id: GA317424-V2
+  ga_id: GA317424
+  publish_date: '2024-11-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA317424-V3
+  ga_id: GA317424
+  publish_date: '2025-06-18'
+  value: 337661.27
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493895
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 655774.04
+  variation_value: 23766.93
+  recipient_name: Mackay Hospital and Health Service
+  recipient_abn: '87427896923'
+  recipient_suburb: MACKAY
+  recipient_postcode: '4740'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 679540.9700000001
+revisions:
+- ga_version_id: GA493895-V1
+  ga_id: GA493895
+  publish_date: '2026-01-29'
+  value: 14376.23
+  reason: Increase in funding
+- ga_version_id: GA493895-V2
+  ga_id: GA493895
+  publish_date: '2026-11-27'
+  value: 9390.7
+  reason: Increase in funding

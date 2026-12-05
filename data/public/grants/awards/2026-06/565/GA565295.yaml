@@ -1,0 +1,31 @@
+award:
+  ga_id: GA565295
+  uuid: null
+  agency: Department of Education
+  program: ECEC Worker Retention Payment
+  sub_program: Early Childhood Worker Retention Payment (WRP) Year 2
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2026-06-05'
+  publish_date: '2026-06-18'
+  start_date: '2026-06-15'
+  end_date: '2026-11-30'
+  value: 360000.0
+  variation_value: 134000.0
+  recipient_name: NAED Child Care Services Proprietary Limited
+  recipient_abn: '27685104394'
+  recipient_suburb: Drummoyne
+  recipient_postcode: '2047'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: WA 2047
+  total_value: 494000.0
+revisions:
+- ga_version_id: GA565295-V1
+  ga_id: GA565295
+  publish_date: '2026-10-20'
+  value: 134000.0
+  reason: Updates to Maximum Cap values

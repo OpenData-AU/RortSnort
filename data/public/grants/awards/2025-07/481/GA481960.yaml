@@ -1,0 +1,30 @@
+award:
+  ga_id: GA481960
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Medicare Mental Health Centres
+  sub_program: PHN Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: PHN activities for Head to Health Adult Mental Health Centres & Satellites
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2028-06-30'
+  value: 7697542.15
+  variation_value: 23914577.11
+  recipient_name: Brisbane South PHN Ltd
+  recipient_abn: '53151707765'
+  recipient_suburb: EIGHT MILE PLAINS
+  recipient_postcode: '4113'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 31612119.259999998
+revisions:
+- ga_version_id: GA481960-V1
+  ga_id: GA481960
+  publish_date: '2026-07-02'
+  value: 23914577.11
+  reason: Change to End Date

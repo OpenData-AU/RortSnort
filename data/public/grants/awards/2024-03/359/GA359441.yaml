@@ -1,0 +1,35 @@
+award:
+  ga_id: GA359441
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-08'
+  publish_date: '2024-03-17'
+  start_date: '2024-03-06'
+  end_date: '2026-06-30'
+  value: 944574.43
+  variation_value: 416782.4
+  recipient_name: Victorian Person Centred Services Limited
+  recipient_abn: '64762103425'
+  recipient_suburb: FRENCHS FOREST
+  recipient_postcode: '2086'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1361356.83
+revisions:
+- ga_version_id: GA359441-V1
+  ga_id: GA359441
+  publish_date: '2024-08-20'
+  value: 394931.88
+  reason: Increase in funding
+- ga_version_id: GA359441-V2
+  ga_id: GA359441
+  publish_date: '2025-11-03'
+  value: 21850.52
+  reason: Increase in funding

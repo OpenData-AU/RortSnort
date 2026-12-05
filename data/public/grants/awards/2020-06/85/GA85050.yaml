@@ -1,0 +1,36 @@
+award:
+  ga_id: GA85050
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Diagnostic and Reference Laboratory
+  sub_program: Diagnostic and Reference Laboratory
+  category: Farming
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: This initiative aims to strengthen Australia's ability to prevent, prepare,
+    detect and respond to emergency and emerging priority pests and diseases.
+  approval_date: '2019-12-19'
+  publish_date: '2020-06-18'
+  start_date: '2020-06-12'
+  end_date: '2021-04-30'
+  value: 147806.0
+  variation_value: null
+  recipient_name: Department of Jobs, Precincts and Regions
+  recipient_abn: '83295188244'
+  recipient_suburb: BUNDOORA
+  recipient_postcode: '3083'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA85050-V1
+  ga_id: GA85050
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA85050-V2
+  ga_id: GA85050
+  publish_date: '2021-05-17'
+  value: null
+  reason: Change to End Date

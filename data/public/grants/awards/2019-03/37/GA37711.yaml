@@ -1,0 +1,47 @@
+award:
+  ga_id: GA37711
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-11-15'
+  publish_date: '2019-03-29'
+  start_date: '2019-03-02'
+  end_date: '2020-06-30'
+  value: 515651.42
+  variation_value: 244320.27000000002
+  recipient_name: Community Based Support Inc.
+  recipient_abn: '91874273928'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 759971.69
+revisions:
+- ga_version_id: GA37711-V1
+  ga_id: GA37711
+  publish_date: '2019-06-25'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA37711-V2
+  ga_id: GA37711
+  publish_date: '2020-08-26'
+  value: 282762.52
+  reason: Change to End Date
+- ga_version_id: GA37711-V3
+  ga_id: GA37711
+  publish_date: '2020-10-01'
+  value: -56668.79
+  reason: Decrease in funding
+- ga_version_id: GA37711-V4
+  ga_id: GA37711
+  publish_date: '2021-04-07'
+  value: 18226.54
+  reason: Increase in funding

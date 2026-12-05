@@ -1,0 +1,54 @@
+award:
+  ga_id: GA119973
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Taming Large-Volume Dynamic Graphs in the Cloud
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3053
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop efficient and scalable algorithms to process
+    large-volume dynamic graphs in the cloud. The project expects to address key challenges
+    and lay theoretical foundations in large-volume dynamic graph processing, which
+    plays an important role in developing general-purpose, real-time structural search
+    engines. Expected outcomes of this project include theoretical foundations and
+    scalable algorithms to process big graphs that evolve rapidly over time. These
+    enable users to monitor and analyse structural information in large dynamic networks
+    in real time. The project expects to open up a new research direction for graph
+    processing to enrich frontier technologies and benefit many key applications in
+    Australia.
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-01'
+  start_date: '2020-08-26'
+  end_date: '2024-06-30'
+  value: 851101.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA119973-V1
+  ga_id: GA119973
+  publish_date: '2020-12-15'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA119973-V2
+  ga_id: GA119973
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA119973-V3
+  ga_id: GA119973
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA119973-V4
+  ga_id: GA119973
+  publish_date: '2025-07-02'
+  value: null
+  reason: Variation to Grant

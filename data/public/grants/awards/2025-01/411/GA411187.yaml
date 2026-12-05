@@ -1,0 +1,38 @@
+award:
+  ga_id: GA411187
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Optimisation based control for multi-agent systems
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project will explore fundamental links between near-optimality and
+    stability in multi agent systems. Considering different interconnection topologies
+    and different types of missions (e.g. consensus, randezvous), this project will
+    exploit the stability of the closed-loop system in order to obtain better near-optimality.  Expected
+    outcomes include novel distributed near-optimal control algorithms, whose performance,
+    stability and robustness will be investigated in detail. As multi agent systems
+    is a critical enabling technology spanning all sectors, significant benefits are
+    expected, including enhanced control and monitoring for important classes of complex
+    systems, including those arising in collaborative robotics and smart grid.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 472682.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA411187-V1
+  ga_id: GA411187
+  publish_date: '2026-11-17'
+  value: null
+  reason: Variation to Grant

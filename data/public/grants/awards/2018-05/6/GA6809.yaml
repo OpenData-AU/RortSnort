@@ -1,0 +1,35 @@
+award:
+  ga_id: GA6809
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Animal White Paper Measures
+  sub_program: Animal White Paper Measures
+  category: Farming
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Support Animal White Paper Measures
+  approval_date: '2017-12-04'
+  publish_date: '2018-05-31'
+  start_date: '2018-05-09'
+  end_date: '2022-06-30'
+  value: 350000.0
+  variation_value: null
+  recipient_name: Commonwealth Scientific and Industrial Research Organisation
+  recipient_abn: '41687119230'
+  recipient_suburb: EAST GEELONG
+  recipient_postcode: '3219'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA6809-V1
+  ga_id: GA6809
+  publish_date: '2019-04-18'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA6809-V2
+  ga_id: GA6809
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

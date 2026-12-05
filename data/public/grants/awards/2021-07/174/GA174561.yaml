@@ -1,0 +1,50 @@
+award:
+  ga_id: GA174561
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2021-04-08'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2022-06-30'
+  value: 293219.3
+  variation_value: 492251.94999999995
+  recipient_name: RSL Lifecare Limited
+  recipient_abn: '43000048957'
+  recipient_suburb: NARRABEEN
+  recipient_postcode: '2101'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 785471.25
+revisions:
+- ga_version_id: GA174561-V1
+  ga_id: GA174561
+  publish_date: '2022-05-24'
+  value: 297617.6
+  reason: Increase in funding
+- ga_version_id: GA174561-V2
+  ga_id: GA174561
+  publish_date: '2022-07-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174561-V3
+  ga_id: GA174561
+  publish_date: '2023-03-20'
+  value: 48848.14
+  reason: Increase in funding
+- ga_version_id: GA174561-V5
+  ga_id: GA174561
+  publish_date: '2023-05-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174561-V6
+  ga_id: GA174561
+  publish_date: '2024-09-13'
+  value: 145786.21
+  reason: Change to End Date

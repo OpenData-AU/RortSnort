@@ -1,0 +1,33 @@
+award:
+  ga_id: GA590362
+  uuid: null
+  agency: Department of Social Services
+  program: Financial Counselling Helpline
+  sub_program: Financial Counselling Helpline
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Commonwealth Financial Counselling helps people in financial difficulty
+    to address their financial problems and make informed choices.  CFC can be accessed
+    through face-to-face meetings or the national telephone helpline.
+  approval_date: '2022-09-14'
+  publish_date: '2026-10-22'
+  start_date: '2025-01-01'
+  end_date: '2025-06-30'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Unitingcare Queensland Limited
+  recipient_abn: '84675001493'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590362-V1
+  ga_id: GA590362
+  publish_date: '2026-10-22'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA325849.

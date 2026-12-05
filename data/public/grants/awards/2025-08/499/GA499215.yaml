@@ -1,0 +1,31 @@
+award:
+  ga_id: GA499215
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-08-04'
+  publish_date: '2025-08-22'
+  start_date: '2025-08-19'
+  end_date: '2026-11-30'
+  value: 1203000.0
+  variation_value: 219000.0
+  recipient_name: Heritage House Childcare & Early Learning Centres
+  recipient_abn: '53653517367'
+  recipient_suburb: Wahroonga
+  recipient_postcode: '2076'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1422000.0
+revisions:
+- ga_version_id: GA499215-V1
+  ga_id: GA499215
+  publish_date: '2026-01-13'
+  value: 219000.0
+  reason: Additional services resulting in increase to funding

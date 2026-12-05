@@ -1,0 +1,55 @@
+award:
+  ga_id: GA174875
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 625392.11
+  variation_value: 365606.14
+  recipient_name: Gold Coast Community Lifestyles Ltd
+  recipient_abn: '41675485810'
+  recipient_suburb: CURRUMBIN VALLEY
+  recipient_postcode: '4223'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 990998.25
+revisions:
+- ga_version_id: GA174875-V1
+  ga_id: GA174875
+  publish_date: '2022-01-13'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174875-V2
+  ga_id: GA174875
+  publish_date: '2022-02-16'
+  value: 12017.31
+  reason: Increase in funding
+- ga_version_id: GA174875-V3
+  ga_id: GA174875
+  publish_date: '2022-08-15'
+  value: 6025.66
+  reason: Increase in funding
+- ga_version_id: GA174875-V4
+  ga_id: GA174875
+  publish_date: '2022-10-19'
+  value: 340330.52
+  reason: Increase in funding
+- ga_version_id: GA174875-V5
+  ga_id: GA174875
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174875-V6
+  ga_id: GA174875
+  publish_date: '2023-07-31'
+  value: 7232.65
+  reason: Increase in funding

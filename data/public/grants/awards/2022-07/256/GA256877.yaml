@@ -1,0 +1,40 @@
+award:
+  ga_id: GA256877
+  uuid: null
+  agency: Attorney-General's Department
+  program: Protecting the Rights of Older Australians Grant
+  sub_program: Elder Abuse Action Australia Limited
+  category: Aged Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Protecting the Rights of Older Australians
+  approval_date: '2022-04-06'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2026-06-30'
+  value: 1320000.0
+  variation_value: 1578348.2
+  recipient_name: Elder Abuse Action Australia Limited
+  recipient_abn: '58625915835'
+  recipient_suburb: ALEXANDRIA
+  recipient_postcode: '2015'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2898348.2
+revisions:
+- ga_version_id: GA256877-V1
+  ga_id: GA256877
+  publish_date: '2023-11-30'
+  value: 313018.2
+  reason: Increase in funding
+- ga_version_id: GA256877-V2
+  ga_id: GA256877
+  publish_date: '2025-02-03'
+  value: 220330.0
+  reason: Increase in funding
+- ga_version_id: GA256877-V3
+  ga_id: GA256877
+  publish_date: '2026-06-25'
+  value: 1045000.0
+  reason: Extend time and grant funds

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA385999
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Visiting Optometrists Scheme - VOS
+  sub_program: Visiting Optometrists Scheme
+  category: Public Health Services
+  go_id: GO6860
+  selection_process: Closed Non-Competitive
+  purpose: Visiting Optometrist Scheme
+  approval_date: '2024-04-23'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2026-06-30'
+  value: 2421635.7
+  variation_value: 5189258.21
+  recipient_name: Rural Doctors Workforce Agency Incorporated
+  recipient_abn: '68063926518'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7610893.91
+revisions:
+- ga_version_id: GA385999-V1
+  ga_id: GA385999
+  publish_date: '2026-05-14'
+  value: 5189258.21
+  reason: Change to End Date

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA14133
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 96015.67
+  variation_value: 49208.03
+  recipient_name: The Salvation Army (Qld) Property Trust
+  recipient_abn: '32234126186'
+  recipient_suburb: REDFERN
+  recipient_postcode: '2016'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 145223.7
+revisions:
+- ga_version_id: GA14133-V1
+  ga_id: GA14133
+  publish_date: '2019-03-29'
+  value: 98416.06
+  reason: Change to End Date
+- ga_version_id: GA14133-V2
+  ga_id: GA14133
+  publish_date: '2020-08-26'
+  value: -49208.03
+  reason: Decrease in funding

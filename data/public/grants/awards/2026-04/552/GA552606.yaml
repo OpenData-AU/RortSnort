@@ -1,0 +1,30 @@
+award:
+  ga_id: GA552606
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships - Round 3 - NSW - PG
+  sub_program: Commonwealth Teaching Scholarships - Round 3 - NSW - PG
+  category: Education Support
+  go_id: GO8055
+  selection_process: Demand Driven
+  purpose: Commonwealth Teaching Scholarships - Round 3
+  approval_date: '2025-05-07'
+  publish_date: '2026-04-22'
+  start_date: '2026-04-07'
+  end_date: '2037-06-30'
+  value: 615000.0
+  variation_value: -15000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 600000.0
+revisions:
+- ga_version_id: GA552606-V1
+  ga_id: GA552606
+  publish_date: '2026-11-26'
+  value: -15000.0
+  reason: Recipient Withdrawal

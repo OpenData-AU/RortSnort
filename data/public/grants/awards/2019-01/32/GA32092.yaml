@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32092
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 358050.0
+  variation_value: 404418.34
+  recipient_name: IMPACT Community Services Inc
+  recipient_abn: '42950261731'
+  recipient_suburb: BUNDABERG
+  recipient_postcode: '4670'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 762468.3400000001
+revisions:
+- ga_version_id: GA32092-V1
+  ga_id: GA32092
+  publish_date: '2020-08-26'
+  value: 71610.0
+  reason: Increase in funding
+- ga_version_id: GA32092-V2
+  ga_id: GA32092
+  publish_date: '2021-04-12'
+  value: 150350.85
+  reason: Increase in funding
+- ga_version_id: GA32092-V3
+  ga_id: GA32092
+  publish_date: '2021-05-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32092-V4
+  ga_id: GA32092
+  publish_date: '2022-05-02'
+  value: 179025.0
+  reason: Increase in funding
+- ga_version_id: GA32092-V5
+  ga_id: GA32092
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32092-V6
+  ga_id: GA32092
+  publish_date: '2023-06-30'
+  value: 3432.49
+  reason: Increase in funding

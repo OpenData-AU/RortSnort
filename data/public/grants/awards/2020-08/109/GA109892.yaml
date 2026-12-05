@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109892
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 28320.0
+  variation_value: 14160.0
+  recipient_name: Tripoli and Mena Association Limited
+  recipient_abn: '24001347691'
+  recipient_suburb: LAKEMBA
+  recipient_postcode: '2195'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 42480.0
+revisions:
+- ga_version_id: GA109892-V1
+  ga_id: GA109892
+  publish_date: '2021-02-11'
+  value: 14160.0
+  reason: Increase in funding
+- ga_version_id: GA109892-V2
+  ga_id: GA109892
+  publish_date: '2021-03-26'
+  value: null
+  reason: Change to End Date

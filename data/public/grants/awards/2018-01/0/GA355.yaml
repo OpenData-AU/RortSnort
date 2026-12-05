@@ -1,0 +1,41 @@
+award:
+  ga_id: GA355
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 27972.0
+  variation_value: 24861.29
+  recipient_name: Integrity Care (SA) Limited
+  recipient_abn: '78619100051'
+  recipient_suburb: EDWARDSTOWN
+  recipient_postcode: '5039'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 52833.29
+revisions:
+- ga_version_id: GA355-V1
+  ga_id: GA355
+  publish_date: '2018-03-02'
+  value: 2797.2
+  reason: GST
+- ga_version_id: GA355-V2
+  ga_id: GA355
+  publish_date: '2018-06-04'
+  value: 512.82
+  reason: Value increase
+- ga_version_id: GA355-V3
+  ga_id: GA355
+  publish_date: '2020-08-26'
+  value: 21551.27
+  reason: Change to End Date

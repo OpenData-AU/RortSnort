@@ -1,0 +1,42 @@
+award:
+  ga_id: GA7479
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 30691.01
+  variation_value: 69510.26000000001
+  recipient_name: George Gray Centre Inc.
+  recipient_abn: '15155248904'
+  recipient_suburb: MAFFRA
+  recipient_postcode: '3860'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 100201.27
+revisions:
+- ga_version_id: GA7479-V1
+  ga_id: GA7479
+  publish_date: '2019-02-26'
+  value: 38164.15
+  reason: Increase in funding
+- ga_version_id: GA7479-V2
+  ga_id: GA7479
+  publish_date: '2020-08-26'
+  value: 36530.76
+  reason: Change to End Date
+- ga_version_id: GA7479-V3
+  ga_id: GA7479
+  publish_date: '2020-10-29'
+  value: -5184.65
+  reason: Decrease in funding

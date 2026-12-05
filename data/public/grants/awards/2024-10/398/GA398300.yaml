@@ -1,0 +1,33 @@
+award:
+  ga_id: GA398300
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Explainable Fuzz Testing for Software Vulnerability Detection
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6506
+  selection_process: Targeted or Restricted Competitive
+  purpose: Fuzz testing (or fuzzing), a widely used method for identifying software
+    vulnerabilities, lacks clear explanations due to its inherent randomness, hampering
+    its core mechanisms' comprehension. This project addresses this gap by enhancing
+    the explainability of fuzzing techniques, a fundamental yet understudied research
+    area. It aims to unravel the core mechanisms behind fuzzing by rigorously applying
+    program analysis techniques.The newfound explainable knowledge will systematically
+    improve existing techniques, validate new approaches, and contribute to educating
+    future software developers, ensuring Australia's secure and high-quality software
+    development landscape.
+  approval_date: '2024-09-27'
+  publish_date: '2024-10-01'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 454096.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: 454096.0
+revisions: []

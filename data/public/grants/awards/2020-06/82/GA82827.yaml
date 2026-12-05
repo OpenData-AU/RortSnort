@@ -1,0 +1,50 @@
+award:
+  ga_id: GA82827
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health Early Intervention
+  sub_program: COVID-19 Mental Health Early Intervention
+  category: Mental Health
+  go_id: GO5071
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Mental Health Early Intervention
+  approval_date: '2020-05-26'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-10'
+  end_date: '2021-06-30'
+  value: 605000.0
+  variation_value: 364881.7
+  recipient_name: On the Line Australia Limited
+  recipient_abn: '33185295654'
+  recipient_suburb: PORT MELBOURNE
+  recipient_postcode: '3207'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 969881.7
+revisions:
+- ga_version_id: GA82827-V1
+  ga_id: GA82827
+  publish_date: '2020-11-20'
+  value: 165000.0
+  reason: Increase in funding
+- ga_version_id: GA82827-V2
+  ga_id: GA82827
+  publish_date: '2021-12-02'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA82827-V3
+  ga_id: GA82827
+  publish_date: '2021-12-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA82827-V4
+  ga_id: GA82827
+  publish_date: '2022-08-04'
+  value: 192500.0
+  reason: Change to End Date
+- ga_version_id: GA82827-V5
+  ga_id: GA82827
+  publish_date: '2023-07-04'
+  value: 7381.7
+  reason: Increase in funding

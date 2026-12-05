@@ -1,0 +1,30 @@
+award:
+  ga_id: GA352494
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Child Health Projects
+  sub_program: Aboriginal and Torres Strait Islander - Public Health Capacity Building
+  category: Indigenous Health
+  go_id: GO6471
+  selection_process: One-off/Ad hoc
+  purpose: Child Health Projects
+  approval_date: '2023-10-15'
+  publish_date: '2024-01-09'
+  start_date: '2024-01-03'
+  end_date: '2024-12-31'
+  value: 1760000.0
+  variation_value: 1981100.0
+  recipient_name: Children's Ground Limited
+  recipient_abn: '74154403086'
+  recipient_suburb: ALICE SPRINGS
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3741100.0
+revisions:
+- ga_version_id: GA352494-V1
+  ga_id: GA352494
+  publish_date: '2024-12-24'
+  value: 1981100.0
+  reason: Change to End Date

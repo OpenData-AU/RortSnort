@@ -1,0 +1,50 @@
+award:
+  ga_id: GA174957
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 169753.8
+  variation_value: 9952.89
+  recipient_name: Home Support Association Inc
+  recipient_abn: '65591388164'
+  recipient_suburb: WANDAL
+  recipient_postcode: '4700'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 179706.69
+revisions:
+- ga_version_id: GA174957-V1
+  ga_id: GA174957
+  publish_date: '2021-12-24'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174957-V2
+  ga_id: GA174957
+  publish_date: '2022-01-13'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174957-V3
+  ga_id: GA174957
+  publish_date: '2022-06-02'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174957-V4
+  ga_id: GA174957
+  publish_date: '2022-10-19'
+  value: 9952.89
+  reason: Increase in funding
+- ga_version_id: GA174957-V5
+  ga_id: GA174957
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date

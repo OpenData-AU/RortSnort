@@ -1,0 +1,35 @@
+award:
+  ga_id: GA156243
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Innovative Models of Primary Care WNSW
+  sub_program: Innovative Models of Primary Care WNSW
+  category: Health Promotion and Prevention Programs
+  go_id: GO4367
+  selection_process: Demand Driven
+  purpose: Innovative Models Primary Care WNSW
+  approval_date: '2021-02-12'
+  publish_date: '2021-03-16'
+  start_date: '2021-03-15'
+  end_date: '2022-06-30'
+  value: 3448500.0
+  variation_value: 539000.0
+  recipient_name: NSW Rural Doctors Network Ltd
+  recipient_abn: '52081388810'
+  recipient_suburb: HAMILTON
+  recipient_postcode: '2303'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3987500.0
+revisions:
+- ga_version_id: GA156243-V1
+  ga_id: GA156243
+  publish_date: '2022-05-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA156243-V2
+  ga_id: GA156243
+  publish_date: '2023-07-31'
+  value: 539000.0
+  reason: Change to End Date

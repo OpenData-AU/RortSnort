@@ -1,0 +1,30 @@
+award:
+  ga_id: GA224705
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-24'
+  publish_date: '2022-04-01'
+  start_date: '2022-04-01'
+  end_date: '2022-06-30'
+  value: 48640.0
+  variation_value: 1400.0
+  recipient_name: Central and Upper Burnett District Home for the Aged
+  recipient_abn: '38030525380'
+  recipient_suburb: GAYNDAH
+  recipient_postcode: '4625'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 50040.0
+revisions:
+- ga_version_id: GA224705-V1
+  ga_id: GA224705
+  publish_date: '2022-08-05'
+  value: 1400.0
+  reason: Increase in funding

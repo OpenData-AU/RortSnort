@@ -1,0 +1,32 @@
+award:
+  ga_id: GA55132
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-05-17'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-26'
+  end_date: '2020-06-30'
+  value: 37170.44
+  variation_value: -17187.84
+  recipient_name: Latrobe Lifeskills Pty Ltd
+  recipient_abn: '49081868386'
+  recipient_suburb: BUNDOORA
+  recipient_postcode: '3086'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 19982.600000000002
+revisions:
+- ga_version_id: GA55132-V1
+  ga_id: GA55132
+  publish_date: '2020-08-26'
+  value: -17187.84
+  reason: Decrease in funding

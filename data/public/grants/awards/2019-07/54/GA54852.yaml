@@ -1,0 +1,73 @@
+award:
+  ga_id: GA54852
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 15907.06
+  variation_value: 80226.98999999999
+  recipient_name: Central Goldfields Shire Council
+  recipient_abn: '82120379784'
+  recipient_suburb: MARYBOROUGH
+  recipient_postcode: '3465'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 96134.04999999999
+revisions:
+- ga_version_id: GA54852-V1
+  ga_id: GA54852
+  publish_date: '2019-11-18'
+  value: 238.61
+  reason: Increase in funding
+- ga_version_id: GA54852-V2
+  ga_id: GA54852
+  publish_date: '2020-04-20'
+  value: 33054.31
+  reason: Increase in funding
+- ga_version_id: GA54852-V3
+  ga_id: GA54852
+  publish_date: '2020-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54852-V4
+  ga_id: GA54852
+  publish_date: '2021-10-12'
+  value: 2642.55
+  reason: Increase in funding
+- ga_version_id: GA54852-V5
+  ga_id: GA54852
+  publish_date: '2022-03-15'
+  value: 22280.82
+  reason: Increase in funding
+- ga_version_id: GA54852-V6
+  ga_id: GA54852
+  publish_date: '2022-05-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54852-V7
+  ga_id: GA54852
+  publish_date: '2023-05-16'
+  value: 24010.8
+  reason: Increase in funding
+- ga_version_id: GA54852-V8
+  ga_id: GA54852
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54852-V9
+  ga_id: GA54852
+  publish_date: '2024-03-28'
+  value: -2000.1
+  reason: Decrease in funding

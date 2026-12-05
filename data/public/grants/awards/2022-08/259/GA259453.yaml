@@ -1,0 +1,42 @@
+award:
+  ga_id: GA259453
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO5248
+  selection_process: Open Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2022-03-31'
+  publish_date: '2022-08-04'
+  start_date: '2022-07-25'
+  end_date: '2025-06-30'
+  value: 2095500.0
+  variation_value: 2336580.11
+  recipient_name: The Men's Table Limited
+  recipient_abn: '80636420301'
+  recipient_suburb: BANKSIA
+  recipient_postcode: '2216'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4432080.109999999
+revisions:
+- ga_version_id: GA259453-V1
+  ga_id: GA259453
+  publish_date: '2023-06-30'
+  value: 80355.1
+  reason: Increase in funding
+- ga_version_id: GA259453-V2
+  ga_id: GA259453
+  publish_date: '2024-05-02'
+  value: 18106.71
+  reason: Increase in funding
+- ga_version_id: GA259453-V3
+  ga_id: GA259453
+  publish_date: '2025-02-13'
+  value: 2238118.3
+  reason: Change to End Date

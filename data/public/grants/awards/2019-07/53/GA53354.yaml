@@ -1,0 +1,40 @@
+award:
+  ga_id: GA53354
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug CHHP Projects
+  sub_program: Alcohol and Other Drug CHHP Projects
+  category: Addiction and Substance Abuse
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Alcohol and Other Drug CHHP Projects
+  approval_date: '2019-06-11'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-25'
+  end_date: '2022-10-31'
+  value: 6678100.0
+  variation_value: 69767.63
+  recipient_name: The Salvation Army
+  recipient_abn: '57507607457'
+  recipient_suburb: BLACKBURN
+  recipient_postcode: '3130'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6747867.63
+revisions:
+- ga_version_id: GA53354-V1
+  ga_id: GA53354
+  publish_date: '2019-09-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53354-V2
+  ga_id: GA53354
+  publish_date: '2023-07-31'
+  value: 69767.63
+  reason: Increase in funding
+- ga_version_id: GA53354-V3
+  ga_id: GA53354
+  publish_date: '2024-03-28'
+  value: null
+  reason: Change to End Date

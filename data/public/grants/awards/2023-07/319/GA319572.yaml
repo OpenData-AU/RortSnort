@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319572
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NPCP Grants
+  sub_program: National Palliative Care Project Grants
+  category: Palliative Care
+  go_id: GO5952
+  selection_process: Closed Non-Competitive
+  purpose: National Palliative Care Project Grants
+  approval_date: '2023-03-16'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 8700000.0
+  variation_value: null
+  recipient_name: University of Wollongong
+  recipient_abn: '61060567686'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2522'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA319572-V1
+  ga_id: GA319572
+  publish_date: '2026-07-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA319572-V2
+  ga_id: GA319572
+  publish_date: '2026-09-17'
+  value: null
+  reason: Change to End Date

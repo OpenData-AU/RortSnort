@@ -1,0 +1,63 @@
+award:
+  ga_id: GA72731
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-12-23'
+  publish_date: '2020-03-19'
+  start_date: '2020-03-17'
+  end_date: '2020-06-30'
+  value: 33063.36
+  variation_value: 76761.48
+  recipient_name: Biripi Aboriginal Corporation Medical Centre
+  recipient_abn: '11142285716'
+  recipient_suburb: PURFLEET
+  recipient_postcode: '2430'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 109824.84
+revisions:
+- ga_version_id: GA72731-V1
+  ga_id: GA72731
+  publish_date: '2020-04-20'
+  value: 67689.12
+  reason: Increase in funding
+- ga_version_id: GA72731-V2
+  ga_id: GA72731
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72731-V3
+  ga_id: GA72731
+  publish_date: '2020-10-21'
+  value: 322.97
+  reason: Increase in funding
+- ga_version_id: GA72731-V4
+  ga_id: GA72731
+  publish_date: '2022-04-11'
+  value: 34969.57
+  reason: Increase in funding
+- ga_version_id: GA72731-V5
+  ga_id: GA72731
+  publish_date: '2022-06-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72731-V6
+  ga_id: GA72731
+  publish_date: '2022-12-07'
+  value: -26220.18
+  reason: Decrease in funding
+- ga_version_id: GA72731-V7
+  ga_id: GA72731
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date

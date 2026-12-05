@@ -1,0 +1,37 @@
+award:
+  ga_id: GA482033
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 709348.2
+  variation_value: 891237.5
+  recipient_name: Peninsula Health
+  recipient_abn: '52892860159'
+  recipient_suburb: FRANKSTON
+  recipient_postcode: '3199'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1600585.7
+revisions:
+- ga_version_id: GA482033-V1
+  ga_id: GA482033
+  publish_date: '2026-09-10'
+  value: 863394.5
+  reason: Increase in funding
+- ga_version_id: GA482033-V2
+  ga_id: GA482033
+  publish_date: '2026-11-20'
+  value: 27843.0
+  reason: Increase in funding

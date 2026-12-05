@@ -1,0 +1,61 @@
+award:
+  ga_id: GA410864
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Reform of AH Review and PHN Program
+  sub_program: After Hours Activities from 2023 Reform of After Hours Measure
+  category: Public Health Services
+  go_id: GO6337
+  selection_process: Closed Non-Competitive
+  purpose: After Hours policy review and reform of PHN After Hours Program
+  approval_date: '2015-06-25'
+  publish_date: '2025-01-07'
+  start_date: '2015-06-25'
+  end_date: '2022-06-30'
+  value: 5405802.6
+  variation_value: 23214946.37
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: MASCOT
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 28620748.97
+revisions:
+- ga_version_id: GA410864-V1
+  ga_id: GA410864
+  publish_date: '2025-01-07'
+  value: 2702901.3
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA410864-V2
+  ga_id: GA410864
+  publish_date: '2025-01-07'
+  value: 2695038.74
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA410864-V3
+  ga_id: GA410864
+  publish_date: '2025-01-07'
+  value: 2229249.0
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA410864-V4
+  ga_id: GA410864
+  publish_date: '2025-01-07'
+  value: 222924.9
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA410864-V5
+  ga_id: GA410864
+  publish_date: '2025-01-07'
+  value: 1646096.87
+  reason: Variation to add funding
+- ga_version_id: GA410864-V6
+  ga_id: GA410864
+  publish_date: '2025-08-05'
+  value: 13718735.56
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA410864-V7
+  ga_id: GA410864
+  publish_date: '2026-08-19'
+  value: null
+  reason: Change to End Date

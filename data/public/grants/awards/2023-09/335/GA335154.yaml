@@ -1,0 +1,35 @@
+award:
+  ga_id: GA335154
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-08-08'
+  publish_date: '2023-09-14'
+  start_date: '2023-09-11'
+  end_date: '2023-12-31'
+  value: 72466.76
+  variation_value: 3433.8
+  recipient_name: Australian Nursing Home Foundation Limited
+  recipient_abn: '73115456230'
+  recipient_suburb: BURWOOD
+  recipient_postcode: '2134'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 75900.56
+revisions:
+- ga_version_id: GA335154-V1
+  ga_id: GA335154
+  publish_date: '2023-10-03'
+  value: 3433.8
+  reason: Increase in funding
+- ga_version_id: GA335154-V2
+  ga_id: GA335154
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

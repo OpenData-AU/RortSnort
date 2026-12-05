@@ -1,0 +1,40 @@
+award:
+  ga_id: GA572938
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-04-29'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 25812510.68
+  variation_value: -1065371.6800000002
+  recipient_name: Rocky Bay Limited
+  recipient_abn: '66028387386'
+  recipient_suburb: MOSMAN PARK
+  recipient_postcode: '6012'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 24747139.0
+revisions:
+- ga_version_id: GA572938-V1
+  ga_id: GA572938
+  publish_date: '2026-07-23'
+  value: -2109382.62
+  reason: Decrease in funding
+- ga_version_id: GA572938-V2
+  ga_id: GA572938
+  publish_date: '2026-08-19'
+  value: 1038824.21
+  reason: Increase in funding
+- ga_version_id: GA572938-V3
+  ga_id: GA572938
+  publish_date: '2026-11-04'
+  value: 5186.73
+  reason: Increase in funding

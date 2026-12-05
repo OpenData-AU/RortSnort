@@ -1,0 +1,44 @@
+award:
+  ga_id: GA214569
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: An intelligent machine modelling assistant for combinatorial optimisation
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to discover key fundamental technologies for automating
+    assistance to non-expert users in the formulation of mathematical models.  Through
+    automating the modelling of combinatorial optimization problems, this research
+    will generate new knowledge to address the fundamental challenges of automatic
+    mathematical modelling. This intelligent assistant will enable synthesis of new
+    mathematical models through the utilisation of pioneering natural language processing
+    components and novel custom-made machine-readable knowledge bases. The outcome
+    of this research will broaden access to high-quality models by non-expert workforce
+    and alleviate the shortage of expert mathematicians, bringing significant social
+    and economic benefits.
+  approval_date: '2022-01-18'
+  publish_date: '2022-01-20'
+  start_date: '2022-01-18'
+  end_date: '2024-12-31'
+  value: 480000.0
+  variation_value: null
+  recipient_name: Deakin University
+  recipient_abn: '56721584203'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3220
+  total_value: null
+revisions:
+- ga_version_id: GA214569-V1
+  ga_id: GA214569
+  publish_date: '2022-07-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214569-V2
+  ga_id: GA214569
+  publish_date: '2025-02-18'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA23165
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Home Support
+  approval_date: '2016-05-26'
+  publish_date: '2018-10-17'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 133170.57
+  variation_value: 1997.56
+  recipient_name: City of Greater Shepparton
+  recipient_abn: '59835329843'
+  recipient_suburb: SHEPPARTON
+  recipient_postcode: '3630'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 135168.13
+revisions:
+- ga_version_id: GA23165-V1
+  ga_id: GA23165
+  publish_date: '2019-03-29'
+  value: 1997.56
+  reason: Increase in funding

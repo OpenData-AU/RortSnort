@@ -1,0 +1,32 @@
+award:
+  ga_id: GA7417
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2018-05-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 68130.44
+  variation_value: 121633.48
+  recipient_name: Disability Services Australia Limited
+  recipient_abn: '35002507655'
+  recipient_suburb: CONDELL PARK
+  recipient_postcode: '2200'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 189763.91999999998
+revisions:
+- ga_version_id: GA7417-V1
+  ga_id: GA7417
+  publish_date: '2020-08-26'
+  value: 121633.48
+  reason: Change to End Date

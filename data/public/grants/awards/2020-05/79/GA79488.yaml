@@ -1,0 +1,53 @@
+award:
+  ga_id: GA79488
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-02-20'
+  publish_date: '2020-05-25'
+  start_date: '2020-05-19'
+  end_date: '2020-06-30'
+  value: 35134.11
+  variation_value: 142644.47000000003
+  recipient_name: Victorian YMCA Youth and Community Services Inc.
+  recipient_abn: '42858439742'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 177778.58000000002
+revisions:
+- ga_version_id: GA79488-V1
+  ga_id: GA79488
+  publish_date: '2020-06-02'
+  value: 287713.9
+  reason: Increase in funding
+- ga_version_id: GA79488-V2
+  ga_id: GA79488
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA79488-V3
+  ga_id: GA79488
+  publish_date: '2020-10-21'
+  value: 2668.2
+  reason: Increase in funding
+- ga_version_id: GA79488-V4
+  ga_id: GA79488
+  publish_date: '2021-04-15'
+  value: -147737.63
+  reason: Decrease in funding
+- ga_version_id: GA79488-V5
+  ga_id: GA79488
+  publish_date: '2021-05-27'
+  value: null
+  reason: Change to End Date

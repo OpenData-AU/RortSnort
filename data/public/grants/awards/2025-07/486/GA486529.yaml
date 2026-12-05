@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486529
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 54401.29
+  variation_value: 1971.6499999999999
+  recipient_name: Overseas Chinese Association of South Australia Incorporated
+  recipient_abn: '28148318241'
+  recipient_suburb: FINDON
+  recipient_postcode: '5023'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 56372.94
+revisions:
+- ga_version_id: GA486529-V1
+  ga_id: GA486529
+  publish_date: '2026-02-04'
+  value: 1192.62
+  reason: Increase in funding
+- ga_version_id: GA486529-V2
+  ga_id: GA486529
+  publish_date: '2026-11-27'
+  value: 779.03
+  reason: Increase in funding

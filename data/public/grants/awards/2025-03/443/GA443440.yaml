@@ -1,0 +1,36 @@
+award:
+  ga_id: GA443440
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-12'
+  publish_date: '2025-03-25'
+  start_date: '2025-03-13'
+  end_date: '2026-11-30'
+  value: 151247.14
+  variation_value: 219000.0
+  recipient_name: Ma Early Learning Proprietary Limited
+  recipient_abn: '12675797092'
+  recipient_suburb: Summer Hill
+  recipient_postcode: '2130'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 370247.14
+revisions:
+- ga_version_id: GA443440-V1
+  ga_id: GA443440
+  publish_date: '2026-01-15'
+  value: 163000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA443440-V2
+  ga_id: GA443440
+  publish_date: '2026-10-13'
+  value: 56000.0
+  reason: Updates to Maximum Cap values

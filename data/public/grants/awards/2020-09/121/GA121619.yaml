@@ -1,0 +1,54 @@
+award:
+  ga_id: GA121619
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-07-28'
+  publish_date: '2020-09-10'
+  start_date: '2020-07-29'
+  end_date: '2020-09-30'
+  value: 36000000.0
+  variation_value: 33765854.239999995
+  recipient_name: Qantas Group (as represented by Qantas Airways Limited)
+  recipient_abn: '16009661901'
+  recipient_suburb: Mascot
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 69765854.24
+revisions:
+- ga_version_id: GA121619-V1
+  ga_id: GA121619
+  publish_date: '2021-03-11'
+  value: null
+  reason: Change in coverage date to 31 December 2020
+- ga_version_id: GA121619-V2
+  ga_id: GA121619
+  publish_date: '2021-03-11'
+  value: 26986070.81
+  reason: Increased value, changes to activity date and end date
+- ga_version_id: GA121619-V3
+  ga_id: GA121619
+  publish_date: '2021-03-28'
+  value: 5140318.8
+  reason: Increase in grant value
+- ga_version_id: GA121619-V4
+  ga_id: GA121619
+  publish_date: '2021-04-14'
+  value: 1639464.63
+  reason: Increase in funding, amend end date

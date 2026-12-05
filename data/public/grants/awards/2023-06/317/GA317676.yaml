@@ -1,0 +1,41 @@
+award:
+  ga_id: GA317676
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: Non-establishment costs such as communications, branding and evaluation
+    to support implementation of the AMHCs and satellites.
+  approval_date: '2023-03-29'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-27'
+  end_date: '2026-06-30'
+  value: 7774814.81
+  variation_value: 18109003.26
+  recipient_name: North Queensland Primary Healthcare Network Limited
+  recipient_abn: '35605757640'
+  recipient_suburb: CAIRNS
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 25883818.07
+revisions:
+- ga_version_id: GA317676-V1
+  ga_id: GA317676
+  publish_date: '2024-03-18'
+  value: 9179367.74
+  reason: Increase in funding
+- ga_version_id: GA317676-V2
+  ga_id: GA317676
+  publish_date: '2025-06-18'
+  value: 338785.14
+  reason: Increase in funding
+- ga_version_id: GA317676-V3
+  ga_id: GA317676
+  publish_date: '2026-06-25'
+  value: 8590850.38
+  reason: Change to End Date

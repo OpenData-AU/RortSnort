@@ -1,0 +1,31 @@
+award:
+  ga_id: GA476075
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-04'
+  publish_date: '2025-06-10'
+  start_date: '2025-06-10'
+  end_date: '2026-11-30'
+  value: 238000.0
+  variation_value: 24399.36
+  recipient_name: Chipmunks in the Park
+  recipient_abn: '84606834771'
+  recipient_suburb: Lethbridge Park
+  recipient_postcode: '2770'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 262399.36
+revisions:
+- ga_version_id: GA476075-V1
+  ga_id: GA476075
+  publish_date: '2026-02-03'
+  value: 24399.36
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA90703
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Disease Programs
+  sub_program: Chronic Disease Programs
+  category: Indigenous Health
+  go_id: GO3133
+  selection_process: Open Competitive
+  purpose: Chronic Disease Programs
+  approval_date: '2020-03-26'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-18'
+  end_date: '2022-06-30'
+  value: 205274.0
+  variation_value: null
+  recipient_name: University of Southern Queensland
+  recipient_abn: '40234732081'
+  recipient_suburb: TOOWOOMBA
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90703-V1
+  ga_id: GA90703
+  publish_date: '2022-05-16'
+  value: null
+  reason: Change to End Date

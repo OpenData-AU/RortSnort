@@ -1,0 +1,38 @@
+award:
+  ga_id: GA23179
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Care Services
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2018-05-09'
+  publish_date: '2018-10-17'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 38528029.52
+  variation_value: -51568.5
+  recipient_name: Northern Territory of Australia
+  recipient_abn: '84085734992'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 38476461.02
+revisions:
+- ga_version_id: GA23179-V1
+  ga_id: GA23179
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA23179-V2
+  ga_id: GA23179
+  publish_date: '2019-04-16'
+  value: -51568.5
+  reason: Decrease in funding

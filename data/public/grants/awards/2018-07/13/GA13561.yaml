@@ -1,0 +1,38 @@
+award:
+  ga_id: GA13561
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Sexual Health - ISH
+  sub_program: Indigenous Sexual Health
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2018-05-17'
+  publish_date: '2018-07-24'
+  start_date: '2018-06-18'
+  end_date: '2019-06-30'
+  value: 751712.5
+  variation_value: 1503425.0
+  recipient_name: Wuchopperen Health Service Limited
+  recipient_abn: '15010112580'
+  recipient_suburb: MANOORA
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2255137.5
+revisions:
+- ga_version_id: GA13561-V1
+  ga_id: GA13561
+  publish_date: '2019-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13561-V2
+  ga_id: GA13561
+  publish_date: '2019-06-03'
+  value: 1503425.0
+  reason: Increase in funding

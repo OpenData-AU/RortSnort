@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486452
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 249957.44
+  variation_value: -124978.72
+  recipient_name: Bass Coast Health
+  recipient_abn: '86627309026'
+  recipient_suburb: WONTHAGGI
+  recipient_postcode: '3995'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 124978.72
+revisions:
+- ga_version_id: GA486452-V1
+  ga_id: GA486452
+  publish_date: '2026-08-26'
+  value: -124978.72
+  reason: Decrease in funding

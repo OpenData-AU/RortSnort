@@ -1,0 +1,30 @@
+award:
+  ga_id: GA165400
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2019-04-05'
+  publish_date: '2021-05-20'
+  start_date: '2021-05-18'
+  end_date: '2021-06-30'
+  value: 3920.64
+  variation_value: 4267.78
+  recipient_name: Department of Health & Human Services
+  recipient_abn: '74410330756'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8188.42
+revisions:
+- ga_version_id: GA165400-V1
+  ga_id: GA165400
+  publish_date: '2021-06-07'
+  value: 4267.78
+  reason: Increase in funding

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA107051
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 117440.0
+  variation_value: 78560.0
+  recipient_name: The Hellenic Community Benevolent Association Incorporated.
+  recipient_abn: '14509059060'
+  recipient_suburb: DIANELLA
+  recipient_postcode: '6059'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 196000.0
+revisions:
+- ga_version_id: GA107051-V1
+  ga_id: GA107051
+  publish_date: '2020-09-16'
+  value: 9920.0
+  reason: Increase in funding
+- ga_version_id: GA107051-V2
+  ga_id: GA107051
+  publish_date: '2021-03-26'
+  value: 68640.0
+  reason: Increase in funding
+- ga_version_id: GA107051-V3
+  ga_id: GA107051
+  publish_date: '2021-04-08'
+  value: null
+  reason: Change to End Date

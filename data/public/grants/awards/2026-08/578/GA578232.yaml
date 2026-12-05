@@ -1,0 +1,31 @@
+award:
+  ga_id: GA578232
+  uuid: null
+  agency: Department of Education
+  program: ECEC Worker Retention Payment
+  sub_program: Early Childhood Worker Retention Payment (WRP) Year 2
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2026-07-23'
+  publish_date: '2026-08-31'
+  start_date: '2026-08-25'
+  end_date: '2026-11-30'
+  value: 16000.0
+  variation_value: 66000.0
+  recipient_name: LEELC Arncliffe Proprietary Limited
+  recipient_abn: '63678269862'
+  recipient_suburb: Arncliffe
+  recipient_postcode: '2205'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2205
+  total_value: 82000.0
+revisions:
+- ga_version_id: GA578232-V1
+  ga_id: GA578232
+  publish_date: '2026-09-15'
+  value: 66000.0
+  reason: Updates to Maximum Cap values

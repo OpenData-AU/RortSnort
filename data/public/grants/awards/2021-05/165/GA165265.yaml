@@ -1,0 +1,53 @@
+award:
+  ga_id: GA165265
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-08'
+  publish_date: '2021-05-19'
+  start_date: '2021-05-18'
+  end_date: '2022-06-30'
+  value: 1124397.65
+  variation_value: 2280780.42
+  recipient_name: Link Community Transport Inc.
+  recipient_abn: '77816708030'
+  recipient_suburb: THOMASTOWN
+  recipient_postcode: '3074'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3405178.07
+revisions:
+- ga_version_id: GA165265-V1
+  ga_id: GA165265
+  publish_date: '2022-03-15'
+  value: 644465.78
+  reason: Increase in funding
+- ga_version_id: GA165265-V2
+  ga_id: GA165265
+  publish_date: '2022-07-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA165265-V3
+  ga_id: GA165265
+  publish_date: '2023-05-16'
+  value: 804085.82
+  reason: Increase in funding
+- ga_version_id: GA165265-V4
+  ga_id: GA165265
+  publish_date: '2023-06-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA165265-V5
+  ga_id: GA165265
+  publish_date: '2024-05-17'
+  value: 832228.82
+  reason: Change to End Date

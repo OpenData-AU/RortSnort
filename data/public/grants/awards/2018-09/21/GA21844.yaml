@@ -1,0 +1,52 @@
+award:
+  ga_id: GA21844
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-07-01'
+  publish_date: '2018-09-18'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 363594.57
+  variation_value: 704704.6399999999
+  recipient_name: Living My Way Limited
+  recipient_abn: '47110995518'
+  recipient_suburb: MENAI
+  recipient_postcode: '2234'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1068299.21
+revisions:
+- ga_version_id: GA21844-V1
+  ga_id: GA21844
+  publish_date: '2018-12-06'
+  value: 60598.72
+  reason: Increase in funding
+- ga_version_id: GA21844-V2
+  ga_id: GA21844
+  publish_date: '2019-05-24'
+  value: 372684.04
+  reason: Increase in funding
+- ga_version_id: GA21844-V3
+  ga_id: GA21844
+  publish_date: '2019-06-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA21844-V4
+  ga_id: GA21844
+  publish_date: '2020-08-26'
+  value: 382001.16
+  reason: Change to End Date
+- ga_version_id: GA21844-V5
+  ga_id: GA21844
+  publish_date: '2020-09-14'
+  value: -110579.28
+  reason: Decrease in funding

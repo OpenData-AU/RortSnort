@@ -1,0 +1,31 @@
+award:
+  ga_id: GA282094
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Agriculture Biodiversity Stewardship
+  sub_program: Carbon + Biodiversity Pilot (Round 1)
+  category: Farming
+  go_id: GO4757
+  selection_process: Targeted or Restricted Competitive
+  purpose: To undertake plantings for carbon sequestration and biodiversity outcomes
+    and other actions in accordance with the funding agreement.
+  approval_date: '2021-07-13'
+  publish_date: '2023-02-07'
+  start_date: '2022-11-29'
+  end_date: '2047-11-29'
+  value: 23062.0
+  variation_value: -0.5
+  recipient_name: Voyager Estate (WA) Pty Ltd
+  recipient_abn: '85009399446'
+  recipient_suburb: COTTESLOE
+  recipient_postcode: '6911'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6285
+  total_value: 23061.5
+revisions:
+- ga_version_id: GA282094-V1
+  ga_id: GA282094
+  publish_date: '2024-02-21'
+  value: -0.5
+  reason: Fixing a rounding error and project site location update.

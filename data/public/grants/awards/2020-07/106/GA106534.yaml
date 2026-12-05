@@ -1,0 +1,39 @@
+award:
+  ga_id: GA106534
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Making cell and Gene therapy affordablewith a Microbioreactor
+  category: Industry Innovation
+  go_id: GO3669
+  selection_process: Open Competitive
+  purpose: This project will develop an automated microscale bioreactor to manufacture
+    genetically modified cells for use in human cell and gene therapy. Existing large-footprint
+    machines require skilled staff and complicated multi-step procedures, resulting
+    in prohibitively expensive treatment costs, limiting accessibility, e.g. a cure
+    for some cancers with CAR-T cells is possible but available to few, costing up
+    to US$0.5 million. UNSW has developed microfluidic technology for miniaturising
+    and simplifying cell manufacture which reduces cost. Genesys will commercialise
+    this technology and has partnered with CSL, a global leader in biotechnology,
+    to deliver Microbioreactors for its planned treatment centres targeting a range
+    of diseases.
+  approval_date: '2020-06-18'
+  publish_date: '2020-07-31'
+  start_date: '2020-07-31'
+  end_date: '2023-06-30'
+  value: 3300000.0
+  variation_value: null
+  recipient_name: GENESYS ELECTRONICS DESIGN PTY LTD
+  recipient_abn: '62112253424'
+  recipient_suburb: PYMBLE
+  recipient_postcode: '2073'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2073
+  total_value: null
+revisions:
+- ga_version_id: GA106534-V1
+  ga_id: GA106534
+  publish_date: '2023-01-25'
+  value: null
+  reason: Extending end date

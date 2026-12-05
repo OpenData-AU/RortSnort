@@ -1,0 +1,37 @@
+award:
+  ga_id: GA17428
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Community Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-08-01'
+  start_date: '2018-07-01'
+  end_date: '2023-06-30'
+  value: 91300.0
+  variation_value: -56650.0
+  recipient_name: Little Gems Early Learning Centre
+  recipient_abn: '37163864195'
+  recipient_suburb: FAIRFIELD
+  recipient_postcode: '2165'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 34650.0
+revisions:
+- ga_version_id: GA17428-V1
+  ga_id: GA17428
+  publish_date: '2018-11-02'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA17428-V2
+  ga_id: GA17428
+  publish_date: '2019-04-08'
+  value: -56650.0
+  reason: Decrease in funding

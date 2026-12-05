@@ -1,0 +1,40 @@
+award:
+  ga_id: GA206442
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Regional Connectivity Program
+  sub_program: The Regional Connectivity Program (RCP) is a competitive grant opportunity
+    to expand the economic, social and public safety benefits of improved digital
+    connectivity to regional, rural and remote Australian communities
+  category: Broadcasting and Telecommunications
+  go_id: GO4167
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Grantee has been awarded this Grant under the Program to provide new
+    and upgraded mobile voice and data services in regional, rural and remote locations
+    across Australia.
+  approval_date: '2021-05-12'
+  publish_date: '2021-12-21'
+  start_date: '2021-12-03'
+  end_date: '2030-07-31'
+  value: 39760550.0
+  variation_value: 90000.0
+  recipient_name: Telstra Corporation Limited
+  recipient_abn: '33051775556'
+  recipient_suburb: Melbourne
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 39850550.0
+revisions:
+- ga_version_id: GA206442-V1
+  ga_id: GA206442
+  publish_date: '2022-04-06'
+  value: 90000.0
+  reason: Increase funding
+- ga_version_id: GA206442-V2
+  ga_id: GA206442
+  publish_date: '2023-07-06'
+  value: null
+  reason: Extend project end date

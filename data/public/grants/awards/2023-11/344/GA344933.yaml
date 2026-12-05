@@ -1,0 +1,35 @@
+award:
+  ga_id: GA344933
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Fetal Alcohol Spectrum Disorder
+  sub_program: Fetal Alcohol Spectrum Disorder
+  category: Addiction and Substance Abuse
+  go_id: GO6395
+  selection_process: Closed Non-Competitive
+  purpose: Fetal Alcohol Spectrum Disorder
+  approval_date: '2023-09-29'
+  publish_date: '2023-11-20'
+  start_date: '2023-11-15'
+  end_date: '2025-06-30'
+  value: 1540000.0
+  variation_value: 1558480.0
+  recipient_name: National Aboriginal Community Controlled Health Organisation
+  recipient_abn: '89078949710'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3098480.0
+revisions:
+- ga_version_id: GA344933-V1
+  ga_id: GA344933
+  publish_date: '2025-06-26'
+  value: 770000.0
+  reason: Change to End Date
+- ga_version_id: GA344933-V2
+  ga_id: GA344933
+  publish_date: '2026-05-01'
+  value: 788480.0
+  reason: Change to End Date

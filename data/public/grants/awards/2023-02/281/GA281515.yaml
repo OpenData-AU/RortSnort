@@ -1,0 +1,44 @@
+award:
+  ga_id: GA281515
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Feature Learning for High-dimensional Functional Time Series
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop new methods and theories for common features
+    on high-dimensional functional time series observed in empirical applications.
+    The significance includes addressing a key gap in adaptive and efficient feature
+    learning, improving forecasting accuracy and understanding forecasting-driven
+    factors comprehensively for empirical data. Expected outcomes involve advances
+    in big data theory and easy-to-implement algorithms for applied researchers. This
+    project benefits not only advanced manufacturing by finding optimal stopping time
+    for wood panel compression, but also superior forecasting for mortality in demography,
+    climate data in environmental science, asset returns in finance, and electricity
+    consumption in economics.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 353000.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA281515-V1
+  ga_id: GA281515
+  publish_date: '2024-06-24'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281515-V2
+  ga_id: GA281515
+  publish_date: '2026-10-20'
+  value: null
+  reason: Variation to Grant

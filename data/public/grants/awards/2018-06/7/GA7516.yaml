@@ -1,0 +1,43 @@
+award:
+  ga_id: GA7516
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Recreation/Holiday Programs
+  sub_program: Recreation/Holiday Programs
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These aim to facilitate the integration and participation of people with
+    disability in recreation and leisure activities available in the community and
+    may enhance the capacity of mainstream organisations to provide for people with
+    disability.
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 6372.06
+  variation_value: 10632.65
+  recipient_name: Arts Project Australia Inc
+  recipient_abn: '99804795393'
+  recipient_suburb: NORTHCOTE
+  recipient_postcode: '3070'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17004.71
+revisions:
+- ga_version_id: GA7516-V1
+  ga_id: GA7516
+  publish_date: '2019-02-26'
+  value: 5250.69
+  reason: Increase in funding
+- ga_version_id: GA7516-V2
+  ga_id: GA7516
+  publish_date: '2019-03-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA7516-V3
+  ga_id: GA7516
+  publish_date: '2020-08-26'
+  value: 5381.96
+  reason: Change to End Date

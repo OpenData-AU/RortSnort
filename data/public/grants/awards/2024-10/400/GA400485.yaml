@@ -1,0 +1,32 @@
+award:
+  ga_id: GA400485
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO4762
+  selection_process: Closed Non-Competitive
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2024-08-15'
+  publish_date: '2024-10-31'
+  start_date: '2024-10-18'
+  end_date: '2025-10-03'
+  value: 220000.0
+  variation_value: 220000.0
+  recipient_name: National Asthma Council Australia Ltd
+  recipient_abn: '61058044634'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 440000.0
+revisions:
+- ga_version_id: GA400485-V1
+  ga_id: GA400485
+  publish_date: '2025-07-30'
+  value: 220000.0
+  reason: Change to End Date

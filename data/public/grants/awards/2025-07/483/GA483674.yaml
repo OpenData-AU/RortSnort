@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483674
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 430615.15
+  variation_value: -265817.21
+  recipient_name: 179 Napier Street Hostel Association Inc.
+  recipient_abn: '11648685928'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 164797.94
+revisions:
+- ga_version_id: GA483674-V1
+  ga_id: GA483674
+  publish_date: '2026-02-25'
+  value: 9440.19
+  reason: Increase in funding
+- ga_version_id: GA483674-V2
+  ga_id: GA483674
+  publish_date: '2026-08-05'
+  value: -275257.4
+  reason: Decrease in funding

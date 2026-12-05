@@ -1,0 +1,31 @@
+award:
+  ga_id: GA61024
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Community Care
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO1006
+  selection_process: Open Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2019-08-22'
+  publish_date: '2019-11-15'
+  start_date: '2019-11-01'
+  end_date: '2020-08-22'
+  value: 50000.0
+  variation_value: null
+  recipient_name: University of South Australia
+  recipient_abn: '37191313308'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA61024-V1
+  ga_id: GA61024
+  publish_date: '2020-11-09'
+  value: null
+  reason: Change to End Date

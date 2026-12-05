@@ -1,0 +1,35 @@
+award:
+  ga_id: GA365289
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Work Force
+  sub_program: Indigenous Work Force
+  category: Indigenous Health
+  go_id: GO6199
+  selection_process: Closed Non-Competitive
+  purpose: Indigenous Work Force
+  approval_date: '2023-07-01'
+  publish_date: '2024-04-29'
+  start_date: '2024-04-16'
+  end_date: '2025-10-30'
+  value: 165000.0
+  variation_value: 333960.0
+  recipient_name: Indigenous Allied Health Australia Ltd
+  recipient_abn: '42680384985'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 498960.0
+revisions:
+- ga_version_id: GA365289-V1
+  ga_id: GA365289
+  publish_date: '2025-01-14'
+  value: 333960.0
+  reason: Increase in funding
+- ga_version_id: GA365289-V2
+  ga_id: GA365289
+  publish_date: '2025-01-21'
+  value: null
+  reason: Change to End Date

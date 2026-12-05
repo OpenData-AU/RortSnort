@@ -1,0 +1,37 @@
+award:
+  ga_id: GA335
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2018-01-01'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 2042.0
+  variation_value: 5045.78
+  recipient_name: No Strings Attached Theatre of Disability Incorporated
+  recipient_abn: '30433646981'
+  recipient_suburb: STEPNEY
+  recipient_postcode: '5069'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7087.78
+revisions:
+- ga_version_id: GA335-V1
+  ga_id: GA335
+  publish_date: '2018-03-02'
+  value: 2013.26
+  reason: GST
+- ga_version_id: GA335-V2
+  ga_id: GA335
+  publish_date: '2020-08-26'
+  value: 3032.52
+  reason: Change to End Date

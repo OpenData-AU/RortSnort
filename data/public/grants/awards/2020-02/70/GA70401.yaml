@@ -1,0 +1,45 @@
+award:
+  ga_id: GA70401
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Female Facilities & Water Safety Stream
+  sub_program: Female Facilities & Water Safety Stream
+  category: Recreation and Sport
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Sport Infrastructure Grants
+  approval_date: '2019-12-16'
+  publish_date: '2020-02-05'
+  start_date: '2020-01-15'
+  end_date: '2021-04-01'
+  value: 210000.0
+  variation_value: 210000.0
+  recipient_name: Devonport City Council
+  recipient_abn: '47611446016'
+  recipient_suburb: DEVONPORT
+  recipient_postcode: '7310'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 420000.0
+revisions:
+- ga_version_id: GA70401-V1
+  ga_id: GA70401
+  publish_date: '2020-02-06'
+  value: 210000.0
+  reason: Increase in funding
+- ga_version_id: GA70401-V2
+  ga_id: GA70401
+  publish_date: '2020-12-24'
+  value: null
+  reason: Change to end date
+- ga_version_id: GA70401-V3
+  ga_id: GA70401
+  publish_date: '2021-07-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA70401-V4
+  ga_id: GA70401
+  publish_date: '2022-02-04'
+  value: null
+  reason: Change to End Date

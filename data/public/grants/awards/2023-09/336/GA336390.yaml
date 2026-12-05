@@ -1,0 +1,40 @@
+award:
+  ga_id: GA336390
+  uuid: null
+  agency: Department of Defence
+  program: 428.004 - Defence research and policy
+  sub_program: Strategic Policy Grants Program (SPGP)
+  category: Defence
+  go_id: GO4935
+  selection_process: Open Competitive
+  purpose: Deed of variation - GA244953 (Lead Researcher - Professor Peter Dean).
+  approval_date: '2022-03-10'
+  publish_date: '2023-09-28'
+  start_date: '2023-03-24'
+  end_date: '2025-01-31'
+  value: 108350.0
+  variation_value: -9850.0
+  recipient_name: University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: Darlington
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 98500.0
+revisions:
+- ga_version_id: GA336390-V1
+  ga_id: GA336390
+  publish_date: '2024-01-15'
+  value: -9850.0
+  reason: GST amount
+- ga_version_id: GA336390-V2
+  ga_id: GA336390
+  publish_date: '2024-05-31'
+  value: null
+  reason: End date changed
+- ga_version_id: GA336390-V3
+  ga_id: GA336390
+  publish_date: '2024-11-25'
+  value: null
+  reason: Correction to end date

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32079
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 45500.0
+  variation_value: 50956.17
+  recipient_name: Shire of Esperance
+  recipient_abn: '60034434085'
+  recipient_suburb: ESPERANCE
+  recipient_postcode: '6450'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 96456.17
+revisions:
+- ga_version_id: GA32079-V1
+  ga_id: GA32079
+  publish_date: '2020-08-26'
+  value: 9100.0
+  reason: Increase in funding
+- ga_version_id: GA32079-V2
+  ga_id: GA32079
+  publish_date: '2021-04-12'
+  value: 19106.17
+  reason: Increase in funding
+- ga_version_id: GA32079-V3
+  ga_id: GA32079
+  publish_date: '2021-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32079-V4
+  ga_id: GA32079
+  publish_date: '2022-05-04'
+  value: 22750.0
+  reason: Increase in funding
+- ga_version_id: GA32079-V5
+  ga_id: GA32079
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date

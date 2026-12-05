@@ -1,0 +1,49 @@
+award:
+  ga_id: GA127593
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-10-07'
+  publish_date: '2020-10-15'
+  start_date: '2020-10-08'
+  end_date: '2020-12-31'
+  value: 6809.55
+  variation_value: 10672.4
+  recipient_name: Jayrow Helicopters Pty Ltd
+  recipient_abn: '27005001598'
+  recipient_suburb: Mentone
+  recipient_postcode: '3194'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3194
+  total_value: 17481.95
+revisions:
+- ga_version_id: GA127593-V1
+  ga_id: GA127593
+  publish_date: '2020-12-14'
+  value: 7990.45
+  reason: Increase in grant value
+- ga_version_id: GA127593-V2
+  ga_id: GA127593
+  publish_date: '2021-03-12'
+  value: 2682.0
+  reason: Increase to value, extension to end date.
+- ga_version_id: GA127593-V3
+  ga_id: GA127593
+  publish_date: '2021-07-29'
+  value: -0.05
+  reason: Reduce amount, extend date

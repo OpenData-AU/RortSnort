@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487039
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 105549.42
+  variation_value: 3825.38
+  recipient_name: Finncare
+  recipient_abn: '26587653803'
+  recipient_suburb: THORNLANDS
+  recipient_postcode: '4165'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 109374.8
+revisions:
+- ga_version_id: GA487039-V1
+  ga_id: GA487039
+  publish_date: '2026-02-04'
+  value: 2313.91
+  reason: Increase in funding
+- ga_version_id: GA487039-V2
+  ga_id: GA487039
+  publish_date: '2026-11-27'
+  value: 1511.47
+  reason: Increase in funding

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA4988
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 119915.09
+  variation_value: 24702.92
+  recipient_name: Mawarra Centre Inc.
+  recipient_abn: '22394403321'
+  recipient_suburb: WARRAGUL
+  recipient_postcode: '3820'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 144618.01
+revisions:
+- ga_version_id: GA4988-V1
+  ga_id: GA4988
+  publish_date: '2019-03-19'
+  value: 98811.67
+  reason: Increase in funding
+- ga_version_id: GA4988-V2
+  ga_id: GA4988
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA4988-V3
+  ga_id: GA4988
+  publish_date: '2020-08-26'
+  value: -74108.75
+  reason: Decrease in funding

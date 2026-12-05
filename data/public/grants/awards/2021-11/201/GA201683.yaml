@@ -1,0 +1,30 @@
+award:
+  ga_id: GA201683
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHHP and Other 19 20 Budget Measures
+  sub_program: Community Health and Hospital Program and Other 19 20 Budget Measures
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Community Health & Hospitals Program - Primary Care
+  approval_date: '2019-12-17'
+  publish_date: '2021-11-11'
+  start_date: '2021-07-30'
+  end_date: '2022-06-30'
+  value: 440000.0
+  variation_value: null
+  recipient_name: Red Nose Limited
+  recipient_abn: '81462345159'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA201683-V1
+  ga_id: GA201683
+  publish_date: '2023-07-31'
+  value: null
+  reason: Change to End Date

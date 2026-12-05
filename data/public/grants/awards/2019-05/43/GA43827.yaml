@@ -1,0 +1,42 @@
+award:
+  ga_id: GA43827
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Bundanon Trust
+  sub_program: Bundanon Trust 2019-23 Funding Agreement
+  category: Humanities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Bundanon Trust receives Australian Government funding for annual operating
+    costs, capital maintenance and collection preservation costs.
+  approval_date: '2019-03-07'
+  publish_date: '2019-05-15'
+  start_date: '2019-04-26'
+  end_date: '2023-10-31'
+  value: 6027000.0
+  variation_value: 8591000.0
+  recipient_name: Bundanon Trust
+  recipient_abn: '72058829217'
+  recipient_suburb: Illaroo
+  recipient_postcode: '2540'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14618000.0
+revisions:
+- ga_version_id: GA43827-V1
+  ga_id: GA43827
+  publish_date: '2022-07-01'
+  value: 5955000.0
+  reason: Variation to include additional funding.
+- ga_version_id: GA43827-V2
+  ga_id: GA43827
+  publish_date: '2023-01-20'
+  value: 2436000.0
+  reason: Variation for additional funding.
+- ga_version_id: GA43827-V3
+  ga_id: GA43827
+  publish_date: '2023-06-27'
+  value: 200000.0
+  reason: Variation for approved additional funds.

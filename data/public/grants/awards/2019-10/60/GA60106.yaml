@@ -1,0 +1,50 @@
+award:
+  ga_id: GA60106
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-21'
+  end_date: '2020-06-30'
+  value: 185842.8
+  variation_value: 94315.23000000001
+  recipient_name: Northside Community Service Limited
+  recipient_abn: '81090394261'
+  recipient_suburb: DICKSON
+  recipient_postcode: '2602'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 280158.03
+revisions:
+- ga_version_id: GA60106-V1
+  ga_id: GA60106
+  publish_date: '2020-05-07'
+  value: 380467.6
+  reason: Increase in funding
+- ga_version_id: GA60106-V2
+  ga_id: GA60106
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60106-V3
+  ga_id: GA60106
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA60106-V4
+  ga_id: GA60106
+  publish_date: '2020-11-11'
+  value: -286153.47
+  reason: Decrease in funding
+- ga_version_id: GA60106-V5
+  ga_id: GA60106
+  publish_date: '2020-12-01'
+  value: null
+  reason: Change to End Date

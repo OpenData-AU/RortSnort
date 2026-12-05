@@ -1,0 +1,53 @@
+award:
+  ga_id: GA55036
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 10742.79
+  variation_value: 24411.05
+  recipient_name: Australian Vietnamese Women's Association Inc.
+  recipient_abn: '69724826405'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 35153.84
+revisions:
+- ga_version_id: GA55036-V1
+  ga_id: GA55036
+  publish_date: '2019-11-01'
+  value: 161.14
+  reason: Increase in funding
+- ga_version_id: GA55036-V2
+  ga_id: GA55036
+  publish_date: '2020-04-20'
+  value: 11067.48
+  reason: Increase in funding
+- ga_version_id: GA55036-V3
+  ga_id: GA55036
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55036-V4
+  ga_id: GA55036
+  publish_date: '2021-01-28'
+  value: 13182.43
+  reason: Increase in funding
+- ga_version_id: GA55036-V5
+  ga_id: GA55036
+  publish_date: '2021-03-05'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA90408
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NPCP Grants
+  sub_program: National Palliative Care Project Grants
+  category: Palliative Care
+  go_id: GO1995
+  selection_process: Open Competitive
+  purpose: National Palliative Care Project Grants
+  approval_date: '2019-12-16'
+  publish_date: '2020-07-03'
+  start_date: '2020-07-01'
+  end_date: '2023-06-30'
+  value: 1195455.8
+  variation_value: null
+  recipient_name: St. Vincent's Hospital (Melbourne) Limited
+  recipient_abn: '22052110755'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90408-V1
+  ga_id: GA90408
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date

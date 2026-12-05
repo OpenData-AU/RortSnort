@@ -1,0 +1,42 @@
+award:
+  ga_id: GA21251
+  uuid: null
+  agency: Department of Social Services
+  program: Online Education Resource
+  sub_program: Online Education Resource
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Online Education Resource will provide carers with information to increase
+    their knowledge and skills and help improve their overall health and wellbeing.
+    The resources will be available nationally on the Carer Gateway website.
+  approval_date: '2018-04-24'
+  publish_date: '2018-09-04'
+  start_date: '2018-07-02'
+  end_date: '2019-06-30'
+  value: 600000.01
+  variation_value: null
+  recipient_name: Carers Australia Limited
+  recipient_abn: '12231938308'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA21251-V1
+  ga_id: GA21251
+  publish_date: '2018-12-24'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA21251-V2
+  ga_id: GA21251
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA21251-V3
+  ga_id: GA21251
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

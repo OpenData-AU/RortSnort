@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486509
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 503956.51
+  variation_value: -419896.58
+  recipient_name: Forbes and District Meals on Wheels Association Inc
+  recipient_abn: '39891609952'
+  recipient_suburb: FORBES
+  recipient_postcode: '2871'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 84059.93
+revisions:
+- ga_version_id: GA486509-V1
+  ga_id: GA486509
+  publish_date: '2025-11-03'
+  value: -419896.58
+  reason: Decrease in funding

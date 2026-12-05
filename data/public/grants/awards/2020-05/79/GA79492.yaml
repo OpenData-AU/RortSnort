@@ -1,0 +1,45 @@
+award:
+  ga_id: GA79492
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Family Violence Training and Pilot
+  sub_program: Family Violence Training and Pilot
+  category: Public Health Services
+  go_id: GO3420
+  selection_process: Targeted or Restricted Competitive
+  purpose: Health Information Access & Counsel
+  approval_date: '2020-03-13'
+  publish_date: '2020-05-25'
+  start_date: '2020-05-22'
+  end_date: '2022-06-30'
+  value: 688645.1
+  variation_value: 792000.0
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: ASHFIELD
+  recipient_postcode: '2131'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1480645.1
+revisions:
+- ga_version_id: GA79492-V1
+  ga_id: GA79492
+  publish_date: '2022-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA79492-V2
+  ga_id: GA79492
+  publish_date: '2022-11-09'
+  value: 792000.0
+  reason: Increase in funding
+- ga_version_id: GA79492-V3
+  ga_id: GA79492
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA79492-V4
+  ga_id: GA79492
+  publish_date: '2025-06-18'
+  value: null
+  reason: Change to End Date

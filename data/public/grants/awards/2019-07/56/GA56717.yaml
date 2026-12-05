@@ -1,0 +1,40 @@
+award:
+  ga_id: GA56717
+  uuid: null
+  agency: Attorney-General's Department
+  program: Payments for Grants to Australian Orgs
+  sub_program: Payments for grants to Australian organisations
+  category: Social Justice
+  go_id: GO140
+  selection_process: Targeted or Restricted Competitive
+  purpose: Payments for grants to Australian organisations
+  approval_date: '2019-06-23'
+  publish_date: '2019-07-30'
+  start_date: '2019-07-16'
+  end_date: '2024-06-30'
+  value: 2064106.0
+  variation_value: 1222973.43
+  recipient_name: Australian Red Cross
+  recipient_abn: '50169561394'
+  recipient_suburb: DOCKLANDS
+  recipient_postcode: '3008'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3287079.4299999997
+revisions:
+- ga_version_id: GA56717-V1
+  ga_id: GA56717
+  publish_date: '2024-07-16'
+  value: 344274.0
+  reason: To extend grant by additional year.
+- ga_version_id: GA56717-V2
+  ga_id: GA56717
+  publish_date: '2026-06-24'
+  value: 590745.21
+  reason: Extend time and funds
+- ga_version_id: GA56717-V3
+  ga_id: GA56717
+  publish_date: '2026-11-20'
+  value: 287954.22
+  reason: Amending value to match Agreement

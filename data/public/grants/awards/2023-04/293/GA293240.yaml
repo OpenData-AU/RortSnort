@@ -1,0 +1,45 @@
+award:
+  ga_id: GA293240
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO6043
+  selection_process: Closed Non-Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2023-02-28'
+  publish_date: '2023-04-04'
+  start_date: '2023-03-30'
+  end_date: '2025-06-30'
+  value: 14685000.0
+  variation_value: 836000.0
+  recipient_name: Yadu Health Aboriginal Corporation
+  recipient_abn: '92498922417'
+  recipient_suburb: CEDUNA
+  recipient_postcode: '5690'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15521000.0
+revisions:
+- ga_version_id: GA293240-V1
+  ga_id: GA293240
+  publish_date: '2023-10-03'
+  value: 220000.0
+  reason: Increase in funding
+- ga_version_id: GA293240-V2
+  ga_id: GA293240
+  publish_date: '2024-03-28'
+  value: 616000.0
+  reason: Increase in funding
+- ga_version_id: GA293240-V3
+  ga_id: GA293240
+  publish_date: '2024-09-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA293240-V4
+  ga_id: GA293240
+  publish_date: '2026-03-12'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA160867
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPT - College Led Training
+  sub_program: AGPT - College Led Training
+  category: Public Health Services
+  go_id: GO4577
+  selection_process: One-off/Ad hoc
+  purpose: A postgraduate vocational training program for registrars wanting to pursue
+    a career in General Practice in Australia.
+  approval_date: '2021-01-15'
+  publish_date: '2021-04-20'
+  start_date: '2021-04-19'
+  end_date: '2024-12-31'
+  value: 53395505.9
+  variation_value: 25223429.0
+  recipient_name: Australian College of Rural and Remote Medicine
+  recipient_abn: '12078081848'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 78618934.9
+revisions:
+- ga_version_id: GA160867-V1
+  ga_id: GA160867
+  publish_date: '2024-09-20'
+  value: 25223429.0
+  reason: Increase in funding
+- ga_version_id: GA160867-V2
+  ga_id: GA160867
+  publish_date: '2024-11-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA160867-V3
+  ga_id: GA160867
+  publish_date: '2026-04-14'
+  value: null
+  reason: Change to End Date

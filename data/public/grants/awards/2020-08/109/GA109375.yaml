@@ -1,0 +1,50 @@
+award:
+  ga_id: GA109375
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 29120.0
+  variation_value: 13400.0
+  recipient_name: H1 Healthcare Pty Ltd
+  recipient_abn: '40166931620'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 42520.0
+revisions:
+- ga_version_id: GA109375-V1
+  ga_id: GA109375
+  publish_date: '2020-09-16'
+  value: 1920.0
+  reason: Increase in funding
+- ga_version_id: GA109375-V2
+  ga_id: GA109375
+  publish_date: '2021-02-11'
+  value: 16480.0
+  reason: Increase in funding
+- ga_version_id: GA109375-V3
+  ga_id: GA109375
+  publish_date: '2021-03-04'
+  value: -16480.0
+  reason: Decrease in funding
+- ga_version_id: GA109375-V4
+  ga_id: GA109375
+  publish_date: '2021-03-26'
+  value: 11480.0
+  reason: Increase in funding
+- ga_version_id: GA109375-V5
+  ga_id: GA109375
+  publish_date: '2021-04-13'
+  value: null
+  reason: Change to End Date

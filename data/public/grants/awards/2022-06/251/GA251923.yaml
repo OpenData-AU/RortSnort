@@ -1,0 +1,32 @@
+award:
+  ga_id: GA251923
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-06-06'
+  publish_date: '2022-06-22'
+  start_date: '2022-06-06'
+  end_date: '2025-08-30'
+  value: 108020.0
+  variation_value: -9820.0
+  recipient_name: EMU BOTTOM PTY. LTD.
+  recipient_abn: '92004901008'
+  recipient_suburb: Sunbury
+  recipient_postcode: '3429'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3429
+  total_value: 98200.0
+revisions:
+- ga_version_id: GA251923-V1
+  ga_id: GA251923
+  publish_date: '2022-08-11'
+  value: -9820.0
+  reason: Remove GST from Grant Value

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA504856
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-04-24'
+  publish_date: '2025-08-29'
+  start_date: '2025-08-28'
+  end_date: '2026-11-30'
+  value: 208265.59
+  variation_value: 39000.0
+  recipient_name: THE GAP PLAY AND LEARN CENTRE
+  recipient_abn: '92626186954'
+  recipient_suburb: Brisbane City
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 247265.59
+revisions:
+- ga_version_id: GA504856-V1
+  ga_id: GA504856
+  publish_date: '2026-09-30'
+  value: 39000.0
+  reason: Updates to Maximum Cap values

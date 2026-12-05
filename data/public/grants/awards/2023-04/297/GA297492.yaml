@@ -1,0 +1,36 @@
+award:
+  ga_id: GA297492
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-02-08'
+  publish_date: '2023-04-24'
+  start_date: '2023-04-18'
+  end_date: '2023-06-30'
+  value: 17485.72
+  variation_value: 18599.99
+  recipient_name: Bundaleer Care Operations Limited
+  recipient_abn: '36659413297'
+  recipient_suburb: WAUCHOPE
+  recipient_postcode: '2446'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 36085.71000000001
+revisions:
+- ga_version_id: GA297492-V1
+  ga_id: GA297492
+  publish_date: '2023-10-03'
+  value: 18599.99
+  reason: Increase in funding
+- ga_version_id: GA297492-V2
+  ga_id: GA297492
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

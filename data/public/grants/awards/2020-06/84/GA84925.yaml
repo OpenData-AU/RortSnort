@@ -1,0 +1,35 @@
+award:
+  ga_id: GA84925
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Support - Alcohol & Drug Abuse Treatment
+  sub_program: Support - Alcohol & Drug Abuse Treatment
+  category: Addiction and Substance Abuse
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Support - Alcohol & Drug Abuse Treatment
+  approval_date: '2020-01-01'
+  publish_date: '2020-06-18'
+  start_date: '2020-06-16'
+  end_date: '2021-06-30'
+  value: 142560.0
+  variation_value: null
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: ASHFIELD
+  recipient_postcode: '2131'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA84925-V1
+  ga_id: GA84925
+  publish_date: '2021-04-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA84925-V2
+  ga_id: GA84925
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date

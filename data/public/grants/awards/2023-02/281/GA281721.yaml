@@ -1,0 +1,43 @@
+award:
+  ga_id: GA281721
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Development of a novel best approximation theory with applications
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: The aim of this project is to develop an innovative best approximation
+    theory for complex fractional boundary value problems with discontinuities and
+    with no compactness, and then apply the theory to study two classes of complex
+    partial differential equation boundary value problems with industrial applications.
+    The work will lead to the development of a new theory and a suite of innovative
+    analytical and computational methods for solving a wide range of nonlinear problems
+    with singularities and non-local properties. The expected outcomes of the project
+    will significantly advance our methods for the modelling and control of many industrial
+    systems and processes.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 390000.0
+  variation_value: null
+  recipient_name: Curtin University
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6102
+  total_value: null
+revisions:
+- ga_version_id: GA281721-V1
+  ga_id: GA281721
+  publish_date: '2024-03-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281721-V2
+  ga_id: GA281721
+  publish_date: '2026-05-26'
+  value: null
+  reason: Variation to Grant

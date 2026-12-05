@@ -1,0 +1,42 @@
+award:
+  ga_id: GA59873
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Investigator
+  sub_program: Quantitative Genomics of Common Disease
+  category: Medical Research
+  go_id: GO1990
+  selection_process: Targeted or Restricted Competitive
+  purpose: Both genetic and environmental factors increase risk of common disease.
+    We all carry DNA risk variants for each common disease, but people most susceptible
+    carry a higher burden. Identification of, and understanding these DNA risk variants,
+    will lead to new treatments. In the short term, genetic risk prediction may help
+    population stratification useful in public health screening strategies and earlier
+    diagnosis. New methods and approaches are needed to fulfil these goals.
+  approval_date: '2019-07-31'
+  publish_date: '2019-10-22'
+  start_date: '2020-01-01'
+  end_date: '2024-12-31'
+  value: 2401595.0
+  variation_value: null
+  recipient_name: University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: St Lucia
+  recipient_postcode: '4072'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA59873-V1
+  ga_id: GA59873
+  publish_date: '2024-12-02'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy
+- ga_version_id: GA59873-V2
+  ga_id: GA59873
+  publish_date: '2025-08-04'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

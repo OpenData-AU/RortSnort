@@ -1,0 +1,37 @@
+award:
+  ga_id: GA363
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 17246.36
+  variation_value: 29266.13
+  recipient_name: Access Recreation Inc
+  recipient_abn: '58616549788'
+  recipient_suburb: WEST ROCKHAMPTON
+  recipient_postcode: '4700'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 46512.490000000005
+revisions:
+- ga_version_id: GA363-V1
+  ga_id: GA363
+  publish_date: '2018-03-02'
+  value: 2173.89
+  reason: GST
+- ga_version_id: GA363-V2
+  ga_id: GA363
+  publish_date: '2020-08-26'
+  value: 27092.24
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA213324
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The project is the construction of ground-based infrastructure for
+    a Satellite-Based Augmentation System (SBAS).
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To improve the safety for regional carriers who fly turboprop and smaller
+    aircraft, using the Lismore Regional Airport, to facilitate the development of
+    a local pilot training school and of new industries based on the increased usage
+    of the airport.
+  approval_date: '2021-06-18'
+  publish_date: '2022-01-11'
+  start_date: '2021-12-16'
+  end_date: '2024-08-24'
+  value: 4470000.0
+  variation_value: 920000.0
+  recipient_name: Lismore City Council
+  recipient_abn: '60080932837'
+  recipient_suburb: Lismore
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2480
+  total_value: 5390000.0
+revisions:
+- ga_version_id: GA213324-V1
+  ga_id: GA213324
+  publish_date: '2025-11-05'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA213324-V2
+  ga_id: GA213324
+  publish_date: '2025-12-22'
+  value: 920000.0
+  reason: Extend grant end date and change award value.

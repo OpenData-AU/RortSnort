@@ -1,0 +1,35 @@
+award:
+  ga_id: GA237342
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-17'
+  start_date: '2022-05-12'
+  end_date: '2022-06-30'
+  value: 16560.0
+  variation_value: 27040.0
+  recipient_name: ISS Facility Services Australia Limited
+  recipient_abn: '87001827041'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 43600.0
+revisions:
+- ga_version_id: GA237342-V1
+  ga_id: GA237342
+  publish_date: '2022-08-31'
+  value: 27040.0
+  reason: Increase in funding
+- ga_version_id: GA237342-V2
+  ga_id: GA237342
+  publish_date: '2022-10-10'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA368477
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Investment in Rural Medical Training
+  sub_program: Increasing rural medical schools and Commonwealth supported medical
+    places
+  category: Health Promotion and Prevention Programs
+  go_id: GO6321
+  selection_process: Targeted or Restricted Competitive
+  purpose: Funding for the establishment of up to eight additional rural medical school
+    campuses to support an increase in rural medical Commonwealth supported places
+  approval_date: '2024-01-29'
+  publish_date: '2024-05-14'
+  start_date: '2024-05-10'
+  end_date: '2026-06-30'
+  value: 4456200.21
+  variation_value: 98961.21
+  recipient_name: University of Wollongong
+  recipient_abn: '61060567686'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2522'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4555161.42
+revisions:
+- ga_version_id: GA368477-V1
+  ga_id: GA368477
+  publish_date: '2026-02-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA368477-V2
+  ga_id: GA368477
+  publish_date: '2026-05-27'
+  value: 98961.21
+  reason: Increase in funding

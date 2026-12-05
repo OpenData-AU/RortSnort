@@ -1,0 +1,35 @@
+award:
+  ga_id: GA224649
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-24'
+  publish_date: '2022-04-01'
+  start_date: '2022-04-01'
+  end_date: '2022-06-30'
+  value: 120800.0
+  variation_value: 4560.0
+  recipient_name: Shire of Wanneroo Aged Persons' Homes Trust (Inc.)
+  recipient_abn: '85599875887'
+  recipient_suburb: WANNEROO
+  recipient_postcode: '6065'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 125360.0
+revisions:
+- ga_version_id: GA224649-V1
+  ga_id: GA224649
+  publish_date: '2022-08-05'
+  value: 4560.0
+  reason: Increase in funding
+- ga_version_id: GA224649-V2
+  ga_id: GA224649
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

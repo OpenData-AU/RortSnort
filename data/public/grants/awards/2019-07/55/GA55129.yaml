@@ -1,0 +1,35 @@
+award:
+  ga_id: GA55129
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Interface
+  sub_program: Psychosocial Program Support
+  category: Mental Health
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Psychosocial Support Interface
+  approval_date: '2019-03-20'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-25'
+  end_date: '2020-06-30'
+  value: 409516.31
+  variation_value: 125302.76
+  recipient_name: Brisbane South PHN LTD
+  recipient_abn: '53151707765'
+  recipient_suburb: EIGHT MILE PLAINS
+  recipient_postcode: '4113'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 534819.07
+revisions:
+- ga_version_id: GA55129-V1
+  ga_id: GA55129
+  publish_date: '2020-11-09'
+  value: 125302.76
+  reason: Increase in funding
+- ga_version_id: GA55129-V2
+  ga_id: GA55129
+  publish_date: '2021-01-20'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA33235
+  uuid: null
+  agency: Department of Defence
+  program: New Air Combat Capability - Industry Support Program
+  sub_program: New Air Combat Capability - Industry Grant
+  category: Defence
+  go_id: GO601
+  selection_process: Open Competitive
+  purpose: Joint Strike Fighter Precision Machining Capability Enhancement.
+  approval_date: '2018-10-15'
+  publish_date: '2019-02-06'
+  start_date: '2018-11-14'
+  end_date: '2019-12-31'
+  value: 1100000.0
+  variation_value: null
+  recipient_name: Nu Metric Manufacturing Pty Ltd (t/a Axiom Precision Manufacturing)
+  recipient_abn: '69008078626'
+  recipient_suburb: Wingfield
+  recipient_postcode: '5013'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA33235-V1
+  ga_id: GA33235
+  publish_date: '2020-05-15'
+  value: null
+  reason: Variation dates

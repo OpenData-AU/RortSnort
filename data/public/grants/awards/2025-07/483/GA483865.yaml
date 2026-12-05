@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483865
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 993823.84
+  variation_value: 36018.71
+  recipient_name: South West Healthcare
+  recipient_abn: '41189754233'
+  recipient_suburb: WARRNAMBOOL
+  recipient_postcode: '3280'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1029842.5499999999
+revisions:
+- ga_version_id: GA483865-V1
+  ga_id: GA483865
+  publish_date: '2026-02-04'
+  value: 21787.13
+  reason: Increase in funding
+- ga_version_id: GA483865-V2
+  ga_id: GA483865
+  publish_date: '2026-11-27'
+  value: 14231.58
+  reason: Increase in funding

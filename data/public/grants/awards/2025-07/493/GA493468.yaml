@@ -1,0 +1,41 @@
+award:
+  ga_id: GA493468
+  uuid: null
+  agency: Office of National Intelligence
+  program: National Intelligence Discovery Grants (NIDG)
+  sub_program: Enabling Secure Flow of Confidential and Classified Data in AI Systems
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7246
+  selection_process: Targeted or Restricted Competitive
+  purpose: Integration of Artificial Intelligence (AI) with traditional databases
+    has the potential to streamline and enhance access to information within an organisation.
+    However, such systems pose new security threats to organisations where sensitive
+    data has access policies and clearance levels attached to it. Since AI systems
+    are not designed with sophisticated access control policies in mind, classified
+    information can be easily revealed in the wrong security context. This project
+    aims to address this gap with advanced methods that build on security, machine
+    learning and database access control algorithms. Expected outcomes include AI
+    systems that are compliant with security clearance levels and policies on the
+    data they use. The project benefits include secure AI adoption within government
+    and defence settings, positioning Australia as a leader in AI-driven intelligence
+    solutions.
+  approval_date: '2025-07-14'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-14'
+  end_date: '2028-06-30'
+  value: 659390.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA493468-V1
+  ga_id: GA493468
+  publish_date: '2025-09-30'
+  value: null
+  reason: Variation to Grant

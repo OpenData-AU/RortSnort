@@ -1,0 +1,30 @@
+award:
+  ga_id: GA32241
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 57750.0
+  variation_value: -11550.0
+  recipient_name: Community Links Wollondilly Incorporated
+  recipient_abn: '12289335800'
+  recipient_suburb: TAHMOOR
+  recipient_postcode: '2573'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 46200.0
+revisions:
+- ga_version_id: GA32241-V1
+  ga_id: GA32241
+  publish_date: '2020-08-26'
+  value: -11550.0
+  reason: Decrease in funding

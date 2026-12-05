@@ -1,0 +1,33 @@
+award:
+  ga_id: GA7524
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-01-16'
+  publish_date: '2018-06-22'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 153808.34
+  variation_value: 274597.29
+  recipient_name: Eurella Community Services Incorporated
+  recipient_abn: '12900448879'
+  recipient_suburb: BURWOOD
+  recipient_postcode: '2134'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 428405.63
+revisions:
+- ga_version_id: GA7524-V1
+  ga_id: GA7524
+  publish_date: '2020-08-26'
+  value: 274597.29
+  reason: Change to End Date

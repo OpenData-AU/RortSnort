@@ -1,0 +1,39 @@
+award:
+  ga_id: GA215456
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Damage Detection and Quantification using Infrastructure Digital Twins
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4564
+  selection_process: Targeted or Restricted Competitive
+  purpose: Structural health monitoring is vital for infrastructure assets management
+    as early detection of structural conditions is key to both safety and ongoing
+    maintenance. This project combines computer vision, vibration tests, finite element
+    modelling and deep learning technologies to develop an efficient structural health
+    monitoring system. Digital twins created from images taken by cameras or UAVs
+    will be correlated through deep learning with structural conditions and load-carrying
+    capacities obtained from vibration tests and finite element model analysis for
+    efficient structural damage detection and quantification. The project will lead
+    to effective structural health monitoring and enhance structural safety and reduce
+    maintenance costs.
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-06-30'
+  value: 290831.0
+  variation_value: null
+  recipient_name: Curtin University
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6102
+  total_value: null
+revisions:
+- ga_version_id: GA215456-V1
+  ga_id: GA215456
+  publish_date: '2024-11-05'
+  value: null
+  reason: Variation to Grant

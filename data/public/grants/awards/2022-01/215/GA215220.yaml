@@ -1,0 +1,43 @@
+award:
+  ga_id: GA215220
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Tackling the computational bottleneck in precision particle physics
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to deliver a breakthrough technique in theoretical-computational
+    particle physics, with significant potential for high-precision applications.
+    The project targets some of the most advanced and resource-intensive calculations
+    in particle physics, which are widely used but currently limited by extremely
+    high computational resource requirements. This project expects to develop a novel
+    approach that will vastly reduce the computational complexity while at the same
+    time improving their accuracy relative to the current global state of the art.
+    Expected outcomes include the new methodology itself as well as a full-fledged
+    and open-access simulation code based on it, which should be highly efficient.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 386000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA215220-V1
+  ga_id: GA215220
+  publish_date: '2023-07-24'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215220-V2
+  ga_id: GA215220
+  publish_date: '2025-03-18'
+  value: null
+  reason: Variation to Grant

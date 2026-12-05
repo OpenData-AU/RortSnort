@@ -1,0 +1,31 @@
+award:
+  ga_id: GA243360
+  uuid: null
+  agency: Department of Social Services
+  program: Problem Gambling
+  sub_program: Problem Gambling
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To offer targeted assistance for the delivery of financial counselling
+    to support people affected by problem gambling.
+  approval_date: '2022-04-21'
+  publish_date: '2022-06-02'
+  start_date: '2022-06-01'
+  end_date: '2023-06-30'
+  value: 185829.05
+  variation_value: 11451.44
+  recipient_name: Anglicare NSW South, NSW West and ACT
+  recipient_abn: '69198255076'
+  recipient_suburb: CIVIC
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 197280.49
+revisions:
+- ga_version_id: GA243360-V1
+  ga_id: GA243360
+  publish_date: '2023-02-23'
+  value: 11451.44
+  reason: Increase in funding

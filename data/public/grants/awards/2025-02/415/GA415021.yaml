@@ -1,0 +1,35 @@
+award:
+  ga_id: GA415021
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2025-01-01'
+  publish_date: '2025-02-05'
+  start_date: '2025-02-03'
+  end_date: '2026-06-30'
+  value: 609058.51
+  variation_value: 5099.39
+  recipient_name: Interchange Incorporated
+  recipient_abn: '94378383723'
+  recipient_suburb: CLOVERDALE
+  recipient_postcode: '6105'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 614157.9
+revisions:
+- ga_version_id: GA415021-V1
+  ga_id: GA415021
+  publish_date: '2025-11-03'
+  value: 11478.42
+  reason: Increase in funding
+- ga_version_id: GA415021-V2
+  ga_id: GA415021
+  publish_date: '2026-03-25'
+  value: -6379.03
+  reason: Decrease in funding

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109563
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 5280.0
+  variation_value: 2640.0
+  recipient_name: Shire of Wagin
+  recipient_abn: '84132233744'
+  recipient_suburb: WAGIN
+  recipient_postcode: '6315'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7920.0
+revisions:
+- ga_version_id: GA109563-V1
+  ga_id: GA109563
+  publish_date: '2021-02-11'
+  value: 2640.0
+  reason: Increase in funding
+- ga_version_id: GA109563-V2
+  ga_id: GA109563
+  publish_date: '2021-03-01'
+  value: null
+  reason: Change to End Date

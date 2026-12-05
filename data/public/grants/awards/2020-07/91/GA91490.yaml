@@ -1,0 +1,53 @@
+award:
+  ga_id: GA91490
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Appeals
+  sub_program: NDIS Appeals
+  category: Services for People with Disabilities
+  go_id: GO5261
+  selection_process: Closed Non-Competitive
+  purpose: The NDIS Appeals (previously known as External Merits - Support Component)
+    provides funding for support services to assist applicants in navigating the process
+    of Administrative Appeals Tribunal review of National Disability Insurance Agency
+    decision
+  approval_date: '2020-03-14'
+  publish_date: '2020-07-06'
+  start_date: '2020-07-03'
+  end_date: '2022-06-30'
+  value: 146665.2
+  variation_value: 56791.26
+  recipient_name: Disability Rights Advocacy Service Incorporated
+  recipient_abn: '42728185532'
+  recipient_suburb: BROOKLYN PARK
+  recipient_postcode: '5032'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 203456.46000000002
+revisions:
+- ga_version_id: GA91490-V1
+  ga_id: GA91490
+  publish_date: '2020-10-23'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA91490-V2
+  ga_id: GA91490
+  publish_date: '2020-11-27'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA91490-V3
+  ga_id: GA91490
+  publish_date: '2021-05-26'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA91490-V4
+  ga_id: GA91490
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA91490-V5
+  ga_id: GA91490
+  publish_date: '2022-03-23'
+  value: 56791.26
+  reason: Increase in funding

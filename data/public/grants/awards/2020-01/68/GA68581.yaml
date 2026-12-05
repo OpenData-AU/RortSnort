@@ -1,0 +1,49 @@
+award:
+  ga_id: GA68581
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Fairness aware data mining for discrimination free decision-making
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop data mining methods to detect algorithmic
+    discriminations and to build fair decision models. It expects to provide techniques
+    for regulatory organisations to detect discriminations in algorithmic decisions,
+    and for various companies and organisations to build fair decision systems. Expected
+    outcomes are novel and accurate methods for discrimination detection, practical
+    and versatile techniques for fair decision model building, and improved understanding
+    of the relationships between privacy preservation and discrimination prevention
+    to enable new techniques to achieve both goals. The developed techniques enable
+    society to tackle ethical challenges in the big data era where many decisions
+    are analytics based.
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 360000.0
+  variation_value: null
+  recipient_name: University of South Australia
+  recipient_abn: '37191313308'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA68581-V1
+  ga_id: GA68581
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68581-V2
+  ga_id: GA68581
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68581-V3
+  ga_id: GA68581
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA507924
+  uuid: null
+  agency: Department of Social Services
+  program: Food Relief
+  sub_program: Food Relief
+  category: Social Inclusion
+  go_id: GO7250
+  selection_process: Open Competitive
+  purpose: The Food Relief program aims to increase Commonwealth-funded Emergency
+    Relief providers' access to a cost-effective supply of food and material aid,
+    for provision to eligible clients experiencing financial crisis.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2030-09-30'
+  value: 4675000.0
+  variation_value: 1132738.75
+  recipient_name: SecondBite
+  recipient_abn: '66116251613'
+  recipient_suburb: HEIDELBERG WEST
+  recipient_postcode: '3081'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5807738.75
+revisions:
+- ga_version_id: GA507924-V1
+  ga_id: GA507924
+  publish_date: '2026-01-21'
+  value: 550000.0
+  reason: Increase in funding
+- ga_version_id: GA507924-V2
+  ga_id: GA507924
+  publish_date: '2026-09-25'
+  value: 115238.75
+  reason: Increase in funding
+- ga_version_id: GA507924-V3
+  ga_id: GA507924
+  publish_date: '2026-10-28'
+  value: 467500.0
+  reason: Increase in funding

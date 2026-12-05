@@ -1,0 +1,35 @@
+award:
+  ga_id: GA34262
+  uuid: null
+  agency: Department of Social Services
+  program: Emergency Relief - Service Continuity
+  sub_program: Emergency Relief - Service Continuation
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2018-12-07'
+  publish_date: '2019-02-25'
+  start_date: '2019-02-15'
+  end_date: '2019-12-31'
+  value: 52006.35
+  variation_value: null
+  recipient_name: Lutheran Church of Australia Queensland District
+  recipient_abn: '47291464804'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA34262-V1
+  ga_id: GA34262
+  publish_date: '2019-11-22'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA34262-V2
+  ga_id: GA34262
+  publish_date: '2019-12-19'
+  value: null
+  reason: Decrease in funding

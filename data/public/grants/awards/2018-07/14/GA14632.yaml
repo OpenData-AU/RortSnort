@@ -1,0 +1,37 @@
+award:
+  ga_id: GA14632
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Accommodation Support
+  sub_program: Other Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These provide short-term, one-off instances of accommodation such as accommodation
+    provided so that individuals or families can access specialist services or further
+    education; emergency or crisis accommodation support and holiday accommodation.
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-24'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 12186.05
+  variation_value: 15188.199999999999
+  recipient_name: Community Support Incorporated
+  recipient_abn: '27298052261'
+  recipient_suburb: WAYVILLE
+  recipient_postcode: '5034'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27374.25
+revisions:
+- ga_version_id: GA14632-V1
+  ga_id: GA14632
+  publish_date: '2020-08-26'
+  value: 20334.6
+  reason: Change to End Date
+- ga_version_id: GA14632-V2
+  ga_id: GA14632
+  publish_date: '2020-12-07'
+  value: -5146.4
+  reason: Decrease in funding

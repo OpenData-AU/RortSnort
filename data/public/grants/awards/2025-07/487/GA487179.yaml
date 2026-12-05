@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487179
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Aboriginal and Torres Strait Islander Flexible Aged Care Program
+  sub_program: National Aboriginal and Torres Strait Islander Flexible Aged Care Program
+  category: Indigenous Health
+  go_id: GO7569
+  selection_process: Closed Non-Competitive
+  purpose: The National Aboriginal and Torres Strait Islander Flexible Aged Care Program
+    funds organisations to provide flexible, culturally appropriate aged care to older
+    Aboriginal and Torres Strait Islander people close to their home and/or community.
+  approval_date: '2025-06-03'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2025-12-31'
+  value: 3668989.14
+  variation_value: 11297610.92
+  recipient_name: Australian Regional and Remote Community Services Limited
+  recipient_abn: '88167926132'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14966600.06
+revisions:
+- ga_version_id: GA487179-V1
+  ga_id: GA487179
+  publish_date: '2025-12-23'
+  value: 11119983.03
+  reason: Change to End Date
+- ga_version_id: GA487179-V2
+  ga_id: GA487179
+  publish_date: '2026-09-23'
+  value: 177627.89
+  reason: Increase in funding

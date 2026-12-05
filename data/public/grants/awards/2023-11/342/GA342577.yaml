@@ -1,0 +1,42 @@
+award:
+  ga_id: GA342577
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Headspace Enhancement
+  sub_program: National Agreement and Bilateral Schedules - headspace Enhancement
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for headspace Enhancement. Excludes headspace Primary Health Network funding
+    under the Primary Mental Health Care schedule.
+  approval_date: '2023-03-29'
+  publish_date: '2023-11-01'
+  start_date: '2023-06-30'
+  end_date: '2026-06-30'
+  value: 8313152.4
+  variation_value: 4816434.149999999
+  recipient_name: SA Rural Health Network Limited
+  recipient_abn: '27152430914'
+  recipient_suburb: NURIOOTPA
+  recipient_postcode: '5355'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13129586.55
+revisions:
+- ga_version_id: GA342577-V1
+  ga_id: GA342577
+  publish_date: '2024-05-20'
+  value: 136561.61
+  reason: Increase in funding
+- ga_version_id: GA342577-V2
+  ga_id: GA342577
+  publish_date: '2025-06-18'
+  value: 509124.51
+  reason: Increase in funding
+- ga_version_id: GA342577-V3
+  ga_id: GA342577
+  publish_date: '2026-07-02'
+  value: 4170748.03
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16058
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO2869
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 4496817.6
+  variation_value: 1144273.9
+  recipient_name: The Victorian Aboriginal Health Service Co-operative Limited
+  recipient_abn: '51825578859'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5641091.5
+revisions:
+- ga_version_id: GA16058-V1
+  ga_id: GA16058
+  publish_date: '2022-04-28'
+  value: 1144273.9
+  reason: Increase in funding
+- ga_version_id: GA16058-V2
+  ga_id: GA16058
+  publish_date: '2022-06-30'
+  value: null
+  reason: Change to End Date

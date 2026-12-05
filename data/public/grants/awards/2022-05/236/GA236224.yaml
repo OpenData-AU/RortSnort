@@ -1,0 +1,35 @@
+award:
+  ga_id: GA236224
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-10'
+  start_date: '2022-05-04'
+  end_date: '2022-06-30'
+  value: 190320.0
+  variation_value: 27420.0
+  recipient_name: Homecare South Brisbane Pty Ltd
+  recipient_abn: '29168081392'
+  recipient_suburb: WOOLLOONGABBA
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 217740.0
+revisions:
+- ga_version_id: GA236224-V1
+  ga_id: GA236224
+  publish_date: '2022-08-31'
+  value: 27420.0
+  reason: Increase in funding
+- ga_version_id: GA236224-V2
+  ga_id: GA236224
+  publish_date: '2022-10-19'
+  value: null
+  reason: Change to End Date

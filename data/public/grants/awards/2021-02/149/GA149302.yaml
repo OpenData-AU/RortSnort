@@ -1,0 +1,44 @@
+award:
+  ga_id: GA149302
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants Programme
+  sub_program: This project will upgrade the main Wagga Wagga city levee bank on the
+    Murrumbidgee River to a 1 in 100 year flood event level of protection.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To protect the CBD and surrounding houses in Wagga Wagga from inundation
+    in the event of a 1 per cent Annual Exceedance Probability flood event.
+  approval_date: '2017-08-15'
+  publish_date: '2021-02-08'
+  start_date: '2017-11-02'
+  end_date: '2020-06-30'
+  value: 9000000.0
+  variation_value: 1000000.0
+  recipient_name: Wagga Wagga City Council
+  recipient_abn: '56044159537'
+  recipient_suburb: Wagga Wagga
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2650
+  total_value: 10000000.0
+revisions:
+- ga_version_id: GA149302-V1
+  ga_id: GA149302
+  publish_date: '2025-01-02'
+  value: null
+  reason: To extend the milestone dates and project completion date.
+- ga_version_id: GA149302-V2
+  ga_id: GA149302
+  publish_date: '2025-01-02'
+  value: 1000000.0
+  reason: Completed as original 2016 commitment amount of $10,000,000 allocated. Activities
+    updated, milestone dates and completion date extended.
+- ga_version_id: GA149302-V3
+  ga_id: GA149302
+  publish_date: '2025-11-13'
+  value: null
+  reason: Extend grant end date.

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA168786
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: Blood Born Viruses and STIs
+  sub_program: Blood Born Viruses and STIs
+  category: Indigenous Health
+  go_id: GO4672
+  selection_process: Closed Non-Competitive
+  purpose: Blood Born Viruses and STIs
+  approval_date: '2021-04-01'
+  publish_date: '2021-06-02'
+  start_date: '2021-06-01'
+  end_date: '2023-06-30'
+  value: 910000.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4072'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA168786-V1
+  ga_id: GA168786
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to End Date

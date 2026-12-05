@@ -1,0 +1,71 @@
+award:
+  ga_id: GA28408
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Real-time global optimisation for distributed parameter control systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop real-time optimal control algorithms for distributed
+    parameter systems involving both time and spatial variables and multiple time-delays,
+    with a focus on mining and energy applications. Current optimal control algorithms
+    for such systems are too slow for real-time use and often get trapped at local
+    optima, which can be vastly inferior to the global solution. This project will
+    result in a new optimal control framework, underpinned by recent advances in constraint
+    propagation, switching surface optimisation, and input regularisation. It will
+    result in cutting-edge mathematical tools to complement and exploit new technologies
+    and optimise key processes in natural gas liquefaction and zinc and alumina production,
+    increasing efficiency and reducing the ecological footprint. This project will
+    lead to new cutting-edge control algorithms for replacing the inefficient manual
+    operations endemic in Australia’s natural gas and mineral processing plants.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 380000.0
+  variation_value: null
+  recipient_name: Curtin University
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6102
+  total_value: null
+revisions:
+- ga_version_id: GA28408-V1
+  ga_id: GA28408
+  publish_date: '2021-05-11'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28408-V2
+  ga_id: GA28408
+  publish_date: '2021-07-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28408-V3
+  ga_id: GA28408
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28408-V4
+  ga_id: GA28408
+  publish_date: '2021-08-24'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28408-V5
+  ga_id: GA28408
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28408-V6
+  ga_id: GA28408
+  publish_date: '2024-05-15'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28408-V7
+  ga_id: GA28408
+  publish_date: '2026-03-17'
+  value: null
+  reason: Variation to Grant

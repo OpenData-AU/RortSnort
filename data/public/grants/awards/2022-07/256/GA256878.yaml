@@ -1,0 +1,42 @@
+award:
+  ga_id: GA256878
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Peak & Advisory Bodies
+  sub_program: Health Peak & Advisory Bodies
+  category: Public Health Services
+  go_id: GO4487
+  selection_process: Open Competitive
+  purpose: This Programme aims to provide the Australian Government with access to
+    high quality health sector information to improve the capacity, quality and safety
+    of Australia's health care system.
+  approval_date: '2022-02-28'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2025-06-30'
+  value: 1980000.0
+  variation_value: 717882.0
+  recipient_name: Public Health Association of Australia Inc
+  recipient_abn: '41062894473'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2697882.0
+revisions:
+- ga_version_id: GA256878-V1
+  ga_id: GA256878
+  publish_date: '2025-02-26'
+  value: 21780.0
+  reason: Increase in funding
+- ga_version_id: GA256878-V2
+  ga_id: GA256878
+  publish_date: '2025-04-02'
+  value: 660000.0
+  reason: Change to End Date
+- ga_version_id: GA256878-V3
+  ga_id: GA256878
+  publish_date: '2025-12-11'
+  value: 36102.0
+  reason: Increase in funding

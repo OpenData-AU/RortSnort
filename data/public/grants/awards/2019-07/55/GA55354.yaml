@@ -1,0 +1,58 @@
+award:
+  ga_id: GA55354
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 232799.78
+  variation_value: 769367.05
+  recipient_name: Greater Bendigo City Council
+  recipient_abn: '74149638164'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1002166.8300000001
+revisions:
+- ga_version_id: GA55354-V1
+  ga_id: GA55354
+  publish_date: '2019-11-18'
+  value: 3492.0
+  reason: Increase in funding
+- ga_version_id: GA55354-V2
+  ga_id: GA55354
+  publish_date: '2020-04-20'
+  value: 483749.53
+  reason: Increase in funding
+- ga_version_id: GA55354-V3
+  ga_id: GA55354
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55354-V4
+  ga_id: GA55354
+  publish_date: '2021-10-12'
+  value: 11403.78
+  reason: Increase in funding
+- ga_version_id: GA55354-V5
+  ga_id: GA55354
+  publish_date: '2022-03-15'
+  value: 270721.74
+  reason: Increase in funding
+- ga_version_id: GA55354-V6
+  ga_id: GA55354
+  publish_date: '2022-05-18'
+  value: null
+  reason: Change to End Date

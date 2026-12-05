@@ -1,0 +1,56 @@
+award:
+  ga_id: GA325881
+  uuid: null
+  agency: Department of Social Services
+  program: Problem Gambling
+  sub_program: Problem Gambling
+  category: Community Development
+  go_id: GO1418
+  selection_process: Closed Non-Competitive
+  purpose: To offer targeted assistance for the delivery of financial counselling
+    to support people affected by problem gambling.
+  approval_date: '2022-09-14'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 249532.01
+  variation_value: 4436.950000000003
+  recipient_name: Creating Links (N.S.W.) Ltd.
+  recipient_abn: '21978919723'
+  recipient_suburb: BANKSTOWN
+  recipient_postcode: '2200'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 253968.96000000002
+revisions:
+- ga_version_id: GA325881-V1
+  ga_id: GA325881
+  publish_date: '2023-09-29'
+  value: 4242.04
+  reason: Increase in funding
+- ga_version_id: GA325881-V2
+  ga_id: GA325881
+  publish_date: '2023-11-17'
+  value: 20421.95
+  reason: Increase in funding
+- ga_version_id: GA325881-V3
+  ga_id: GA325881
+  publish_date: '2024-03-26'
+  value: -53287.52
+  reason: Decrease in funding
+- ga_version_id: GA325881-V4
+  ga_id: GA325881
+  publish_date: '2024-11-14'
+  value: 10071.49
+  reason: Increase in funding
+- ga_version_id: GA325881-V5
+  ga_id: GA325881
+  publish_date: '2025-07-08'
+  value: 20367.6
+  reason: Change to End Date
+- ga_version_id: GA325881-V6
+  ga_id: GA325881
+  publish_date: '2025-08-27'
+  value: 2621.39
+  reason: Increase in funding

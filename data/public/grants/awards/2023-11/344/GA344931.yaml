@@ -1,0 +1,40 @@
+award:
+  ga_id: GA344931
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Wide Projects
+  sub_program: National Wide Projects
+  category: Addiction and Substance Abuse
+  go_id: GO6571
+  selection_process: Closed Non-Competitive
+  purpose: National Wide Projects
+  approval_date: '2023-11-06'
+  publish_date: '2023-11-20'
+  start_date: '2023-11-17'
+  end_date: '2024-06-30'
+  value: 375100.0
+  variation_value: 1134302.4
+  recipient_name: Fadiss Limited
+  recipient_abn: '49081764258'
+  recipient_suburb: FAULCONBRIDGE
+  recipient_postcode: '2776'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1509402.4
+revisions:
+- ga_version_id: GA344931-V1
+  ga_id: GA344931
+  publish_date: '2024-09-20'
+  value: 375100.0
+  reason: Change to End Date
+- ga_version_id: GA344931-V2
+  ga_id: GA344931
+  publish_date: '2025-07-08'
+  value: 375100.0
+  reason: Change to End Date
+- ga_version_id: GA344931-V3
+  ga_id: GA344931
+  publish_date: '2026-05-01'
+  value: 384102.4
+  reason: Change to End Date

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA267317
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPTP - Communication
+  sub_program: Australian General Practice Training Program (AGPTP) - Communication
+  category: Public Health Services
+  go_id: GO5310
+  selection_process: Open Competitive
+  purpose: Australian General Practice Training Program - Communication
+  approval_date: '2022-07-25'
+  publish_date: '2022-09-09'
+  start_date: '2022-09-02'
+  end_date: '2025-12-31'
+  value: 9348568.17
+  variation_value: 147788.33000000002
+  recipient_name: Murray PHN Limited
+  recipient_abn: '92156423755'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9496356.5
+revisions:
+- ga_version_id: GA267317-V1
+  ga_id: GA267317
+  publish_date: '2024-03-28'
+  value: 94213.59
+  reason: Increase in funding
+- ga_version_id: GA267317-V2
+  ga_id: GA267317
+  publish_date: '2024-09-16'
+  value: 101974.74
+  reason: Increase in funding
+- ga_version_id: GA267317-V3
+  ga_id: GA267317
+  publish_date: '2025-06-26'
+  value: -48400.0
+  reason: Decrease in funding
+- ga_version_id: GA267317-V4
+  ga_id: GA267317
+  publish_date: '2025-12-18'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA267317-V5
+  ga_id: GA267317
+  publish_date: '2026-05-01'
+  value: null
+  reason: Administrative variation to correct End Date

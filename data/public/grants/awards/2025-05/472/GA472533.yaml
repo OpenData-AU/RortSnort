@@ -1,0 +1,38 @@
+award:
+  ga_id: GA472533
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: NRSAGP - Research and Data - Stream 3
+  sub_program: NRSAGP - Research and Data - Stream 3
+  category: Transport
+  go_id: GO6718
+  selection_process: Open Non-competitive
+  purpose: To implement the National Road Safety Strategy 2021-30, through priorities
+    identified in the National Road Safety Action Plan 2023-25.
+  approval_date: '2024-12-02'
+  publish_date: '2025-05-12'
+  start_date: '2025-03-06'
+  end_date: '2027-06-30'
+  value: 1644639.7
+  variation_value: 1230183.24
+  recipient_name: The University of Newcastle
+  recipient_abn: '15736576735'
+  recipient_suburb: CALLAGHAN
+  recipient_postcode: '2308'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2874822.94
+revisions:
+- ga_version_id: GA472533-V1
+  ga_id: GA472533
+  publish_date: '2026-05-11'
+  value: 1230183.24
+  reason: Correction made to grant funding start date and amount, selection process
+    and confidentiality due to an administrative error
+- ga_version_id: GA472533-V2
+  ga_id: GA472533
+  publish_date: '2026-10-14'
+  value: null
+  reason: Amending End Date to match Activity End Date on Agreement

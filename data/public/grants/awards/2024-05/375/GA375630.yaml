@@ -1,0 +1,36 @@
+award:
+  ga_id: GA375630
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO6557
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2024-04-10'
+  publish_date: '2024-05-23'
+  start_date: '2024-05-20'
+  end_date: '2025-10-22'
+  value: 1375725.0
+  variation_value: 19400.0
+  recipient_name: RSL LifeCare Limited
+  recipient_abn: '43000048957'
+  recipient_suburb: GREENWICH
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1395125.0
+revisions:
+- ga_version_id: GA375630-V1
+  ga_id: GA375630
+  publish_date: '2024-09-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA375630-V2
+  ga_id: GA375630
+  publish_date: '2025-02-17'
+  value: 19400.0
+  reason: Change to End Date

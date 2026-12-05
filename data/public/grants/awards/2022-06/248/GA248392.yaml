@@ -1,0 +1,37 @@
+award:
+  ga_id: GA248392
+  uuid: null
+  agency: Cancer Australia
+  program: 2021 Priority-driven Collaborative Cancer Research Scheme
+  sub_program: SEAFARER – Is radiation therapy patient specific quality assurance
+    in Australia effective?
+  category: Cancer
+  go_id: GO4813
+  selection_process: Targeted or Restricted Competitive
+  purpose: In radiation therapy, patients receive large radiation doses with complex
+    delivery techniques. To ensure accuracy and safety of these treatments, each patient's
+    plan undergoes a dry run measurement check on the treatment machine. For this
+    check, significant variation in current practice exists and the effectiveness
+    of error detection is unclear. This project will perform the first Australian
+    wide investigation into the effectiveness of this important quality assurance
+    technique.
+  approval_date: '2022-04-07'
+  publish_date: '2022-06-17'
+  start_date: '2022-06-24'
+  end_date: '2025-06-23'
+  value: 599098.0
+  variation_value: null
+  recipient_name: University of Newcastle
+  recipient_abn: '15736576735'
+  recipient_suburb: Callaghan
+  recipient_postcode: '2308'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 3000
+  total_value: null
+revisions:
+- ga_version_id: GA248392-V1
+  ga_id: GA248392
+  publish_date: '2026-01-13'
+  value: null
+  reason: 12-month no-cost extension

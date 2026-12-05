@@ -1,0 +1,45 @@
+award:
+  ga_id: GA202942
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-24'
+  start_date: '2021-11-22'
+  end_date: '2022-12-31'
+  value: 1202237.17
+  variation_value: 1055086.06
+  recipient_name: Thorndale Foundation Limited
+  recipient_abn: '72060340132'
+  recipient_suburb: WERRINGTON
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2257323.23
+revisions:
+- ga_version_id: GA202942-V1
+  ga_id: GA202942
+  publish_date: '2022-08-15'
+  value: 23101.42
+  reason: Increase in funding
+- ga_version_id: GA202942-V2
+  ga_id: GA202942
+  publish_date: '2022-10-19'
+  value: 1008412.44
+  reason: Increase in funding
+- ga_version_id: GA202942-V3
+  ga_id: GA202942
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202942-V4
+  ga_id: GA202942
+  publish_date: '2023-07-31'
+  value: 23572.2
+  reason: Increase in funding

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA12994
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 585889.39
+  variation_value: -439417.04
+  recipient_name: Community First International Limited
+  recipient_abn: '60376254971'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 146472.35000000003
+revisions:
+- ga_version_id: GA12994-V1
+  ga_id: GA12994
+  publish_date: '2018-12-18'
+  value: -439417.04
+  reason: Decrease in funding

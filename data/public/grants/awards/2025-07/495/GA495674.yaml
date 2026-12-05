@@ -1,0 +1,37 @@
+award:
+  ga_id: GA495674
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-30'
+  start_date: '2025-07-23'
+  end_date: '2027-07-31'
+  value: 220011.0
+  variation_value: 7973.77
+  recipient_name: Wendy's Home Care Pty Limited
+  recipient_abn: '80086986932'
+  recipient_suburb: WINDSOR
+  recipient_postcode: '2756'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 227984.77
+revisions:
+- ga_version_id: GA495674-V1
+  ga_id: GA495674
+  publish_date: '2026-02-04'
+  value: 4823.2
+  reason: Increase in funding
+- ga_version_id: GA495674-V2
+  ga_id: GA495674
+  publish_date: '2026-11-27'
+  value: 3150.57
+  reason: Increase in funding

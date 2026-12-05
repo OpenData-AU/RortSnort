@@ -1,0 +1,38 @@
+award:
+  ga_id: GA487105
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 49788.2
+  variation_value: 1804.45
+  recipient_name: Ngangganawili Aboriginal Community Controlled Health and Medical
+    Services Aboriginal Corporation
+  recipient_abn: '85650098620'
+  recipient_suburb: WILUNA
+  recipient_postcode: '6646'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 51592.649999999994
+revisions:
+- ga_version_id: GA487105-V1
+  ga_id: GA487105
+  publish_date: '2026-02-04'
+  value: 1091.48
+  reason: Increase in funding
+- ga_version_id: GA487105-V2
+  ga_id: GA487105
+  publish_date: '2026-11-27'
+  value: 712.97
+  reason: Increase in funding

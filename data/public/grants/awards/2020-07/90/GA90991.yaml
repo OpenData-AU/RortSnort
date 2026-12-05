@@ -1,0 +1,41 @@
+award:
+  ga_id: GA90991
+  uuid: null
+  agency: Department of Home Affairs
+  program: Emergency Services mental health
+  sub_program: Emergency Services mental health
+  category: Disaster Relief
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Improving Mental Health Outcomes and Reducing Suicide across the Emergency
+    Services Sector under Post-traumatic Stress Disorder and other mental illness
+  approval_date: '2020-06-08'
+  publish_date: '2020-07-04'
+  start_date: '2020-06-25'
+  end_date: '2021-12-31'
+  value: 6600000.0
+  variation_value: 731998.0
+  recipient_name: Black Dog Institute
+  recipient_abn: '12115954197'
+  recipient_suburb: RANDWICK
+  recipient_postcode: '2031'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7331998.0
+revisions:
+- ga_version_id: GA90991-V1
+  ga_id: GA90991
+  publish_date: '2021-09-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90991-V2
+  ga_id: GA90991
+  publish_date: '2022-02-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90991-V3
+  ga_id: GA90991
+  publish_date: '2022-05-10'
+  value: 731998.0
+  reason: Increase in funding

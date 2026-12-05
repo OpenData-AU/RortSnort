@@ -1,0 +1,64 @@
+award:
+  ga_id: GA53968
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 47364.91
+  variation_value: 160189.46
+  recipient_name: Blue Cross Community Care Services PTY LTD Group ATF Blue Cross
+    Group Unit Trust
+  recipient_abn: '69939338435'
+  recipient_suburb: HAWTHORN EAST
+  recipient_postcode: '3123'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 207554.37
+revisions:
+- ga_version_id: GA53968-V1
+  ga_id: GA53968
+  publish_date: '2019-11-18'
+  value: 710.48
+  reason: Increase in funding
+- ga_version_id: GA53968-V2
+  ga_id: GA53968
+  publish_date: '2020-04-20'
+  value: 98422.58
+  reason: Increase in funding
+- ga_version_id: GA53968-V3
+  ga_id: GA53968
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53968-V4
+  ga_id: GA53968
+  publish_date: '2022-03-11'
+  value: 50370.45
+  reason: Increase in funding
+- ga_version_id: GA53968-V5
+  ga_id: GA53968
+  publish_date: '2022-04-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53968-V6
+  ga_id: GA53968
+  publish_date: '2023-06-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53968-V7
+  ga_id: GA53968
+  publish_date: '2024-09-13'
+  value: 10685.95
+  reason: Change to End Date

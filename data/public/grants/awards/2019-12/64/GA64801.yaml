@@ -1,0 +1,54 @@
+award:
+  ga_id: GA64801
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Deep Learning that Scales
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Deep learning has dramatically improved the accuracy of a breathtaking
+    variety of tasks in AI such as image understanding and natural language processing.
+    This project addresses fundamental bottlenecks  when attempting to develop deep
+    learning applications at scale. First, this project proposes efficient neural
+    architecture search that is orders of magnitude faster than previously reported,  abstracting
+    away the most complex part of deep learning. Second, we will design very efficient
+    binary networks, enabling large-scale deployment of deep learning to mobile devices.
+    Thus this project will overcome two primary limitations of deep learning generally,
+    however, and will greatly increase its already impressive domain of practical
+    application.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 390000.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA64801-V1
+  ga_id: GA64801
+  publish_date: '2021-06-08'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64801-V2
+  ga_id: GA64801
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64801-V3
+  ga_id: GA64801
+  publish_date: '2021-10-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64801-V4
+  ga_id: GA64801
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

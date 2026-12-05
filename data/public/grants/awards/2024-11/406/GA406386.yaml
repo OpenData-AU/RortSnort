@@ -1,0 +1,40 @@
+award:
+  ga_id: GA406386
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Networks - Health Care Home
+  sub_program: Primary Health Networks - Health Care Home
+  category: Mental Health
+  go_id: GO3011
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Health Care Home
+  approval_date: '2017-05-25'
+  publish_date: '2024-11-22'
+  start_date: '2017-06-15'
+  end_date: '2021-06-30'
+  value: 380416.3
+  variation_value: 425677.45
+  recipient_name: WentWest Limited
+  recipient_abn: '80099255106'
+  recipient_suburb: Blacktown
+  recipient_postcode: '2148'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2175
+  total_value: 806093.75
+revisions:
+- ga_version_id: GA406386-V1
+  ga_id: GA406386
+  publish_date: '2024-11-22'
+  value: 523646.2
+  reason: Variation to add funding and extend end date
+- ga_version_id: GA406386-V2
+  ga_id: GA406386
+  publish_date: '2024-11-22'
+  value: -89375.0
+  reason: Variation to add funding
+- ga_version_id: GA406386-V3
+  ga_id: GA406386
+  publish_date: '2024-11-22'
+  value: -8593.75
+  reason: Variation to reduce funding

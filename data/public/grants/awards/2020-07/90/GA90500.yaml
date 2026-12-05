@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90500
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Pandemic Influenza Research
+  sub_program: Pandemic Influenza Research
+  category: Medical Research
+  go_id: GO4052
+  selection_process: One-off/Ad hoc
+  purpose: Pandemic Influenza Research
+  approval_date: '2020-06-04'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-26'
+  end_date: '2020-07-31'
+  value: 58619.0
+  variation_value: null
+  recipient_name: Northern Territory of Australia
+  recipient_abn: '84085734992'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90500-V1
+  ga_id: GA90500
+  publish_date: '2020-10-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90500-V2
+  ga_id: GA90500
+  publish_date: '2021-09-08'
+  value: null
+  reason: Change to End Date

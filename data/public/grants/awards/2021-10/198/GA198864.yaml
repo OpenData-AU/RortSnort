@@ -1,0 +1,50 @@
+award:
+  ga_id: GA198864
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-09-29'
+  publish_date: '2021-10-21'
+  start_date: '2021-10-19'
+  end_date: '2022-12-31'
+  value: 436802.44
+  variation_value: 378591.58
+  recipient_name: Bethany Care Ltd
+  recipient_abn: '13069810948'
+  recipient_suburb: VARSITY LAKES
+  recipient_postcode: '4227'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 815394.02
+revisions:
+- ga_version_id: GA198864-V1
+  ga_id: GA198864
+  publish_date: '2022-08-15'
+  value: 7196.54
+  reason: Increase in funding
+- ga_version_id: GA198864-V2
+  ga_id: GA198864
+  publish_date: '2022-10-19'
+  value: 305999.32
+  reason: Increase in funding
+- ga_version_id: GA198864-V3
+  ga_id: GA198864
+  publish_date: '2022-10-28'
+  value: 58100.07
+  reason: Increase in funding
+- ga_version_id: GA198864-V4
+  ga_id: GA198864
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA198864-V5
+  ga_id: GA198864
+  publish_date: '2023-07-31'
+  value: 7295.65
+  reason: Increase in funding

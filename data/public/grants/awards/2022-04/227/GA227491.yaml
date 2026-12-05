@@ -1,0 +1,44 @@
+award:
+  ga_id: GA227491
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Enhancing Australias One health surveillance and zoonotic disease prevention
+    capabilities
+  sub_program: Enhancing Australia's One health surveillance and zoonotic disease
+    prevention capabilities
+  category: Rural Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Position Australia at the forefront of the global transformational change
+    agenda aimed at preventing future pandemic and other zoonotic disease risks emerging
+    from the human-animal-environmental interface through a true One Health approach.
+  approval_date: '2022-01-31'
+  publish_date: '2022-04-08'
+  start_date: '2022-04-08'
+  end_date: '2025-12-31'
+  value: 9240000.0
+  variation_value: 580000.0
+  recipient_name: Wildlife Health Australia Incorporated
+  recipient_abn: '12941442926'
+  recipient_suburb: DICKSON
+  recipient_postcode: '2602'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9820000.0
+revisions:
+- ga_version_id: GA227491-V1
+  ga_id: GA227491
+  publish_date: '2024-06-19'
+  value: 580000.0
+  reason: Amendment to increase value and change recipient location
+- ga_version_id: GA227491-V2
+  ga_id: GA227491
+  publish_date: '2024-08-19'
+  value: -580000.0
+  reason: Decrease in funding
+- ga_version_id: GA227491-V3
+  ga_id: GA227491
+  publish_date: '2025-06-18'
+  value: 580000.0
+  reason: Change to End Date

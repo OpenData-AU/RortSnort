@@ -1,0 +1,66 @@
+award:
+  ga_id: GA58978
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2019-07-01'
+  publish_date: '2019-10-03'
+  start_date: '2019-09-24'
+  end_date: '2020-06-30'
+  value: 42504.74
+  variation_value: -1838.0699999999988
+  recipient_name: United Disability Care Pty Ltd
+  recipient_abn: '75065087210'
+  recipient_suburb: ROBINA
+  recipient_postcode: '4226'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 40666.67
+revisions:
+- ga_version_id: GA58978-V1
+  ga_id: GA58978
+  publish_date: '2019-10-10'
+  value: -17447.99
+  reason: Decrease in funding
+- ga_version_id: GA58978-V2
+  ga_id: GA58978
+  publish_date: '2019-12-19'
+  value: 4909.6
+  reason: Increase in funding
+- ga_version_id: GA58978-V3
+  ga_id: GA58978
+  publish_date: '2020-04-29'
+  value: 22718.13
+  reason: Increase in funding
+- ga_version_id: GA58978-V4
+  ga_id: GA58978
+  publish_date: '2020-05-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA58978-V5
+  ga_id: GA58978
+  publish_date: '2020-08-31'
+  value: 7154.71
+  reason: Increase in funding
+- ga_version_id: GA58978-V6
+  ga_id: GA58978
+  publish_date: '2020-09-14'
+  value: 7154.7
+  reason: Increase in funding
+- ga_version_id: GA58978-V7
+  ga_id: GA58978
+  publish_date: '2020-09-30'
+  value: -25519.51
+  reason: Decrease in funding
+- ga_version_id: GA58978-V8
+  ga_id: GA58978
+  publish_date: '2020-10-01'
+  value: -807.71
+  reason: Decrease in funding

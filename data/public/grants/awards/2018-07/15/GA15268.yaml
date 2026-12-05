@@ -1,0 +1,42 @@
+award:
+  ga_id: GA15268
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 15485.31
+  variation_value: 32141.690000000002
+  recipient_name: SBcare Incorporated
+  recipient_abn: '15447329196'
+  recipient_suburb: KINGAROY
+  recipient_postcode: '4610'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47627.0
+revisions:
+- ga_version_id: GA15268-V1
+  ga_id: GA15268
+  publish_date: '2019-03-19'
+  value: 15872.43
+  reason: Increase in funding
+- ga_version_id: GA15268-V2
+  ga_id: GA15268
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15268-V3
+  ga_id: GA15268
+  publish_date: '2020-08-26'
+  value: 16269.26
+  reason: Change to End Date

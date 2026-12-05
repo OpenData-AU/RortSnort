@@ -1,0 +1,43 @@
+award:
+  ga_id: GA53852
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 1232960.23
+  variation_value: 2580541.15
+  recipient_name: Yarra Ranges Shire Council
+  recipient_abn: '21973226012'
+  recipient_suburb: LILYDALE
+  recipient_postcode: '3140'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3813501.38
+revisions:
+- ga_version_id: GA53852-V1
+  ga_id: GA53852
+  publish_date: '2019-11-18'
+  value: 18494.4
+  reason: Increase in funding
+- ga_version_id: GA53852-V2
+  ga_id: GA53852
+  publish_date: '2020-04-20'
+  value: 2562046.75
+  reason: Increase in funding
+- ga_version_id: GA53852-V3
+  ga_id: GA53852
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date

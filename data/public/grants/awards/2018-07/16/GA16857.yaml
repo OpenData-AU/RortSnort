@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16857
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO2869
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-26'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 2719208.8
+  variation_value: 693377.3
+  recipient_name: South Coast Medical Service Aboriginal Corporation
+  recipient_abn: '46897866758'
+  recipient_suburb: NOWRA
+  recipient_postcode: '2541'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3412586.0999999996
+revisions:
+- ga_version_id: GA16857-V1
+  ga_id: GA16857
+  publish_date: '2022-04-28'
+  value: 693377.3
+  reason: Increase in funding
+- ga_version_id: GA16857-V2
+  ga_id: GA16857
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date

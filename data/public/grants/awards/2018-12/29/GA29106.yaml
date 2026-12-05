@@ -1,0 +1,49 @@
+award:
+  ga_id: GA29106
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Nanoparticles with structures that mimic enzymes for electrocatalysis
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to create a new class of electrocatalysts with architectures
+    inspired by enzymes. Electrocatalysts are the backbone of the modern energy economy.
+    In the new electrocatalysts developed by the project, the intention is the active
+    sites will be spatially separated from the bulk solution by nanopores, as enzymes
+    do. This architecture allows the reaction environment to be altered from the bulk
+    solution, active transport of species to the active site and cascade reactions
+    to be performed. This should give advantages in activity, selectivity and the
+    ability to perform multistep reactions. The intended outcomes are better performing
+    hydrogen fuel cells and more effective conversion of carbon dioxide into useful
+    organic compounds.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 480000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA29106-V1
+  ga_id: GA29106
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29106-V2
+  ga_id: GA29106
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29106-V3
+  ga_id: GA29106
+  publish_date: '2022-05-10'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA442932
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Lived Experience Peer Workforce
+  sub_program: Lived Experience Peer Workforce
+  category: Mental Health
+  go_id: GO5907
+  selection_process: Closed Non-Competitive
+  purpose: Lived Experience Peer Workforce
+  approval_date: '2024-09-18'
+  publish_date: '2025-03-24'
+  start_date: '2024-10-08'
+  end_date: '2025-06-30'
+  value: 286000.0
+  variation_value: 591800.0
+  recipient_name: Hand N Hand Services Ltd
+  recipient_abn: '22663088140'
+  recipient_suburb: ELSTERNWICK
+  recipient_postcode: '3185'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 877800.0
+revisions:
+- ga_version_id: GA442932-V1
+  ga_id: GA442932
+  publish_date: '2025-06-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA442932-V2
+  ga_id: GA442932
+  publish_date: '2026-06-18'
+  value: 591800.0
+  reason: Change to End Date

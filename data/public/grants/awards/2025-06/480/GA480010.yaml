@@ -1,0 +1,31 @@
+award:
+  ga_id: GA480010
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-25'
+  publish_date: '2025-06-26'
+  start_date: '2025-06-26'
+  end_date: '2026-11-30'
+  value: 470000.0
+  variation_value: 155757.61
+  recipient_name: Jungle Zoo ELC
+  recipient_abn: '95003812888'
+  recipient_suburb: Mandalay
+  recipient_postcode: '4802'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 625757.61
+revisions:
+- ga_version_id: GA480010-V1
+  ga_id: GA480010
+  publish_date: '2026-01-15'
+  value: 155757.61
+  reason: Additional services resulting in increase to funding

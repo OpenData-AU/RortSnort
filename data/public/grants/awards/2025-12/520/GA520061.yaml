@@ -1,0 +1,31 @@
+award:
+  ga_id: GA520061
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-11-27'
+  publish_date: '2025-12-01'
+  start_date: '2025-12-01'
+  end_date: '2026-11-30'
+  value: 224000.0
+  variation_value: 52000.0
+  recipient_name: Bay Explorers Early Learning, Urangan
+  recipient_abn: '16685900154'
+  recipient_suburb: Urangan
+  recipient_postcode: '4655'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 276000.0
+revisions:
+- ga_version_id: GA520061-V1
+  ga_id: GA520061
+  publish_date: '2026-09-30'
+  value: 52000.0
+  reason: Updates to Maximum Cap values

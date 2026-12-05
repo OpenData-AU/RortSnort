@@ -1,0 +1,40 @@
+award:
+  ga_id: GA328393
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Wide Projects
+  sub_program: National Wide Projects
+  category: Addiction and Substance Abuse
+  go_id: GO6267
+  selection_process: Closed Non-Competitive
+  purpose: National Wide Projects
+  approval_date: '2023-06-14'
+  publish_date: '2023-07-28'
+  start_date: '2023-07-20'
+  end_date: '2026-06-30'
+  value: 456780.27
+  variation_value: 199886.88
+  recipient_name: Network of Alcohol and Other Drugs Agencies Inc
+  recipient_abn: '52793744040'
+  recipient_suburb: WOOLOOMOOLOO
+  recipient_postcode: '2011'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 656667.15
+revisions:
+- ga_version_id: GA328393-V1
+  ga_id: GA328393
+  publish_date: '2024-09-20'
+  value: 18630.91
+  reason: Increase in funding
+- ga_version_id: GA328393-V2
+  ga_id: GA328393
+  publish_date: '2025-02-28'
+  value: 6387.37
+  reason: Increase in funding
+- ga_version_id: GA328393-V3
+  ga_id: GA328393
+  publish_date: '2026-05-01'
+  value: 174868.6
+  reason: Increase in funding

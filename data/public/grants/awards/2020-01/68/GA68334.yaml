@@ -1,0 +1,59 @@
+award:
+  ga_id: GA68334
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Making Spatiotemporal Data More Useful: An Entity Linking Approach'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to establish a methodology for spatiotemporal entity
+    linking by utilising object movement traces to support database integration and
+    data quality management for the next-generation of data where spatiotemporal attributes
+    are ubiquitous. It expects to develop a novel entity linking paradigm for automatic,
+    efficient and reliable spatiotemporal data integration together with a new data
+    privacy study in this context. Expected outcome include new database technologies
+    for data signature generation and similarity-based search, and improved location
+    data privacy protection methods. This project should provide significant benefits
+    to all areas where high quality spatiotemporal data fusion is essential to meaningful
+    data analysis.
+  approval_date: '2019-12-20'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 493000.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA68334-V1
+  ga_id: GA68334
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68334-V2
+  ga_id: GA68334
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68334-V3
+  ga_id: GA68334
+  publish_date: '2023-07-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68334-V4
+  ga_id: GA68334
+  publish_date: '2023-11-08'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68334-V5
+  ga_id: GA68334
+  publish_date: '2024-09-24'
+  value: null
+  reason: Variation to Grant

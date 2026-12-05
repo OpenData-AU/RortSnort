@@ -1,0 +1,40 @@
+award:
+  ga_id: GA269596
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5743
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2022-09-08'
+  publish_date: '2022-10-19'
+  start_date: '2022-10-12'
+  end_date: '2024-06-30'
+  value: 2216500.0
+  variation_value: 3512873.0700000003
+  recipient_name: Coordinare Limited
+  recipient_abn: '27603799088'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5729373.07
+revisions:
+- ga_version_id: GA269596-V1
+  ga_id: GA269596
+  publish_date: '2024-08-20'
+  value: 2269427.6
+  reason: Change to End Date
+- ga_version_id: GA269596-V2
+  ga_id: GA269596
+  publish_date: '2025-02-28'
+  value: 45285.9
+  reason: Increase in funding
+- ga_version_id: GA269596-V3
+  ga_id: GA269596
+  publish_date: '2026-05-14'
+  value: 1198159.57
+  reason: Change to End Date

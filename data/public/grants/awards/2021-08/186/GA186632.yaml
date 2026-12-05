@@ -1,0 +1,30 @@
+award:
+  ga_id: GA186632
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Rural Generalist Pathway
+  sub_program: National Rural Generalist Pathway
+  category: Public Health Services
+  go_id: GO4629
+  selection_process: Targeted or Restricted Competitive
+  purpose: National Rural Generalist Pathway
+  approval_date: '2021-05-24'
+  publish_date: '2021-08-20'
+  start_date: '2021-08-19'
+  end_date: '2023-06-30'
+  value: 2370000.0
+  variation_value: -411000.0
+  recipient_name: Ministry of Health
+  recipient_abn: '92697899630'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1959000.0
+revisions:
+- ga_version_id: GA186632-V1
+  ga_id: GA186632
+  publish_date: '2023-07-31'
+  value: -411000.0
+  reason: Decrease in funding

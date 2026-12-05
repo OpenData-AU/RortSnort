@@ -1,0 +1,37 @@
+award:
+  ga_id: GA23194
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Large Residential/Institutions
+  sub_program: Large Residential/Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Large residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate setting of more than
+    20 beds.
+  approval_date: '2018-07-01'
+  publish_date: '2018-10-17'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 53338.88
+  variation_value: -13334.72
+  recipient_name: Metro North Hospital and Health Service
+  recipient_abn: '18496277942'
+  recipient_suburb: HERSTON
+  recipient_postcode: '4029'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 40004.159999999996
+revisions:
+- ga_version_id: GA23194-V1
+  ga_id: GA23194
+  publish_date: '2019-03-29'
+  value: -13334.72
+  reason: Decrease in funding
+- ga_version_id: GA23194-V2
+  ga_id: GA23194
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

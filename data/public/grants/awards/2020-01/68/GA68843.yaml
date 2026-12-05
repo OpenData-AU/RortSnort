@@ -1,0 +1,64 @@
+award:
+  ga_id: GA68843
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Statistical shape analysis using persistent homology
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1742
+  selection_process: Targeted or Restricted Competitive
+  purpose: Statistical shape analysis is the quantitative study of variation in geometric
+    shape. An innovative approach applies concepts from algebraic topology in the
+    form of the persistent homology transform. This project aims to prove mathematical
+    theory relating to the persistent homology transform, to develop new statistical
+    theory and methodology, and to apply this theory to a range of applications including
+    the analysis of bird beaks, human skulls and boundary contours of stem cells.
+    An anticipated goal is the generation of new and significant theoretical results
+    in topological data analysis. Expected outcomes include a topologically motivated
+    platform for shape analysis that is statistically rigorous and has firm mathematical
+    foundations.
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 403019.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA68843-V1
+  ga_id: GA68843
+  publish_date: '2021-01-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68843-V2
+  ga_id: GA68843
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68843-V3
+  ga_id: GA68843
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68843-V4
+  ga_id: GA68843
+  publish_date: '2024-04-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68843-V5
+  ga_id: GA68843
+  publish_date: '2025-03-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68843-V6
+  ga_id: GA68843
+  publish_date: '2026-06-02'
+  value: null
+  reason: Variation to Grant

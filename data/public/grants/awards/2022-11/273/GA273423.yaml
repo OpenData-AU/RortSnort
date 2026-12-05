@@ -1,0 +1,35 @@
+award:
+  ga_id: GA273423
+  uuid: null
+  agency: Department of Defence
+  program: ADF Long Tan Leadership and Teamwork Awards
+  sub_program: ADF Long Tan Leadership and Teamwork Awards
+  category: Defence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Long Tan Youth Leadership and Teamwork (LT) Awards were first...
+  approval_date: '2022-07-01'
+  publish_date: '2022-11-17'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 11000.0
+  variation_value: 1684450.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: NATIONAL
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1695450.0
+revisions:
+- ga_version_id: GA273423-V1
+  ga_id: GA273423
+  publish_date: '2023-05-16'
+  value: 1677150.0
+  reason: Update value, contact details
+- ga_version_id: GA273423-V2
+  ga_id: GA273423
+  publish_date: '2023-07-12'
+  value: 7300.0
+  reason: Close off financial year 2022-23

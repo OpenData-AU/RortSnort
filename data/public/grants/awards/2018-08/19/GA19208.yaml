@@ -1,0 +1,58 @@
+award:
+  ga_id: GA19208
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-05-26'
+  publish_date: '2018-08-29'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 3388800.04
+  variation_value: 7233920.49
+  recipient_name: Livebetter Services Limited
+  recipient_abn: '13160259512'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10622720.530000001
+revisions:
+- ga_version_id: GA19208-V1
+  ga_id: GA19208
+  publish_date: '2018-09-18'
+  value: -245997.82
+  reason: Decrease in Funding
+- ga_version_id: GA19208-V2
+  ga_id: GA19208
+  publish_date: '2019-03-29'
+  value: 237503.19
+  reason: Increase in funding
+- ga_version_id: GA19208-V3
+  ga_id: GA19208
+  publish_date: '2019-04-16'
+  value: 92923.84
+  reason: Increase in funding
+- ga_version_id: GA19208-V4
+  ga_id: GA19208
+  publish_date: '2019-06-11'
+  value: 3825304.2
+  reason: Increase in funding
+- ga_version_id: GA19208-V5
+  ga_id: GA19208
+  publish_date: '2019-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA19208-V6
+  ga_id: GA19208
+  publish_date: '2020-08-26'
+  value: 3324187.08
+  reason: Change to End Date

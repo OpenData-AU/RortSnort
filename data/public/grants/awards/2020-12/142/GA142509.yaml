@@ -1,0 +1,59 @@
+award:
+  ga_id: GA142509
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: A Novel Automatic Neural Network Feature Extractor
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to study feature extraction abilities of convolutional
+    as well as traditional neural networks and develop a generic feature extractor
+    which can be applied to wide variety of real-world image and non-image data. New
+    concepts for automatic feature extraction, feature explanation, hybrid evolutionary
+    algorithms and non-iterative ensemble learning will be introduced and evaluated.
+    The expected outcomes are a generic feature extractor for automatically extracting
+    features, an optimiser for finding optimal parameters and non-iterative ensemble
+    learning technique for classification of features into classes. The impact of
+    this project will be automatic feature extractors and classifiers for real-world
+    applications.
+  approval_date: '2020-12-09'
+  publish_date: '2020-12-15'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 425912.0
+  variation_value: null
+  recipient_name: Central Queensland University
+  recipient_abn: '39181103288'
+  recipient_suburb: SOUTHPORT
+  recipient_postcode: '4215'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4215
+  total_value: null
+revisions:
+- ga_version_id: GA142509-V1
+  ga_id: GA142509
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142509-V2
+  ga_id: GA142509
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142509-V3
+  ga_id: GA142509
+  publish_date: '2024-05-29'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142509-V4
+  ga_id: GA142509
+  publish_date: '2025-03-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142509-V5
+  ga_id: GA142509
+  publish_date: '2026-02-24'
+  value: null
+  reason: Variation to Grant

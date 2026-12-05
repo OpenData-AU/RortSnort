@@ -1,0 +1,40 @@
+award:
+  ga_id: GA299869
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-03-24'
+  publish_date: '2023-05-08'
+  start_date: '2023-05-01'
+  end_date: '2023-12-31'
+  value: 88787.72
+  variation_value: 2442266.62
+  recipient_name: Karingal St Laurence Limited
+  recipient_abn: '74614366031'
+  recipient_suburb: HIGHTON
+  recipient_postcode: '3216'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2531054.3400000003
+revisions:
+- ga_version_id: GA299869-V1
+  ga_id: GA299869
+  publish_date: '2023-07-04'
+  value: 2456657.72
+  reason: Increase in funding
+- ga_version_id: GA299869-V2
+  ga_id: GA299869
+  publish_date: '2023-07-31'
+  value: 49442.48
+  reason: Increase in funding
+- ga_version_id: GA299869-V3
+  ga_id: GA299869
+  publish_date: '2023-10-24'
+  value: -63833.58
+  reason: Decrease in funding

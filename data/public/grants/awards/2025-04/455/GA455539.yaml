@@ -1,0 +1,36 @@
+award:
+  ga_id: GA455539
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-28'
+  publish_date: '2025-04-07'
+  start_date: '2025-04-02'
+  end_date: '2026-11-30'
+  value: 1409651.13
+  variation_value: 823000.0
+  recipient_name: Futuro Childcare and Education
+  recipient_abn: '79822403370'
+  recipient_suburb: Spit Junction
+  recipient_postcode: '2088'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2232651.13
+revisions:
+- ga_version_id: GA455539-V1
+  ga_id: GA455539
+  publish_date: '2026-03-23'
+  value: 182000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA455539-V2
+  ga_id: GA455539
+  publish_date: '2026-06-18'
+  value: 641000.0
+  reason: Updates to Maximum Cap values

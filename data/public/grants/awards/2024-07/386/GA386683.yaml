@@ -1,0 +1,40 @@
+award:
+  ga_id: GA386683
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Ear and Eyes Trachoma
+  sub_program: Ear and Eyes Trachoma
+  category: Indigenous Health
+  go_id: GO6764
+  selection_process: Closed Non-Competitive
+  purpose: Ear and Eyes Trachoma
+  approval_date: '2024-03-21'
+  publish_date: '2024-07-09'
+  start_date: '2024-07-03'
+  end_date: '2025-06-30'
+  value: 200000.0
+  variation_value: 430326.4
+  recipient_name: Northern Territory of Australia
+  recipient_abn: '84085734992'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 630326.4
+revisions:
+- ga_version_id: GA386683-V1
+  ga_id: GA386683
+  publish_date: '2024-12-05'
+  value: 218563.2
+  reason: Increase in funding
+- ga_version_id: GA386683-V2
+  ga_id: GA386683
+  publish_date: '2025-07-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA386683-V3
+  ga_id: GA386683
+  publish_date: '2026-05-27'
+  value: 211763.2
+  reason: Change to End Date

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA60097
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-24'
+  end_date: '2020-06-30'
+  value: 372398.4
+  variation_value: 188992.18999999997
+  recipient_name: CatholicCare Diocese of Broken Bay
+  recipient_abn: '71616242198'
+  recipient_suburb: PENNANT HILLS
+  recipient_postcode: '2120'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 561390.59
+revisions:
+- ga_version_id: GA60097-V1
+  ga_id: GA60097
+  publish_date: '2020-04-20'
+  value: 762394.49
+  reason: Increase in funding
+- ga_version_id: GA60097-V2
+  ga_id: GA60097
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60097-V3
+  ga_id: GA60097
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA60097-V4
+  ga_id: GA60097
+  publish_date: '2020-11-11'
+  value: -573403.4
+  reason: Decrease in funding
+- ga_version_id: GA60097-V5
+  ga_id: GA60097
+  publish_date: '2020-12-15'
+  value: null
+  reason: Change to End Date

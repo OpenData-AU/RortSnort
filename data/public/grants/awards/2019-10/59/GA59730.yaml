@@ -1,0 +1,54 @@
+award:
+  ga_id: GA59730
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Adapting Deep Learning for Real-world Medical Image Datasets
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1740
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project aims to investigate new deep learning modelling approaches
+    to leverage real-world large-scale image data sets that contain noisy and incomplete
+    labels and imbalanced class prevalence "“ to enable the use of these data sets
+    for modelling deep learning classifiers. Expected outcomes include an innovative
+    method for modelling deep learning classifiers. The research will involve new
+    inter-disciplinary and international collaborations with machine learning and
+    medical image analysis research institutions.  This should provide significant
+    benefits, such as better understanding of deep learning theory, new deep learning
+    applications that can use previously unexplored data sets, and training for the
+    future Australian workforce.
+  approval_date: '2019-10-17'
+  publish_date: '2019-10-22'
+  start_date: '2019-10-17'
+  end_date: '2023-06-30'
+  value: 988200.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA59730-V1
+  ga_id: GA59730
+  publish_date: '2020-07-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59730-V2
+  ga_id: GA59730
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59730-V3
+  ga_id: GA59730
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59730-V4
+  ga_id: GA59730
+  publish_date: '2025-04-16'
+  value: null
+  reason: Variation to Grant

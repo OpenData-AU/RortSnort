@@ -1,0 +1,37 @@
+award:
+  ga_id: GA313
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Remote Vocational Training Scheme
+  sub_program: Remote Vocational Training Scheme
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides a vocational training program that delivers structured distance
+    education and supervision to doctors to support them gain Fellowship of a GP College.  A
+    suitable location is a single doctor town or a town where the medical services.
+  approval_date: '2017-10-18'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-12-31'
+  value: 13194785.45
+  variation_value: 1319478.55
+  recipient_name: Remote Vocational Training Scheme ltd
+  recipient_abn: '99122891838'
+  recipient_suburb: ALBURY
+  recipient_postcode: '2640'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14514264.0
+revisions:
+- ga_version_id: GA313-V1
+  ga_id: GA313
+  publish_date: '2018-03-02'
+  value: 1319478.55
+  reason: GST
+- ga_version_id: GA313-V2
+  ga_id: GA313
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

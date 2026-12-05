@@ -1,0 +1,38 @@
+award:
+  ga_id: GA99728
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 6469.2
+  variation_value: 1150.08
+  recipient_name: Preston Neighbourhood House Inc
+  recipient_abn: '66801857062'
+  recipient_suburb: Preston
+  recipient_postcode: '3072'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3071
+  total_value: 7619.28
+revisions:
+- ga_version_id: GA99728-V1
+  ga_id: GA99728
+  publish_date: '2020-09-01'
+  value: 862.56
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA99728-V2
+  ga_id: GA99728
+  publish_date: '2020-09-29'
+  value: 287.52
+  reason: Two Week Extension Victoria

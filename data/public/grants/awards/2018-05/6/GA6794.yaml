@@ -1,0 +1,32 @@
+award:
+  ga_id: GA6794
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Radioactive Waste Management
+  sub_program: National Radioactive Waste Management Facility Community Benefit Grant
+  category: Small Business
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Purchase and upgrade of the Hawker Aerodrome Refuelling Facility, including
+    installation of credit card payment facilities, to provide 24–hour user access
+    and expanded tourism charter activity.
+  approval_date: '2018-03-27'
+  publish_date: '2018-05-31'
+  start_date: '2018-05-23'
+  end_date: '2019-01-31'
+  value: 109268.5
+  variation_value: 9933.5
+  recipient_name: The Flinders Ranges Council
+  recipient_abn: '43952255151'
+  recipient_suburb: Quorn
+  recipient_postcode: '5433'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5434
+  total_value: 119202.0
+revisions:
+- ga_version_id: GA6794-V1
+  ga_id: GA6794
+  publish_date: '2019-03-20'
+  value: 9933.5
+  reason: Correct GST status and account string

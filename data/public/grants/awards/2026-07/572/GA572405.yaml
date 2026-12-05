@@ -1,0 +1,37 @@
+award:
+  ga_id: GA572405
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO1430
+  selection_process: One-off/Ad hoc
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2026-02-05'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-09-30'
+  value: 284516.1
+  variation_value: 18292.87
+  recipient_name: Christian Emergency Food Centre Inc.
+  recipient_abn: '79590217561'
+  recipient_suburb: HORSHAM
+  recipient_postcode: '3400'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 302808.97
+revisions:
+- ga_version_id: GA572405-V1
+  ga_id: GA572405
+  publish_date: '2026-09-24'
+  value: 8250.97
+  reason: Increase in funding
+- ga_version_id: GA572405-V2
+  ga_id: GA572405
+  publish_date: '2026-11-20'
+  value: 10041.9
+  reason: Increase in funding

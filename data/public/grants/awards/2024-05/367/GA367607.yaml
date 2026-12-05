@@ -1,0 +1,40 @@
+award:
+  ga_id: GA367607
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - VIC Postgraduate
+  category: Education Support
+  go_id: GO6611
+  selection_process: Demand Driven
+  purpose: Round 1 Commonwealth Teaching Scholarships
+  approval_date: '2024-05-08'
+  publish_date: '2024-05-09'
+  start_date: '2024-05-08'
+  end_date: '2035-12-31'
+  value: 880000.0
+  variation_value: -28000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: 852000.0
+revisions:
+- ga_version_id: GA367607-V1
+  ga_id: GA367607
+  publish_date: '2025-06-25'
+  value: -20000.0
+  reason: PG24-01174 Request for Exemption approved
+- ga_version_id: GA367607-V2
+  ga_id: GA367607
+  publish_date: '2025-08-11'
+  value: -10000.0
+  reason: Reduction in funding 2 recipients.
+- ga_version_id: GA367607-V3
+  ga_id: GA367607
+  publish_date: '2025-09-30'
+  value: 2000.0
+  reason: Remote Placement Payment to one recipient

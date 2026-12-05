@@ -1,0 +1,38 @@
+award:
+  ga_id: GA12460
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 4880227.09
+  variation_value: 110354.14000000001
+  recipient_name: DUO Services Australia Ltd
+  recipient_abn: '20151804321'
+  recipient_suburb: GRIFFITH
+  recipient_postcode: '2603'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4990581.2299999995
+revisions:
+- ga_version_id: GA12460-V1
+  ga_id: GA12460
+  publish_date: '2019-05-13'
+  value: 73203.41
+  reason: Increase in funding
+- ga_version_id: GA12460-V2
+  ga_id: GA12460
+  publish_date: '2020-08-26'
+  value: 37150.73
+  reason: Increase in funding

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA72524
+  uuid: null
+  agency: Department of Defence
+  program: Centre for Defence Industry Capability Program
+  sub_program: Capability Improvement Grant
+  category: Small Business
+  go_id: GO224
+  selection_process: Open Non-competitive
+  purpose: A Capability Improvement Grant was awarded to undertake Strategic Business
+    Issues and Financial Management Systems activities.
+  approval_date: '2019-09-10'
+  publish_date: '2020-03-30'
+  start_date: '2019-10-01'
+  end_date: '2020-09-30'
+  value: 33385.0
+  variation_value: null
+  recipient_name: Australian Aerospace Engineering Pty L
+  recipient_abn: '90114643999'
+  recipient_suburb: Table Top
+  recipient_postcode: '2640'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2640
+  total_value: null
+revisions:
+- ga_version_id: GA72524-V1
+  ga_id: GA72524
+  publish_date: '2020-10-19'
+  value: null
+  reason: Vary end date

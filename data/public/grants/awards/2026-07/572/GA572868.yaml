@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572868
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 1077475.74
+  variation_value: 42137.7
+  recipient_name: Mirridong Services Inc.
+  recipient_abn: '34210703350'
+  recipient_suburb: YARRAM
+  recipient_postcode: '3971'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1119613.44
+revisions:
+- ga_version_id: GA572868-V1
+  ga_id: GA572868
+  publish_date: '2026-09-10'
+  value: 42137.7
+  reason: Increase in funding

@@ -1,0 +1,72 @@
+award:
+  ga_id: GA400416
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Operational - AOD Treatment
+  sub_program: Non Government Organisation Treatment Grants Program
+  category: Addiction and Substance Abuse
+  go_id: GO5364
+  selection_process: Closed Non-Competitive
+  purpose: Supporting Primary Health Networks to commission a range of drug and alcohol
+    treatment services across Australia.
+  approval_date: '2016-04-22'
+  publish_date: '2024-10-30'
+  start_date: '2016-07-01'
+  end_date: '2020-06-30'
+  value: 1377189.44
+  variation_value: 13536289.61
+  recipient_name: SA Rural Health Network Limited
+  recipient_abn: '27152430914'
+  recipient_suburb: NURIOOTPA
+  recipient_postcode: '5355'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14913479.049999999
+revisions:
+- ga_version_id: GA400416-V1
+  ga_id: GA400416
+  publish_date: '2024-12-03'
+  value: 2607355.3
+  reason: Variation to add funding and extend end dates.
+- ga_version_id: GA400416-V2
+  ga_id: GA400416
+  publish_date: '2024-12-03'
+  value: 14328.72
+  reason: Variation to add funding
+- ga_version_id: GA400416-V3
+  ga_id: GA400416
+  publish_date: '2024-12-03'
+  value: 2648453.4
+  reason: Variation to add funding and extend end dates.
+- ga_version_id: GA400416-V4
+  ga_id: GA400416
+  publish_date: '2024-12-03'
+  value: 2731174.12
+  reason: Variation to add funding
+- ga_version_id: GA400416-V5
+  ga_id: GA400416
+  publish_date: '2024-12-03'
+  value: 10139.07
+  reason: Variation to add funding
+- ga_version_id: GA400416-V6
+  ga_id: GA400416
+  publish_date: '2025-07-01'
+  value: 54672.28
+  reason: Variation to add funding
+- ga_version_id: GA400416-V7
+  ga_id: GA400416
+  publish_date: '2025-08-05'
+  value: 4076896.05
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA400416-V8
+  ga_id: GA400416
+  publish_date: '2025-11-26'
+  value: -47057.19
+  reason: Decrease in funding
+- ga_version_id: GA400416-V9
+  ga_id: GA400416
+  publish_date: '2026-06-25'
+  value: 1440327.86
+  reason: Change to End Date

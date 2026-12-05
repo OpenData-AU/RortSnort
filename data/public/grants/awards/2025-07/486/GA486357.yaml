@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486357
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 3414784.14
+  variation_value: 1058857.05
+  recipient_name: MECWA
+  recipient_abn: '59004927244'
+  recipient_suburb: MALVERN
+  recipient_postcode: '3144'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4473641.19
+revisions:
+- ga_version_id: GA486357-V1
+  ga_id: GA486357
+  publish_date: '2026-01-14'
+  value: 898909.0
+  reason: Increase in funding
+- ga_version_id: GA486357-V2
+  ga_id: GA486357
+  publish_date: '2026-07-02'
+  value: 94788.42
+  reason: Increase in funding
+- ga_version_id: GA486357-V3
+  ga_id: GA486357
+  publish_date: '2026-11-26'
+  value: 65159.63
+  reason: Increase in funding

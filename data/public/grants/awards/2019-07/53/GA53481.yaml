@@ -1,0 +1,88 @@
+award:
+  ga_id: GA53481
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre Based Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 316103.82
+  variation_value: 1554936.2000000002
+  recipient_name: MannaCare Inc
+  recipient_abn: '15698364348'
+  recipient_suburb: DONCASTER
+  recipient_postcode: '3108'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1871040.0200000003
+revisions:
+- ga_version_id: GA53481-V1
+  ga_id: GA53481
+  publish_date: '2019-11-18'
+  value: 4741.56
+  reason: Increase in funding
+- ga_version_id: GA53481-V10
+  ga_id: GA53481
+  publish_date: '2024-05-31'
+  value: -116993.38
+  reason: Decrease in funding
+- ga_version_id: GA53481-V11
+  ga_id: GA53481
+  publish_date: '2024-09-09'
+  value: 116993.38
+  reason: Change to End Date
+- ga_version_id: GA53481-V12
+  ga_id: GA53481
+  publish_date: '2024-09-23'
+  value: -343565.24
+  reason: Decrease in funding
+- ga_version_id: GA53481-V2
+  ga_id: GA53481
+  publish_date: '2020-04-20'
+  value: 656852.31
+  reason: Increase in funding
+- ga_version_id: GA53481-V3
+  ga_id: GA53481
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53481-V4
+  ga_id: GA53481
+  publish_date: '2021-10-12'
+  value: 19329.91
+  reason: Increase in funding
+- ga_version_id: GA53481-V5
+  ga_id: GA53481
+  publish_date: '2022-03-11'
+  value: 375401.89
+  reason: Increase in funding
+- ga_version_id: GA53481-V6
+  ga_id: GA53481
+  publish_date: '2022-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53481-V7
+  ga_id: GA53481
+  publish_date: '2023-05-16'
+  value: 412916.13
+  reason: Increase in funding
+- ga_version_id: GA53481-V8
+  ga_id: GA53481
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53481-V9
+  ga_id: GA53481
+  publish_date: '2024-05-02'
+  value: 429259.64
+  reason: Increase in funding

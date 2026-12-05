@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92228
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 58080.0
+  variation_value: 33720.0
+  recipient_name: Senior Care Group Pty Ltd
+  recipient_abn: null
+  recipient_suburb: MARCOOLA
+  recipient_postcode: '4564'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 91800.0
+revisions:
+- ga_version_id: GA92228-V1
+  ga_id: GA92228
+  publish_date: '2021-02-26'
+  value: 33720.0
+  reason: Increase in funding
+- ga_version_id: GA92228-V2
+  ga_id: GA92228
+  publish_date: '2021-03-02'
+  value: null
+  reason: Change to End Date

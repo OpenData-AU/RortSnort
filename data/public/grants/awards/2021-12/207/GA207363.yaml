@@ -1,0 +1,50 @@
+award:
+  ga_id: GA207363
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health Early Intervention
+  sub_program: COVID-19 Mental Health Early Intervention
+  category: Mental Health
+  go_id: GO5329
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 Mental Health Early Intervention
+  approval_date: '2021-09-20'
+  publish_date: '2021-12-24'
+  start_date: '2021-12-22'
+  end_date: '2022-06-30'
+  value: 495000.0
+  variation_value: 513981.52
+  recipient_name: Butterfly Foundation
+  recipient_abn: '42102193582'
+  recipient_suburb: CROWS NEST
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1008981.52
+revisions:
+- ga_version_id: GA207363-V1
+  ga_id: GA207363
+  publish_date: '2022-08-04'
+  value: 247500.0
+  reason: Increase in funding
+- ga_version_id: GA207363-V2
+  ga_id: GA207363
+  publish_date: '2022-08-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA207363-V3
+  ga_id: GA207363
+  publish_date: '2023-02-13'
+  value: 247500.0
+  reason: Increase in funding
+- ga_version_id: GA207363-V4
+  ga_id: GA207363
+  publish_date: '2023-03-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA207363-V5
+  ga_id: GA207363
+  publish_date: '2023-08-01'
+  value: 18981.52
+  reason: Increase in funding

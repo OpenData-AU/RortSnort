@@ -1,0 +1,35 @@
+award:
+  ga_id: GA31752
+  uuid: null
+  agency: Department of Social Services
+  program: Commonwealth Financial Counselling and Financial Capability - Service Continuity
+  sub_program: Commonwealth Financial Counselling and Financial Capability Continuation
+  category: Community Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2018-12-07'
+  publish_date: '2019-01-08'
+  start_date: '2019-01-01'
+  end_date: '2019-12-31'
+  value: 88000.0
+  variation_value: null
+  recipient_name: Vietnamese Community in Australia NSW Chapter Inc
+  recipient_abn: '21583509480'
+  recipient_suburb: CABRAMATTA
+  recipient_postcode: '2166'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA31752-V1
+  ga_id: GA31752
+  publish_date: '2019-11-29'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA31752-V2
+  ga_id: GA31752
+  publish_date: '2019-12-19'
+  value: null
+  reason: Decrease in funding

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109389
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 13680.0
+  variation_value: 12240.0
+  recipient_name: McArthur (SA) Pty Ltd
+  recipient_abn: '97007895703'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 25920.0
+revisions:
+- ga_version_id: GA109389-V1
+  ga_id: GA109389
+  publish_date: '2020-09-16'
+  value: 3240.0
+  reason: Increase in funding
+- ga_version_id: GA109389-V2
+  ga_id: GA109389
+  publish_date: '2021-02-26'
+  value: 9000.0
+  reason: Increase in funding
+- ga_version_id: GA109389-V3
+  ga_id: GA109389
+  publish_date: '2021-03-12'
+  value: null
+  reason: Change to End Date

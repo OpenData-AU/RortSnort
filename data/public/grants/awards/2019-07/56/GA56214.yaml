@@ -1,0 +1,30 @@
+award:
+  ga_id: GA56214
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Continuity of Support
+  sub_program: Continuity of Support
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Continuity of Support
+  approval_date: '2019-03-20'
+  publish_date: '2019-07-18'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 4714359.9
+  variation_value: 288935.11
+  recipient_name: Health Network Northern Territory
+  recipient_abn: '17158970480'
+  recipient_suburb: WINNELLIE
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5003295.010000001
+revisions:
+- ga_version_id: GA56214-V1
+  ga_id: GA56214
+  publish_date: '2020-11-09'
+  value: 288935.11
+  reason: Increase in funding

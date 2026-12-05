@@ -1,0 +1,41 @@
+award:
+  ga_id: GA342598
+  uuid: null
+  agency: Department of Education
+  program: Community Child Care Fund Restricted Expansion (Closing the Gap)
+  sub_program: Community Child Care Fund Restricted in Kowanyama  Expansion (Closing
+    the Gap)
+  category: Child Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To assist Grantee in operating early childhood education and care (ECEC)
+    in Kowanyama, QLD. Grants provided under the Community Child Care Fund - Restricted
+    (CCCFR) expansion program are intended to supplement fee income received from
+    families, including Child Care Subsidy and Additional Child Care Subsidy and increase
+    participation of First Nations children and families in ECEC services in remote
+    and very remote locations.
+  approval_date: '2023-09-20'
+  publish_date: '2023-11-03'
+  start_date: '2023-11-24'
+  end_date: '2025-06-30'
+  value: 1356532.1
+  variation_value: 474711.6
+  recipient_name: Kowanyama Aboriginal Shire Council
+  recipient_abn: '86255216480'
+  recipient_suburb: Kowanyama
+  recipient_postcode: '4892'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4892
+  total_value: 1831243.7000000002
+revisions:
+- ga_version_id: GA342598-V1
+  ga_id: GA342598
+  publish_date: '2023-11-03'
+  value: null
+  reason: Incorrect start and approval dates entered
+- ga_version_id: GA342598-V2
+  ga_id: GA342598
+  publish_date: '2025-06-04'
+  value: 474711.6
+  reason: Grant timeframe extended and additional funding provided.

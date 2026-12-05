@@ -1,0 +1,33 @@
+award:
+  ga_id: GA11670
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2016-05-26'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 8210.03
+  variation_value: 123.15
+  recipient_name: Winda-mara Aboriginal Corporation
+  recipient_abn: '71636105116'
+  recipient_suburb: HEYWOOD
+  recipient_postcode: '3304'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8333.18
+revisions:
+- ga_version_id: GA11670-V1
+  ga_id: GA11670
+  publish_date: '2019-05-31'
+  value: 123.15
+  reason: Increase in funding

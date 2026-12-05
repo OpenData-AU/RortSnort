@@ -1,0 +1,41 @@
+award:
+  ga_id: GA256520
+  uuid: null
+  agency: Department of Social Services
+  program: 3AP1 CALD Prevention
+  sub_program: 3AP CALD Prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: CALD Community leaders are engaged to take a role in changing attitudes
+    in their community to prevent violence.
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 69300.0
+  variation_value: 85196.11
+  recipient_name: Australian Greek Welfare Society Limited
+  recipient_abn: '82005110305'
+  recipient_suburb: BRUNSWICK
+  recipient_postcode: '3056'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 154496.11
+revisions:
+- ga_version_id: GA256520-V1
+  ga_id: GA256520
+  publish_date: '2023-02-10'
+  value: 6821.55
+  reason: Increase in funding
+- ga_version_id: GA256520-V2
+  ga_id: GA256520
+  publish_date: '2023-06-09'
+  value: 69300.0
+  reason: Change to End Date
+- ga_version_id: GA256520-V3
+  ga_id: GA256520
+  publish_date: '2023-10-06'
+  value: 9074.56
+  reason: Increase in funding

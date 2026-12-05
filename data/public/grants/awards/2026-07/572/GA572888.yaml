@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572888
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 1077468.13
+  variation_value: 45165.29
+  recipient_name: Community Living Association Inc
+  recipient_abn: '16123793282'
+  recipient_suburb: ALBANY
+  recipient_postcode: '6330'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1122633.42
+revisions:
+- ga_version_id: GA572888-V1
+  ga_id: GA572888
+  publish_date: '2026-08-19'
+  value: 45165.29
+  reason: Increase in funding

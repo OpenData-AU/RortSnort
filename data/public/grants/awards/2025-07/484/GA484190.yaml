@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484190
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home or community general respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 701489.86
+  variation_value: 25423.78
+  recipient_name: Shire of Northam
+  recipient_abn: '42826617380'
+  recipient_suburb: NORTHAM
+  recipient_postcode: '6401'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 726913.64
+revisions:
+- ga_version_id: GA484190-V1
+  ga_id: GA484190
+  publish_date: '2026-02-04'
+  value: 15378.43
+  reason: Increase in funding
+- ga_version_id: GA484190-V2
+  ga_id: GA484190
+  publish_date: '2026-11-27'
+  value: 10045.35
+  reason: Increase in funding

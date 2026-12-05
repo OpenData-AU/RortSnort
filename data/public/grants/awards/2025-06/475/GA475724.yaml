@@ -1,0 +1,36 @@
+award:
+  ga_id: GA475724
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-20'
+  publish_date: '2025-06-06'
+  start_date: '2025-06-04'
+  end_date: '2026-11-30'
+  value: 64464.92
+  variation_value: 51000.0
+  recipient_name: Connect After School Proprietary Limited
+  recipient_abn: '17628071812'
+  recipient_suburb: Bibra Lake
+  recipient_postcode: '6163'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 115464.92
+revisions:
+- ga_version_id: GA475724-V1
+  ga_id: GA475724
+  publish_date: '2026-03-24'
+  value: 34000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA475724-V2
+  ga_id: GA475724
+  publish_date: '2026-09-30'
+  value: 17000.0
+  reason: Updates to Maximum Cap values

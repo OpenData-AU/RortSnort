@@ -1,0 +1,31 @@
+award:
+  ga_id: GA590264
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Perinatal Mental Health and Wellbeing
+  sub_program: Perinatal Mental Health and Wellbeing
+  category: Mental Health
+  go_id: GO1770
+  selection_process: One-off/Ad hoc
+  purpose: Perinatal Mental Health and Wellbeing
+  approval_date: '2019-07-01'
+  publish_date: '2026-10-20'
+  start_date: '2020-10-22'
+  end_date: '2020-12-31'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Red Nose Limited
+  recipient_abn: '81462345159'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590264-V1
+  ga_id: GA590264
+  publish_date: '2026-10-20'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA54796.

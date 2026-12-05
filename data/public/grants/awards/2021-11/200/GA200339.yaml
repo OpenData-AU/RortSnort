@@ -1,0 +1,40 @@
+award:
+  ga_id: GA200339
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-09-27'
+  publish_date: '2021-11-04'
+  start_date: '2021-11-03'
+  end_date: '2022-12-31'
+  value: 32787.69
+  variation_value: 14524.9
+  recipient_name: Tweed Shire Council
+  recipient_abn: '90178732496'
+  recipient_suburb: MURWILLUMBAH
+  recipient_postcode: '2484'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47312.590000000004
+revisions:
+- ga_version_id: GA200339-V1
+  ga_id: GA200339
+  publish_date: '2022-08-15'
+  value: 721.41
+  reason: Increase in funding
+- ga_version_id: GA200339-V2
+  ga_id: GA200339
+  publish_date: '2022-10-19'
+  value: 27606.98
+  reason: Increase in funding
+- ga_version_id: GA200339-V3
+  ga_id: GA200339
+  publish_date: '2023-04-05'
+  value: -13803.49
+  reason: Decrease in funding

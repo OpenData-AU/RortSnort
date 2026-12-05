@@ -1,0 +1,36 @@
+award:
+  ga_id: GA9441
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2018-05-04'
+  publish_date: '2018-07-13'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 119344.81
+  variation_value: null
+  recipient_name: North Townsville Community Hub Inc
+  recipient_abn: '13463238900'
+  recipient_suburb: DEERAGUN
+  recipient_postcode: '4818'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA9441-V1
+  ga_id: GA9441
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA9441-V2
+  ga_id: GA9441
+  publish_date: '2020-11-10'
+  value: null
+  reason: Increase in funding

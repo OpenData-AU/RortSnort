@@ -1,0 +1,39 @@
+award:
+  ga_id: GA11457
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 360748.65
+  variation_value: -315655.06
+  recipient_name: Merimbula Home Nursing Pty Limited ATF Merimbula Home Nursing Service
+    Trust
+  recipient_abn: '80084596244'
+  recipient_suburb: MERIMBULA
+  recipient_postcode: '2548'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 45093.590000000026
+revisions:
+- ga_version_id: GA11457-V1
+  ga_id: GA11457
+  publish_date: '2018-09-28'
+  value: -315655.06
+  reason: Decrease in funding
+- ga_version_id: GA11457-V2
+  ga_id: GA11457
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to End Date

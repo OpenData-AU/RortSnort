@@ -1,0 +1,32 @@
+award:
+  ga_id: GA34535
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Care Research and Data
+  sub_program: Primary Health Care Research and Data
+  category: Medical Research
+  go_id: GO2192
+  selection_process: Demand Driven
+  purpose: 'Health Policy Research and Data Program: to support the provision of information
+    to the Commonwealth to assist in improving the capacity, quality and safety of
+    the Australian health care system to meet current and future needs.'
+  approval_date: '2019-02-01'
+  publish_date: '2019-02-26'
+  start_date: '2019-02-14'
+  end_date: '2019-12-31'
+  value: 660000.0
+  variation_value: null
+  recipient_name: Australian Prostate Cancer Research
+  recipient_abn: '63151598908'
+  recipient_suburb: NORTH MELBOURNE
+  recipient_postcode: '3051'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA34535-V1
+  ga_id: GA34535
+  publish_date: '2020-09-07'
+  value: null
+  reason: Change to End Date

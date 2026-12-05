@@ -1,0 +1,35 @@
+award:
+  ga_id: GA78843
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-04-29'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-15'
+  end_date: '2021-06-30'
+  value: 175175.0
+  variation_value: 140140.0
+  recipient_name: Muslim Care
+  recipient_abn: '43161377948'
+  recipient_suburb: CAMPSIE
+  recipient_postcode: '2194'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 315315.0
+revisions:
+- ga_version_id: GA78843-V1
+  ga_id: GA78843
+  publish_date: '2020-06-03'
+  value: 140140.0
+  reason: Increase in funding
+- ga_version_id: GA78843-V2
+  ga_id: GA78843
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

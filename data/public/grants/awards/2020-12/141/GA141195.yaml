@@ -1,0 +1,49 @@
+award:
+  ga_id: GA141195
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Decoding the enigmatic biology of human gamma-delta T cells
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3074
+  selection_process: Targeted or Restricted Competitive
+  purpose: The immune system surveys our body examining molecules that signal whether
+    or not everything is ok. T cells are a central to this and use their receptors
+    to monitor these molecular signals. A specialised subset of T cells known as gamma-delta
+    T cells are critical to detecting infection and cancer, yet their fundamental
+    biology is poorly understood. This project aims to unravel this elusive biology.
+    The aims are to understand 1. The diversity in function between gamma-delta T
+    cell subsets, and 2. The diversity in gamma-delta T cell receptors and the molecules
+    that these receptors detect. This work is essential for understanding gamma-delta
+    T cell immunology which is critical if we ultimately wish to harness this to improve
+    human health.
+  approval_date: '2020-12-01'
+  publish_date: '2020-12-08'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 462948.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA141195-V1
+  ga_id: GA141195
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141195-V2
+  ga_id: GA141195
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141195-V3
+  ga_id: GA141195
+  publish_date: '2024-05-22'
+  value: null
+  reason: Variation to Grant

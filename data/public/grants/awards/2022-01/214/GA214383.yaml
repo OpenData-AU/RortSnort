@@ -1,0 +1,43 @@
+award:
+  ga_id: GA214383
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Privacy preserving and data utility in outsourced systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: Making the best tradeoff between data privacy and utility is a vital challenge
+    in privacy-preserving outsourcing environments.  This project aims to develop
+    a balanced distributed framework to achieve the best utility of outsourced data
+    while protecting private information.  The framework consists of general structure
+    of distributed evolutionary algorithms  and a predefined topology for  high optimization
+    efficiency and a dynamic grouping recombination model. The project outcomes will
+    be beneficial to applications in the nation as it  incorporates new privacy constraints
+    and utility requirements raised by emerging technologies to enable better protection
+    of sensitive information and maximal data utility in outsourced systems.
+  approval_date: '2022-01-14'
+  publish_date: '2022-01-20'
+  start_date: '2022-01-14'
+  end_date: '2024-12-31'
+  value: 465000.0
+  variation_value: null
+  recipient_name: Victoria University
+  recipient_abn: '83776954731'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3011
+  total_value: null
+revisions:
+- ga_version_id: GA214383-V1
+  ga_id: GA214383
+  publish_date: '2023-07-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214383-V2
+  ga_id: GA214383
+  publish_date: '2025-06-24'
+  value: null
+  reason: Variation to Grant

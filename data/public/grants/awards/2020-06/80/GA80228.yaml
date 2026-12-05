@@ -1,0 +1,35 @@
+award:
+  ga_id: GA80228
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-05-04'
+  publish_date: '2020-06-02'
+  start_date: '2020-05-26'
+  end_date: '2021-06-30'
+  value: 158400.0
+  variation_value: 182424.0
+  recipient_name: People Who Care (Inc.)
+  recipient_abn: '49795985744'
+  recipient_suburb: GUILDFORD
+  recipient_postcode: '6055'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 340824.0
+revisions:
+- ga_version_id: GA80228-V1
+  ga_id: GA80228
+  publish_date: '2020-06-16'
+  value: 182424.0
+  reason: Increase in funding
+- ga_version_id: GA80228-V2
+  ga_id: GA80228
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

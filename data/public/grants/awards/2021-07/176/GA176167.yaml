@@ -1,0 +1,36 @@
+award:
+  ga_id: GA176167
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Smart Fruit Fly Management - Commonwealth to Lead Reform - Departmental
+  sub_program: Smart Fruit Fly Management
+  category: Rural Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Supports research and development activities into fruit fly management
+    and demonstrate effective fruit fly management techniques.
+  approval_date: '2021-06-18'
+  publish_date: '2021-07-07'
+  start_date: '2021-06-25'
+  end_date: '2022-06-30'
+  value: 330000.0
+  variation_value: 254100.0
+  recipient_name: Plant Health Australia Limited
+  recipient_abn: '97092607997'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 584100.0
+revisions:
+- ga_version_id: GA176167-V1
+  ga_id: GA176167
+  publish_date: '2022-04-12'
+  value: 254100.0
+  reason: Increase in funding
+- ga_version_id: GA176167-V2
+  ga_id: GA176167
+  publish_date: '2022-04-13'
+  value: null
+  reason: Change to End Date

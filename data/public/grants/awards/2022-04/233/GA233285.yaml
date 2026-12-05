@@ -1,0 +1,35 @@
+award:
+  ga_id: GA233285
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-28'
+  start_date: '2022-04-20'
+  end_date: '2022-06-30'
+  value: 39200.0
+  variation_value: 240.0
+  recipient_name: Latvian Friendly Society Ltd
+  recipient_abn: '44087648977'
+  recipient_suburb: WANTIRNA SOUTH
+  recipient_postcode: '3152'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 39440.0
+revisions:
+- ga_version_id: GA233285-V1
+  ga_id: GA233285
+  publish_date: '2022-08-05'
+  value: 240.0
+  reason: Increase in funding
+- ga_version_id: GA233285-V2
+  ga_id: GA233285
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA287769
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Physical Activity Projects
+  sub_program: Physical Activity Projects
+  category: Recreation and Sport
+  go_id: GO5897
+  selection_process: Closed Non-Competitive
+  purpose: The provision of this funding for Community Street Soccer Programme will
+    build on participation levels at existing sites and will provide consistency in
+    programme delivery to those identified as most in need within the community.
+  approval_date: '2023-01-10'
+  publish_date: '2023-03-10'
+  start_date: '2023-03-09'
+  end_date: '2025-06-30'
+  value: 10626000.0
+  variation_value: 407469.92
+  recipient_name: National Heart Foundation of Australia
+  recipient_abn: '98008419761'
+  recipient_suburb: DOCKLANDS
+  recipient_postcode: '3008'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11033469.92
+revisions:
+- ga_version_id: GA287769-V1
+  ga_id: GA287769
+  publish_date: '2023-08-01'
+  value: 407469.92
+  reason: Increase in funding
+- ga_version_id: GA287769-V2
+  ga_id: GA287769
+  publish_date: '2025-01-30'
+  value: null
+  reason: Change to End Date

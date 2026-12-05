@@ -1,0 +1,31 @@
+award:
+  ga_id: GA315700
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO6260
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2023-05-15'
+  publish_date: '2023-06-26'
+  start_date: '2023-06-23'
+  end_date: '2026-06-30'
+  value: 14691913.5
+  variation_value: 11348316.84
+  recipient_name: Primary Care Gold Coast Limited
+  recipient_abn: '47152953092'
+  recipient_suburb: ROBINA
+  recipient_postcode: '4226'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 26040230.34
+revisions:
+- ga_version_id: GA315700-V1
+  ga_id: GA315700
+  publish_date: '2024-09-16'
+  value: 11348316.84
+  reason: Increase in funding

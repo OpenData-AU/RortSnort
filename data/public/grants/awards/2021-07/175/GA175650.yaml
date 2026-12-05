@@ -1,0 +1,36 @@
+award:
+  ga_id: GA175650
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parenting Support Services non SACS - Place Based Initiatives
+  sub_program: Children and Parenting
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Families and Communities Program, Children and Parenting Support grant
+    funding in Place Based sites.
+  approval_date: '2021-04-30'
+  publish_date: '2021-07-02'
+  start_date: '2021-07-01'
+  end_date: '2024-06-30'
+  value: 1080000.0
+  variation_value: -445000.0
+  recipient_name: FWACLG Pty Ltd
+  recipient_abn: null
+  recipient_suburb: CEDUNA
+  recipient_postcode: '5690'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 635000.0
+revisions:
+- ga_version_id: GA175650-V1
+  ga_id: GA175650
+  publish_date: '2022-03-18'
+  value: 95000.0
+  reason: Increase in funding
+- ga_version_id: GA175650-V2
+  ga_id: GA175650
+  publish_date: '2022-09-05'
+  value: -540000.0
+  reason: Decrease in funding

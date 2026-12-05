@@ -1,0 +1,43 @@
+award:
+  ga_id: GA367266
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO4193
+  selection_process: Open Non-competitive
+  purpose: Funding to a liquidator of an assetless company to investigate and prepare
+    a report under section 533(2) of the Corporations Act 2001, where possible offences
+    or misconduct had occurred that may warrant ASIC commencing its own investigation
+    or taking enforcement action.
+  approval_date: '2024-04-18'
+  publish_date: '2024-05-09'
+  start_date: '2024-05-09'
+  end_date: '2024-08-16'
+  value: 137040.75
+  variation_value: 82015.0
+  recipient_name: Terrence Rose
+  recipient_abn: '85123284177'
+  recipient_suburb: Brisbane
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 219055.75
+revisions:
+- ga_version_id: GA367266-V1
+  ga_id: GA367266
+  publish_date: '2024-11-29'
+  value: 82015.0
+  reason: Variation to End date & Funding increase
+- ga_version_id: GA367266-V2
+  ga_id: GA367266
+  publish_date: '2025-03-21'
+  value: null
+  reason: Variation to End date
+- ga_version_id: GA367266-V3
+  ga_id: GA367266
+  publish_date: '2025-06-30'
+  value: null
+  reason: Variation to End date

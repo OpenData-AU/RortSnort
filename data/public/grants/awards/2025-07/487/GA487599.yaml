@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487599
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 232527.7
+  variation_value: 8427.41
+  recipient_name: Nillumbik Shire Council
+  recipient_abn: '64487894794'
+  recipient_suburb: GREENSBOROUGH
+  recipient_postcode: '3088'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 240955.11000000002
+revisions:
+- ga_version_id: GA487599-V1
+  ga_id: GA487599
+  publish_date: '2026-02-04'
+  value: 5097.6
+  reason: Increase in funding
+- ga_version_id: GA487599-V2
+  ga_id: GA487599
+  publish_date: '2026-11-27'
+  value: 3329.81
+  reason: Increase in funding

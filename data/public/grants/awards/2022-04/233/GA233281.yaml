@@ -1,0 +1,35 @@
+award:
+  ga_id: GA233281
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-28'
+  start_date: '2022-04-20'
+  end_date: '2022-06-30'
+  value: 60080.0
+  variation_value: 200.0
+  recipient_name: Finncare Incorporated
+  recipient_abn: '26587653803'
+  recipient_suburb: THORNLANDS
+  recipient_postcode: '4165'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 60280.0
+revisions:
+- ga_version_id: GA233281-V1
+  ga_id: GA233281
+  publish_date: '2022-08-05'
+  value: 200.0
+  reason: Increase in funding
+- ga_version_id: GA233281-V2
+  ga_id: GA233281
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

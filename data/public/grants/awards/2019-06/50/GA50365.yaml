@@ -1,0 +1,45 @@
+award:
+  ga_id: GA50365
+  uuid: null
+  agency: Department of Education
+  program: Regional Employment Trials
+  sub_program: Heavy Industry and Trades Multi Skills Program
+  category: Employment Services
+  go_id: GO1707
+  selection_process: Targeted or Restricted Competitive
+  purpose: "The Heavy Industry & Trades Multi Skills Program has been developed to
+    address high levels of unemployed and under educated job seekers in Port Pirie,
+    in sectors where there is strong industry demand for workers. The program will
+    provide job seekers with a diverse range of industry skills, experience and support
+    across a range of trade and heavy industry sectors, to ensure the region has a
+    pool of work–ready people to meet the current and future workforce needs of these
+    sectors.\nThe program will support the following industry sectors:\n \n– Engineering
+    \n– Electrical & Renewables\n\n– Mining & Civil\n \n– Construction\n\nJob seekers
+    who successfully complete the course will have the skills required to commence
+    entry–level positions including labourers, operators, apprenticeships, traineeships
+    and trades assistants."
+  approval_date: '2019-04-05'
+  publish_date: '2019-06-17'
+  start_date: '2019-06-14'
+  end_date: '2020-12-07'
+  value: 203500.0
+  variation_value: -18500.0
+  recipient_name: Regional Development Australia Yorke and Mid North Incorporated
+  recipient_abn: '68705101048'
+  recipient_suburb: PORT PIRIE
+  recipient_postcode: '5540'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5540
+  total_value: 185000.0
+revisions:
+- ga_version_id: GA50365-V1
+  ga_id: GA50365
+  publish_date: '2019-06-21'
+  value: -18500.0
+  reason: Amend GST status and associated amounts
+- ga_version_id: GA50365-V2
+  ga_id: GA50365
+  publish_date: '2020-06-26'
+  value: null
+  reason: Change end date and reprofile funds

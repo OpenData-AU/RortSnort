@@ -1,0 +1,41 @@
+award:
+  ga_id: GA6122
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre-based Respite/Respite Homes
+  sub_program: Centre-based Respite/Respite Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in a home-like environment in the community. This
+    service type is for overnight respite stays.
+  approval_date: '2018-03-01'
+  publish_date: '2018-05-07'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 21663.85
+  variation_value: 36149.63
+  recipient_name: St John of God Outreach Services
+  recipient_abn: '36064831965'
+  recipient_suburb: GREENSBOROUGH
+  recipient_postcode: '3088'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 57813.479999999996
+revisions:
+- ga_version_id: GA6122-V1
+  ga_id: GA6122
+  publish_date: '2019-03-19'
+  value: 17851.67
+  reason: Increase in funding
+- ga_version_id: GA6122-V2
+  ga_id: GA6122
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA6122-V3
+  ga_id: GA6122
+  publish_date: '2020-08-26'
+  value: 18297.96
+  reason: Change to End Date

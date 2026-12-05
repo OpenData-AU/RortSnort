@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483899
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 233749.74
+  variation_value: 8471.68
+  recipient_name: Jagun Aged and Community Care Limited
+  recipient_abn: '73116306346'
+  recipient_suburb: MOONEE BEACH
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 242221.41999999998
+revisions:
+- ga_version_id: GA483899-V1
+  ga_id: GA483899
+  publish_date: '2026-02-04'
+  value: 5124.38
+  reason: Increase in funding
+- ga_version_id: GA483899-V2
+  ga_id: GA483899
+  publish_date: '2026-11-27'
+  value: 3347.3
+  reason: Increase in funding

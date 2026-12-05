@@ -1,0 +1,41 @@
+award:
+  ga_id: GA13289
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 9176.56
+  variation_value: 75436.09999999999
+  recipient_name: South Burnett C.T.C. Inc.
+  recipient_abn: '85399349965'
+  recipient_suburb: KINGAROY
+  recipient_postcode: '4610'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 84612.65999999999
+revisions:
+- ga_version_id: GA13289-V1
+  ga_id: GA13289
+  publish_date: '2019-03-19'
+  value: 9405.98
+  reason: Increase in funding
+- ga_version_id: GA13289-V2
+  ga_id: GA13289
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13289-V3
+  ga_id: GA13289
+  publish_date: '2020-08-26'
+  value: 66030.12
+  reason: Change to End Date

@@ -1,0 +1,55 @@
+award:
+  ga_id: GA174728
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 473923.1
+  variation_value: 23303.509999999995
+  recipient_name: North West Disability Services Incorporated
+  recipient_abn: '28713967409'
+  recipient_suburb: BAULKHAM HILLS
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 497226.61
+revisions:
+- ga_version_id: GA174728-V1
+  ga_id: GA174728
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174728-V2
+  ga_id: GA174728
+  publish_date: '2022-08-15'
+  value: 47.11
+  reason: Increase in funding
+- ga_version_id: GA174728-V3
+  ga_id: GA174728
+  publish_date: '2022-10-19'
+  value: 241614.69
+  reason: Increase in funding
+- ga_version_id: GA174728-V4
+  ga_id: GA174728
+  publish_date: '2022-11-01'
+  value: -12976.72
+  reason: Decrease in funding
+- ga_version_id: GA174728-V5
+  ga_id: GA174728
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174728-V6
+  ga_id: GA174728
+  publish_date: '2022-12-21'
+  value: -205381.57
+  reason: Decrease in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA14200
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite - CoS
+  sub_program: Flexible Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Flexible respite is services that offer any combination of own home, community
+    based, recreation activities and overnight centre-based respite. Flexible respite
+    may include sub-contracting only when the funding dollars come from respite resources.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 3905.09
+  variation_value: -2928.82
+  recipient_name: Fraser Coast Family Networks Inc
+  recipient_abn: '55359296001'
+  recipient_suburb: MARYBOROUGH
+  recipient_postcode: '4650'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 976.27
+revisions:
+- ga_version_id: GA14200-V1
+  ga_id: GA14200
+  publish_date: '2018-09-18'
+  value: -2928.82
+  reason: Decrease in funding
+- ga_version_id: GA14200-V2
+  ga_id: GA14200
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to End Date

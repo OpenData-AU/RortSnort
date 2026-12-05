@@ -1,0 +1,36 @@
+award:
+  ga_id: GA14628
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Support
+  sub_program: Other Community Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community support services other than those outlined in other community
+    support service types.
+  approval_date: '2018-05-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 408320.0
+  variation_value: -272213.32999999996
+  recipient_name: The Benevolent Society
+  recipient_abn: '95084695045'
+  recipient_suburb: GLEBE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 136106.67000000004
+revisions:
+- ga_version_id: GA14628-V1
+  ga_id: GA14628
+  publish_date: '2019-03-29'
+  value: -217213.33
+  reason: Decrease in funding
+- ga_version_id: GA14628-V2
+  ga_id: GA14628
+  publish_date: '2020-08-26'
+  value: -55000.0
+  reason: Decrease in funding

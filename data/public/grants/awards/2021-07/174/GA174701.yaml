@@ -1,0 +1,35 @@
+award:
+  ga_id: GA174701
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-06-02'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2021-09-30'
+  value: 505372.97
+  variation_value: 14414.27
+  recipient_name: Unisson Disability Limited
+  recipient_abn: '28613272772'
+  recipient_suburb: PYMBLE
+  recipient_postcode: '2073'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 519787.24
+revisions:
+- ga_version_id: GA174701-V1
+  ga_id: GA174701
+  publish_date: '2022-03-24'
+  value: 14414.27
+  reason: Increase in funding
+- ga_version_id: GA174701-V2
+  ga_id: GA174701
+  publish_date: '2022-05-10'
+  value: null
+  reason: Change to End Date

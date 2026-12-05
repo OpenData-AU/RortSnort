@@ -1,0 +1,45 @@
+award:
+  ga_id: GA55742
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Wide Projects
+  sub_program: National Wide Projects
+  category: Addiction and Substance Abuse
+  go_id: GO2078
+  selection_process: Closed Non-Competitive
+  purpose: National Wide Projects
+  approval_date: '2019-03-25'
+  publish_date: '2019-07-12'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 373239.6
+  variation_value: 193536.24
+  recipient_name: Australasian Therapeutic Communities Association Inc
+  recipient_abn: '41893350365'
+  recipient_suburb: YASS
+  recipient_postcode: '2582'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 566775.84
+revisions:
+- ga_version_id: GA55742-V1
+  ga_id: GA55742
+  publish_date: '2021-09-08'
+  value: 128911.24
+  reason: Increase in funding
+- ga_version_id: GA55742-V2
+  ga_id: GA55742
+  publish_date: '2021-10-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55742-V3
+  ga_id: GA55742
+  publish_date: '2022-03-28'
+  value: 64625.0
+  reason: Increase in funding
+- ga_version_id: GA55742-V4
+  ga_id: GA55742
+  publish_date: '2023-12-04'
+  value: null
+  reason: Change to End Date

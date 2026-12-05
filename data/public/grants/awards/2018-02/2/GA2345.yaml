@@ -1,0 +1,51 @@
+award:
+  ga_id: GA2345
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Search strategy optimisation by theory, functional analysis and simulation
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a novel computational platform, based on mathematical,
+    statistical and physical theory, as well as advanced simulations, enabling the
+    quantitative prediction of the optimal search strategy to be adopted by populations
+    of agents searching for scarce targets in any given environment. This could lead
+    to significant impacts on breakthrough developments in cancer immunotherapy, search
+    and rescue robotics, ecological and environmental management, and developmental
+    biology.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 387834.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA2345-V1
+  ga_id: GA2345
+  publish_date: '2018-08-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2345-V2
+  ga_id: GA2345
+  publish_date: '2019-07-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2345-V3
+  ga_id: GA2345
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2345-V4
+  ga_id: GA2345
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

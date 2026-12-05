@@ -1,0 +1,42 @@
+award:
+  ga_id: GA76829
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Behaviour/Specialist Intervention
+  sub_program: Behaviour/Specialist Intervention
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These include the range of services relating to supporting people with
+    challenging behaviours and include intensive intervention support, training and
+    education in positive behaviour support and consultancy services for other professionals.
+  approval_date: '2019-02-28'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-15'
+  end_date: '2020-06-30'
+  value: 8535.56
+  variation_value: 13915.210000000001
+  recipient_name: Cerebral Palsy Alliance
+  recipient_abn: '45000062288'
+  recipient_suburb: ALLAMBIE HEIGHTS
+  recipient_postcode: '2100'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22450.77
+revisions:
+- ga_version_id: GA76829-V1
+  ga_id: GA76829
+  publish_date: '2020-05-07'
+  value: 8748.95
+  reason: Increase in funding
+- ga_version_id: GA76829-V2
+  ga_id: GA76829
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76829-V3
+  ga_id: GA76829
+  publish_date: '2020-08-26'
+  value: 5166.26
+  reason: Increase in funding

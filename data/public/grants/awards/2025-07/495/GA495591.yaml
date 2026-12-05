@@ -1,0 +1,31 @@
+award:
+  ga_id: GA495591
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-21'
+  publish_date: '2025-07-30'
+  start_date: '2025-07-28'
+  end_date: '2026-11-30'
+  value: 225322.92
+  variation_value: 171677.08
+  recipient_name: The Outsiders Play Advocates
+  recipient_abn: '18635649884'
+  recipient_suburb: Manly West
+  recipient_postcode: '4179'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 397000.0
+revisions:
+- ga_version_id: GA495591-V1
+  ga_id: GA495591
+  publish_date: '2026-02-02'
+  value: 171677.08
+  reason: Updates to Maximum Cap values

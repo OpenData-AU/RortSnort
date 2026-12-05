@@ -1,0 +1,44 @@
+award:
+  ga_id: GA411095
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Advancing statistical models for clustering data with structured dependence
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: Modern data present increasingly complexities such as heterogeneity and
+    structured dependence among data. Ignoring these features can result in misleading
+    findings. This project aims to develop novel methods to identify important subgroups
+    in data with various forms of dependence. It will introduce techniques that can
+    capture complex relationships in data and enhance model validity. Main outcomes
+    include advanced methods and algorithms that can accurately identify clusters,
+    patterns, outliers, and model evaluation. This will provide significant benefits
+    in statistics and for crime prevention in Australia when the new methods are applied
+    to Queensland Police Service data to understand co-offending crimes, repeat victimisation,
+    and hot spots.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 509809.0
+  variation_value: null
+  recipient_name: Griffith University
+  recipient_abn: '78106094461'
+  recipient_suburb: SOUTHPORT
+  recipient_postcode: '4215'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4215
+  total_value: null
+revisions:
+- ga_version_id: GA411095-V1
+  ga_id: GA411095
+  publish_date: '2025-04-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA411095-V2
+  ga_id: GA411095
+  publish_date: '2025-08-27'
+  value: null
+  reason: Variation to Grant

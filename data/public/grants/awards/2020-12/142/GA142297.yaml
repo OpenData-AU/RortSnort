@@ -1,0 +1,53 @@
+award:
+  ga_id: GA142297
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Constraint-based Privacy Preserving BioSignal Data Management on Blockchain
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to address the issue of user privacy in Bio-Signal data
+    analysis by utilizing the capabilities of differential privacy, smart contracts
+    and blockchain technologies.  This project expects to generate new knowledge in
+    the area of privacy to develop an advanced privacy-preserving Bio-Signal data
+    analytic framework. The expected outcomes of this project include increased privacy
+    of user data, and the unification of standards on human-specific data analysis,
+    saving time and money spent on privacy breaches. This should provide significant
+    benefits in preserving the quality and integrity of the healthcare services provided
+    by the Australian government and private sector.
+  approval_date: '2020-12-11'
+  publish_date: '2020-12-15'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 450000.0
+  variation_value: null
+  recipient_name: RMIT University
+  recipient_abn: '49781030034'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA142297-V1
+  ga_id: GA142297
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142297-V2
+  ga_id: GA142297
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142297-V3
+  ga_id: GA142297
+  publish_date: '2023-07-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142297-V4
+  ga_id: GA142297
+  publish_date: '2025-06-17'
+  value: null
+  reason: Variation to Grant

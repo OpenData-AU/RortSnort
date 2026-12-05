@@ -1,0 +1,53 @@
+award:
+  ga_id: GA12183
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 323382.44
+  variation_value: 549624.39
+  recipient_name: RichmondPRA Limited
+  recipient_abn: '66001280628'
+  recipient_suburb: SYDNEY OLYMPIC PARK
+  recipient_postcode: '2127'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 873006.8300000001
+revisions:
+- ga_version_id: GA12183-V1
+  ga_id: GA12183
+  publish_date: '2019-03-19'
+  value: 4850.74
+  reason: Increase in funding
+- ga_version_id: GA12183-V2
+  ga_id: GA12183
+  publish_date: '2020-08-26'
+  value: 343490.07
+  reason: Change to End Date
+- ga_version_id: GA12183-V3
+  ga_id: GA12183
+  publish_date: '2021-10-12'
+  value: 8829.37
+  reason: Increase in funding
+- ga_version_id: GA12183-V4
+  ga_id: GA12183
+  publish_date: '2022-04-12'
+  value: 192454.21
+  reason: Increase in funding
+- ga_version_id: GA12183-V5
+  ga_id: GA12183
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date

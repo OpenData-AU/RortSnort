@@ -1,0 +1,35 @@
+award:
+  ga_id: GA223994
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-15'
+  publish_date: '2022-03-28'
+  start_date: '2022-03-25'
+  end_date: '2022-06-30'
+  value: 39840.0
+  variation_value: 5430.0
+  recipient_name: Semsley Pty Ltd
+  recipient_abn: '21112311565'
+  recipient_suburb: KILBURN
+  recipient_postcode: '5084'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 45270.0
+revisions:
+- ga_version_id: GA223994-V1
+  ga_id: GA223994
+  publish_date: '2022-08-05'
+  value: 5430.0
+  reason: Increase in funding
+- ga_version_id: GA223994-V2
+  ga_id: GA223994
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

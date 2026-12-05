@@ -1,0 +1,32 @@
+award:
+  ga_id: GA32002
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-11-22'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 47706.88
+  variation_value: 43687.24
+  recipient_name: Bravo Disability Support Network Inc.
+  recipient_abn: '62947760546'
+  recipient_suburb: GYMPIE
+  recipient_postcode: '4570'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 91394.12
+revisions:
+- ga_version_id: GA32002-V1
+  ga_id: GA32002
+  publish_date: '2020-08-26'
+  value: 43687.24
+  reason: Change to End Date

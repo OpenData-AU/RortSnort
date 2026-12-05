@@ -1,0 +1,31 @@
+award:
+  ga_id: GA495058
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-23'
+  publish_date: '2025-07-24'
+  start_date: '2025-07-22'
+  end_date: '2026-11-30'
+  value: 1439987.89
+  variation_value: 152000.0
+  recipient_name: Whiz Kidz Early Learning Centre Proprietary Limited
+  recipient_abn: '35609738865'
+  recipient_suburb: Baulkham Hills
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1591987.89
+revisions:
+- ga_version_id: GA495058-V1
+  ga_id: GA495058
+  publish_date: '2026-04-07'
+  value: 152000.0
+  reason: Updates to Maximum Cap values

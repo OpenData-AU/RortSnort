@@ -1,0 +1,48 @@
+award:
+  ga_id: GA376707
+  uuid: null
+  agency: Department of Foreign Affairs and Trade
+  program: Australian Safeguards Support Program (ASSP) – Grant Program Funding
+  sub_program: Grant activity is defined by the IAEA's Resource Mobilization Priorities
+    and includes several safeguards related research and development tasks agreed
+    by ASNO for funding.
+  category: International Organisations
+  go_id: GO6925
+  selection_process: Closed Non-Competitive
+  purpose: This Grant Program enables the Australian Government to provide direct
+    financial support through the ASSP to the IAEA D&IS Programme consistent with
+    policy intentions. The ASSP coordinates Australian research and development efforts
+    or through limited “in-kind” support procured or delivered by ASNO for the IAEA.
+    The ASSP also delivers improvements in the IAEA safeguards management systems
+    and supports more efficient safeguards and verification operations internationally,
+    in recognition of their central importance to the global non-proliferation architecture.
+  approval_date: '2024-05-23'
+  publish_date: '2024-05-31'
+  start_date: '2024-06-15'
+  end_date: '2025-06-30'
+  value: 7279125.0
+  variation_value: 380000.0
+  recipient_name: International Atomic Energy Agency (IAEA)
+  recipient_abn: null
+  recipient_suburb: Vienna
+  recipient_postcode: '1400'
+  recipient_state: OVERSEAS
+  recipient_country: AUSTRIA
+  activity_location: null
+  total_value: 7659125.0
+revisions:
+- ga_version_id: GA376707-V1
+  ga_id: GA376707
+  publish_date: '2025-06-18'
+  value: 340000.0
+  reason: Amended GA value
+- ga_version_id: GA376707-V2
+  ga_id: GA376707
+  publish_date: '2025-06-19'
+  value: 40000.0
+  reason: Amend GA value
+- ga_version_id: GA376707-V3
+  ga_id: GA376707
+  publish_date: '2026-11-24'
+  value: null
+  reason: End Date extension

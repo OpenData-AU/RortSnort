@@ -1,0 +1,62 @@
+award:
+  ga_id: GA63095
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-08-09'
+  publish_date: '2019-11-21'
+  start_date: '2019-11-01'
+  end_date: '2021-06-30'
+  value: 268431.46
+  variation_value: -11993.73
+  recipient_name: Interchange Incorporated
+  recipient_abn: '94378383723'
+  recipient_suburb: MADDINGTON
+  recipient_postcode: '6109'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 256437.73
+revisions:
+- ga_version_id: GA63095-V1
+  ga_id: GA63095
+  publish_date: '2019-12-02'
+  value: 30033.41
+  reason: Increase in funding
+- ga_version_id: GA63095-V2
+  ga_id: GA63095
+  publish_date: '2020-01-15'
+  value: 8831.82
+  reason: Increase in funding
+- ga_version_id: GA63095-V3
+  ga_id: GA63095
+  publish_date: '2020-04-06'
+  value: -8880.24
+  reason: Decrease in funding
+- ga_version_id: GA63095-V4
+  ga_id: GA63095
+  publish_date: '2020-06-11'
+  value: -7139.02
+  reason: Decrease in funding
+- ga_version_id: GA63095-V5
+  ga_id: GA63095
+  publish_date: '2020-08-26'
+  value: -21755.14
+  reason: Decrease in funding
+- ga_version_id: GA63095-V6
+  ga_id: GA63095
+  publish_date: '2020-09-14'
+  value: -20845.61
+  reason: Decrease in funding
+- ga_version_id: GA63095-V7
+  ga_id: GA63095
+  publish_date: '2021-02-01'
+  value: 7761.05
+  reason: Increase in funding

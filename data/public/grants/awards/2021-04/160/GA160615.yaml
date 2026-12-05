@@ -1,0 +1,36 @@
+award:
+  ga_id: GA160615
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Est Pest Animal and Weed Pipeline
+  sub_program: SFSE - Pest Animal and Weed Management
+  category: Rural Development
+  go_id: GO4210
+  selection_process: Open Competitive
+  purpose: To support development and implementation of new or improved control tools
+    or technologies for established pest animals and weeds.
+  approval_date: '2021-01-27'
+  publish_date: '2021-04-16'
+  start_date: '2021-04-15'
+  end_date: '2023-06-30'
+  value: 871070.2
+  variation_value: 0.0
+  recipient_name: Murdoch University
+  recipient_abn: '61616369313'
+  recipient_suburb: MURDOCH
+  recipient_postcode: '6150'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 871070.2
+revisions:
+- ga_version_id: GA160615-V1
+  ga_id: GA160615
+  publish_date: '2023-03-16'
+  value: -148405.84
+  reason: Decrease in funding
+- ga_version_id: GA160615-V2
+  ga_id: GA160615
+  publish_date: '2023-05-01'
+  value: 148405.84
+  reason: Change to End Date

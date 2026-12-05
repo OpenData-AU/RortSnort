@@ -1,0 +1,35 @@
+award:
+  ga_id: GA303297
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO6043
+  selection_process: Closed Non-Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2023-03-10'
+  publish_date: '2023-05-19'
+  start_date: '2023-05-15'
+  end_date: '2024-09-30'
+  value: 550000.0
+  variation_value: 6727732.0
+  recipient_name: Yerin Aboriginal Health Services Limited
+  recipient_abn: '20919038891'
+  recipient_suburb: MARDI
+  recipient_postcode: '2259'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7277732.0
+revisions:
+- ga_version_id: GA303297-V1
+  ga_id: GA303297
+  publish_date: '2024-09-20'
+  value: 5077732.0
+  reason: Change to End Date
+- ga_version_id: GA303297-V2
+  ga_id: GA303297
+  publish_date: '2026-06-10'
+  value: 1650000.0
+  reason: Change to End Date

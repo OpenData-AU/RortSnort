@@ -1,0 +1,36 @@
+award:
+  ga_id: GA427494
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-02-17'
+  publish_date: '2025-02-20'
+  start_date: '2025-02-18'
+  end_date: '2026-11-30'
+  value: 17891498.98
+  variation_value: 13162457.2
+  recipient_name: TheirCare
+  recipient_abn: '40617970475'
+  recipient_suburb: Glen Iris
+  recipient_postcode: '3416'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 31053956.18
+revisions:
+- ga_version_id: GA427494-V1
+  ga_id: GA427494
+  publish_date: '2025-05-14'
+  value: 3458000.0
+  reason: New services added, increase in funding value
+- ga_version_id: GA427494-V2
+  ga_id: GA427494
+  publish_date: '2025-10-22'
+  value: 9704457.2
+  reason: Additional services resulting in increase to funding

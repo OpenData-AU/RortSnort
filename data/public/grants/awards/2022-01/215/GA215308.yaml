@@ -1,0 +1,44 @@
+award:
+  ga_id: GA215308
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Enumeration and random generation of contingency tables with given
+    margins
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to find algorithms to construct random tables of numbers
+    having given totals across the rows and down the columns. The aim is also to study
+    properties of such tables. A significant aspect of the project is that it is expected
+    to cover scenarios where all existing methods fail, by deploying recently developed
+    powerful techniques used for random networks in combinatorics. Expected outcomes
+    of this project include the development of efficient algorithms that can be used
+    in statistics for identifying relationships between variables in large data sets.
+    This would help bring Australia to the forefront of research in an area that is
+    significant both in data analysis and in discrete mathematics.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 322000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA215308-V1
+  ga_id: GA215308
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215308-V2
+  ga_id: GA215308
+  publish_date: '2025-06-24'
+  value: null
+  reason: Variation to Grant

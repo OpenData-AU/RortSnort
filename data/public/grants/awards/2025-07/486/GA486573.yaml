@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486573
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 415636.04
+  variation_value: 15063.710000000001
+  recipient_name: Willoughby City Council
+  recipient_abn: '47974826099'
+  recipient_suburb: CHATSWOOD
+  recipient_postcode: '2067'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 430699.75
+revisions:
+- ga_version_id: GA486573-V1
+  ga_id: GA486573
+  publish_date: '2026-02-04'
+  value: 9111.79
+  reason: Increase in funding
+- ga_version_id: GA486573-V2
+  ga_id: GA486573
+  publish_date: '2026-11-27'
+  value: 5951.92
+  reason: Increase in funding

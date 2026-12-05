@@ -1,0 +1,58 @@
+award:
+  ga_id: GA79298
+  uuid: null
+  agency: Department of Defence
+  program: Departmental Programs
+  sub_program: Australia-United States Multidisciplinary University Research Initiative
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1108
+  selection_process: Demand Driven
+  purpose: A grant has been awarded to strengthen Australian university research capacity,
+    skills and global networks in research topics of priority to Defence future capabilities.
+    The project will focus on active perception and knowledge exploitation in navigation
+    and spatial awareness.
+  approval_date: '2019-09-20'
+  publish_date: '2020-05-22'
+  start_date: '2019-09-17'
+  end_date: '2020-05-31'
+  value: 3300000.0
+  variation_value: 5400000.0
+  recipient_name: University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: 8700000.0
+revisions:
+- ga_version_id: GA79298-V1
+  ga_id: GA79298
+  publish_date: '2020-05-24'
+  value: null
+  reason: Correction end date
+- ga_version_id: GA79298-V2
+  ga_id: GA79298
+  publish_date: '2022-11-22'
+  value: 2000000.0
+  reason: Extension of grant term and increase in grant value
+- ga_version_id: GA79298-V3
+  ga_id: GA79298
+  publish_date: '2023-01-12'
+  value: 1700000.0
+  reason: Correction total value; start & end dates
+- ga_version_id: GA79298-V4
+  ga_id: GA79298
+  publish_date: '2023-02-07'
+  value: 1700000.0
+  reason: extending end date and updating value
+- ga_version_id: GA79298-V5
+  ga_id: GA79298
+  publish_date: '2023-09-04'
+  value: null
+  reason: Remediation identified start date difference
+- ga_version_id: GA79298-V6
+  ga_id: GA79298
+  publish_date: '2024-01-17'
+  value: null
+  reason: Extension of grant term

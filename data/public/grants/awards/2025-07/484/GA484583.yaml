@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484583
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 17382.68
+  variation_value: 630.01
+  recipient_name: Halls Creek Community Care Inc.
+  recipient_abn: '95925082082'
+  recipient_suburb: HALLS CREEK
+  recipient_postcode: '6770'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18012.69
+revisions:
+- ga_version_id: GA484583-V1
+  ga_id: GA484583
+  publish_date: '2026-01-29'
+  value: 381.08
+  reason: Increase in funding
+- ga_version_id: GA484583-V2
+  ga_id: GA484583
+  publish_date: '2026-11-27'
+  value: 248.93
+  reason: Increase in funding

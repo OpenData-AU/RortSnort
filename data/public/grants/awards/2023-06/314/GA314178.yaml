@@ -1,0 +1,43 @@
+award:
+  ga_id: GA314178
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Construction of Berths in Ulladulla Harbour at Ulladulla Harbour,
+    Ulladulla, New South Wales, 2541.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To improve the function/usability of the main commercial and recreational
+    facilities and increase visitation and tourism in Ulladulla.
+  approval_date: '2016-10-21'
+  publish_date: '2023-06-21'
+  start_date: '2017-01-05'
+  end_date: '2017-12-22'
+  value: 789742.0
+  variation_value: 737390.51
+  recipient_name: Shoalhaven City Council
+  recipient_abn: '59855182344'
+  recipient_suburb: NOWRA
+  recipient_postcode: '2541'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2541
+  total_value: 1527132.51
+revisions:
+- ga_version_id: GA314178-V1
+  ga_id: GA314178
+  publish_date: '2023-06-21'
+  value: null
+  reason: Extend project end date (change in date from 1st variation)
+- ga_version_id: GA314178-V2
+  ga_id: GA314178
+  publish_date: '2023-06-21'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA314178-V3
+  ga_id: GA314178
+  publish_date: '2025-06-17'
+  value: 737390.51
+  reason: Extended project end date and updated grant value.

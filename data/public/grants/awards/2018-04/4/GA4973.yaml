@@ -1,0 +1,37 @@
+award:
+  ga_id: GA4973
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-02-09'
+  publish_date: '2018-04-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 10095.75
+  variation_value: 61748.67
+  recipient_name: Catholic Church Endowment Society Incorporated
+  recipient_abn: '29608297012'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 71844.42
+revisions:
+- ga_version_id: GA4973-V1
+  ga_id: GA4973
+  publish_date: '2018-12-18'
+  value: 16826.08
+  reason: Increase in funding
+- ga_version_id: GA4973-V2
+  ga_id: GA4973
+  publish_date: '2020-08-26'
+  value: 44922.59
+  reason: Change to End Date

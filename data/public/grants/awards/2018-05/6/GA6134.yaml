@@ -1,0 +1,38 @@
+award:
+  ga_id: GA6134
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-03-21'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 413116.4
+  variation_value: 292283.52
+  recipient_name: CRANES Community Support Programs Limited
+  recipient_abn: '16158701912'
+  recipient_suburb: GRAFTON
+  recipient_postcode: '2460'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 705399.92
+revisions:
+- ga_version_id: GA6134-V1
+  ga_id: GA6134
+  publish_date: '2018-05-17'
+  value: -159860.78
+  reason: Value decrease
+- ga_version_id: GA6134-V2
+  ga_id: GA6134
+  publish_date: '2020-08-26'
+  value: 452144.3
+  reason: Change to End Date

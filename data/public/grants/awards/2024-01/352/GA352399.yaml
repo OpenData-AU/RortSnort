@@ -1,0 +1,38 @@
+award:
+  ga_id: GA352399
+  uuid: null
+  agency: Department of Foreign Affairs and Trade
+  program: 2024 New Colombo Plan Mobility Program
+  sub_program: The New Colombo Plan (NCP) Mobility Program funds Australian universities
+    to deliver projects for Australian university undergraduate students to participate
+    in study and internships in up to 40 Indo-Pacific locations.
+  category: Higher Education
+  go_id: GO6315
+  selection_process: Open Competitive
+  purpose: Increased number and diversity of Australian university undergraduates
+    with Indo-Pacific capability.
+  approval_date: '2024-01-02'
+  publish_date: '2024-01-08'
+  start_date: '2024-01-02'
+  end_date: '2025-12-31'
+  value: 18150.0
+  variation_value: 1650.0
+  recipient_name: James Cook University
+  recipient_abn: '46253211955'
+  recipient_suburb: Brisbane City
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 19800.0
+revisions:
+- ga_version_id: GA352399-V1
+  ga_id: GA352399
+  publish_date: '2024-01-22'
+  value: -1650.0
+  reason: Removing GST - not applicable
+- ga_version_id: GA352399-V2
+  ga_id: GA352399
+  publish_date: '2024-06-25'
+  value: 3300.0
+  reason: Revised funding offer

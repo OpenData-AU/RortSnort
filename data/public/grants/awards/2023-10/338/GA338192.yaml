@@ -1,0 +1,37 @@
+award:
+  ga_id: GA338192
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Regional Scholarships Program
+  sub_program: Commonwealth Regional Scholarships Program
+  category: Scholarships
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Supports initiatives that contribute to improved access to high quality
+    teaching and learning in early learning and school education for all Australian
+    students.
+  approval_date: '2023-09-13'
+  publish_date: '2023-10-06'
+  start_date: '2023-09-19'
+  end_date: '2028-06-30'
+  value: 5439500.0
+  variation_value: -875600.0
+  recipient_name: The BUSY Group Limited
+  recipient_abn: '17575363535'
+  recipient_suburb: SOUTHPORT
+  recipient_postcode: '4215'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4563900.0
+revisions:
+- ga_version_id: GA338192-V1
+  ga_id: GA338192
+  publish_date: '2025-01-31'
+  value: -862400.0
+  reason: decrease in funding
+- ga_version_id: GA338192-V2
+  ga_id: GA338192
+  publish_date: '2026-01-28'
+  value: -13200.0
+  reason: Decrease in funding

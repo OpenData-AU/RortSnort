@@ -1,0 +1,35 @@
+award:
+  ga_id: GA110019
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-07-23'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-17'
+  end_date: '2021-06-30'
+  value: 37758.24
+  variation_value: 5685.0
+  recipient_name: Maroondah City Council
+  recipient_abn: '98606522719'
+  recipient_suburb: RINGWOOD
+  recipient_postcode: '3134'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 43443.24
+revisions:
+- ga_version_id: GA110019-V1
+  ga_id: GA110019
+  publish_date: '2021-02-12'
+  value: 5685.0
+  reason: Increase in funding
+- ga_version_id: GA110019-V2
+  ga_id: GA110019
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

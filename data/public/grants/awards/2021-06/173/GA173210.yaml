@@ -1,0 +1,58 @@
+award:
+  ga_id: GA173210
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-05-19'
+  publish_date: '2021-06-24'
+  start_date: '2021-06-22'
+  end_date: '2022-06-30'
+  value: 38263.37
+  variation_value: 103239.84999999999
+  recipient_name: The Queen Victoria Home Inc
+  recipient_abn: '55721195489'
+  recipient_suburb: LINDISFARNE
+  recipient_postcode: '7015'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 141503.22
+revisions:
+- ga_version_id: GA173210-V1
+  ga_id: GA173210
+  publish_date: '2022-03-11'
+  value: 32373.05
+  reason: Increase in funding
+- ga_version_id: GA173210-V2
+  ga_id: GA173210
+  publish_date: '2022-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA173210-V3
+  ga_id: GA173210
+  publish_date: '2022-11-09'
+  value: 20232.3
+  reason: Increase in funding
+- ga_version_id: GA173210-V4
+  ga_id: GA173210
+  publish_date: '2023-05-16'
+  value: 55235.63
+  reason: Increase in funding
+- ga_version_id: GA173210-V5
+  ga_id: GA173210
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA173210-V6
+  ga_id: GA173210
+  publish_date: '2024-03-28'
+  value: -4601.13
+  reason: Decrease in funding

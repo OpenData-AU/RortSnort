@@ -1,0 +1,53 @@
+award:
+  ga_id: GA69473
+  uuid: null
+  agency: Department of Social Services
+  program: Reconnect Program Funding
+  sub_program: Reconnect
+  category: Community Development
+  go_id: GO1047
+  selection_process: One-off/Ad hoc
+  purpose: Uses community-based early intervention services to assist young people
+    aged 12 to 18 years who are homeless or at risk of homelessness and their families
+    (Reconnect-Newly Arrived Youth Specialist services assist young people aged 12
+    to 21)
+  approval_date: '2019-10-17'
+  publish_date: '2020-01-21'
+  start_date: '2020-01-20'
+  end_date: '2021-06-30'
+  value: 365879.79
+  variation_value: 26407.96
+  recipient_name: Aboriginal Family Support Services Limited
+  recipient_abn: '82853278164'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 392287.75
+revisions:
+- ga_version_id: GA69473-V1
+  ga_id: GA69473
+  publish_date: '2020-12-15'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA69473-V2
+  ga_id: GA69473
+  publish_date: '2021-03-23'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA69473-V3
+  ga_id: GA69473
+  publish_date: '2021-04-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA69473-V4
+  ga_id: GA69473
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA69473-V5
+  ga_id: GA69473
+  publish_date: '2023-02-24'
+  value: 26407.96
+  reason: Increase in funding

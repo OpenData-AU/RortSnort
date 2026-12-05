@@ -1,0 +1,43 @@
+award:
+  ga_id: GA281872
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Modernise geotechnical investigation and analysis with machine learning
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project aims to address the ineffectiveness associated with risk analysis
+    of geotechnical systems by reducing variabilities and by rigorously quantifying
+    such variabilities. It is expected to generate new knowledge in machine-learning-aided
+    risk analysis and in virtual modelling of multiphase-multiphysics-multiscale problems
+    involving random variables. Expected outcomes are datasets and computer tools
+    that are equipped with new functionalities including parameter optimisation, uncertainty
+    quantification, machine-learning based surrogate models and risk analysis. These
+    tools will help to bridge the increasing gap between academic research and engineering
+    practice, transform geo-risk analysis and optimise complex construction processes.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 450000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA281872-V1
+  ga_id: GA281872
+  publish_date: '2024-06-12'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281872-V2
+  ga_id: GA281872
+  publish_date: '2026-05-26'
+  value: null
+  reason: Variation to Grant

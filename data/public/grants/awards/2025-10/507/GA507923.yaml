@@ -1,0 +1,42 @@
+award:
+  ga_id: GA507923
+  uuid: null
+  agency: Department of Social Services
+  program: Food Relief
+  sub_program: Food Relief
+  category: Social Inclusion
+  go_id: GO7250
+  selection_process: Open Competitive
+  purpose: The Food Relief program aims to increase Commonwealth-funded Emergency
+    Relief providers' access to a cost-effective supply of food and material aid,
+    for provision to eligible clients experiencing financial crisis.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2030-09-30'
+  value: 7700000.0
+  variation_value: 1509805.0
+  recipient_name: Foodbank Australia Limited
+  recipient_abn: '58073579254'
+  recipient_suburb: NORTH RYDE
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9209805.0
+revisions:
+- ga_version_id: GA507923-V1
+  ga_id: GA507923
+  publish_date: '2026-01-21'
+  value: 550000.0
+  reason: Increase in funding
+- ga_version_id: GA507923-V2
+  ga_id: GA507923
+  publish_date: '2026-09-25'
+  value: 189805.0
+  reason: Increase in funding
+- ga_version_id: GA507923-V3
+  ga_id: GA507923
+  publish_date: '2026-10-28'
+  value: 770000.0
+  reason: Increase in funding

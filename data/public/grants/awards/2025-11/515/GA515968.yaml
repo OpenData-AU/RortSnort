@@ -1,0 +1,32 @@
+award:
+  ga_id: GA515968
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapeutic services for independent living
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-09-01'
+  publish_date: '2025-11-03'
+  start_date: '2025-10-15'
+  end_date: '2027-10-31'
+  value: 210444.34
+  variation_value: -81966.3
+  recipient_name: Aboriginal Community Elders Services Inc.
+  recipient_abn: '22907664394'
+  recipient_suburb: EAST BRUNSWICK
+  recipient_postcode: '3057'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 128478.04
+revisions:
+- ga_version_id: GA515968-V1
+  ga_id: GA515968
+  publish_date: '2026-02-25'
+  value: -81966.3
+  reason: Decrease in funding

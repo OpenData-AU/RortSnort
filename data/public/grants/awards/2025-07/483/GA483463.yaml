@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483463
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 12682103.74
+  variation_value: 459631.68
+  recipient_name: Darling Downs Hospital and Health Service
+  recipient_abn: '64109516141'
+  recipient_suburb: TOOWOOMBA
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13141735.42
+revisions:
+- ga_version_id: GA483463-V1
+  ga_id: GA483463
+  publish_date: '2026-02-25'
+  value: 278023.74
+  reason: Increase in funding
+- ga_version_id: GA483463-V2
+  ga_id: GA483463
+  publish_date: '2026-11-26'
+  value: 181607.94
+  reason: Increase in funding

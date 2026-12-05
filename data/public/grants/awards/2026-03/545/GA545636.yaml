@@ -1,0 +1,32 @@
+award:
+  ga_id: GA545636
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Supporting Living Organ Donors Program
+  sub_program: Supporting Living Organ Donors Program
+  category: Health Promotion and Prevention Programs
+  go_id: GO7878
+  selection_process: Demand Driven
+  purpose: The purpose of the program is to reduce the financial stress associated
+    with being a living organ donor, raise the profile of living organ donors and
+    encourage employers to support employees who have chosen to donate an organ
+  approval_date: '2025-08-06'
+  publish_date: '2026-03-26'
+  start_date: '2025-09-11'
+  end_date: '2030-04-30'
+  value: 323944.8
+  variation_value: 330259.9
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: NATIONAL
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 654204.7
+revisions:
+- ga_version_id: GA545636-V1
+  ga_id: GA545636
+  publish_date: '2026-09-21'
+  value: 330259.9
+  reason: To report number of grants as donors supported

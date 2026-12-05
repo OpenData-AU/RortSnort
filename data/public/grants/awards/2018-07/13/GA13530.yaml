@@ -1,0 +1,42 @@
+award:
+  ga_id: GA13530
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-07-24'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 201448.28
+  variation_value: 431678.73000000004
+  recipient_name: Nadrasca
+  recipient_abn: '90125235047'
+  recipient_suburb: NUNAWADING
+  recipient_postcode: '3131'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 633127.01
+revisions:
+- ga_version_id: GA13530-V1
+  ga_id: GA13530
+  publish_date: '2018-09-28'
+  value: 70732.64
+  reason: Increase in funding
+- ga_version_id: GA13530-V2
+  ga_id: GA13530
+  publish_date: '2019-03-29'
+  value: 9544.7
+  reason: Increase in funding
+- ga_version_id: GA13530-V3
+  ga_id: GA13530
+  publish_date: '2020-08-26'
+  value: 351401.39
+  reason: Change to End Date

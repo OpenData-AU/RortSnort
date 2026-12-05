@@ -1,0 +1,30 @@
+award:
+  ga_id: GA69193
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Stillbirth Education Awareness
+  sub_program: Stillbirth Education Awareness
+  category: Health Promotion and Prevention Programs
+  go_id: GO2536
+  selection_process: Closed Non-Competitive
+  purpose: Stillbirth Education Awareness
+  approval_date: '2019-11-22'
+  publish_date: '2020-01-14'
+  start_date: '2019-12-17'
+  end_date: '2021-06-30'
+  value: 1650000.0
+  variation_value: null
+  recipient_name: Red Nose Limited
+  recipient_abn: '81462345159'
+  recipient_suburb: DOCKLANDS
+  recipient_postcode: '3008'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA69193-V1
+  ga_id: GA69193
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

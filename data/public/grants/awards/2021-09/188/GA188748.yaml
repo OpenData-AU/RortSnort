@@ -1,0 +1,54 @@
+award:
+  ga_id: GA188748
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: 'AUSLearn: AUtomated Sample Learning for Object Recognition'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4465
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to enable computers to learn how to effectively use training
+    samples for object recognition. Training sample is the only source used by computers
+    to learn recognising objects. This project creates a new research direction that
+    will enable the first full exploration of the power of samples. The aims will
+    be enabled by leveraging the recent advances in reinforcement learning, fast training
+    algorithms, and by developing novel deep learning algorithms. The new algorithms
+    will benefit a wide range of applications, e.g. to effectively use car crash training
+    samples for accurately identifying potential road crashes in transport and to
+    effectively use rare medical imaging training data for robustly diagnosing diseases
+    in health.
+  approval_date: '2021-09-08'
+  publish_date: '2021-09-14'
+  start_date: '2021-09-08'
+  end_date: '2025-06-30'
+  value: 1050500.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA188748-V1
+  ga_id: GA188748
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA188748-V2
+  ga_id: GA188748
+  publish_date: '2021-10-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA188748-V3
+  ga_id: GA188748
+  publish_date: '2022-02-16'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA188748-V4
+  ga_id: GA188748
+  publish_date: '2022-07-27'
+  value: null
+  reason: Variation to Grant

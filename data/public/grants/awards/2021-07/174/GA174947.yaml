@@ -1,0 +1,40 @@
+award:
+  ga_id: GA174947
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-06-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2021-09-30'
+  value: 1112027.27
+  variation_value: 120005.35
+  recipient_name: Spinal Life Australia Ltd
+  recipient_abn: '39293063049'
+  recipient_suburb: WOOLLOONGABBA
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1232032.62
+revisions:
+- ga_version_id: GA174947-V1
+  ga_id: GA174947
+  publish_date: '2021-08-11'
+  value: 11340.24
+  reason: Increase in funding
+- ga_version_id: GA174947-V2
+  ga_id: GA174947
+  publish_date: '2022-03-22'
+  value: 108665.11
+  reason: Increase in funding
+- ga_version_id: GA174947-V3
+  ga_id: GA174947
+  publish_date: '2022-04-08'
+  value: null
+  reason: Change to End Date

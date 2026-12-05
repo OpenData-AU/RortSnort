@@ -1,0 +1,30 @@
+award:
+  ga_id: GA82899
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-05-28'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-09'
+  end_date: '2021-06-30'
+  value: 45100.0
+  variation_value: null
+  recipient_name: MiCare Ltd
+  recipient_abn: '51072127238'
+  recipient_suburb: CARRUM DOWNS
+  recipient_postcode: '3201'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA82899-V1
+  ga_id: GA82899
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

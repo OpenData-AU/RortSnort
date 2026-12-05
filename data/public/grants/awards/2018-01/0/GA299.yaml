@@ -1,0 +1,38 @@
+award:
+  ga_id: GA299
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2017-11-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 134804.86
+  variation_value: 16930.59
+  recipient_name: Cobaw Community Health Services Limited
+  recipient_abn: '35823252867'
+  recipient_suburb: KYNETON
+  recipient_postcode: '3444'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 151735.44999999998
+revisions:
+- ga_version_id: GA299-V1
+  ga_id: GA299
+  publish_date: '2018-03-02'
+  value: 15408.2
+  reason: GST
+- ga_version_id: GA299-V2
+  ga_id: GA299
+  publish_date: '2020-08-26'
+  value: 1522.39
+  reason: Increase in funding

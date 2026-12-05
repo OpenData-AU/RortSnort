@@ -1,0 +1,40 @@
+award:
+  ga_id: GA213903
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Business Improvement Fund
+  sub_program: Business Improvement Fund
+  category: Aged Care
+  go_id: GO3410
+  selection_process: Targeted or Restricted Competitive
+  purpose: Business Improvement Fund
+  approval_date: '2021-11-13'
+  publish_date: '2022-01-14'
+  start_date: '2022-01-14'
+  end_date: '2023-01-31'
+  value: 167200.0
+  variation_value: null
+  recipient_name: Nagambie HealthCare Inc.
+  recipient_abn: '94288195795'
+  recipient_suburb: NAGAMBIE
+  recipient_postcode: '3608'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA213903-V1
+  ga_id: GA213903
+  publish_date: '2023-04-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA213903-V2
+  ga_id: GA213903
+  publish_date: '2023-08-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA213903-V3
+  ga_id: GA213903
+  publish_date: '2024-03-28'
+  value: null
+  reason: Change to End Date

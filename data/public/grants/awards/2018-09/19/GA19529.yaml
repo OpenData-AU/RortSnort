@@ -1,0 +1,35 @@
+award:
+  ga_id: GA19529
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Torres Strait Islands Jobs Package
+  sub_program: Torres Strait Islands Jobs Package
+  category: Indigenous Education
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Torres Strait Islands Jobs Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 160773.76
+  variation_value: 163024.58
+  recipient_name: St John's Community Care Limited
+  recipient_abn: '12080135986'
+  recipient_suburb: REDLYNCH
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 323798.33999999997
+revisions:
+- ga_version_id: GA19529-V1
+  ga_id: GA19529
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA19529-V2
+  ga_id: GA19529
+  publish_date: '2020-08-26'
+  value: 163024.58
+  reason: Change to End Date

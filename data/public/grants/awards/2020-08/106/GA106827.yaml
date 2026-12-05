@@ -1,0 +1,45 @@
+award:
+  ga_id: GA106827
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 871360.0
+  variation_value: 380000.0
+  recipient_name: Churches of Christ Community Care
+  recipient_abn: '41041851866'
+  recipient_suburb: RHODES
+  recipient_postcode: '2138'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1251360.0
+revisions:
+- ga_version_id: GA106827-V1
+  ga_id: GA106827
+  publish_date: '2021-02-11'
+  value: 435680.0
+  reason: Increase in funding
+- ga_version_id: GA106827-V2
+  ga_id: GA106827
+  publish_date: '2021-04-13'
+  value: -435680.0
+  reason: Decrease in funding
+- ga_version_id: GA106827-V3
+  ga_id: GA106827
+  publish_date: '2021-04-21'
+  value: 380000.0
+  reason: Increase in funding
+- ga_version_id: GA106827-V4
+  ga_id: GA106827
+  publish_date: '2021-04-29'
+  value: null
+  reason: Change to End Date

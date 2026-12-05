@@ -1,0 +1,43 @@
+award:
+  ga_id: GA270156
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Identifying biases in news using models of narrative framing
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop tools to detect biased narratives and one-sided
+    framing in news stories using novel natural language processing methods to understand
+    the text more deeply. Unlike existing methods, which overly rely on surface word
+    co-occurrences patterns, the novel methods will be able to capture narratives
+    in a more holistic and intuitive manner. Expected outcomes include new modeling
+    techniques grounded in theory and a tool to highlight biases with recommendations
+    for diverse sets of news articles. By raising awareness to biased news reporting,
+    the project will benefit Australians through more balanced public discourse on
+    global challenges, such as climate change and health pandemics.
+  approval_date: '2022-10-18'
+  publish_date: '2022-10-19'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 430504.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA270156-V1
+  ga_id: GA270156
+  publish_date: '2024-05-22'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA270156-V2
+  ga_id: GA270156
+  publish_date: '2026-06-23'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA213913
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Business Improvement Fund
+  sub_program: Business Improvement Fund
+  category: Aged Care
+  go_id: GO3410
+  selection_process: Targeted or Restricted Competitive
+  purpose: Business Improvement Fund
+  approval_date: '2021-11-13'
+  publish_date: '2022-01-14'
+  start_date: '2022-01-14'
+  end_date: '2023-01-31'
+  value: 760100.0
+  variation_value: null
+  recipient_name: Shepparton Retirement Villages Inc.
+  recipient_abn: '94314031069'
+  recipient_suburb: SHEPPARTON
+  recipient_postcode: '3630'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA213913-V1
+  ga_id: GA213913
+  publish_date: '2022-09-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA213913-V2
+  ga_id: GA213913
+  publish_date: '2023-07-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA213913-V3
+  ga_id: GA213913
+  publish_date: '2024-03-28'
+  value: null
+  reason: Change to End Date

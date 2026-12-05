@@ -1,0 +1,45 @@
+award:
+  ga_id: GA203770
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-26'
+  end_date: '2022-12-31'
+  value: 797172.94
+  variation_value: 691544.21
+  recipient_name: Seton Villa
+  recipient_abn: '90050041926'
+  recipient_suburb: MARSFIELD
+  recipient_postcode: '2122'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1488717.15
+revisions:
+- ga_version_id: GA203770-V1
+  ga_id: GA203770
+  publish_date: '2022-08-15'
+  value: 12460.96
+  reason: Increase in funding
+- ga_version_id: GA203770-V2
+  ga_id: GA203770
+  publish_date: '2022-10-19'
+  value: 662908.45
+  reason: Increase in funding
+- ga_version_id: GA203770-V3
+  ga_id: GA203770
+  publish_date: '2022-12-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203770-V4
+  ga_id: GA203770
+  publish_date: '2023-07-31'
+  value: 16174.8
+  reason: Increase in funding

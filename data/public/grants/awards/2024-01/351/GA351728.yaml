@@ -1,0 +1,45 @@
+award:
+  ga_id: GA351728
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-04'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 1584002.11
+  variation_value: -560370.91
+  recipient_name: Casson Homes Incorporated
+  recipient_abn: '74508597839'
+  recipient_suburb: NORTH PERTH
+  recipient_postcode: '6006'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1023631.2000000001
+revisions:
+- ga_version_id: GA351728-V1
+  ga_id: GA351728
+  publish_date: '2024-03-28'
+  value: -566234.11
+  reason: Decrease in funding
+- ga_version_id: GA351728-V2
+  ga_id: GA351728
+  publish_date: '2024-08-20'
+  value: 7626.61
+  reason: Increase in funding
+- ga_version_id: GA351728-V3
+  ga_id: GA351728
+  publish_date: '2025-10-02'
+  value: 16408.14
+  reason: Increase in funding
+- ga_version_id: GA351728-V4
+  ga_id: GA351728
+  publish_date: '2025-12-11'
+  value: -18171.55
+  reason: Decrease in funding

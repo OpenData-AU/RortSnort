@@ -1,0 +1,42 @@
+award:
+  ga_id: GA356
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 28860.0
+  variation_value: 25650.53
+  recipient_name: Integrity Care (SA) Limited
+  recipient_abn: '78619100051'
+  recipient_suburb: EDWARDSTOWN
+  recipient_postcode: '5039'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 54510.53
+revisions:
+- ga_version_id: GA356-V1
+  ga_id: GA356
+  publish_date: '2018-03-02'
+  value: 2886.0
+  reason: GST
+- ga_version_id: GA356-V2
+  ga_id: GA356
+  publish_date: '2018-06-04'
+  value: 529.1
+  reason: Value increase
+- ga_version_id: GA356-V3
+  ga_id: GA356
+  publish_date: '2020-08-26'
+  value: 22235.43
+  reason: Change to End Date

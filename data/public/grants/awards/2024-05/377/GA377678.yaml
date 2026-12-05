@@ -1,0 +1,35 @@
+award:
+  ga_id: GA377678
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - QLD Postgraduate
+  category: Education Support
+  go_id: GO6611
+  selection_process: Demand Driven
+  purpose: Round 1 Commonwealth Teaching Scholarships
+  approval_date: '2024-05-30'
+  publish_date: '2024-05-31'
+  start_date: '2024-05-30'
+  end_date: '2035-12-31'
+  value: 140000.0
+  variation_value: -3000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 137000.0
+revisions:
+- ga_version_id: GA377678-V1
+  ga_id: GA377678
+  publish_date: '2025-08-11'
+  value: -5000.0
+  reason: Reduction in funding one recipient
+- ga_version_id: GA377678-V2
+  ga_id: GA377678
+  publish_date: '2025-11-10'
+  value: 2000.0
+  reason: Remote Placement Payment 1 recipient

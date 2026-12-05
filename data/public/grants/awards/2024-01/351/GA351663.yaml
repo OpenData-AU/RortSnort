@@ -1,0 +1,35 @@
+award:
+  ga_id: GA351663
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 624248.52
+  variation_value: 26085.07
+  recipient_name: Currajong Disability Services Limited
+  recipient_abn: '12311801338'
+  recipient_suburb: PARKES
+  recipient_postcode: '2870'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 650333.59
+revisions:
+- ga_version_id: GA351663-V1
+  ga_id: GA351663
+  publish_date: '2024-08-20'
+  value: 16040.86
+  reason: Increase in funding
+- ga_version_id: GA351663-V2
+  ga_id: GA351663
+  publish_date: '2025-09-04'
+  value: 10044.21
+  reason: Increase in funding

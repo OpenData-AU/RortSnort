@@ -1,0 +1,30 @@
+award:
+  ga_id: GA55729
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Value in Prescribing Program
+  sub_program: Value in Prescribing Program
+  category: Health Promotion and Prevention Programs
+  go_id: GO1512
+  selection_process: Open Competitive
+  purpose: Value in Prescribing Program
+  approval_date: '2019-06-03'
+  publish_date: '2019-07-12'
+  start_date: '2019-06-27'
+  end_date: '2022-06-30'
+  value: 9253199.99
+  variation_value: null
+  recipient_name: National Prescribing Service Limited
+  recipient_abn: '61082034393'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA55729-V1
+  ga_id: GA55729
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

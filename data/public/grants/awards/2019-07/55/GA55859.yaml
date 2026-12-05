@@ -1,0 +1,33 @@
+award:
+  ga_id: GA55859
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Airservices Australia Enroute Charges Payment Scheme
+  sub_program: To provide commerical Regular Public Transport services to regional
+    ports in Queensland
+  category: Transport
+  go_id: null
+  selection_process: Open Non-competitive
+  purpose: To provide a subsidy to the Airservices charges in deliverying commercial
+    services to regional and remote areas
+  approval_date: '2019-06-04'
+  publish_date: '2019-07-15'
+  start_date: '2019-07-11'
+  end_date: '2020-06-30'
+  value: 13000.0
+  variation_value: 2962.1
+  recipient_name: Capiteq Pty Ltd T/as Airnorth
+  recipient_abn: '24008137559'
+  recipient_suburb: Winnellie
+  recipient_postcode: 0821
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15962.1
+revisions:
+- ga_version_id: GA55859-V1
+  ga_id: GA55859
+  publish_date: '2020-04-23'
+  value: 2962.1
+  reason: Increase to value

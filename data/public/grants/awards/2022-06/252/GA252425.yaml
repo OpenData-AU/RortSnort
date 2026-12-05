@@ -1,0 +1,47 @@
+award:
+  ga_id: GA252425
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO5464
+  selection_process: Open Competitive
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2022-03-29'
+  publish_date: '2022-06-23'
+  start_date: '2022-06-21'
+  end_date: '2024-06-28'
+  value: 1532300.0
+  variation_value: 1540000.0
+  recipient_name: Osteoporosis Australia
+  recipient_abn: '45098570515'
+  recipient_suburb: GLEBE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3072300.0
+revisions:
+- ga_version_id: GA252425-V1
+  ga_id: GA252425
+  publish_date: '2024-05-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA252425-V2
+  ga_id: GA252425
+  publish_date: '2025-01-21'
+  value: 770000.0
+  reason: Increase in funding
+- ga_version_id: GA252425-V3
+  ga_id: GA252425
+  publish_date: '2025-01-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA252425-V4
+  ga_id: GA252425
+  publish_date: '2025-07-17'
+  value: 770000.0
+  reason: Change to End Date

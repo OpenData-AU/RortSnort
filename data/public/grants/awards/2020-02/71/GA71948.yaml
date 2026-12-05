@@ -1,0 +1,37 @@
+award:
+  ga_id: GA71948
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2020-01-01'
+  publish_date: '2020-02-26'
+  start_date: '2020-02-24'
+  end_date: '2020-06-30'
+  value: 15115.56
+  variation_value: 30986.9
+  recipient_name: Community Based Support Limited
+  recipient_abn: '91874273928'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 46102.46
+revisions:
+- ga_version_id: GA71948-V1
+  ga_id: GA71948
+  publish_date: '2020-04-09'
+  value: 30986.9
+  reason: Increase in funding
+- ga_version_id: GA71948-V2
+  ga_id: GA71948
+  publish_date: '2020-04-29'
+  value: null
+  reason: Change to End Date

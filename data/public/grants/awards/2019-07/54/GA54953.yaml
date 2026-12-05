@@ -1,0 +1,55 @@
+award:
+  ga_id: GA54953
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 164451.66
+  variation_value: 421314.99
+  recipient_name: Star Health Group Limited
+  recipient_abn: '74711038580'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 585766.65
+revisions:
+- ga_version_id: GA54953-V1
+  ga_id: GA54953
+  publish_date: '2019-11-22'
+  value: 2466.77
+  reason: Increase in funding
+- ga_version_id: GA54953-V2
+  ga_id: GA54953
+  publish_date: '2020-04-20'
+  value: 341882.65
+  reason: Increase in funding
+- ga_version_id: GA54953-V3
+  ga_id: GA54953
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54953-V4
+  ga_id: GA54953
+  publish_date: '2020-10-23'
+  value: 9140.48
+  reason: Increase in funding
+- ga_version_id: GA54953-V5
+  ga_id: GA54953
+  publish_date: '2022-06-15'
+  value: 67825.09
+  reason: Increase in funding
+- ga_version_id: GA54953-V6
+  ga_id: GA54953
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to End Date

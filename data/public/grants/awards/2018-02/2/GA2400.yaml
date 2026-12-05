@@ -1,0 +1,44 @@
+award:
+  ga_id: GA2400
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Protein structure prediction by deep long-range learning
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to address the challenging problem of protein structure
+    prediction by developing deep long-range learning methods. The project expects
+    to advance protein structure prediction by capturing the long-range interactions
+    through whole sequence learning, rather than short window-based learning. Expected
+    outcomes include next-generation machine-learning techniques for predicting one,
+    two and three-dimensional protein structures from their sequences. The expected
+    outcomes should provide significant benefits by computationally determining protein
+    structures beyond homologous sequences, and enabling structure-based drug discovery
+    to disease-causing protein targets previously inaccessible to biotech and pharmaceutical
+    companies.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 337946.0
+  variation_value: null
+  recipient_name: Griffith University
+  recipient_abn: '78106094461'
+  recipient_suburb: SOUTHPORT
+  recipient_postcode: '4222'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4222
+  total_value: null
+revisions:
+- ga_version_id: GA2400-V1
+  ga_id: GA2400
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2400-V2
+  ga_id: GA2400
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

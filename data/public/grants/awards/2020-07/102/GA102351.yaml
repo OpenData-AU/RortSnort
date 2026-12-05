@@ -1,0 +1,58 @@
+award:
+  ga_id: GA102351
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-24'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 26870.04
+  variation_value: 38812.28
+  recipient_name: Big Childcare Pty Ltd ATF Big Childcare Unit Trust
+  recipient_abn: '91145037078'
+  recipient_suburb: Airport West
+  recipient_postcode: '3042'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3031
+  total_value: 65682.32
+revisions:
+- ga_version_id: GA102351-V1
+  ga_id: GA102351
+  publish_date: '2020-08-20'
+  value: 14330.71
+  reason: Additional Viability Support Payment
+- ga_version_id: GA102351-V2
+  ga_id: GA102351
+  publish_date: '2020-09-01'
+  value: 3582.67
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA102351-V3
+  ga_id: GA102351
+  publish_date: '2020-09-07'
+  value: 7165.33
+  reason: Additional support payment eligibility
+- ga_version_id: GA102351-V4
+  ga_id: GA102351
+  publish_date: '2020-09-29'
+  value: 4776.9
+  reason: Two Week Extension Victoria
+- ga_version_id: GA102351-V5
+  ga_id: GA102351
+  publish_date: '2020-10-16'
+  value: 16122.03
+  reason: OSHC Extension
+- ga_version_id: GA102351-V6
+  ga_id: GA102351
+  publish_date: '2021-10-07'
+  value: -7165.36
+  reason: Change in Service Eligibility

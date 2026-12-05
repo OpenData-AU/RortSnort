@@ -1,0 +1,49 @@
+award:
+  ga_id: GA236571
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Artificial intelligence algorithms to predict risk of injury in racehorses.
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4564
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project will address the urgent need for predicting and preventing
+    catastrophic and career limiting limb injuries and cardiac arrhythmias in racehorses
+    due to over (or under) training. Using data from GPS and movement sensors integrated
+    into saddlecloths, artificial intelligence algorithms will convert cumulative
+    data on speed, gait, and stride characteristics during training, along with injury
+    data, into a risk matrix. Recorded heart rate and ECG data will also be analysed
+    using artificial intelligence to detect early evidence of the development of cardiac
+    arrhythmias. The system will improve racehorse welfare, providing a simple interface
+    to warn trainers when risk of injury becomes high, in order to prevent catastrophic
+    breakdown.
+  approval_date: '2022-04-28'
+  publish_date: '2022-05-10'
+  start_date: '2022-04-28'
+  end_date: '2024-12-31'
+  value: 325377.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA236571-V1
+  ga_id: GA236571
+  publish_date: '2023-03-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA236571-V2
+  ga_id: GA236571
+  publish_date: '2025-05-13'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA236571-V3
+  ga_id: GA236571
+  publish_date: '2026-04-17'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA481920
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Flexible Mental Health
+  sub_program: PHN Flexible Mental Health
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: PHNs plan and commission regionally appropriate primary mental health services
+    to address the prioritised primary mental health care needs in their community,
+    and improve the efficiency effectiveness and coordination of care.
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-06-30'
+  value: 19583973.6
+  variation_value: 19290450.78
+  recipient_name: WentWest Limited
+  recipient_abn: '80099255106'
+  recipient_suburb: WESTMEAD
+  recipient_postcode: '2145'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 38874424.38
+revisions:
+- ga_version_id: GA481920-V1
+  ga_id: GA481920
+  publish_date: '2026-01-07'
+  value: 419100.0
+  reason: Increase in funding
+- ga_version_id: GA481920-V2
+  ga_id: GA481920
+  publish_date: '2026-07-02'
+  value: 18871350.78
+  reason: Change to End Date

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA69583
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Tensor and Hypergraph Methods in Fitting Visual Data
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: This proposal will put an important class of clustering (extracting data
+    that should fit a geometric model) on a more solid theoretical foundation. This
+    will lead to better understanding of how to certify outcomes, efficiency, reliability
+    etc. The type of clustering under consideration is relevant to many problems in
+    machine learning and computer vision, as well as data mining and a wide variety
+    of other settings.
+  approval_date: '2020-01-15'
+  publish_date: '2020-01-22'
+  start_date: '2020-01-15'
+  end_date: '2022-12-31'
+  value: 380000.0
+  variation_value: null
+  recipient_name: Edith Cowan University
+  recipient_abn: '54361485361'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6027
+  total_value: null
+revisions:
+- ga_version_id: GA69583-V1
+  ga_id: GA69583
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA69583-V2
+  ga_id: GA69583
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA69583-V3
+  ga_id: GA69583
+  publish_date: '2023-05-30'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA69583-V4
+  ga_id: GA69583
+  publish_date: '2024-04-03'
+  value: null
+  reason: Variation to Grant

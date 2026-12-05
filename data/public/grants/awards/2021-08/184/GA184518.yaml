@@ -1,0 +1,30 @@
+award:
+  ga_id: GA184518
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial assistance towards legal costs and related expenses
+  sub_program: Financial Assistance
+  category: Legal Services
+  go_id: GO247
+  selection_process: Demand Driven
+  purpose: Financial Assistance
+  approval_date: '2021-07-19'
+  publish_date: '2021-08-02'
+  start_date: '2021-07-30'
+  end_date: '2022-05-24'
+  value: 201795.0
+  variation_value: 20179.5
+  recipient_name: N/A
+  recipient_abn: null
+  recipient_suburb: N/A
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 221974.5
+revisions:
+- ga_version_id: GA184518-V1
+  ga_id: GA184518
+  publish_date: '2022-01-18'
+  value: 20179.5
+  reason: To include GST missed when first published

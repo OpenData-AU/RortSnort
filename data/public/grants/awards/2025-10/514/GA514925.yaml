@@ -1,0 +1,36 @@
+award:
+  ga_id: GA514925
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO7846
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2025-08-25'
+  publish_date: '2025-10-16'
+  start_date: '2025-10-09'
+  end_date: '2028-06-30'
+  value: 22598302.82
+  variation_value: 28467257.22
+  recipient_name: Melbourne Primary Care Network Limited
+  recipient_abn: '93153323436'
+  recipient_suburb: DOCKLANDS
+  recipient_postcode: '3008'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 51065560.04
+revisions:
+- ga_version_id: GA514925-V1
+  ga_id: GA514925
+  publish_date: '2026-06-10'
+  value: 28177294.75
+  reason: Increase in funding
+- ga_version_id: GA514925-V2
+  ga_id: GA514925
+  publish_date: '2026-08-11'
+  value: 289962.47
+  reason: Increase in funding

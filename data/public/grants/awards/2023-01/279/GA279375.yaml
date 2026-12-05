@@ -1,0 +1,44 @@
+award:
+  ga_id: GA279375
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2023-01-20'
+  start_date: '2023-01-16'
+  end_date: '2023-07-31'
+  value: 120505.0
+  variation_value: 257489.06
+  recipient_name: City Of Campbelltown Meals On Wheels & Housebound Resource Service
+    Inc
+  recipient_abn: '23856257867'
+  recipient_suburb: RUSE
+  recipient_postcode: '2560'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 377994.06
+revisions:
+- ga_version_id: GA279375-V1
+  ga_id: GA279375
+  publish_date: '2023-03-20'
+  value: 126530.25
+  reason: Increase in funding
+- ga_version_id: GA279375-V2
+  ga_id: GA279375
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA279375-V3
+  ga_id: GA279375
+  publish_date: '2024-06-03'
+  value: 130958.81
+  reason: Change to End Date

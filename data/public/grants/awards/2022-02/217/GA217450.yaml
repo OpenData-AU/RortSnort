@@ -1,0 +1,36 @@
+award:
+  ga_id: GA217450
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO4791
+  selection_process: Open Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia.
+  approval_date: '2021-11-05'
+  publish_date: '2022-02-11'
+  start_date: '2022-02-10'
+  end_date: '2023-12-31'
+  value: 198000.0
+  variation_value: 57750.0
+  recipient_name: South Regional Tafe
+  recipient_abn: '91808808097'
+  recipient_suburb: BUNBURY
+  recipient_postcode: '6230'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 255750.0
+revisions:
+- ga_version_id: GA217450-V1
+  ga_id: GA217450
+  publish_date: '2022-04-08'
+  value: 57750.0
+  reason: Increase in funding
+- ga_version_id: GA217450-V2
+  ga_id: GA217450
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date

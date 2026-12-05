@@ -1,0 +1,31 @@
+award:
+  ga_id: GA78051
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Emergency Food Services
+  approval_date: '2020-04-08'
+  publish_date: '2020-05-13'
+  start_date: '2020-05-08'
+  end_date: '2021-06-30'
+  value: 14567.86
+  variation_value: null
+  recipient_name: Beaudesert and District Community Meals on Wheels Services Association
+    Inc
+  recipient_abn: '47994176076'
+  recipient_suburb: BEAUDESERT
+  recipient_postcode: '4285'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA78051-V1
+  ga_id: GA78051
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA233331
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-28'
+  start_date: '2022-04-21'
+  end_date: '2022-06-30'
+  value: 64960.0
+  variation_value: 4440.0
+  recipient_name: Aboriginal and Torres Strait Islander Community Health Service Brisbane
+    Limited
+  recipient_abn: '40084136508'
+  recipient_suburb: WOOLLOONGABBA
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 69400.0
+revisions:
+- ga_version_id: GA233331-V1
+  ga_id: GA233331
+  publish_date: '2022-08-11'
+  value: 4440.0
+  reason: Increase in funding
+- ga_version_id: GA233331-V2
+  ga_id: GA233331
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA589846
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Secure and Resilient Digital Infrastructure on the Open Internet
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7921
+  selection_process: Targeted or Restricted Competitive
+  purpose: This projects aim to research the fundamental problem of secure distributed
+    computing in open Internet, where network condition maybe unstable and even under
+    attacks. Existing deployed protocols are all assuming certain good network conditions
+    and thus will become vulnerable when moving to the open Internet. The research
+    outcomes will include secure distributed consensus and computing protocols that
+    will remain secure and efficient in open network. With those protocols, all services
+    (including many mission critical ones) now maintained by distributed systems will
+    continue offer security and resilience, and could also enable broader access to
+    new services which now may only be maintained in in-house environments.
+  approval_date: '2026-10-16'
+  publish_date: '2026-10-20'
+  start_date: '2026-10-16'
+  end_date: '2030-06-30'
+  value: 1321940.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA589846-V1
+  ga_id: GA589846
+  publish_date: '2026-11-10'
+  value: null
+  reason: Variation to Grant

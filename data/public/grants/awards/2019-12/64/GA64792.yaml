@@ -1,0 +1,49 @@
+award:
+  ga_id: GA64792
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: 'Privacy Coupling: When Your Personal Devices Betray You'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1742
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to propose novel privacy preserving schemes that can
+    protect the privacy of individuals in the era of Internet of things and machine
+    learning. In the recent years, most Australian organizations have been a target
+    of privacy and cybersecurity attacks, affecting their data and network systems.
+    The expected outcomes of this project are privacy preserving schemes that can
+    prevent attackers from compromising the private information of individuals in
+    IoT and machine learning services, and thus significantly improve the protection
+    against cybersecurity attacks. Significant benefits in social wellbeing and security
+    are expected for all industry, government, and service sectors that collect data
+    about people.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 405398.0
+  variation_value: null
+  recipient_name: University of Canberra
+  recipient_abn: '81633873422'
+  recipient_suburb: BRUCE
+  recipient_postcode: '2617'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2617
+  total_value: null
+revisions:
+- ga_version_id: GA64792-V1
+  ga_id: GA64792
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64792-V2
+  ga_id: GA64792
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64792-V3
+  ga_id: GA64792
+  publish_date: '2023-04-19'
+  value: null
+  reason: Variation to Grant

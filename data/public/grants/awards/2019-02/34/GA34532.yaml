@@ -1,0 +1,40 @@
+award:
+  ga_id: GA34532
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Rheumatic Fever
+  sub_program: Indigenous Rheumatic Fever
+  category: Indigenous Health
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Rheumatic Fever Co-ordination Unit
+  approval_date: '2018-11-21'
+  publish_date: '2019-02-26'
+  start_date: '2019-02-11'
+  end_date: '2021-06-30'
+  value: 811140.0
+  variation_value: 453860.0
+  recipient_name: Mala'la Health Service Aboriginal Corporation
+  recipient_abn: '89357836457'
+  recipient_suburb: MANINGRIDA
+  recipient_postcode: 0822
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1265000.0
+revisions:
+- ga_version_id: GA34532-V1
+  ga_id: GA34532
+  publish_date: '2019-05-13'
+  value: 178860.0
+  reason: Increase in funding
+- ga_version_id: GA34532-V2
+  ga_id: GA34532
+  publish_date: '2021-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA34532-V3
+  ga_id: GA34532
+  publish_date: '2021-06-24'
+  value: 275000.0
+  reason: Increase in funding

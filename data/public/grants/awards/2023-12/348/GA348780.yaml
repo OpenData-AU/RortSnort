@@ -1,0 +1,46 @@
+award:
+  ga_id: GA348780
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AOD Treatment Activities
+  sub_program: Alcohol and Other Drugs Treatment Activities
+  category: Addiction and Substance Abuse
+  go_id: GO6575
+  selection_process: Closed Non-Competitive
+  purpose: Funding to Primary Health Networks to Commission Drug and Alcohol Treatment
+    Activities
+  approval_date: '2023-11-14'
+  publish_date: '2023-12-07'
+  start_date: '2023-12-06'
+  end_date: '2025-06-30'
+  value: 2889700.0
+  variation_value: 3350469.7800000003
+  recipient_name: Alcohol and Drug Foundation Incorporated
+  recipient_abn: '66057731192'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6240169.78
+revisions:
+- ga_version_id: GA348780-V1
+  ga_id: GA348780
+  publish_date: '2024-09-20'
+  value: 121543.51
+  reason: Increase in funding
+- ga_version_id: GA348780-V2
+  ga_id: GA348780
+  publish_date: '2025-02-28'
+  value: 26674.67
+  reason: Increase in funding
+- ga_version_id: GA348780-V3
+  ga_id: GA348780
+  publish_date: '2025-06-26'
+  value: 1582140.12
+  reason: Change to End Date
+- ga_version_id: GA348780-V4
+  ga_id: GA348780
+  publish_date: '2026-05-01'
+  value: 1620111.48
+  reason: Change to End Date

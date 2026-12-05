@@ -1,0 +1,35 @@
+award:
+  ga_id: GA54903
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: South Australia AOD Treatment Support
+  sub_program: South Australia Alcohol and Other Drugs Treatment Support
+  category: Addiction and Substance Abuse
+  go_id: GO1706
+  selection_process: Targeted or Restricted Competitive
+  purpose: South Australia Alcohol and Other Drugs Treatment Support
+  approval_date: '2019-02-27'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-24'
+  end_date: '2021-06-30'
+  value: 3936412.0
+  variation_value: null
+  recipient_name: Southern Adelaide Local Health Network Incorporated
+  recipient_abn: '14227133467'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA54903-V1
+  ga_id: GA54903
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54903-V2
+  ga_id: GA54903
+  publish_date: '2022-07-08'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA237906
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-18'
+  start_date: '2022-05-13'
+  end_date: '2022-06-30'
+  value: 13040.0
+  variation_value: 800.0
+  recipient_name: Chrysalis Services Pty Ltd
+  recipient_abn: '87111592646'
+  recipient_suburb: MOUNT PLEASANT
+  recipient_postcode: '6153'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13840.0
+revisions:
+- ga_version_id: GA237906-V1
+  ga_id: GA237906
+  publish_date: '2022-08-05'
+  value: 800.0
+  reason: Increase in funding
+- ga_version_id: GA237906-V2
+  ga_id: GA237906
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

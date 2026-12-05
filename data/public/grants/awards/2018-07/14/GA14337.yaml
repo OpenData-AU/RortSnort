@@ -1,0 +1,83 @@
+award:
+  ga_id: GA14337
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Networks Operational and Flexible Funding
+  sub_program: Primary Health Networks Operational & Flexible Funding
+  category: Public Health Services
+  go_id: GO6901
+  selection_process: Closed Non-Competitive
+  purpose: Operational funding is for administration, governance, core functions,
+    stakeholder management, practice support, conducting needs assessments and population
+    health planning. Flexible funding addresses identified national and local priorities.
+  approval_date: '2015-04-21'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2021-10-31'
+  value: 75308926.3
+  variation_value: 74204564.78999999
+  recipient_name: Primary Health Tasmania Limited
+  recipient_abn: '47082572629'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 149513491.08999997
+revisions:
+- ga_version_id: GA14337-V1
+  ga_id: GA14337
+  publish_date: '2020-08-26'
+  value: 8204490.39
+  reason: Change to End Date
+- ga_version_id: GA14337-V10
+  ga_id: GA14337
+  publish_date: '2026-01-21'
+  value: 279079.82
+  reason: Increase in funding
+- ga_version_id: GA14337-V11
+  ga_id: GA14337
+  publish_date: '2026-10-12'
+  value: -4025913.43
+  reason: Decrease in funding
+- ga_version_id: GA14337-V2
+  ga_id: GA14337
+  publish_date: '2021-03-29'
+  value: 17926060.98
+  reason: Increase in funding
+- ga_version_id: GA14337-V3
+  ga_id: GA14337
+  publish_date: '2022-02-01'
+  value: 13119537.12
+  reason: Increase in funding
+- ga_version_id: GA14337-V4
+  ga_id: GA14337
+  publish_date: '2022-05-02'
+  value: 12899537.12
+  reason: Increase in funding
+- ga_version_id: GA14337-V5
+  ga_id: GA14337
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14337-V6
+  ga_id: GA14337
+  publish_date: '2022-12-07'
+  value: -344147.1
+  reason: Decrease in funding
+- ga_version_id: GA14337-V7
+  ga_id: GA14337
+  publish_date: '2025-07-11'
+  value: 13570910.23
+  reason: Variation to add funding
+- ga_version_id: GA14337-V8
+  ga_id: GA14337
+  publish_date: '2025-08-05'
+  value: 12776411.68
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA14337-V9
+  ga_id: GA14337
+  publish_date: '2025-11-12'
+  value: -201402.02
+  reason: Decrease in funding

@@ -1,0 +1,53 @@
+award:
+  ga_id: GA12655
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 306518.52
+  variation_value: 549970.1
+  recipient_name: Connectability Australia Limited
+  recipient_abn: '93056378299'
+  recipient_suburb: WARABROOK
+  recipient_postcode: '2304'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 856488.62
+revisions:
+- ga_version_id: GA12655-V1
+  ga_id: GA12655
+  publish_date: '2018-11-21'
+  value: 20774.95
+  reason: Increase in funding
+- ga_version_id: GA12655-V2
+  ga_id: GA12655
+  publish_date: '2019-06-11'
+  value: 4909.4
+  reason: Increase in funding
+- ga_version_id: GA12655-V3
+  ga_id: GA12655
+  publish_date: '2020-08-26'
+  value: 347644.34
+  reason: Change to End Date
+- ga_version_id: GA12655-V4
+  ga_id: GA12655
+  publish_date: '2022-04-12'
+  value: 176641.41
+  reason: Increase in funding
+- ga_version_id: GA12655-V5
+  ga_id: GA12655
+  publish_date: '2022-05-24'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA266323
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cottage Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-07-18'
+  publish_date: '2022-08-31'
+  start_date: '2022-08-04'
+  end_date: '2023-07-31'
+  value: 189446.4
+  variation_value: 404799.58999999997
+  recipient_name: The Roman Catholic Trust Corporation for the Diocese of Cairns
+  recipient_abn: '12506083505'
+  recipient_suburb: CAIRNS
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 594245.99
+revisions:
+- ga_version_id: GA266323-V1
+  ga_id: GA266323
+  publish_date: '2023-01-30'
+  value: 198918.72
+  reason: Increase in funding
+- ga_version_id: GA266323-V2
+  ga_id: GA266323
+  publish_date: '2023-02-13'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA266323-V3
+  ga_id: GA266323
+  publish_date: '2023-04-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA266323-V4
+  ga_id: GA266323
+  publish_date: '2024-05-20'
+  value: 205880.87
+  reason: Change to End Date

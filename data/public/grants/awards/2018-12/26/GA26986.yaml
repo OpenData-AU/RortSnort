@@ -1,0 +1,33 @@
+award:
+  ga_id: GA26986
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Goods Equipment and Assistive Technology
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2016-05-26'
+  publish_date: '2018-12-06'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 10000.0
+  variation_value: 150.0
+  recipient_name: Wangaratta Rural City Council
+  recipient_abn: '67784981354'
+  recipient_suburb: WANGARATTA
+  recipient_postcode: '3677'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10150.0
+revisions:
+- ga_version_id: GA26986-V1
+  ga_id: GA26986
+  publish_date: '2019-03-29'
+  value: 150.0
+  reason: Increase in funding

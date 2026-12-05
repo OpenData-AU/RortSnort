@@ -1,0 +1,41 @@
+award:
+  ga_id: GA317098
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-04-06'
+  publish_date: '2023-06-29'
+  start_date: '2023-06-27'
+  end_date: '2023-06-30'
+  value: 12621.84
+  variation_value: 402.6800000000003
+  recipient_name: Fronditha Care
+  recipient_abn: '71424124816'
+  recipient_suburb: MULGRAVE
+  recipient_postcode: '3170'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13024.52
+revisions:
+- ga_version_id: GA317098-V1
+  ga_id: GA317098
+  publish_date: '2023-10-13'
+  value: 12621.84
+  reason: Increase in funding
+- ga_version_id: GA317098-V2
+  ga_id: GA317098
+  publish_date: '2023-10-21'
+  value: -12219.16
+  reason: Decrease in funding
+- ga_version_id: GA317098-V3
+  ga_id: GA317098
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

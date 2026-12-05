@@ -1,0 +1,40 @@
+award:
+  ga_id: GA275417
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5743
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2022-09-08'
+  publish_date: '2022-12-11'
+  start_date: '2022-12-06'
+  end_date: '2024-06-30'
+  value: 532400.0
+  variation_value: 844474.64
+  recipient_name: North Queensland Primary Healthcare Network Limited
+  recipient_abn: '35605757640'
+  recipient_suburb: CAIRNS
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1376874.6400000001
+revisions:
+- ga_version_id: GA275417-V1
+  ga_id: GA275417
+  publish_date: '2024-08-20'
+  value: 545557.54
+  reason: Change to End Date
+- ga_version_id: GA275417-V2
+  ga_id: GA275417
+  publish_date: '2025-02-28'
+  value: 10886.48
+  reason: Increase in funding
+- ga_version_id: GA275417-V3
+  ga_id: GA275417
+  publish_date: '2026-06-18'
+  value: 288030.62
+  reason: Change to End Date

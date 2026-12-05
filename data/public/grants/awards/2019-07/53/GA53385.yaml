@@ -1,0 +1,30 @@
+award:
+  ga_id: GA53385
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Blood Borne Viruses and Sexually Transmissible Infections - Surveillance
+  sub_program: Blood Borne Viruses and Sexually Transmissible Infections - Surveillance
+  category: Public Health and Safety
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Undertake BBV & STI surveillance
+  approval_date: '2019-03-26'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-25'
+  end_date: '2020-06-30'
+  value: 2464000.0
+  variation_value: null
+  recipient_name: The Westmead Institute for Medical Research
+  recipient_abn: '54145482051'
+  recipient_suburb: WESTMEAD
+  recipient_postcode: '2145'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA53385-V1
+  ga_id: GA53385
+  publish_date: '2021-02-03'
+  value: null
+  reason: Change to End Date

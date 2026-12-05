@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487383
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 51843.44
+  variation_value: 3435.9399999999996
+  recipient_name: The Kalano Community Association Incorporated
+  recipient_abn: '17030032930'
+  recipient_suburb: EMUNGALAN
+  recipient_postcode: 0850
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 55279.380000000005
+revisions:
+- ga_version_id: GA487383-V1
+  ga_id: GA487383
+  publish_date: '2026-02-04'
+  value: 1136.53
+  reason: Increase in funding
+- ga_version_id: GA487383-V2
+  ga_id: GA487383
+  publish_date: '2026-10-28'
+  value: 2299.41
+  reason: Increase in funding

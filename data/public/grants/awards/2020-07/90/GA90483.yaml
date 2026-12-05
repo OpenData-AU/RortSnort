@@ -1,0 +1,30 @@
+award:
+  ga_id: GA90483
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AOD Treatment Capacity Fund
+  sub_program: Alcohol and Other Drug Treatment Capacity Fund
+  category: Addiction and Substance Abuse
+  go_id: GO3532
+  selection_process: Closed Non-Competitive
+  purpose: Alcohol and Other Drug Treatment Capacity Fund
+  approval_date: '2019-12-04'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-24'
+  end_date: '2022-06-30'
+  value: 1000000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90483-V1
+  ga_id: GA90483
+  publish_date: '2023-03-28'
+  value: null
+  reason: Change to End Date

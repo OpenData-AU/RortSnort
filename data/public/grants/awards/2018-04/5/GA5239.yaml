@@ -1,0 +1,43 @@
+award:
+  ga_id: GA5239
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Regional Aviation Access
+  sub_program: To repair cracks to the runway surface, replace the runway lighting
+    switchboard and undertake earthworks at the Boulia Aerodrome
+  category: Transport
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: The works will improve the safety and maintain the accessibility of the
+    Boulia Airstrip
+  approval_date: '2017-12-14'
+  publish_date: '2018-04-12'
+  start_date: '2018-04-10'
+  end_date: '2018-12-31'
+  value: 34624.53
+  variation_value: 15000.0
+  recipient_name: Boulia Shire Council
+  recipient_abn: '20492088398'
+  recipient_suburb: Boulia
+  recipient_postcode: '4829'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4829
+  total_value: 49624.53
+revisions:
+- ga_version_id: GA5239-V1
+  ga_id: GA5239
+  publish_date: '2019-01-24'
+  value: null
+  reason: extension to end date
+- ga_version_id: GA5239-V2
+  ga_id: GA5239
+  publish_date: '2019-04-23'
+  value: 15000.0
+  reason: Extension of agreement
+- ga_version_id: GA5239-V3
+  ga_id: GA5239
+  publish_date: '2019-04-23'
+  value: null
+  reason: Correct end date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA237280
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-17'
+  start_date: '2022-05-11'
+  end_date: '2022-06-30'
+  value: 86080.0
+  variation_value: 5160.0
+  recipient_name: Hakea Grove Aged Care Pty Ltd
+  recipient_abn: '25115473035'
+  recipient_suburb: HAMLYN TERRACE
+  recipient_postcode: '2259'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 91240.0
+revisions:
+- ga_version_id: GA237280-V1
+  ga_id: GA237280
+  publish_date: '2022-08-31'
+  value: 6200.0
+  reason: Increase in funding
+- ga_version_id: GA237280-V2
+  ga_id: GA237280
+  publish_date: '2023-02-13'
+  value: -1040.0
+  reason: Decrease in funding

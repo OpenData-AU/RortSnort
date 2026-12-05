@@ -1,0 +1,55 @@
+award:
+  ga_id: GA199921
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-01'
+  start_date: '2021-10-28'
+  end_date: '2022-12-31'
+  value: 856830.68
+  variation_value: 383061.62000000005
+  recipient_name: Elba Inc.
+  recipient_abn: '76028495534'
+  recipient_suburb: BOORAGOON
+  recipient_postcode: '6154'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1239892.3
+revisions:
+- ga_version_id: GA199921-V1
+  ga_id: GA199921
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA199921-V2
+  ga_id: GA199921
+  publish_date: '2022-08-05'
+  value: 6623.87
+  reason: Increase in funding
+- ga_version_id: GA199921-V3
+  ga_id: GA199921
+  publish_date: '2022-10-19'
+  value: 395565.78
+  reason: Increase in funding
+- ga_version_id: GA199921-V4
+  ga_id: GA199921
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA199921-V5
+  ga_id: GA199921
+  publish_date: '2022-12-21'
+  value: -27719.87
+  reason: Decrease in funding
+- ga_version_id: GA199921-V6
+  ga_id: GA199921
+  publish_date: '2023-07-31'
+  value: 8591.84
+  reason: Increase in funding

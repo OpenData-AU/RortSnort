@@ -1,0 +1,50 @@
+award:
+  ga_id: GA91729
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Employment Initiative Program
+  sub_program: Indigenous Employment Initiative Program
+  category: Aged Care
+  go_id: GO2918
+  selection_process: Targeted or Restricted Competitive
+  purpose: Indigenous Employment Initiative Program
+  approval_date: '2020-05-27'
+  publish_date: '2020-07-08'
+  start_date: '2020-07-07'
+  end_date: '2023-06-30'
+  value: 884160.0
+  variation_value: 7986.910000000001
+  recipient_name: Uniting Church Homes
+  recipient_abn: '15360992349'
+  recipient_suburb: BALCATTA
+  recipient_postcode: '6021'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 892146.91
+revisions:
+- ga_version_id: GA91729-V1
+  ga_id: GA91729
+  publish_date: '2021-10-19'
+  value: 2976.67
+  reason: Increase in funding
+- ga_version_id: GA91729-V2
+  ga_id: GA91729
+  publish_date: '2022-11-01'
+  value: 5060.64
+  reason: Increase in funding
+- ga_version_id: GA91729-V3
+  ga_id: GA91729
+  publish_date: '2023-01-06'
+  value: -50.4
+  reason: Decrease in funding
+- ga_version_id: GA91729-V4
+  ga_id: GA91729
+  publish_date: '2023-04-20'
+  value: 307223.5
+  reason: Increase in funding
+- ga_version_id: GA91729-V5
+  ga_id: GA91729
+  publish_date: '2023-07-04'
+  value: -307223.5
+  reason: Decrease in funding

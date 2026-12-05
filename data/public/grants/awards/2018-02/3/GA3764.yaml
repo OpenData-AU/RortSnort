@@ -1,0 +1,41 @@
+award:
+  ga_id: GA3764
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Business Management
+  sub_program: Business Growth Grant
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: A Business Growth Grant has been awarded to undertake strategic business
+    activities.
+  approval_date: '2018-02-08'
+  publish_date: '2018-02-21'
+  start_date: '2018-02-13'
+  end_date: '2018-09-29'
+  value: 6600.0
+  variation_value: 30800.0
+  recipient_name: CMJ WHOLESALE MEAT & CATERING SUPPLIES PTY LIMITED
+  recipient_abn: '29121589811'
+  recipient_suburb: BOMADERRY
+  recipient_postcode: '2541'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2541
+  total_value: 37400.0
+revisions:
+- ga_version_id: GA3764-V1
+  ga_id: GA3764
+  publish_date: '2018-03-29'
+  value: 15400.0
+  reason: Increase in Grant funds
+- ga_version_id: GA3764-V2
+  ga_id: GA3764
+  publish_date: '2018-05-04'
+  value: 15400.0
+  reason: Amend selection code
+- ga_version_id: GA3764-V3
+  ga_id: GA3764
+  publish_date: '2018-05-07'
+  value: null
+  reason: Previous Variation Error

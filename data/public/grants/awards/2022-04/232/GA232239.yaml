@@ -1,0 +1,32 @@
+award:
+  ga_id: GA232239
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC CSA Care Finder
+  sub_program: Royal Commission Connecting Senior Australians to Aged Care Services
+    - Care Finder
+  category: Aged Care
+  go_id: GO7205
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Connecting Senior Australians to Aged Care Services -
+    Care Finder
+  approval_date: '2021-11-01'
+  publish_date: '2022-04-21'
+  start_date: '2022-04-19'
+  end_date: '2025-06-30'
+  value: 8824058.79
+  variation_value: 15185693.93
+  recipient_name: WentWest Limited
+  recipient_abn: '80099255106'
+  recipient_suburb: BLACKTOWN
+  recipient_postcode: '2148'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 24009752.72
+revisions:
+- ga_version_id: GA232239-V1
+  ga_id: GA232239
+  publish_date: '2025-02-28'
+  value: 15185693.93
+  reason: Change to End Date

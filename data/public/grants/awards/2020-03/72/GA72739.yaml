@@ -1,0 +1,37 @@
+award:
+  ga_id: GA72739
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-08-09'
+  publish_date: '2020-03-19'
+  start_date: '2020-02-26'
+  end_date: '2021-06-30'
+  value: 2540281.38
+  variation_value: -1179.8100000000004
+  recipient_name: Crosslinks Incorporated
+  recipient_abn: '51543927884'
+  recipient_suburb: MIDLAND
+  recipient_postcode: '6056'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2539101.57
+revisions:
+- ga_version_id: GA72739-V1
+  ga_id: GA72739
+  publish_date: '2020-08-26'
+  value: 6864.45
+  reason: Increase in funding
+- ga_version_id: GA72739-V2
+  ga_id: GA72739
+  publish_date: '2021-03-24'
+  value: -8044.26
+  reason: Decrease in funding

@@ -1,0 +1,52 @@
+award:
+  ga_id: GA22394
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are specialised, therapeutic care services including occupational
+    therapy, physiotherapy and speech therapy that are intended to improve, maintain
+    or slow deterioration of a person?s functional abilities.
+  approval_date: '2018-01-24'
+  publish_date: '2018-10-02'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 2963.15
+  variation_value: 21300.989999999998
+  recipient_name: Cerebral Palsy League of Queensland
+  recipient_abn: '27009942269'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 24264.14
+revisions:
+- ga_version_id: GA22394-V1
+  ga_id: GA22394
+  publish_date: '2019-01-18'
+  value: 3037.22
+  reason: Increase in funding
+- ga_version_id: GA22394-V2
+  ga_id: GA22394
+  publish_date: '2019-02-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA22394-V3
+  ga_id: GA22394
+  publish_date: '2020-08-26'
+  value: 3113.15
+  reason: Change to End Date
+- ga_version_id: GA22394-V4
+  ga_id: GA22394
+  publish_date: '2020-09-07'
+  value: 9602.51
+  reason: Increase in funding
+- ga_version_id: GA22394-V5
+  ga_id: GA22394
+  publish_date: '2020-10-26'
+  value: 5548.11
+  reason: Increase in funding

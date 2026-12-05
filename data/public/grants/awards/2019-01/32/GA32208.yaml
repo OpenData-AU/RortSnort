@@ -1,0 +1,45 @@
+award:
+  ga_id: GA32208
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 77000.0
+  variation_value: 70833.52
+  recipient_name: Multicultural Communities Council - Gold Coast Limited
+  recipient_abn: '25254529402'
+  recipient_suburb: ASHMORE
+  recipient_postcode: '4214'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 147833.52000000002
+revisions:
+- ga_version_id: GA32208-V1
+  ga_id: GA32208
+  publish_date: '2021-04-12'
+  value: 32333.52
+  reason: Increase in funding
+- ga_version_id: GA32208-V2
+  ga_id: GA32208
+  publish_date: '2021-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32208-V3
+  ga_id: GA32208
+  publish_date: '2022-05-03'
+  value: 38500.0
+  reason: Increase in funding
+- ga_version_id: GA32208-V4
+  ga_id: GA32208
+  publish_date: '2022-05-18'
+  value: null
+  reason: Decrease in funding

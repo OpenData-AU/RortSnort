@@ -1,0 +1,63 @@
+award:
+  ga_id: GA106445
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-31'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 19694.25
+  variation_value: 57332.15
+  recipient_name: Glen Katherine Primary School Council
+  recipient_abn: '27942974202'
+  recipient_suburb: Eltham
+  recipient_postcode: '3095'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3095
+  total_value: 77026.4
+revisions:
+- ga_version_id: GA106445-V1
+  ga_id: GA106445
+  publish_date: '2020-08-20'
+  value: 10503.6
+  reason: Additional Viability Support Payment
+- ga_version_id: GA106445-V2
+  ga_id: GA106445
+  publish_date: '2020-09-01'
+  value: 2625.9
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA106445-V3
+  ga_id: GA106445
+  publish_date: '2020-09-07'
+  value: 5251.8
+  reason: Additional support payment eligibility
+- ga_version_id: GA106445-V4
+  ga_id: GA106445
+  publish_date: '2020-09-29'
+  value: 3501.2
+  reason: Two Week Extension Victoria
+- ga_version_id: GA106445-V5
+  ga_id: GA106445
+  publish_date: '2020-10-16'
+  value: 28884.9
+  reason: Low Charged Hours
+- ga_version_id: GA106445-V6
+  ga_id: GA106445
+  publish_date: '2020-10-16'
+  value: 11816.55
+  reason: OSHC Extension
+- ga_version_id: GA106445-V7
+  ga_id: GA106445
+  publish_date: '2021-10-08'
+  value: -5251.8
+  reason: Change in Service Eligibility

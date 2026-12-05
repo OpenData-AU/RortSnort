@@ -1,0 +1,31 @@
+award:
+  ga_id: GA495882
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-21'
+  publish_date: '2025-08-04'
+  start_date: '2025-08-01'
+  end_date: '2026-11-30'
+  value: 1014385.38
+  variation_value: 115062.39
+  recipient_name: Hope Carrum Downs Proprietary Limited
+  recipient_abn: '40165535606'
+  recipient_suburb: Carrum Downs
+  recipient_postcode: '3201'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1129447.77
+revisions:
+- ga_version_id: GA495882-V1
+  ga_id: GA495882
+  publish_date: '2026-02-03'
+  value: 115062.39
+  reason: Updates to Maximum Cap values

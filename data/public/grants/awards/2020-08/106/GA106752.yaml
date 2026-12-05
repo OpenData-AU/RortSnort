@@ -1,0 +1,41 @@
+award:
+  ga_id: GA106752
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 124160.0
+  variation_value: 64960.0
+  recipient_name: Trustees of the Roman Catholic Church for the Diocese of Lismore
+    (St Joseph's Ag
+  recipient_abn: '59818669239'
+  recipient_suburb: LISMORE
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 189120.0
+revisions:
+- ga_version_id: GA106752-V1
+  ga_id: GA106752
+  publish_date: '2020-09-16'
+  value: 1440.0
+  reason: Increase in funding
+- ga_version_id: GA106752-V2
+  ga_id: GA106752
+  publish_date: '2021-02-11'
+  value: 63520.0
+  reason: Increase in funding
+- ga_version_id: GA106752-V3
+  ga_id: GA106752
+  publish_date: '2021-02-18'
+  value: null
+  reason: Change to End Date

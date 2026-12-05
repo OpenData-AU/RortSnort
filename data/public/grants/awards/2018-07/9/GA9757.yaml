@@ -1,0 +1,37 @@
+award:
+  ga_id: GA9757
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-07-17'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 19734.0
+  variation_value: -16445.0
+  recipient_name: Myponga Primary School OSHC
+  recipient_abn: '23054543573'
+  recipient_suburb: MYPONGA
+  recipient_postcode: '5202'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3289.0
+revisions:
+- ga_version_id: GA9757-V1
+  ga_id: GA9757
+  publish_date: '2018-11-02'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA9757-V2
+  ga_id: GA9757
+  publish_date: '2019-02-04'
+  value: -16445.0
+  reason: Decrease in funding

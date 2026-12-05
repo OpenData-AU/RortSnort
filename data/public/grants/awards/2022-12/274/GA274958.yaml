@@ -1,0 +1,35 @@
+award:
+  ga_id: GA274958
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Royal Flying Doctor Service Traditional Services
+  sub_program: Royal Flying Doctor Service Traditional Services
+  category: Public Health Services
+  go_id: GO6567
+  selection_process: Closed Non-Competitive
+  purpose: Royal Flying Doctor Service Traditional Services
+  approval_date: '2022-08-16'
+  publish_date: '2022-12-07'
+  start_date: '2022-11-18'
+  end_date: '2027-06-30'
+  value: 36452071.46
+  variation_value: 910768.76
+  recipient_name: Royal Flying Doctor Service of Australia
+  recipient_abn: '74438059643'
+  recipient_suburb: BARTON
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 37362840.22
+revisions:
+- ga_version_id: GA274958-V1
+  ga_id: GA274958
+  publish_date: '2024-05-23'
+  value: 544131.44
+  reason: Increase in funding
+- ga_version_id: GA274958-V2
+  ga_id: GA274958
+  publish_date: '2024-09-20'
+  value: 366637.32
+  reason: Increase in funding

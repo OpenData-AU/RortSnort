@@ -1,0 +1,60 @@
+award:
+  ga_id: GA90430
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health Early Intervention
+  sub_program: COVID-19 Mental Health Early Intervention
+  category: Mental Health
+  go_id: GO5071
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Mental Health Early Intervention
+  approval_date: '2020-05-26'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-18'
+  end_date: '2021-06-30'
+  value: 915200.0
+  variation_value: 1338598.6
+  recipient_name: MQ Health Pty Limited
+  recipient_abn: '46141203125'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2109'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2253798.6
+revisions:
+- ga_version_id: GA90430-V1
+  ga_id: GA90430
+  publish_date: '2020-11-20'
+  value: 291500.0
+  reason: Increase in funding
+- ga_version_id: GA90430-V2
+  ga_id: GA90430
+  publish_date: '2021-11-08'
+  value: 513700.0
+  reason: Increase in funding
+- ga_version_id: GA90430-V3
+  ga_id: GA90430
+  publish_date: '2021-12-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90430-V4
+  ga_id: GA90430
+  publish_date: '2022-08-04'
+  value: 256850.0
+  reason: Increase in funding
+- ga_version_id: GA90430-V5
+  ga_id: GA90430
+  publish_date: '2022-08-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90430-V6
+  ga_id: GA90430
+  publish_date: '2023-02-10'
+  value: 256850.0
+  reason: Change to End Date
+- ga_version_id: GA90430-V7
+  ga_id: GA90430
+  publish_date: '2023-07-04'
+  value: 19698.6
+  reason: Increase in funding

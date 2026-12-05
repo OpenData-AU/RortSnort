@@ -1,0 +1,35 @@
+award:
+  ga_id: GA473731
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - SA Postgraduate
+  category: Education Support
+  go_id: GO7331
+  selection_process: Demand Driven
+  purpose: Commonwealth Teaching Scholarships - Round 2
+  approval_date: '2025-05-15'
+  publish_date: '2025-05-20'
+  start_date: '2025-05-15'
+  end_date: '2036-12-31'
+  value: 400000.0
+  variation_value: -3000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: 397000.0
+revisions:
+- ga_version_id: GA473731-V1
+  ga_id: GA473731
+  publish_date: '2025-11-11'
+  value: -5000.0
+  reason: Early Completion
+- ga_version_id: GA473731-V2
+  ga_id: GA473731
+  publish_date: '2026-06-16'
+  value: 2000.0
+  reason: Remote Placement Payment

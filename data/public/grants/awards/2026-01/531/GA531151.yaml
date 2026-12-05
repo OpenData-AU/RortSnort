@@ -1,0 +1,31 @@
+award:
+  ga_id: GA531151
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2026-01-09'
+  publish_date: '2026-01-16'
+  start_date: '2026-01-12'
+  end_date: '2026-11-30'
+  value: 29000.0
+  variation_value: 9000.0
+  recipient_name: Pormpur Paanthu Aboriginal Corporation
+  recipient_abn: '76781343047'
+  recipient_suburb: Pormpuraaw
+  recipient_postcode: '4892'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 38000.0
+revisions:
+- ga_version_id: GA531151-V1
+  ga_id: GA531151
+  publish_date: '2026-08-17'
+  value: 9000.0
+  reason: Max Cap Update

@@ -1,0 +1,43 @@
+award:
+  ga_id: GA295032
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO4193
+  selection_process: Open Non-competitive
+  purpose: Funding to a liquidator of an assetless company to investigate and prepare
+    a report under section 533(2) of the Corporations Act 2001, where possible offences
+    or misconduct had occurred that may warrant ASIC commencing its own investigation
+    or taking enforcement action.
+  approval_date: '2023-04-12'
+  publish_date: '2023-04-13'
+  start_date: '2023-04-13'
+  end_date: '2023-09-29'
+  value: 147455.0
+  variation_value: null
+  recipient_name: Robert Kirman
+  recipient_abn: '41945982761'
+  recipient_suburb: Perth
+  recipient_postcode: '6000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: WA 6000
+  total_value: null
+revisions:
+- ga_version_id: GA295032-V1
+  ga_id: GA295032
+  publish_date: '2024-10-23'
+  value: null
+  reason: Variation to End date
+- ga_version_id: GA295032-V2
+  ga_id: GA295032
+  publish_date: '2025-09-25'
+  value: null
+  reason: Variation to End date
+- ga_version_id: GA295032-V3
+  ga_id: GA295032
+  publish_date: '2025-11-12'
+  value: null
+  reason: End date variation

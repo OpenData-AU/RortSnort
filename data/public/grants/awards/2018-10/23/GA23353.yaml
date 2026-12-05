@@ -1,0 +1,31 @@
+award:
+  ga_id: GA23353
+  uuid: null
+  agency: Department of Home Affairs
+  program: Emergency Management Volunteer Scholarships
+  sub_program: Education scholarships
+  category: Scholarships
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Provide funding for a scholarship grant program to support the education
+    of emergency management volunteers
+  approval_date: '2018-05-21'
+  publish_date: '2018-10-19'
+  start_date: '2018-08-17'
+  end_date: '2018-10-17'
+  value: 1100000.0
+  variation_value: null
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3002
+  total_value: null
+revisions:
+- ga_version_id: GA23353-V1
+  ga_id: GA23353
+  publish_date: '2018-10-19'
+  value: null
+  reason: Correction to end date

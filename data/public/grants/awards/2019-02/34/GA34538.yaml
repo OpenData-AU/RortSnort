@@ -1,0 +1,55 @@
+award:
+  ga_id: GA34538
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-02-26'
+  start_date: '2019-02-15'
+  end_date: '2021-06-30'
+  value: 38500.0
+  variation_value: 43854.92
+  recipient_name: Macedonian-Australian Welfare Association of Sydney Inc
+  recipient_abn: '22718404244'
+  recipient_suburb: ROCKDALE
+  recipient_postcode: '2216'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 82354.92
+revisions:
+- ga_version_id: GA34538-V1
+  ga_id: GA34538
+  publish_date: '2020-08-26'
+  value: 7700.0
+  reason: Increase in funding
+- ga_version_id: GA34538-V2
+  ga_id: GA34538
+  publish_date: '2021-04-12'
+  value: 16166.76
+  reason: Increase in funding
+- ga_version_id: GA34538-V3
+  ga_id: GA34538
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA34538-V4
+  ga_id: GA34538
+  publish_date: '2022-05-03'
+  value: 19250.0
+  reason: Increase in funding
+- ga_version_id: GA34538-V5
+  ga_id: GA34538
+  publish_date: '2022-06-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA34538-V6
+  ga_id: GA34538
+  publish_date: '2023-07-07'
+  value: 738.16
+  reason: Increase in funding

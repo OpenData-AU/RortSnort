@@ -1,0 +1,55 @@
+award:
+  ga_id: GA29089
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Target-agnostic analytics: building agile predictive models for big
+    data'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop target-agnostic analytics, creating models
+    of data that can be queried about any variable or feature without having to be
+    relearned. Government and business collect vast quantities of data, but these
+    are wasted if we cannot use them to predict the future from the past. Presently,
+    big-data analytics is effective at predicting a single pre-defined target variable,
+    yet in many applications, what we know about a system and what we want to find
+    out are far more complex. This project expects to yield novel target-agnostic
+    technologies with associated publications and open-source software. The project
+    will expand the capabilities of machine learning, providing better use of the
+    massive data assets collected across most public, commercial and industry sectors.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 315000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: MULGRAVE
+  recipient_postcode: '3170'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3170
+  total_value: null
+revisions:
+- ga_version_id: GA29089-V1
+  ga_id: GA29089
+  publish_date: '2020-06-23'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29089-V2
+  ga_id: GA29089
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29089-V3
+  ga_id: GA29089
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29089-V4
+  ga_id: GA29089
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant

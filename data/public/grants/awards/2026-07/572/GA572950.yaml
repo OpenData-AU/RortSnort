@@ -1,0 +1,35 @@
+award:
+  ga_id: GA572950
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-23'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 34717625.62
+  variation_value: -769570.92
+  recipient_name: Achieve Australia Limited
+  recipient_abn: '49133306902'
+  recipient_suburb: NORTH RYDE
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33948054.699999996
+revisions:
+- ga_version_id: GA572950-V1
+  ga_id: GA572950
+  publish_date: '2026-09-02'
+  value: 989376.83
+  reason: Increase in funding
+- ga_version_id: GA572950-V2
+  ga_id: GA572950
+  publish_date: '2026-11-20'
+  value: -1758947.75
+  reason: Decrease in funding

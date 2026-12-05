@@ -1,0 +1,32 @@
+award:
+  ga_id: GA26216
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-10-05'
+  publish_date: '2018-11-28'
+  start_date: '2018-11-27'
+  end_date: '2019-10-03'
+  value: 27500.0
+  variation_value: 2500.0
+  recipient_name: QUEENSLAND UNIVERSITY OF TECHNOLOGY
+  recipient_abn: '83791724622'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4001'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 30000.0
+revisions:
+- ga_version_id: GA26216-V1
+  ga_id: GA26216
+  publish_date: '2019-01-23'
+  value: 2500.0
+  reason: Amend value to exclude GST

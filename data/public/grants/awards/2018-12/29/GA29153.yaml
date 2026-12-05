@@ -1,0 +1,44 @@
+award:
+  ga_id: GA29153
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Improved analysis and design of structures to resist blast and impact
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop an improved single-degree-of-freedom (SDOF)
+    model which can be easily used in design analysis by engineers and yield accurate
+    structural response predictions in analysis of structures subjected to blast and
+    impact loads. Current practice uses SDOF models in analysis of structures subjected
+    to blast and impact loads, however many experimental tests and high fidelity numerical
+    simulations have revealed the SDOF analysis does not always lead to accurate structural
+    response predictions. This project will develop an improved SDOF model, which
+    can be easily used in design analysis by engineers and yield accurate structural
+    response predictions. These will lead to more economical designs and robust structures
+    that resist blast and impact loads.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 365000.0
+  variation_value: null
+  recipient_name: Curtin University
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6102
+  total_value: null
+revisions:
+- ga_version_id: GA29153-V1
+  ga_id: GA29153
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29153-V2
+  ga_id: GA29153
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

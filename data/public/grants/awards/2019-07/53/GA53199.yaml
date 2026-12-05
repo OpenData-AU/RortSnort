@@ -1,0 +1,38 @@
+award:
+  ga_id: GA53199
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre Based Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 115954.15
+  variation_value: -57107.420000000006
+  recipient_name: Vision Australia Foundation
+  recipient_abn: '91007428284'
+  recipient_suburb: KOOYONG
+  recipient_postcode: '3144'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 58846.72999999999
+revisions:
+- ga_version_id: GA53199-V1
+  ga_id: GA53199
+  publish_date: '2019-11-22'
+  value: 1739.31
+  reason: Increase in funding
+- ga_version_id: GA53199-V2
+  ga_id: GA53199
+  publish_date: '2019-12-19'
+  value: -58846.73
+  reason: Decrease in funding

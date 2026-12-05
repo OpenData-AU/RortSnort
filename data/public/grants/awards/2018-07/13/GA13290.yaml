@@ -1,0 +1,41 @@
+award:
+  ga_id: GA13290
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 7092.94
+  variation_value: 3635.1300000000006
+  recipient_name: Community and Specialist Support Inc.
+  recipient_abn: '93345821448'
+  recipient_suburb: VARSITY LAKES
+  recipient_postcode: '4227'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10728.07
+revisions:
+- ga_version_id: GA13290-V1
+  ga_id: GA13290
+  publish_date: '2019-03-19'
+  value: 7270.27
+  reason: Increase in funding
+- ga_version_id: GA13290-V2
+  ga_id: GA13290
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13290-V3
+  ga_id: GA13290
+  publish_date: '2020-08-26'
+  value: -3635.14
+  reason: Decrease in funding

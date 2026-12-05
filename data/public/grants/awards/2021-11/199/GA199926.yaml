@@ -1,0 +1,50 @@
+award:
+  ga_id: GA199926
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Service Delivery
+  sub_program: Psychosocial Support Service Delivery
+  category: Mental Health
+  go_id: GO6372
+  selection_process: Closed Non-Competitive
+  purpose: Psychosocial Program Support
+  approval_date: '2021-08-30'
+  publish_date: '2021-11-01'
+  start_date: '2021-10-29'
+  end_date: '2023-06-30'
+  value: 8068021.17
+  variation_value: 18912497.189999998
+  recipient_name: North Queensland Primary Healthcare Network Limited
+  recipient_abn: '35605757640'
+  recipient_suburb: CAIRNS
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 26980518.36
+revisions:
+- ga_version_id: GA199926-V1
+  ga_id: GA199926
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA199926-V2
+  ga_id: GA199926
+  publish_date: '2023-08-28'
+  value: 9103627.5
+  reason: Increase in funding
+- ga_version_id: GA199926-V3
+  ga_id: GA199926
+  publish_date: '2023-12-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA199926-V4
+  ga_id: GA199926
+  publish_date: '2024-05-23'
+  value: 114258.0
+  reason: Increase in funding
+- ga_version_id: GA199926-V5
+  ga_id: GA199926
+  publish_date: '2025-04-02'
+  value: 9694611.69
+  reason: Change to End Date

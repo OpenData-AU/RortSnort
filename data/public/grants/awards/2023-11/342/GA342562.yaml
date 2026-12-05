@@ -1,0 +1,37 @@
+award:
+  ga_id: GA342562
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Headspace Enhancement
+  sub_program: National Agreement and Bilateral Schedules - headspace Enhancement
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for headspace Enhancement. Excludes headspace Primary Health Network funding
+    under the Primary Mental Health Care schedule.
+  approval_date: '2023-03-29'
+  publish_date: '2023-11-01'
+  start_date: '2023-06-30'
+  end_date: '2026-06-30'
+  value: 8262427.07
+  variation_value: 4303009.95
+  recipient_name: Sunshine Coast Health Network Ltd.
+  recipient_abn: '21156526706'
+  recipient_suburb: MAROOCHYDORE
+  recipient_postcode: '4558'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12565437.02
+revisions:
+- ga_version_id: GA342562-V1
+  ga_id: GA342562
+  publish_date: '2024-05-20'
+  value: 132261.91
+  reason: Increase in funding
+- ga_version_id: GA342562-V2
+  ga_id: GA342562
+  publish_date: '2026-07-02'
+  value: 4170748.04
+  reason: Change to End Date

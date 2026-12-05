@@ -1,0 +1,30 @@
+award:
+  ga_id: GA367611
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - NT Postgraduate
+  category: Education Support
+  go_id: GO6611
+  selection_process: Demand Driven
+  purpose: Round 1 Commonwealth Teaching Scholarships
+  approval_date: '2024-05-08'
+  publish_date: '2024-05-09'
+  start_date: '2024-05-08'
+  end_date: '2035-12-31'
+  value: 20000.0
+  variation_value: 2000.0
+  recipient_name: Various
+  recipient_abn: null
+  recipient_suburb: Various
+  recipient_postcode: '8000'
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: NT 8000
+  total_value: 22000.0
+revisions:
+- ga_version_id: GA367611-V1
+  ga_id: GA367611
+  publish_date: '2025-09-15'
+  value: 2000.0
+  reason: Remote Placement Payment

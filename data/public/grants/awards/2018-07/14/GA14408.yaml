@@ -1,0 +1,32 @@
+award:
+  ga_id: GA14408
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Care Services
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Deliver primary health care services, tailored to the needs of the community
+    and ensure the effective delivery of a broad range of clinical and population
+    health services.
+  approval_date: '2018-05-09'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 1533578.17
+  variation_value: -19129.0
+  recipient_name: Hunter New England Local Health District
+  recipient_abn: '63598010203'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2330'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1514449.17
+revisions:
+- ga_version_id: GA14408-V1
+  ga_id: GA14408
+  publish_date: '2018-09-18'
+  value: -19129.0
+  reason: Decrease in funding

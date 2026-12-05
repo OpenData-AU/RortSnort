@@ -1,0 +1,40 @@
+award:
+  ga_id: GA175766
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-06-18'
+  publish_date: '2021-07-05'
+  start_date: '2021-07-02'
+  end_date: '2021-09-30'
+  value: 188712.6
+  variation_value: 47536.270000000004
+  recipient_name: Encompass House Ltd.
+  recipient_abn: '97165568758'
+  recipient_suburb: COBURG
+  recipient_postcode: '5058'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 236248.87
+revisions:
+- ga_version_id: GA175766-V1
+  ga_id: GA175766
+  publish_date: '2021-07-09'
+  value: 35027.33
+  reason: Increase in funding
+- ga_version_id: GA175766-V2
+  ga_id: GA175766
+  publish_date: '2021-08-27'
+  value: 10180.85
+  reason: Increase in funding
+- ga_version_id: GA175766-V3
+  ga_id: GA175766
+  publish_date: '2021-09-14'
+  value: 2328.09
+  reason: Increase in funding

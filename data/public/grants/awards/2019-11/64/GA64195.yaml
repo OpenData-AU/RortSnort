@@ -1,0 +1,50 @@
+award:
+  ga_id: GA64195
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-11-29'
+  start_date: '2019-11-13'
+  end_date: '2020-06-30'
+  value: 491355.7
+  variation_value: 249363.03000000006
+  recipient_name: Belong Blue Mountains Incorporated
+  recipient_abn: '59334227797'
+  recipient_suburb: KATOOMBA
+  recipient_postcode: '2780'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 740718.7300000001
+revisions:
+- ga_version_id: GA64195-V1
+  ga_id: GA64195
+  publish_date: '2020-03-19'
+  value: 1005930.42
+  reason: Increase in funding
+- ga_version_id: GA64195-V2
+  ga_id: GA64195
+  publish_date: '2020-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA64195-V3
+  ga_id: GA64195
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA64195-V4
+  ga_id: GA64195
+  publish_date: '2020-11-11'
+  value: -756568.49
+  reason: Decrease in funding
+- ga_version_id: GA64195-V5
+  ga_id: GA64195
+  publish_date: '2020-12-09'
+  value: null
+  reason: Change to End Date

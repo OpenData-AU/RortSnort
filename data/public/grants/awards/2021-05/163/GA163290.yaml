@@ -1,0 +1,48 @@
+award:
+  ga_id: GA163290
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Eye and Ear Surgical Support
+  sub_program: Indigenous Eye and Ear Surgical Support
+  category: Indigenous Health
+  go_id: GO4301
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2021-03-04'
+  publish_date: '2021-05-05'
+  start_date: '2021-05-04'
+  end_date: '2024-06-30'
+  value: 385550.0
+  variation_value: 702893.0700000001
+  recipient_name: Rural Health Tasmania Inc
+  recipient_abn: '33028264129'
+  recipient_suburb: SMITHTON
+  recipient_postcode: '7330'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1088443.07
+revisions:
+- ga_version_id: GA163290-V1
+  ga_id: GA163290
+  publish_date: '2022-03-28'
+  value: 348311.7
+  reason: Increase in funding
+- ga_version_id: GA163290-V2
+  ga_id: GA163290
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA163290-V3
+  ga_id: GA163290
+  publish_date: '2022-07-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA163290-V4
+  ga_id: GA163290
+  publish_date: '2023-04-05'
+  value: 354581.37
+  reason: Change to End Date

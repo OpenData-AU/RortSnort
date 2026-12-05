@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90455
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-06-09'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-23'
+  end_date: '2021-06-30'
+  value: 16117.31
+  variation_value: 74197.75
+  recipient_name: Open Arms Care Incorporated
+  recipient_abn: '44452203318'
+  recipient_suburb: URUNGA
+  recipient_postcode: '2455'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 90315.06
+revisions:
+- ga_version_id: GA90455-V1
+  ga_id: GA90455
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90455-V2
+  ga_id: GA90455
+  publish_date: '2022-03-28'
+  value: 74197.75
+  reason: Increase in funding

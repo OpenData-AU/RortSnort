@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109561
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 231040.0
+  variation_value: 126400.0
+  recipient_name: K & M Healthcare Pty Ltd
+  recipient_abn: '13064218622'
+  recipient_suburb: HAMPTON EAST
+  recipient_postcode: '3188'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 357440.0
+revisions:
+- ga_version_id: GA109561-V1
+  ga_id: GA109561
+  publish_date: '2020-09-16'
+  value: 5440.0
+  reason: Increase in funding
+- ga_version_id: GA109561-V2
+  ga_id: GA109561
+  publish_date: '2021-02-11'
+  value: 120960.0
+  reason: Increase in funding
+- ga_version_id: GA109561-V3
+  ga_id: GA109561
+  publish_date: '2021-02-16'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA203772
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-26'
+  end_date: '2022-12-31'
+  value: 721521.77
+  variation_value: 616174.85
+  recipient_name: Glenray Industries Limited
+  recipient_abn: '96059568482'
+  recipient_suburb: BATHURST
+  recipient_postcode: '2795'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1337696.62
+revisions:
+- ga_version_id: GA203772-V1
+  ga_id: GA203772
+  publish_date: '2022-08-05'
+  value: 8799.2
+  reason: Increase in funding
+- ga_version_id: GA203772-V2
+  ga_id: GA203772
+  publish_date: '2022-11-01'
+  value: 595068.07
+  reason: Increase in funding
+- ga_version_id: GA203772-V3
+  ga_id: GA203772
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203772-V4
+  ga_id: GA203772
+  publish_date: '2023-07-31'
+  value: 12307.58
+  reason: Increase in funding

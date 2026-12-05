@@ -1,0 +1,42 @@
+award:
+  ga_id: GA413211
+  uuid: null
+  agency: Attorney-General's Department
+  program: Family Relationship Centres
+  sub_program: Family Relationship Centres
+  category: Legal Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Family Relationship Centres assist separating or separated parents to focus
+    on their children's needs and to reach agreement on safe workable parenting arrangements,
+    in the best interests of their children, outside of the court system.
+  approval_date: '2019-03-20'
+  publish_date: '2025-01-21'
+  start_date: '2025-01-17'
+  end_date: '2026-06-30'
+  value: 2082378.31
+  variation_value: 4273456.7700000005
+  recipient_name: Unitingcare Queensland Limited
+  recipient_abn: '84675001493'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6355835.08
+revisions:
+- ga_version_id: GA413211-V1
+  ga_id: GA413211
+  publish_date: '2025-11-21'
+  value: 42688.76
+  reason: Increase in funding
+- ga_version_id: GA413211-V2
+  ga_id: GA413211
+  publish_date: '2026-05-20'
+  value: 4175376.74
+  reason: Change to End Date
+- ga_version_id: GA413211-V3
+  ga_id: GA413211
+  publish_date: '2026-08-11'
+  value: 55391.27
+  reason: Increase in funding

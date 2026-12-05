@@ -1,0 +1,35 @@
+award:
+  ga_id: GA481977
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Mental Health Phone Service
+  sub_program: Medicare Mental Health Phone Service
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: Head to Health Assessment and Referral Phone Service
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2028-06-30'
+  value: 990989.03
+  variation_value: 1412972.77
+  recipient_name: Partners 4 Health Limited
+  recipient_abn: '55150102257'
+  recipient_suburb: LUTWYCHE
+  recipient_postcode: '4030'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2403961.8
+revisions:
+- ga_version_id: GA481977-V1
+  ga_id: GA481977
+  publish_date: '2026-05-14'
+  value: 1014772.77
+  reason: Change to End Date
+- ga_version_id: GA481977-V2
+  ga_id: GA481977
+  publish_date: '2026-07-09'
+  value: 398200.0
+  reason: Increase in funding

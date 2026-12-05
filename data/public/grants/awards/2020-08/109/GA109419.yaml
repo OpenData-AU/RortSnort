@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109419
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 33600.0
+  variation_value: 16800.0
+  recipient_name: Broadmeadows Turkish Islamic and Cultural Centre Inc.
+  recipient_abn: '91648160010'
+  recipient_suburb: BROADMEADOWS
+  recipient_postcode: '3047'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 50400.0
+revisions:
+- ga_version_id: GA109419-V1
+  ga_id: GA109419
+  publish_date: '2021-02-11'
+  value: 16800.0
+  reason: Increase in funding
+- ga_version_id: GA109419-V2
+  ga_id: GA109419
+  publish_date: '2021-02-17'
+  value: null
+  reason: Change to End Date

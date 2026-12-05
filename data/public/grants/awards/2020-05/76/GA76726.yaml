@@ -1,0 +1,30 @@
+award:
+  ga_id: GA76726
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Emergency Food Services
+  approval_date: '2020-04-08'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-30'
+  end_date: '2021-06-30'
+  value: 11627.99
+  variation_value: null
+  recipient_name: Rochedale-Springwood Meals on Wheels Incorporated
+  recipient_abn: '89483313179'
+  recipient_suburb: ROCHEDALE SOUTH
+  recipient_postcode: '4123'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA76726-V1
+  ga_id: GA76726
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

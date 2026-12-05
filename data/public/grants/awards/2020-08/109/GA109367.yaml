@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109367
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 640.0
+  variation_value: 0.0
+  recipient_name: Monique Louise Woodwell
+  recipient_abn: '17929416959'
+  recipient_suburb: MACKAY
+  recipient_postcode: '4740'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 640.0
+revisions:
+- ga_version_id: GA109367-V1
+  ga_id: GA109367
+  publish_date: '2021-02-11'
+  value: 320.0
+  reason: Increase in funding
+- ga_version_id: GA109367-V2
+  ga_id: GA109367
+  publish_date: '2021-06-24'
+  value: -320.0
+  reason: Decrease in funding

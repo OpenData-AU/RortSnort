@@ -1,0 +1,52 @@
+award:
+  ga_id: GA325931
+  uuid: null
+  agency: Department of the Treasury
+  program: TRSY Reconnect Program Funding
+  sub_program: Reconnect
+  category: Homelessness
+  go_id: GO1047
+  selection_process: Closed Non-Competitive
+  purpose: A community-based early intervention and prevention program supporting
+    young people aged 12 to 18 years (and 12 to 21 years for young people newly arrived
+    to Australia) who are homeless or at risk of homelessness and their families.
+  approval_date: '2023-04-02'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 735657.09
+  variation_value: 422420.99
+  recipient_name: Uniting (Victoria and Tasmania) Limited
+  recipient_abn: '81098317125'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1158078.08
+revisions:
+- ga_version_id: GA325931-V1
+  ga_id: GA325931
+  publish_date: '2023-10-24'
+  value: 49643.62
+  reason: Increase in funding
+- ga_version_id: GA325931-V2
+  ga_id: GA325931
+  publish_date: '2024-11-14'
+  value: 41043.36
+  reason: Increase in funding
+- ga_version_id: GA325931-V3
+  ga_id: GA325931
+  publish_date: '2025-08-15'
+  value: 33955.16
+  reason: Increase in funding
+- ga_version_id: GA325931-V4
+  ga_id: GA325931
+  publish_date: '2026-03-25'
+  value: 277851.26
+  reason: Change to End Date
+- ga_version_id: GA325931-V5
+  ga_id: GA325931
+  publish_date: '2026-11-20'
+  value: 19927.59
+  reason: Increase in funding

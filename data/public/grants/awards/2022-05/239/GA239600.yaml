@@ -1,0 +1,35 @@
+award:
+  ga_id: GA239600
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-24'
+  start_date: '2022-05-18'
+  end_date: '2022-06-30'
+  value: 40080.0
+  variation_value: 800.0
+  recipient_name: National Nurses Plus Pty Limited
+  recipient_abn: '56130550935'
+  recipient_suburb: FRENCHS FOREST
+  recipient_postcode: '2086'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 40880.0
+revisions:
+- ga_version_id: GA239600-V1
+  ga_id: GA239600
+  publish_date: '2022-08-11'
+  value: 800.0
+  reason: Increase in funding
+- ga_version_id: GA239600-V2
+  ga_id: GA239600
+  publish_date: '2022-10-28'
+  value: null
+  reason: Change to End Date

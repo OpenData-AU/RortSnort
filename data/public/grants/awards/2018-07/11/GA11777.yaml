@@ -1,0 +1,38 @@
+award:
+  ga_id: GA11777
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre Based Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 320111.02
+  variation_value: -266759.19
+  recipient_name: Kingborough Council
+  recipient_abn: '44094485626'
+  recipient_suburb: KINGSTON
+  recipient_postcode: '7050'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 53351.830000000016
+revisions:
+- ga_version_id: GA11777-V1
+  ga_id: GA11777
+  publish_date: '2018-10-23'
+  value: -266759.19
+  reason: Funding Decrease
+- ga_version_id: GA11777-V2
+  ga_id: GA11777
+  publish_date: '2019-05-08'
+  value: null
+  reason: Change to End Date

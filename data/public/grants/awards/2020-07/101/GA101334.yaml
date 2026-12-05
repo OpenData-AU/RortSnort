@@ -1,0 +1,58 @@
+award:
+  ga_id: GA101334
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-24'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 31066.29
+  variation_value: 44873.53
+  recipient_name: Quantin Binnah Community Centre Inc
+  recipient_abn: '68049607176'
+  recipient_suburb: Werribee
+  recipient_postcode: '3030'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3015
+  total_value: 75939.82
+revisions:
+- ga_version_id: GA101334-V1
+  ga_id: GA101334
+  publish_date: '2020-08-20'
+  value: 16568.71
+  reason: Additional Viability Support Payment
+- ga_version_id: GA101334-V2
+  ga_id: GA101334
+  publish_date: '2020-09-01'
+  value: 4142.17
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA101334-V3
+  ga_id: GA101334
+  publish_date: '2020-09-13'
+  value: 8284.33
+  reason: Additional support payment eligibility
+- ga_version_id: GA101334-V4
+  ga_id: GA101334
+  publish_date: '2020-09-29'
+  value: 5522.9
+  reason: Two Week Extension Victoria
+- ga_version_id: GA101334-V5
+  ga_id: GA101334
+  publish_date: '2020-10-16'
+  value: 18639.78
+  reason: OSHC Extension
+- ga_version_id: GA101334-V6
+  ga_id: GA101334
+  publish_date: '2021-10-07'
+  value: -8284.36
+  reason: Change in Service Eligibility

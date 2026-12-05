@@ -1,0 +1,48 @@
+award:
+  ga_id: GA28563
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: 'Mechanobiology: a new model of integrin activation by membrane tension'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO896
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to address a fundamental question in mechanobiology on
+    how integrin receptor coordinates with force to mediate cell spreading, migration,
+    growth and survival. With an observation that membrane deformation enhances integrin
+    binding, the project expects to establish a new model of integrin activation by
+    membrane tension. It will develop an integrated approach combining single-molecule
+    force probes, super resolution microscopy, microfluidics and molecular dynamics
+    simulations. It is expected that the role of membrane tension in promoting cell
+    adhesion will be defined at molecular scale, and the link between integrin activation
+    and Piezo calcium channel mediated membrane tension sensing will be delineated.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 368000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA28563-V1
+  ga_id: GA28563
+  publish_date: '2019-07-09'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28563-V2
+  ga_id: GA28563
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28563-V3
+  ga_id: GA28563
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

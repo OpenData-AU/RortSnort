@@ -1,0 +1,36 @@
+award:
+  ga_id: GA314593
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-03-17'
+  publish_date: '2023-06-21'
+  start_date: '2023-06-13'
+  end_date: '2023-06-30'
+  value: 150692.87
+  variation_value: 8300.0
+  recipient_name: James Brown Memorial Trust Incorporation
+  recipient_abn: '15447235771'
+  recipient_suburb: BELAIR
+  recipient_postcode: '5052'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 158992.87
+revisions:
+- ga_version_id: GA314593-V1
+  ga_id: GA314593
+  publish_date: '2023-10-03'
+  value: 8300.0
+  reason: Increase in funding
+- ga_version_id: GA314593-V2
+  ga_id: GA314593
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA6102
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Intermediary
+  sub_program: Individual Support Packages - Intermediary
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'Intermediary (fund holder): The Intermediary (the Grant Recipient) holds
+    and manages the ISP funds.'
+  approval_date: '2018-01-22'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 128554.21
+  variation_value: -55287.06
+  recipient_name: Pathways to Leadership Ltd
+  recipient_abn: '75100456264'
+  recipient_suburb: MORUYA
+  recipient_postcode: '2537'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 73267.15000000001
+revisions:
+- ga_version_id: GA6102-V1
+  ga_id: GA6102
+  publish_date: '2018-11-21'
+  value: -55287.06
+  reason: Decrease in funding
+- ga_version_id: GA6102-V2
+  ga_id: GA6102
+  publish_date: '2018-12-06'
+  value: null
+  reason: Change to End Date

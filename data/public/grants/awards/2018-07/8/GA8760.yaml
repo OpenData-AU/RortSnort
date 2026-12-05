@@ -1,0 +1,32 @@
+award:
+  ga_id: GA8760
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2017-12-12'
+  publish_date: '2018-07-04'
+  start_date: '2018-05-01'
+  end_date: '2018-06-30'
+  value: 72466.16
+  variation_value: 129578.36
+  recipient_name: The Northcott Society
+  recipient_abn: '87302064152'
+  recipient_suburb: NORTH PARRAMATTA
+  recipient_postcode: '2151'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 202044.52000000002
+revisions:
+- ga_version_id: GA8760-V1
+  ga_id: GA8760
+  publish_date: '2020-08-26'
+  value: 129578.36
+  reason: Change to End Date

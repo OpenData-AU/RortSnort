@@ -1,0 +1,31 @@
+award:
+  ga_id: GA559919
+  uuid: null
+  agency: Department of Education
+  program: ECEC Worker Retention Payment
+  sub_program: Early Childhood Worker Retention Payment (WRP) Year 2
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2026-04-30'
+  publish_date: '2026-05-11'
+  start_date: '2026-05-04'
+  end_date: '2026-11-30'
+  value: 39000.0
+  variation_value: 24000.0
+  recipient_name: Kindra Early Learning Proprietary Limited
+  recipient_abn: '34667250848'
+  recipient_suburb: Kalamunda
+  recipient_postcode: '6076'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6076
+  total_value: 63000.0
+revisions:
+- ga_version_id: GA559919-V1
+  ga_id: GA559919
+  publish_date: '2026-08-18'
+  value: 24000.0
+  reason: Max Cap Increase

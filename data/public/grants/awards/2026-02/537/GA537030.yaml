@@ -1,0 +1,30 @@
+award:
+  ga_id: GA537030
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: GO5304
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2025-07-17'
+  publish_date: '2026-02-11'
+  start_date: '2026-02-02'
+  end_date: '2030-06-30'
+  value: 5707458.64
+  variation_value: -611566.96
+  recipient_name: The Uniting Church in Australia Property Trust (N.S.W)
+  recipient_abn: '77005284605'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5095891.68
+revisions:
+- ga_version_id: GA537030-V1
+  ga_id: GA537030
+  publish_date: '2026-08-19'
+  value: -611566.96
+  reason: Decrease in funding

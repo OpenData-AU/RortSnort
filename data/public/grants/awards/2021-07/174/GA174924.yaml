@@ -1,0 +1,50 @@
+award:
+  ga_id: GA174924
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-07'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 531036.04
+  variation_value: 301676.76
+  recipient_name: DFM Financial Group Australia Pty Limited
+  recipient_abn: '61624189797'
+  recipient_suburb: COFFS HARBOUR
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 832712.8
+revisions:
+- ga_version_id: GA174924-V1
+  ga_id: GA174924
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174924-V2
+  ga_id: GA174924
+  publish_date: '2022-08-11'
+  value: 6904.61
+  reason: Increase in funding
+- ga_version_id: GA174924-V3
+  ga_id: GA174924
+  publish_date: '2022-10-19'
+  value: 287210.73
+  reason: Increase in funding
+- ga_version_id: GA174924-V4
+  ga_id: GA174924
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174924-V5
+  ga_id: GA174924
+  publish_date: '2023-07-31'
+  value: 7561.42
+  reason: Increase in funding

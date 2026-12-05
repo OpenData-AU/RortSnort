@@ -1,0 +1,48 @@
+award:
+  ga_id: GA100734
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 4609.17
+  variation_value: 6657.66
+  recipient_name: Seventh-day Adventist Schools (Victoria) Ltd
+  recipient_abn: '11106906423'
+  recipient_suburb: Nunawading
+  recipient_postcode: '3131'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3037
+  total_value: 11266.83
+revisions:
+- ga_version_id: GA100734-V1
+  ga_id: GA100734
+  publish_date: '2020-08-20'
+  value: 2458.2
+  reason: Additional Viability Support Payment
+- ga_version_id: GA100734-V2
+  ga_id: GA100734
+  publish_date: '2020-09-01'
+  value: 614.56
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA100734-V3
+  ga_id: GA100734
+  publish_date: '2020-09-29'
+  value: 819.4
+  reason: Two Week Extension Victoria
+- ga_version_id: GA100734-V4
+  ga_id: GA100734
+  publish_date: '2020-10-16'
+  value: 2765.5
+  reason: OSHC Extension

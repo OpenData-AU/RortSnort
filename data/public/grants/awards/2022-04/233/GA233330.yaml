@@ -1,0 +1,35 @@
+award:
+  ga_id: GA233330
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-28'
+  start_date: '2022-04-21'
+  end_date: '2022-06-30'
+  value: 50720.0
+  variation_value: 3400.0
+  recipient_name: Presbyterian Church of Victoria Social Services Committee
+  recipient_abn: '88062387499'
+  recipient_suburb: KILSYTH
+  recipient_postcode: '3137'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 54120.0
+revisions:
+- ga_version_id: GA233330-V1
+  ga_id: GA233330
+  publish_date: '2022-08-05'
+  value: 3400.0
+  reason: Increase in funding
+- ga_version_id: GA233330-V2
+  ga_id: GA233330
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

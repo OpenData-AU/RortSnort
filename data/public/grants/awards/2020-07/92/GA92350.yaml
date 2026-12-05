@@ -1,0 +1,45 @@
+award:
+  ga_id: GA92350
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 18880.0
+  variation_value: 13920.0
+  recipient_name: Junee Hostel for the Aged Inc
+  recipient_abn: '16793287194'
+  recipient_suburb: JUNEE
+  recipient_postcode: '2663'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 32800.0
+revisions:
+- ga_version_id: GA92350-V1
+  ga_id: GA92350
+  publish_date: '2021-02-11'
+  value: 9440.0
+  reason: Increase in funding
+- ga_version_id: GA92350-V2
+  ga_id: GA92350
+  publish_date: '2021-04-13'
+  value: -9440.0
+  reason: Decrease in funding
+- ga_version_id: GA92350-V3
+  ga_id: GA92350
+  publish_date: '2021-04-21'
+  value: 13920.0
+  reason: Increase in funding
+- ga_version_id: GA92350-V4
+  ga_id: GA92350
+  publish_date: '2021-04-23'
+  value: null
+  reason: Change to End Date

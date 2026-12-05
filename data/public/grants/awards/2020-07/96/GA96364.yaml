@@ -1,0 +1,45 @@
+award:
+  ga_id: GA96364
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-22'
+  start_date: '2020-07-20'
+  end_date: '2020-11-30'
+  value: 275968.0
+  variation_value: 138864.0
+  recipient_name: Lutheran Aged Care Albury
+  recipient_abn: '95140144798'
+  recipient_suburb: WEST ALBURY
+  recipient_postcode: '2640'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 414832.0
+revisions:
+- ga_version_id: GA96364-V1
+  ga_id: GA96364
+  publish_date: '2020-09-16'
+  value: 2904.0
+  reason: Increase in funding
+- ga_version_id: GA96364-V2
+  ga_id: GA96364
+  publish_date: '2020-09-24'
+  value: -264.0
+  reason: Decrease in funding
+- ga_version_id: GA96364-V3
+  ga_id: GA96364
+  publish_date: '2021-02-26'
+  value: 136224.0
+  reason: Increase in funding
+- ga_version_id: GA96364-V4
+  ga_id: GA96364
+  publish_date: '2021-03-02'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,47 @@
+award:
+  ga_id: GA474466
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-04-09'
+  publish_date: '2025-05-26'
+  start_date: '2025-05-18'
+  end_date: '2026-11-30'
+  value: 46049.37
+  variation_value: 440000.0
+  recipient_name: ASPIRE EARLY EDUCATION and KINDERGARTEN CRANBOURNE EAST PROPRIETARY
+    LIMITED
+  recipient_abn: '51659992542'
+  recipient_suburb: Cranbourne East
+  recipient_postcode: '3977'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 486049.37
+revisions:
+- ga_version_id: GA474466-V1
+  ga_id: GA474466
+  publish_date: '2025-07-29'
+  value: 57000.0
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA474466-V2
+  ga_id: GA474466
+  publish_date: '2026-01-13'
+  value: 98000.0
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA474466-V3
+  ga_id: GA474466
+  publish_date: '2026-06-18'
+  value: 30000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA474466-V4
+  ga_id: GA474466
+  publish_date: '2026-08-17'
+  value: 255000.0
+  reason: Max Cap Increase

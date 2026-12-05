@@ -1,0 +1,35 @@
+award:
+  ga_id: GA33205
+  uuid: null
+  agency: Department of Social Services
+  program: Financial Counselling Helpline - Service Continuity
+  sub_program: Financial Counselling Helpline - Service Continuation
+  category: Community Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2018-12-07'
+  publish_date: '2019-02-04'
+  start_date: '2019-01-21'
+  end_date: '2019-12-31'
+  value: 305250.0
+  variation_value: null
+  recipient_name: Consumer Action Law Centre
+  recipient_abn: '37120056484'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA33205-V1
+  ga_id: GA33205
+  publish_date: '2019-11-22'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA33205-V2
+  ga_id: GA33205
+  publish_date: '2019-12-19'
+  value: null
+  reason: Decrease in funding

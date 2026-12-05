@@ -1,0 +1,30 @@
+award:
+  ga_id: GA351676
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 81161.34
+  variation_value: 23562.36
+  recipient_name: Pinnacle Inc.
+  recipient_abn: '54292278923'
+  recipient_suburb: ARARAT
+  recipient_postcode: '3377'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 104723.7
+revisions:
+- ga_version_id: GA351676-V1
+  ga_id: GA351676
+  publish_date: '2024-11-06'
+  value: 23562.36
+  reason: Increase in funding

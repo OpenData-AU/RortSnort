@@ -1,0 +1,32 @@
+award:
+  ga_id: GA6062
+  uuid: null
+  agency: Department of Education
+  program: Community Support Programme
+  sub_program: Community Support
+  category: Child Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community support delivers improved access to child care through support
+    for establishment of new services and maintenance of services, especially in areas
+    where the market would otherwise fail to provide child care services.
+  approval_date: '2017-05-31'
+  publish_date: '2018-05-04'
+  start_date: '2018-04-20'
+  end_date: '2018-08-16'
+  value: 3723.5
+  variation_value: -3723.5
+  recipient_name: Camp Australia - Geelong Christian College - Surf Coast Campus OSHC
+  recipient_abn: '96060703120'
+  recipient_suburb: TORQUAY
+  recipient_postcode: '3228'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA6062-V1
+  ga_id: GA6062
+  publish_date: '2018-07-13'
+  value: -3723.5
+  reason: Decrease in funding

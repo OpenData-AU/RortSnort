@@ -1,0 +1,51 @@
+award:
+  ga_id: GA8679
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-04-01'
+  publish_date: '2018-07-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 28176.78
+  variation_value: 222.43999999999983
+  recipient_name: Hills Community Options Incorporated
+  recipient_abn: '38068202746'
+  recipient_suburb: MT BARKER
+  recipient_postcode: '5251'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 28399.219999999998
+revisions:
+- ga_version_id: GA8679-V1
+  ga_id: GA8679
+  publish_date: '2018-09-18'
+  value: -15094.4
+  reason: Decrease in funding
+- ga_version_id: GA8679-V2
+  ga_id: GA8679
+  publish_date: '2018-10-23'
+  value: 7936.16
+  reason: Funding Increase
+- ga_version_id: GA8679-V3
+  ga_id: GA8679
+  publish_date: '2020-08-26'
+  value: 6100.94
+  reason: Change to End Date
+- ga_version_id: GA8679-V4
+  ga_id: GA8679
+  publish_date: '2021-06-01'
+  value: 1279.74
+  reason: Increase in funding
+- ga_version_id: GA8679-V5
+  ga_id: GA8679
+  publish_date: '2021-06-02'
+  value: null
+  reason: Change to End Date

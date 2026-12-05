@@ -1,0 +1,35 @@
+award:
+  ga_id: GA384244
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nat Mental Health Workforce Strategy
+  sub_program: Nat Mental Health Workforce Strategy
+  category: Mental Health
+  go_id: GO6626
+  selection_process: Open Competitive
+  purpose: Nat Mental Health Workforce Strategy
+  approval_date: '2024-03-14'
+  publish_date: '2024-06-25'
+  start_date: '2024-06-19'
+  end_date: '2028-04-01'
+  value: 4776412.3
+  variation_value: 920268.8
+  recipient_name: Flinders University
+  recipient_abn: '65542596200'
+  recipient_suburb: BEDFORD PARK
+  recipient_postcode: '5042'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5696681.1
+revisions:
+- ga_version_id: GA384244-V1
+  ga_id: GA384244
+  publish_date: '2026-04-21'
+  value: 920268.8
+  reason: Increase in funding
+- ga_version_id: GA384244-V2
+  ga_id: GA384244
+  publish_date: '2026-09-30'
+  value: null
+  reason: Change to End Date

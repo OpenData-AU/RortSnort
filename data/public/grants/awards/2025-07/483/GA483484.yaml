@@ -1,0 +1,32 @@
+award:
+  ga_id: GA483484
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 679406.62
+  variation_value: 14894.31
+  recipient_name: Altruistic Nursing and Care Pty Ltd
+  recipient_abn: '27648386743'
+  recipient_suburb: PARRAMATTA
+  recipient_postcode: '2150'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 694300.93
+revisions:
+- ga_version_id: GA483484-V1
+  ga_id: GA483484
+  publish_date: '2026-01-28'
+  value: 14894.31
+  reason: Increase in funding

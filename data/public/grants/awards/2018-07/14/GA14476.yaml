@@ -1,0 +1,45 @@
+award:
+  ga_id: GA14476
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Psychosocial Support
+  sub_program: Partners in Recovery and Day
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Partners in Recovery and Day to Day Living
+  approval_date: '2018-05-14'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2021-10-31'
+  value: 3087059.8
+  variation_value: 4638492.88
+  recipient_name: Murray PHN Limited
+  recipient_abn: '92156423755'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7725552.68
+revisions:
+- ga_version_id: GA14476-V1
+  ga_id: GA14476
+  publish_date: '2019-03-29'
+  value: 3922901.13
+  reason: Change to End Date
+- ga_version_id: GA14476-V2
+  ga_id: GA14476
+  publish_date: '2020-08-26'
+  value: 546133.01
+  reason: Increase in funding
+- ga_version_id: GA14476-V3
+  ga_id: GA14476
+  publish_date: '2020-11-11'
+  value: 169458.74
+  reason: Increase in funding
+- ga_version_id: GA14476-V4
+  ga_id: GA14476
+  publish_date: '2020-12-24'
+  value: null
+  reason: Change to End Date

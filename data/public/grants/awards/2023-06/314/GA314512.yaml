@@ -1,0 +1,36 @@
+award:
+  ga_id: GA314512
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-03-22'
+  publish_date: '2023-06-21'
+  start_date: '2023-06-06'
+  end_date: '2023-06-30'
+  value: 18157.14
+  variation_value: 2300.0
+  recipient_name: Leigh Place Aged Care
+  recipient_abn: '57003866135'
+  recipient_suburb: ROSELANDS
+  recipient_postcode: '2196'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20457.14
+revisions:
+- ga_version_id: GA314512-V1
+  ga_id: GA314512
+  publish_date: '2023-10-03'
+  value: 2300.0
+  reason: Increase in funding
+- ga_version_id: GA314512-V2
+  ga_id: GA314512
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

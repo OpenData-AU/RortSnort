@@ -1,0 +1,42 @@
+award:
+  ga_id: GA265631
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: 2021 to 2024 Rural Financial Counselling Service (RFCS) program
+  sub_program: 2021 to 2024 Rural Financial Counselling Service (RFCS)
+  category: Rural Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The RFCS program is an Australian Government initiative that provides free
+    and independent financial counselling to eligible farmers, fishers, foresters
+    and small related enterprises who are experiencing, or at risk of, financial hardship.
+  approval_date: '2021-05-19'
+  publish_date: '2022-08-16'
+  start_date: '2022-06-06'
+  end_date: '2024-06-30'
+  value: 4056258.24
+  variation_value: 7334040.3100000005
+  recipient_name: Rural Financial Counselling Service, NSW - Southern Region Limited
+  recipient_abn: '57649413936'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11390298.55
+revisions:
+- ga_version_id: GA265631-V1
+  ga_id: GA265631
+  publish_date: '2023-05-23'
+  value: 289443.0
+  reason: Increase in funding
+- ga_version_id: GA265631-V2
+  ga_id: GA265631
+  publish_date: '2024-05-30'
+  value: 4758081.44
+  reason: Change to End Date
+- ga_version_id: GA265631-V3
+  ga_id: GA265631
+  publish_date: '2025-10-16'
+  value: 2286515.87
+  reason: Change to End Date

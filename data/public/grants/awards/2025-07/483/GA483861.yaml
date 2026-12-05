@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483861
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 905761.8
+  variation_value: 32827.100000000006
+  recipient_name: Indochinese Elderly Refugees Association - Victoria Inc.
+  recipient_abn: '32993506954'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 938588.9
+revisions:
+- ga_version_id: GA483861-V1
+  ga_id: GA483861
+  publish_date: '2026-01-21'
+  value: 19856.58
+  reason: Increase in funding
+- ga_version_id: GA483861-V2
+  ga_id: GA483861
+  publish_date: '2026-11-27'
+  value: 12970.52
+  reason: Increase in funding

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA341064
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-10-03'
+  publish_date: '2023-10-24'
+  start_date: '2023-10-20'
+  end_date: '2024-01-31'
+  value: 84912.33
+  variation_value: 20856.0
+  recipient_name: Tickled Pink Aged Care Pty Ltd
+  recipient_abn: '53007846095'
+  recipient_suburb: DULWICH
+  recipient_postcode: '5065'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 105768.33
+revisions:
+- ga_version_id: GA341064-V1
+  ga_id: GA341064
+  publish_date: '2023-12-05'
+  value: 20856.0
+  reason: Change to End Date

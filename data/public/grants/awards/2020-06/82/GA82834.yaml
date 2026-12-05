@@ -1,0 +1,35 @@
+award:
+  ga_id: GA82834
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Operational - AOD Treatment
+  sub_program: Non Government Organisation Treatment Grants Program
+  category: Addiction and Substance Abuse
+  go_id: GO3535
+  selection_process: Closed Non-Competitive
+  purpose: PHN AOD Operational - AOD Treatment
+  approval_date: '2020-01-20'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-10'
+  end_date: '2021-06-30'
+  value: 103853.79
+  variation_value: null
+  recipient_name: Brisbane South PHN Ltd
+  recipient_abn: '53151707765'
+  recipient_suburb: EIGHT MILE PLAINS
+  recipient_postcode: '4113'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA82834-V1
+  ga_id: GA82834
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA82834-V2
+  ga_id: GA82834
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA19528
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Torres Strait Islands Jobs Package
+  sub_program: Torres Strait Islands Jobs Package
+  category: Indigenous Education
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Torres Strait Islands Jobs Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 80386.88
+  variation_value: 81512.3
+  recipient_name: Torres Strait Aged Care Association Inc
+  recipient_abn: '39543146143'
+  recipient_suburb: THURSDAY ISLAND
+  recipient_postcode: '4875'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 161899.18
+revisions:
+- ga_version_id: GA19528-V1
+  ga_id: GA19528
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA19528-V2
+  ga_id: GA19528
+  publish_date: '2020-08-26'
+  value: 81512.3
+  reason: Change to End Date

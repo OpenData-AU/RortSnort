@@ -1,0 +1,37 @@
+award:
+  ga_id: GA21849
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Collaboration and Complex Conditions
+  sub_program: Primary Health Collaboration and Complex Conditions
+  category: Public Health Services
+  go_id: GO5122
+  selection_process: One-off/Ad hoc
+  purpose: The Activity aims to help people living with chronic and complex conditions
+    maintain good health and quality of life by supporting primary health care organisations
+    and health care providers to improve care and collaboration.
+  approval_date: '2018-06-22'
+  publish_date: '2018-09-18'
+  start_date: '2018-06-25'
+  end_date: '2021-12-31'
+  value: 1716000.0
+  variation_value: 187000.0
+  recipient_name: Centre for Community-Driven Research Limited
+  recipient_abn: '44161440615'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1903000.0
+revisions:
+- ga_version_id: GA21849-V1
+  ga_id: GA21849
+  publish_date: '2021-11-16'
+  value: 187000.0
+  reason: Increase in funding
+- ga_version_id: GA21849-V2
+  ga_id: GA21849
+  publish_date: '2021-12-02'
+  value: null
+  reason: Change to End Date

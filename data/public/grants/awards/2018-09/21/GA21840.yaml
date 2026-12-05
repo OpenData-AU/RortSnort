@@ -1,0 +1,37 @@
+award:
+  ga_id: GA21840
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2018-07-01'
+  publish_date: '2018-09-18'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 109538.35
+  variation_value: 169339.30000000002
+  recipient_name: Mercy Connect Limited
+  recipient_abn: '45075648378'
+  recipient_suburb: THURGOONA
+  recipient_postcode: '2640'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 278877.65
+revisions:
+- ga_version_id: GA21840-V1
+  ga_id: GA21840
+  publish_date: '2019-05-24'
+  value: 112276.82
+  reason: Increase in funding
+- ga_version_id: GA21840-V2
+  ga_id: GA21840
+  publish_date: '2020-08-26'
+  value: 57062.48
+  reason: Change to End Date

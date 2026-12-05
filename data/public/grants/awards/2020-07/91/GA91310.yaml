@@ -1,0 +1,32 @@
+award:
+  ga_id: GA91310
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: National Taxonomy Research Grants Program
+  sub_program: National Taxonomy Research Grants Program
+  category: Natural Resources - Conservation and Protection
+  go_id: GO5148
+  selection_process: Open Competitive
+  purpose: Grants are awarded for research projects where the primary aim is to undertake
+    taxonomic research on the Australian biota or to develop products that aid in
+    the dissemination of taxonomic information.
+  approval_date: '2020-03-05'
+  publish_date: '2020-07-06'
+  start_date: '2020-07-01'
+  end_date: '2023-06-30'
+  value: 209000.0
+  variation_value: null
+  recipient_name: Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA91310-V1
+  ga_id: GA91310
+  publish_date: '2023-11-06'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,49 @@
+award:
+  ga_id: GA29069
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Brillouin processing for carrier recovery in optical communications
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to apply Brillouin processing to the development of an
+    innovative, self-tracking optical filter for isolating optical carriers in the
+    coherent receiver of future ultrahigh bit-rate optical communication systems.
+    By recovering a needle-like optical carrier with great precision from a drifting
+    sea of wide-band noise and data channels, the project expects to minimise the
+    effect of optical carrier distortions on the data-carrying signals. The project
+    should advance knowledge in optical signal processing and communications technologies,
+    with outcomes that increase the data-carrying capacity of optical networks. Future
+    telecommunication networks should benefit through improved transmission rates
+    and extended fibre links.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 370000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA29069-V1
+  ga_id: GA29069
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29069-V2
+  ga_id: GA29069
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29069-V3
+  ga_id: GA29069
+  publish_date: '2022-04-05'
+  value: null
+  reason: Variation to Grant

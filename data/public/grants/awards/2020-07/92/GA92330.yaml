@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92330
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 230080.0
+  variation_value: 120480.0
+  recipient_name: Bethany Aged Christians' Home
+  recipient_abn: '28041667312'
+  recipient_suburb: EIGHT MILE PLAINS
+  recipient_postcode: '4113'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 350560.0
+revisions:
+- ga_version_id: GA92330-V1
+  ga_id: GA92330
+  publish_date: '2021-02-26'
+  value: 120480.0
+  reason: Increase in funding
+- ga_version_id: GA92330-V2
+  ga_id: GA92330
+  publish_date: '2021-04-13'
+  value: null
+  reason: Change to End Date

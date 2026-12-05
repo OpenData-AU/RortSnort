@@ -1,0 +1,30 @@
+award:
+  ga_id: GA299868
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2022-11-17'
+  publish_date: '2023-05-08'
+  start_date: '2022-12-06'
+  end_date: '2023-01-06'
+  value: 90801.83
+  variation_value: 8458.79
+  recipient_name: Stirling Ethnic Aged Homes Association Incorporated
+  recipient_abn: '75833218709'
+  recipient_suburb: MIRRABOOKA
+  recipient_postcode: '6061'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 99260.62
+revisions:
+- ga_version_id: GA299868-V1
+  ga_id: GA299868
+  publish_date: '2023-06-30'
+  value: 8458.79
+  reason: Change to End Date

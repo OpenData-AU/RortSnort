@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493736
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-07'
+  end_date: '2027-07-31'
+  value: 8673.84
+  variation_value: 190.16
+  recipient_name: Mapoon Aboriginal Shire Council
+  recipient_abn: '15093924706'
+  recipient_suburb: MAPOON
+  recipient_postcode: '4874'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8864.0
+revisions:
+- ga_version_id: GA493736-V1
+  ga_id: GA493736
+  publish_date: '2026-02-04'
+  value: 190.16
+  reason: Increase in funding

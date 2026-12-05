@@ -1,0 +1,35 @@
+award:
+  ga_id: GA224732
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-24'
+  publish_date: '2022-04-01'
+  start_date: '2022-04-01'
+  end_date: '2022-06-30'
+  value: 3118040.0
+  variation_value: 77880.0
+  recipient_name: Arcare Pty Ltd
+  recipient_abn: null
+  recipient_suburb: HAMPTON EAST
+  recipient_postcode: '3188'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3195920.0
+revisions:
+- ga_version_id: GA224732-V1
+  ga_id: GA224732
+  publish_date: '2022-08-05'
+  value: 77880.0
+  reason: Increase in funding
+- ga_version_id: GA224732-V2
+  ga_id: GA224732
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to End Date

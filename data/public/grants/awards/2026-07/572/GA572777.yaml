@@ -1,0 +1,40 @@
+award:
+  ga_id: GA572777
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 1244461.81
+  variation_value: 2186558.13
+  recipient_name: Araluen Centre
+  recipient_abn: '45056676558'
+  recipient_suburb: LOWER PLENTY
+  recipient_postcode: '3093'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3431019.94
+revisions:
+- ga_version_id: GA572777-V1
+  ga_id: GA572777
+  publish_date: '2026-07-16'
+  value: 2048249.99
+  reason: Increase in funding
+- ga_version_id: GA572777-V2
+  ga_id: GA572777
+  publish_date: '2026-08-19'
+  value: 150699.51
+  reason: Increase in funding
+- ga_version_id: GA572777-V3
+  ga_id: GA572777
+  publish_date: '2026-11-11'
+  value: -12391.37
+  reason: Decrease in funding

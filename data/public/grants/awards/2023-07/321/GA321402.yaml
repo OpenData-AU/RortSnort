@@ -1,0 +1,40 @@
+award:
+  ga_id: GA321402
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Youth Specialist Care Centres Support
+  sub_program: Youth Specialist Care Centres Support
+  category: Mental Health
+  go_id: GO6077
+  selection_process: One-off/Ad hoc
+  purpose: Additional Support for Headspace in Flood Affected Communities
+  approval_date: '2023-04-28'
+  publish_date: '2023-07-07'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 5720357.5
+  variation_value: 5961857.19
+  recipient_name: Orygen Limited
+  recipient_abn: '85098918686'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11682214.690000001
+revisions:
+- ga_version_id: GA321402-V1
+  ga_id: GA321402
+  publish_date: '2024-05-23'
+  value: 71687.19
+  reason: Increase in funding
+- ga_version_id: GA321402-V2
+  ga_id: GA321402
+  publish_date: '2025-06-05'
+  value: 2945085.0
+  reason: Change to End Date
+- ga_version_id: GA321402-V3
+  ga_id: GA321402
+  publish_date: '2026-06-18'
+  value: 2945085.0
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA78844
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-04-24'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-15'
+  end_date: '2021-06-30'
+  value: 696503.28
+  variation_value: 148500.0
+  recipient_name: Indigo Australasia Incorporated
+  recipient_abn: '82056232143'
+  recipient_suburb: NEDLANDS
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 845003.28
+revisions:
+- ga_version_id: GA78844-V1
+  ga_id: GA78844
+  publish_date: '2020-08-26'
+  value: 148500.0
+  reason: Increase in funding
+- ga_version_id: GA78844-V2
+  ga_id: GA78844
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

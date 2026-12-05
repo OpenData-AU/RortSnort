@@ -1,0 +1,45 @@
+award:
+  ga_id: GA106937
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 52480.0
+  variation_value: 800.0
+  recipient_name: North and West Remote Health Limited
+  recipient_abn: '88150599027'
+  recipient_suburb: CURRAJONG
+  recipient_postcode: '4812'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 53280.0
+revisions:
+- ga_version_id: GA106937-V1
+  ga_id: GA106937
+  publish_date: '2021-02-11'
+  value: 26240.0
+  reason: Increase in funding
+- ga_version_id: GA106937-V2
+  ga_id: GA106937
+  publish_date: '2021-03-18'
+  value: -26240.0
+  reason: Decrease in funding
+- ga_version_id: GA106937-V3
+  ga_id: GA106937
+  publish_date: '2022-02-18'
+  value: 800.0
+  reason: Increase in funding
+- ga_version_id: GA106937-V4
+  ga_id: GA106937
+  publish_date: '2022-02-28'
+  value: null
+  reason: Change to End Date

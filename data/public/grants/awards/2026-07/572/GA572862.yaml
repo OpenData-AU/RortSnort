@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572862
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 925147.65
+  variation_value: 44116.56
+  recipient_name: Trio Support Services Pty Ltd
+  recipient_abn: '88528054745'
+  recipient_suburb: MILDURA
+  recipient_postcode: '3500'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 969264.21
+revisions:
+- ga_version_id: GA572862-V1
+  ga_id: GA572862
+  publish_date: '2026-09-10'
+  value: 44116.56
+  reason: Increase in funding

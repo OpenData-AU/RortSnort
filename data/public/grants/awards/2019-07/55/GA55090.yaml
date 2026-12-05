@@ -1,0 +1,40 @@
+award:
+  ga_id: GA55090
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-05-09'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 56091.4
+  variation_value: 161642.68
+  recipient_name: Riverland Mallee Coorong Local Health Network Incorporated
+  recipient_abn: '44685908941'
+  recipient_suburb: BERRI
+  recipient_postcode: '5343'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 217734.08
+revisions:
+- ga_version_id: GA55090-V1
+  ga_id: GA55090
+  publish_date: '2019-11-18'
+  value: 841.37
+  reason: Increase in funding
+- ga_version_id: GA55090-V2
+  ga_id: GA55090
+  publish_date: '2020-05-07'
+  value: 160801.31
+  reason: Increase in funding
+- ga_version_id: GA55090-V3
+  ga_id: GA55090
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date

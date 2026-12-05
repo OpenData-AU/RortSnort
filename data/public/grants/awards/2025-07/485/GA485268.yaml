@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485268
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home or community general respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 21601.22
+  variation_value: 782.89
+  recipient_name: Eyre and Far North Local Health Network Incorporated
+  recipient_abn: '34412710120'
+  recipient_suburb: PORT LINCOLN
+  recipient_postcode: '5606'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22384.11
+revisions:
+- ga_version_id: GA485268-V1
+  ga_id: GA485268
+  publish_date: '2026-01-29'
+  value: 473.56
+  reason: Increase in funding
+- ga_version_id: GA485268-V2
+  ga_id: GA485268
+  publish_date: '2026-11-27'
+  value: 309.33
+  reason: Increase in funding

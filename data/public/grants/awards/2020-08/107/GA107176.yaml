@@ -1,0 +1,40 @@
+award:
+  ga_id: GA107176
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 274080.0
+  variation_value: 157360.0
+  recipient_name: Amaroo Care Services Inc.
+  recipient_abn: '56630732275'
+  recipient_suburb: GOSNELLS
+  recipient_postcode: '6110'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 431440.0
+revisions:
+- ga_version_id: GA107176-V1
+  ga_id: GA107176
+  publish_date: '2020-09-16'
+  value: 11120.0
+  reason: Increase in funding
+- ga_version_id: GA107176-V2
+  ga_id: GA107176
+  publish_date: '2021-02-26'
+  value: 146240.0
+  reason: Increase in funding
+- ga_version_id: GA107176-V3
+  ga_id: GA107176
+  publish_date: '2021-03-11'
+  value: null
+  reason: Change to End Date

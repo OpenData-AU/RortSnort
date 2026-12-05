@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319597
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO6775
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2023-03-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 6226291.5
+  variation_value: -1500546.3
+  recipient_name: Katherine West Health Board Aboriginal Corporation
+  recipient_abn: '23351866925'
+  recipient_suburb: KATHERINE
+  recipient_postcode: 0851
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4725745.2
+revisions:
+- ga_version_id: GA319597-V1
+  ga_id: GA319597
+  publish_date: '2024-03-28'
+  value: -1500546.3
+  reason: Decrease in funding
+- ga_version_id: GA319597-V2
+  ga_id: GA319597
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date

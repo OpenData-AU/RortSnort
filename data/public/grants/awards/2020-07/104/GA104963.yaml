@@ -1,0 +1,58 @@
+award:
+  ga_id: GA104963
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-27'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 3371.94
+  variation_value: 1948.2299999999998
+  recipient_name: EXTEND (AUSTRALIA) PTY LTD
+  recipient_abn: '99100681552'
+  recipient_suburb: Richmond
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3121
+  total_value: 5320.17
+revisions:
+- ga_version_id: GA104963-V1
+  ga_id: GA104963
+  publish_date: '2020-08-20'
+  value: 1798.37
+  reason: Additional Viability Support Payment
+- ga_version_id: GA104963-V2
+  ga_id: GA104963
+  publish_date: '2020-09-01'
+  value: 449.59
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA104963-V3
+  ga_id: GA104963
+  publish_date: '2020-09-07'
+  value: 899.18
+  reason: Additional support payment eligibility
+- ga_version_id: GA104963-V4
+  ga_id: GA104963
+  publish_date: '2020-09-29'
+  value: 149.87
+  reason: Two Week Extension Victoria
+- ga_version_id: GA104963-V5
+  ga_id: GA104963
+  publish_date: '2020-10-16'
+  value: 2023.16
+  reason: OSHC Extension
+- ga_version_id: GA104963-V6
+  ga_id: GA104963
+  publish_date: '2021-10-08'
+  value: -3371.94
+  reason: Change in Service Eligibility

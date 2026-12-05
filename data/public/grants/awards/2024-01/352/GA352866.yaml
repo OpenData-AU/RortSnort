@@ -1,0 +1,51 @@
+award:
+  ga_id: GA352866
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-15'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 1250397.97
+  variation_value: -45053.25
+  recipient_name: The Trustees of the Roman Catholic Church for the Archdiocese of
+    Canberra and Go
+  recipient_abn: '90046512373'
+  recipient_suburb: BRADDON
+  recipient_postcode: '2612'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1205344.72
+revisions:
+- ga_version_id: GA352866-V1
+  ga_id: GA352866
+  publish_date: '2024-08-20'
+  value: -862.97
+  reason: Decrease in funding
+- ga_version_id: GA352866-V2
+  ga_id: GA352866
+  publish_date: '2024-12-19'
+  value: -12508.86
+  reason: Decrease in funding
+- ga_version_id: GA352866-V3
+  ga_id: GA352866
+  publish_date: '2025-04-09'
+  value: -12301.23
+  reason: Decrease in funding
+- ga_version_id: GA352866-V4
+  ga_id: GA352866
+  publish_date: '2025-09-15'
+  value: 9813.51
+  reason: Increase in funding
+- ga_version_id: GA352866-V5
+  ga_id: GA352866
+  publish_date: '2025-12-23'
+  value: -29193.7
+  reason: Decrease in funding

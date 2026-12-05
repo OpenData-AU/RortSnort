@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486768
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Sector Support and Development
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-06-30'
+  value: 116052.62
+  variation_value: 116052.62
+  recipient_name: CoHealth Limited
+  recipient_abn: '57167212302'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 232105.24
+revisions:
+- ga_version_id: GA486768-V1
+  ga_id: GA486768
+  publish_date: '2026-09-10'
+  value: 116052.62
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486446
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 55653.49
+  variation_value: 2017.04
+  recipient_name: The Ravenshoe Community Centre Inc
+  recipient_abn: '94599566265'
+  recipient_suburb: RAVENSHOE
+  recipient_postcode: '4888'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 57670.53
+revisions:
+- ga_version_id: GA486446-V1
+  ga_id: GA486446
+  publish_date: '2026-02-04'
+  value: 1220.07
+  reason: Increase in funding
+- ga_version_id: GA486446-V2
+  ga_id: GA486446
+  publish_date: '2026-11-27'
+  value: 796.97
+  reason: Increase in funding

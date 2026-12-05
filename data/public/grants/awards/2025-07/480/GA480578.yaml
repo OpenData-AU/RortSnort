@@ -1,0 +1,31 @@
+award:
+  ga_id: GA480578
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-25'
+  publish_date: '2025-07-01'
+  start_date: '2025-06-30'
+  end_date: '2026-11-30'
+  value: 297000.0
+  variation_value: 54000.0
+  recipient_name: Peak Childcare and Kindergarten Redbank Plains
+  recipient_abn: '72671189665'
+  recipient_suburb: Rochedale
+  recipient_postcode: '4123'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 351000.0
+revisions:
+- ga_version_id: GA480578-V1
+  ga_id: GA480578
+  publish_date: '2026-10-08'
+  value: 54000.0
+  reason: Updates to Maximum Cap values

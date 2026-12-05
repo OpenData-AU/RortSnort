@@ -1,0 +1,33 @@
+award:
+  ga_id: GA257367
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Services of Concern
+  sub_program: Indigenous Services of Concern
+  category: Indigenous Health
+  go_id: GO5230
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2022-06-22'
+  publish_date: '2022-07-08'
+  start_date: '2022-06-30'
+  end_date: '2022-12-31'
+  value: 132000.0
+  variation_value: null
+  recipient_name: Bullinah Aboriginal Health Service Aboriginal Corporation
+  recipient_abn: '32309494532'
+  recipient_suburb: BALLINA
+  recipient_postcode: '2478'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA257367-V1
+  ga_id: GA257367
+  publish_date: '2023-01-20'
+  value: null
+  reason: Change to End Date

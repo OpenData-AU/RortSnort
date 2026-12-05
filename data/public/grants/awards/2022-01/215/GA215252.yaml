@@ -1,0 +1,49 @@
+award:
+  ga_id: GA215252
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Design of micro-decisions in automated transport
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to design methods and market algorithms for vehicle control
+    to tackle traffic congestion with interactive micro-auctions, micro-tolling and
+    cooperative games. Specifically, this project develops and designs incentives,
+    auctions and behavioural and pricing rules to manipulate micro traffic dynamics
+    such as lane-changing, merging, energy-efficient driving, and driving at intersections,
+    in roads without defined lanes and shared spaces to achieve collective macro benefits.
+    The project targets mixed traffic where AVs and conventional human-driven vehicles
+    interact and share the road. The project expects to generate new knowledge of
+    transport science to lessen social, economic and environmental impacts of private
+    cars.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 492500.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA215252-V1
+  ga_id: GA215252
+  publish_date: '2022-05-10'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215252-V2
+  ga_id: GA215252
+  publish_date: '2024-11-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215252-V3
+  ga_id: GA215252
+  publish_date: '2025-08-27'
+  value: null
+  reason: Variation to Grant

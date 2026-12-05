@@ -1,0 +1,43 @@
+award:
+  ga_id: GA13075
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 260612.36
+  variation_value: 142151.44
+  recipient_name: City of Kalgoorlie-Boulder
+  recipient_abn: '63711737609'
+  recipient_suburb: KALGOORLIE
+  recipient_postcode: '6430'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 402763.8
+revisions:
+- ga_version_id: GA13075-V1
+  ga_id: GA13075
+  publish_date: '2019-03-29'
+  value: 3909.18
+  reason: Increase in funding
+- ga_version_id: GA13075-V2
+  ga_id: GA13075
+  publish_date: '2020-08-26'
+  value: 276817.0
+  reason: Change to End Date
+- ga_version_id: GA13075-V3
+  ga_id: GA13075
+  publish_date: '2021-05-17'
+  value: -138574.74
+  reason: Decrease in funding

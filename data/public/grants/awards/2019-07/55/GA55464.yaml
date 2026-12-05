@@ -1,0 +1,45 @@
+award:
+  ga_id: GA55464
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 127873.66
+  variation_value: 282982.14
+  recipient_name: Mallee District Aboriginal Services Limited
+  recipient_abn: '54334685198'
+  recipient_suburb: MILDURA
+  recipient_postcode: '3500'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 410855.80000000005
+revisions:
+- ga_version_id: GA55464-V1
+  ga_id: GA55464
+  publish_date: '2019-11-18'
+  value: 1918.1
+  reason: Increase in funding
+- ga_version_id: GA55464-V2
+  ga_id: GA55464
+  publish_date: '2020-02-10'
+  value: 265716.84
+  reason: Increase in funding
+- ga_version_id: GA55464-V3
+  ga_id: GA55464
+  publish_date: '2020-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55464-V4
+  ga_id: GA55464
+  publish_date: '2020-10-23'
+  value: 15347.2
+  reason: Increase in funding

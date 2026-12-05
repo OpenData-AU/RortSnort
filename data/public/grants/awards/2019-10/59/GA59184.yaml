@@ -1,0 +1,35 @@
+award:
+  ga_id: GA59184
+  uuid: null
+  agency: Department of Social Services
+  program: 4AP2 DV-alert
+  sub_program: 4AP2 DV-alert
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: DV-alert
+  approval_date: '2019-04-01'
+  publish_date: '2019-10-10'
+  start_date: '2019-10-01'
+  end_date: '2022-06-30'
+  value: 25316500.0
+  variation_value: null
+  recipient_name: Lifeline Australia
+  recipient_abn: '84081031263'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA59184-V1
+  ga_id: GA59184
+  publish_date: '2020-12-18'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA59184-V2
+  ga_id: GA59184
+  publish_date: '2021-11-01'
+  value: null
+  reason: Decrease in funding

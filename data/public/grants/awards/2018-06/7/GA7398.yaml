@@ -1,0 +1,36 @@
+award:
+  ga_id: GA7398
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-04-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 58363.06
+  variation_value: -35189.0
+  recipient_name: Assist Services Pty Ltd
+  recipient_abn: null
+  recipient_suburb: TOORAK GARDENS
+  recipient_postcode: '5065'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23174.059999999998
+revisions:
+- ga_version_id: GA7398-V1
+  ga_id: GA7398
+  publish_date: '2018-10-23'
+  value: -35189.0
+  reason: Decrease in funding
+- ga_version_id: GA7398-V2
+  ga_id: GA7398
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

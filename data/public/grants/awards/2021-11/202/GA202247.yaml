@@ -1,0 +1,55 @@
+award:
+  ga_id: GA202247
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Service Delivery
+  sub_program: Psychosocial Support Service Delivery
+  category: Mental Health
+  go_id: GO6372
+  selection_process: Closed Non-Competitive
+  purpose: Psychosocial Program Support
+  approval_date: '2021-08-30'
+  publish_date: '2021-11-18'
+  start_date: '2021-11-17'
+  end_date: '2023-06-30'
+  value: 6688049.97
+  variation_value: 17369537.12
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 24057587.09
+revisions:
+- ga_version_id: GA202247-V1
+  ga_id: GA202247
+  publish_date: '2022-12-07'
+  value: -6029.71
+  reason: Decrease in funding
+- ga_version_id: GA202247-V2
+  ga_id: GA202247
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202247-V3
+  ga_id: GA202247
+  publish_date: '2023-08-28'
+  value: 8363818.1
+  reason: Increase in funding
+- ga_version_id: GA202247-V4
+  ga_id: GA202247
+  publish_date: '2023-12-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202247-V5
+  ga_id: GA202247
+  publish_date: '2024-05-23'
+  value: 104972.8
+  reason: Increase in funding
+- ga_version_id: GA202247-V6
+  ga_id: GA202247
+  publish_date: '2025-02-26'
+  value: 8906775.93
+  reason: Change to End Date

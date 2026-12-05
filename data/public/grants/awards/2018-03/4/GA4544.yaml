@@ -1,0 +1,42 @@
+award:
+  ga_id: GA4544
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Managing Farm Risk Multi Peril Crop Ins
+  sub_program: Support Managing Farm Risk Multi Peril Crop Insurance
+  category: Farming
+  go_id: null
+  selection_process: Demand Driven
+  purpose: The purpose of the rebate is to support farmers by encouraging a more diverse
+    and mature insurance market in Australia to meet the varied needs of all farm
+    businesses.
+  approval_date: '2016-02-19'
+  publish_date: '2018-03-16'
+  start_date: '2018-02-06'
+  end_date: '2018-03-31'
+  value: 2750.0
+  variation_value: 92840.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 95590.0
+revisions:
+- ga_version_id: GA4544-V1
+  ga_id: GA4544
+  publish_date: '2018-11-21'
+  value: null
+  reason: Increase in payments
+- ga_version_id: GA4544-V2
+  ga_id: GA4544
+  publish_date: '2018-12-24'
+  value: null
+  reason: New Payments
+- ga_version_id: GA4544-V3
+  ga_id: GA4544
+  publish_date: '2020-01-14'
+  value: 92840.0
+  reason: There has been an additional 34 Grants awarded to this program.

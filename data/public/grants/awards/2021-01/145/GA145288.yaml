@@ -1,0 +1,63 @@
+award:
+  ga_id: GA145288
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-10-14'
+  publish_date: '2021-01-04'
+  start_date: '2021-01-01'
+  end_date: '2022-06-30'
+  value: 32093.81
+  variation_value: 1880331.76
+  recipient_name: Nillumbik Community Health Service Ltd
+  recipient_abn: '32180310839'
+  recipient_suburb: ELTHAM
+  recipient_postcode: '3095'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1912425.57
+revisions:
+- ga_version_id: GA145288-V1
+  ga_id: GA145288
+  publish_date: '2022-04-11'
+  value: 21838.5
+  reason: Increase in funding
+- ga_version_id: GA145288-V2
+  ga_id: GA145288
+  publish_date: '2022-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA145288-V3
+  ga_id: GA145288
+  publish_date: '2023-01-30'
+  value: 24005.19
+  reason: Increase in funding
+- ga_version_id: GA145288-V4
+  ga_id: GA145288
+  publish_date: '2023-03-27'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA145288-V5
+  ga_id: GA145288
+  publish_date: '2023-05-16'
+  value: 740520.0
+  reason: Increase in funding
+- ga_version_id: GA145288-V6
+  ga_id: GA145288
+  publish_date: '2023-10-20'
+  value: 82321.14
+  reason: Increase in funding
+- ga_version_id: GA145288-V7
+  ga_id: GA145288
+  publish_date: '2024-05-31'
+  value: 1011646.93
+  reason: Change to End Date

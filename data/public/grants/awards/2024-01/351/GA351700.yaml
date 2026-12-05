@@ -1,0 +1,45 @@
+award:
+  ga_id: GA351700
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-08'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 589211.85
+  variation_value: -139048.26
+  recipient_name: Family Based Care Association North West Inc.
+  recipient_abn: '91428242665'
+  recipient_suburb: BURNIE
+  recipient_postcode: '7320'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 450163.58999999997
+revisions:
+- ga_version_id: GA351700-V1
+  ga_id: GA351700
+  publish_date: '2024-03-28'
+  value: -125375.78
+  reason: Decrease in funding
+- ga_version_id: GA351700-V2
+  ga_id: GA351700
+  publish_date: '2024-08-20'
+  value: 1681.32
+  reason: Increase in funding
+- ga_version_id: GA351700-V3
+  ga_id: GA351700
+  publish_date: '2025-09-04'
+  value: 7135.18
+  reason: Increase in funding
+- ga_version_id: GA351700-V4
+  ga_id: GA351700
+  publish_date: '2026-04-01'
+  value: -22488.98
+  reason: Decrease in funding

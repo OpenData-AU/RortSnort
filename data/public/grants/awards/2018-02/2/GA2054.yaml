@@ -1,0 +1,51 @@
+award:
+  ga_id: GA2054
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: A predictive tool for low-emission gas turbine combustors
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a powerful tool for prediction of combustion
+    noise using high-fidelity simulations.  Combustion-generated sound is a major
+    inhibitor to the development of low-emission, highly-efficient gas turbines as
+    it can initiate "thermoacoustic instability", leading to engine failure in extreme
+    cases. This project will lead to the advancement of fast start-up, low-emission,
+    gas turbines which can complement renewable energy technologies to provide reliable
+    electricity to Australians.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 365446.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA2054-V1
+  ga_id: GA2054
+  publish_date: '2019-07-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2054-V2
+  ga_id: GA2054
+  publish_date: '2021-04-12'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2054-V3
+  ga_id: GA2054
+  publish_date: '2021-07-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2054-V4
+  ga_id: GA2054
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

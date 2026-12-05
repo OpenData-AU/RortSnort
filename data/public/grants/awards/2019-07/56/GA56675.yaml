@@ -1,0 +1,35 @@
+award:
+  ga_id: GA56675
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Research Centres - ATODB
+  sub_program: Research Centres ? ATODB
+  category: Addiction and Substance Abuse
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Research Centres - ATODB
+  approval_date: '2019-03-22'
+  publish_date: '2019-07-29'
+  start_date: '2019-07-24'
+  end_date: '2022-06-30'
+  value: 3478000.0
+  variation_value: 1163000.0
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4072'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4641000.0
+revisions:
+- ga_version_id: GA56675-V1
+  ga_id: GA56675
+  publish_date: '2022-02-03'
+  value: 1163000.0
+  reason: Increase in funding
+- ga_version_id: GA56675-V2
+  ga_id: GA56675
+  publish_date: '2022-04-11'
+  value: null
+  reason: Change to End Date

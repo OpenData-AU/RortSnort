@@ -1,0 +1,45 @@
+award:
+  ga_id: GA106734
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-07-16'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-31'
+  end_date: '2021-06-30'
+  value: 311025.0
+  variation_value: 133210.0
+  recipient_name: Russian Ethnic Representative Council of Victoria Inc.
+  recipient_abn: '91549424794'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 444235.0
+revisions:
+- ga_version_id: GA106734-V1
+  ga_id: GA106734
+  publish_date: '2021-06-02'
+  value: 133210.0
+  reason: Increase in funding
+- ga_version_id: GA106734-V2
+  ga_id: GA106734
+  publish_date: '2021-06-09'
+  value: -133210.0
+  reason: Decrease in funding
+- ga_version_id: GA106734-V3
+  ga_id: GA106734
+  publish_date: '2021-06-18'
+  value: 133210.0
+  reason: Increase in funding
+- ga_version_id: GA106734-V4
+  ga_id: GA106734
+  publish_date: '2021-06-24'
+  value: null
+  reason: Change to End Date

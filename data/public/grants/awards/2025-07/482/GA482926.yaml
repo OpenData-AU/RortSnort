@@ -1,0 +1,30 @@
+award:
+  ga_id: GA482926
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Digital MH Services Competitive
+  sub_program: Digital Mental Health Services Competitive
+  category: Mental Health
+  go_id: GO7212
+  selection_process: Open Competitive
+  purpose: Digital Mental Health Services Competitive
+  approval_date: '2025-02-19'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2028-06-30'
+  value: 10453297.03
+  variation_value: 990000.0
+  recipient_name: PANDA - Perinatal Anxiety & Depression Australia Inc.
+  recipient_abn: '64063647374'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11443297.03
+revisions:
+- ga_version_id: GA482926-V1
+  ga_id: GA482926
+  publish_date: '2026-05-01'
+  value: 990000.0
+  reason: Change to End Date

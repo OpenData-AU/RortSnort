@@ -1,0 +1,32 @@
+award:
+  ga_id: GA232240
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC CSA Care Finder
+  sub_program: Royal Commission Connecting Senior Australians to Aged Care Services
+    - Care Finder
+  category: Aged Care
+  go_id: GO7205
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Connecting Senior Australians to Aged Care Services -
+    Care Finder
+  approval_date: '2021-11-01'
+  publish_date: '2022-04-21'
+  start_date: '2022-04-19'
+  end_date: '2025-06-30'
+  value: 7559545.15
+  variation_value: 12130434.13
+  recipient_name: Primary Health Tasmania Limited
+  recipient_abn: '47082572629'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 19689979.28
+revisions:
+- ga_version_id: GA232240-V1
+  ga_id: GA232240
+  publish_date: '2025-03-10'
+  value: 12130434.13
+  reason: Change to End Date

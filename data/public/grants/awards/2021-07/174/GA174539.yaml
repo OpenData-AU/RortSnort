@@ -1,0 +1,38 @@
+award:
+  ga_id: GA174539
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Child and Schools MH Evaluation
+  sub_program: Early Intervention Services
+  category: Mental Health
+  go_id: GO4808
+  selection_process: Closed Non-Competitive
+  purpose: The COAG Early Intervention Services for Parents, Children and Young People
+    initiative provides funding to assist parents and schools to better identify children
+    at risk of mental illness and to offer early referral for appropriate treatment.
+  approval_date: '2021-05-21'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 17600000.0
+  variation_value: 680103.5800000001
+  recipient_name: Australian Infant, Child, Adolescent and Family Mental Health Association
+    Limite
+  recipient_abn: '87093479022'
+  recipient_suburb: HILTON
+  recipient_postcode: '5033'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18280103.58
+revisions:
+- ga_version_id: GA174539-V1
+  ga_id: GA174539
+  publish_date: '2023-02-10'
+  value: 330000.0
+  reason: Increase in funding
+- ga_version_id: GA174539-V2
+  ga_id: GA174539
+  publish_date: '2023-07-31'
+  value: 350103.58
+  reason: Change to End Date

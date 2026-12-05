@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32247
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-02'
+  end_date: '2021-06-30'
+  value: 115500.0
+  variation_value: 131564.79
+  recipient_name: Chorus Australia Limited
+  recipient_abn: '45616910564'
+  recipient_suburb: CARLISLE
+  recipient_postcode: '6101'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 247064.79
+revisions:
+- ga_version_id: GA32247-V1
+  ga_id: GA32247
+  publish_date: '2020-08-26'
+  value: 23100.0
+  reason: Increase in funding
+- ga_version_id: GA32247-V2
+  ga_id: GA32247
+  publish_date: '2021-04-12'
+  value: 48500.28
+  reason: Increase in funding
+- ga_version_id: GA32247-V3
+  ga_id: GA32247
+  publish_date: '2021-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32247-V4
+  ga_id: GA32247
+  publish_date: '2022-05-03'
+  value: 57750.0
+  reason: Increase in funding
+- ga_version_id: GA32247-V5
+  ga_id: GA32247
+  publish_date: '2022-07-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32247-V6
+  ga_id: GA32247
+  publish_date: '2023-07-07'
+  value: 2214.51
+  reason: Increase in funding

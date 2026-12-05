@@ -1,0 +1,37 @@
+award:
+  ga_id: GA23193
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-07-01'
+  publish_date: '2018-10-17'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 388090.32
+  variation_value: 863476.29
+  recipient_name: Central Coast Living Options Inc
+  recipient_abn: '37089411280'
+  recipient_suburb: TUGGERAH
+  recipient_postcode: '2259'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1251566.61
+revisions:
+- ga_version_id: GA23193-V1
+  ga_id: GA23193
+  publish_date: '2019-05-24'
+  value: 397792.62
+  reason: Increase in funding
+- ga_version_id: GA23193-V2
+  ga_id: GA23193
+  publish_date: '2020-08-26'
+  value: 465683.67
+  reason: Change to End Date

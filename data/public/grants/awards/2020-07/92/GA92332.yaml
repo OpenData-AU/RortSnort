@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92332
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 226880.0
+  variation_value: 113440.0
+  recipient_name: St Andrews Village
+  recipient_abn: '17525594980'
+  recipient_suburb: HUGHES
+  recipient_postcode: '2605'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 340320.0
+revisions:
+- ga_version_id: GA92332-V1
+  ga_id: GA92332
+  publish_date: '2021-02-11'
+  value: 113440.0
+  reason: Increase in funding
+- ga_version_id: GA92332-V2
+  ga_id: GA92332
+  publish_date: '2021-02-16'
+  value: null
+  reason: Change to End Date

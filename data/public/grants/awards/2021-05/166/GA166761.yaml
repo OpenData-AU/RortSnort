@@ -1,0 +1,41 @@
+award:
+  ga_id: GA166761
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: 'Genomics, Digital Health and Machine Learning: the SuperbugAi Flagship'
+  category: Medical Research
+  go_id: GO2481
+  selection_process: Open Competitive
+  purpose: The SuperbugAi Flagship will integrate pathogen genomic data and electronic
+    health care data to address the problem of antimicrobial resistance in the healthcare
+    system. The research program will involve testing, clinical validation and implementation
+    of a decision support system for precision medicine and AMR treatment and the
+    creation of an AMR tracking and response system. This research will lead to earlier
+    detection of AMR, personalised treatments for improved patient survival, and prevention
+    of AMR outbreaks in the healthcare system.
+  approval_date: '2020-10-01'
+  publish_date: '2021-05-25'
+  start_date: '2021-05-05'
+  end_date: '2024-06-29'
+  value: 3403772.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: Carlton
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3004
+  total_value: null
+revisions:
+- ga_version_id: GA166761-V1
+  ga_id: GA166761
+  publish_date: '2021-05-26'
+  value: null
+  reason: Correction to grant details
+- ga_version_id: GA166761-V2
+  ga_id: GA166761
+  publish_date: '2026-01-09'
+  value: null
+  reason: Updating end date to 09/06/2026

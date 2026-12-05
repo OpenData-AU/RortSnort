@@ -1,0 +1,43 @@
+award:
+  ga_id: GA71415
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Gosford Regional Library project will construct a digitally enabled
+    modern library with smart work hubs and meeting rooms.
+  category: Regional Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To provide a central library and innovation hub to facilitate lifelong
+    learning opportunities for the community of the Central Coast.
+  approval_date: '2019-09-11'
+  publish_date: '2020-02-20'
+  start_date: '2020-02-07'
+  end_date: '2023-12-30'
+  value: 7000000.0
+  variation_value: null
+  recipient_name: Central Coast Council
+  recipient_abn: '88651380372'
+  recipient_suburb: Gosford
+  recipient_postcode: '2250'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2250
+  total_value: null
+revisions:
+- ga_version_id: GA71415-V1
+  ga_id: GA71415
+  publish_date: '2024-04-12'
+  value: null
+  reason: Extend Project end date
+- ga_version_id: GA71415-V2
+  ga_id: GA71415
+  publish_date: '2024-04-12'
+  value: null
+  reason: Extend project end date and add confidentiality output reason
+- ga_version_id: GA71415-V3
+  ga_id: GA71415
+  publish_date: '2024-04-12'
+  value: null
+  reason: Extend project end date and update correct Recipient ABN

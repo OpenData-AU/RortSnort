@@ -1,0 +1,35 @@
+award:
+  ga_id: GA345471
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-10-19'
+  publish_date: '2023-11-22'
+  start_date: '2023-11-21'
+  end_date: '2024-01-31'
+  value: 53649.78
+  variation_value: 48708.93
+  recipient_name: The Saint Nicholas Nursing Home Limited
+  recipient_abn: '36747155656'
+  recipient_suburb: HIGHGATE HILL
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 102358.70999999999
+revisions:
+- ga_version_id: GA345471-V1
+  ga_id: GA345471
+  publish_date: '2024-02-09'
+  value: 48708.93
+  reason: Increase in funding
+- ga_version_id: GA345471-V2
+  ga_id: GA345471
+  publish_date: '2024-05-13'
+  value: null
+  reason: Change to End Date

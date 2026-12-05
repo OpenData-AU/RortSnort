@@ -1,0 +1,50 @@
+award:
+  ga_id: GA92324
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 2418560.0
+  variation_value: 1306560.0
+  recipient_name: Churches of Christ in Queensland
+  recipient_abn: '28953930342'
+  recipient_suburb: KENMORE
+  recipient_postcode: '4069'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3725120.0
+revisions:
+- ga_version_id: GA92324-V1
+  ga_id: GA92324
+  publish_date: '2020-09-16'
+  value: 52720.0
+  reason: Increase in funding
+- ga_version_id: GA92324-V2
+  ga_id: GA92324
+  publish_date: '2021-02-26'
+  value: 2507680.0
+  reason: Increase in funding
+- ga_version_id: GA92324-V3
+  ga_id: GA92324
+  publish_date: '2021-03-24'
+  value: -2507680.0
+  reason: Decrease in funding
+- ga_version_id: GA92324-V4
+  ga_id: GA92324
+  publish_date: '2021-03-26'
+  value: 1253840.0
+  reason: Increase in funding
+- ga_version_id: GA92324-V5
+  ga_id: GA92324
+  publish_date: '2021-04-13'
+  value: null
+  reason: Change to End Date

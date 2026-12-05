@@ -1,0 +1,41 @@
+award:
+  ga_id: GA13242
+  uuid: null
+  agency: Department of Education
+  program: Communirty Child Care Fund
+  sub_program: Community child care fund
+  category: Child Care
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: SUPPORT CHILD CARE SERVICES TO ADDRESS BARRIERS TO CHILD CARE PARTICIPATION,
+    PARTICULARLY TARGETING DISADVANTAGED AND VULNERABLE FAMILIES AND COMMUNITIES.
+  approval_date: '2018-04-24'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-02'
+  end_date: '2023-06-30'
+  value: 779030.89
+  variation_value: -211370.28
+  recipient_name: Marree Aboriginal School
+  recipient_abn: '26845786142'
+  recipient_suburb: MARREE
+  recipient_postcode: '5733'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: 567660.61
+revisions:
+- ga_version_id: GA13242-V1
+  ga_id: GA13242
+  publish_date: '2021-09-03'
+  value: -244163.59
+  reason: Reduction to grant value
+- ga_version_id: GA13242-V2
+  ga_id: GA13242
+  publish_date: '2023-07-18'
+  value: 135716.9
+  reason: Extension grant agreement 2023-25
+- ga_version_id: GA13242-V3
+  ga_id: GA13242
+  publish_date: '2025-06-18'
+  value: -102923.59
+  reason: Funding Decreased and Extension of Grant Agreement 2025-27

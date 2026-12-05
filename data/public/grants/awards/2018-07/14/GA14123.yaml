@@ -1,0 +1,54 @@
+award:
+  ga_id: GA14123
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-04-01'
+  publish_date: '2018-07-24'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 18672724.3
+  variation_value: 28279768.3
+  recipient_name: Minister for Human Services as represented by the Department of
+    Human Services
+  recipient_abn: '11525031744'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 46952492.6
+revisions:
+- ga_version_id: GA14123-V1
+  ga_id: GA14123
+  publish_date: '2019-03-29'
+  value: -167262.56
+  reason: Decrease in funding
+- ga_version_id: GA14123-V2
+  ga_id: GA14123
+  publish_date: '2020-08-26'
+  value: 29475436.07
+  reason: Change to End Date
+- ga_version_id: GA14123-V3
+  ga_id: GA14123
+  publish_date: '2020-12-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14123-V4
+  ga_id: GA14123
+  publish_date: '2020-12-15'
+  value: -964986.59
+  reason: Decrease in funding
+- ga_version_id: GA14123-V5
+  ga_id: GA14123
+  publish_date: '2021-02-01'
+  value: -63418.62
+  reason: Decrease in funding

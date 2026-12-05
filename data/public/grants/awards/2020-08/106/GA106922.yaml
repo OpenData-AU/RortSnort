@@ -1,0 +1,35 @@
+award:
+  ga_id: GA106922
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 49440.0
+  variation_value: 24720.0
+  recipient_name: Woombye Care Inc.
+  recipient_abn: '60833036996'
+  recipient_suburb: WEST WOOMBYE
+  recipient_postcode: '4559'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 74160.0
+revisions:
+- ga_version_id: GA106922-V1
+  ga_id: GA106922
+  publish_date: '2021-02-11'
+  value: 24720.0
+  reason: Increase in funding
+- ga_version_id: GA106922-V2
+  ga_id: GA106922
+  publish_date: '2021-02-16'
+  value: null
+  reason: Change to End Date

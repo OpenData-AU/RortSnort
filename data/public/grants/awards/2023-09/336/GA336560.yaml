@@ -1,0 +1,63 @@
+award:
+  ga_id: GA336560
+  uuid: null
+  agency: Department of Social Services
+  program: Disability Employment Continuity of Support
+  sub_program: Disability Employment Continuity of Support
+  category: Services for People with Disabilities
+  go_id: GO4515
+  selection_process: One-off/Ad hoc
+  purpose: To help supported employees who are confirmed to be ineligible for the
+    National Disability Insurance Scheme (NDIS) to achieve similar outcomes to those
+    they are currently receiving and are not disadvantaged in the transition to the
+    NDIS.
+  approval_date: '2021-01-29'
+  publish_date: '2023-09-29'
+  start_date: '2023-09-26'
+  end_date: '2026-06-30'
+  value: 57472.8
+  variation_value: 69861.56
+  recipient_name: McCallum Disability Services Inc.
+  recipient_abn: '65583429720'
+  recipient_suburb: ALFREDTON
+  recipient_postcode: '3350'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 127334.36
+revisions:
+- ga_version_id: GA336560-V1
+  ga_id: GA336560
+  publish_date: '2023-10-06'
+  value: 3069.0
+  reason: Increase in funding
+- ga_version_id: GA336560-V2
+  ga_id: GA336560
+  publish_date: '2023-11-06'
+  value: 7764.9
+  reason: Increase in funding
+- ga_version_id: GA336560-V3
+  ga_id: GA336560
+  publish_date: '2024-04-30'
+  value: 1703.33
+  reason: Increase in funding
+- ga_version_id: GA336560-V4
+  ga_id: GA336560
+  publish_date: '2024-08-19'
+  value: -9330.2
+  reason: Decrease in funding
+- ga_version_id: GA336560-V5
+  ga_id: GA336560
+  publish_date: '2025-08-18'
+  value: -19153.2
+  reason: Decrease in funding
+- ga_version_id: GA336560-V6
+  ga_id: GA336560
+  publish_date: '2026-06-03'
+  value: 105343.73
+  reason: Change to End Date
+- ga_version_id: GA336560-V7
+  ga_id: GA336560
+  publish_date: '2026-07-02'
+  value: -19536.0
+  reason: Decrease in funding

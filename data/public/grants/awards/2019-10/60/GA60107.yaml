@@ -1,0 +1,50 @@
+award:
+  ga_id: GA60107
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-18'
+  end_date: '2020-06-30'
+  value: 550000.0
+  variation_value: 279125.0
+  recipient_name: Belconnen Community Service Inc
+  recipient_abn: '24597445592'
+  recipient_suburb: BELCONNEN
+  recipient_postcode: '2617'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 829125.0
+revisions:
+- ga_version_id: GA60107-V1
+  ga_id: GA60107
+  publish_date: '2020-04-20'
+  value: 1125990.25
+  reason: Increase in funding
+- ga_version_id: GA60107-V2
+  ga_id: GA60107
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60107-V3
+  ga_id: GA60107
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA60107-V4
+  ga_id: GA60107
+  publish_date: '2020-11-11'
+  value: -846866.35
+  reason: Decrease in funding
+- ga_version_id: GA60107-V5
+  ga_id: GA60107
+  publish_date: '2020-11-30'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA276068
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Suicide Prevention Initiatives
+  sub_program: Suicide Prevention Initiatives
+  category: Mental Health
+  go_id: GO5863
+  selection_process: Closed Non-Competitive
+  purpose: National Suicide Prevention activities funded under the National Suicide
+    Prevention Program (NSPP) for at-risk groups such as men, Indigenous people, people
+    in rural and remote Australia and those bereaved by suicide.
+  approval_date: '2022-11-18'
+  publish_date: '2022-12-13'
+  start_date: '2022-12-09'
+  end_date: '2024-06-30'
+  value: 4400000.0
+  variation_value: 4400000.0
+  recipient_name: Suicide Prevention Australia Limited
+  recipient_abn: '64461352676'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8800000.0
+revisions:
+- ga_version_id: GA276068-V1
+  ga_id: GA276068
+  publish_date: '2023-12-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA276068-V2
+  ga_id: GA276068
+  publish_date: '2025-12-23'
+  value: 4400000.0
+  reason: Change to End Date

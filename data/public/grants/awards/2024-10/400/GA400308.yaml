@@ -1,0 +1,43 @@
+award:
+  ga_id: GA400308
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Investigator Grants
+  sub_program: 'Phage therapy: translating research evidence into clinical application'
+  category: Medical Research
+  go_id: GO6477
+  selection_process: Targeted or Restricted Competitive
+  purpose: Phage therapy is promising solution for antibiotic-resistant infections
+    but can sometimes be ineffective in patients. Research suggests that commonly
+    used phages cannot kill certain forms of bacteria called 'L-forms', often present
+    in infections for which phage therapy is recommended. To address this challenge,
+    this project will use advanced technologies to study the complex interactions
+    between bacteria and phages and develop a new generation of phage therapeutics
+    to prevent treatment failure.
+  approval_date: '2024-04-29'
+  publish_date: '2024-10-28'
+  start_date: '2025-01-01'
+  end_date: '2029-12-31'
+  value: 632308.82
+  variation_value: null
+  recipient_name: University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: Camperdown
+  recipient_postcode: '2050'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA400308-V1
+  ga_id: GA400308
+  publish_date: '2024-12-04'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy
+- ga_version_id: GA400308-V2
+  ga_id: GA400308
+  publish_date: '2025-01-28'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

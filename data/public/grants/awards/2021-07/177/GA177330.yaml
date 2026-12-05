@@ -1,0 +1,43 @@
+award:
+  ga_id: GA177330
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Domestic Airports Security Costs Support
+  sub_program: The objective of the DASCS program is to assist eligible domestic airports
+    receiving Regular Public Transport (RPT) services to maintain regulated security
+    screening obligations that must be met regardless of the reduced volume of aviation
+    activity.
+  category: Transport
+  go_id: GO4747
+  selection_process: Demand Driven
+  purpose: The Domestic Airports Security Costs Support (DASCS) program is part of
+    the Australian Government’s continued economic response to the Novel Coronavirus
+    (COVID-19) pandemic, providing financial assistance to Australia’s eligible domestic
+    airports for eligible costs related to security screening as the aviation sector
+    recovers from the COVID-19 pandemic.
+  approval_date: '2021-07-06'
+  publish_date: '2021-07-19'
+  start_date: '2021-07-08'
+  end_date: '2022-01-31'
+  value: 300000.0
+  variation_value: 1055000.0
+  recipient_name: Learmonth (Civil) Airport - Shire of Exmouth
+  recipient_abn: '32865822043'
+  recipient_suburb: Exmouth
+  recipient_postcode: '6707'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6707
+  total_value: 1355000.0
+revisions:
+- ga_version_id: GA177330-V1
+  ga_id: GA177330
+  publish_date: '2021-08-24'
+  value: 435000.0
+  reason: Increase value
+- ga_version_id: GA177330-V2
+  ga_id: GA177330
+  publish_date: '2021-10-14'
+  value: 620000.0
+  reason: Increased amount, extend end date

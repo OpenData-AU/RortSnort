@@ -1,0 +1,41 @@
+award:
+  ga_id: GA11687
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre-based Respite/Respite Homes
+  sub_program: Centre-based Respite/Respite Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in a home-like environment in the community. This
+    service type is for overnight respite stays.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 14156.37
+  variation_value: 3627.5700000000015
+  recipient_name: Bayside Respite Care Association Inc.
+  recipient_abn: '61820334095'
+  recipient_suburb: CAPALABA
+  recipient_postcode: '4157'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17783.940000000002
+revisions:
+- ga_version_id: GA11687-V1
+  ga_id: GA11687
+  publish_date: '2019-03-19'
+  value: 14510.29
+  reason: Increase in funding
+- ga_version_id: GA11687-V2
+  ga_id: GA11687
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA11687-V3
+  ga_id: GA11687
+  publish_date: '2020-08-26'
+  value: -10882.72
+  reason: Decrease in funding

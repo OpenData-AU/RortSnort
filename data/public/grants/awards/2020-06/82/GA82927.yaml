@@ -1,0 +1,40 @@
+award:
+  ga_id: GA82927
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: CDC BBVs & STIs Surveillance
+  sub_program: Blood Borne Viruses and Sexually Transmissible Infections - Surveillance
+  category: Public Health and Safety
+  go_id: GO2867
+  selection_process: Closed Non-Competitive
+  purpose: Blood Borne Viruses & Sexually Transmissible Infections - Surveillance
+  approval_date: '2020-02-14'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-03'
+  end_date: '2023-06-30'
+  value: 2544000.0
+  variation_value: 2292780.0
+  recipient_name: University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4836780.0
+revisions:
+- ga_version_id: GA82927-V1
+  ga_id: GA82927
+  publish_date: '2023-03-28'
+  value: 1965240.0
+  reason: Increase in funding
+- ga_version_id: GA82927-V2
+  ga_id: GA82927
+  publish_date: '2023-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA82927-V3
+  ga_id: GA82927
+  publish_date: '2026-07-02'
+  value: 327540.0
+  reason: Change to End Date

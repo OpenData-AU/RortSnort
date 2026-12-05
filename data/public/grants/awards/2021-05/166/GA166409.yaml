@@ -1,0 +1,38 @@
+award:
+  ga_id: GA166409
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Modifications
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-08'
+  publish_date: '2021-05-25'
+  start_date: '2021-05-21'
+  end_date: '2022-06-30'
+  value: 466111.8
+  variation_value: 335215.73
+  recipient_name: TransCare Hunter Limited
+  recipient_abn: '38129529040'
+  recipient_suburb: SCONE
+  recipient_postcode: '2337'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 801327.53
+revisions:
+- ga_version_id: GA166409-V1
+  ga_id: GA166409
+  publish_date: '2022-03-18'
+  value: 335215.73
+  reason: Increase in funding
+- ga_version_id: GA166409-V2
+  ga_id: GA166409
+  publish_date: '2022-05-18'
+  value: null
+  reason: Change to End Date

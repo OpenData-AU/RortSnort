@@ -1,0 +1,50 @@
+award:
+  ga_id: GA351748
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 1464821.77
+  variation_value: -739910.7699999999
+  recipient_name: Acquired Brain Injury Services Limited
+  recipient_abn: '57826171639'
+  recipient_suburb: AUBURN
+  recipient_postcode: '2144'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 724911.0000000001
+revisions:
+- ga_version_id: GA351748-V1
+  ga_id: GA351748
+  publish_date: '2024-08-20'
+  value: 3982.85
+  reason: Increase in funding
+- ga_version_id: GA351748-V2
+  ga_id: GA351748
+  publish_date: '2024-09-15'
+  value: 36089.44
+  reason: Increase in funding
+- ga_version_id: GA351748-V3
+  ga_id: GA351748
+  publish_date: '2024-11-13'
+  value: -767810.33
+  reason: Decrease in funding
+- ga_version_id: GA351748-V4
+  ga_id: GA351748
+  publish_date: '2025-10-02'
+  value: 5321.87
+  reason: Increase in funding
+- ga_version_id: GA351748-V5
+  ga_id: GA351748
+  publish_date: '2025-12-11'
+  value: -17494.6
+  reason: Decrease in funding

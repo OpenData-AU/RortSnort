@@ -1,0 +1,40 @@
+award:
+  ga_id: GA107040
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 97600.0
+  variation_value: 36640.0
+  recipient_name: Sir William Hudson Memorial Centre
+  recipient_abn: '31001882328'
+  recipient_suburb: COOMA
+  recipient_postcode: '2630'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 134240.0
+revisions:
+- ga_version_id: GA107040-V1
+  ga_id: GA107040
+  publish_date: '2020-09-21'
+  value: -6080.0
+  reason: Decrease in funding
+- ga_version_id: GA107040-V2
+  ga_id: GA107040
+  publish_date: '2021-02-11'
+  value: 42720.0
+  reason: Increase in funding
+- ga_version_id: GA107040-V3
+  ga_id: GA107040
+  publish_date: '2021-04-08'
+  value: null
+  reason: Change to End Date

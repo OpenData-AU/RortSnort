@@ -1,0 +1,51 @@
+award:
+  ga_id: GA17622
+  uuid: null
+  agency: Department of the Treasury
+  program: Australian Small Business Advisory Services
+  sub_program: Provision of digital advisory serviceso small business in SA, VIC and
+    TAS
+  category: Small Business
+  go_id: GO968
+  selection_process: Open Competitive
+  purpose: The project will provide digital advisory services to small businesses
+    in South Australia, Victoria and Tasmania. These services will be delivered through
+    a combination of channels and formats, including face to face and remote delivery
+    methods such as video calls online, webchats, interactive webinars or phone calls.
+    The services will include assessment of small businesses needs, tailored digital
+    engagement plans where required, and advisory support in relation to digital capabilities.
+  approval_date: '2018-05-17'
+  publish_date: '2018-08-06'
+  start_date: '2018-06-21'
+  end_date: '2021-10-31'
+  value: 6873240.0
+  variation_value: 989560.0
+  recipient_name: DAREBIN ENTERPRISE CENTRE LIMITED
+  recipient_abn: '55078961707'
+  recipient_suburb: ALPHINGTON
+  recipient_postcode: '3078'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3078
+  total_value: 7862800.0
+revisions:
+- ga_version_id: GA17622-V1
+  ga_id: GA17622
+  publish_date: '2020-12-07'
+  value: null
+  reason: Additional funding
+- ga_version_id: GA17622-V2
+  ga_id: GA17622
+  publish_date: '2021-07-15'
+  value: null
+  reason: Increase value
+- ga_version_id: GA17622-V3
+  ga_id: GA17622
+  publish_date: '2021-09-30'
+  value: null
+  reason: Extension
+- ga_version_id: GA17622-V4
+  ga_id: GA17622
+  publish_date: '2022-11-08'
+  value: 989560.0
+  reason: extending end date and updating value

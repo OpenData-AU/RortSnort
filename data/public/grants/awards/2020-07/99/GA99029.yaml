@@ -1,0 +1,38 @@
+award:
+  ga_id: GA99029
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 70713.0
+  variation_value: 12571.2
+  recipient_name: Darebin Childcare and Kindergarten Inc
+  recipient_abn: '53743004990'
+  recipient_suburb: Preston
+  recipient_postcode: '3072'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3073
+  total_value: 83284.2
+revisions:
+- ga_version_id: GA99029-V1
+  ga_id: GA99029
+  publish_date: '2020-09-01'
+  value: 9428.4
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA99029-V2
+  ga_id: GA99029
+  publish_date: '2020-09-29'
+  value: 3142.8
+  reason: Two Week Extension Victoria

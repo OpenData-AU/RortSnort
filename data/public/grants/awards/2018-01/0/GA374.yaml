@@ -1,0 +1,42 @@
+award:
+  ga_id: GA374
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2017-12-06'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 44623.38
+  variation_value: -11490.52
+  recipient_name: Community Options Incorporated
+  recipient_abn: '48485657783'
+  recipient_suburb: GRIFFITH
+  recipient_postcode: '2603'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33132.86
+revisions:
+- ga_version_id: GA374-V1
+  ga_id: GA374
+  publish_date: '2018-03-02'
+  value: 5280.43
+  reason: GST
+- ga_version_id: GA374-V2
+  ga_id: GA374
+  publish_date: '2018-12-18'
+  value: -16770.95
+  reason: Decrease in funding
+- ga_version_id: GA374-V3
+  ga_id: GA374
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

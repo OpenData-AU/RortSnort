@@ -1,0 +1,42 @@
+award:
+  ga_id: GA3754
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2017-08-11'
+  publish_date: '2018-02-21'
+  start_date: '2018-02-14'
+  end_date: '2019-01-22'
+  value: 54982.4
+  variation_value: 2499.2
+  recipient_name: UNIVERSITY OF TASMANIA
+  recipient_abn: '30764374782'
+  recipient_suburb: LAUNCESTON
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2067
+  total_value: 57481.6
+revisions:
+- ga_version_id: GA3754-V1
+  ga_id: GA3754
+  publish_date: '2018-03-29'
+  value: null
+  reason: Amend end date
+- ga_version_id: GA3754-V2
+  ga_id: GA3754
+  publish_date: '2019-01-17'
+  value: null
+  reason: Amend end date
+- ga_version_id: GA3754-V3
+  ga_id: GA3754
+  publish_date: '2019-03-25'
+  value: 2499.2
+  reason: Amend value to exclude GST and end date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA234025
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC CSA Care Finder
+  sub_program: Royal Commission Connecting Senior Australians to Aged Care Services
+    - Care Finder
+  category: Aged Care
+  go_id: GO7205
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Connecting Senior Australians to Aged Care Services -
+    Care Finder
+  approval_date: '2021-11-01'
+  publish_date: '2022-05-02'
+  start_date: '2022-04-13'
+  end_date: '2025-06-30'
+  value: 7101371.56
+  variation_value: 11757172.66
+  recipient_name: Coordinare Limited
+  recipient_abn: '27603799088'
+  recipient_suburb: NORTH WOLLONGONG
+  recipient_postcode: '2519'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18858544.22
+revisions:
+- ga_version_id: GA234025-V1
+  ga_id: GA234025
+  publish_date: '2025-03-05'
+  value: 11757172.66
+  reason: Change to End Date

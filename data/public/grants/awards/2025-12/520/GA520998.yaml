@@ -1,0 +1,39 @@
+award:
+  ga_id: GA520998
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Where are all the Exo-Earths?
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7575
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'The search for Earth-like planets addresses one of humanity’s deepest
+    questions: are we alone? To find exo-Earths, we observe the back-and-forth gravitational
+    tug on their stars with extremely precise radial velocity (EPRV) spectrographs.
+    The most modern EPRV instruments just achieve the 10 cm/s precision needed to
+    detect an exo-Earth: the star’s own spots and pulsation impose a noise floor many
+    times this level, and sophisticated computational techniques are needed to identify
+    planets. With access to proprietary data from three of the world’s best planet-hunting
+    spectrographs, we aim to develop a machine-learned model of stellar spectra and
+    instrumental quirks, and use this to uncover planets already observed but hidden
+    in our data.'
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-09'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 592045.0
+  variation_value: null
+  recipient_name: Macquarie University
+  recipient_abn: '90952801237'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2113
+  total_value: null
+revisions:
+- ga_version_id: GA520998-V1
+  ga_id: GA520998
+  publish_date: '2026-06-23'
+  value: null
+  reason: Variation to Grant

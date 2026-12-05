@@ -1,0 +1,38 @@
+award:
+  ga_id: GA499314
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO4193
+  selection_process: Open Non-competitive
+  purpose: Funding to a liquidator of an assetless company to investigate and prepare
+    a report under section 533(2) of the Corporations Act 2001, where possible offences
+    or misconduct had occurred that may warrant ASIC commencing its own investigation
+    or taking enforcement action.
+  approval_date: '2025-08-20'
+  publish_date: '2025-08-26'
+  start_date: '2025-08-26'
+  end_date: '2026-02-25'
+  value: 239935.0
+  variation_value: 1837.0
+  recipient_name: Robert Jacobs
+  recipient_abn: '71613347032'
+  recipient_suburb: West Perth
+  recipient_postcode: '6005'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6005
+  total_value: 241772.0
+revisions:
+- ga_version_id: GA499314-V1
+  ga_id: GA499314
+  publish_date: '2025-12-19'
+  value: 1837.0
+  reason: Funding increase
+- ga_version_id: GA499314-V2
+  ga_id: GA499314
+  publish_date: '2026-03-20'
+  value: null
+  reason: End date variation

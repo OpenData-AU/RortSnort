@@ -1,0 +1,42 @@
+award:
+  ga_id: GA357
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 23226.0
+  variation_value: 74313.38
+  recipient_name: Community Living Project Inc
+  recipient_abn: '30374065892'
+  recipient_suburb: CHRISTIES BEACH
+  recipient_postcode: '5165'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 97539.38
+revisions:
+- ga_version_id: GA357-V1
+  ga_id: GA357
+  publish_date: '2018-03-02'
+  value: 2322.6
+  reason: GST
+- ga_version_id: GA357-V2
+  ga_id: GA357
+  publish_date: '2018-06-04'
+  value: 13664.29
+  reason: Value increase
+- ga_version_id: GA357-V3
+  ga_id: GA357
+  publish_date: '2020-08-26'
+  value: 58326.49
+  reason: Change to End Date

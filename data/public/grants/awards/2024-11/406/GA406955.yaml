@@ -1,0 +1,51 @@
+award:
+  ga_id: GA406955
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Integrated Team Care PRG (prev CCSS)
+  sub_program: Integrated Team Care
+  category: Indigenous Health
+  go_id: GO6837
+  selection_process: Closed Non-Competitive
+  purpose: Integrated Team Care Program
+  approval_date: '2016-04-15'
+  publish_date: '2024-11-25'
+  start_date: '2016-07-01'
+  end_date: '2021-10-30'
+  value: 4764481.23
+  variation_value: 13584031.29
+  recipient_name: South Western Sydney Primary Health Network Ltd.
+  recipient_abn: '74605441067'
+  recipient_suburb: CAMPBELLTOWN
+  recipient_postcode: '2560'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18348512.52
+revisions:
+- ga_version_id: GA406955-V1
+  ga_id: GA406955
+  publish_date: '2024-11-25'
+  value: 5052796.1
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406955-V2
+  ga_id: GA406955
+  publish_date: '2024-11-25'
+  value: 1771813.4
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406955-V3
+  ga_id: GA406955
+  publish_date: '2025-07-21'
+  value: 1814336.92
+  reason: Variation to add funding
+- ga_version_id: GA406955-V4
+  ga_id: GA406955
+  publish_date: '2025-08-05'
+  value: 3089018.21
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA406955-V5
+  ga_id: GA406955
+  publish_date: '2025-12-18'
+  value: 1856066.66
+  reason: Change to End Date

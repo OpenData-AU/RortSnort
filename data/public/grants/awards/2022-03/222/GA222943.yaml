@@ -1,0 +1,40 @@
+award:
+  ga_id: GA222943
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5231
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-10-21'
+  publish_date: '2022-03-21'
+  start_date: '2022-03-18'
+  end_date: '2024-06-30'
+  value: 1493867.21
+  variation_value: 1565229.16
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3059096.37
+revisions:
+- ga_version_id: GA222943-V1
+  ga_id: GA222943
+  publish_date: '2022-04-28'
+  value: 511630.74
+  reason: Increase in funding
+- ga_version_id: GA222943-V2
+  ga_id: GA222943
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA222943-V3
+  ga_id: GA222943
+  publish_date: '2025-07-08'
+  value: 1053598.42
+  reason: Change to End Date

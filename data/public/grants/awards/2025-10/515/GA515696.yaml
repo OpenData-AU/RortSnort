@@ -1,0 +1,31 @@
+award:
+  ga_id: GA515696
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-10-01'
+  publish_date: '2025-10-24'
+  start_date: '2025-10-20'
+  end_date: '2026-11-30'
+  value: 976000.0
+  variation_value: 322000.0
+  recipient_name: Kin Early Learning Centre
+  recipient_abn: '20617095137'
+  recipient_suburb: Queanbeyan
+  recipient_postcode: '2620'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1298000.0
+revisions:
+- ga_version_id: GA515696-V1
+  ga_id: GA515696
+  publish_date: '2026-07-29'
+  value: 322000.0
+  reason: Updates to Maximum Cap values

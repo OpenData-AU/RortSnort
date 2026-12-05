@@ -1,0 +1,46 @@
+award:
+  ga_id: GA77467
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program
+  sub_program: Strategic Policy Grant
+  category: Defence
+  go_id: GO2412
+  selection_process: Open Competitive
+  purpose: "Strategic policy grant\r\nVariation to End date, per bulk variations provided
+    by SPGP."
+  approval_date: '2018-12-14'
+  publish_date: '2020-05-09'
+  start_date: '2019-08-28'
+  end_date: '2021-05-31'
+  value: 617333.0
+  variation_value: null
+  recipient_name: Australian National University (National Security College) - Medcalf
+  recipient_abn: '52234063906'
+  recipient_suburb: Acton
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA77467-V1
+  ga_id: GA77467
+  publish_date: '2020-05-26'
+  value: null
+  reason: Correction date
+- ga_version_id: GA77467-V2
+  ga_id: GA77467
+  publish_date: '2020-05-26'
+  value: null
+  reason: Correction date
+- ga_version_id: GA77467-V3
+  ga_id: GA77467
+  publish_date: '2023-06-02'
+  value: null
+  reason: Bulk upload given from SPGP
+- ga_version_id: GA77467-V4
+  ga_id: GA77467
+  publish_date: '2023-06-07'
+  value: null
+  reason: Cassie Variation Bulk - June 2023

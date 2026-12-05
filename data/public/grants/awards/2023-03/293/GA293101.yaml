@@ -1,0 +1,40 @@
+award:
+  ga_id: GA293101
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: Leveraging informatics to optimise medication reviews and outcomes
+    in RAC
+  category: Medical Research
+  go_id: GO5554
+  selection_process: Open Competitive
+  purpose: This project will design, deliver, and evaluate an innovative electronic
+    medication management review (eMMR)-portal - a one-stop platform which will i)
+    use predictive risk algorithms to identify residents at increased risk of poor
+    outcomes due to medication-related problems who would most benefit from an MMR;
+    and ii) deliver a transparent communication process by which MMR requests, recommendations,
+    actions, and outcomes can be monitored by pharmacists, GPs, residents and families,
+    and RAC staff. The cost-effectiveness of our approach will be evaluated relative
+    to current practice. This integrated system-based approach will make optimal use
+    of medication reviews for a safer, quality, and effective use of medicines in
+    RAC.
+  approval_date: '2022-12-06'
+  publish_date: '2023-03-31'
+  start_date: '2023-03-30'
+  end_date: '2026-10-07'
+  value: 1479329.0
+  variation_value: null
+  recipient_name: MACQUARIE UNIVERSITY
+  recipient_abn: '90952801237'
+  recipient_suburb: MACQUARIE UNIVERSITY
+  recipient_postcode: '2109'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2109
+  total_value: null
+revisions:
+- ga_version_id: GA293101-V1
+  ga_id: GA293101
+  publish_date: '2026-02-20'
+  value: null
+  reason: Extending end date

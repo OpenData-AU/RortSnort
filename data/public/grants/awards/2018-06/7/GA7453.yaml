@@ -1,0 +1,38 @@
+award:
+  ga_id: GA7453
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-03-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 429947.79
+  variation_value: 717427.97
+  recipient_name: Golden City Support Services Inc.
+  recipient_abn: '33586321325'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1147375.76
+revisions:
+- ga_version_id: GA7453-V1
+  ga_id: GA7453
+  publish_date: '2019-03-19'
+  value: 354285.42
+  reason: Increase in funding
+- ga_version_id: GA7453-V2
+  ga_id: GA7453
+  publish_date: '2020-08-26'
+  value: 363142.55
+  reason: Change to End Date

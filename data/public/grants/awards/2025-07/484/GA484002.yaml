@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484002
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 719903.51
+  variation_value: 26091.14
+  recipient_name: Churches of Christ Community Care
+  recipient_abn: '41041851866'
+  recipient_suburb: RHODES
+  recipient_postcode: '2138'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 745994.65
+revisions:
+- ga_version_id: GA484002-V1
+  ga_id: GA484002
+  publish_date: '2026-01-21'
+  value: 15782.1
+  reason: Increase in funding
+- ga_version_id: GA484002-V2
+  ga_id: GA484002
+  publish_date: '2026-11-27'
+  value: 10309.04
+  reason: Increase in funding

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA252400
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Mainstream - AOD Treatment
+  sub_program: PHN AOD Transition Funding
+  category: Addiction and Substance Abuse
+  go_id: GO5364
+  selection_process: Closed Non-Competitive
+  purpose: PHN AOD Mainstream - AOD Treatment
+  approval_date: '2022-03-08'
+  publish_date: '2022-06-23'
+  start_date: '2022-06-20'
+  end_date: '2023-06-30'
+  value: 501020.21
+  variation_value: 1036604.87
+  recipient_name: Primary Health Tasmania Limited
+  recipient_abn: '47082572629'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1537625.08
+revisions:
+- ga_version_id: GA252400-V1
+  ga_id: GA252400
+  publish_date: '2023-12-13'
+  value: 250510.11
+  reason: Change to End Date
+- ga_version_id: GA252400-V2
+  ga_id: GA252400
+  publish_date: '2024-03-28'
+  value: 250510.1
+  reason: Increase in funding
+- ga_version_id: GA252400-V3
+  ga_id: GA252400
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA252400-V4
+  ga_id: GA252400
+  publish_date: '2025-07-08'
+  value: 264616.93
+  reason: Change to End Date
+- ga_version_id: GA252400-V5
+  ga_id: GA252400
+  publish_date: '2026-07-09'
+  value: 270967.73
+  reason: Change to End Date

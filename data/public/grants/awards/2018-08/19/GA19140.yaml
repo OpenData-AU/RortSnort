@@ -1,0 +1,52 @@
+award:
+  ga_id: GA19140
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are specialised, therapeutic care services including occupational
+    therapy, physiotherapy and speech therapy that are intended to improve, maintain
+    or slow deterioration of a person�s functional abilities.
+  approval_date: '2018-05-26'
+  publish_date: '2018-08-29'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 109679.72
+  variation_value: 186977.41
+  recipient_name: Livebetter Services Limited
+  recipient_abn: '13160259512'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 296657.13
+revisions:
+- ga_version_id: GA19140-V1
+  ga_id: GA19140
+  publish_date: '2018-09-18'
+  value: 3027.45
+  reason: Funding Increase
+- ga_version_id: GA19140-V2
+  ga_id: GA19140
+  publish_date: '2018-09-28'
+  value: 80.0
+  reason: Increase in funding
+- ga_version_id: GA19140-V3
+  ga_id: GA19140
+  publish_date: '2019-06-11'
+  value: 110101.78
+  reason: Increase in funding
+- ga_version_id: GA19140-V4
+  ga_id: GA19140
+  publish_date: '2019-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA19140-V5
+  ga_id: GA19140
+  publish_date: '2020-08-26'
+  value: 73768.18
+  reason: Change to End Date

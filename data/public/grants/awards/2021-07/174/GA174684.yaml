@@ -1,0 +1,65 @@
+award:
+  ga_id: GA174684
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 488576.64
+  variation_value: 235333.05000000002
+  recipient_name: Family Based Care Association North West Inc.
+  recipient_abn: '91428242665'
+  recipient_suburb: BURNIE
+  recipient_postcode: '7320'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 723909.6900000001
+revisions:
+- ga_version_id: GA174684-V1
+  ga_id: GA174684
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174684-V2
+  ga_id: GA174684
+  publish_date: '2022-06-14'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174684-V3
+  ga_id: GA174684
+  publish_date: '2022-08-04'
+  value: 5324.77
+  reason: Increase in funding
+- ga_version_id: GA174684-V4
+  ga_id: GA174684
+  publish_date: '2022-10-19'
+  value: 199529.88
+  reason: Increase in funding
+- ga_version_id: GA174684-V5
+  ga_id: GA174684
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174684-V6
+  ga_id: GA174684
+  publish_date: '2022-12-21'
+  value: 866.1
+  reason: Increase in funding
+- ga_version_id: GA174684-V7
+  ga_id: GA174684
+  publish_date: '2023-04-05'
+  value: 23874.81
+  reason: Increase in funding
+- ga_version_id: GA174684-V8
+  ga_id: GA174684
+  publish_date: '2023-07-31'
+  value: 5737.49
+  reason: Increase in funding

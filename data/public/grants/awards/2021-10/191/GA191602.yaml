@@ -1,0 +1,45 @@
+award:
+  ga_id: GA191602
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO4924
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2021-09-03'
+  publish_date: '2021-10-06'
+  start_date: '2021-10-01'
+  end_date: '2022-06-30'
+  value: 1650000.0
+  variation_value: null
+  recipient_name: Odyssey House NSW
+  recipient_abn: '49001418257'
+  recipient_suburb: EAGLE VALE
+  recipient_postcode: '2558'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA191602-V1
+  ga_id: GA191602
+  publish_date: '2022-03-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA191602-V2
+  ga_id: GA191602
+  publish_date: '2022-08-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA191602-V3
+  ga_id: GA191602
+  publish_date: '2022-10-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA191602-V4
+  ga_id: GA191602
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date

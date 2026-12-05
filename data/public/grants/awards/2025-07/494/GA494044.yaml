@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494044
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-09'
+  end_date: '2027-07-31'
+  value: 681203.47
+  variation_value: 24688.550000000003
+  recipient_name: Sydney Region Aboriginal Corporation
+  recipient_abn: '76497897231'
+  recipient_suburb: PENRITH
+  recipient_postcode: '2750'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 705892.02
+revisions:
+- ga_version_id: GA494044-V1
+  ga_id: GA494044
+  publish_date: '2026-02-04'
+  value: 14933.7
+  reason: Increase in funding
+- ga_version_id: GA494044-V2
+  ga_id: GA494044
+  publish_date: '2026-11-27'
+  value: 9754.85
+  reason: Increase in funding

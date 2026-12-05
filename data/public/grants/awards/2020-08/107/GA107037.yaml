@@ -1,0 +1,55 @@
+award:
+  ga_id: GA107037
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 96320.0
+  variation_value: 50240.0
+  recipient_name: Embracia Communities Pty Ltd
+  recipient_abn: null
+  recipient_suburb: KEW EAST
+  recipient_postcode: '3102'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 146560.0
+revisions:
+- ga_version_id: GA107037-V1
+  ga_id: GA107037
+  publish_date: '2020-11-17'
+  value: 1120.0
+  reason: Increase in funding
+- ga_version_id: GA107037-V2
+  ga_id: GA107037
+  publish_date: '2020-11-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA107037-V3
+  ga_id: GA107037
+  publish_date: '2021-02-11'
+  value: 48160.0
+  reason: Increase in funding
+- ga_version_id: GA107037-V4
+  ga_id: GA107037
+  publish_date: '2021-03-04'
+  value: -48160.0
+  reason: Decrease in funding
+- ga_version_id: GA107037-V5
+  ga_id: GA107037
+  publish_date: '2021-03-26'
+  value: 49120.0
+  reason: Increase in funding
+- ga_version_id: GA107037-V6
+  ga_id: GA107037
+  publish_date: '2021-04-09'
+  value: null
+  reason: Change to End Date

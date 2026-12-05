@@ -1,0 +1,35 @@
+award:
+  ga_id: GA106872
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 168880.0
+  variation_value: 84440.0
+  recipient_name: Central Highlands Rural Health
+  recipient_abn: '31793115158'
+  recipient_suburb: DAYLESFORD
+  recipient_postcode: '3460'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 253320.0
+revisions:
+- ga_version_id: GA106872-V1
+  ga_id: GA106872
+  publish_date: '2021-02-11'
+  value: 84440.0
+  reason: Increase in funding
+- ga_version_id: GA106872-V2
+  ga_id: GA106872
+  publish_date: '2021-02-22'
+  value: null
+  reason: Change to End Date

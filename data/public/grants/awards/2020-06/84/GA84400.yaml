@@ -1,0 +1,30 @@
+award:
+  ga_id: GA84400
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-06-16'
+  start_date: '2020-06-10'
+  end_date: '2020-10-31'
+  value: 5999.99
+  variation_value: null
+  recipient_name: The Trustee for The Baker Family Trust
+  recipient_abn: '78214410598'
+  recipient_suburb: VARSITY LAKES
+  recipient_postcode: '4227'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA84400-V1
+  ga_id: GA84400
+  publish_date: '2020-10-21'
+  value: null
+  reason: Change to End Date

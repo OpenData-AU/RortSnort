@@ -1,0 +1,33 @@
+award:
+  ga_id: GA243074
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Extend Improved Access to Agriculture and Veterinary Chemicals
+  sub_program: Assistance Grants - Access to Industry Priority Uses of Agvet Chemicals
+  category: Farming
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Assist Rural Research and Development Corporations with data generation
+    to support applications to the Australian Pesticides and Veterinary Medicines
+    Authority that seek to gain, maintain or broaden access to ?minor use? agvet chemical
+    product
+  approval_date: '2022-03-03'
+  publish_date: '2022-06-02'
+  start_date: '2022-05-26'
+  end_date: '2023-10-06'
+  value: 136965.0
+  variation_value: null
+  recipient_name: Rural Industries Research and Development Corporation
+  recipient_abn: '25203754319'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA243074-V1
+  ga_id: GA243074
+  publish_date: '2022-12-13'
+  value: null
+  reason: Change to End Date

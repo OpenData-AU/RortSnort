@@ -1,0 +1,40 @@
+award:
+  ga_id: GA92162
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 92800.0
+  variation_value: 54960.0
+  recipient_name: Christadelphian Care Services (SA) Incorporated
+  recipient_abn: '89422779573'
+  recipient_suburb: HAPPY VALLEY
+  recipient_postcode: '5159'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 147760.0
+revisions:
+- ga_version_id: GA92162-V1
+  ga_id: GA92162
+  publish_date: '2020-09-16'
+  value: 4160.0
+  reason: Increase in funding
+- ga_version_id: GA92162-V2
+  ga_id: GA92162
+  publish_date: '2021-02-26'
+  value: 50800.0
+  reason: Increase in funding
+- ga_version_id: GA92162-V3
+  ga_id: GA92162
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

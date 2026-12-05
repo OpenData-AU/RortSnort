@@ -1,0 +1,35 @@
+award:
+  ga_id: GA480171
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: The CURE Asthma data integration research engine (CURE-ADIRE)
+  category: Health and Medical Research
+  go_id: GO6960
+  selection_process: Open Competitive
+  purpose: The CURE Asthma Data Integration Research Engine (CURE-ADIRE) is a proposed
+    project under the CURE Asthma Initiative. The project aims to address the identified
+    data integration barrier by consolidating Australian asthma cohort data into a
+    unified national system. The objective is to enhance research capacity to support
+    the discovery, development, and clinical testing of effective asthma treatments
+    and potential cures.
+  approval_date: '2025-05-22'
+  publish_date: '2025-06-27'
+  start_date: '2025-06-25'
+  end_date: '2029-12-30'
+  value: 2499975.0
+  variation_value: null
+  recipient_name: UNIVERSITY OF MELBOURNE
+  recipient_abn: '84002705224'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3052
+  total_value: null
+revisions:
+- ga_version_id: GA480171-V1
+  ga_id: GA480171
+  publish_date: '2026-03-06'
+  value: null
+  reason: Extending end date

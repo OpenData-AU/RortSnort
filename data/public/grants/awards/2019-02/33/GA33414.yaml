@@ -1,0 +1,55 @@
+award:
+  ga_id: GA33414
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-02-08'
+  start_date: '2019-01-29'
+  end_date: '2021-06-30'
+  value: 173250.0
+  variation_value: 223331.80000000002
+  recipient_name: Anglican Community Services
+  recipient_abn: '39922848563'
+  recipient_suburb: BAULKHAM HILLS
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 396581.80000000005
+revisions:
+- ga_version_id: GA33414-V1
+  ga_id: GA33414
+  publish_date: '2020-08-26'
+  value: 34650.0
+  reason: Increase in funding
+- ga_version_id: GA33414-V2
+  ga_id: GA33414
+  publish_date: '2021-04-12'
+  value: 72750.41
+  reason: Increase in funding
+- ga_version_id: GA33414-V3
+  ga_id: GA33414
+  publish_date: '2021-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA33414-V4
+  ga_id: GA33414
+  publish_date: '2022-05-03'
+  value: 111650.0
+  reason: Increase in funding
+- ga_version_id: GA33414-V5
+  ga_id: GA33414
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA33414-V6
+  ga_id: GA33414
+  publish_date: '2023-06-30'
+  value: 4281.39
+  reason: Increase in funding

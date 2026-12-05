@@ -1,0 +1,55 @@
+award:
+  ga_id: GA353202
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-04'
+  publish_date: '2024-01-15'
+  start_date: '2024-01-12'
+  end_date: '2026-06-30'
+  value: 1805491.02
+  variation_value: -25316.61
+  recipient_name: Calvary Home Care Services Limited
+  recipient_abn: '44118225559'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1780174.41
+revisions:
+- ga_version_id: GA353202-V1
+  ga_id: GA353202
+  publish_date: '2024-08-20'
+  value: -28339.2
+  reason: Decrease in funding
+- ga_version_id: GA353202-V2
+  ga_id: GA353202
+  publish_date: '2024-12-05'
+  value: 31842.28
+  reason: Increase in funding
+- ga_version_id: GA353202-V3
+  ga_id: GA353202
+  publish_date: '2025-03-21'
+  value: -4224.04
+  reason: Decrease in funding
+- ga_version_id: GA353202-V4
+  ga_id: GA353202
+  publish_date: '2025-07-08'
+  value: 1811.09
+  reason: Increase in funding
+- ga_version_id: GA353202-V5
+  ga_id: GA353202
+  publish_date: '2025-11-03'
+  value: 48725.93
+  reason: Increase in funding
+- ga_version_id: GA353202-V6
+  ga_id: GA353202
+  publish_date: '2025-12-11'
+  value: -75132.67
+  reason: Decrease in funding

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA41445
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Replacement of Timber Bridges in the Yass Valley project will replace
+    three existing timber road bridges with reinforced concrete bridges.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To provide easier mobility for community, businesses, service providers,
+    tourists and emergency services, and increase safety for all road users.
+  approval_date: '2019-03-19'
+  publish_date: '2019-05-08'
+  start_date: '2019-04-05'
+  end_date: '2021-02-14'
+  value: 1240000.0
+  variation_value: 0.0
+  recipient_name: Yass Valley Council
+  recipient_abn: '50119744650'
+  recipient_suburb: Yass
+  recipient_postcode: '2582'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2582
+  total_value: 1240000.0
+revisions:
+- ga_version_id: GA41445-V1
+  ga_id: GA41445
+  publish_date: '2019-05-13'
+  value: 124000.0
+  reason: Amended grant value.
+- ga_version_id: GA41445-V2
+  ga_id: GA41445
+  publish_date: '2020-10-02'
+  value: -124000.0
+  reason: Extension to end date, correction to value

@@ -1,0 +1,53 @@
+award:
+  ga_id: GA167803
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Modifications
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-20'
+  publish_date: '2021-05-28'
+  start_date: '2021-05-27'
+  end_date: '2022-06-30'
+  value: 419522.4
+  variation_value: 729798.5599999999
+  recipient_name: Kirinari Community Services Ltd.
+  recipient_abn: '34090653946'
+  recipient_suburb: LAVINGTON
+  recipient_postcode: '2641'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1149320.96
+revisions:
+- ga_version_id: GA167803-V1
+  ga_id: GA167803
+  publish_date: '2022-05-24'
+  value: 232660.74
+  reason: Increase in funding
+- ga_version_id: GA167803-V2
+  ga_id: GA167803
+  publish_date: '2022-07-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA167803-V3
+  ga_id: GA167803
+  publish_date: '2023-05-16'
+  value: 244293.77
+  reason: Increase in funding
+- ga_version_id: GA167803-V4
+  ga_id: GA167803
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA167803-V5
+  ga_id: GA167803
+  publish_date: '2024-09-13'
+  value: 252844.05
+  reason: Change to End Date

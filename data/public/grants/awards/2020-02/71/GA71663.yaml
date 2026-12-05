@@ -1,0 +1,48 @@
+award:
+  ga_id: GA71663
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rotary Scholarships
+  sub_program: Rotary Scholarships
+  category: Public Health Services
+  go_id: GO5026
+  selection_process: Closed Non-Competitive
+  purpose: Provides scholarships, which can be used to assist Indigenous students
+    with their day-to-day expenses while undertaking courses in wide ranges of health
+    related professions. The scholarship is paid in addition to the Government Abstudy
+    allowance.
+  approval_date: '2019-08-19'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-08'
+  end_date: '2023-12-31'
+  value: 1210000.0
+  variation_value: 631400.0
+  recipient_name: Australian Rotary Health
+  recipient_abn: '52006119964'
+  recipient_suburb: NORWEST
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1841400.0
+revisions:
+- ga_version_id: GA71663-V1
+  ga_id: GA71663
+  publish_date: '2023-12-07'
+  value: 315700.0
+  reason: Increase in funding
+- ga_version_id: GA71663-V2
+  ga_id: GA71663
+  publish_date: '2023-12-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71663-V3
+  ga_id: GA71663
+  publish_date: '2024-12-05'
+  value: 315700.0
+  reason: Increase in funding
+- ga_version_id: GA71663-V4
+  ga_id: GA71663
+  publish_date: '2025-01-21'
+  value: null
+  reason: Change to End Date

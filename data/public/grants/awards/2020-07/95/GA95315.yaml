@@ -1,0 +1,48 @@
+award:
+  ga_id: GA95315
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 7650.54
+  variation_value: 6800.48
+  recipient_name: Warragul North Primary School
+  recipient_abn: '95989595990'
+  recipient_suburb: Warragul
+  recipient_postcode: '3820'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3820
+  total_value: 14451.02
+revisions:
+- ga_version_id: GA95315-V1
+  ga_id: GA95315
+  publish_date: '2020-09-07'
+  value: 3060.22
+  reason: Additional support payment eligibility
+- ga_version_id: GA95315-V2
+  ga_id: GA95315
+  publish_date: '2020-10-16'
+  value: 5100.36
+  reason: Low Charged Hours
+- ga_version_id: GA95315-V3
+  ga_id: GA95315
+  publish_date: '2020-10-16'
+  value: 2720.19
+  reason: OSHC Extension
+- ga_version_id: GA95315-V4
+  ga_id: GA95315
+  publish_date: '2021-10-06'
+  value: -4080.29
+  reason: Change in Service Eligibility

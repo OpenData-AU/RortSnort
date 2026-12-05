@@ -1,0 +1,53 @@
+award:
+  ga_id: GA12503
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1814969.14
+  variation_value: 3698892.94
+  recipient_name: City of Stirling
+  recipient_abn: '26744398382'
+  recipient_suburb: STIRLING
+  recipient_postcode: '6021'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5513862.08
+revisions:
+- ga_version_id: GA12503-V1
+  ga_id: GA12503
+  publish_date: '2018-11-21'
+  value: 292065.5
+  reason: Increase in funding
+- ga_version_id: GA12503-V2
+  ga_id: GA12503
+  publish_date: '2019-03-29'
+  value: 31605.52
+  reason: Increase in funding
+- ga_version_id: GA12503-V3
+  ga_id: GA12503
+  publish_date: '2020-08-26'
+  value: 2238048.24
+  reason: Change to End Date
+- ga_version_id: GA12503-V4
+  ga_id: GA12503
+  publish_date: '2022-05-27'
+  value: 1137173.68
+  reason: Increase in funding
+- ga_version_id: GA12503-V5
+  ga_id: GA12503
+  publish_date: '2022-06-24'
+  value: null
+  reason: Change to End Date

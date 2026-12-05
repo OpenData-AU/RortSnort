@@ -1,0 +1,60 @@
+award:
+  ga_id: GA174648
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-07'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 679282.3
+  variation_value: 470096.77
+  recipient_name: Life Without Barriers
+  recipient_abn: '15101252171'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1149379.07
+revisions:
+- ga_version_id: GA174648-V1
+  ga_id: GA174648
+  publish_date: '2022-02-28'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174648-V2
+  ga_id: GA174648
+  publish_date: '2022-03-02'
+  value: 100240.89
+  reason: Increase in funding
+- ga_version_id: GA174648-V3
+  ga_id: GA174648
+  publish_date: '2022-08-05'
+  value: 13654.23
+  reason: Increase in funding
+- ga_version_id: GA174648-V4
+  ga_id: GA174648
+  publish_date: '2022-10-19'
+  value: 505111.05
+  reason: Increase in funding
+- ga_version_id: GA174648-V5
+  ga_id: GA174648
+  publish_date: '2022-12-07'
+  value: -157954.21
+  reason: Decrease in funding
+- ga_version_id: GA174648-V6
+  ga_id: GA174648
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174648-V7
+  ga_id: GA174648
+  publish_date: '2023-07-31'
+  value: 9044.81
+  reason: Increase in funding

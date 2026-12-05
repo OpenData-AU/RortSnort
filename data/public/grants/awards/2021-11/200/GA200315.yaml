@@ -1,0 +1,60 @@
+award:
+  ga_id: GA200315
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-04'
+  start_date: '2021-11-01'
+  end_date: '2022-12-31'
+  value: 240337.81
+  variation_value: 268954.69
+  recipient_name: St Giles Society Limited
+  recipient_abn: '79067523335'
+  recipient_suburb: NEWSTEAD
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 509292.5
+revisions:
+- ga_version_id: GA200315-V1
+  ga_id: GA200315
+  publish_date: '2022-08-04'
+  value: 3971.27
+  reason: Increase in funding
+- ga_version_id: GA200315-V2
+  ga_id: GA200315
+  publish_date: '2022-10-19'
+  value: 200351.82
+  reason: Increase in funding
+- ga_version_id: GA200315-V3
+  ga_id: GA200315
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA200315-V4
+  ga_id: GA200315
+  publish_date: '2023-01-15'
+  value: 140766.16
+  reason: Increase in funding
+- ga_version_id: GA200315-V5
+  ga_id: GA200315
+  publish_date: '2023-04-05'
+  value: 4964.3
+  reason: Increase in funding
+- ga_version_id: GA200315-V6
+  ga_id: GA200315
+  publish_date: '2023-07-31'
+  value: 8385.47
+  reason: Increase in funding
+- ga_version_id: GA200315-V7
+  ga_id: GA200315
+  publish_date: '2023-12-04'
+  value: -89484.33
+  reason: Decrease in funding

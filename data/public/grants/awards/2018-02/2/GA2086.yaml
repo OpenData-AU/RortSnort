@@ -1,0 +1,58 @@
+award:
+  ga_id: GA2086
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Automatically summarising and measuring software development activity
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to create technologies for automatically repackaging,
+    interpreting, and aggregating software development activity. The project will
+    devise new natural-language summarisation approaches and productivity metrics
+    that use all data available in a software repository. This is likely to lead to
+    knowledge and tools that allow organisations to quickly integrate new developers
+    into existing software projects, to improve project awareness, and to increase
+    productivity goals. The outcomes would include a comprehensive decision and awareness
+    support system for software projects, based on automating the creation and continual
+    updating of developer activity summaries and measures.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 361446.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA2086-V1
+  ga_id: GA2086
+  publish_date: '2021-05-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2086-V2
+  ga_id: GA2086
+  publish_date: '2021-07-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2086-V3
+  ga_id: GA2086
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2086-V4
+  ga_id: GA2086
+  publish_date: '2022-04-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2086-V5
+  ga_id: GA2086
+  publish_date: '2023-04-11'
+  value: null
+  reason: Variation to Grant

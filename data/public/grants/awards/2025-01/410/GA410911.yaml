@@ -1,0 +1,38 @@
+award:
+  ga_id: GA410911
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Ensuring reliable deployment of deep neural network models
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6639
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop novel techniques for the reliable deployment
+    of deep neural network models in machine learning as a service. It addresses the
+    important and urgent problem of how to ensure secure and flexible model access
+    and robust model infringement tracing. The project will result in a set of innovative
+    methods involving deep neural network model access control, model piracy detection
+    and model ownership identification. This should provide significant benefits by
+    empowering Australia's leading position in artificial intelligence security research,
+    enhancing the competitiveness of the local artificial intelligence industry, and
+    preventing cyber crimes and huge financial and job losses caused by model infringements.
+  approval_date: '2024-12-12'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 429000.0
+  variation_value: null
+  recipient_name: Deakin University
+  recipient_abn: '56721584203'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3220
+  total_value: null
+revisions:
+- ga_version_id: GA410911-V1
+  ga_id: GA410911
+  publish_date: '2025-08-27'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA151242
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Workforce Development
+  sub_program: Health Workforce Development
+  category: Public Health Services
+  go_id: GO2901
+  selection_process: One-off/Ad hoc
+  purpose: Health Workforce Development
+  approval_date: '2020-12-01'
+  publish_date: '2021-02-16'
+  start_date: '2021-02-15'
+  end_date: '2021-06-30'
+  value: 55000.0
+  variation_value: null
+  recipient_name: Australian Broadcasting Corporation
+  recipient_abn: '52429278345'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA151242-V1
+  ga_id: GA151242
+  publish_date: '2021-10-01'
+  value: null
+  reason: Change to End Date

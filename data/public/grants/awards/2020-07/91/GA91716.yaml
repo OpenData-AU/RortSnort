@@ -1,0 +1,35 @@
+award:
+  ga_id: GA91716
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Aged Care Peak Body Funding
+  sub_program: Dementia and Aged Care Services Fund (DACS)
+  category: Dementia
+  go_id: GO3338
+  selection_process: Closed Non-Competitive
+  purpose: Dementia and Aged Care Services Fund (DACS)
+  approval_date: '2020-06-15'
+  publish_date: '2020-07-08'
+  start_date: '2020-07-06'
+  end_date: '2022-06-30'
+  value: 919600.0
+  variation_value: 1420270.41
+  recipient_name: Federation of Ethnic Communities' Councils of Australia Inc
+  recipient_abn: '23684792947'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2339870.41
+revisions:
+- ga_version_id: GA91716-V1
+  ga_id: GA91716
+  publish_date: '2022-05-17'
+  value: 1420270.41
+  reason: Increase in funding
+- ga_version_id: GA91716-V2
+  ga_id: GA91716
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date

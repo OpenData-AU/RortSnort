@@ -1,0 +1,31 @@
+award:
+  ga_id: GA506456
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-28'
+  publish_date: '2025-09-18'
+  start_date: '2025-09-18'
+  end_date: '2026-11-30'
+  value: 169000.0
+  variation_value: 44072.85
+  recipient_name: Bennett Street Childcare Centre Proprietary Limited
+  recipient_abn: '56075542237'
+  recipient_suburb: Bondi
+  recipient_postcode: '2026'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 213072.85
+revisions:
+- ga_version_id: GA506456-V1
+  ga_id: GA506456
+  publish_date: '2026-01-22'
+  value: 44072.85
+  reason: Updates to Maximum Cap values

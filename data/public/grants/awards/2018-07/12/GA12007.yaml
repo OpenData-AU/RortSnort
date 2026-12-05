@@ -1,0 +1,38 @@
+award:
+  ga_id: GA12007
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied Health and Therapy Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 924783.62
+  variation_value: -296666.73
+  recipient_name: Mt. St. Vincent Nursing Home and Therapy Centre Inc.
+  recipient_abn: '33464288166'
+  recipient_suburb: ULVERSTONE
+  recipient_postcode: '7315'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 628116.89
+revisions:
+- ga_version_id: GA12007-V1
+  ga_id: GA12007
+  publish_date: '2019-03-19'
+  value: 13871.75
+  reason: Increase in funding
+- ga_version_id: GA12007-V2
+  ga_id: GA12007
+  publish_date: '2020-08-26'
+  value: -310538.48
+  reason: Decrease in funding

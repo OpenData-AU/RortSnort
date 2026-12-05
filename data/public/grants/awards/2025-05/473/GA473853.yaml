@@ -1,0 +1,55 @@
+award:
+  ga_id: GA473853
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - WA Undergraduate
+  category: Education Support
+  go_id: GO7331
+  selection_process: Demand Driven
+  purpose: Commonwealth Teaching Scholarships - Round 2
+  approval_date: '2025-05-15'
+  publish_date: '2025-05-20'
+  start_date: '2025-05-15'
+  end_date: '2038-12-31'
+  value: 2280000.0
+  variation_value: -160000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6000
+  total_value: 2120000.0
+revisions:
+- ga_version_id: GA473853-V1
+  ga_id: GA473853
+  publish_date: '2025-06-30'
+  value: -40000.0
+  reason: Withdrawal of CTS Recipient ID UG25-01872
+- ga_version_id: GA473853-V2
+  ga_id: GA473853
+  publish_date: '2025-10-02'
+  value: -40000.0
+  reason: Participant withdrawal
+- ga_version_id: GA473853-V3
+  ga_id: GA473853
+  publish_date: '2026-01-08'
+  value: 40000.0
+  reason: Grantee withdrawal and total award reduced.
+- ga_version_id: GA473853-V4
+  ga_id: GA473853
+  publish_date: '2026-06-24'
+  value: -40000.0
+  reason: Participant Withdrawal
+- ga_version_id: GA473853-V5
+  ga_id: GA473853
+  publish_date: '2026-08-12'
+  value: -40000.0
+  reason: Participant Withdrawal
+- ga_version_id: GA473853-V6
+  ga_id: GA473853
+  publish_date: '2026-09-09'
+  value: -40000.0
+  reason: Participant Withdrawal

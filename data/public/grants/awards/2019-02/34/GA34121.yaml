@@ -1,0 +1,43 @@
+award:
+  ga_id: GA34121
+  uuid: null
+  agency: National Blood Authority
+  program: National Blood Sector Research and Development Program
+  sub_program: Patient Blood Management Project Grant:Fibrinogen Replacement in Severe
+    Traumatic Haemorrhage (FEISTY II)
+  category: Medical Research
+  go_id: GO1155
+  selection_process: Targeted or Restricted Competitive
+  purpose: "This study aims to\r\n \r\n1) compare clinical endpoints in a non-inferiority
+    trial of Fibrinogen Concentrate vs cryoprecipitate in critical bleeding trauma
+    patients with low fibrinogen levels;\r\n \r\n2) expand the FEISTY Pilot Trial
+    to other Australian Major Trauma Centres;\r\n \r\n3) build on the success of the
+    original FEISTY Pilot Trial to perform a large multi-centre study with patient
+    centred clinically relevant endpoints; and\r\n4) consolidate the multi-disciplinary
+    research group established in the four Queensland Trauma Centres, and expand this
+    to include the other Major Trauma Centres in Australia and ultimately overseas."
+  approval_date: '2018-10-26'
+  publish_date: '2019-02-20'
+  start_date: '2019-01-18'
+  end_date: '2022-05-31'
+  value: 491345.8
+  variation_value: 75000.0
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: St Lucia
+  recipient_postcode: '4072'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 566345.8
+revisions:
+- ga_version_id: GA34121-V1
+  ga_id: GA34121
+  publish_date: '2023-04-26'
+  value: 75000.0
+  reason: expand project timeline & scope with additional funding
+- ga_version_id: GA34121-V2
+  ga_id: GA34121
+  publish_date: '2025-11-11'
+  value: null
+  reason: Extension to the project timeline due to recruitment delays.

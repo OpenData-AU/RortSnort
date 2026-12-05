@@ -1,0 +1,36 @@
+award:
+  ga_id: GA86257
+  uuid: null
+  agency: Department of Social Services
+  program: Temporary Viability Support
+  sub_program: Disability Employment Assistance - Temporary Viability Support (Crisis
+    Intervention)
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Temporary Viability Support
+  approval_date: '2020-04-24'
+  publish_date: '2020-06-25'
+  start_date: '2020-06-18'
+  end_date: '2021-03-31'
+  value: 108922.0
+  variation_value: null
+  recipient_name: Glen Industries
+  recipient_abn: '54002401550'
+  recipient_suburb: GLEN INNES
+  recipient_postcode: '2370'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA86257-V1
+  ga_id: GA86257
+  publish_date: '2021-04-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA86257-V2
+  ga_id: GA86257
+  publish_date: '2021-06-23'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA520400
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AC Viability Sppt Prog Mkt Adj Program
+  sub_program: AC Viability Sppt Prog Mkt Adj Program
+  category: Aged Care
+  go_id: GO7810
+  selection_process: Closed Non-Competitive
+  purpose: Aged Care Viability Support Programs - Market Adjustment Program
+  approval_date: '2025-11-07'
+  publish_date: '2025-12-04'
+  start_date: '2025-11-25'
+  end_date: '2026-01-30'
+  value: 1427800.0
+  variation_value: 2860000.0
+  recipient_name: Wintringham Limited
+  recipient_abn: '97007293478'
+  recipient_suburb: NORTH MELBOURNE
+  recipient_postcode: '3051'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4287800.0
+revisions:
+- ga_version_id: GA520400-V1
+  ga_id: GA520400
+  publish_date: '2026-02-11'
+  value: 2200000.0
+  reason: Change to End Date
+- ga_version_id: GA520400-V2
+  ga_id: GA520400
+  publish_date: '2026-08-05'
+  value: 660000.0
+  reason: Change to End Date

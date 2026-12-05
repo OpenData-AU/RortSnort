@@ -1,0 +1,48 @@
+award:
+  ga_id: GA256853
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-03-15'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-07-31'
+  value: 30145.5
+  variation_value: 83373.79
+  recipient_name: Victorian Elderly Chinese Welfare Society Inc.
+  recipient_abn: '70788144013'
+  recipient_suburb: WEST MELBOURNE
+  recipient_postcode: '3003'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 113519.29
+revisions:
+- ga_version_id: GA256853-V1
+  ga_id: GA256853
+  publish_date: '2023-03-20'
+  value: 31652.78
+  reason: Increase in funding
+- ga_version_id: GA256853-V2
+  ga_id: GA256853
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256853-V3
+  ga_id: GA256853
+  publish_date: '2023-12-04'
+  value: 6176.01
+  reason: Increase in funding
+- ga_version_id: GA256853-V4
+  ga_id: GA256853
+  publish_date: '2024-05-16'
+  value: 45545.0
+  reason: Change to End Date

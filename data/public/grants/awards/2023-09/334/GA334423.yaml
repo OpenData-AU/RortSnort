@@ -1,0 +1,52 @@
+award:
+  ga_id: GA334423
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Wine Tourism and Cellar Door
+  sub_program: Wine Tourism and Cellar Door
+  category: Rural Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Provide targeted assistance to help primary producers, their families and
+    communities manage adjustment pressures.
+  approval_date: '2023-07-17'
+  publish_date: '2023-09-05'
+  start_date: '2023-07-28'
+  end_date: '2024-06-30'
+  value: 10000000.0
+  variation_value: 30000000.0
+  recipient_name: Wine Australia
+  recipient_abn: '89636749924'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 40000000.0
+revisions:
+- ga_version_id: GA334423-V1
+  ga_id: GA334423
+  publish_date: '2024-07-31'
+  value: 10000000.0
+  reason: Minister Watt agreed for Dept to manage Deed of Variation to extend the
+    program for 1 year, and increase the funding value.
+- ga_version_id: GA334423-V2
+  ga_id: GA334423
+  publish_date: '2024-08-19'
+  value: -10000000.0
+  reason: Decrease in funding
+- ga_version_id: GA334423-V3
+  ga_id: GA334423
+  publish_date: '2025-08-05'
+  value: 30000000.0
+  reason: Additional funding and extension to the end date
+- ga_version_id: GA334423-V4
+  ga_id: GA334423
+  publish_date: '2025-10-03'
+  value: -30000000.0
+  reason: Decrease in funding
+- ga_version_id: GA334423-V5
+  ga_id: GA334423
+  publish_date: '2025-10-16'
+  value: 30000000.0
+  reason: Variation to correct funding and end date. V4 Published in error.

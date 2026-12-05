@@ -1,0 +1,37 @@
+award:
+  ga_id: GA516536
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-09-11'
+  publish_date: '2025-11-12'
+  start_date: '2025-10-30'
+  end_date: '2027-07-31'
+  value: 459934.01
+  variation_value: 17671.57
+  recipient_name: Respect Group Limited
+  recipient_abn: '74121263545'
+  recipient_suburb: DEVONPORT
+  recipient_postcode: '7310'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 477605.58
+revisions:
+- ga_version_id: GA516536-V1
+  ga_id: GA516536
+  publish_date: '2026-02-25'
+  value: 10144.4
+  reason: Increase in funding
+- ga_version_id: GA516536-V2
+  ga_id: GA516536
+  publish_date: '2026-11-26'
+  value: 7527.17
+  reason: Increase in funding

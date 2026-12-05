@@ -1,0 +1,40 @@
+award:
+  ga_id: GA1528
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The project will construct 7.8kms of walking tracks, between Cape Raoul
+    and Shipstern Bluff in the Tasman National Park, including lookouts and signage,
+    a gravel parking area, a new caretaker facility and upgrades to remarkable cave
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To provide a sustainable high quality bushwalking experience for all walkers
+    and achieve best practice environmental protection.
+  approval_date: '2017-04-26'
+  publish_date: '2018-02-14'
+  start_date: '2018-02-06'
+  end_date: '2020-04-20'
+  value: 1741775.0
+  variation_value: 2058225.0
+  recipient_name: Department of Primary Industries Parks Water and Environment
+  recipient_abn: '58259330901'
+  recipient_suburb: Glenorchy
+  recipient_postcode: '7010'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7184
+  total_value: 3800000.0
+revisions:
+- ga_version_id: GA1528-V1
+  ga_id: GA1528
+  publish_date: '2022-02-02'
+  value: null
+  reason: Correct end date (original end date should have been 6 January 2020 and
+    not 20 April 2020)
+- ga_version_id: GA1528-V2
+  ga_id: GA1528
+  publish_date: '2022-02-03'
+  value: 2058225.0
+  reason: Extend end date, increase funding and update Grant Activity

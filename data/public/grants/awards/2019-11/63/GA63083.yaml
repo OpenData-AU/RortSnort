@@ -1,0 +1,30 @@
+award:
+  ga_id: GA63083
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Day Therapy Centres
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2019-09-19'
+  publish_date: '2019-11-21'
+  start_date: '2019-11-01'
+  end_date: '2021-06-30'
+  value: 247945.17
+  variation_value: -4447.23
+  recipient_name: Rocky Bay Incorporated
+  recipient_abn: '66028387386'
+  recipient_suburb: MOSMAN PARK
+  recipient_postcode: '6012'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 243497.94
+revisions:
+- ga_version_id: GA63083-V1
+  ga_id: GA63083
+  publish_date: '2020-01-15'
+  value: -4447.23
+  reason: Decrease in funding

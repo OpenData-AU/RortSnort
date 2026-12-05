@@ -1,0 +1,35 @@
+award:
+  ga_id: GA23189
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: New Directions - Expansion
+  sub_program: New Directions - Expansion
+  category: Indigenous Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: New Directions - Expansion
+  approval_date: '2017-12-12'
+  publish_date: '2018-10-17'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 545006.0
+  variation_value: -145006.0
+  recipient_name: Northern Territory of Australia
+  recipient_abn: '84085734992'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 400000.0
+revisions:
+- ga_version_id: GA23189-V1
+  ga_id: GA23189
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA23189-V2
+  ga_id: GA23189
+  publish_date: '2018-11-21'
+  value: -145006.0
+  reason: Decrease in funding

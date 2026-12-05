@@ -1,0 +1,36 @@
+award:
+  ga_id: GA506833
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO7846
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2025-08-25'
+  publish_date: '2025-09-26'
+  start_date: '2025-09-22'
+  end_date: '2028-06-30'
+  value: 8497743.89
+  variation_value: 640392.23
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9138136.120000001
+revisions:
+- ga_version_id: GA506833-V1
+  ga_id: GA506833
+  publish_date: '2026-05-20'
+  value: 594000.0
+  reason: Increase in funding
+- ga_version_id: GA506833-V2
+  ga_id: GA506833
+  publish_date: '2026-08-11'
+  value: 46392.23
+  reason: Increase in funding

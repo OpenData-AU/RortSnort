@@ -1,0 +1,63 @@
+award:
+  ga_id: GA15596
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 56728.0
+  variation_value: 165459.94
+  recipient_name: Shire of Narrogin
+  recipient_abn: '46564581944'
+  recipient_suburb: NARROGIN
+  recipient_postcode: '6312'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 222187.94
+revisions:
+- ga_version_id: GA15596-V1
+  ga_id: GA15596
+  publish_date: '2019-02-26'
+  value: 850.92
+  reason: Increase in funding
+- ga_version_id: GA15596-V2
+  ga_id: GA15596
+  publish_date: '2020-08-26'
+  value: 60255.29
+  reason: Change to End Date
+- ga_version_id: GA15596-V3
+  ga_id: GA15596
+  publish_date: '2022-04-13'
+  value: 30616.29
+  reason: Increase in funding
+- ga_version_id: GA15596-V4
+  ga_id: GA15596
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15596-V5
+  ga_id: GA15596
+  publish_date: '2023-03-20'
+  value: 32147.11
+  reason: Increase in funding
+- ga_version_id: GA15596-V6
+  ga_id: GA15596
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15596-V7
+  ga_id: GA15596
+  publish_date: '2024-09-13'
+  value: 41590.33
+  reason: Change to End Date

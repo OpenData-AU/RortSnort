@@ -1,0 +1,53 @@
+award:
+  ga_id: GA8769
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-03-29'
+  publish_date: '2018-07-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 2489555.41
+  variation_value: 5393307.13
+  recipient_name: Oak Tasmania
+  recipient_abn: '44055920306'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7882862.54
+revisions:
+- ga_version_id: GA8769-V1
+  ga_id: GA8769
+  publish_date: '2019-01-14'
+  value: 2103348.08
+  reason: Increase in funding
+- ga_version_id: GA8769-V2
+  ga_id: GA8769
+  publish_date: '2019-01-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA8769-V3
+  ga_id: GA8769
+  publish_date: '2020-08-26'
+  value: 3296904.63
+  reason: Change to End Date
+- ga_version_id: GA8769-V4
+  ga_id: GA8769
+  publish_date: '2020-12-09'
+  value: 51406.83
+  reason: Increase in funding
+- ga_version_id: GA8769-V5
+  ga_id: GA8769
+  publish_date: '2021-03-30'
+  value: -58352.41
+  reason: Decrease in funding

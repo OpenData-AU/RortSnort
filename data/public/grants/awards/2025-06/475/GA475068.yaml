@@ -1,0 +1,31 @@
+award:
+  ga_id: GA475068
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-20'
+  publish_date: '2025-06-04'
+  start_date: '2025-05-30'
+  end_date: '2026-11-30'
+  value: 676078.82
+  variation_value: 131000.0
+  recipient_name: Happy Hearts Child Care and Kindergarten
+  recipient_abn: '95639812356'
+  recipient_suburb: Rochedale
+  recipient_postcode: '4123'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 807078.82
+revisions:
+- ga_version_id: GA475068-V1
+  ga_id: GA475068
+  publish_date: '2026-10-08'
+  value: 131000.0
+  reason: Updates to Maximum Cap values

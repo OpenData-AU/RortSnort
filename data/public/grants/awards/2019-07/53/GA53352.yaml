@@ -1,0 +1,30 @@
+award:
+  ga_id: GA53352
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cancer Controls
+  sub_program: Cancer Support, Prevention and Management
+  category: Cancer
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Cancer Controls
+  approval_date: '2019-06-05'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 7634000.0
+  variation_value: null
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: ASHFIELD
+  recipient_postcode: '2131'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA53352-V1
+  ga_id: GA53352
+  publish_date: '2020-05-25'
+  value: null
+  reason: Change to End Date

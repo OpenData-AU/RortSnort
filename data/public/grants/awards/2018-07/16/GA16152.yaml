@@ -1,0 +1,48 @@
+award:
+  ga_id: GA16152
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 123411.64
+  variation_value: 35052.88000000001
+  recipient_name: Dungog and District Neighbourcare Incorporated
+  recipient_abn: '92285087660'
+  recipient_suburb: DUNGOG
+  recipient_postcode: '2420'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 158464.52000000002
+revisions:
+- ga_version_id: GA16152-V1
+  ga_id: GA16152
+  publish_date: '2019-05-13'
+  value: 1851.17
+  reason: Increase in funding
+- ga_version_id: GA16152-V2
+  ga_id: GA16152
+  publish_date: '2020-08-26'
+  value: 131085.29
+  reason: Change to End Date
+- ga_version_id: GA16152-V3
+  ga_id: GA16152
+  publish_date: '2020-11-24'
+  value: 2.2
+  reason: Increase in funding
+- ga_version_id: GA16152-V4
+  ga_id: GA16152
+  publish_date: '2020-11-25'
+  value: -97885.78
+  reason: Decrease in funding

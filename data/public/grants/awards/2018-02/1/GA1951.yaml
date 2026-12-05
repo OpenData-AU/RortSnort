@@ -1,0 +1,53 @@
+award:
+  ga_id: GA1951
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Inference and resilient control of complex cyber-physical networks
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to establish a fundamental framework to efficiently analyse
+    and control critical, modern infrastructure networks such as power grids and the
+    Internet. The project expects to bridge the gap between cyber-physical network
+    theory and network resilience engineering through developing a body of knowledge
+    about cyber-physical systems, security analysis and emergence of network behaviours.
+    The project will develop design methodologies to improve the resilience of these
+    networks against internal faults and external attacks. This should improve the
+    robustness and invulnerability of Australian power grids and the Internet against
+    random failures and malicious cyber-physical attacks.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 367446.0
+  variation_value: null
+  recipient_name: RMIT University
+  recipient_abn: '49781030034'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA1951-V1
+  ga_id: GA1951
+  publish_date: '2020-06-09'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA1951-V2
+  ga_id: GA1951
+  publish_date: '2020-07-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA1951-V3
+  ga_id: GA1951
+  publish_date: '2021-07-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA1951-V4
+  ga_id: GA1951
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,63 @@
+award:
+  ga_id: GA12759
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 82896.66
+  variation_value: 347350.19
+  recipient_name: Uralla Shire Council
+  recipient_abn: '55868272018'
+  recipient_suburb: URALLA
+  recipient_postcode: '2358'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 430246.85
+revisions:
+- ga_version_id: GA12759-V1
+  ga_id: GA12759
+  publish_date: '2018-11-21'
+  value: 26782.66
+  reason: Increase in funding
+- ga_version_id: GA12759-V2
+  ga_id: GA12759
+  publish_date: '2019-03-19'
+  value: 1645.2
+  reason: Increase in funding
+- ga_version_id: GA12759-V3
+  ga_id: GA12759
+  publish_date: '2020-08-26'
+  value: 211241.17
+  reason: Change to End Date
+- ga_version_id: GA12759-V4
+  ga_id: GA12759
+  publish_date: '2022-03-11'
+  value: 107681.16
+  reason: Increase in funding
+- ga_version_id: GA12759-V5
+  ga_id: GA12759
+  publish_date: '2022-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12759-V6
+  ga_id: GA12759
+  publish_date: '2023-05-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12759-V7
+  ga_id: GA12759
+  publish_date: '2024-09-02'
+  value: null
+  reason: Change to End Date

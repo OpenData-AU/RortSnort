@@ -1,0 +1,31 @@
+award:
+  ga_id: GA506846
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Charles Darwin Uni new Medical School NT
+  sub_program: Charles Darwin Uni new Medical School NT
+  category: Public Health Services
+  go_id: GO7501
+  selection_process: Closed Non-Competitive
+  purpose: Charles Darwin University to undertake preliminary work to explore the
+    establishment of a new medical school in the Northern Territory
+  approval_date: '2025-06-10'
+  publish_date: '2025-09-26'
+  start_date: '2025-09-15'
+  end_date: '2026-06-30'
+  value: 1000000.0
+  variation_value: null
+  recipient_name: Charles Darwin University
+  recipient_abn: '54093513649'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA506846-V1
+  ga_id: GA506846
+  publish_date: '2026-07-09'
+  value: null
+  reason: Change to End Date

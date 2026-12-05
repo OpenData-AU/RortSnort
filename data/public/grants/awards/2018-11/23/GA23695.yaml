@@ -1,0 +1,37 @@
+award:
+  ga_id: GA23695
+  uuid: null
+  agency: National Disability Insurance Agency (NDIA)
+  program: Local Area Coordination Services - NSW
+  sub_program: Local Area Coordination Services - NSW
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Helps people with disability between the ages of 7 and 65 years live valued,
+    quality and contributing lives by helping them engage with the NDIS, access information
+    and through practical means build relationships and connections within the community.
+  approval_date: '2018-06-06'
+  publish_date: '2018-11-01'
+  start_date: '2018-06-13'
+  end_date: '2019-06-30'
+  value: 39599986.17
+  variation_value: null
+  recipient_name: Uniting (NSW.ACT)
+  recipient_abn: '78722539923'
+  recipient_suburb: NORTH PARRAMATTA
+  recipient_postcode: '2151'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA23695-V1
+  ga_id: GA23695
+  publish_date: '2019-05-24'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA23695-V2
+  ga_id: GA23695
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA345209
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Spt Prog Ext Grant
+  sub_program: COVID-19 Aged Care Support Program Extension Grant
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-10-19'
+  publish_date: '2023-11-20'
+  start_date: '2023-11-16'
+  end_date: '2024-01-31'
+  value: 2708287.04
+  variation_value: 329284.98
+  recipient_name: The Frank Whiddon Masonic Homes of New South Wales
+  recipient_abn: '49082385091'
+  recipient_suburb: GLENFIELD
+  recipient_postcode: '2167'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3037572.02
+revisions:
+- ga_version_id: GA345209-V1
+  ga_id: GA345209
+  publish_date: '2024-03-28'
+  value: 329284.98
+  reason: Increase in funding
+- ga_version_id: GA345209-V2
+  ga_id: GA345209
+  publish_date: '2024-09-20'
+  value: null
+  reason: Change to End Date

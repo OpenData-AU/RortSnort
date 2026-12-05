@@ -1,0 +1,63 @@
+award:
+  ga_id: GA11410
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1488048.14
+  variation_value: 3251139.27
+  recipient_name: 'Avivo: Live Life Inc.'
+  recipient_abn: '21515661040'
+  recipient_suburb: OSBORNE PARK
+  recipient_postcode: '6017'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4739187.41
+revisions:
+- ga_version_id: GA11410-V1
+  ga_id: GA11410
+  publish_date: '2019-05-13'
+  value: 22320.72
+  reason: Increase in funding
+- ga_version_id: GA11410-V2
+  ga_id: GA11410
+  publish_date: '2020-08-26'
+  value: 1948122.83
+  reason: Change to End Date
+- ga_version_id: GA11410-V3
+  ga_id: GA11410
+  publish_date: '2020-10-26'
+  value: 68007.91
+  reason: Increase in funding
+- ga_version_id: GA11410-V4
+  ga_id: GA11410
+  publish_date: '2022-05-26'
+  value: 1060235.96
+  reason: Increase in funding
+- ga_version_id: GA11410-V5
+  ga_id: GA11410
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA11410-V6
+  ga_id: GA11410
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA11410-V7
+  ga_id: GA11410
+  publish_date: '2024-09-13'
+  value: 152451.85
+  reason: Change to End Date

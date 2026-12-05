@@ -1,0 +1,31 @@
+award:
+  ga_id: GA410506
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2024-12-06'
+  publish_date: '2025-01-03'
+  start_date: '2024-12-07'
+  end_date: '2026-11-30'
+  value: 516187.68
+  variation_value: null
+  recipient_name: North Shore Childcare Proprietary Limited
+  recipient_abn: '67167219712'
+  recipient_suburb: Varsity Lakes
+  recipient_postcode: '4227'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA410506-V1
+  ga_id: GA410506
+  publish_date: '2025-01-03'
+  value: null
+  reason: Updated incorrect start date

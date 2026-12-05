@@ -1,0 +1,36 @@
+award:
+  ga_id: GA400690
+  uuid: null
+  agency: Department of Social Services
+  program: Inclusive Communities Grants
+  sub_program: Strong and Resilient Communities - Inclusive Communities Grants
+  category: Community Development
+  go_id: GO6638
+  selection_process: Open Competitive
+  purpose: Inclusive Communities grants aim to improve the social and economic participation
+    of vulnerable and disadvantaged individuals.
+  approval_date: '2024-07-25'
+  publish_date: '2024-10-31'
+  start_date: '2024-10-23'
+  end_date: '2026-06-30'
+  value: 396000.0
+  variation_value: 8949.6
+  recipient_name: School Food Matters Inc
+  recipient_abn: '46684486304'
+  recipient_suburb: SANDY BAY
+  recipient_postcode: '7005'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 404949.6
+revisions:
+- ga_version_id: GA400690-V1
+  ga_id: GA400690
+  publish_date: '2025-01-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA400690-V2
+  ga_id: GA400690
+  publish_date: '2025-08-15'
+  value: 8949.6
+  reason: Increase in funding

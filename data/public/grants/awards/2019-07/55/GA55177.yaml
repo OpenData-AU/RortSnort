@@ -1,0 +1,40 @@
+award:
+  ga_id: GA55177
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 54067.29
+  variation_value: 113160.87
+  recipient_name: Melton City Council
+  recipient_abn: '22862073889'
+  recipient_suburb: MELTON
+  recipient_postcode: '3337'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 167228.16
+revisions:
+- ga_version_id: GA55177-V1
+  ga_id: GA55177
+  publish_date: '2019-11-18'
+  value: 811.01
+  reason: Increase in funding
+- ga_version_id: GA55177-V2
+  ga_id: GA55177
+  publish_date: '2020-04-20'
+  value: 112349.86
+  reason: Increase in funding
+- ga_version_id: GA55177-V3
+  ga_id: GA55177
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA248221
+  uuid: null
+  agency: Department of Home Affairs
+  program: Settlement Engagement and Transition Support - Client Services
+  sub_program: Settlement Engagement and Transition Support - Client Services
+  category: Settlement Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To deliver services which assist eligible clients to become self reliant
+    and participate equitably in Australian society as soon as possible after arrival.
+  approval_date: '2018-10-02'
+  publish_date: '2022-06-16'
+  start_date: '2022-05-20'
+  end_date: '2022-06-30'
+  value: 1469175.8
+  variation_value: 80869.58
+  recipient_name: Multicultural Community Services Geelong Inc.
+  recipient_abn: '71355229834'
+  recipient_suburb: NORTH GEELONG
+  recipient_postcode: '3215'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1550045.3800000001
+revisions:
+- ga_version_id: GA248221-V1
+  ga_id: GA248221
+  publish_date: '2022-06-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA248221-V2
+  ga_id: GA248221
+  publish_date: '2023-10-10'
+  value: 80869.58
+  reason: Increase in funding

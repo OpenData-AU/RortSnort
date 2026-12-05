@@ -1,0 +1,30 @@
+award:
+  ga_id: GA524118
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPT - College Led Training
+  sub_program: AGPT - College Led Training
+  category: Public Health Services
+  go_id: GO7756
+  selection_process: Closed Non-Competitive
+  purpose: AGPT - College Led Training
+  approval_date: '2025-08-28'
+  publish_date: '2026-01-07'
+  start_date: '2026-01-01'
+  end_date: '2030-12-30'
+  value: 331687345.0
+  variation_value: 15598517.0
+  recipient_name: Australian College of Rural and Remote Medicine Limited
+  recipient_abn: '12078081848'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 347285862.0
+revisions:
+- ga_version_id: GA524118-V1
+  ga_id: GA524118
+  publish_date: '2026-05-27'
+  value: 15598517.0
+  reason: Change to End Date

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA99824
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 171594.63
+  variation_value: 91517.13999999998
+  recipient_name: Lady Gowrie Child Centre Inc - Melbourne
+  recipient_abn: '27625198252'
+  recipient_suburb: Carlton North
+  recipient_postcode: '3054'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3013
+  total_value: 263111.77
+revisions:
+- ga_version_id: GA99824-V1
+  ga_id: GA99824
+  publish_date: '2020-09-01'
+  value: 22879.28
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA99824-V2
+  ga_id: GA99824
+  publish_date: '2020-09-13'
+  value: 114396.42
+  reason: Additional support payment eligibility
+- ga_version_id: GA99824-V3
+  ga_id: GA99824
+  publish_date: '2020-09-29'
+  value: 22879.29
+  reason: Two Week Extension Victoria
+- ga_version_id: GA99824-V4
+  ga_id: GA99824
+  publish_date: '2021-10-07'
+  value: -68637.85
+  reason: Change in Service Eligibility

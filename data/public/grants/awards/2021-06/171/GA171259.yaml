@@ -1,0 +1,52 @@
+award:
+  ga_id: GA171259
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Social and Community Participation Stream Grant Round 2020-21
+  sub_program: Social and Community Participation Stream 2020-21
+  category: Services for People with Disabilities
+  go_id: GO4480
+  selection_process: Open Competitive
+  purpose: The purpose of the Social and Community Participation Stream is to build
+    the capacity of the community for people with disability to participate in and
+    contribute to community life across Australia.
+  approval_date: '2021-03-08'
+  publish_date: '2021-06-15'
+  start_date: '2021-06-11'
+  end_date: '2022-06-09'
+  value: 360066.3
+  variation_value: 129174.46999999999
+  recipient_name: Football West Limited
+  recipient_abn: '25109919324'
+  recipient_suburb: WEST PERTH
+  recipient_postcode: '6005'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 489240.76999999996
+revisions:
+- ga_version_id: GA171259-V1
+  ga_id: GA171259
+  publish_date: '2022-02-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA171259-V2
+  ga_id: GA171259
+  publish_date: '2022-11-01'
+  value: 344300.0
+  reason: Increase in funding
+- ga_version_id: GA171259-V3
+  ga_id: GA171259
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA171259-V4
+  ga_id: GA171259
+  publish_date: '2023-02-23'
+  value: 4820.2
+  reason: Increase in funding
+- ga_version_id: GA171259-V5
+  ga_id: GA171259
+  publish_date: '2023-03-30'
+  value: -219945.73
+  reason: Decrease in funding

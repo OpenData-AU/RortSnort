@@ -1,0 +1,31 @@
+award:
+  ga_id: GA67995
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO2895
+  selection_process: Open Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia
+  approval_date: '2019-10-30'
+  publish_date: '2020-01-02'
+  start_date: '2019-12-23'
+  end_date: '2023-12-31'
+  value: 1864500.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA67995-V1
+  ga_id: GA67995
+  publish_date: '2021-04-13'
+  value: null
+  reason: Change to End Date

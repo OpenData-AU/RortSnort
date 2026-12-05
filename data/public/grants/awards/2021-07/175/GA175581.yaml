@@ -1,0 +1,35 @@
+award:
+  ga_id: GA175581
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian Men's Sheds Association
+  sub_program: Men's Health - Social Determinants
+  category: Public Health Services
+  go_id: GO2245
+  selection_process: Targeted or Restricted Competitive
+  purpose: Australian Men's Sheds Association
+  approval_date: '2021-04-29'
+  publish_date: '2021-07-02'
+  start_date: '2021-06-30'
+  end_date: '2024-06-28'
+  value: 247500.0
+  variation_value: 220000.0
+  recipient_name: Australian Men's Shed Association
+  recipient_abn: '84144866277'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 467500.0
+revisions:
+- ga_version_id: GA175581-V1
+  ga_id: GA175581
+  publish_date: '2022-07-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA175581-V2
+  ga_id: GA175581
+  publish_date: '2024-09-15'
+  value: 220000.0
+  reason: Change to End Date

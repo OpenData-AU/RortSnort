@@ -1,0 +1,37 @@
+award:
+  ga_id: GA331860
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Lachlan Fish Protection Screens Project
+  sub_program: Lachlan Fish Protection Screens Project
+  category: Natural Resources - Conservation and Protection
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To deliver water for the environment in the Murray-Darling Basin. The delivery
+    of environmental water is used to help keep rivers healthy so they can continue
+    to sustain healthy communities.
+  approval_date: '2023-04-17'
+  publish_date: '2023-08-18'
+  start_date: '2023-08-04'
+  end_date: '2025-06-30'
+  value: 1092563.0
+  variation_value: 401829.0
+  recipient_name: Department of Regional NSW
+  recipient_abn: '19948325463'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1494392.0
+revisions:
+- ga_version_id: GA331860-V1
+  ga_id: GA331860
+  publish_date: '2024-08-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA331860-V2
+  ga_id: GA331860
+  publish_date: '2026-03-03'
+  value: 401829.0
+  reason: Change to End Date

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA76019
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-04-29'
+  start_date: '2020-04-24'
+  end_date: '2020-10-31'
+  value: 396000.0
+  variation_value: null
+  recipient_name: Oak Tasmania
+  recipient_abn: '44055920306'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA76019-V1
+  ga_id: GA76019
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

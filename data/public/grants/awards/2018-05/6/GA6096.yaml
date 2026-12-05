@@ -1,0 +1,32 @@
+award:
+  ga_id: GA6096
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Behaviour/Specialist Intervention
+  sub_program: Behaviour/Specialist Intervention
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These include the range of services relating to supporting people with
+    challenging behaviours and include intensive intervention support, training and
+    education in positive behaviour support and consultancy services for other professionals.
+  approval_date: '2018-01-16'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 18876.0
+  variation_value: 33699.85
+  recipient_name: Acquired Brain Injury Service NSW Inc
+  recipient_abn: '57826171639'
+  recipient_suburb: AUBURN
+  recipient_postcode: '2144'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 52575.85
+revisions:
+- ga_version_id: GA6096-V1
+  ga_id: GA6096
+  publish_date: '2020-08-26'
+  value: 33699.85
+  reason: Change to End Date

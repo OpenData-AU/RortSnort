@@ -1,0 +1,45 @@
+award:
+  ga_id: GA199902
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-09-29'
+  publish_date: '2021-11-01'
+  start_date: '2021-10-26'
+  end_date: '2022-12-31'
+  value: 36385.51
+  variation_value: 128967.1
+  recipient_name: Distinctive Options
+  recipient_abn: '89090842470'
+  recipient_suburb: SUNBURY
+  recipient_postcode: '3429'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 165352.61000000002
+revisions:
+- ga_version_id: GA199902-V1
+  ga_id: GA199902
+  publish_date: '2022-05-27'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA199902-V2
+  ga_id: GA199902
+  publish_date: '2022-11-01'
+  value: 5341.16
+  reason: Increase in funding
+- ga_version_id: GA199902-V3
+  ga_id: GA199902
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA199902-V4
+  ga_id: GA199902
+  publish_date: '2023-10-16'
+  value: 123625.94
+  reason: Increase in funding

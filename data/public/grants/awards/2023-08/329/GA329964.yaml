@@ -1,0 +1,45 @@
+award:
+  ga_id: GA329964
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Rural Generalist Pathway
+  sub_program: National Rural Generalist Pathway
+  category: Public Health Services
+  go_id: GO6262
+  selection_process: Closed Non-Competitive
+  purpose: National Rural Generalist Pathway
+  approval_date: '2023-05-31'
+  publish_date: '2023-08-02'
+  start_date: '2023-07-31'
+  end_date: '2026-06-30'
+  value: 2403000.0
+  variation_value: 1359420.77
+  recipient_name: State of Tasmania acting through the DoHAC
+  recipient_abn: '11255872006'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3762420.77
+revisions:
+- ga_version_id: GA329964-V1
+  ga_id: GA329964
+  publish_date: '2024-09-20'
+  value: 28035.0
+  reason: Increase in funding
+- ga_version_id: GA329964-V2
+  ga_id: GA329964
+  publish_date: '2024-11-20'
+  value: 55379.54
+  reason: Increase in funding
+- ga_version_id: GA329964-V3
+  ga_id: GA329964
+  publish_date: '2025-06-05'
+  value: 17984.26
+  reason: Increase in funding
+- ga_version_id: GA329964-V4
+  ga_id: GA329964
+  publish_date: '2026-07-02'
+  value: 1258021.97
+  reason: Change to End Date

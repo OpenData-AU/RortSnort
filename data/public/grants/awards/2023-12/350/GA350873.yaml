@@ -1,0 +1,44 @@
+award:
+  ga_id: GA350873
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Mathematics to underpin and drive novel inertial microfluidic technologies
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: Particles suspended in flow through microfluidic ducts migrate under inertial
+    and drag forcing to different regions in the cross-section depending on particle
+    size, duct geometry and control parameters, enabling isolation of, for example,
+    cancer cells/microplastics from a blood/water sample. Device design needs mathematical
+    models yielding understanding of the particle dynamics, and tools for determining
+    geometry and control parameters. Particle boundary conditions strongly influence
+    the inertial lift and drag forces that drive particle motion. This project will
+    develop these mathematical tools for boundary conditions applicable to both passive
+    and active particles, so driving development of novel devices for existing and
+    new applications.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 454573.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA350873-V1
+  ga_id: GA350873
+  publish_date: '2025-05-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA350873-V2
+  ga_id: GA350873
+  publish_date: '2025-07-02'
+  value: null
+  reason: Variation to Grant

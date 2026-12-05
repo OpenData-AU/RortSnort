@@ -1,0 +1,35 @@
+award:
+  ga_id: GA19205
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Accelerated Research
+  sub_program: Accelerated Research
+  category: Medical Research
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Accelerated Research
+  approval_date: '2018-02-27'
+  publish_date: '2018-08-29'
+  start_date: '2018-07-26'
+  end_date: '2022-06-30'
+  value: 2200000.0
+  variation_value: null
+  recipient_name: Epilepsy Foundation
+  recipient_abn: '75967571784'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA19205-V1
+  ga_id: GA19205
+  publish_date: '2019-04-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA19205-V2
+  ga_id: GA19205
+  publish_date: '2019-05-08'
+  value: null
+  reason: Decrease in funding

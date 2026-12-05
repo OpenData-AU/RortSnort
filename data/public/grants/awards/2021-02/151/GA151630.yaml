@@ -1,0 +1,30 @@
+award:
+  ga_id: GA151630
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Add Allied Health for Aged Care COVID-19
+  sub_program: Access to Allied Health for Aged Care COVID-19
+  category: Aged Care
+  go_id: GO4598
+  selection_process: Closed Non-Competitive
+  purpose: Access to Allied Health for Aged Care COVID-19
+  approval_date: '2020-12-21'
+  publish_date: '2021-02-18'
+  start_date: '2021-02-10'
+  end_date: '2021-12-31'
+  value: 199831.5
+  variation_value: null
+  recipient_name: Western Victoria Primary Health Network Limited
+  recipient_abn: '87061300918'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA151630-V1
+  ga_id: GA151630
+  publish_date: '2022-04-21'
+  value: null
+  reason: Change to End Date

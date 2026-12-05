@@ -1,0 +1,48 @@
+award:
+  ga_id: GA96326
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 3881.79
+  variation_value: 6900.96
+  recipient_name: Churchill North Primary School
+  recipient_abn: '96199656870'
+  recipient_suburb: Churchill
+  recipient_postcode: '3842'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3842
+  total_value: 10782.75
+revisions:
+- ga_version_id: GA96326-V1
+  ga_id: GA96326
+  publish_date: '2020-09-07'
+  value: 1552.72
+  reason: Additional support payment eligibility
+- ga_version_id: GA96326-V2
+  ga_id: GA96326
+  publish_date: '2020-09-29'
+  value: 517.57
+  reason: Two Week Extension Victoria
+- ga_version_id: GA96326-V3
+  ga_id: GA96326
+  publish_date: '2020-10-16'
+  value: 3450.48
+  reason: Low Charged Hours
+- ga_version_id: GA96326-V4
+  ga_id: GA96326
+  publish_date: '2020-10-16'
+  value: 1380.19
+  reason: OSHC Extension

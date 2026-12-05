@@ -1,0 +1,30 @@
+award:
+  ga_id: GA227707
+  uuid: null
+  agency: Department of Social Services
+  program: Autism Education and Support - Workshops
+  sub_program: Helping Children with Autism Workshops
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Workshops
+  approval_date: '2022-01-21'
+  publish_date: '2022-04-08'
+  start_date: '2022-04-05'
+  end_date: '2022-12-31'
+  value: 134090.0
+  variation_value: 220.0
+  recipient_name: Autism Queensland Limited
+  recipient_abn: '79253351418'
+  recipient_suburb: SUNNYBANK HILLS
+  recipient_postcode: '4109'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 134310.0
+revisions:
+- ga_version_id: GA227707-V1
+  ga_id: GA227707
+  publish_date: '2023-02-23'
+  value: 220.0
+  reason: Increase in funding

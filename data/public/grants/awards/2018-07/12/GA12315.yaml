@@ -1,0 +1,63 @@
+award:
+  ga_id: GA12315
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 67390.99
+  variation_value: 119815.34
+  recipient_name: Lyell McEwin Volunteer Association Incorporated
+  recipient_abn: '55911334857'
+  recipient_suburb: ELIZABETH VALE
+  recipient_postcode: '5112'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 187206.33000000002
+revisions:
+- ga_version_id: GA12315-V1
+  ga_id: GA12315
+  publish_date: '2019-03-19'
+  value: 1010.86
+  reason: Increase in funding
+- ga_version_id: GA12315-V2
+  ga_id: GA12315
+  publish_date: '2020-08-26'
+  value: 71581.31
+  reason: Change to End Date
+- ga_version_id: GA12315-V3
+  ga_id: GA12315
+  publish_date: '2021-10-12'
+  value: 3581.53
+  reason: Increase in funding
+- ga_version_id: GA12315-V4
+  ga_id: GA12315
+  publish_date: '2022-03-11'
+  value: 43641.64
+  reason: Increase in funding
+- ga_version_id: GA12315-V5
+  ga_id: GA12315
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12315-V6
+  ga_id: GA12315
+  publish_date: '2023-01-30'
+  value: 47948.67
+  reason: Increase in funding
+- ga_version_id: GA12315-V7
+  ga_id: GA12315
+  publish_date: '2023-04-20'
+  value: -47948.67
+  reason: Decrease in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA51101
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-05-17'
+  publish_date: '2019-06-20'
+  start_date: '2019-06-14'
+  end_date: '2020-06-30'
+  value: 144361.21
+  variation_value: 136844.66
+  recipient_name: Nightlife Disability Services Inc
+  recipient_abn: '45529705877'
+  recipient_suburb: MOORABBIN
+  recipient_postcode: '3189'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 281205.87
+revisions:
+- ga_version_id: GA51101-V1
+  ga_id: GA51101
+  publish_date: '2020-04-29'
+  value: 136844.66
+  reason: Increase in funding
+- ga_version_id: GA51101-V2
+  ga_id: GA51101
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

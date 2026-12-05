@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32579
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-10'
+  end_date: '2021-06-30'
+  value: 140000.0
+  variation_value: 160711.65
+  recipient_name: Northern Health
+  recipient_abn: '42986169981'
+  recipient_suburb: EPPING
+  recipient_postcode: '3076'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 300711.65
+revisions:
+- ga_version_id: GA32579-V1
+  ga_id: GA32579
+  publish_date: '2019-02-26'
+  value: 3230.77
+  reason: Increase in funding
+- ga_version_id: GA32579-V2
+  ga_id: GA32579
+  publish_date: '2020-08-26'
+  value: 28646.15
+  reason: Increase in funding
+- ga_version_id: GA32579-V3
+  ga_id: GA32579
+  publish_date: '2021-04-12'
+  value: 58834.73
+  reason: Increase in funding
+- ga_version_id: GA32579-V4
+  ga_id: GA32579
+  publish_date: '2021-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32579-V5
+  ga_id: GA32579
+  publish_date: '2022-05-03'
+  value: 70000.0
+  reason: Increase in funding
+- ga_version_id: GA32579-V6
+  ga_id: GA32579
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date

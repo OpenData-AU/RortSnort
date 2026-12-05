@@ -1,0 +1,49 @@
+award:
+  ga_id: GA69005
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: A Multi-Optrode Array for Closed-Loop Bionics
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: We will design, implement and characterise a disruptive multi-channel optrode
+    array (MOA) to record and stimulate excitable living tissue. The MOA will be a
+    combination of individual optical electrodes (optrodes) that either comprise a
+    new class of liquid crystals, used to passively sense extracellular biopotentials,
+    or microphotovoltaic cells that will be used for electrical stimulation of excitable
+    tissue. By employing light for communication with optrodes, this new approach
+    alleviates many of the wiring, packaging and encapsulation issues associated with
+    existing devices. Computational modelling and in vitro testing in cardiac tissue
+    and retinal neurons will demonstrate the utility of the MOA to sense and control
+    electrical activity.
+  approval_date: '2020-01-06'
+  publish_date: '2020-01-10'
+  start_date: '2020-01-06'
+  end_date: '2022-12-31'
+  value: 494925.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA69005-V1
+  ga_id: GA69005
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA69005-V2
+  ga_id: GA69005
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA69005-V3
+  ga_id: GA69005
+  publish_date: '2023-05-30'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA53262
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied Health and Therapy Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 170103.43
+  variation_value: 477148.7
+  recipient_name: Stawell Regional Health
+  recipient_abn: '50467753315'
+  recipient_suburb: STAWELL
+  recipient_postcode: '3380'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 647252.13
+revisions:
+- ga_version_id: GA53262-V1
+  ga_id: GA53262
+  publish_date: '2019-11-18'
+  value: 2551.55
+  reason: Increase in funding
+- ga_version_id: GA53262-V2
+  ga_id: GA53262
+  publish_date: '2020-02-25'
+  value: 39750.0
+  reason: Increase in funding
+- ga_version_id: GA53262-V3
+  ga_id: GA53262
+  publish_date: '2020-04-20'
+  value: 434847.15
+  reason: Increase in funding
+- ga_version_id: GA53262-V4
+  ga_id: GA53262
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date

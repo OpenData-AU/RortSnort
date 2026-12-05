@@ -1,0 +1,30 @@
+award:
+  ga_id: GA189666
+  uuid: null
+  agency: Department of Defence
+  program: New Air Combat Capability (NACC)
+  sub_program: New Air Combat Capability (NACC)
+  category: Defence
+  go_id: GO601
+  selection_process: Open Competitive
+  purpose: Advanced Patterns for Manufacture of F35 Aerospace Castings
+  approval_date: '2021-09-07'
+  publish_date: '2021-09-20'
+  start_date: '2021-09-07'
+  end_date: '2022-10-10'
+  value: 275000.0
+  variation_value: null
+  recipient_name: A.W. Bell Machinery Pty Ltd (GA Bell Trust)
+  recipient_abn: '59287429724'
+  recipient_suburb: Dandenong South
+  recipient_postcode: '3175'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA189666-V1
+  ga_id: GA189666
+  publish_date: '2022-01-06'
+  value: null
+  reason: Amend start date

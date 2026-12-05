@@ -1,0 +1,38 @@
+award:
+  ga_id: GA162705
+  uuid: null
+  agency: Department of Social Services
+  program: Individual Placement and Support Program
+  sub_program: Individual Placement and Support Program
+  category: Services for People with Disabilities
+  go_id: GO4548
+  selection_process: Closed Non-Competitive
+  purpose: Integrates employment & vocational support with clinical mental health
+    & non-vocational support, & focuses on the individual needs of young people up
+    to 25 years old with mental illness who are seeking to enter or remain in education
+    or employment.
+  approval_date: '2021-02-17'
+  publish_date: '2021-05-03'
+  start_date: '2021-05-03'
+  end_date: '2024-06-30'
+  value: 929500.0
+  variation_value: null
+  recipient_name: Barwon Child, Youth and Family
+  recipient_abn: '98057582733'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA162705-V1
+  ga_id: GA162705
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA162705-V2
+  ga_id: GA162705
+  publish_date: '2022-06-27'
+  value: null
+  reason: Decrease in funding

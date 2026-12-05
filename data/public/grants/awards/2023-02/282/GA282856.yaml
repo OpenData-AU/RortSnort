@@ -1,0 +1,30 @@
+award:
+  ga_id: GA282856
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Women's Health Projects
+  sub_program: Women's Health - Jean Hailes
+  category: Public Health Services
+  go_id: GO5853
+  selection_process: Closed Non-Competitive
+  purpose: Women's Health Projects
+  approval_date: '2022-12-01'
+  publish_date: '2023-02-10'
+  start_date: '2023-02-07'
+  end_date: '2025-06-30'
+  value: 1420000.0
+  variation_value: 470000.0
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1890000.0
+revisions:
+- ga_version_id: GA282856-V1
+  ga_id: GA282856
+  publish_date: '2025-06-05'
+  value: 470000.0
+  reason: Change to End Date

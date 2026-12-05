@@ -1,0 +1,30 @@
+award:
+  ga_id: GA92388
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 127520.0
+  variation_value: -63760.0
+  recipient_name: Global Care Group (GCG) Incorporated
+  recipient_abn: '17277640167'
+  recipient_suburb: MIDLAND
+  recipient_postcode: '6056'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 63760.0
+revisions:
+- ga_version_id: GA92388-V1
+  ga_id: GA92388
+  publish_date: '2020-09-21'
+  value: -63760.0
+  reason: Decrease in funding

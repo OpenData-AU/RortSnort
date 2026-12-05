@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486069
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 3691190.71
+  variation_value: 172553.48
+  recipient_name: MECWA
+  recipient_abn: '59004927244'
+  recipient_suburb: MALVERN
+  recipient_postcode: '3144'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3863744.19
+revisions:
+- ga_version_id: GA486069-V1
+  ga_id: GA486069
+  publish_date: '2025-11-21'
+  value: 78022.86
+  reason: Increase in funding
+- ga_version_id: GA486069-V2
+  ga_id: GA486069
+  publish_date: '2026-09-02'
+  value: 40472.21
+  reason: Increase in funding
+- ga_version_id: GA486069-V3
+  ga_id: GA486069
+  publish_date: '2026-11-26'
+  value: 54058.41
+  reason: Increase in funding

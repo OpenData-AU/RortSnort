@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483094
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 5700878.04
+  variation_value: 206614.32
+  recipient_name: Karingal St Laurence Limited
+  recipient_abn: '74614366031'
+  recipient_suburb: HIGHTON
+  recipient_postcode: '3216'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5907492.36
+revisions:
+- ga_version_id: GA483094-V1
+  ga_id: GA483094
+  publish_date: '2026-02-04'
+  value: 124977.64
+  reason: Increase in funding
+- ga_version_id: GA483094-V2
+  ga_id: GA483094
+  publish_date: '2026-11-27'
+  value: 81636.68
+  reason: Increase in funding

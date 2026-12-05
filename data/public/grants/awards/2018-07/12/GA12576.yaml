@@ -1,0 +1,63 @@
+award:
+  ga_id: GA12576
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 680956.3
+  variation_value: 1923648.22
+  recipient_name: Our Lady of Consolation Aged Care & Services Limited
+  recipient_abn: '36082907051'
+  recipient_suburb: ROOTY HILL
+  recipient_postcode: '2766'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2604604.52
+revisions:
+- ga_version_id: GA12576-V1
+  ga_id: GA12576
+  publish_date: '2019-03-19'
+  value: 10214.33
+  reason: Increase in funding
+- ga_version_id: GA12576-V2
+  ga_id: GA12576
+  publish_date: '2020-08-26'
+  value: 723297.59
+  reason: Change to End Date
+- ga_version_id: GA12576-V3
+  ga_id: GA12576
+  publish_date: '2022-03-18'
+  value: 367514.41
+  reason: Increase in funding
+- ga_version_id: GA12576-V4
+  ga_id: GA12576
+  publish_date: '2022-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12576-V5
+  ga_id: GA12576
+  publish_date: '2023-04-05'
+  value: 404236.8
+  reason: Increase in funding
+- ga_version_id: GA12576-V6
+  ga_id: GA12576
+  publish_date: '2023-05-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12576-V7
+  ga_id: GA12576
+  publish_date: '2024-05-17'
+  value: 418385.09
+  reason: Change to End Date

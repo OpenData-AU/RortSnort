@@ -1,0 +1,40 @@
+award:
+  ga_id: GA59976
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-25'
+  start_date: '2019-10-16'
+  end_date: '2020-06-30'
+  value: 80649.0
+  variation_value: 102671.32999999999
+  recipient_name: City of Port Phillip
+  recipient_abn: '21762977945'
+  recipient_suburb: ST KILDA
+  recipient_postcode: '3182'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 183320.33
+revisions:
+- ga_version_id: GA59976-V1
+  ga_id: GA59976
+  publish_date: '2020-04-20'
+  value: 165109.08
+  reason: Increase in funding
+- ga_version_id: GA59976-V2
+  ga_id: GA59976
+  publish_date: '2020-05-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA59976-V3
+  ga_id: GA59976
+  publish_date: '2021-07-06'
+  value: -62437.75
+  reason: Decrease in funding

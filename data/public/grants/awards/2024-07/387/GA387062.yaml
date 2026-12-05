@@ -1,0 +1,35 @@
+award:
+  ga_id: GA387062
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Disease Programs
+  sub_program: Chronic Disease Programs
+  category: Indigenous Health
+  go_id: GO6747
+  selection_process: Closed Non-Competitive
+  purpose: Chronic Disease Programs
+  approval_date: '2024-03-19'
+  publish_date: '2024-07-16'
+  start_date: '2024-07-01'
+  end_date: '2025-06-30'
+  value: 712368.71
+  variation_value: 1480783.76
+  recipient_name: Rural Health Tasmania Inc
+  recipient_abn: '33028264129'
+  recipient_suburb: SMITHTON
+  recipient_postcode: '7330'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2193152.4699999997
+revisions:
+- ga_version_id: GA387062-V1
+  ga_id: GA387062
+  publish_date: '2025-07-23'
+  value: 730890.31
+  reason: Change to End Date
+- ga_version_id: GA387062-V2
+  ga_id: GA387062
+  publish_date: '2026-07-16'
+  value: 749893.45
+  reason: Change to End Date

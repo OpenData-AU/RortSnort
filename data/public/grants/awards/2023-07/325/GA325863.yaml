@@ -1,0 +1,41 @@
+award:
+  ga_id: GA325863
+  uuid: null
+  agency: Department of Social Services
+  program: Problem Gambling
+  sub_program: Problem Gambling
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To offer targeted assistance for the delivery of financial counselling
+    to support people affected by problem gambling.
+  approval_date: '2022-09-14'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 1247660.0
+  variation_value: 207702.91
+  recipient_name: The Uniting Church in Australia Property Trust (Q.)
+  recipient_abn: '25548385225'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4001'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1455362.91
+revisions:
+- ga_version_id: GA325863-V1
+  ga_id: GA325863
+  publish_date: '2023-09-29'
+  value: 21210.22
+  reason: Increase in funding
+- ga_version_id: GA325863-V2
+  ga_id: GA325863
+  publish_date: '2023-11-17'
+  value: 102109.8
+  reason: Increase in funding
+- ga_version_id: GA325863-V3
+  ga_id: GA325863
+  publish_date: '2024-11-14'
+  value: 84382.89
+  reason: Change to End Date

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA72736
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-03-19'
+  start_date: '2020-02-28'
+  end_date: '2020-06-30'
+  value: 427198.2
+  variation_value: 0.0
+  recipient_name: HenderCare Pty Ltd
+  recipient_abn: null
+  recipient_suburb: SOUTHBANK
+  recipient_postcode: '3006'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 427198.2
+revisions:
+- ga_version_id: GA72736-V1
+  ga_id: GA72736
+  publish_date: '2020-04-20'
+  value: 874583.66
+  reason: Increase in funding
+- ga_version_id: GA72736-V2
+  ga_id: GA72736
+  publish_date: '2020-06-11'
+  value: -874583.66
+  reason: Decrease in funding

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA30300
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psycological Services
+  sub_program: Service Delivery - Mental Health Services in Rural & Remote Areas Programme
+  category: Mental Health
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Increases access to mental health services for those living with a mild
+    to moderate mental disorder in rural and remote Australia by funding mental health
+    professionals in communities that would otherwise have little or no access to
+    the MBS
+  approval_date: '2018-11-15'
+  publish_date: '2018-12-24'
+  start_date: '2018-12-20'
+  end_date: '2020-06-30'
+  value: 1100000.0
+  variation_value: null
+  recipient_name: Rural and Remote Mental Health Limited
+  recipient_abn: '33120994916'
+  recipient_suburb: GOODWOOD
+  recipient_postcode: '5034'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA30300-V1
+  ga_id: GA30300
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

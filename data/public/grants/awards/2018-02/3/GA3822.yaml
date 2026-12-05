@@ -1,0 +1,37 @@
+award:
+  ga_id: GA3822
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Large Residential/Institutions
+  sub_program: Large Residential/Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Large residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate setting of more than
+    20 beds.
+  approval_date: '2017-10-20'
+  publish_date: '2018-02-26'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 85669.18
+  variation_value: 93410.11
+  recipient_name: Central Queensland Hospital and Health Service
+  recipient_abn: '76874184685'
+  recipient_suburb: ROCKHAMPTON
+  recipient_postcode: '4700'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 179079.28999999998
+revisions:
+- ga_version_id: GA3822-V1
+  ga_id: GA3822
+  publish_date: '2018-03-06'
+  value: 2028.76
+  reason: Funding increase to add ERO and Indexation
+- ga_version_id: GA3822-V2
+  ga_id: GA3822
+  publish_date: '2020-08-26'
+  value: 91381.35
+  reason: Change to End Date

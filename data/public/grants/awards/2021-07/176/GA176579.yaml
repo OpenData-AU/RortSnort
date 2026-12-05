@@ -1,0 +1,35 @@
+award:
+  ga_id: GA176579
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: QAAMS Pathology Program
+  sub_program: Aboriginal and Torres Strait Islander - Quality Assurance Initiative
+  category: Indigenous Health
+  go_id: GO4883
+  selection_process: Closed Non-Competitive
+  purpose: QAAMS Pathology Program
+  approval_date: '2021-03-18'
+  publish_date: '2021-07-12'
+  start_date: '2021-07-09'
+  end_date: '2025-06-30'
+  value: 4836000.0
+  variation_value: 2834000.0
+  recipient_name: Flinders University
+  recipient_abn: '65542596200'
+  recipient_suburb: BEDFORD PARK
+  recipient_postcode: '5042'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7670000.0
+revisions:
+- ga_version_id: GA176579-V1
+  ga_id: GA176579
+  publish_date: '2025-02-24'
+  value: 1400000.0
+  reason: Change to End Date
+- ga_version_id: GA176579-V2
+  ga_id: GA176579
+  publish_date: '2026-06-18'
+  value: 1434000.0
+  reason: Change to End Date

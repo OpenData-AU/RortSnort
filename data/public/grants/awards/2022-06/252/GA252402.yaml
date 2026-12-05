@@ -1,0 +1,50 @@
+award:
+  ga_id: GA252402
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Mainstream - AOD Treatment
+  sub_program: PHN AOD Transition Funding
+  category: Addiction and Substance Abuse
+  go_id: GO5364
+  selection_process: Closed Non-Competitive
+  purpose: PHN AOD Mainstream - AOD Treatment
+  approval_date: '2022-03-08'
+  publish_date: '2022-06-23'
+  start_date: '2022-06-20'
+  end_date: '2023-06-30'
+  value: 437148.51
+  variation_value: 904455.0700000001
+  recipient_name: Capital Health Network Ltd
+  recipient_abn: '82098499471'
+  recipient_suburb: BELCONNEN
+  recipient_postcode: '2617'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1341603.58
+revisions:
+- ga_version_id: GA252402-V1
+  ga_id: GA252402
+  publish_date: '2023-12-13'
+  value: 218574.26
+  reason: Change to End Date
+- ga_version_id: GA252402-V2
+  ga_id: GA252402
+  publish_date: '2024-03-28'
+  value: 218574.26
+  reason: Increase in funding
+- ga_version_id: GA252402-V3
+  ga_id: GA252402
+  publish_date: '2024-05-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA252402-V4
+  ga_id: GA252402
+  publish_date: '2025-06-26'
+  value: 230882.68
+  reason: Change to End Date
+- ga_version_id: GA252402-V5
+  ga_id: GA252402
+  publish_date: '2026-06-25'
+  value: 236423.87
+  reason: Change to End Date

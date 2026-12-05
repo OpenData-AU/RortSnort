@@ -1,0 +1,43 @@
+award:
+  ga_id: GA39622
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Accelerating Commercialisation
+  sub_program: Creating a voice for fresh food throughend to end cold chain tracking
+  category: Business Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Accelerating Commercialisation support will be used to help EscaVox commercialise
+    this product and achieve a reduction in the annual food waste in Australia, enhance
+    Australia's reputation as a provider of quality food into Asia and provide fresher,
+    quality produce for consumers.
+  approval_date: '2019-03-05'
+  publish_date: '2019-04-09'
+  start_date: '2019-04-03'
+  end_date: '2025-01-20'
+  value: 1000000.0
+  variation_value: 100000.0
+  recipient_name: ESCAVOX PTY LTD
+  recipient_abn: '71627455261'
+  recipient_suburb: DIGGERS REST
+  recipient_postcode: '3427'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3427
+  total_value: 1100000.0
+revisions:
+- ga_version_id: GA39622-V1
+  ga_id: GA39622
+  publish_date: '2019-07-31'
+  value: 32994.1
+  reason: Correct GST code and relevant amounts
+- ga_version_id: GA39622-V2
+  ga_id: GA39622
+  publish_date: '2019-08-02'
+  value: 67005.9
+  reason: Increase PO to make GST payment
+- ga_version_id: GA39622-V3
+  ga_id: GA39622
+  publish_date: '2019-11-25'
+  value: null
+  reason: Extension of time

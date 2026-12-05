@@ -1,0 +1,48 @@
+award:
+  ga_id: GA214456
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Shape4D: Modelling the Spatiotemporal Deformation Patterns in 3D Shapes.'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This research will develop new mathematical methods and algorithms that
+    will enable the use of population-level longitudinal studies to model the spatial
+    and temporal deformation patterns in 3D biological objects. Using novel geometric
+    and deep learning techniques, it will create new methods that will allow the characterization
+    of how the 3D shape of objects deforms with ageing, disease progression and interaction
+    with their environment, and the simulation of spatiotemporal deformations in anatomical
+    organs. Benefits include a better understanding of growth processes, predictive
+    models of how degenerative diseases progress and a computational framework that
+    will assist in designing proper mitigation and intervention strategies.
+  approval_date: '2022-01-18'
+  publish_date: '2022-01-20'
+  start_date: '2022-01-18'
+  end_date: '2024-12-31'
+  value: 495000.0
+  variation_value: null
+  recipient_name: Murdoch University
+  recipient_abn: '61616369313'
+  recipient_suburb: MURDOCH
+  recipient_postcode: '6150'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6150
+  total_value: null
+revisions:
+- ga_version_id: GA214456-V1
+  ga_id: GA214456
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214456-V2
+  ga_id: GA214456
+  publish_date: '2023-03-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214456-V3
+  ga_id: GA214456
+  publish_date: '2025-12-23'
+  value: null
+  reason: Variation to Grant

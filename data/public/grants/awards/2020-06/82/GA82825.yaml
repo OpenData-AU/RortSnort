@@ -1,0 +1,35 @@
+award:
+  ga_id: GA82825
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Support - Alcohol & Drug Abuse Treatment
+  sub_program: Support - Alcohol & Drug Abuse Treatment
+  category: Addiction and Substance Abuse
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Support - Alcohol & Drug Abuse Treatment
+  approval_date: '2020-01-01'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-05'
+  end_date: '2021-06-30'
+  value: 142560.0
+  variation_value: null
+  recipient_name: Primary Health Tasmania Limited
+  recipient_abn: '47082572629'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA82825-V1
+  ga_id: GA82825
+  publish_date: '2021-04-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA82825-V2
+  ga_id: GA82825
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date

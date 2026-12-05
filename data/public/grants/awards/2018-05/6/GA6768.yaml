@@ -1,0 +1,43 @@
+award:
+  ga_id: GA6768
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Appeals
+  sub_program: NDIS Appeals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The NDIS Appeals (previously known as External Merits - Support Component)
+    provides funding for support services to assist applicants in navigating the process
+    of Administrative Appeals Tribunal review of National Disability Insurance Agency
+    decision
+  approval_date: '2017-11-15'
+  publish_date: '2018-05-31'
+  start_date: '2018-01-01'
+  end_date: '2020-06-30'
+  value: 218200.0
+  variation_value: 13440.0
+  recipient_name: Legal Aid Commission of WA
+  recipient_abn: '96166412580'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 231640.0
+revisions:
+- ga_version_id: GA6768-V1
+  ga_id: GA6768
+  publish_date: '2018-07-12'
+  value: 13440.0
+  reason: Increase in funding
+- ga_version_id: GA6768-V2
+  ga_id: GA6768
+  publish_date: '2018-09-18'
+  value: null
+  reason: Increase
+- ga_version_id: GA6768-V3
+  ga_id: GA6768
+  publish_date: '2020-06-29'
+  value: null
+  reason: Increase in funding

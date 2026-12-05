@@ -1,0 +1,53 @@
+award:
+  ga_id: GA55490
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 3640.84
+  variation_value: 992.3300000000003
+  recipient_name: Goulburn Valley Health
+  recipient_abn: '69541423898'
+  recipient_suburb: SHEPPARTON
+  recipient_postcode: '3630'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4633.17
+revisions:
+- ga_version_id: GA55490-V1
+  ga_id: GA55490
+  publish_date: '2019-11-01'
+  value: 54.61
+  reason: Increase in funding
+- ga_version_id: GA55490-V2
+  ga_id: GA55490
+  publish_date: '2020-04-20'
+  value: 3750.88
+  reason: Increase in funding
+- ga_version_id: GA55490-V3
+  ga_id: GA55490
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55490-V4
+  ga_id: GA55490
+  publish_date: '2020-09-07'
+  value: -2813.16
+  reason: Decrease in funding
+- ga_version_id: GA55490-V5
+  ga_id: GA55490
+  publish_date: '2020-10-01'
+  value: null
+  reason: Change to End Date

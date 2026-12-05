@@ -1,0 +1,69 @@
+award:
+  ga_id: GA59815
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Exploiting Context in Multilingual Understanding and Generation
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1740
+  selection_process: Targeted or Restricted Competitive
+  purpose: Automatic translation technologies produce incoherent and incorrect outputs
+    in critical areas, such as health, finance, and law. This is due to translating
+    sentences independently, without regard to the global extra-sentential context
+    and rich linguistic structures inherent in the wider document context. This project
+    aims to exploit global linguistic structures, capitalising on recent advances
+    in deep neural networks, in order to generate coherent and faithful text. Expected
+    outcome include next-generation computational technologies for language understanding
+    and generation. This should significantly benefit document-based language technologies
+    and increase their applications in a range of cultural, industrial, and health
+    settings.
+  approval_date: '2019-10-17'
+  publish_date: '2019-10-22'
+  start_date: '2019-10-17'
+  end_date: '2023-06-30'
+  value: 856062.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA59815-V1
+  ga_id: GA59815
+  publish_date: '2020-02-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59815-V2
+  ga_id: GA59815
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59815-V3
+  ga_id: GA59815
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59815-V4
+  ga_id: GA59815
+  publish_date: '2023-10-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59815-V5
+  ga_id: GA59815
+  publish_date: '2024-05-08'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59815-V6
+  ga_id: GA59815
+  publish_date: '2024-11-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59815-V7
+  ga_id: GA59815
+  publish_date: '2026-05-06'
+  value: null
+  reason: Variation to Grant

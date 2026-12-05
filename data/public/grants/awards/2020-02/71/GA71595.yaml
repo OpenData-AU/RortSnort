@@ -1,0 +1,38 @@
+award:
+  ga_id: GA71595
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-23'
+  end_date: '2020-06-30'
+  value: 3192.02
+  variation_value: 6543.66
+  recipient_name: Uniting Communities Incorporated
+  recipient_abn: '33174490373'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9735.68
+revisions:
+- ga_version_id: GA71595-V1
+  ga_id: GA71595
+  publish_date: '2020-04-29'
+  value: 6543.66
+  reason: Increase in funding
+- ga_version_id: GA71595-V2
+  ga_id: GA71595
+  publish_date: '2020-05-07'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,55 @@
+award:
+  ga_id: GA84930
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Emerging Child and Maternal Priorities
+  sub_program: Emerging Child and Maternal Priorities
+  category: Indigenous Health
+  go_id: GO3133
+  selection_process: Open Competitive
+  purpose: Emerging Child and Maternal Priorities
+  approval_date: '2020-03-26'
+  publish_date: '2020-06-18'
+  start_date: '2020-06-16'
+  end_date: '2022-06-30'
+  value: 823338.19
+  variation_value: 0.0
+  recipient_name: Apunipima Cape York Health Council Limited
+  recipient_abn: '26089437717'
+  recipient_suburb: BUNGALOW
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 823338.19
+revisions:
+- ga_version_id: GA84930-V1
+  ga_id: GA84930
+  publish_date: '2023-01-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA84930-V2
+  ga_id: GA84930
+  publish_date: '2023-07-31'
+  value: 72766.1
+  reason: Increase in funding
+- ga_version_id: GA84930-V3
+  ga_id: GA84930
+  publish_date: '2023-08-28'
+  value: -72766.1
+  reason: Decrease in funding
+- ga_version_id: GA84930-V4
+  ga_id: GA84930
+  publish_date: '2023-10-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA84930-V5
+  ga_id: GA84930
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA84930-V6
+  ga_id: GA84930
+  publish_date: '2025-12-04'
+  value: null
+  reason: Change to End Date

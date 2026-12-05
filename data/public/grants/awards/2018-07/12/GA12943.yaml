@@ -1,0 +1,38 @@
+award:
+  ga_id: GA12943
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1505942.75
+  variation_value: -353811.85
+  recipient_name: Unitingcare Community
+  recipient_abn: '28728322186'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1152130.9
+revisions:
+- ga_version_id: GA12943-V1
+  ga_id: GA12943
+  publish_date: '2019-05-13'
+  value: 22589.13
+  reason: Increase in funding
+- ga_version_id: GA12943-V2
+  ga_id: GA12943
+  publish_date: '2020-08-26'
+  value: -376400.98
+  reason: Decrease in funding

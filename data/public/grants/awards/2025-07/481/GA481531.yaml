@@ -1,0 +1,37 @@
+award:
+  ga_id: GA481531
+  uuid: null
+  agency: Department of Social Services
+  program: National Debt Helpline
+  sub_program: National Debt Helpline
+  category: Social Inclusion
+  go_id: GO7247
+  selection_process: Closed Non-Competitive
+  purpose: The National Debt Helpline is a national telephone and website service
+    that provides access to financial counselling. These services support eligible
+    people through the provision of information, advocacy and negotiation.
+  approval_date: '2024-12-19'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2030-06-30'
+  value: 2961755.5
+  variation_value: 806440.36
+  recipient_name: Consumer Action Law Centre
+  recipient_abn: '37120056484'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3768195.86
+revisions:
+- ga_version_id: GA481531-V1
+  ga_id: GA481531
+  publish_date: '2026-09-25'
+  value: 125815.36
+  reason: Increase in funding
+- ga_version_id: GA481531-V2
+  ga_id: GA481531
+  publish_date: '2026-11-11'
+  value: 680625.0
+  reason: Increase in funding

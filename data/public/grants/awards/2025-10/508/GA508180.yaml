@@ -1,0 +1,42 @@
+award:
+  ga_id: GA508180
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO7242
+  selection_process: Open Competitive
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2030-09-30'
+  value: 545750.7
+  variation_value: 340059.23
+  recipient_name: Migrant Resource Centre Tasmania Inc.
+  recipient_abn: '63028115942'
+  recipient_suburb: GLENORCHY
+  recipient_postcode: '7010'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 885809.9299999999
+revisions:
+- ga_version_id: GA508180-V1
+  ga_id: GA508180
+  publish_date: '2026-03-25'
+  value: 297753.5
+  reason: Increase in funding
+- ga_version_id: GA508180-V2
+  ga_id: GA508180
+  publish_date: '2026-05-01'
+  value: 20870.3
+  reason: Increase in funding
+- ga_version_id: GA508180-V3
+  ga_id: GA508180
+  publish_date: '2026-09-25'
+  value: 21435.43
+  reason: Increase in funding

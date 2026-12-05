@@ -1,0 +1,55 @@
+award:
+  ga_id: GA55290
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 188292.04
+  variation_value: -68485.94999999998
+  recipient_name: Melbourne City Council (City of Melbourne)
+  recipient_abn: '55370219287'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 119806.09000000003
+revisions:
+- ga_version_id: GA55290-V1
+  ga_id: GA55290
+  publish_date: '2019-11-18'
+  value: 2824.38
+  reason: Increase in funding
+- ga_version_id: GA55290-V2
+  ga_id: GA55290
+  publish_date: '2019-12-02'
+  value: -95558.22
+  reason: Decrease in funding
+- ga_version_id: GA55290-V3
+  ga_id: GA55290
+  publish_date: '2020-06-11'
+  value: 195632.0
+  reason: Increase in funding
+- ga_version_id: GA55290-V4
+  ga_id: GA55290
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55290-V5
+  ga_id: GA55290
+  publish_date: '2020-09-07'
+  value: -171384.11
+  reason: Decrease in funding
+- ga_version_id: GA55290-V6
+  ga_id: GA55290
+  publish_date: '2020-09-16'
+  value: null
+  reason: Change to End Date

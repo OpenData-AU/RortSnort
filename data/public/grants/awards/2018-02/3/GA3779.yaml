@@ -1,0 +1,33 @@
+award:
+  ga_id: GA3779
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Festivals Australia
+  sub_program: You Should Be Dancing
+  category: Humanities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The project is a community-based project in Glenorchy. Held at the Moonah
+    MOVES festival, the project creates opportunities to participate in dance, learn
+    new dances and celebrate the local dance community.
+  approval_date: '2017-12-14'
+  publish_date: '2018-02-22'
+  start_date: '2018-02-13'
+  end_date: '2018-12-14'
+  value: 69674.0
+  variation_value: -6334.0
+  recipient_name: Glenorchy City Council
+  recipient_abn: '19753252493'
+  recipient_suburb: Moonah
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 63340.0
+revisions:
+- ga_version_id: GA3779-V1
+  ga_id: GA3779
+  publish_date: '2018-05-01'
+  value: -6334.0
+  reason: GST was not applicable

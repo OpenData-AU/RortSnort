@@ -1,0 +1,50 @@
+award:
+  ga_id: GA174745
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-07'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 83219.4
+  variation_value: 49783.280000000006
+  recipient_name: The Housing Connection Limited
+  recipient_abn: '77144980898'
+  recipient_suburb: CHATSWOOD
+  recipient_postcode: '2067'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 133002.68
+revisions:
+- ga_version_id: GA174745-V1
+  ga_id: GA174745
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174745-V2
+  ga_id: GA174745
+  publish_date: '2022-08-11'
+  value: 1903.01
+  reason: Increase in funding
+- ga_version_id: GA174745-V3
+  ga_id: GA174745
+  publish_date: '2022-10-19'
+  value: 46642.8
+  reason: Increase in funding
+- ga_version_id: GA174745-V4
+  ga_id: GA174745
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174745-V5
+  ga_id: GA174745
+  publish_date: '2023-07-31'
+  value: 1237.47
+  reason: Increase in funding

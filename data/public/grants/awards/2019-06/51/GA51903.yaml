@@ -1,0 +1,37 @@
+award:
+  ga_id: GA51903
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2019-06-05'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-21'
+  end_date: '2020-06-30'
+  value: 11220.0
+  variation_value: 9245.5
+  recipient_name: Jewish Care (Victoria) Inc.
+  recipient_abn: '78345431247'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20465.5
+revisions:
+- ga_version_id: GA51903-V1
+  ga_id: GA51903
+  publish_date: '2020-04-29'
+  value: 9245.5
+  reason: Increase in funding
+- ga_version_id: GA51903-V2
+  ga_id: GA51903
+  publish_date: '2020-05-25'
+  value: null
+  reason: Change to End Date

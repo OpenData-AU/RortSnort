@@ -1,0 +1,36 @@
+award:
+  ga_id: GA506513
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-09-07'
+  publish_date: '2025-09-19'
+  start_date: '2025-09-19'
+  end_date: '2026-11-30'
+  value: 556058.63
+  variation_value: 189000.0
+  recipient_name: HazelGrove Early Education Centre
+  recipient_abn: '71657183956'
+  recipient_suburb: Baulkham Hills
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 745058.63
+revisions:
+- ga_version_id: GA506513-V1
+  ga_id: GA506513
+  publish_date: '2026-06-03'
+  value: 113000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA506513-V2
+  ga_id: GA506513
+  publish_date: '2026-08-28'
+  value: 76000.0
+  reason: Updates to Maximum Cap values

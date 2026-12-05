@@ -1,0 +1,35 @@
+award:
+  ga_id: GA240774
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-05-12'
+  publish_date: '2022-05-26'
+  start_date: '2022-05-24'
+  end_date: '2022-06-30'
+  value: 73320.0
+  variation_value: 2340.0
+  recipient_name: G & G Healthcare Pty Ltd
+  recipient_abn: '25624972863'
+  recipient_suburb: GEELONG WEST
+  recipient_postcode: '3218'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 75660.0
+revisions:
+- ga_version_id: GA240774-V1
+  ga_id: GA240774
+  publish_date: '2022-08-05'
+  value: 2340.0
+  reason: Increase in funding
+- ga_version_id: GA240774-V2
+  ga_id: GA240774
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

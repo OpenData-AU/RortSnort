@@ -1,0 +1,49 @@
+award:
+  ga_id: GA69089
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: New methods for drug discovery by NMR spectroscopy
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'This project aims to advance nuclear magnetic resonance (NMR) spectroscopy
+    methods in the field of drug discovery. It addresses a long-standing bottleneck
+    for medicinal chemists in drug development: the rapid determination of how ligand
+    molecules bind to proteins, where they bind and their orientation in the binding
+    site. The methods include techniques for the attachment of NMR tags to ligands
+    and target proteins, installation of new unnatural amino acids in proteins, and
+    software for automated assignment of NMR spectra and 3D structure modelling of
+    proteins using sparse distance restraints measured by electron paramagnetic resonance
+    (EPR) spectroscopy. The outcome is to benefit the early stages of drug discovery
+    in the biotech industries.'
+  approval_date: '2020-01-06'
+  publish_date: '2020-01-10'
+  start_date: '2020-01-06'
+  end_date: '2022-12-31'
+  value: 526000.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA69089-V1
+  ga_id: GA69089
+  publish_date: '2021-05-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA69089-V2
+  ga_id: GA69089
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA69089-V3
+  ga_id: GA69089
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

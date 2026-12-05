@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486837
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Sector Support and Development
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-06-30'
+  value: 17990.28
+  variation_value: 17990.28
+  recipient_name: Shellharbour City Council
+  recipient_abn: '78392627134'
+  recipient_suburb: SHELLHARBOUR CITY CENTRE
+  recipient_postcode: '2529'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 35980.56
+revisions:
+- ga_version_id: GA486837-V1
+  ga_id: GA486837
+  publish_date: '2026-09-02'
+  value: 17990.28
+  reason: Change to End Date

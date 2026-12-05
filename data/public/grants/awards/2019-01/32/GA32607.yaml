@@ -1,0 +1,30 @@
+award:
+  ga_id: GA32607
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-10'
+  end_date: '2021-06-30'
+  value: 45500.0
+  variation_value: -18200.0
+  recipient_name: Friends Of The Aged Limited
+  recipient_abn: '84624536063'
+  recipient_suburb: PIMPAMA
+  recipient_postcode: '4209'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27300.0
+revisions:
+- ga_version_id: GA32607-V1
+  ga_id: GA32607
+  publish_date: '2020-08-26'
+  value: -18200.0
+  reason: Decrease in funding

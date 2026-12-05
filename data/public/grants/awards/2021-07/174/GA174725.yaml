@@ -1,0 +1,75 @@
+award:
+  ga_id: GA174725
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-07'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 1014833.2
+  variation_value: 812550.07
+  recipient_name: Community Care Options Limited
+  recipient_abn: '38716084913'
+  recipient_suburb: COFFS HARBOUR
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1827383.27
+revisions:
+- ga_version_id: GA174725-V1
+  ga_id: GA174725
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174725-V10
+  ga_id: GA174725
+  publish_date: '2023-12-04'
+  value: 97469.91
+  reason: Increase in funding
+- ga_version_id: GA174725-V2
+  ga_id: GA174725
+  publish_date: '2022-03-10'
+  value: 79196.83
+  reason: Increase in funding
+- ga_version_id: GA174725-V3
+  ga_id: GA174725
+  publish_date: '2022-03-18'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174725-V4
+  ga_id: GA174725
+  publish_date: '2022-08-11'
+  value: 18839.19
+  reason: Increase in funding
+- ga_version_id: GA174725-V5
+  ga_id: GA174725
+  publish_date: '2022-10-19'
+  value: 641261.94
+  reason: Increase in funding
+- ga_version_id: GA174725-V6
+  ga_id: GA174725
+  publish_date: '2022-10-28'
+  value: 4409.65
+  reason: Increase in funding
+- ga_version_id: GA174725-V7
+  ga_id: GA174725
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174725-V8
+  ga_id: GA174725
+  publish_date: '2023-06-09'
+  value: -42976.07
+  reason: Decrease in funding
+- ga_version_id: GA174725-V9
+  ga_id: GA174725
+  publish_date: '2023-07-31'
+  value: 14348.62
+  reason: Increase in funding

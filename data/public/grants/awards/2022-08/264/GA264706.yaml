@@ -1,0 +1,30 @@
+award:
+  ga_id: GA264706
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-07-21'
+  publish_date: '2022-08-11'
+  start_date: '2022-08-05'
+  end_date: '2022-09-30'
+  value: 105280.0
+  variation_value: 11280.0
+  recipient_name: Maryborough District Health Services
+  recipient_abn: '81511515955'
+  recipient_suburb: MARYBOROUGH
+  recipient_postcode: '3465'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 116560.0
+revisions:
+- ga_version_id: GA264706-V1
+  ga_id: GA264706
+  publish_date: '2023-02-13'
+  value: 11280.0
+  reason: Increase in funding

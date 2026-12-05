@@ -1,0 +1,60 @@
+award:
+  ga_id: GA77978
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health Early Intervention
+  sub_program: COVID-19 Mental Health Early Intervention
+  category: Mental Health
+  go_id: GO5071
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Mental Health Early Intervention
+  approval_date: '2020-04-09'
+  publish_date: '2020-05-13'
+  start_date: '2020-05-07'
+  end_date: '2021-06-30'
+  value: 1650000.0
+  variation_value: 1898877.64
+  recipient_name: SANE Australia
+  recipient_abn: '92006533606'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3548877.6399999997
+revisions:
+- ga_version_id: GA77978-V1
+  ga_id: GA77978
+  publish_date: '2020-09-09'
+  value: 71500.0
+  reason: Increase in funding
+- ga_version_id: GA77978-V2
+  ga_id: GA77978
+  publish_date: '2021-11-08'
+  value: 896500.0
+  reason: Increase in funding
+- ga_version_id: GA77978-V3
+  ga_id: GA77978
+  publish_date: '2022-01-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA77978-V4
+  ga_id: GA77978
+  publish_date: '2022-08-04'
+  value: 448250.0
+  reason: Increase in funding
+- ga_version_id: GA77978-V5
+  ga_id: GA77978
+  publish_date: '2022-09-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA77978-V6
+  ga_id: GA77978
+  publish_date: '2023-02-10'
+  value: 448250.0
+  reason: Change to End Date
+- ga_version_id: GA77978-V7
+  ga_id: GA77978
+  publish_date: '2023-07-04'
+  value: 34377.64
+  reason: Increase in funding

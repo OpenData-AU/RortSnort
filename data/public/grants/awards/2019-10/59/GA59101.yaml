@@ -1,0 +1,36 @@
+award:
+  ga_id: GA59101
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Murray-Darling Basin Economic Development Program
+  sub_program: Murray-Darling Basin Economic Development Program
+  category: Rural Development
+  go_id: GO2259
+  selection_process: Open Competitive
+  purpose: To deliver economic development projects to support those communities identified
+    as most impacted by water recovery under the Basin Plan.
+  approval_date: '2019-03-28'
+  publish_date: '2019-10-10'
+  start_date: '2019-10-07'
+  end_date: '2022-04-01'
+  value: 550000.0
+  variation_value: null
+  recipient_name: Sunraysia Rural Counselling Service Inc.
+  recipient_abn: '70870481312'
+  recipient_suburb: MILDURA
+  recipient_postcode: '3500'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA59101-V1
+  ga_id: GA59101
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA59101-V2
+  ga_id: GA59101
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date

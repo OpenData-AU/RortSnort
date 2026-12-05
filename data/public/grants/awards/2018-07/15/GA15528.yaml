@@ -1,0 +1,48 @@
+award:
+  ga_id: GA15528
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 95705.5
+  variation_value: 154744.56999999998
+  recipient_name: Western NSW Local Health District
+  recipient_abn: '50629556404'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 250450.06999999998
+revisions:
+- ga_version_id: GA15528-V1
+  ga_id: GA15528
+  publish_date: '2019-02-26'
+  value: 1435.58
+  reason: Increase in funding
+- ga_version_id: GA15528-V2
+  ga_id: GA15528
+  publish_date: '2020-08-26'
+  value: 101656.4
+  reason: Change to End Date
+- ga_version_id: GA15528-V3
+  ga_id: GA15528
+  publish_date: '2022-05-26'
+  value: 51652.59
+  reason: Increase in funding
+- ga_version_id: GA15528-V4
+  ga_id: GA15528
+  publish_date: '2022-06-28'
+  value: null
+  reason: Change to End Date

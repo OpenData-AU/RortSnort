@@ -1,0 +1,65 @@
+award:
+  ga_id: GA203758
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-09-29'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-25'
+  end_date: '2022-12-31'
+  value: 2220006.87
+  variation_value: 1940084.15
+  recipient_name: Hills Community Options Incorporated
+  recipient_abn: '38068202746'
+  recipient_suburb: MT BARKER
+  recipient_postcode: '5251'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4160091.02
+revisions:
+- ga_version_id: GA203758-V1
+  ga_id: GA203758
+  publish_date: '2022-05-24'
+  value: 1395.64
+  reason: Increase in funding
+- ga_version_id: GA203758-V2
+  ga_id: GA203758
+  publish_date: '2022-08-31'
+  value: 44773.73
+  reason: Increase in funding
+- ga_version_id: GA203758-V3
+  ga_id: GA203758
+  publish_date: '2022-10-19'
+  value: 1817567.4
+  reason: Increase in funding
+- ga_version_id: GA203758-V4
+  ga_id: GA203758
+  publish_date: '2022-11-01'
+  value: -36.76
+  reason: Decrease in funding
+- ga_version_id: GA203758-V5
+  ga_id: GA203758
+  publish_date: '2022-11-14'
+  value: 47093.66
+  reason: Increase in funding
+- ga_version_id: GA203758-V6
+  ga_id: GA203758
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203758-V7
+  ga_id: GA203758
+  publish_date: '2023-04-05'
+  value: -17324.35
+  reason: Decrease in funding
+- ga_version_id: GA203758-V8
+  ga_id: GA203758
+  publish_date: '2023-07-31'
+  value: 46614.83
+  reason: Increase in funding

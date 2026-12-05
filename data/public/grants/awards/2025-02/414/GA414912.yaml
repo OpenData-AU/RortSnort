@@ -1,0 +1,33 @@
+award:
+  ga_id: GA414912
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-12-11'
+  publish_date: '2025-02-03'
+  start_date: '2025-02-01'
+  end_date: '2025-06-30'
+  value: 126061.87
+  variation_value: 29243.43
+  recipient_name: Coast and Country Community Services Ltd.
+  recipient_abn: '53729915617'
+  recipient_suburb: SOUTH NOWRA
+  recipient_postcode: '2541'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 155305.3
+revisions:
+- ga_version_id: GA414912-V1
+  ga_id: GA414912
+  publish_date: '2025-02-24'
+  value: 29243.43
+  reason: Increase in funding

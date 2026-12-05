@@ -1,0 +1,35 @@
+award:
+  ga_id: GA265407
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-07-21'
+  publish_date: '2022-08-15'
+  start_date: '2022-08-11'
+  end_date: '2022-09-30'
+  value: 4080.0
+  variation_value: 8480.0
+  recipient_name: Myunghee Lee
+  recipient_abn: '25514715852'
+  recipient_suburb: WEST RYDE
+  recipient_postcode: '2114'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12560.0
+revisions:
+- ga_version_id: GA265407-V1
+  ga_id: GA265407
+  publish_date: '2022-09-16'
+  value: 8480.0
+  reason: Increase in funding
+- ga_version_id: GA265407-V2
+  ga_id: GA265407
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date

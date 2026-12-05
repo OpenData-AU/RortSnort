@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109658
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 153280.0
+  variation_value: 65920.0
+  recipient_name: Woy Woy Community Aged Care Limited
+  recipient_abn: '85247695587'
+  recipient_suburb: WOY WOY
+  recipient_postcode: '2256'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 219200.0
+revisions:
+- ga_version_id: GA109658-V1
+  ga_id: GA109658
+  publish_date: '2020-09-21'
+  value: -11200.0
+  reason: Decrease in funding
+- ga_version_id: GA109658-V2
+  ga_id: GA109658
+  publish_date: '2021-02-26'
+  value: 77120.0
+  reason: Increase in funding
+- ga_version_id: GA109658-V3
+  ga_id: GA109658
+  publish_date: '2021-03-02'
+  value: null
+  reason: Change to End Date

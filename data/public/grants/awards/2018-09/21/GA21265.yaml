@@ -1,0 +1,63 @@
+award:
+  ga_id: GA21265
+  uuid: null
+  agency: Department of Social Services
+  program: Reconnect Program Funding
+  sub_program: Reconnect
+  category: Community Development
+  go_id: GO1047
+  selection_process: Closed Non-Competitive
+  purpose: Uses community-based early intervention services to assist young people
+    aged 12 to 18 years who are homeless or at risk of homelessness and their families
+    (Reconnect-Newly Arrived Youth Specialist services assist young people aged 12
+    to 21)
+  approval_date: '2018-04-26'
+  publish_date: '2018-09-04'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 595097.8
+  variation_value: 20614.59
+  recipient_name: Barnardos Australia
+  recipient_abn: '18068557906'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 615712.39
+revisions:
+- ga_version_id: GA21265-V1
+  ga_id: GA21265
+  publish_date: '2018-12-24'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA21265-V2
+  ga_id: GA21265
+  publish_date: '2020-06-29'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA21265-V3
+  ga_id: GA21265
+  publish_date: '2020-12-15'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA21265-V4
+  ga_id: GA21265
+  publish_date: '2021-03-23'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA21265-V5
+  ga_id: GA21265
+  publish_date: '2021-04-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA21265-V6
+  ga_id: GA21265
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA21265-V7
+  ga_id: GA21265
+  publish_date: '2023-02-24'
+  value: 20614.59
+  reason: Increase in funding

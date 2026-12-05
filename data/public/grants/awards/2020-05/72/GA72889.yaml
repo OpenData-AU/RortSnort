@@ -1,0 +1,37 @@
+award:
+  ga_id: GA72889
+  uuid: null
+  agency: Department of Defence
+  program: Centre for Defence Industry Capability (CDIC) - Sovereign Industrial Capability
+    Priorities Grants
+  sub_program: Sovereign Industrial Capability Priority Grants
+  category: Defence
+  go_id: GO1837
+  selection_process: Open Competitive
+  purpose: A Sovereign Industrial Capability Priority Grant was awarded for various
+    relating to the continuous shipbuilding program.
+  approval_date: '2019-11-26'
+  publish_date: '2020-05-05'
+  start_date: '2019-12-12'
+  end_date: '2020-10-31'
+  value: 123104.0
+  variation_value: null
+  recipient_name: JEHBCO MANUFACTURING PTY LTD
+  recipient_abn: '98002331704'
+  recipient_suburb: BROOKVALE
+  recipient_postcode: '2100'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2100
+  total_value: null
+revisions:
+- ga_version_id: GA72889-V1
+  ga_id: GA72889
+  publish_date: '2020-05-19'
+  value: null
+  reason: Correction amount
+- ga_version_id: GA72889-V2
+  ga_id: GA72889
+  publish_date: '2020-09-25'
+  value: null
+  reason: Amendment to project end date

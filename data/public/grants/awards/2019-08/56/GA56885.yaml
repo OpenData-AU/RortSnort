@@ -1,0 +1,43 @@
+award:
+  ga_id: GA56885
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Regional and Other Special Needs Building Fund
+  sub_program: Rural Regional and Other Special Needs Building Fund
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Competitive grants for the construction/upgrade of residential aged care
+    facilities in regional locations and/or for people from special needs groups,
+    supported, concessional, assisted or low means residents, where other funding
+    is not available.
+  approval_date: '2019-03-04'
+  publish_date: '2019-08-05'
+  start_date: '2019-07-31'
+  end_date: '2021-12-30'
+  value: 1650000.0
+  variation_value: 110000.0
+  recipient_name: Boandik Lodge Incorporated
+  recipient_abn: '87396698358'
+  recipient_suburb: MOUNT GAMBIER
+  recipient_postcode: '5290'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1760000.0
+revisions:
+- ga_version_id: GA56885-V1
+  ga_id: GA56885
+  publish_date: '2019-08-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA56885-V2
+  ga_id: GA56885
+  publish_date: '2021-09-06'
+  value: 110000.0
+  reason: Change to End Date
+- ga_version_id: GA56885-V3
+  ga_id: GA56885
+  publish_date: '2022-06-16'
+  value: null
+  reason: Decrease in funding

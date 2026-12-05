@@ -1,0 +1,50 @@
+award:
+  ga_id: GA174847
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 66677.75
+  variation_value: 248401.13999999998
+  recipient_name: Mosel Williams Care Pty Ltd
+  recipient_abn: '82617642592'
+  recipient_suburb: LAUNCESTON
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 315078.89
+revisions:
+- ga_version_id: GA174847-V1
+  ga_id: GA174847
+  publish_date: '2022-01-11'
+  value: 103743.01
+  reason: Change to End Date
+- ga_version_id: GA174847-V2
+  ga_id: GA174847
+  publish_date: '2022-08-04'
+  value: 3715.29
+  reason: Increase in funding
+- ga_version_id: GA174847-V3
+  ga_id: GA174847
+  publish_date: '2022-11-21'
+  value: 137312.43
+  reason: Increase in funding
+- ga_version_id: GA174847-V4
+  ga_id: GA174847
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174847-V5
+  ga_id: GA174847
+  publish_date: '2023-07-31'
+  value: 3630.41
+  reason: Increase in funding

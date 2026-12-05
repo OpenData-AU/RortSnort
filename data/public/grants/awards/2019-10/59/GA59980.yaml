@@ -1,0 +1,50 @@
+award:
+  ga_id: GA59980
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-25'
+  start_date: '2019-10-16'
+  end_date: '2020-06-30'
+  value: 161037.8
+  variation_value: 81726.68000000002
+  recipient_name: Jubilee Community Care Inc
+  recipient_abn: '68420231327'
+  recipient_suburb: INDOOROOPILLY
+  recipient_postcode: '4068'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 242764.48
+revisions:
+- ga_version_id: GA59980-V1
+  ga_id: GA59980
+  publish_date: '2020-05-07'
+  value: 329685.44
+  reason: Increase in funding
+- ga_version_id: GA59980-V2
+  ga_id: GA59980
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA59980-V3
+  ga_id: GA59980
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA59980-V4
+  ga_id: GA59980
+  publish_date: '2020-11-11'
+  value: -247959.86
+  reason: Decrease in funding
+- ga_version_id: GA59980-V5
+  ga_id: GA59980
+  publish_date: '2020-12-01'
+  value: null
+  reason: Change to End Date

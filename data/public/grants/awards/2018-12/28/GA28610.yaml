@@ -1,0 +1,43 @@
+award:
+  ga_id: GA28610
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: The cellular basis of sex-specific responses to virus infection
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to explore how the sex of cells impacts virus infections
+    in culture. To date, the sex of cells in culture has been overlooked as an important
+    source of biological variability, but may be found to affect basic science through
+    to anti-viral drug discovery. Using a model in which a virus can be adapted to
+    grow better in cells of a single sex, this project expects to generate new knowledge
+    about how sex differences impact virus-host interactions. This project expects
+    to provide new insights into sex-based differences in how cells detect and respond
+    to virus infection, and the extent to which the sex of cells impacts viruses in
+    general.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2022-12-31'
+  value: 560000.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA28610-V1
+  ga_id: GA28610
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28610-V2
+  ga_id: GA28610
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA478329
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-17'
+  publish_date: '2025-06-20'
+  start_date: '2025-06-19'
+  end_date: '2026-11-30'
+  value: 211508.35
+  variation_value: 405000.0
+  recipient_name: Wallaby Childcare Lollypop Creek
+  recipient_abn: '71523191715'
+  recipient_suburb: Sandringham
+  recipient_postcode: '3191'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 616508.35
+revisions:
+- ga_version_id: GA478329-V1
+  ga_id: GA478329
+  publish_date: '2025-10-29'
+  value: 285000.0
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA478329-V2
+  ga_id: GA478329
+  publish_date: '2026-06-24'
+  value: 120000.0
+  reason: Updates to Maximum Cap values

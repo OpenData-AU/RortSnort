@@ -1,0 +1,55 @@
+award:
+  ga_id: GA130546
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Youth Service Delivery
+  sub_program: PHN Youth Service Delivery
+  category: Public Health Services
+  go_id: GO3462
+  selection_process: Targeted or Restricted Competitive
+  purpose: PHN Youth Service Delivery
+  approval_date: '2020-06-11'
+  publish_date: '2020-10-22'
+  start_date: '2020-10-13'
+  end_date: '2023-06-30'
+  value: 532860.74
+  variation_value: 3246071.51
+  recipient_name: Primary Health Tasmania Limited
+  recipient_abn: '47082572629'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3778932.25
+revisions:
+- ga_version_id: GA130546-V1
+  ga_id: GA130546
+  publish_date: '2021-03-04'
+  value: 1690150.0
+  reason: Increase in funding
+- ga_version_id: GA130546-V2
+  ga_id: GA130546
+  publish_date: '2021-04-08'
+  value: 34546.27
+  reason: Increase in funding
+- ga_version_id: GA130546-V3
+  ga_id: GA130546
+  publish_date: '2021-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA130546-V4
+  ga_id: GA130546
+  publish_date: '2021-08-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA130546-V5
+  ga_id: GA130546
+  publish_date: '2022-12-11'
+  value: 1521375.24
+  reason: Increase in funding
+- ga_version_id: GA130546-V6
+  ga_id: GA130546
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date

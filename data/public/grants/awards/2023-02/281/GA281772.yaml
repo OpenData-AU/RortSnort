@@ -1,0 +1,48 @@
+award:
+  ga_id: GA281772
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Advanced Machine Learning with Bilevel Optimization
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: There is an urgent need to develop a new machine learning (ML) paradigm
+    that can overcome data-privacy and model-size constraints in real-world applications.
+    This project aims to develop an advanced paradigm of ML with bilevel optimisation,
+    called bilevel ML. A theoretically-guaranteed fast approximate solver and a new
+    fuzzy bilevel learning framework will be developed to achieve the aim in complex
+    situations; a methodology to transfer knowledge and an approach to fast-adapt
+    bilevel optimization solutions when required computing resources change. The anticipated
+    outcomes should significantly improve the reliability of ML with benefits for
+    safety learning and computing resource optimisation in ML-based data analytics.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 480000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA281772-V1
+  ga_id: GA281772
+  publish_date: '2023-03-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281772-V2
+  ga_id: GA281772
+  publish_date: '2026-05-12'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281772-V3
+  ga_id: GA281772
+  publish_date: '2026-11-10'
+  value: null
+  reason: Variation to Grant

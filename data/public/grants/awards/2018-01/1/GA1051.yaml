@@ -1,0 +1,31 @@
+award:
+  ga_id: GA1051
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Preliminary investigations and reports by liquidators into the failure
+    of companies with few or no assets
+  approval_date: '2018-01-16'
+  publish_date: '2018-01-30'
+  start_date: '2018-01-16'
+  end_date: '2018-03-08'
+  value: 8250.0
+  variation_value: 4125.0
+  recipient_name: Patrick Loi
+  recipient_abn: '97162126534'
+  recipient_suburb: Sydney
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2000
+  total_value: 12375.0
+revisions:
+- ga_version_id: GA1051-V1
+  ga_id: GA1051
+  publish_date: '2018-09-10'
+  value: 4125.0
+  reason: Increased funding amount

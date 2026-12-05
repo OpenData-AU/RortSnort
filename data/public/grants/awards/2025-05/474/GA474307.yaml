@@ -1,0 +1,34 @@
+award:
+  ga_id: GA474307
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: A Registry-based Randomised Trial of Radiotherapy in Advanced Lung
+    Cancer (PRIME
+  category: Health and Medical Research
+  go_id: GO6578
+  selection_process: Open Competitive
+  purpose: The PRIME-Lung trial is a phase III registry-based randomised controlled
+    trial aiming to improve outcomes for patients with metastatic non-small cell lung
+    cancer. The trial will test if adding non-invasive lung radiotherapy to standard
+    care can limit metastases and enhance drug therapies.
+  approval_date: '2025-02-26'
+  publish_date: '2025-05-20'
+  start_date: '2025-05-15'
+  end_date: '2030-12-31'
+  value: 1496596.0
+  variation_value: null
+  recipient_name: UNIVERSITY OF MELBOURNE
+  recipient_abn: '84002705224'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA474307-V1
+  ga_id: GA474307
+  publish_date: '2026-05-08'
+  value: null
+  reason: Extending end date

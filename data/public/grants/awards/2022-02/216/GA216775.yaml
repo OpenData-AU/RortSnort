@@ -1,0 +1,38 @@
+award:
+  ga_id: GA216775
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialist Training Program
+  sub_program: Specialist Training Program
+  category: Medical Research
+  go_id: GO5149
+  selection_process: Closed Non-Competitive
+  purpose: The Specialist Training Program provides funding to support training in
+    settings beyond traditional public teaching hospitals via partnerships between
+    States and Territories, training organizations and colleges, the private sector
+    and Commonwealth.
+  approval_date: '2021-11-10'
+  publish_date: '2022-02-03'
+  start_date: '2022-02-02'
+  end_date: '2026-02-28'
+  value: 216225805.87
+  variation_value: 1911792.9499999955
+  recipient_name: The Royal Australasian College of Physicians
+  recipient_abn: '90270343237'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 218137598.82
+revisions:
+- ga_version_id: GA216775-V1
+  ga_id: GA216775
+  publish_date: '2023-04-05'
+  value: -40367776.24
+  reason: Decrease in funding
+- ga_version_id: GA216775-V2
+  ga_id: GA216775
+  publish_date: '2026-01-21'
+  value: 42279569.19
+  reason: Change to End Date

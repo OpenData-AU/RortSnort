@@ -1,0 +1,44 @@
+award:
+  ga_id: GA188832
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Robust and Explainable 3D Computer Vision
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4465
+  selection_process: Targeted or Restricted Competitive
+  purpose: Computer vision is increasingly relying on deep learning which is fragile,
+    opaque and fails catastrophically without warning. This project aims to address
+    these problems by developing new theory in graph representation of 3D geometric
+    and image data, hierarchical graph simplification and novel modules designed specifically
+    for deep learning over geometric graphs. Using these modules, it aims to design
+    graph convolutional network architectures for self-supervised learning that are
+    robust to failures and provide explainable decisions for object detection and
+    scene segmentation. The outcomes are expected to advance theory in robust deep
+    learning and benefit 3D mapping, surveying, infrastructure monitoring, transport
+    and robotics industries.
+  approval_date: '2021-09-09'
+  publish_date: '2021-09-14'
+  start_date: '2021-09-09'
+  end_date: '2025-06-30'
+  value: 1238600.0
+  variation_value: null
+  recipient_name: The University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: NEDLANDS
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6009
+  total_value: null
+revisions:
+- ga_version_id: GA188832-V1
+  ga_id: GA188832
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA188832-V2
+  ga_id: GA188832
+  publish_date: '2022-05-31'
+  value: null
+  reason: Variation to Grant

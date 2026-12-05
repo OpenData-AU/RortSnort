@@ -1,0 +1,38 @@
+award:
+  ga_id: GA207221
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: DelivAssure - A novel monitoring device to detect hypoxia during childbirth
+  category: Industry Innovation
+  go_id: GO4636
+  selection_process: Open Competitive
+  purpose: Accurate monitoring of babies for poor oxygenation (hypoxia) during childbirth
+    is crucial to preventing complications which can lead to long term morbidity and
+    mortality for mothers and babies. Current monitoring techniques are based on outdated
+    1960s technology, which produces inadequate and or inaccurate data on this vital
+    indicator. This can lead to serious fetal complications, such as brain damage
+    or other organ damage and unnecessary intervention with emergency Caesarean sections.
+    VitalTrace is bringing together a multidisciplinary team of specialised engineers
+    and product developers, clinicians and researchers to develop a medical device
+    that continuously measures a highly accurate marker of fetal hypoxia.
+  approval_date: '2021-08-25'
+  publish_date: '2021-12-22'
+  start_date: '2022-01-01'
+  end_date: '2025-06-09'
+  value: 3135000.0
+  variation_value: null
+  recipient_name: VITALTRACE PTY LTD
+  recipient_abn: '68618397023'
+  recipient_suburb: WEMBLEY
+  recipient_postcode: '6014'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6009
+  total_value: null
+revisions:
+- ga_version_id: GA207221-V1
+  ga_id: GA207221
+  publish_date: '2024-09-24'
+  value: null
+  reason: Extending end date

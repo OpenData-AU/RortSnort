@@ -1,0 +1,48 @@
+award:
+  ga_id: GA11918
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Assistance with Care and Housing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 242542.59
+  variation_value: 438667.09
+  recipient_name: Anglican Community Services
+  recipient_abn: '39922848563'
+  recipient_suburb: BAULKHAM HILLS
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 681209.68
+revisions:
+- ga_version_id: GA11918-V1
+  ga_id: GA11918
+  publish_date: '2019-03-29'
+  value: 3638.14
+  reason: Increase in funding
+- ga_version_id: GA11918-V2
+  ga_id: GA11918
+  publish_date: '2020-08-26'
+  value: 353155.13
+  reason: Change to End Date
+- ga_version_id: GA11918-V3
+  ga_id: GA11918
+  publish_date: '2022-06-15'
+  value: 81873.82
+  reason: Increase in funding
+- ga_version_id: GA11918-V4
+  ga_id: GA11918
+  publish_date: '2022-07-04'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA187767
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Community Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: GO4595
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2021-07-01'
+  publish_date: '2021-09-03'
+  start_date: '2021-09-02'
+  end_date: '2024-06-30'
+  value: 220000.0
+  variation_value: -146666.66
+  recipient_name: Mission Australia
+  recipient_abn: '15000002522'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 73333.34
+revisions:
+- ga_version_id: GA187767-V1
+  ga_id: GA187767
+  publish_date: '2023-02-20'
+  value: -146666.66
+  reason: Decrease in funding

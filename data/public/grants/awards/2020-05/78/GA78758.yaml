@@ -1,0 +1,35 @@
+award:
+  ga_id: GA78758
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Emergency Food Services
+  approval_date: '2020-04-08'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-11'
+  end_date: '2021-06-30'
+  value: 5385.43
+  variation_value: null
+  recipient_name: Coorong District Council
+  recipient_abn: '36233436743'
+  recipient_suburb: TAILEM BEND
+  recipient_postcode: '5260'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA78758-V1
+  ga_id: GA78758
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA78758-V2
+  ga_id: GA78758
+  publish_date: '2022-02-01'
+  value: null
+  reason: Change to End Date

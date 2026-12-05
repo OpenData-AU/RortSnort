@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485885
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 113992.21
+  variation_value: -55799.94
+  recipient_name: Spinal Cord Injuries Australia
+  recipient_abn: '93001263734'
+  recipient_suburb: LITTLE BAY
+  recipient_postcode: '2036'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 58192.270000000004
+revisions:
+- ga_version_id: GA485885-V1
+  ga_id: GA485885
+  publish_date: '2026-02-04'
+  value: 2498.99
+  reason: Increase in funding
+- ga_version_id: GA485885-V2
+  ga_id: GA485885
+  publish_date: '2026-09-10'
+  value: -58298.93
+  reason: Decrease in funding

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA536748
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2026-02-04'
+  publish_date: '2026-02-06'
+  start_date: '2026-02-06'
+  end_date: '2026-11-30'
+  value: 124000.0
+  variation_value: 24000.0
+  recipient_name: Little Big People Early Learning
+  recipient_abn: '71659882461'
+  recipient_suburb: ASCOT
+  recipient_postcode: '4007'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 148000.0
+revisions:
+- ga_version_id: GA536748-V1
+  ga_id: GA536748
+  publish_date: '2026-10-13'
+  value: 24000.0
+  reason: Updates to Maximum Cap values

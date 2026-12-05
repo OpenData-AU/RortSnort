@@ -1,0 +1,39 @@
+award:
+  ga_id: GA350738
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Causal Knowledge-Empowered Adaptive Federated Learning
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: Federated learning tools are a promising framework for collaborative machine
+    learning (ML) that also maintain data privacy; however, their ability to model
+    heterogeneous data remains a key challenge. This project aims to develop a new
+    learning scheme for coordinated training of ML models that successfully bridges
+    variable data distributions. The framework proposed will be the first globally
+    that can use causal knowledge to 1) handle data heterogeneity across devices and
+    2) address the real-world challenges when only a subset of devices have labelled
+    data. Expected outcomes and benefits include the theoretical underpinnings and
+    algorithms of causality-based collaborative training of ML models while better
+    preserving the users’ data privacy.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 506145.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA350738-V1
+  ga_id: GA350738
+  publish_date: '2025-06-24'
+  value: null
+  reason: Variation to Grant

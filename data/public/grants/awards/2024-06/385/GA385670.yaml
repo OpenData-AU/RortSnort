@@ -1,0 +1,35 @@
+award:
+  ga_id: GA385670
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: GO5304
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2024-02-22'
+  publish_date: '2024-06-28'
+  start_date: '2024-06-25'
+  end_date: '2028-06-30'
+  value: 5290684.3
+  variation_value: 98879.58
+  recipient_name: Tilburg Proprietary Limited
+  recipient_abn: null
+  recipient_suburb: PELICAN WATERS
+  recipient_postcode: '4551'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5389563.88
+revisions:
+- ga_version_id: GA385670-V1
+  ga_id: GA385670
+  publish_date: '2025-06-05'
+  value: 30190.63
+  reason: Increase in funding
+- ga_version_id: GA385670-V2
+  ga_id: GA385670
+  publish_date: '2026-05-27'
+  value: 68688.95
+  reason: Increase in funding

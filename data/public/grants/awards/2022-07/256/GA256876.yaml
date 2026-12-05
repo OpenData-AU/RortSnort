@@ -1,0 +1,42 @@
+award:
+  ga_id: GA256876
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Peak & Advisory Bodies
+  sub_program: Health Peak & Advisory Bodies
+  category: Public Health Services
+  go_id: GO4487
+  selection_process: Open Competitive
+  purpose: This Programme aims to provide the Australian Government with access to
+    high quality health sector information to improve the capacity, quality and safety
+    of Australia's health care system.
+  approval_date: '2022-02-28'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2025-06-30'
+  value: 1540000.0
+  variation_value: 575365.6699999999
+  recipient_name: Suicide Prevention Australia Limited
+  recipient_abn: '64461352676'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2115365.67
+revisions:
+- ga_version_id: GA256876-V1
+  ga_id: GA256876
+  publish_date: '2025-02-26'
+  value: 17456.16
+  reason: Increase in funding
+- ga_version_id: GA256876-V2
+  ga_id: GA256876
+  publish_date: '2025-05-20'
+  value: 528974.6
+  reason: Change to End Date
+- ga_version_id: GA256876-V3
+  ga_id: GA256876
+  publish_date: '2025-12-11'
+  value: 28934.91
+  reason: Increase in funding

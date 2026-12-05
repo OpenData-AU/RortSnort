@@ -1,0 +1,41 @@
+award:
+  ga_id: GA391137
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CALD PASTT Program
+  sub_program: CALD - Program of Assistance for Survivors of Torture and Trauma
+  category: Mental Health
+  go_id: GO6889
+  selection_process: Closed Non-Competitive
+  purpose: CALD - Program of Assistance for Survivors of Torture and Trauma
+  approval_date: '2024-06-18'
+  publish_date: '2024-08-22'
+  start_date: '2024-08-14'
+  end_date: '2027-06-30'
+  value: 1607794.4
+  variation_value: 343044.0
+  recipient_name: Melaleuca Refugee Centre Torture and Trauma Survivors Service of
+    the NT Incorpor
+  recipient_abn: '50116495405'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1950838.4
+revisions:
+- ga_version_id: GA391137-V1
+  ga_id: GA391137
+  publish_date: '2025-06-11'
+  value: 41175.73
+  reason: Change to End Date
+- ga_version_id: GA391137-V2
+  ga_id: GA391137
+  publish_date: '2025-06-26'
+  value: 41295.66
+  reason: Change to End Date
+- ga_version_id: GA391137-V3
+  ga_id: GA391137
+  publish_date: '2026-07-02'
+  value: 260572.61
+  reason: Increase in funding

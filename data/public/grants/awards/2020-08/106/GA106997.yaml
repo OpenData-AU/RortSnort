@@ -1,0 +1,50 @@
+award:
+  ga_id: GA106997
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 92480.0
+  variation_value: 58720.0
+  recipient_name: Presbyterian Church of Victoria Social Services Committee
+  recipient_abn: '88062387499'
+  recipient_suburb: KILSYTH
+  recipient_postcode: '3137'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 151200.0
+revisions:
+- ga_version_id: GA106997-V1
+  ga_id: GA106997
+  publish_date: '2020-09-16'
+  value: 10560.0
+  reason: Increase in funding
+- ga_version_id: GA106997-V2
+  ga_id: GA106997
+  publish_date: '2021-02-11'
+  value: 56800.0
+  reason: Increase in funding
+- ga_version_id: GA106997-V3
+  ga_id: GA106997
+  publish_date: '2021-04-13'
+  value: -56800.0
+  reason: Decrease in funding
+- ga_version_id: GA106997-V4
+  ga_id: GA106997
+  publish_date: '2021-04-21'
+  value: 48160.0
+  reason: Increase in funding
+- ga_version_id: GA106997-V5
+  ga_id: GA106997
+  publish_date: '2021-04-27'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA506835
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO7846
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2025-08-25'
+  publish_date: '2025-09-26'
+  start_date: '2025-09-11'
+  end_date: '2028-06-30'
+  value: 16087392.78
+  variation_value: 29832707.849999998
+  recipient_name: HNECC Limited
+  recipient_abn: '51604341362'
+  recipient_suburb: BROADMEADOW
+  recipient_postcode: '2292'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 45920100.629999995
+revisions:
+- ga_version_id: GA506835-V1
+  ga_id: GA506835
+  publish_date: '2026-05-27'
+  value: 29309482.95
+  reason: Increase in funding
+- ga_version_id: GA506835-V2
+  ga_id: GA506835
+  publish_date: '2026-08-11'
+  value: 523224.9
+  reason: Increase in funding

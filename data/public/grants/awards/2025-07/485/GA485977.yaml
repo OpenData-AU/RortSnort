@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485977
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1082594.33
+  variation_value: 129076.18
+  recipient_name: Australian Regional and Remote Community Services Limited
+  recipient_abn: '88167926132'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1211670.51
+revisions:
+- ga_version_id: GA485977-V1
+  ga_id: GA485977
+  publish_date: '2026-01-29'
+  value: 23733.2
+  reason: Increase in funding
+- ga_version_id: GA485977-V2
+  ga_id: GA485977
+  publish_date: '2026-10-12'
+  value: 105342.98
+  reason: Increase in funding

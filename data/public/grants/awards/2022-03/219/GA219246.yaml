@@ -1,0 +1,40 @@
+award:
+  ga_id: GA219246
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5231
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-10-21'
+  publish_date: '2022-03-01'
+  start_date: '2022-02-18'
+  end_date: '2024-06-30'
+  value: 1403633.62
+  variation_value: 1470685.1099999999
+  recipient_name: Primary Health Tasmania Limited
+  recipient_abn: '47082572629'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2874318.73
+revisions:
+- ga_version_id: GA219246-V1
+  ga_id: GA219246
+  publish_date: '2022-05-02'
+  value: 480726.87
+  reason: Increase in funding
+- ga_version_id: GA219246-V2
+  ga_id: GA219246
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA219246-V3
+  ga_id: GA219246
+  publish_date: '2025-07-08'
+  value: 989958.24
+  reason: Change to End Date

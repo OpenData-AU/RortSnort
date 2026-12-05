@@ -1,0 +1,31 @@
+award:
+  ga_id: GA67982
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO2895
+  selection_process: Open Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia
+  approval_date: '2019-10-30'
+  publish_date: '2020-01-02'
+  start_date: '2019-12-20'
+  end_date: '2022-12-31'
+  value: 1567500.0
+  variation_value: null
+  recipient_name: Deakin University
+  recipient_abn: '56721584203'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA67982-V1
+  ga_id: GA67982
+  publish_date: '2020-09-09'
+  value: null
+  reason: Change to End Date

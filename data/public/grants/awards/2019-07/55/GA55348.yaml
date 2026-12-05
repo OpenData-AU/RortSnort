@@ -1,0 +1,50 @@
+award:
+  ga_id: GA55348
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 7290.13
+  variation_value: 23010.690000000002
+  recipient_name: City of Greater Geelong
+  recipient_abn: '18374210672'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 30300.820000000003
+revisions:
+- ga_version_id: GA55348-V1
+  ga_id: GA55348
+  publish_date: '2019-11-18'
+  value: 109.35
+  reason: Increase in funding
+- ga_version_id: GA55348-V2
+  ga_id: GA55348
+  publish_date: '2020-05-13'
+  value: 15148.62
+  reason: Increase in funding
+- ga_version_id: GA55348-V3
+  ga_id: GA55348
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55348-V4
+  ga_id: GA55348
+  publish_date: '2022-05-04'
+  value: 7752.72
+  reason: Increase in funding
+- ga_version_id: GA55348-V5
+  ga_id: GA55348
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,49 @@
+award:
+  ga_id: GA28975
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Ultrasensitive chemical analysis of single cells by mass spectrometry
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to significantly improve the analysis of single cells
+    by mass spectrometry with ultrahigh sensitivity. Molecular differences between
+    cells in large populations can be important in many processes, including cell
+    differentiation and signalling. However, most measurements result in the chemical
+    heterogeneity between cells being masked by the bulk population. Recent discoveries
+    now make it feasible to measure thousands of proteins and small molecules from
+    single cells. This project aims to leverage these breakthroughs to allow heterogeneity
+    to be characterised in single cells with unprecedented molecular detail. This
+    is expected to be important for future biological discovery, as well as disease
+    prediction and drug discovery.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 390000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA28975-V1
+  ga_id: GA28975
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28975-V2
+  ga_id: GA28975
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28975-V3
+  ga_id: GA28975
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant

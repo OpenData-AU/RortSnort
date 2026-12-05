@@ -1,0 +1,40 @@
+award:
+  ga_id: GA213355
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2022-01-10'
+  start_date: '2021-12-13'
+  end_date: '2022-12-31'
+  value: 1575597.05
+  variation_value: -270163.73
+  recipient_name: Melbourne City Mission
+  recipient_abn: '56161846149'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1305433.32
+revisions:
+- ga_version_id: GA213355-V1
+  ga_id: GA213355
+  publish_date: '2022-02-28'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA213355-V2
+  ga_id: GA213355
+  publish_date: '2022-08-31'
+  value: 26245.52
+  reason: Increase in funding
+- ga_version_id: GA213355-V3
+  ga_id: GA213355
+  publish_date: '2022-10-10'
+  value: -296409.25
+  reason: Decrease in funding

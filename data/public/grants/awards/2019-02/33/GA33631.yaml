@@ -1,0 +1,46 @@
+award:
+  ga_id: GA33631
+  uuid: null
+  agency: Department of Social Services
+  program: Employment Assistance - NSW
+  sub_program: Disability Employment Assistance
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Funds Australian Disability Enterprises, which are commercial businesses,
+    to provide employment for people with a disability.
+  approval_date: '2015-05-11'
+  publish_date: '2019-02-11'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 4654.1
+  variation_value: null
+  recipient_name: Unisson Disability Limited
+  recipient_abn: '28613272772'
+  recipient_suburb: PYMBLE
+  recipient_postcode: '2073'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA33631-V1
+  ga_id: GA33631
+  publish_date: '2019-06-03'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA33631-V2
+  ga_id: GA33631
+  publish_date: '2019-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA33631-V3
+  ga_id: GA33631
+  publish_date: '2019-07-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA33631-V4
+  ga_id: GA33631
+  publish_date: '2020-06-29'
+  value: null
+  reason: Increase in funding

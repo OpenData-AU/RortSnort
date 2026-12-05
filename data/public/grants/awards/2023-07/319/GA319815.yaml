@@ -1,0 +1,43 @@
+award:
+  ga_id: GA319815
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2023-02-08'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2024-07-31'
+  value: 7858.13
+  variation_value: 18834.420000000002
+  recipient_name: Boort District Health
+  recipient_abn: '61440342041'
+  recipient_suburb: BOORT
+  recipient_postcode: '3537'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 26692.550000000003
+revisions:
+- ga_version_id: GA319815-V1
+  ga_id: GA319815
+  publish_date: '2024-05-17'
+  value: 11998.7
+  reason: Change to End Date
+- ga_version_id: GA319815-V2
+  ga_id: GA319815
+  publish_date: '2024-11-06'
+  value: 5176.3
+  reason: Increase in funding
+- ga_version_id: GA319815-V3
+  ga_id: GA319815
+  publish_date: '2025-01-08'
+  value: 1659.42
+  reason: Increase in funding

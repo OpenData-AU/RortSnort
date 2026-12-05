@@ -1,0 +1,32 @@
+award:
+  ga_id: GA56200
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: Medical Research Future Fund (MRFF)Frontier Health & Medical Research
+    Fund
+  category: Medical Research
+  go_id: GO1980
+  selection_process: Open Competitive
+  purpose: Medical Research Future Fund (MRFF) Frontier Health & Medical Research
+    Program Stage One – Precision Medicine in Epilepsy.
+  approval_date: '2019-07-09'
+  publish_date: '2019-07-17'
+  start_date: '2019-07-09'
+  end_date: '2020-09-30'
+  value: 999956.0
+  variation_value: 197856.0
+  recipient_name: UNIVERSITY OF MELBOURNE
+  recipient_abn: '84002705224'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3084
+  total_value: 1197812.0
+revisions:
+- ga_version_id: GA56200-V1
+  ga_id: GA56200
+  publish_date: '2020-07-09'
+  value: 197856.0
+  reason: Increase funding/extend end date

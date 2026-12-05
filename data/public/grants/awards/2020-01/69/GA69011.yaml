@@ -1,0 +1,42 @@
+award:
+  ga_id: GA69011
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Structural basis of gating in hERG potassium ion channel proteins
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to use cryo-electron microscopy to determine atomic resolution
+    structures of open, closed and inactivated states of an ion channel important
+    for regulating activity in the heart and the brain. This work will provide fundamental
+    insights into how ion channel proteins utilise electrochemical energy to mechanically
+    open and close gates that regulate ion flow across cell membranes. Electrical
+    signalling is ubiquitous in biology but is of particular importance in the brain
+    and heart where ion channels are important therapeutic targets for cardiovascular
+    and psychiatric diseases.
+  approval_date: '2020-01-06'
+  publish_date: '2020-01-10'
+  start_date: '2020-01-06'
+  end_date: '2022-12-31'
+  value: 477513.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA69011-V1
+  ga_id: GA69011
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA69011-V2
+  ga_id: GA69011
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA174893
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 117428.37
+  variation_value: 58714.189999999995
+  recipient_name: Disability Matters Inc.
+  recipient_abn: '71168476100'
+  recipient_suburb: ATHERTON
+  recipient_postcode: '4883'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 176142.56
+revisions:
+- ga_version_id: GA174893-V1
+  ga_id: GA174893
+  publish_date: '2022-01-13'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174893-V2
+  ga_id: GA174893
+  publish_date: '2022-10-19'
+  value: 58784.42
+  reason: Increase in funding
+- ga_version_id: GA174893-V3
+  ga_id: GA174893
+  publish_date: '2022-11-01'
+  value: -70.23
+  reason: Decrease in funding
+- ga_version_id: GA174893-V4
+  ga_id: GA174893
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date

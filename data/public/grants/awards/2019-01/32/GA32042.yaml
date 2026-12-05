@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32042
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-03'
+  end_date: '2021-06-30'
+  value: 38500.0
+  variation_value: 36154.92
+  recipient_name: Playgroup NSW Incorporated
+  recipient_abn: '97616861198'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 74654.92
+revisions:
+- ga_version_id: GA32042-V1
+  ga_id: GA32042
+  publish_date: '2021-04-12'
+  value: 16166.76
+  reason: Increase in funding
+- ga_version_id: GA32042-V2
+  ga_id: GA32042
+  publish_date: '2021-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32042-V3
+  ga_id: GA32042
+  publish_date: '2022-05-04'
+  value: 19250.0
+  reason: Increase in funding
+- ga_version_id: GA32042-V4
+  ga_id: GA32042
+  publish_date: '2022-06-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32042-V5
+  ga_id: GA32042
+  publish_date: '2023-07-07'
+  value: 738.16
+  reason: Increase in funding

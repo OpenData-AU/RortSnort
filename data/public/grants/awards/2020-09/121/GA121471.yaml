@@ -1,0 +1,40 @@
+award:
+  ga_id: GA121471
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 309600.0
+  variation_value: 121800.0
+  recipient_name: Calvary Home Care Services Limited
+  recipient_abn: '44118225559'
+  recipient_suburb: MOUNT WAVERLEY
+  recipient_postcode: '3149'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 431400.0
+revisions:
+- ga_version_id: GA121471-V1
+  ga_id: GA121471
+  publish_date: '2020-09-21'
+  value: -43920.0
+  reason: Decrease in funding
+- ga_version_id: GA121471-V2
+  ga_id: GA121471
+  publish_date: '2021-02-26'
+  value: 165720.0
+  reason: Increase in funding
+- ga_version_id: GA121471-V3
+  ga_id: GA121471
+  publish_date: '2021-03-11'
+  value: null
+  reason: Change to End Date

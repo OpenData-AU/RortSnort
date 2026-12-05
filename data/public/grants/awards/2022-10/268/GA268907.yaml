@@ -1,0 +1,32 @@
+award:
+  ga_id: GA268907
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Aged Care Medication Management
+  sub_program: Supporting Medication Management in Residential Aged Care
+  category: Health Promotion and Prevention Programs
+  go_id: GO5666
+  selection_process: Demand Driven
+  purpose: Funding to address poor medication management in residential aged care
+    including improving linkages across settings through the use of electronic National
+    Residential Medication Charts and My Health Record
+  approval_date: '2022-09-07'
+  publish_date: '2022-10-10'
+  start_date: '2022-10-06'
+  end_date: '2023-10-05'
+  value: 19800.0
+  variation_value: null
+  recipient_name: Shire of Wanneroo Aged Persons' Homes Trust (Inc.)
+  recipient_abn: '85599875887'
+  recipient_suburb: WANNEROO
+  recipient_postcode: '6065'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA268907-V1
+  ga_id: GA268907
+  publish_date: '2023-11-23'
+  value: null
+  reason: Change to End Date

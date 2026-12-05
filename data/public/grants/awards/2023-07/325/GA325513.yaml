@@ -1,0 +1,41 @@
+award:
+  ga_id: GA325513
+  uuid: null
+  agency: Attorney-General's Department
+  program: Family Violence and Cross Examination of Parties Scheme
+  sub_program: Family Violence and Cross Examination of Parties Scheme
+  category: Legal Services
+  go_id: GO5872
+  selection_process: Closed Non-Competitive
+  purpose: Aims to improve the wellbeing of Australian families, particularly families
+    with children, who are at risk or separating, or who have separated.
+  approval_date: '2023-05-02'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2027-06-30'
+  value: 7769479.0
+  variation_value: 1120945.0
+  recipient_name: Legal Aid Commission of Western Australia
+  recipient_abn: '96166412580'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8890424.0
+revisions:
+- ga_version_id: GA325513-V1
+  ga_id: GA325513
+  publish_date: '2025-05-20'
+  value: 410560.0
+  reason: Increase in funding
+- ga_version_id: GA325513-V2
+  ga_id: GA325513
+  publish_date: '2026-05-20'
+  value: 100000.0
+  reason: Increase in funding
+- ga_version_id: GA325513-V3
+  ga_id: GA325513
+  publish_date: '2026-07-02'
+  value: 610385.0
+  reason: Additional Funding

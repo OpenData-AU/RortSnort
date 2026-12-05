@@ -1,0 +1,45 @@
+award:
+  ga_id: GA106755
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 126080.0
+  variation_value: 97120.0
+  recipient_name: Brotherhood of St Laurence
+  recipient_abn: '24603467024'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 223200.0
+revisions:
+- ga_version_id: GA106755-V1
+  ga_id: GA106755
+  publish_date: '2020-09-16'
+  value: 6720.0
+  reason: Increase in funding
+- ga_version_id: GA106755-V2
+  ga_id: GA106755
+  publish_date: '2020-09-21'
+  value: 10320.0
+  reason: Increase in funding
+- ga_version_id: GA106755-V3
+  ga_id: GA106755
+  publish_date: '2021-02-11'
+  value: 80080.0
+  reason: Increase in funding
+- ga_version_id: GA106755-V4
+  ga_id: GA106755
+  publish_date: '2021-03-02'
+  value: null
+  reason: Change to End Date

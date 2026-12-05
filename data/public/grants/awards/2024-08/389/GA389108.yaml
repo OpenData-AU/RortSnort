@@ -1,0 +1,41 @@
+award:
+  ga_id: GA389108
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC 1st Nations AC Infrastructure Sppt
+  sub_program: RC 1st Nations AC Infrastructure Sppt
+  category: Aged Care
+  go_id: GO6593
+  selection_process: Open Competitive
+  purpose: Royal Commission First Nations People and Special Needs Aged Care Infrastructure
+    Support
+  approval_date: '2024-05-16'
+  publish_date: '2024-08-14'
+  start_date: '2024-08-06'
+  end_date: '2025-09-30'
+  value: 826890.0
+  variation_value: 71456.24
+  recipient_name: Central Desert Regional Council
+  recipient_abn: '93873628303'
+  recipient_suburb: ALICE SPRINGS
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 898346.24
+revisions:
+- ga_version_id: GA389108-V1
+  ga_id: GA389108
+  publish_date: '2025-07-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA389108-V2
+  ga_id: GA389108
+  publish_date: '2026-04-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA389108-V3
+  ga_id: GA389108
+  publish_date: '2026-09-17'
+  value: 71456.24
+  reason: Change to End Date

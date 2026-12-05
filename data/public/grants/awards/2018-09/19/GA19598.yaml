@@ -1,0 +1,35 @@
+award:
+  ga_id: GA19598
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Building an Indigenous Workforce in Community Care
+  sub_program: Building an Indigenous Workforce in Community Care
+  category: Indigenous Education
+  go_id: null
+  selection_process: Open Competitive
+  purpose: 2007-08 Budget Measure
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 26296.67
+  variation_value: 26664.81
+  recipient_name: Dandenong & District Aborigines Co-Operative Limited
+  recipient_abn: '34256073685'
+  recipient_suburb: DANDENONG
+  recipient_postcode: '3175'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 52961.479999999996
+revisions:
+- ga_version_id: GA19598-V1
+  ga_id: GA19598
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA19598-V2
+  ga_id: GA19598
+  publish_date: '2020-08-26'
+  value: 26664.81
+  reason: Change to End Date

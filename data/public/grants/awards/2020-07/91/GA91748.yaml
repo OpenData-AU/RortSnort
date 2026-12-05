@@ -1,0 +1,44 @@
+award:
+  ga_id: GA91748
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Manufacturing consortium for cancer radioimmunotherapy
+  category: Industry Innovation
+  go_id: GO3669
+  selection_process: Open Competitive
+  purpose: GlyTherix is an Australian SME developing antibody treatments for cancer.
+    Radioimmunotherapy (RIT) uses antibodies to selectively deliver radiation to kill
+    cancer cells, while limiting damage to healthy cells. Despite its tremendous potential,
+    widespread adoption of RIT has been limited by the complex manufacturing process
+    and short shelf life of the radioscope. This project brings together Australian
+    SME's, Universities and Government research organisations CSIRO and ANSTO to pioneer
+    manufacturing of "shake-and-bake" kits that allow on-site, on-demand production
+    of RITs in hospital radiopharmacies. Miltusimab antibody will be used as a testbed
+    for the entire production process and testing safety and efficacy in a Phase 1
+    clinical trial.
+  approval_date: '2020-06-18'
+  publish_date: '2020-07-08'
+  start_date: '2020-07-07'
+  end_date: '2023-06-30'
+  value: 3300000.0
+  variation_value: null
+  recipient_name: GLYTHERIX LTD
+  recipient_abn: '66621291996'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2113
+  total_value: null
+revisions:
+- ga_version_id: GA91748-V1
+  ga_id: GA91748
+  publish_date: '2023-01-25'
+  value: null
+  reason: Extending end date
+- ga_version_id: GA91748-V2
+  ga_id: GA91748
+  publish_date: '2024-07-22'
+  value: null
+  reason: Extension of grant term

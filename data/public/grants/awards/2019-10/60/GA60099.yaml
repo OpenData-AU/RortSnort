@@ -1,0 +1,55 @@
+award:
+  ga_id: GA60099
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-21'
+  end_date: '2020-06-30'
+  value: 348495.4
+  variation_value: 353722.83999999997
+  recipient_name: St Basils Homes
+  recipient_abn: '47082585988'
+  recipient_suburb: LAKEMBA
+  recipient_postcode: '2195'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 702218.24
+revisions:
+- ga_version_id: GA60099-V1
+  ga_id: GA60099
+  publish_date: '2020-03-19'
+  value: 713458.96
+  reason: Increase in funding
+- ga_version_id: GA60099-V2
+  ga_id: GA60099
+  publish_date: '2020-05-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60099-V3
+  ga_id: GA60099
+  publish_date: '2020-06-11'
+  value: 713458.94
+  reason: Increase in funding
+- ga_version_id: GA60099-V4
+  ga_id: GA60099
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA60099-V5
+  ga_id: GA60099
+  publish_date: '2020-11-11'
+  value: -1073196.16
+  reason: Decrease in funding
+- ga_version_id: GA60099-V6
+  ga_id: GA60099
+  publish_date: '2020-12-09'
+  value: null
+  reason: Change to End Date

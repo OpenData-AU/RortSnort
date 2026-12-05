@@ -1,0 +1,43 @@
+award:
+  ga_id: GA385976
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Eye and Ear Surgical Support
+  sub_program: Indigenous Eye and Ear Surgical Support
+  category: Indigenous Health
+  go_id: GO6812
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2024-03-13'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2025-06-30'
+  value: 314580.2
+  variation_value: 645561.4
+  recipient_name: NSW Rural Doctors Network Ltd
+  recipient_abn: '52081388810'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 960141.6000000001
+revisions:
+- ga_version_id: GA385976-V1
+  ga_id: GA385976
+  publish_date: '2024-12-05'
+  value: 322780.7
+  reason: Increase in funding
+- ga_version_id: GA385976-V2
+  ga_id: GA385976
+  publish_date: '2024-12-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA385976-V3
+  ga_id: GA385976
+  publish_date: '2026-04-21'
+  value: 322780.7
+  reason: Change to End Date

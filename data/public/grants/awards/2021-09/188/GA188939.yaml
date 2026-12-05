@@ -1,0 +1,49 @@
+award:
+  ga_id: GA188939
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Topological phases of matter for quantum computation
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4383
+  selection_process: Targeted or Restricted Competitive
+  purpose: A global effort is underway to build quantum computers at scale. There
+    are promising approaches based on quantum phases of matter with exotic topological
+    properties that are harnessed to protect fragile quantum information. This project
+    aims to take advantage of recent breakthroughs in three dimensional topological
+    phases to discover new materials and design better components for quantum computers.
+    This addresses the significant question of what the analogue of a transistor will
+    be in a full scale quantum computer. Benefits include classification of three
+    dimensional topological phases and the discovery of better routes to scalable
+    quantum computing, potentially causing a fundamental shift in the direction of
+    this global research effort.
+  approval_date: '2021-09-09'
+  publish_date: '2021-09-14'
+  start_date: '2022-01-01'
+  end_date: '2024-12-31'
+  value: 396000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA188939-V1
+  ga_id: GA188939
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA188939-V2
+  ga_id: GA188939
+  publish_date: '2021-11-16'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA188939-V3
+  ga_id: GA188939
+  publish_date: '2024-03-06'
+  value: null
+  reason: Variation to Grant

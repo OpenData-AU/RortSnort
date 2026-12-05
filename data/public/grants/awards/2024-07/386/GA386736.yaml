@@ -1,0 +1,35 @@
+award:
+  ga_id: GA386736
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: GO5304
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2024-01-22'
+  publish_date: '2024-07-09'
+  start_date: '2024-07-01'
+  end_date: '2028-06-30'
+  value: 5150151.6
+  variation_value: 110141.95999999999
+  recipient_name: HammondCare
+  recipient_abn: '48000026219'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5260293.56
+revisions:
+- ga_version_id: GA386736-V1
+  ga_id: GA386736
+  publish_date: '2025-06-11'
+  value: 41453.01
+  reason: Increase in funding
+- ga_version_id: GA386736-V2
+  ga_id: GA386736
+  publish_date: '2026-05-27'
+  value: 68688.95
+  reason: Increase in funding

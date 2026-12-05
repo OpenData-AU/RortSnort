@@ -1,0 +1,48 @@
+award:
+  ga_id: GA148072
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Infrastructure, Equipment and Facilities
+  sub_program: A fast fluorescence lifetime imaging microscope to track protein dynamics
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3543
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to establish a fast fluorescence lifetime imaging microscope
+    that can track the intracellular journey of a protein throughout the entire structural
+    framework of a living cell. By coupling single particle tracking technology with
+    a cutting-edge fluorescence lifetime camera, this one-of-a-kind microscope will
+    enable protein mobility and interaction to be spatially mapped with unprecedented
+    temporal resolution. The benefit of this technology is that it will enable scientists
+    in Australia to image, for the first time, the biophysical mechanism by which
+    a protein navigates intracellular architecture to regulate a complex biological
+    function at the single molecule level.
+  approval_date: '2021-01-20'
+  publish_date: '2021-01-27'
+  start_date: '2021-01-20'
+  end_date: '2021-12-31'
+  value: 289381.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA148072-V1
+  ga_id: GA148072
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA148072-V2
+  ga_id: GA148072
+  publish_date: '2021-10-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA148072-V3
+  ga_id: GA148072
+  publish_date: '2022-04-29'
+  value: null
+  reason: Variation to Grant

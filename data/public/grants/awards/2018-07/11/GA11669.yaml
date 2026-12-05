@@ -1,0 +1,48 @@
+award:
+  ga_id: GA11669
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 8458.32
+  variation_value: 1296.8500000000004
+  recipient_name: Mampu Maninja-Kurlangu Jarlu Patu-Ku Aboriginal Corporation
+  recipient_abn: '37001779820'
+  recipient_suburb: YUENDUMU
+  recipient_postcode: 0872
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9755.17
+revisions:
+- ga_version_id: GA11669-V1
+  ga_id: GA11669
+  publish_date: '2019-03-19'
+  value: 126.87
+  reason: Increase in funding
+- ga_version_id: GA11669-V2
+  ga_id: GA11669
+  publish_date: '2020-08-26'
+  value: 8984.26
+  reason: Change to End Date
+- ga_version_id: GA11669-V3
+  ga_id: GA11669
+  publish_date: '2020-09-09'
+  value: -7814.28
+  reason: Decrease in funding
+- ga_version_id: GA11669-V4
+  ga_id: GA11669
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

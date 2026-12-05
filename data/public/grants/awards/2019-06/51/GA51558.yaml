@@ -1,0 +1,36 @@
+award:
+  ga_id: GA51558
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Square Kilometre Array Radio Telescope Project
+  sub_program: SKA Radio Telescope Project
+  category: Scientific Research
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: AARNET is contributing to the design of the SKA signal and data transport
+    network infrastructure, in partnership with the SKA Organisation and as part of
+    the broader international collaboration to design Phase 1 of the SKA Observatory.  The
+    grant is provided specifically to undertake the 'bridging' phase of the signal
+    and data transport network design, which will progress the initial preconstuction
+    phase work to the Critical Design Review stage, encompassing subsequent CDR closeout
+    and Construction Proposal development actions.
+  approval_date: '2019-02-12'
+  publish_date: '2019-06-21'
+  start_date: '2019-06-16'
+  end_date: '2021-05-01'
+  value: 370000.0
+  variation_value: 37000.0
+  recipient_name: AARNET PTY LTD
+  recipient_abn: '54084540518'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2067
+  total_value: 407000.0
+revisions:
+- ga_version_id: GA51558-V1
+  ga_id: GA51558
+  publish_date: '2019-06-24'
+  value: 37000.0
+  reason: GST incorrectly omitted when PO raised

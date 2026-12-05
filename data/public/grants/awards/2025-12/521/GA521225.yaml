@@ -1,0 +1,39 @@
+award:
+  ga_id: GA521225
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Fixing the holes in Bayesian model comparison
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7575
+  selection_process: Targeted or Restricted Competitive
+  purpose: Bayesian methods underlie many recent advances in data science, machine
+    learning and AI. However they have a ‘hole’ which means that analyses comparing
+    models can be arbitrarily wrong, without the user even knowing. This project aims
+    to fix this hole, building on recent advances in Bayesian theory and machine learning.
+    Significantly, it will enable an analyst to just use Bayesian methods, without
+    having to worry about whether their analysis has been compromised. Expected outcomes
+    include new theory, algorithms, and practical tools for reliable and robust Bayesian
+    model comparison in modern analytic challenges. This will benefit the many researchers,
+    professionals and analysts who use or develop Bayesian methods to make decisions
+    from data.
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-09'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 610011.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA521225-V1
+  ga_id: GA521225
+  publish_date: '2026-05-20'
+  value: null
+  reason: Variation to Grant

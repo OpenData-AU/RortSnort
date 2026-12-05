@@ -1,0 +1,30 @@
+award:
+  ga_id: GA385086
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - NSW Undergraduate
+  category: Education Support
+  go_id: GO6611
+  selection_process: Demand Driven
+  purpose: Round 1 Commonwealth Teaching Scholarships
+  approval_date: '2024-06-24'
+  publish_date: '2024-06-27'
+  start_date: '2024-06-24'
+  end_date: '2037-12-31'
+  value: 120000.0
+  variation_value: -40000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 80000.0
+revisions:
+- ga_version_id: GA385086-V1
+  ga_id: GA385086
+  publish_date: '2025-07-07'
+  value: -40000.0
+  reason: Withdrawal UG24-01874

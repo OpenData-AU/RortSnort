@@ -1,0 +1,58 @@
+award:
+  ga_id: GA7513
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 11962.73
+  variation_value: 38431.86
+  recipient_name: Brotherhood of St Laurence
+  recipient_abn: '24603467024'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 50394.59
+revisions:
+- ga_version_id: GA7513-V1
+  ga_id: GA7513
+  publish_date: '2019-03-29'
+  value: -218.62
+  reason: Decrease in funding
+- ga_version_id: GA7513-V2
+  ga_id: GA7513
+  publish_date: '2020-08-26'
+  value: 26734.69
+  reason: Change to End Date
+- ga_version_id: GA7513-V3
+  ga_id: GA7513
+  publish_date: '2020-09-14'
+  value: -229.7
+  reason: Decrease in funding
+- ga_version_id: GA7513-V4
+  ga_id: GA7513
+  publish_date: '2020-10-27'
+  value: 12604.87
+  reason: Increase in funding
+- ga_version_id: GA7513-V5
+  ga_id: GA7513
+  publish_date: '2020-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA7513-V6
+  ga_id: GA7513
+  publish_date: '2020-12-24'
+  value: -459.38
+  reason: Decrease in funding

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA191590
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Regional and Other Special Needs Building Fund
+  sub_program: Rural Regional and Other Special Needs Building Fund
+  category: Public Health Services
+  go_id: GO2790
+  selection_process: Targeted or Restricted Competitive
+  purpose: Competitive grants for the construction/upgrade of residential aged care
+    facilities in regional locations and/or for people from special needs groups,
+    supported, concessional, assisted or low means residents, where other funding
+    is not available.
+  approval_date: '2021-07-30'
+  publish_date: '2021-10-06'
+  start_date: '2021-09-23'
+  end_date: '2023-01-31'
+  value: 1012500.5
+  variation_value: null
+  recipient_name: Finley Regional Care Ltd
+  recipient_abn: '55003153240'
+  recipient_suburb: FINLEY
+  recipient_postcode: '2713'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA191590-V1
+  ga_id: GA191590
+  publish_date: '2023-01-20'
+  value: null
+  reason: Change to End Date

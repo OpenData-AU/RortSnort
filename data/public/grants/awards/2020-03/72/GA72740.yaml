@@ -1,0 +1,63 @@
+award:
+  ga_id: GA72740
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-12-23'
+  publish_date: '2020-03-19'
+  start_date: '2020-03-06'
+  end_date: '2020-06-30'
+  value: 11000.84
+  variation_value: 58675.67999999999
+  recipient_name: OneCare Limited
+  recipient_abn: '84100869421'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 69676.51999999999
+revisions:
+- ga_version_id: GA72740-V1
+  ga_id: GA72740
+  publish_date: '2020-06-16'
+  value: 22521.51
+  reason: Increase in funding
+- ga_version_id: GA72740-V2
+  ga_id: GA72740
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72740-V3
+  ga_id: GA72740
+  publish_date: '2022-03-11'
+  value: 11525.99
+  reason: Increase in funding
+- ga_version_id: GA72740-V4
+  ga_id: GA72740
+  publish_date: '2022-04-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72740-V5
+  ga_id: GA72740
+  publish_date: '2023-03-27'
+  value: 12102.3
+  reason: Increase in funding
+- ga_version_id: GA72740-V6
+  ga_id: GA72740
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72740-V7
+  ga_id: GA72740
+  publish_date: '2024-05-17'
+  value: 12525.88
+  reason: Change to End Date

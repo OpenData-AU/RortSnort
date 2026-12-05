@@ -1,0 +1,37 @@
+award:
+  ga_id: GA248141
+  uuid: null
+  agency: Department of Defence
+  program: Department of Defence Departmental Program 2.1
+  sub_program: Skilling Australia's Defence Industry
+  category: Defence
+  go_id: GO4147
+  selection_process: Open Non-competitive
+  purpose: A Skilling Australia's Defence Industry Grants Program grant was awarded
+    to provide technical and training skills training and Original Equipment Manufacturer
+    (OEM) training.
+  approval_date: '2022-06-08'
+  publish_date: '2022-06-15'
+  start_date: '2022-06-09'
+  end_date: '2023-09-07'
+  value: 164409.3
+  variation_value: null
+  recipient_name: ZANGOLD PTY LTD
+  recipient_abn: '46003083609'
+  recipient_suburb: SPRING HILL
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: null
+revisions:
+- ga_version_id: GA248141-V1
+  ga_id: GA248141
+  publish_date: '2023-06-28'
+  value: null
+  reason: Correction to grant award details
+- ga_version_id: GA248141-V2
+  ga_id: GA248141
+  publish_date: '2023-09-04'
+  value: null
+  reason: Remediation identified start date difference

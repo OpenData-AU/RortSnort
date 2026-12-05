@@ -1,0 +1,45 @@
+award:
+  ga_id: GA352870
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-13'
+  publish_date: '2024-01-15'
+  start_date: '2024-01-05'
+  end_date: '2026-06-30'
+  value: 6580875.72
+  variation_value: 99683.01
+  recipient_name: Mosaic Support Services (TAS) Inc
+  recipient_abn: '72733048258'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6680558.7299999995
+revisions:
+- ga_version_id: GA352870-V1
+  ga_id: GA352870
+  publish_date: '2024-08-20'
+  value: -20779.41
+  reason: Decrease in funding
+- ga_version_id: GA352870-V2
+  ga_id: GA352870
+  publish_date: '2025-10-02'
+  value: 67016.61
+  reason: Increase in funding
+- ga_version_id: GA352870-V3
+  ga_id: GA352870
+  publish_date: '2025-11-12'
+  value: 62249.35
+  reason: Increase in funding
+- ga_version_id: GA352870-V4
+  ga_id: GA352870
+  publish_date: '2025-12-18'
+  value: -8803.54
+  reason: Decrease in funding

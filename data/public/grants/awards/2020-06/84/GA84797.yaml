@@ -1,0 +1,50 @@
+award:
+  ga_id: GA84797
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights
+  approval_date: '2020-06-10'
+  publish_date: '2020-06-17'
+  start_date: '2020-06-11'
+  end_date: '2020-09-30'
+  value: 15130.0
+  variation_value: 3346.98
+  recipient_name: Rotor-Lift Aviation, comprising Rotor-Lift Pty Ltd, Skyplan Australia
+    Pty Ltd, Sky Trek Pty Ltd
+  recipient_abn: '49058773229'
+  recipient_suburb: Cambridge
+  recipient_postcode: '7170'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7170
+  total_value: 18476.98
+revisions:
+- ga_version_id: GA84797-V1
+  ga_id: GA84797
+  publish_date: '2020-09-22'
+  value: null
+  reason: Extension to end date
+- ga_version_id: GA84797-V2
+  ga_id: GA84797
+  publish_date: '2021-01-04'
+  value: 3120.0
+  reason: Increase to value.
+- ga_version_id: GA84797-V3
+  ga_id: GA84797
+  publish_date: '2021-03-12'
+  value: 226.98
+  reason: Increase to value, extension to end date, add grant delivery postcode.

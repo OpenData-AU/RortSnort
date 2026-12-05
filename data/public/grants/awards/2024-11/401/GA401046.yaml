@@ -1,0 +1,36 @@
+award:
+  ga_id: GA401046
+  uuid: null
+  agency: Department of Social Services
+  program: Inclusive Communities Grants
+  sub_program: Strong and Resilient Communities - Inclusive Communities Grants
+  category: Community Development
+  go_id: GO6638
+  selection_process: Open Competitive
+  purpose: Inclusive Communities grants aim to improve the social and economic participation
+    of vulnerable and disadvantaged individuals.
+  approval_date: '2024-07-25'
+  publish_date: '2024-11-04'
+  start_date: '2024-10-23'
+  end_date: '2026-06-30'
+  value: 294800.0
+  variation_value: 6048.93
+  recipient_name: Tutti Arts Incorporated
+  recipient_abn: '58456551850'
+  recipient_suburb: BRIGHTON
+  recipient_postcode: '5048'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 300848.93
+revisions:
+- ga_version_id: GA401046-V1
+  ga_id: GA401046
+  publish_date: '2025-01-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA401046-V2
+  ga_id: GA401046
+  publish_date: '2025-08-15'
+  value: 6048.93
+  reason: Increase in funding

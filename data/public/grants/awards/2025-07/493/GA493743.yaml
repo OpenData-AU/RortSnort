@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493743
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 12410.88
+  variation_value: 449.79999999999995
+  recipient_name: Gladstone Community Linking Agency Ltd
+  recipient_abn: '49376131348'
+  recipient_suburb: GLADSTONE
+  recipient_postcode: '4680'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12860.679999999998
+revisions:
+- ga_version_id: GA493743-V1
+  ga_id: GA493743
+  publish_date: '2026-01-29'
+  value: 272.08
+  reason: Increase in funding
+- ga_version_id: GA493743-V2
+  ga_id: GA493743
+  publish_date: '2026-11-27'
+  value: 177.72
+  reason: Increase in funding

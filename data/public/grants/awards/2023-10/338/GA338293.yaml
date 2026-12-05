@@ -1,0 +1,33 @@
+award:
+  ga_id: GA338293
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-05-24'
+  publish_date: '2023-10-10'
+  start_date: '2023-10-03'
+  end_date: '2024-07-31'
+  value: 266112.0
+  variation_value: 275425.92
+  recipient_name: Southern Migrant and Refugee Centre Inc.
+  recipient_abn: '44877224580'
+  recipient_suburb: DANDENONG
+  recipient_postcode: '3175'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 541537.9199999999
+revisions:
+- ga_version_id: GA338293-V1
+  ga_id: GA338293
+  publish_date: '2024-05-17'
+  value: 275425.92
+  reason: Change to End Date

@@ -1,0 +1,70 @@
+award:
+  ga_id: GA90963
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Prevention and Early Intervention
+  sub_program: Drug and Alcohol - Prevention and Early Intervention
+  category: Addiction and Substance Abuse
+  go_id: GO4647
+  selection_process: Closed Non-Competitive
+  purpose: Prevention and Early Intervention
+  approval_date: '2019-12-04'
+  publish_date: '2020-07-04'
+  start_date: '2020-06-29'
+  end_date: '2021-06-30'
+  value: 600000.0
+  variation_value: 3361311.2
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3961311.2
+revisions:
+- ga_version_id: GA90963-V1
+  ga_id: GA90963
+  publish_date: '2021-03-25'
+  value: 800000.0
+  reason: Increase in funding
+- ga_version_id: GA90963-V2
+  ga_id: GA90963
+  publish_date: '2021-04-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90963-V3
+  ga_id: GA90963
+  publish_date: '2022-06-02'
+  value: 900000.0
+  reason: Increase in funding
+- ga_version_id: GA90963-V4
+  ga_id: GA90963
+  publish_date: '2022-06-09'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA90963-V5
+  ga_id: GA90963
+  publish_date: '2022-06-16'
+  value: 900000.0
+  reason: Increase in funding
+- ga_version_id: GA90963-V6
+  ga_id: GA90963
+  publish_date: '2022-06-23'
+  value: 300000.0
+  reason: Increase in funding
+- ga_version_id: GA90963-V7
+  ga_id: GA90963
+  publish_date: '2022-08-05'
+  value: 122700.0
+  reason: Increase in funding
+- ga_version_id: GA90963-V8
+  ga_id: GA90963
+  publish_date: '2022-10-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90963-V9
+  ga_id: GA90963
+  publish_date: '2026-06-25'
+  value: 338611.2
+  reason: Change to End Date

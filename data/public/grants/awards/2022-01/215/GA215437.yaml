@@ -1,0 +1,49 @@
+award:
+  ga_id: GA215437
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Towards predictive 4D computational models for the heart
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop novel high-performance numerical algorithms
+    for multiscale and multiphysics PDEs with dynamic interfaces, the development
+    and analysis of a novel PDE system modelling the electromechanics of heart and
+    torso, and the combination of these numerical techniques and models to deliver
+    predictive tools for patient-specific simulations of the cardiac function. It
+    involves the design and mathematical analysis of space-time variational discretisations
+    on embedded meshes, 4D computational geometry algorithms for numerical integration
+    and multilevel solvers. By combining scientific computing and machine learning,
+    one anticipated outcome of this research is a new generation of nonlinear PDE
+    approximations and solvers.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 396000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA215437-V1
+  ga_id: GA215437
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215437-V2
+  ga_id: GA215437
+  publish_date: '2025-04-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215437-V3
+  ga_id: GA215437
+  publish_date: '2026-05-12'
+  value: null
+  reason: Variation to Grant

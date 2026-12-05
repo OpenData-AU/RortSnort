@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92159
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 94400.0
+  variation_value: 47200.0
+  recipient_name: Association For Christian Senior Citizens' Homes Inc.
+  recipient_abn: '88081390926'
+  recipient_suburb: DANDENONG NORTH
+  recipient_postcode: '3175'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 141600.0
+revisions:
+- ga_version_id: GA92159-V1
+  ga_id: GA92159
+  publish_date: '2021-02-11'
+  value: 47200.0
+  reason: Increase in funding
+- ga_version_id: GA92159-V2
+  ga_id: GA92159
+  publish_date: '2021-02-26'
+  value: null
+  reason: Change to End Date

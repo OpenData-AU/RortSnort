@@ -1,0 +1,48 @@
+award:
+  ga_id: GA99070
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 65450.07
+  variation_value: 34906.7
+  recipient_name: FIRBANK GRAMMAR SCHOOL
+  recipient_abn: '69007000419'
+  recipient_suburb: Brighton
+  recipient_postcode: '3186'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3186
+  total_value: 100356.76999999999
+revisions:
+- ga_version_id: GA99070-V1
+  ga_id: GA99070
+  publish_date: '2020-09-01'
+  value: 8726.68
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA99070-V2
+  ga_id: GA99070
+  publish_date: '2020-09-13'
+  value: 43633.38
+  reason: Additional support payment eligibility
+- ga_version_id: GA99070-V3
+  ga_id: GA99070
+  publish_date: '2020-09-29'
+  value: 8726.67
+  reason: Two Week Extension Victoria
+- ga_version_id: GA99070-V4
+  ga_id: GA99070
+  publish_date: '2021-10-06'
+  value: -26180.03
+  reason: Change in Service Eligibility

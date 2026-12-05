@@ -1,0 +1,43 @@
+award:
+  ga_id: GA97290
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-22'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 6603.21
+  variation_value: 1467.38
+  recipient_name: RANFURLY PRIMARY SCHOOL
+  recipient_abn: '49594668759'
+  recipient_suburb: Mildura
+  recipient_postcode: '3500'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3500
+  total_value: 8070.59
+revisions:
+- ga_version_id: GA97290-V1
+  ga_id: GA97290
+  publish_date: '2020-09-07'
+  value: 2641.28
+  reason: Additional support payment eligibility
+- ga_version_id: GA97290-V2
+  ga_id: GA97290
+  publish_date: '2020-10-16'
+  value: 2347.81
+  reason: OSHC Extension
+- ga_version_id: GA97290-V3
+  ga_id: GA97290
+  publish_date: '2021-10-06'
+  value: -3521.71
+  reason: Change in Service Eligibility

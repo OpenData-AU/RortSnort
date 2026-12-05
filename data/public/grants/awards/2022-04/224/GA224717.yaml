@@ -1,0 +1,35 @@
+award:
+  ga_id: GA224717
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-24'
+  publish_date: '2022-04-01'
+  start_date: '2022-04-01'
+  end_date: '2022-06-30'
+  value: 18480.0
+  variation_value: 150.0
+  recipient_name: Argent Nominees Pty Ltd
+  recipient_abn: '83118885528'
+  recipient_suburb: ERINA
+  recipient_postcode: '2250'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18630.0
+revisions:
+- ga_version_id: GA224717-V1
+  ga_id: GA224717
+  publish_date: '2022-08-05'
+  value: 150.0
+  reason: Increase in funding
+- ga_version_id: GA224717-V2
+  ga_id: GA224717
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date

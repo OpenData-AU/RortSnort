@@ -1,0 +1,31 @@
+award:
+  ga_id: GA590307
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Working for Women
+  sub_program: Womens Project Grants
+  category: Women
+  go_id: GO4529
+  selection_process: One-off/Ad hoc
+  purpose: Working for Women, Project Grants
+  approval_date: '2021-04-20'
+  publish_date: '2026-10-21'
+  start_date: '2022-12-31'
+  end_date: '2024-06-30'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Multicultural Services Centre of Western Australia Incorporated
+  recipient_abn: '18563729871'
+  recipient_suburb: NORTH PERTH
+  recipient_postcode: '6006'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590307-V1
+  ga_id: GA590307
+  publish_date: '2026-10-21'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA172362.

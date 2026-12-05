@@ -1,0 +1,53 @@
+award:
+  ga_id: GA15083
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 62846.52
+  variation_value: 112762.14
+  recipient_name: Central and Upper Burnett District Home for the Aged
+  recipient_abn: '38030525380'
+  recipient_suburb: GAYNDAH
+  recipient_postcode: '4625'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 175608.66
+revisions:
+- ga_version_id: GA15083-V1
+  ga_id: GA15083
+  publish_date: '2018-11-21'
+  value: 4259.55
+  reason: Increase in funding
+- ga_version_id: GA15083-V2
+  ga_id: GA15083
+  publish_date: '2019-03-29'
+  value: 1006.59
+  reason: Increase in funding
+- ga_version_id: GA15083-V3
+  ga_id: GA15083
+  publish_date: '2020-08-26'
+  value: 71278.65
+  reason: Change to End Date
+- ga_version_id: GA15083-V4
+  ga_id: GA15083
+  publish_date: '2022-04-13'
+  value: 36217.35
+  reason: Increase in funding
+- ga_version_id: GA15083-V5
+  ga_id: GA15083
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date

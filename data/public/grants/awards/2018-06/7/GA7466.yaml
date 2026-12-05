@@ -1,0 +1,38 @@
+award:
+  ga_id: GA7466
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-03-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 600751.8
+  variation_value: -120739.43000000005
+  recipient_name: Northern Support Services for People with Disabilities Inc.
+  recipient_abn: '95505211826'
+  recipient_suburb: NORTHCOTE
+  recipient_postcode: '3070'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 480012.37
+revisions:
+- ga_version_id: GA7466-V1
+  ga_id: GA7466
+  publish_date: '2019-01-18'
+  value: 281447.1
+  reason: Increase in funding
+- ga_version_id: GA7466-V2
+  ga_id: GA7466
+  publish_date: '2020-08-26'
+  value: -402186.53
+  reason: Decrease in funding

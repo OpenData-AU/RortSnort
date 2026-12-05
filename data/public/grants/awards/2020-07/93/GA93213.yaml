@@ -1,0 +1,48 @@
+award:
+  ga_id: GA93213
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 19290.51
+  variation_value: 25292.0
+  recipient_name: Osborne Primary School
+  recipient_abn: '41613786711'
+  recipient_suburb: Mount Martha
+  recipient_postcode: '3934'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3934
+  total_value: 44582.509999999995
+revisions:
+- ga_version_id: GA93213-V1
+  ga_id: GA93213
+  publish_date: '2020-08-20'
+  value: 10288.27
+  reason: Additional Viability Support Payment
+- ga_version_id: GA93213-V2
+  ga_id: GA93213
+  publish_date: '2020-09-01'
+  value: 2572.07
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA93213-V3
+  ga_id: GA93213
+  publish_date: '2020-09-29'
+  value: 857.35
+  reason: Two Week Extension Victoria
+- ga_version_id: GA93213-V4
+  ga_id: GA93213
+  publish_date: '2020-10-16'
+  value: 11574.31
+  reason: OSHC Extension

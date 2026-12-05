@@ -1,0 +1,65 @@
+award:
+  ga_id: GA174685
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 7956926.08
+  variation_value: 3110607.9499999997
+  recipient_name: Eskleigh Foundation Incorporated
+  recipient_abn: '69198102979'
+  recipient_suburb: PERTH
+  recipient_postcode: '7300'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11067534.03
+revisions:
+- ga_version_id: GA174685-V1
+  ga_id: GA174685
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174685-V2
+  ga_id: GA174685
+  publish_date: '2022-08-04'
+  value: 108241.32
+  reason: Increase in funding
+- ga_version_id: GA174685-V3
+  ga_id: GA174685
+  publish_date: '2022-10-19'
+  value: 4295447.46
+  reason: Increase in funding
+- ga_version_id: GA174685-V4
+  ga_id: GA174685
+  publish_date: '2022-12-07'
+  value: -318836.88
+  reason: Decrease in funding
+- ga_version_id: GA174685-V5
+  ga_id: GA174685
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174685-V6
+  ga_id: GA174685
+  publish_date: '2023-01-06'
+  value: -449035.82
+  reason: Decrease in funding
+- ga_version_id: GA174685-V7
+  ga_id: GA174685
+  publish_date: '2023-04-05'
+  value: -586186.89
+  reason: Decrease in funding
+- ga_version_id: GA174685-V8
+  ga_id: GA174685
+  publish_date: '2023-07-31'
+  value: 60978.76
+  reason: Increase in funding

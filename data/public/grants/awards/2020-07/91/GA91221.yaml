@@ -1,0 +1,59 @@
+award:
+  ga_id: GA91221
+  uuid: null
+  agency: Attorney-General's Department
+  program: Community Legal Services Program
+  sub_program: Community Legal Services Program
+  category: Legal Services
+  go_id: GO3768
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Community Legal Services Programme contributes to achieving a national
+    legal assistance sector that is integrated, efficient and effective, and is focused
+    on improving access to justice for disadvantaged people and maximising service
+    delivery.
+  approval_date: '2020-05-06'
+  publish_date: '2020-07-06'
+  start_date: '2020-07-01'
+  end_date: '2025-06-30'
+  value: 984633.1
+  variation_value: 9036934.780000001
+  recipient_name: Financial Rights Legal Centre Incorporated
+  recipient_abn: '40506635273'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10021567.88
+revisions:
+- ga_version_id: GA91221-V1
+  ga_id: GA91221
+  publish_date: '2022-07-04'
+  value: 874500.0
+  reason: additional funding and correction to SACS funding
+- ga_version_id: GA91221-V2
+  ga_id: GA91221
+  publish_date: '2022-07-05'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA91221-V3
+  ga_id: GA91221
+  publish_date: '2022-07-20'
+  value: 1874579.15
+  reason: dditional funding and correction to SACS funding, manual update to meet
+    cut-off for Senate Order reporting
+- ga_version_id: GA91221-V4
+  ga_id: GA91221
+  publish_date: '2024-07-09'
+  value: 770000.0
+  reason: Additional funding added
+- ga_version_id: GA91221-V5
+  ga_id: GA91221
+  publish_date: '2024-11-18'
+  value: 5508562.4
+  reason: Alteration to funding amount
+- ga_version_id: GA91221-V6
+  ga_id: GA91221
+  publish_date: '2025-05-20'
+  value: 9293.23
+  reason: Change to End Date

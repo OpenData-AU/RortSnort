@@ -1,0 +1,48 @@
+award:
+  ga_id: GA68980
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Computational fracture analysis of structures and materials
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a computer simulation technique to address
+    the safety of engineering structures.  A novel numerical framework based on the
+    scaled boundary finite element method will be developed to model the fracture
+    process critical to assessing structural integrity. The expected outcomes of this
+    project include an innovative technology for numerical simulation and improved
+    capabilities to generate high-fidelity predictions of structural safety at minimum
+    human efforts. The fully automatic and robust numerical tool developed in this
+    project will help engineers and government authorities to perform safe and cost-effective
+    design and management of engineering structures that are vital to modern economies.
+  approval_date: '2020-01-06'
+  publish_date: '2020-01-10'
+  start_date: '2020-01-06'
+  end_date: '2022-12-31'
+  value: 425000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA68980-V1
+  ga_id: GA68980
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68980-V2
+  ga_id: GA68980
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68980-V3
+  ga_id: GA68980
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant

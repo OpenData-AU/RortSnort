@@ -1,0 +1,38 @@
+award:
+  ga_id: GA184922
+  uuid: null
+  agency: Attorney-General's Department
+  program: Proceeds of Crime Act
+  sub_program: POCPS
+  category: Community Safety
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: 'A national pilot program to counter child exploitation and child sexual
+    abuse material (CSAM) aimed at: providing advocacy and support to affected family
+    members; building capacity of law enforcement agencies; and improving criminal
+    justice investigations and outcomes.'
+  approval_date: '2021-06-29'
+  publish_date: '2021-08-04'
+  start_date: '2021-08-02'
+  end_date: '2023-03-09'
+  value: 715000.0
+  variation_value: 0.0
+  recipient_name: PartnerSPEAK Limited
+  recipient_abn: '30858940268'
+  recipient_suburb: CLIFTON HILL
+  recipient_postcode: '3068'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3068
+  total_value: 715000.0
+revisions:
+- ga_version_id: GA184922-V1
+  ga_id: GA184922
+  publish_date: '2022-07-12'
+  value: 94596.7
+  reason: Movement of funds
+- ga_version_id: GA184922-V2
+  ga_id: GA184922
+  publish_date: '2023-07-31'
+  value: -94596.7
+  reason: Correcting Grant Value

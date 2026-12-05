@@ -1,0 +1,75 @@
+award:
+  ga_id: GA205000
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-09'
+  start_date: '2021-12-06'
+  end_date: '2022-12-31'
+  value: 436115.11
+  variation_value: 387344.88
+  recipient_name: Deaf Services Limited
+  recipient_abn: '62118664298'
+  recipient_suburb: MOOROOKA
+  recipient_postcode: '4105'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 823459.99
+revisions:
+- ga_version_id: GA205000-V1
+  ga_id: GA205000
+  publish_date: '2022-03-15'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA205000-V10
+  ga_id: GA205000
+  publish_date: '2023-07-31'
+  value: 14988.5
+  reason: Increase in funding
+- ga_version_id: GA205000-V2
+  ga_id: GA205000
+  publish_date: '2022-06-23'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA205000-V3
+  ga_id: GA205000
+  publish_date: '2022-08-15'
+  value: 5368.93
+  reason: Increase in funding
+- ga_version_id: GA205000-V4
+  ga_id: GA205000
+  publish_date: '2022-10-19'
+  value: 166594.14
+  reason: Increase in funding
+- ga_version_id: GA205000-V5
+  ga_id: GA205000
+  publish_date: '2022-10-28'
+  value: 82194.34
+  reason: Increase in funding
+- ga_version_id: GA205000-V6
+  ga_id: GA205000
+  publish_date: '2022-11-14'
+  value: 29251.72
+  reason: Increase in funding
+- ga_version_id: GA205000-V7
+  ga_id: GA205000
+  publish_date: '2022-12-07'
+  value: -10291.56
+  reason: Decrease in funding
+- ga_version_id: GA205000-V8
+  ga_id: GA205000
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA205000-V9
+  ga_id: GA205000
+  publish_date: '2023-07-04'
+  value: 99238.81
+  reason: Increase in funding

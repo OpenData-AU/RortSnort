@@ -1,0 +1,36 @@
+award:
+  ga_id: GA317678
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: Non-establishment costs such as communications, branding and evaluation
+    to support implementation of the AMHCs and satellites.
+  approval_date: '2023-03-29'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-28'
+  end_date: '2026-06-30'
+  value: 10760396.25
+  variation_value: 3233667.05
+  recipient_name: FirstHealth Limited
+  recipient_abn: '15111520168'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13994063.3
+revisions:
+- ga_version_id: GA317678-V1
+  ga_id: GA317678
+  publish_date: '2024-05-20'
+  value: 155134.21
+  reason: Increase in funding
+- ga_version_id: GA317678-V2
+  ga_id: GA317678
+  publish_date: '2026-07-23'
+  value: 3078532.84
+  reason: Change to End Date

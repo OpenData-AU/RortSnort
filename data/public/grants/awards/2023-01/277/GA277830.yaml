@@ -1,0 +1,50 @@
+award:
+  ga_id: GA277830
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5743
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2022-09-08'
+  publish_date: '2023-01-06'
+  start_date: '2022-12-16'
+  end_date: '2024-06-30'
+  value: 731500.0
+  variation_value: 1247496.31
+  recipient_name: Aboriginal Health Council of South Australia Limited
+  recipient_abn: '89287854542'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1978996.31
+revisions:
+- ga_version_id: GA277830-V1
+  ga_id: GA277830
+  publish_date: '2023-07-04'
+  value: 28050.47
+  reason: Increase in funding
+- ga_version_id: GA277830-V2
+  ga_id: GA277830
+  publish_date: '2024-08-20'
+  value: 749023.0
+  reason: Change to End Date
+- ga_version_id: GA277830-V3
+  ga_id: GA277830
+  publish_date: '2024-11-07'
+  value: 28580.32
+  reason: Increase in funding
+- ga_version_id: GA277830-V4
+  ga_id: GA277830
+  publish_date: '2025-02-28'
+  value: 15519.05
+  reason: Increase in funding
+- ga_version_id: GA277830-V5
+  ga_id: GA277830
+  publish_date: '2026-05-01'
+  value: 426323.47
+  reason: Change to End Date

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA9272
+  uuid: null
+  agency: Organ and Tissue Authority
+  program: Tissue Typing Officer - AKX Program
+  sub_program: Funding Agreement
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Coordinating Tissue Typing Officer to support the Australian Paired Kidney
+    Exchange Program
+  approval_date: '2018-06-06'
+  publish_date: '2018-07-13'
+  start_date: '2018-06-28'
+  end_date: '2020-06-30'
+  value: 507100.0
+  variation_value: 150810.0
+  recipient_name: Australian Red Cross Blood Service
+  recipient_abn: '50169561394'
+  recipient_suburb: West Melbourne
+  recipient_postcode: '3003'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3003
+  total_value: 657910.0
+revisions:
+- ga_version_id: GA9272-V1
+  ga_id: GA9272
+  publish_date: '2019-07-12'
+  value: 150810.0
+  reason: Change to the project description, funding amount and end date

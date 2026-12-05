@@ -1,0 +1,45 @@
+award:
+  ga_id: GA219336
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2022-03-02'
+  start_date: '2022-03-01'
+  end_date: '2022-12-31'
+  value: 393118.47
+  variation_value: 340304.08
+  recipient_name: Nadrasca
+  recipient_abn: '90125235047'
+  recipient_suburb: NUNAWADING
+  recipient_postcode: '3131'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 733422.55
+revisions:
+- ga_version_id: GA219336-V1
+  ga_id: GA219336
+  publish_date: '2022-08-22'
+  value: 5953.94
+  reason: Increase in funding
+- ga_version_id: GA219336-V2
+  ga_id: GA219336
+  publish_date: '2022-11-01'
+  value: 326642.82
+  reason: Increase in funding
+- ga_version_id: GA219336-V3
+  ga_id: GA219336
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA219336-V4
+  ga_id: GA219336
+  publish_date: '2023-07-31'
+  value: 7707.32
+  reason: Increase in funding

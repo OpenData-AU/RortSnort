@@ -1,0 +1,58 @@
+award:
+  ga_id: GA3811
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-01-01'
+  publish_date: '2018-02-26'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 281232.88
+  variation_value: 4044054.42
+  recipient_name: Cerebral Palsy League of Queensland
+  recipient_abn: '27009942269'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4325287.3
+revisions:
+- ga_version_id: GA3811-V1
+  ga_id: GA3811
+  publish_date: '2018-05-22'
+  value: 1251108.1
+  reason: Increase to Funding
+- ga_version_id: GA3811-V2
+  ga_id: GA3811
+  publish_date: '2018-07-13'
+  value: -1251108.1
+  reason: Decrease in funding
+- ga_version_id: GA3811-V3
+  ga_id: GA3811
+  publish_date: '2018-09-18'
+  value: 1422103.33
+  reason: Increase in funding
+- ga_version_id: GA3811-V4
+  ga_id: GA3811
+  publish_date: '2018-10-29'
+  value: 324646.3
+  reason: Increase in funding
+- ga_version_id: GA3811-V5
+  ga_id: GA3811
+  publish_date: '2020-08-26'
+  value: 2446250.86
+  reason: Change to End Date
+- ga_version_id: GA3811-V6
+  ga_id: GA3811
+  publish_date: '2020-09-28'
+  value: -148946.07
+  reason: Decrease in funding

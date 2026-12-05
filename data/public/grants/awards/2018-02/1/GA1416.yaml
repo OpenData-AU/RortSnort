@@ -1,0 +1,43 @@
+award:
+  ga_id: GA1416
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: Aboriginal Families as First Educators
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2017-11-13'
+  publish_date: '2018-02-06'
+  start_date: '2018-01-01'
+  end_date: '2018-12-31'
+  value: 1430000.0
+  variation_value: 1251250.0
+  recipient_name: The Catholic Education Commission of Western Australia Trustees
+    (Inc)
+  recipient_abn: '87577206885'
+  recipient_suburb: WEST LEEDERVILLE
+  recipient_postcode: '6007'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2681250.0
+revisions:
+- ga_version_id: GA1416-V1
+  ga_id: GA1416
+  publish_date: '2018-12-10'
+  value: 1787500.0
+  reason: Increase of the grant value.
+- ga_version_id: GA1416-V2
+  ga_id: GA1416
+  publish_date: '2019-02-04'
+  value: null
+  reason: Extension to the grant term.
+- ga_version_id: GA1416-V3
+  ga_id: GA1416
+  publish_date: '2020-02-04'
+  value: -536250.0
+  reason: Reduction to the grant term and decrease of value.

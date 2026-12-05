@@ -1,0 +1,36 @@
+award:
+  ga_id: GA287822
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flood Response July 2022
+  sub_program: Flood Response July 2022
+  category: Mental Health
+  go_id: GO5779
+  selection_process: Closed Non-Competitive
+  purpose: Urgent mental health support to NSW communities impacted by the recent
+    floods First Nations
+  approval_date: '2022-11-17'
+  publish_date: '2023-03-10'
+  start_date: '2023-03-09'
+  end_date: '2024-06-30'
+  value: 3300000.0
+  variation_value: 126543.46
+  recipient_name: National Aboriginal Community Controlled Health Organisation
+  recipient_abn: '89078949710'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3426543.46
+revisions:
+- ga_version_id: GA287822-V1
+  ga_id: GA287822
+  publish_date: '2023-08-01'
+  value: 126543.46
+  reason: Increase in funding
+- ga_version_id: GA287822-V2
+  ga_id: GA287822
+  publish_date: '2025-01-28'
+  value: null
+  reason: Change to End Date

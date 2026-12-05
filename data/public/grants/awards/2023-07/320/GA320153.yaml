@@ -1,0 +1,35 @@
+award:
+  ga_id: GA320153
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: 'AIS-SHIELDS: Securing Health Intelligence Efforts & Linking Data Silos'
+  category: Medical Research
+  go_id: GO5456
+  selection_process: Open Competitive
+  purpose: Total Body Photography is a new tool for screening but produces highly
+    sensitive nude/semi-nude images of patients. There is a gap in digital infrastructure
+    to handle this data. AIS-SHIELDS will deliver secure national infrastructure for
+    privacy preserving analysis of sensitive imaging and health data using machine
+    learning, transforming healthcare and facilitating the creation of digital health
+    intelligence to address this clear unmet medical need in dermatology.
+  approval_date: '2023-03-27'
+  publish_date: '2023-07-05'
+  start_date: '2023-06-16'
+  end_date: '2027-02-06'
+  value: 2927077.0
+  variation_value: null
+  recipient_name: THE UNIVERSITY OF SYDNEY
+  recipient_abn: '15211513464'
+  recipient_suburb: THE UNIVERSITY OF SYDNEY
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2005
+  total_value: null
+revisions:
+- ga_version_id: GA320153-V1
+  ga_id: GA320153
+  publish_date: '2026-09-08'
+  value: null
+  reason: Extending end date

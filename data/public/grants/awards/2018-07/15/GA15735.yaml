@@ -1,0 +1,48 @@
+award:
+  ga_id: GA15735
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 2413867.98
+  variation_value: 4962437.13
+  recipient_name: Royal District Nursing Service of SA Limited
+  recipient_abn: '21588603824'
+  recipient_suburb: KESWICK
+  recipient_postcode: '5035'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7376305.109999999
+revisions:
+- ga_version_id: GA15735-V1
+  ga_id: GA15735
+  publish_date: '2019-03-19'
+  value: 36208.02
+  reason: Increase in funding
+- ga_version_id: GA15735-V2
+  ga_id: GA15735
+  publish_date: '2020-08-26'
+  value: 3352375.37
+  reason: Change to End Date
+- ga_version_id: GA15735-V3
+  ga_id: GA15735
+  publish_date: '2022-06-15'
+  value: 1573853.74
+  reason: Increase in funding
+- ga_version_id: GA15735-V4
+  ga_id: GA15735
+  publish_date: '2022-07-19'
+  value: null
+  reason: Change to End Date

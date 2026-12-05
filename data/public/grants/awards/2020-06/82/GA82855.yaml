@@ -1,0 +1,35 @@
+award:
+  ga_id: GA82855
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cure4MND
+  sub_program: Cure for Motor Neurone Disease
+  category: Medical Research
+  go_id: GO3616
+  selection_process: One-off/Ad hoc
+  purpose: Cure for Motor Neurone Disease
+  approval_date: '2020-05-08'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-10'
+  end_date: '2023-06-30'
+  value: 3300000.0
+  variation_value: null
+  recipient_name: Cure for MND Foundation Inc.
+  recipient_abn: '62740350704'
+  recipient_suburb: BURNLEY
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA82855-V1
+  ga_id: GA82855
+  publish_date: '2020-09-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA82855-V2
+  ga_id: GA82855
+  publish_date: '2025-05-20'
+  value: null
+  reason: Change to End Date

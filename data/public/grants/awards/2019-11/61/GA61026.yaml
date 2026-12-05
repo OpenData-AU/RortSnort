@@ -1,0 +1,31 @@
+award:
+  ga_id: GA61026
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Community Care
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO1006
+  selection_process: Open Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2019-08-22'
+  publish_date: '2019-11-15'
+  start_date: '2019-11-07'
+  end_date: '2020-08-22'
+  value: 17939.95
+  variation_value: null
+  recipient_name: Paroo Progress Association Inc.
+  recipient_abn: '97151743916'
+  recipient_suburb: CUNNAMULLA
+  recipient_postcode: '4490'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA61026-V1
+  ga_id: GA61026
+  publish_date: '2020-10-29'
+  value: null
+  reason: Change to End Date

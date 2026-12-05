@@ -1,0 +1,54 @@
+award:
+  ga_id: GA68700
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Constraint-based Reasoning for Multi-agent Pathfinding
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Automation is a transformative technology for logistics -- using robots
+    to manipulate inventory allows warehouses to be more efficient, and larger-scale,
+    than ever before. But doing this in practice requires efficient, reliable methods
+    for coordinating ever-larger fleets of robots.  These problems are extremely difficult,
+    and current approaches either scale poorly or give weak or no guarantees on solution
+    quality. The project will develop transformative approaches to multi-agent pathfinding
+    which can handle industrial size problems, and handle all of the complications
+    that arise in practical applications.  This will deliver improved cost-effectiveness
+    and productivity to automated warehouse logistics and other agent coordination
+    problems.
+  approval_date: '2019-12-20'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 390000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA68700-V1
+  ga_id: GA68700
+  publish_date: '2021-06-08'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68700-V2
+  ga_id: GA68700
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68700-V3
+  ga_id: GA68700
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68700-V4
+  ga_id: GA68700
+  publish_date: '2024-04-17'
+  value: null
+  reason: Variation to Grant

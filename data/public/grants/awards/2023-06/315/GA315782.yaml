@@ -1,0 +1,37 @@
+award:
+  ga_id: GA315782
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Headspace Enhancement
+  sub_program: National Agreement and Bilateral Schedules - headspace Enhancement
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for headspace Enhancement. Excludes headspace Primary Health Network funding
+    under the Primary Mental Health Care schedule.
+  approval_date: '2023-03-29'
+  publish_date: '2023-06-26'
+  start_date: '2023-06-23'
+  end_date: '2026-06-30'
+  value: 7812136.54
+  variation_value: 3513080.78
+  recipient_name: South Eastern Melbourne Primary Health Network Ltd.
+  recipient_abn: '65603858751'
+  recipient_suburb: HEATHERTON
+  recipient_postcode: '3202'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11325217.32
+revisions:
+- ga_version_id: GA315782-V1
+  ga_id: GA315782
+  publish_date: '2024-05-20'
+  value: 127429.23
+  reason: Increase in funding
+- ga_version_id: GA315782-V2
+  ga_id: GA315782
+  publish_date: '2026-07-09'
+  value: 3385651.55
+  reason: Change to End Date

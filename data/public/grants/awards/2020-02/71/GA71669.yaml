@@ -1,0 +1,65 @@
+award:
+  ga_id: GA71669
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Junior Doctor Training - Private Hospital Stream
+  sub_program: Junior Dr Training - Private Hospital Stream
+  category: Public Health Services
+  go_id: GO5622
+  selection_process: One-off/Ad hoc
+  purpose: Junior Dr Training - Private Hospital Stream
+  approval_date: '2019-09-27'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-10'
+  end_date: '2023-03-31'
+  value: 1352889.95
+  variation_value: 1054604.61
+  recipient_name: St John of God Health Care Inc.
+  recipient_abn: '21930207958'
+  recipient_suburb: BALLARAT
+  recipient_postcode: '3350'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2407494.56
+revisions:
+- ga_version_id: GA71669-V1
+  ga_id: GA71669
+  publish_date: '2022-09-05'
+  value: 458032.52
+  reason: Increase in funding
+- ga_version_id: GA71669-V2
+  ga_id: GA71669
+  publish_date: '2022-09-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71669-V3
+  ga_id: GA71669
+  publish_date: '2023-12-04'
+  value: 450963.32
+  reason: Change to End Date
+- ga_version_id: GA71669-V4
+  ga_id: GA71669
+  publish_date: '2024-11-07'
+  value: 450963.32
+  reason: Change to End Date
+- ga_version_id: GA71669-V5
+  ga_id: GA71669
+  publish_date: '2025-03-13'
+  value: -305354.56
+  reason: Decrease in funding
+- ga_version_id: GA71669-V6
+  ga_id: GA71669
+  publish_date: '2025-07-17'
+  value: -145608.76
+  reason: Decrease in funding
+- ga_version_id: GA71669-V7
+  ga_id: GA71669
+  publish_date: '2026-03-03'
+  value: 295929.88
+  reason: Change to End Date
+- ga_version_id: GA71669-V8
+  ga_id: GA71669
+  publish_date: '2026-09-30'
+  value: -150321.11
+  reason: Decrease in funding

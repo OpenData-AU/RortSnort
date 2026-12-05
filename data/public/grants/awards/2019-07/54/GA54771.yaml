@@ -1,0 +1,45 @@
+award:
+  ga_id: GA54771
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 29158.58
+  variation_value: 63944.280000000006
+  recipient_name: Aborigines Advancement League Inc.
+  recipient_abn: '13664835610'
+  recipient_suburb: THORNBURY
+  recipient_postcode: '3071'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 93102.86000000002
+revisions:
+- ga_version_id: GA54771-V1
+  ga_id: GA54771
+  publish_date: '2019-11-22'
+  value: 437.38
+  reason: Increase in funding
+- ga_version_id: GA54771-V2
+  ga_id: GA54771
+  publish_date: '2020-04-20'
+  value: 60590.48
+  reason: Increase in funding
+- ga_version_id: GA54771-V3
+  ga_id: GA54771
+  publish_date: '2020-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54771-V4
+  ga_id: GA54771
+  publish_date: '2020-10-23'
+  value: 2916.42
+  reason: Increase in funding

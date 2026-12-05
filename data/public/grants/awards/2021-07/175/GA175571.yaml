@@ -1,0 +1,53 @@
+award:
+  ga_id: GA175571
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Modifications
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2021-07-02'
+  start_date: '2021-06-29'
+  end_date: '2022-06-30'
+  value: 353408.0
+  variation_value: 564831.82
+  recipient_name: White Oak Home Care Services Pty Ltd
+  recipient_abn: '61082585279'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 918239.82
+revisions:
+- ga_version_id: GA175571-V1
+  ga_id: GA175571
+  publish_date: '2022-04-11'
+  value: 180069.12
+  reason: Increase in funding
+- ga_version_id: GA175571-V2
+  ga_id: GA175571
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA175571-V3
+  ga_id: GA175571
+  publish_date: '2023-04-20'
+  value: 189072.58
+  reason: Increase in funding
+- ga_version_id: GA175571-V4
+  ga_id: GA175571
+  publish_date: '2023-06-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA175571-V5
+  ga_id: GA175571
+  publish_date: '2024-05-20'
+  value: 195690.12
+  reason: Change to End Date

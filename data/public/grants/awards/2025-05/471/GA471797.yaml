@@ -1,0 +1,31 @@
+award:
+  ga_id: GA471797
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-04-08'
+  publish_date: '2025-05-06'
+  start_date: '2025-04-29'
+  end_date: '2026-11-30'
+  value: 1434791.56
+  variation_value: 219000.0
+  recipient_name: The Grove Academy - Edmondson
+  recipient_abn: '36622695176'
+  recipient_suburb: Edmondson Park
+  recipient_postcode: '2174'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1653791.56
+revisions:
+- ga_version_id: GA471797-V1
+  ga_id: GA471797
+  publish_date: '2026-09-30'
+  value: 219000.0
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494079
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 644884.11
+  variation_value: 23372.239999999998
+  recipient_name: North Sydney Community Service Ltd
+  recipient_abn: '83002567875'
+  recipient_suburb: CROWS NEST
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 668256.35
+revisions:
+- ga_version_id: GA494079-V1
+  ga_id: GA494079
+  publish_date: '2026-02-04'
+  value: 14137.48
+  reason: Increase in funding
+- ga_version_id: GA494079-V2
+  ga_id: GA494079
+  publish_date: '2026-11-27'
+  value: 9234.76
+  reason: Increase in funding

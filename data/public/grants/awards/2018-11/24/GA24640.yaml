@@ -1,0 +1,32 @@
+award:
+  ga_id: GA24640
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-09-28'
+  publish_date: '2018-11-05'
+  start_date: '2018-11-02'
+  end_date: '2019-05-22'
+  value: 36089.9
+  variation_value: 3280.9
+  recipient_name: CURTIN UNIVERSITY OF TECHNOLOGY
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6090
+  total_value: 39370.8
+revisions:
+- ga_version_id: GA24640-V1
+  ga_id: GA24640
+  publish_date: '2019-01-16'
+  value: 3280.9
+  reason: Amend value to exclude GST

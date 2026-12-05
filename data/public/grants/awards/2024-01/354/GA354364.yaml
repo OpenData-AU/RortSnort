@@ -1,0 +1,38 @@
+award:
+  ga_id: GA354364
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2023-10-16'
+  publish_date: '2024-01-23'
+  start_date: '2024-01-17'
+  end_date: '2024-07-31'
+  value: 6117.17
+  variation_value: 13891.53
+  recipient_name: Hobart District Nursing Service Inc.
+  recipient_abn: '83459951020'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20008.7
+revisions:
+- ga_version_id: GA354364-V1
+  ga_id: GA354364
+  publish_date: '2024-09-10'
+  value: 12667.61
+  reason: Change to End Date
+- ga_version_id: GA354364-V2
+  ga_id: GA354364
+  publish_date: '2025-01-14'
+  value: 1223.92
+  reason: Increase in funding

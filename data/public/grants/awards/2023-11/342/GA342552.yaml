@@ -1,0 +1,42 @@
+award:
+  ga_id: GA342552
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Aftercare Services
+  sub_program: National Agreement and Bilateral Schedules - Aftercare Services
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for Aftercare services. Excludes Aftercare Trial and Way Back Support
+    Services under the Primary Mental Health Care schedule.
+  approval_date: '2023-03-29'
+  publish_date: '2023-11-01'
+  start_date: '2023-06-28'
+  end_date: '2026-06-30'
+  value: 2018109.24
+  variation_value: 4118934.26
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6137043.5
+revisions:
+- ga_version_id: GA342552-V1
+  ga_id: GA342552
+  publish_date: '2024-09-15'
+  value: 2724443.82
+  reason: Increase in funding
+- ga_version_id: GA342552-V2
+  ga_id: GA342552
+  publish_date: '2025-04-02'
+  value: 477251.07
+  reason: Increase in funding
+- ga_version_id: GA342552-V3
+  ga_id: GA342552
+  publish_date: '2026-07-02'
+  value: 917239.37
+  reason: Change to End Date

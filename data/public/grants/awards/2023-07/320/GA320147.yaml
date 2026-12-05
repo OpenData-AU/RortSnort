@@ -1,0 +1,40 @@
+award:
+  ga_id: GA320147
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: Applying artificial intelligence for surveillance of infections in
+    cancer
+  category: Medical Research
+  go_id: GO5456
+  selection_process: Open Competitive
+  purpose: The next-generation digital EINSTEIN (enhancing infection surveillance
+    to transform excellence in national cancer care) platform will utilise a digital
+    learning health framework and novel data science to address the unmet need of
+    detecting serious and emerging infections in the immune-compromised cancer population.
+    The project will prospectively develop a national scalable system standardising
+    digital algorithms that will support the continual improvement and validation
+    of existing and new algorithms in a research environment. The supply of algorithm
+    outputs to clinicians will be facilitated by building a clinical portal to accommodate
+    everyday workflows in an electronic health record environment for regular clinical
+    use.
+  approval_date: '2023-04-22'
+  publish_date: '2023-07-05'
+  start_date: '2023-06-15'
+  end_date: '2027-11-06'
+  value: 2883741.0
+  variation_value: null
+  recipient_name: UNIVERSITY OF MELBOURNE
+  recipient_abn: '84002705224'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3052
+  total_value: null
+revisions:
+- ga_version_id: GA320147-V1
+  ga_id: GA320147
+  publish_date: '2026-11-09'
+  value: null
+  reason: Updating end date to 06/11/2028

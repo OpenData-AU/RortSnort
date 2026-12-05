@@ -1,0 +1,42 @@
+award:
+  ga_id: GA3831
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2017-11-24'
+  publish_date: '2018-02-26'
+  start_date: '2018-02-21'
+  end_date: '2018-08-08'
+  value: 37308.7
+  variation_value: 1695.9
+  recipient_name: SWINBURNE UNIVERSITY OF TECHNOLOGY
+  recipient_abn: '13628586699'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3018
+  total_value: 39004.6
+revisions:
+- ga_version_id: GA3831-V1
+  ga_id: GA3831
+  publish_date: '2018-05-08'
+  value: null
+  reason: Update finish date
+- ga_version_id: GA3831-V2
+  ga_id: GA3831
+  publish_date: '2018-07-30'
+  value: null
+  reason: Update finish date
+- ga_version_id: GA3831-V3
+  ga_id: GA3831
+  publish_date: '2019-01-23'
+  value: 1695.9
+  reason: Amend value to exclude GST

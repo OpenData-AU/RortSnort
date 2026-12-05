@@ -1,0 +1,64 @@
+award:
+  ga_id: GA64829
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'New Paradigms for Robust Fitting: Kernelisation and Polyhedral Search'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'Outliers inevitably exist in visual data due to imperfect data acquisition
+    or preprocessing. To enable computer vision applications that can perform reliably,
+    robust fitting algorithms are necessary to counter the biasing influence of outliers.
+    However, current robust algorithms are unsatisfactory: they are unreliable (due
+    to using randomisation) or too computationally costly (due to using exhaustive
+    search). This project will develop new robust algorithms to mitigate these shortcomings.
+    It will do so by investigating two new paradigms of kernelisation and polyhedral
+    search, which offer unprecedented theoretical insights into the problem. The outcomes
+    will contribute towards computer vision applications that are more practical and
+    reliable.'
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 370000.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA64829-V1
+  ga_id: GA64829
+  publish_date: '2021-05-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64829-V2
+  ga_id: GA64829
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64829-V3
+  ga_id: GA64829
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64829-V4
+  ga_id: GA64829
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64829-V5
+  ga_id: GA64829
+  publish_date: '2024-04-03'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64829-V6
+  ga_id: GA64829
+  publish_date: '2025-02-25'
+  value: null
+  reason: Variation to Grant

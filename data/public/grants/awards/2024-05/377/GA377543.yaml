@@ -1,0 +1,31 @@
+award:
+  ga_id: GA377543
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO6557
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2024-03-01'
+  publish_date: '2024-05-30'
+  start_date: '2024-05-28'
+  end_date: '2024-05-29'
+  value: 244450.0
+  variation_value: 1400.0
+  recipient_name: Western District Health Service
+  recipient_abn: '47616976917'
+  recipient_suburb: HAMILTON
+  recipient_postcode: '3300'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 245850.0
+revisions:
+- ga_version_id: GA377543-V1
+  ga_id: GA377543
+  publish_date: '2025-04-02'
+  value: 1400.0
+  reason: Change to End Date

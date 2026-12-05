@@ -1,0 +1,37 @@
+award:
+  ga_id: GA189710
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Military and Veterans Psychiatry Training Program
+  sub_program: Military and Veterans Psychiatry Training Program
+  category: Veterans
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The program funds ten military and veteran psychiatry registrar training
+    posts to strengthen workforce capability to deliver psychiatric services specific
+    to the unique needs of veterans and military personnel.
+  approval_date: '2021-05-24'
+  publish_date: '2021-09-21'
+  start_date: '2021-09-20'
+  end_date: '2025-02-28'
+  value: 6029988.8
+  variation_value: 3850000.0
+  recipient_name: The Royal Australian and New Zealand College of Psychiatrists
+  recipient_abn: '68000439047'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9879988.8
+revisions:
+- ga_version_id: GA189710-V1
+  ga_id: GA189710
+  publish_date: '2025-02-21'
+  value: null
+  reason: To ensure delivery of outcomes
+- ga_version_id: GA189710-V2
+  ga_id: GA189710
+  publish_date: '2026-06-25'
+  value: 3850000.0
+  reason: Change to End Date

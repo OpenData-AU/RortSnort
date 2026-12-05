@@ -1,0 +1,36 @@
+award:
+  ga_id: GA455342
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-26'
+  publish_date: '2025-04-04'
+  start_date: '2025-04-03'
+  end_date: '2026-11-30'
+  value: 676661.41
+  variation_value: 208000.0
+  recipient_name: Pooh Bear's House
+  recipient_abn: '29504819420'
+  recipient_suburb: Croydon North
+  recipient_postcode: '3136'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 884661.41
+revisions:
+- ga_version_id: GA455342-V1
+  ga_id: GA455342
+  publish_date: '2026-03-03'
+  value: 117000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA455342-V2
+  ga_id: GA455342
+  publish_date: '2026-09-01'
+  value: 91000.0
+  reason: Updates to Maximum Cap values

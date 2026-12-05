@@ -1,0 +1,65 @@
+award:
+  ga_id: GA79534
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health Early Intervention
+  sub_program: COVID-19 Mental Health Early Intervention
+  category: Mental Health
+  go_id: GO5329
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Mental Health Early Intervention
+  approval_date: '2020-04-21'
+  publish_date: '2020-05-25'
+  start_date: '2020-05-21'
+  end_date: '2021-06-30'
+  value: 330000.0
+  variation_value: 2886768.59
+  recipient_name: National LGBTI Health Alliance
+  recipient_abn: '45138151569'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3216768.59
+revisions:
+- ga_version_id: GA79534-V1
+  ga_id: GA79534
+  publish_date: '2020-09-09'
+  value: 71500.0
+  reason: Increase in funding
+- ga_version_id: GA79534-V2
+  ga_id: GA79534
+  publish_date: '2020-10-21'
+  value: 880000.0
+  reason: Change to End Date
+- ga_version_id: GA79534-V3
+  ga_id: GA79534
+  publish_date: '2021-11-05'
+  value: 1061500.0
+  reason: Increase in funding
+- ga_version_id: GA79534-V4
+  ga_id: GA79534
+  publish_date: '2022-02-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA79534-V5
+  ga_id: GA79534
+  publish_date: '2022-08-04'
+  value: 530750.0
+  reason: Increase in funding
+- ga_version_id: GA79534-V6
+  ga_id: GA79534
+  publish_date: '2022-08-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA79534-V7
+  ga_id: GA79534
+  publish_date: '2023-02-13'
+  value: 310750.0
+  reason: Change to End Date
+- ga_version_id: GA79534-V8
+  ga_id: GA79534
+  publish_date: '2023-08-01'
+  value: 32268.59
+  reason: Increase in funding

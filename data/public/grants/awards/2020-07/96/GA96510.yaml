@@ -1,0 +1,38 @@
+award:
+  ga_id: GA96510
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-22'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 92932.29
+  variation_value: 16521.3
+  recipient_name: Nicvic Pty Ltd
+  recipient_abn: '88104077401'
+  recipient_suburb: Mordialloc
+  recipient_postcode: '3195'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3195
+  total_value: 109453.59
+revisions:
+- ga_version_id: GA96510-V1
+  ga_id: GA96510
+  publish_date: '2020-09-01'
+  value: 12390.97
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA96510-V2
+  ga_id: GA96510
+  publish_date: '2020-09-29'
+  value: 4130.33
+  reason: Two Week Extension Victoria

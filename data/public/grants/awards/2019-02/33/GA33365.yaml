@@ -1,0 +1,40 @@
+award:
+  ga_id: GA33365
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Suicide Aftercare Way Back Support Service
+  sub_program: Suicide Aftercare Way Back Support Service
+  category: Mental Health
+  go_id: GO4331
+  selection_process: Targeted or Restricted Competitive
+  purpose: Suicide Aftercare Way Back Support Service
+  approval_date: '2019-01-07'
+  publish_date: '2019-02-08'
+  start_date: '2019-01-21'
+  end_date: '2022-06-30'
+  value: 10490000.0
+  variation_value: 1400000.0
+  recipient_name: Beyond Blue Limited
+  recipient_abn: '87093865840'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11890000.0
+revisions:
+- ga_version_id: GA33365-V1
+  ga_id: GA33365
+  publish_date: '2019-06-03'
+  value: 494893.0
+  reason: Increase in funding
+- ga_version_id: GA33365-V2
+  ga_id: GA33365
+  publish_date: '2019-06-11'
+  value: -494893.0
+  reason: Decrease in funding
+- ga_version_id: GA33365-V3
+  ga_id: GA33365
+  publish_date: '2020-10-26'
+  value: 1400000.0
+  reason: Increase in funding

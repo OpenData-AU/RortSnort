@@ -1,0 +1,53 @@
+award:
+  ga_id: GA98731
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Appeals
+  sub_program: NDIS Appeals
+  category: Services for People with Disabilities
+  go_id: GO5261
+  selection_process: Closed Non-Competitive
+  purpose: The NDIS Appeals (previously known as External Merits - Support Component)
+    provides funding for support services to assist applicants in navigating the process
+    of Administrative Appeals Tribunal review of National Disability Insurance Agency
+    decision
+  approval_date: '2020-03-14'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-21'
+  end_date: '2022-06-30'
+  value: 171740.8
+  variation_value: 14087.05
+  recipient_name: Sydney Region Aboriginal Corporation
+  recipient_abn: '76497897231'
+  recipient_suburb: PENRITH
+  recipient_postcode: '2750'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 185827.84999999998
+revisions:
+- ga_version_id: GA98731-V1
+  ga_id: GA98731
+  publish_date: '2020-10-23'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA98731-V2
+  ga_id: GA98731
+  publish_date: '2020-12-10'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA98731-V3
+  ga_id: GA98731
+  publish_date: '2021-05-26'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA98731-V4
+  ga_id: GA98731
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA98731-V5
+  ga_id: GA98731
+  publish_date: '2022-03-23'
+  value: 14087.05
+  reason: Increase in funding

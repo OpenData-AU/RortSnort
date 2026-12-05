@@ -1,0 +1,42 @@
+award:
+  ga_id: GA79213
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme - Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2020-03-19'
+  publish_date: '2020-05-21'
+  start_date: '2020-05-21'
+  end_date: '2021-06-30'
+  value: 55000.0
+  variation_value: null
+  recipient_name: AMPCONTROL SERVICE (NSW) PTY LTD
+  recipient_abn: '97002454079'
+  recipient_suburb: TOMAGO
+  recipient_postcode: '2322'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2322
+  total_value: null
+revisions:
+- ga_version_id: GA79213-V1
+  ga_id: GA79213
+  publish_date: '2021-03-19'
+  value: null
+  reason: Extend end date; split funds
+- ga_version_id: GA79213-V2
+  ga_id: GA79213
+  publish_date: '2021-06-17'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA79213-V3
+  ga_id: GA79213
+  publish_date: '2021-12-02'
+  value: null
+  reason: Extension of grant term

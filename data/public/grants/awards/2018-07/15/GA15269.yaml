@@ -1,0 +1,42 @@
+award:
+  ga_id: GA15269
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 12587.98
+  variation_value: 26127.93
+  recipient_name: ARAFMI Queensland Inc.
+  recipient_abn: '43336198526'
+  recipient_suburb: NEW FARM
+  recipient_postcode: '4005'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 38715.91
+revisions:
+- ga_version_id: GA15269-V1
+  ga_id: GA15269
+  publish_date: '2019-03-19'
+  value: 12902.68
+  reason: Increase in funding
+- ga_version_id: GA15269-V2
+  ga_id: GA15269
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15269-V3
+  ga_id: GA15269
+  publish_date: '2020-08-26'
+  value: 13225.25
+  reason: Change to End Date

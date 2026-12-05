@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484852
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 189432.87
+  variation_value: 6865.540000000001
+  recipient_name: Julalikari Council Aboriginal Corporation
+  recipient_abn: '52109391552'
+  recipient_suburb: TENNANT CREEK
+  recipient_postcode: 0860
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 196298.41
+revisions:
+- ga_version_id: GA484852-V1
+  ga_id: GA484852
+  publish_date: '2026-02-04'
+  value: 4152.85
+  reason: Increase in funding
+- ga_version_id: GA484852-V2
+  ga_id: GA484852
+  publish_date: '2026-11-27'
+  value: 2712.69
+  reason: Increase in funding

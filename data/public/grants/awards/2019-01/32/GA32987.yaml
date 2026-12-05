@@ -1,0 +1,35 @@
+award:
+  ga_id: GA32987
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Smart Tools for Agronomic Crop insightsusing ML and AI
+  category: Industry Innovation
+  go_id: GO1436
+  selection_process: Open Competitive
+  purpose: Agronomists and growers lack the decision support tools and digital literacy
+    to proactively manage crop productivity. Agronomic decisions are made reactively
+    after visual observations, significantly impacting productivity. This project
+    leverages CSIRO research & IP, commercial agronomic observations, spatial data
+    sets, a leading agronomic platform and novel ML and AI approaches to create real-time,
+    predictive, actionable, management insights to maximise the Australian farm productivity.
+  approval_date: '2018-12-11'
+  publish_date: '2019-01-30'
+  start_date: '2019-01-30'
+  end_date: '2021-12-31'
+  value: 3283403.2
+  variation_value: null
+  recipient_name: FLUROSAT PTY LTD
+  recipient_abn: '95616198415'
+  recipient_suburb: EVELEIGH
+  recipient_postcode: '2015'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2015
+  total_value: null
+revisions:
+- ga_version_id: GA32987-V1
+  ga_id: GA32987
+  publish_date: '2022-01-10'
+  value: null
+  reason: Extending end date

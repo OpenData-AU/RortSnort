@@ -1,0 +1,35 @@
+award:
+  ga_id: GA231719
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-30'
+  publish_date: '2022-04-19'
+  start_date: '2022-04-08'
+  end_date: '2022-06-30'
+  value: 218000.0
+  variation_value: 4680.0
+  recipient_name: St Basil's Homes for the Aged in South Australia (Vasileias) Incorporated
+  recipient_abn: '62788605234'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 222680.0
+revisions:
+- ga_version_id: GA231719-V1
+  ga_id: GA231719
+  publish_date: '2022-08-11'
+  value: 4680.0
+  reason: Increase in funding
+- ga_version_id: GA231719-V2
+  ga_id: GA231719
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

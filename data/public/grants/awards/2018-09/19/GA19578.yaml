@@ -1,0 +1,30 @@
+award:
+  ga_id: GA19578
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health National Jobs Creation Package
+  sub_program: National Jobs Creation Package
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Open Competitive
+  purpose: National Jobs Creation Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 134701.28
+  variation_value: 136587.1
+  recipient_name: Booroongen Djugun Limited
+  recipient_abn: '79638718552'
+  recipient_suburb: GREENHILL
+  recipient_postcode: '2440'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 271288.38
+revisions:
+- ga_version_id: GA19578-V1
+  ga_id: GA19578
+  publish_date: '2020-08-26'
+  value: 136587.1
+  reason: Change to End Date

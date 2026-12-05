@@ -1,0 +1,55 @@
+award:
+  ga_id: GA55647
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 832168.84
+  variation_value: 7532044.640000001
+  recipient_name: Royal District Nursing Service Limited
+  recipient_abn: '49052188717'
+  recipient_suburb: KELVIN GROVE
+  recipient_postcode: '4059'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8364213.48
+revisions:
+- ga_version_id: GA55647-V1
+  ga_id: GA55647
+  publish_date: '2019-11-18'
+  value: 12482.54
+  reason: Increase in funding
+- ga_version_id: GA55647-V2
+  ga_id: GA55647
+  publish_date: '2019-12-12'
+  value: 682250.3
+  reason: Increase in funding
+- ga_version_id: GA55647-V3
+  ga_id: GA55647
+  publish_date: '2020-04-20'
+  value: 4522697.48
+  reason: Increase in funding
+- ga_version_id: GA55647-V4
+  ga_id: GA55647
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55647-V5
+  ga_id: GA55647
+  publish_date: '2022-06-15'
+  value: 2314614.32
+  reason: Increase in funding
+- ga_version_id: GA55647-V6
+  ga_id: GA55647
+  publish_date: '2022-07-04'
+  value: null
+  reason: Change to End Date

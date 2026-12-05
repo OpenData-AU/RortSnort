@@ -1,0 +1,31 @@
+award:
+  ga_id: GA475121
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-14'
+  publish_date: '2025-06-04'
+  start_date: '2025-05-30'
+  end_date: '2026-11-30'
+  value: 106000.0
+  variation_value: 69373.42
+  recipient_name: Campbell After School Activity Centre
+  recipient_abn: '52121918353'
+  recipient_suburb: Campbell
+  recipient_postcode: '2612'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 175373.41999999998
+revisions:
+- ga_version_id: GA475121-V1
+  ga_id: GA475121
+  publish_date: '2026-02-03'
+  value: 69373.42
+  reason: Updates to Maximum Cap values

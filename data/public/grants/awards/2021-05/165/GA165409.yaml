@@ -1,0 +1,50 @@
+award:
+  ga_id: GA165409
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2021-04-08'
+  publish_date: '2021-05-20'
+  start_date: '2021-05-19'
+  end_date: '2022-06-30'
+  value: 828012.86
+  variation_value: 1094451.4
+  recipient_name: BaptistCare NSW & ACT
+  recipient_abn: '90000049525'
+  recipient_suburb: NORWEST
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1922464.2599999998
+revisions:
+- ga_version_id: GA165409-V1
+  ga_id: GA165409
+  publish_date: '2022-05-04'
+  value: 421890.69
+  reason: Increase in funding
+- ga_version_id: GA165409-V2
+  ga_id: GA165409
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA165409-V3
+  ga_id: GA165409
+  publish_date: '2023-06-13'
+  value: 346890.12
+  reason: Increase in funding
+- ga_version_id: GA165409-V4
+  ga_id: GA165409
+  publish_date: '2023-07-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA165409-V5
+  ga_id: GA165409
+  publish_date: '2024-09-10'
+  value: 325670.59
+  reason: Change to End Date

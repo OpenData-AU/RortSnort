@@ -1,0 +1,50 @@
+award:
+  ga_id: GA206392
+  uuid: null
+  agency: Department of Education
+  program: National Collaborative Research Infrastructure Strategy
+  sub_program: National Collaborative Research Infrastructure Strategy (NCRIS) - ACCESS
+    - NRI project.
+  category: Higher Education
+  go_id: GO1337
+  selection_process: Closed Non-Competitive
+  purpose: National Collaborative Research Infrastructure Strategy (NCRIS) - to make
+    the Australian Community Climate and Earth System Simulator (ACCESS) National
+    Research Infrastructure (NRI) project.
+  approval_date: '2021-06-03'
+  publish_date: '2021-12-16'
+  start_date: '2021-12-09'
+  end_date: '2023-12-31'
+  value: 7690012.0
+  variation_value: 44346506.0
+  recipient_name: Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: Acton
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: 52036518.0
+revisions:
+- ga_version_id: GA206392-V1
+  ga_id: GA206392
+  publish_date: '2022-02-11'
+  value: null
+  reason: Add GO ID to Grant Connect Record.
+- ga_version_id: GA206392-V2
+  ga_id: GA206392
+  publish_date: '2023-11-08'
+  value: 17320968.0
+  reason: ACCESS-NRI NCRIS project - funding to continue operations from 2023?24 to
+    2027?28
+- ga_version_id: GA206392-V3
+  ga_id: GA206392
+  publish_date: '2023-11-15'
+  value: 9642548.0
+  reason: ACCESS-NRI National Collaborative Research Infrastructure Strategy (NCRIS)
+    project - 2023 Funding outcome
+- ga_version_id: GA206392-V4
+  ga_id: GA206392
+  publish_date: '2026-06-15'
+  value: 17382990.0
+  reason: Increased funding

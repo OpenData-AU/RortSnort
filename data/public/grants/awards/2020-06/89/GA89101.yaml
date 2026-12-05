@@ -1,0 +1,45 @@
+award:
+  ga_id: GA89101
+  uuid: null
+  agency: Department of Defence
+  program: 428.004 - Defence research and policy
+  sub_program: Strategic Policy Grants Program (SPGP)
+  category: Defence
+  go_id: GO2981
+  selection_process: Open Competitive
+  purpose: See DOV with Griffith University GA336392
+  approval_date: '2020-03-22'
+  publish_date: '2020-06-25'
+  start_date: '2020-06-12'
+  end_date: '2021-11-30'
+  value: 65054.0
+  variation_value: 32527.0
+  recipient_name: University of New South Wales (UNSW) - Tristan Moss
+  recipient_abn: '57195873179'
+  recipient_suburb: Paddington
+  recipient_postcode: '2021'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 97581.0
+revisions:
+- ga_version_id: GA89101-V1
+  ga_id: GA89101
+  publish_date: '2023-06-02'
+  value: null
+  reason: Bulk upload given from SPGP
+- ga_version_id: GA89101-V2
+  ga_id: GA89101
+  publish_date: '2023-09-28'
+  value: 32527.0
+  reason: To reflect deed of variation
+- ga_version_id: GA89101-V3
+  ga_id: GA89101
+  publish_date: '2024-11-22'
+  value: null
+  reason: Correction to end date
+- ga_version_id: GA89101-V4
+  ga_id: GA89101
+  publish_date: '2026-02-02'
+  value: null
+  reason: End date to reflect DOV

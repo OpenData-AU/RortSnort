@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486072
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 681122.95
+  variation_value: 31840.71
+  recipient_name: Longreach Home and Community Care Inc.
+  recipient_abn: '45238795317'
+  recipient_suburb: LONGREACH
+  recipient_postcode: '4730'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 712963.6599999999
+revisions:
+- ga_version_id: GA486072-V1
+  ga_id: GA486072
+  publish_date: '2025-11-21'
+  value: 14397.29
+  reason: Increase in funding
+- ga_version_id: GA486072-V2
+  ga_id: GA486072
+  publish_date: '2026-09-02'
+  value: 7468.2
+  reason: Increase in funding
+- ga_version_id: GA486072-V3
+  ga_id: GA486072
+  publish_date: '2026-11-27'
+  value: 9975.22
+  reason: Increase in funding

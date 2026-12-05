@@ -1,0 +1,48 @@
+award:
+  ga_id: GA68774
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Practical and Explainable Analytics to Prevent Future Software Defects
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1742
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to create technologies that enable software engineers
+    to produce the highest quality software systems with the lowest costs, by preventing
+    future defects in safety-critical systems that could result in death and disasters.
+    Expected outcomes of this project include new theories, techniques, and analytics
+    systems to assist software engineers accurately predict, explain, and prevent
+    future software defects before they impact end users. This should provide significant
+    benefits including accelerating the productivity of the software industry while
+    preventing software defects in many critical domains including smart city and
+    e-health applications.
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 392778.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: MULGRAVE
+  recipient_postcode: '3170'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3170
+  total_value: null
+revisions:
+- ga_version_id: GA68774-V1
+  ga_id: GA68774
+  publish_date: '2021-05-11'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68774-V2
+  ga_id: GA68774
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68774-V3
+  ga_id: GA68774
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

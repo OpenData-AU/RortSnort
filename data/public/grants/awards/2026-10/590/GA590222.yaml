@@ -1,0 +1,31 @@
+award:
+  ga_id: GA590222
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Australian Marine Parks Round 4
+  sub_program: Australian Marine Parks Our Marine Parks Grants Round 4
+  category: Natural Resources - Conservation and Protection
+  go_id: GO6365
+  selection_process: One-off/Ad hoc
+  purpose: To provide grants to engage marine users in Australian Marine Park management.
+  approval_date: '2024-02-28'
+  publish_date: '2026-10-20'
+  start_date: '2026-04-01'
+  end_date: '2027-05-28'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Adelaide University
+  recipient_abn: '41202953738'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590222-V1
+  ga_id: GA590222
+  publish_date: '2026-10-20'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA382530.

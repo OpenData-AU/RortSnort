@@ -1,0 +1,33 @@
+award:
+  ga_id: GA293339
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: General Practice Grants Program
+  sub_program: Strengthening Medicare General Practice Grants Program
+  category: Public Health Services
+  go_id: GO5960
+  selection_process: Closed Non-Competitive
+  purpose: Funding to commission Primary Health Networks to administer and manage
+    the GP Grants Program,including making grant payments to general practices. PHN
+    administration of $4.590m and grants to general practices of $220 million. 2022-23
+    October Budget.
+  approval_date: '2023-02-10'
+  publish_date: '2023-04-04'
+  start_date: '2023-03-31'
+  end_date: '2024-12-31'
+  value: 5306084.82
+  variation_value: -267953.53
+  recipient_name: Healthy North Coast Ltd
+  recipient_abn: '18154252132'
+  recipient_suburb: BALLINA
+  recipient_postcode: '2478'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5038131.29
+revisions:
+- ga_version_id: GA293339-V1
+  ga_id: GA293339
+  publish_date: '2024-03-18'
+  value: -267953.53
+  reason: Decrease in funding

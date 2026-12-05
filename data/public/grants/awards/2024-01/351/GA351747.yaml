@@ -1,0 +1,65 @@
+award:
+  ga_id: GA351747
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-06'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 7631170.12
+  variation_value: 4402812.04
+  recipient_name: Able Australia Services
+  recipient_abn: '83024339234'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12033982.16
+revisions:
+- ga_version_id: GA351747-V1
+  ga_id: GA351747
+  publish_date: '2024-08-20'
+  value: 5632584.56
+  reason: Increase in funding
+- ga_version_id: GA351747-V2
+  ga_id: GA351747
+  publish_date: '2024-09-29'
+  value: 191711.97
+  reason: Increase in funding
+- ga_version_id: GA351747-V3
+  ga_id: GA351747
+  publish_date: '2024-12-19'
+  value: 6137.35
+  reason: Increase in funding
+- ga_version_id: GA351747-V4
+  ga_id: GA351747
+  publish_date: '2025-04-02'
+  value: -818878.12
+  reason: Decrease in funding
+- ga_version_id: GA351747-V5
+  ga_id: GA351747
+  publish_date: '2025-10-10'
+  value: 180963.92
+  reason: Increase in funding
+- ga_version_id: GA351747-V6
+  ga_id: GA351747
+  publish_date: '2025-11-26'
+  value: -723468.24
+  reason: Decrease in funding
+- ga_version_id: GA351747-V7
+  ga_id: GA351747
+  publish_date: '2026-01-28'
+  value: -65450.87
+  reason: Decrease in funding
+- ga_version_id: GA351747-V8
+  ga_id: GA351747
+  publish_date: '2026-02-11'
+  value: -788.53
+  reason: Decrease in funding

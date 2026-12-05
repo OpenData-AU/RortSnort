@@ -1,0 +1,45 @@
+award:
+  ga_id: GA256503
+  uuid: null
+  agency: Department of Social Services
+  program: 4AP1 Community led prevention
+  sub_program: 4AP1 Community led prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community led prevention
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 152741.8
+  variation_value: 187778.89
+  recipient_name: ACON Health Limited
+  recipient_abn: '38136883915'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 340520.69
+revisions:
+- ga_version_id: GA256503-V1
+  ga_id: GA256503
+  publish_date: '2023-02-10'
+  value: 15035.14
+  reason: Increase in funding
+- ga_version_id: GA256503-V2
+  ga_id: GA256503
+  publish_date: '2023-06-09'
+  value: 152742.7
+  reason: Increase in funding
+- ga_version_id: GA256503-V3
+  ga_id: GA256503
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256503-V4
+  ga_id: GA256503
+  publish_date: '2023-10-12'
+  value: 20001.05
+  reason: Increase in funding

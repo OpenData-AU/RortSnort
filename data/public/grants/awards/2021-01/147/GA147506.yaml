@@ -1,0 +1,45 @@
+award:
+  ga_id: GA147506
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Murray-Darling Basin Economic Development Program Round 2
+  sub_program: Murray-Darling Basin Economic Development Program Round 2
+  category: Regional Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Murray-Darling Basin Economic Development Program
+  approval_date: '2020-07-28'
+  publish_date: '2021-01-20'
+  start_date: '2021-01-08'
+  end_date: '2021-08-30'
+  value: 68000.0
+  variation_value: 8000.0
+  recipient_name: Balonne Shire Council
+  recipient_abn: '49655876831'
+  recipient_suburb: ST GEORGE
+  recipient_postcode: '4487'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 76000.0
+revisions:
+- ga_version_id: GA147506-V1
+  ga_id: GA147506
+  publish_date: '2021-12-22'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA147506-V2
+  ga_id: GA147506
+  publish_date: '2022-03-18'
+  value: 8000.0
+  reason: Increase in funding
+- ga_version_id: GA147506-V3
+  ga_id: GA147506
+  publish_date: '2022-03-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA147506-V4
+  ga_id: GA147506
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to End Date

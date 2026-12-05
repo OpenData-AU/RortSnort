@@ -1,0 +1,68 @@
+award:
+  ga_id: GA55139
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-05-02'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 19348.65
+  variation_value: 6688394.89
+  recipient_name: Uniting (Victoria and Tasmania) Limited
+  recipient_abn: '81098317125'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6707743.54
+revisions:
+- ga_version_id: GA55139-V1
+  ga_id: GA55139
+  publish_date: '2019-11-18'
+  value: 290.23
+  reason: Increase in funding
+- ga_version_id: GA55139-V2
+  ga_id: GA55139
+  publish_date: '2019-12-16'
+  value: 1064089.78
+  reason: Increase in funding
+- ga_version_id: GA55139-V3
+  ga_id: GA55139
+  publish_date: '2020-04-20'
+  value: 4397132.01
+  reason: Increase in funding
+- ga_version_id: GA55139-V4
+  ga_id: GA55139
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55139-V5
+  ga_id: GA55139
+  publish_date: '2020-11-24'
+  value: 442870.58
+  reason: Increase in funding
+- ga_version_id: GA55139-V6
+  ga_id: GA55139
+  publish_date: '2022-06-15'
+  value: 3133542.32
+  reason: Increase in funding
+- ga_version_id: GA55139-V7
+  ga_id: GA55139
+  publish_date: '2022-07-12'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55139-V8
+  ga_id: GA55139
+  publish_date: '2022-10-10'
+  value: -2349530.03
+  reason: Decrease in funding

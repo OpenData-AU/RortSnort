@@ -1,0 +1,43 @@
+award:
+  ga_id: GA268862
+  uuid: null
+  agency: Attorney-General's Department
+  program: Childrens Contact Services
+  sub_program: Children's Contact Services
+  category: Legal Services
+  go_id: GO5480
+  selection_process: Open Competitive
+  purpose: Children's Contact Services assist separating or separated families to
+    move, where it is considered safe to do so, to self-managed contact arrangements,
+    both in terms of changeover and unsupervised contact.
+  approval_date: '2022-07-28'
+  publish_date: '2022-10-10'
+  start_date: '2022-10-10'
+  end_date: '2026-06-30'
+  value: 2238500.0
+  variation_value: -1163763.77
+  recipient_name: Lutheran Church of Australia, South Australia and Northern Territory
+    District In
+  recipient_abn: '84490129361'
+  recipient_suburb: SEFTON PARK
+  recipient_postcode: '5083'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1074736.23
+revisions:
+- ga_version_id: GA268862-V1
+  ga_id: GA268862
+  publish_date: '2023-05-31'
+  value: 56016.84
+  reason: Increase in funding
+- ga_version_id: GA268862-V2
+  ga_id: GA268862
+  publish_date: '2024-03-18'
+  value: 54683.44
+  reason: Increase in funding
+- ga_version_id: GA268862-V3
+  ga_id: GA268862
+  publish_date: '2024-08-19'
+  value: -1274464.05
+  reason: Decrease in funding

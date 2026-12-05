@@ -1,0 +1,35 @@
+award:
+  ga_id: GA266304
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2022-08-04'
+  publish_date: '2022-08-31'
+  start_date: '2022-08-22'
+  end_date: '2022-09-16'
+  value: 198934.88
+  variation_value: 1967.22
+  recipient_name: Columbia Group Unit Trust
+  recipient_abn: '13490290632'
+  recipient_suburb: STRATHFIELD
+  recipient_postcode: '2135'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 200902.1
+revisions:
+- ga_version_id: GA266304-V1
+  ga_id: GA266304
+  publish_date: '2022-09-16'
+  value: 1967.22
+  reason: Increase in funding
+- ga_version_id: GA266304-V2
+  ga_id: GA266304
+  publish_date: '2022-09-23'
+  value: null
+  reason: Change to End Date

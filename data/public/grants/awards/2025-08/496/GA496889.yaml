@@ -1,0 +1,42 @@
+award:
+  ga_id: GA496889
+  uuid: null
+  agency: Department of Social Services
+  program: Stronger Places Stronger People
+  sub_program: Stronger Places, Stronger People 2025-2029
+  category: Community Development
+  go_id: GO7480
+  selection_process: Closed Non-Competitive
+  purpose: Stronger Places, Stronger People is a place-based, collective impact initiative
+    stewarded by the Australian Government in partnership with state and territory
+    governments and 10 communities across Australia.
+  approval_date: '2025-02-19'
+  publish_date: '2025-08-12'
+  start_date: '2025-08-08'
+  end_date: '2029-06-30'
+  value: 1848000.0
+  variation_value: -123875.79999999999
+  recipient_name: Northern Territory of Australia
+  recipient_abn: '84085734992'
+  recipient_suburb: NHULUNBUY
+  recipient_postcode: 0880
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1724124.2
+revisions:
+- ga_version_id: GA496889-V1
+  ga_id: GA496889
+  publish_date: '2025-08-27'
+  value: 51374.4
+  reason: Increase in funding
+- ga_version_id: GA496889-V2
+  ga_id: GA496889
+  publish_date: '2026-06-25'
+  value: -251882.4
+  reason: Decrease in funding
+- ga_version_id: GA496889-V3
+  ga_id: GA496889
+  publish_date: '2026-09-25'
+  value: 76632.2
+  reason: Increase in funding

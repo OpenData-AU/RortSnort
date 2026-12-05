@@ -1,0 +1,41 @@
+award:
+  ga_id: GA135
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Allogeneic Stem Cell CancerImmunotherapies
+  category: Industry Innovation
+  go_id: GO999
+  selection_process: Open Competitive
+  purpose: This CRC-P will develop "off-the-shelf" immunotherapy products for cancer.
+    As few as 3 rare triple HLA homozygous donor cells are histocompatible with a
+    large percentage (~50%) of the Australian population. These will be used to create
+    haplotype induced pluripotent stem cells (iPSCs) that can be infinitely expanded.
+    These iPSCs will be gene edited and differentiated to become cytotoxic T cells
+    with multiple targeting receptors for use in clinical trials of relapsed ovarian
+    and gastric cancers.
+  approval_date: '2017-12-04'
+  publish_date: '2018-01-09'
+  start_date: '2018-01-31'
+  end_date: '2021-01-30'
+  value: 3285700.0
+  variation_value: null
+  recipient_name: CARTHERICS PTY. LTD.
+  recipient_abn: '51602297807'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA135-V1
+  ga_id: GA135
+  publish_date: '2020-01-09'
+  value: null
+  reason: Extension of Time to complete project
+- ga_version_id: GA135-V2
+  ga_id: GA135
+  publish_date: '2022-01-25'
+  value: null
+  reason: Amendment to grant description

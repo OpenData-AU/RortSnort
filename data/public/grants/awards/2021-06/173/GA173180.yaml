@@ -1,0 +1,41 @@
+award:
+  ga_id: GA173180
+  uuid: null
+  agency: Department of Education
+  program: Microcredentials Marketplace
+  sub_program: National Microcredentials Marketplace
+  category: Higher Education
+  go_id: GO4702
+  selection_process: Targeted or Restricted Competitive
+  purpose: A nationally consistent platform for students to compare short courses
+    against higher education provider offerings.
+  approval_date: '2021-06-09'
+  publish_date: '2021-06-24'
+  start_date: '2021-06-23'
+  end_date: '2023-06-30'
+  value: 2329800.0
+  variation_value: 1650000.0
+  recipient_name: Universities Admissions Centre (NSW & ACT) Pty Limited
+  recipient_abn: '19070055935'
+  recipient_suburb: RHODES
+  recipient_postcode: '2138'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3979800.0
+revisions:
+- ga_version_id: GA173180-V1
+  ga_id: GA173180
+  publish_date: '2023-10-13'
+  value: 660000.0
+  reason: Increase in funding
+- ga_version_id: GA173180-V2
+  ga_id: GA173180
+  publish_date: '2023-11-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA173180-V3
+  ga_id: GA173180
+  publish_date: '2025-07-08'
+  value: 990000.0
+  reason: Change to End Date

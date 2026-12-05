@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483631
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 288275.88
+  variation_value: 10447.849999999999
+  recipient_name: Gippsland Lakes Complete Health Limited
+  recipient_abn: '39041514660'
+  recipient_suburb: LAKES ENTRANCE
+  recipient_postcode: '3909'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 298723.73
+revisions:
+- ga_version_id: GA483631-V1
+  ga_id: GA483631
+  publish_date: '2026-02-04'
+  value: 6319.73
+  reason: Increase in funding
+- ga_version_id: GA483631-V2
+  ga_id: GA483631
+  publish_date: '2026-11-27'
+  value: 4128.12
+  reason: Increase in funding

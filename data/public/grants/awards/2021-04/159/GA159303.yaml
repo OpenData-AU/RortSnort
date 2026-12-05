@@ -1,0 +1,40 @@
+award:
+  ga_id: GA159303
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Care - Expansion Round
+  sub_program: Primary Health Care - Expansion Round
+  category: Indigenous Health
+  go_id: GO4166
+  selection_process: Targeted or Restricted Competitive
+  purpose: Primary Health Care - Expansion Round
+  approval_date: '2020-12-24'
+  publish_date: '2021-04-09'
+  start_date: '2021-04-08'
+  end_date: '2023-06-30'
+  value: 587862.0
+  variation_value: 12122.32
+  recipient_name: Central Australian Aboriginal Congress Aboriginal Corporation
+  recipient_abn: '76210591710'
+  recipient_suburb: THE GAP
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 599984.32
+revisions:
+- ga_version_id: GA159303-V1
+  ga_id: GA159303
+  publish_date: '2021-11-09'
+  value: 6111.08
+  reason: Increase in funding
+- ga_version_id: GA159303-V2
+  ga_id: GA159303
+  publish_date: '2023-01-06'
+  value: 6011.24
+  reason: Increase in funding
+- ga_version_id: GA159303-V3
+  ga_id: GA159303
+  publish_date: '2023-07-04'
+  value: null
+  reason: Change to End Date

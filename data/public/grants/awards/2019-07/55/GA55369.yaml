@@ -1,0 +1,55 @@
+award:
+  ga_id: GA55369
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 15695.13
+  variation_value: 3184.28
+  recipient_name: Lyndoch Living Inc
+  recipient_abn: '26066985408'
+  recipient_suburb: WARRNAMBOOL
+  recipient_postcode: '3280'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18879.41
+revisions:
+- ga_version_id: GA55369-V1
+  ga_id: GA55369
+  publish_date: '2019-11-18'
+  value: 235.42
+  reason: Increase in funding
+- ga_version_id: GA55369-V2
+  ga_id: GA55369
+  publish_date: '2020-04-20'
+  value: 11895.68
+  reason: Increase in funding
+- ga_version_id: GA55369-V3
+  ga_id: GA55369
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55369-V4
+  ga_id: GA55369
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA55369-V5
+  ga_id: GA55369
+  publish_date: '2020-11-12'
+  value: -8947.92
+  reason: Decrease in funding
+- ga_version_id: GA55369-V6
+  ga_id: GA55369
+  publish_date: '2020-12-18'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA82859
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-05-05'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-09'
+  end_date: '2021-06-30'
+  value: 826196.8
+  variation_value: 468465.91
+  recipient_name: Home Maintenance and Security Service Association Incorporated
+  recipient_abn: '82493405845'
+  recipient_suburb: MARYBOROUGH
+  recipient_postcode: '4650'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1294662.71
+revisions:
+- ga_version_id: GA82859-V1
+  ga_id: GA82859
+  publish_date: '2021-03-24'
+  value: 468465.91
+  reason: Increase in funding
+- ga_version_id: GA82859-V2
+  ga_id: GA82859
+  publish_date: '2021-03-26'
+  value: null
+  reason: Change to End Date

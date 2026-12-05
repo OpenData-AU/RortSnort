@@ -1,0 +1,32 @@
+award:
+  ga_id: GA11877
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Behaviour/Specialist Intervention
+  sub_program: Behaviour/Specialist Intervention
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These include the range of services relating to supporting people with
+    challenging behaviours and include intensive intervention support, training and
+    education in positive behaviour support and consultancy services for other professionals.
+  approval_date: '2018-05-01'
+  publish_date: '2018-07-23'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 30764.68
+  variation_value: 54925.73
+  recipient_name: Accommodation Network Pty. Limited
+  recipient_abn: '75065087210'
+  recipient_suburb: ROBINA
+  recipient_postcode: '4226'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 85690.41
+revisions:
+- ga_version_id: GA11877-V1
+  ga_id: GA11877
+  publish_date: '2020-08-26'
+  value: 54925.73
+  reason: Change to End Date

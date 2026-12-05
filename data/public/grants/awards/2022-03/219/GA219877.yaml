@@ -1,0 +1,36 @@
+award:
+  ga_id: GA219877
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Agriculture Biodiversity Stewardship
+  sub_program: Carbon + Biodiversity Pilot (Round 1)
+  category: Farming
+  go_id: GO4757
+  selection_process: Targeted or Restricted Competitive
+  purpose: To undertake plantings and other actions in accordance with funding agreement,
+    as specified in Schedule 1.
+  approval_date: '2021-07-13'
+  publish_date: '2022-03-08'
+  start_date: '2022-02-21'
+  end_date: '2046-12-21'
+  value: 200862.0
+  variation_value: 6726.5
+  recipient_name: Simone Lourey as the Trustee for  Dalness Farming Unit Trust
+  recipient_abn: '20225504908'
+  recipient_suburb: EVANDALE
+  recipient_postcode: '7212'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7212
+  total_value: 207588.5
+revisions:
+- ga_version_id: GA219877-V1
+  ga_id: GA219877
+  publish_date: '2023-02-10'
+  value: 6727.0
+  reason: Novation and change of grant value and grant end date
+- ga_version_id: GA219877-V2
+  ga_id: GA219877
+  publish_date: '2024-02-21'
+  value: -0.5
+  reason: Fixing a rounding error.

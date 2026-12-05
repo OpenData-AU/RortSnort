@@ -1,0 +1,45 @@
+award:
+  ga_id: GA351673
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 2233858.62
+  variation_value: 105590.84000000003
+  recipient_name: Westhaven Limited
+  recipient_abn: '56000543046'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2339449.46
+revisions:
+- ga_version_id: GA351673-V1
+  ga_id: GA351673
+  publish_date: '2024-08-20'
+  value: 45952.09
+  reason: Increase in funding
+- ga_version_id: GA351673-V2
+  ga_id: GA351673
+  publish_date: '2024-09-15'
+  value: 502874.78
+  reason: Increase in funding
+- ga_version_id: GA351673-V3
+  ga_id: GA351673
+  publish_date: '2025-10-16'
+  value: -205954.61
+  reason: Decrease in funding
+- ga_version_id: GA351673-V4
+  ga_id: GA351673
+  publish_date: '2025-11-21'
+  value: -237281.42
+  reason: Decrease in funding

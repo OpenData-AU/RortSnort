@@ -1,0 +1,53 @@
+award:
+  ga_id: GA277885
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Modifications
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-10-18'
+  publish_date: '2023-01-06'
+  start_date: '2022-12-20'
+  end_date: '2023-07-31'
+  value: 49851.67
+  variation_value: 74930.35
+  recipient_name: Brimbank City Council
+  recipient_abn: '35915117478'
+  recipient_suburb: SUNSHINE
+  recipient_postcode: '3020'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 124782.02
+revisions:
+- ga_version_id: GA277885-V1
+  ga_id: GA277885
+  publish_date: '2023-03-27'
+  value: 52344.26
+  reason: Increase in funding
+- ga_version_id: GA277885-V2
+  ga_id: GA277885
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA277885-V3
+  ga_id: GA277885
+  publish_date: '2024-09-13'
+  value: 54176.31
+  reason: Change to End Date
+- ga_version_id: GA277885-V4
+  ga_id: GA277885
+  publish_date: '2024-11-06'
+  value: -31590.22
+  reason: Decrease in funding
+- ga_version_id: GA277885-V5
+  ga_id: GA277885
+  publish_date: '2024-11-20'
+  value: null
+  reason: Change to End Date

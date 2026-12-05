@@ -1,0 +1,40 @@
+award:
+  ga_id: GA319576
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Home Care Support for Informal Carers
+  sub_program: Royal Commission Home Care Support for Informal Carers
+  category: Aged Care
+  go_id: GO5835
+  selection_process: Open Competitive
+  purpose: Royal Commission Home Care Support for Informal Carers
+  approval_date: '2023-03-21'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 758950.5
+  variation_value: 566249.4199999999
+  recipient_name: Caladenia Dementia Care
+  recipient_abn: '76760485720'
+  recipient_suburb: MOOROOLBARK
+  recipient_postcode: '3138'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1325199.92
+revisions:
+- ga_version_id: GA319576-V1
+  ga_id: GA319576
+  publish_date: '2025-04-02'
+  value: 8655.92
+  reason: Increase in funding
+- ga_version_id: GA319576-V2
+  ga_id: GA319576
+  publish_date: '2025-11-21'
+  value: 551799.6
+  reason: Change to End Date
+- ga_version_id: GA319576-V3
+  ga_id: GA319576
+  publish_date: '2026-05-20'
+  value: 5793.9
+  reason: Increase in funding

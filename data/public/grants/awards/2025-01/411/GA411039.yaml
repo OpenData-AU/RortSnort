@@ -1,0 +1,38 @@
+award:
+  ga_id: GA411039
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Advancing Fair Machine Learning with Theory and Algorithms
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to enhance fairness in machine learning by creating specialized
+    algorithms for intricate performance measures, vital in domains like finance,
+    healthcare, and criminal justice. Its objectives include developing a unified
+    machine learning framework for complex fairness metrics (e.g., area under ROC/PRC
+    curve fairness, Harmonic mean fairness) and designing scalable fairness-aware
+    learning algorithms with sound theoretical foundations. The outcome includes a
+    set of fairness-aware learning algorithms that contribute to equitable decision-making
+    in high-stakes contexts. Its success will yield a transferable approach to mitigate
+    the disparate impacts of AI systems for decision-making.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 547873.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA411039-V1
+  ga_id: GA411039
+  publish_date: '2025-01-29'
+  value: null
+  reason: Variation to Grant

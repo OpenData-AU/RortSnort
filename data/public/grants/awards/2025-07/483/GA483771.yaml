@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483771
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 527937.96
+  variation_value: 19133.83
+  recipient_name: South East Volunteers Incorporated
+  recipient_abn: '66484048216'
+  recipient_suburb: GLEN WAVERLEY
+  recipient_postcode: '3150'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 547071.7899999999
+revisions:
+- ga_version_id: GA483771-V1
+  ga_id: GA483771
+  publish_date: '2026-02-04'
+  value: 11573.74
+  reason: Increase in funding
+- ga_version_id: GA483771-V2
+  ga_id: GA483771
+  publish_date: '2026-11-27'
+  value: 7560.09
+  reason: Increase in funding

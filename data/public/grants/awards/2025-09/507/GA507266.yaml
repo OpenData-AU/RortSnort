@@ -1,0 +1,31 @@
+award:
+  ga_id: GA507266
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-09-01'
+  publish_date: '2025-09-29'
+  start_date: '2025-09-23'
+  end_date: '2026-11-30'
+  value: 400735.79
+  variation_value: 204000.0
+  recipient_name: Wise Preschool
+  recipient_abn: '19498066551'
+  recipient_suburb: Carine
+  recipient_postcode: '6020'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 604735.79
+revisions:
+- ga_version_id: GA507266-V1
+  ga_id: GA507266
+  publish_date: '2026-04-07'
+  value: 204000.0
+  reason: Updates to Maximum Cap values

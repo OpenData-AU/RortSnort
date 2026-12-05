@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92408
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 102080.0
+  variation_value: 50080.0
+  recipient_name: Apex Software Pty Ltd
+  recipient_abn: null
+  recipient_suburb: SUTHERLAND
+  recipient_postcode: '2232'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 152160.0
+revisions:
+- ga_version_id: GA92408-V1
+  ga_id: GA92408
+  publish_date: '2021-02-26'
+  value: 50080.0
+  reason: Increase in funding
+- ga_version_id: GA92408-V2
+  ga_id: GA92408
+  publish_date: '2021-03-11'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA3881
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: Remote School Attendance Strategy-Meekatharra District High School
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2017-11-13'
+  publish_date: '2018-02-26'
+  start_date: '2018-01-01'
+  end_date: '2019-04-30'
+  value: 347810.33
+  variation_value: 0.0
+  recipient_name: Mission Australia
+  recipient_abn: '15000002522'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 347810.33
+revisions:
+- ga_version_id: GA3881-V1
+  ga_id: GA3881
+  publish_date: '2018-08-27'
+  value: null
+  reason: Reduction to the grant term.
+- ga_version_id: GA3881-V2
+  ga_id: GA3881
+  publish_date: '2021-10-27'
+  value: -0.01
+  reason: Decrease of the grant value.
+- ga_version_id: GA3881-V3
+  ga_id: GA3881
+  publish_date: '2021-11-04'
+  value: 0.01
+  reason: Increase of the grant value.

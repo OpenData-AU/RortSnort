@@ -1,0 +1,59 @@
+award:
+  ga_id: GA54692
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Development of Cryptographic Library and Support System
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO887
+  selection_process: Targeted or Restricted Competitive
+  purpose: "The protection of the whole cyber space relies on a foundation of cryptography.
+    Cryptographic components of apps authenticate remote parties and secure the communications.
+    However, cryptographic misuse has become a most common issue in development of
+    security component, affecting up to 90% of apps! \nThis project aims to research,
+    design and develop a crypto library. The innovation of this project lays in three
+    aspects: (1) we will develop a self-contained, reliable, compatible and verifiable
+    crypto library; (2) we will develop security test software automatically to test
+    and verify security of codes; and (3) we will provide intelligent decision support
+    through argumentation to help developers to apply the library efficiently and
+    correctly."
+  approval_date: '2019-08-05'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-05'
+  end_date: '2022-06-30'
+  value: 340000.0
+  variation_value: null
+  recipient_name: RMIT University
+  recipient_abn: '49781030034'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA54692-V1
+  ga_id: GA54692
+  publish_date: '2020-02-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA54692-V2
+  ga_id: GA54692
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA54692-V3
+  ga_id: GA54692
+  publish_date: '2021-10-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA54692-V4
+  ga_id: GA54692
+  publish_date: '2023-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA54692-V5
+  ga_id: GA54692
+  publish_date: '2024-06-05'
+  value: null
+  reason: Variation to Grant

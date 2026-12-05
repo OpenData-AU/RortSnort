@@ -1,0 +1,48 @@
+award:
+  ga_id: GA2609
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Secure and dynamic access control over encrypted data in the cloud
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to enable dynamic access control due to organisational
+    change, which is critical to enable the adoption of cloud computing in practice.
+    Access control over encrypted outsourced data is an essential requirement for
+    enabling practical, secure storage. This project will be underpinned by a study
+    of constructing new cryptographic primitives for enabling cipher-text changes
+    without the need for refreshing the users’ secret keys. The expected outcomes
+    will bridge theory and practice, providing economic benefits to industry by enabling
+    practical mechanisms to store confidential user’s information in the cloud, hence
+    lowering the infrastructure cost for industry.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 312298.0
+  variation_value: null
+  recipient_name: University of Wollongong
+  recipient_abn: '61060567686'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2522'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2522
+  total_value: null
+revisions:
+- ga_version_id: GA2609-V1
+  ga_id: GA2609
+  publish_date: '2019-07-09'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2609-V2
+  ga_id: GA2609
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2609-V3
+  ga_id: GA2609
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

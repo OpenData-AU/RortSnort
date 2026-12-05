@@ -1,0 +1,39 @@
+award:
+  ga_id: GA302150
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: Construction of a Tasmanian Holocaust Education and Interpretation
+    Centre
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: Redevelopment of Tasmanian Museum and Art Gallery to raise awareness to
+    the education of the Holocaust in schools and to visitors and contribute positively
+    to better society.
+  approval_date: '2023-04-03'
+  publish_date: '2023-05-17'
+  start_date: '2023-04-28'
+  end_date: '2025-07-01'
+  value: 2000000.0
+  variation_value: 1400000.0
+  recipient_name: The trustees of the Tasmanian Museum and Art Gallery
+  recipient_abn: '17334217592'
+  recipient_suburb: Hobart
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7000
+  total_value: 3400000.0
+revisions:
+- ga_version_id: GA302150-V1
+  ga_id: GA302150
+  publish_date: '2026-01-14'
+  value: null
+  reason: Extend grant end date.
+- ga_version_id: GA302150-V2
+  ga_id: GA302150
+  publish_date: '2026-07-08'
+  value: 1400000.0
+  reason: Project Terminated

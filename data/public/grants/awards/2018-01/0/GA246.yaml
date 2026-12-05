@@ -1,0 +1,42 @@
+award:
+  ga_id: GA246
+  uuid: null
+  agency: Department of Social Services
+  program: Volunteer Management Activity
+  sub_program: Volunteer Management
+  category: Community Development
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Volunteer Management supports the delivery of volunteer support services
+    and one-off innovation and collaboration projects to encourage, support and increase
+    participation in volunteering.
+  approval_date: '2017-11-29'
+  publish_date: '2018-01-16'
+  start_date: '2018-01-01'
+  end_date: '2021-06-30'
+  value: 175000.0
+  variation_value: null
+  recipient_name: Leep Ngo Incorporated
+  recipient_abn: '77597187569'
+  recipient_suburb: BLAXLAND
+  recipient_postcode: '2777'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA246-V1
+  ga_id: GA246
+  publish_date: '2018-03-01'
+  value: null
+  reason: GST
+- ga_version_id: GA246-V2
+  ga_id: GA246
+  publish_date: '2020-06-29'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA246-V3
+  ga_id: GA246
+  publish_date: '2020-11-04'
+  value: null
+  reason: Increase in funding

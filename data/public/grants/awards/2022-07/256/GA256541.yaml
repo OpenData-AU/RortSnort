@@ -1,0 +1,30 @@
+award:
+  ga_id: GA256541
+  uuid: null
+  agency: Department of Social Services
+  program: National Disability Advocacy Program non SACS
+  sub_program: National Disability Advocacy Program
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: National Disability Advocacy Program
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 330000.0
+  variation_value: 24893.55
+  recipient_name: Advocacy Law Alliance Incorporated
+  recipient_abn: '93984383421'
+  recipient_suburb: NEWCASTLE WEST
+  recipient_postcode: '2302'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 354893.55
+revisions:
+- ga_version_id: GA256541-V1
+  ga_id: GA256541
+  publish_date: '2023-02-23'
+  value: 24893.55
+  reason: Increase in funding

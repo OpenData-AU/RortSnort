@@ -1,0 +1,36 @@
+award:
+  ga_id: GA508306
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-09-05'
+  publish_date: '2025-10-03'
+  start_date: '2025-10-01'
+  end_date: '2026-11-30'
+  value: 4695603.42
+  variation_value: 148000.0
+  recipient_name: YWCA Canberra
+  recipient_abn: '48008389151'
+  recipient_suburb: City
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4843603.42
+revisions:
+- ga_version_id: GA508306-V1
+  ga_id: GA508306
+  publish_date: '2026-04-07'
+  value: 39000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA508306-V2
+  ga_id: GA508306
+  publish_date: '2026-06-24'
+  value: 109000.0
+  reason: Updates to Maximum Cap values

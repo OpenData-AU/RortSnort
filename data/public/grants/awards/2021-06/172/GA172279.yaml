@@ -1,0 +1,53 @@
+award:
+  ga_id: GA172279
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-20'
+  publish_date: '2021-06-18'
+  start_date: '2021-06-17'
+  end_date: '2022-06-30'
+  value: 185506.07
+  variation_value: 296483.75
+  recipient_name: Continuum Care Australia Pty. Ltd.
+  recipient_abn: '98607517653'
+  recipient_suburb: GOLDEN GROVE
+  recipient_postcode: '5125'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 481989.82
+revisions:
+- ga_version_id: GA172279-V1
+  ga_id: GA172279
+  publish_date: '2022-04-11'
+  value: 94519.4
+  reason: Increase in funding
+- ga_version_id: GA172279-V2
+  ga_id: GA172279
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA172279-V3
+  ga_id: GA172279
+  publish_date: '2023-01-30'
+  value: 99245.38
+  reason: Increase in funding
+- ga_version_id: GA172279-V4
+  ga_id: GA172279
+  publish_date: '2023-03-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA172279-V5
+  ga_id: GA172279
+  publish_date: '2024-09-10'
+  value: 102718.97
+  reason: Change to End Date

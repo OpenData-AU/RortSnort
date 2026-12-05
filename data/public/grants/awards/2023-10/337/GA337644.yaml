@@ -1,0 +1,44 @@
+award:
+  ga_id: GA337644
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Self-Supervised Sequential Biomedical Image-Omics
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5768
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a self-supervised sequential biomedical image-omics
+    model to uncover the underlying biological processes e.g., normal or abnormal.
+    Sequential biomedical images are state-of-the-art imaging modalities which allow
+    to depict changes in progression to the human body. New self-supervised machine
+    learning algorithms are proposed to derive features from heterogenous and unlabelled
+    sequential images. These derived features will then be used to characterise the
+    morphological and functional changes, which provide opportunities to increase
+    understanding of progression of diseases of individual subject. The outcome from
+    this project will provide new insights into system biology with potential future
+    benefits in healthcare.
+  approval_date: '2023-09-28'
+  publish_date: '2023-10-04'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 413847.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA337644-V1
+  ga_id: GA337644
+  publish_date: '2024-08-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA337644-V2
+  ga_id: GA337644
+  publish_date: '2026-10-01'
+  value: null
+  reason: Variation to Grant

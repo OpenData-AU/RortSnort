@@ -1,0 +1,45 @@
+award:
+  ga_id: GA353207
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-20'
+  publish_date: '2024-01-15'
+  start_date: '2024-01-12'
+  end_date: '2026-06-30'
+  value: 3321426.23
+  variation_value: -1098591.4200000002
+  recipient_name: Community Accommodation and Respite Agency Incorporated
+  recipient_abn: '22813645129'
+  recipient_suburb: HINDMARSH
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2222834.8099999996
+revisions:
+- ga_version_id: GA353207-V1
+  ga_id: GA353207
+  publish_date: '2024-08-20'
+  value: -1060088.56
+  reason: Decrease in funding
+- ga_version_id: GA353207-V2
+  ga_id: GA353207
+  publish_date: '2024-12-19'
+  value: -64478.27
+  reason: Decrease in funding
+- ga_version_id: GA353207-V3
+  ga_id: GA353207
+  publish_date: '2025-09-26'
+  value: 25983.18
+  reason: Increase in funding
+- ga_version_id: GA353207-V4
+  ga_id: GA353207
+  publish_date: '2025-12-23'
+  value: -7.77
+  reason: Decrease in funding

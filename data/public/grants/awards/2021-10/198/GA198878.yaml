@@ -1,0 +1,30 @@
+award:
+  ga_id: GA198878
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-10-21'
+  start_date: '2021-10-20'
+  end_date: '2022-12-31'
+  value: 332430.84
+  variation_value: -66466.46
+  recipient_name: Barossa Enterprises Incorporated
+  recipient_abn: '54270249817'
+  recipient_suburb: NURIOOTPA
+  recipient_postcode: '5355'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 265964.38
+revisions:
+- ga_version_id: GA198878-V1
+  ga_id: GA198878
+  publish_date: '2022-10-10'
+  value: -66466.46
+  reason: Decrease in funding

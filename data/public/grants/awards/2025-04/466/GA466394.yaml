@@ -1,0 +1,31 @@
+award:
+  ga_id: GA466394
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-28'
+  publish_date: '2025-04-23'
+  start_date: '2025-04-23'
+  end_date: '2026-11-30'
+  value: 841240.99
+  variation_value: 155000.0
+  recipient_name: Explorers Early Learning - Boronia
+  recipient_abn: '30639825424'
+  recipient_suburb: Boronia
+  recipient_postcode: '3155'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 996240.99
+revisions:
+- ga_version_id: GA466394-V1
+  ga_id: GA466394
+  publish_date: '2026-09-01'
+  value: 155000.0
+  reason: Updates to Maximum Cap values

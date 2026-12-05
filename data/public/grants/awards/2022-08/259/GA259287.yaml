@@ -1,0 +1,33 @@
+award:
+  ga_id: GA259287
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial assistance towards legal costs and related expenses – expenses
+    for witnesses to the Royal Commission into Violence, Abuse, Neglect and Exploitation
+    of People with Disability
+  sub_program: Financial assistance
+  category: Legal Services
+  go_id: GO3069
+  selection_process: Demand Driven
+  purpose: Financial assistance
+  approval_date: '2022-07-19'
+  publish_date: '2022-08-01'
+  start_date: '2022-07-20'
+  end_date: '2023-01-13'
+  value: 6284.0
+  variation_value: 6162.0
+  recipient_name: N/A
+  recipient_abn: null
+  recipient_suburb: N/A
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: 12446.0
+revisions:
+- ga_version_id: GA259287-V1
+  ga_id: GA259287
+  publish_date: '2022-09-13'
+  value: 6162.0
+  reason: GST removed from line item in grant. Error agreed by applicant and new grant
+    acceptance received.

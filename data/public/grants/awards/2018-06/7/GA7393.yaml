@@ -1,0 +1,37 @@
+award:
+  ga_id: GA7393
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-04-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 141652.5
+  variation_value: 440844.18
+  recipient_name: Accept Caregroup Pty Ltd
+  recipient_abn: '60161586125'
+  recipient_suburb: NORTH ADELAIDE
+  recipient_postcode: '5006'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 582496.6799999999
+revisions:
+- ga_version_id: GA7393-V1
+  ga_id: GA7393
+  publish_date: '2018-10-23'
+  value: 177589.2
+  reason: Increase in funding
+- ga_version_id: GA7393-V2
+  ga_id: GA7393
+  publish_date: '2020-08-26'
+  value: 263254.98
+  reason: Change to End Date

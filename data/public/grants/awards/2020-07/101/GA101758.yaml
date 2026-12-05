@@ -1,0 +1,43 @@
+award:
+  ga_id: GA101758
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-24'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 3660.75
+  variation_value: 3254.0
+  recipient_name: Kelly Club Australia Pty Ltd ATF Kelly Club Australia Unit Trust
+  recipient_abn: '64178571816'
+  recipient_suburb: Brunswick West
+  recipient_postcode: '3055'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3219
+  total_value: 6914.75
+revisions:
+- ga_version_id: GA101758-V1
+  ga_id: GA101758
+  publish_date: '2020-09-13'
+  value: 1464.3
+  reason: Additional support payment eligibility
+- ga_version_id: GA101758-V2
+  ga_id: GA101758
+  publish_date: '2020-09-29'
+  value: 488.1
+  reason: Two Week Extension Victoria
+- ga_version_id: GA101758-V3
+  ga_id: GA101758
+  publish_date: '2020-10-16'
+  value: 1301.6
+  reason: OSHC Extension

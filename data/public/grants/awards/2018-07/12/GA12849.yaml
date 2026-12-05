@@ -1,0 +1,48 @@
+award:
+  ga_id: GA12849
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cottage Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1795100.89
+  variation_value: 1972308.02
+  recipient_name: Helping Hand Aged Care Incorporated
+  recipient_abn: '19636743675'
+  recipient_suburb: SALISBURY SOUTH
+  recipient_postcode: '5106'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3767408.91
+revisions:
+- ga_version_id: GA12849-V1
+  ga_id: GA12849
+  publish_date: '2019-03-19'
+  value: 26926.5
+  reason: Increase in funding
+- ga_version_id: GA12849-V2
+  ga_id: GA12849
+  publish_date: '2020-08-26'
+  value: 1214548.64
+  reason: Change to End Date
+- ga_version_id: GA12849-V3
+  ga_id: GA12849
+  publish_date: '2022-04-12'
+  value: 730832.88
+  reason: Increase in funding
+- ga_version_id: GA12849-V4
+  ga_id: GA12849
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date

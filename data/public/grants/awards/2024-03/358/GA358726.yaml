@@ -1,0 +1,42 @@
+award:
+  ga_id: GA358726
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO6595
+  selection_process: Closed Non-Competitive
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2023-12-20'
+  publish_date: '2024-03-06'
+  start_date: '2024-02-28'
+  end_date: '2025-02-11'
+  value: 880000.0
+  variation_value: 1760000.0
+  recipient_name: Juvenile Arthritis Foundation Australia Limited
+  recipient_abn: '99637927952'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2640000.0
+revisions:
+- ga_version_id: GA358726-V1
+  ga_id: GA358726
+  publish_date: '2024-09-20'
+  value: 880000.0
+  reason: Increase in funding
+- ga_version_id: GA358726-V2
+  ga_id: GA358726
+  publish_date: '2024-09-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA358726-V3
+  ga_id: GA358726
+  publish_date: '2025-07-30'
+  value: 880000.0
+  reason: Change to End Date

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA135060
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: GO663
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2020-11-06'
+  start_date: '2020-11-04'
+  end_date: '2021-06-30'
+  value: 4200.0
+  variation_value: 9568.42
+  recipient_name: Cabonne Council
+  recipient_abn: '41992919200'
+  recipient_suburb: MOLONG
+  recipient_postcode: '2866'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13768.42
+revisions:
+- ga_version_id: GA135060-V1
+  ga_id: GA135060
+  publish_date: '2021-04-12'
+  value: 4318.42
+  reason: Increase in funding
+- ga_version_id: GA135060-V2
+  ga_id: GA135060
+  publish_date: '2021-06-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA135060-V3
+  ga_id: GA135060
+  publish_date: '2022-05-04'
+  value: 5250.0
+  reason: Increase in funding
+- ga_version_id: GA135060-V4
+  ga_id: GA135060
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date

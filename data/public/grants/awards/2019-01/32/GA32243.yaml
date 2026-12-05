@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32243
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 69300.0
+  variation_value: 77610.17
+  recipient_name: Combined Pensioners & Superannuants Association of NSW Incorporated
+  recipient_abn: '11244559772'
+  recipient_suburb: PARRAMATTA
+  recipient_postcode: '2150'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 146910.16999999998
+revisions:
+- ga_version_id: GA32243-V1
+  ga_id: GA32243
+  publish_date: '2020-08-26'
+  value: 13860.0
+  reason: Increase in funding
+- ga_version_id: GA32243-V2
+  ga_id: GA32243
+  publish_date: '2021-04-12'
+  value: 29100.17
+  reason: Increase in funding
+- ga_version_id: GA32243-V3
+  ga_id: GA32243
+  publish_date: '2021-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32243-V4
+  ga_id: GA32243
+  publish_date: '2022-05-03'
+  value: 34650.0
+  reason: Increase in funding
+- ga_version_id: GA32243-V5
+  ga_id: GA32243
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32243-V6
+  ga_id: GA32243
+  publish_date: '2022-08-15'
+  value: null
+  reason: Decrease in funding

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA259449
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO5248
+  selection_process: Open Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2022-03-31'
+  publish_date: '2022-08-04'
+  start_date: '2022-07-25'
+  end_date: '2025-06-30'
+  value: 5881188.5
+  variation_value: 4499906.48
+  recipient_name: Rural and Remote Medical Services Limited
+  recipient_abn: '29097201020'
+  recipient_suburb: COLLARENEBRI
+  recipient_postcode: '2833'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10381094.98
+revisions:
+- ga_version_id: GA259449-V1
+  ga_id: GA259449
+  publish_date: '2023-06-30'
+  value: 225523.01
+  reason: Increase in funding
+- ga_version_id: GA259449-V2
+  ga_id: GA259449
+  publish_date: '2024-05-02'
+  value: 50817.97
+  reason: Increase in funding
+- ga_version_id: GA259449-V3
+  ga_id: GA259449
+  publish_date: '2025-06-05'
+  value: 4223565.5
+  reason: Change to End Date

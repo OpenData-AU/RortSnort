@@ -1,0 +1,32 @@
+award:
+  ga_id: GA23532
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cancer Control
+  sub_program: Cancer Control
+  category: Cancer
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'The Cancer Control Activity supports projects that assist the control
+    of all cancers across the cancer control continuum that is: from prevention, early
+    detection and screening, to treatment, care and survivorship.'
+  approval_date: '2018-08-11'
+  publish_date: '2018-10-24'
+  start_date: '2018-09-17'
+  end_date: '2020-11-30'
+  value: 473000.0
+  variation_value: null
+  recipient_name: Breast Cancer Network Australia
+  recipient_abn: '16087937531'
+  recipient_suburb: CAMBERWELL
+  recipient_postcode: '3124'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA23532-V1
+  ga_id: GA23532
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date

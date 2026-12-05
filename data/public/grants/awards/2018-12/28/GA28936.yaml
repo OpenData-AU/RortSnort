@@ -1,0 +1,59 @@
+award:
+  ga_id: GA28936
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Tracking formation-flying of nanosatellites using inter-satellite links
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to realise real-time kinematic precise orbit and attitude
+    determination of nano satellites. Formation flying, based on distributed miniaturised
+    satellites such as Cubesats, is envisioned to revolutionise the way the space-science
+    community conducts autonomous missions. The project will develop a purely kinematic
+    concept exploiting the full capabilities of Global Navigation Satellite Systems
+    (GNSS) carrier-phase measurements for instantaneous precise orbit and attitude
+    determination of the Cubesats. The project will also pioneer the use of the satellite
+    based augmentation systems (SBAS), supporting the future Australian SBAS program,
+    and the development of integrated algorithms for space-based, Precise Point Positioning
+    with fixed ambiguities supported by SBAS.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 390000.0
+  variation_value: null
+  recipient_name: Curtin University
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6102
+  total_value: null
+revisions:
+- ga_version_id: GA28936-V1
+  ga_id: GA28936
+  publish_date: '2020-06-16'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28936-V2
+  ga_id: GA28936
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28936-V3
+  ga_id: GA28936
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28936-V4
+  ga_id: GA28936
+  publish_date: '2022-07-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28936-V5
+  ga_id: GA28936
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant

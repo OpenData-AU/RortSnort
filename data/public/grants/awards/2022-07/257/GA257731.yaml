@@ -1,0 +1,32 @@
+award:
+  ga_id: GA257731
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-06-23'
+  publish_date: '2022-07-08'
+  start_date: '2022-06-23'
+  end_date: '2025-08-30'
+  value: 60060.0
+  variation_value: -5460.0
+  recipient_name: GARLICIOUS GROWN PTY LTD
+  recipient_abn: '17634241571'
+  recipient_suburb: Warri
+  recipient_postcode: '2622'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2622
+  total_value: 54600.0
+revisions:
+- ga_version_id: GA257731-V1
+  ga_id: GA257731
+  publish_date: '2022-08-11'
+  value: -5460.0
+  reason: Remove GST from Grant Value

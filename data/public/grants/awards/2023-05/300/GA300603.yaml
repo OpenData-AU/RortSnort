@@ -1,0 +1,46 @@
+award:
+  ga_id: GA300603
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Support Informal Carers - DBMAS
+  sub_program: RC Support Informal Carers - DBMAS
+  category: Aged Care
+  go_id: GO5835
+  selection_process: Open Competitive
+  purpose: Royal Commission - Home Care - Support Informal Carers - Dementia Behaviour
+    Management Advisory Service (DBMAS)
+  approval_date: '2023-03-21'
+  publish_date: '2023-05-15'
+  start_date: '2023-05-15'
+  end_date: '2026-06-30'
+  value: 1278750.0
+  variation_value: 417827.52
+  recipient_name: Australian-Filipino Community Services (CPCA Victoria) Inc.
+  recipient_abn: '72796896282'
+  recipient_suburb: DOVETON
+  recipient_postcode: '3177'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1696577.52
+revisions:
+- ga_version_id: GA300603-V1
+  ga_id: GA300603
+  publish_date: '2024-03-28'
+  value: 13428.8
+  reason: Increase in funding
+- ga_version_id: GA300603-V2
+  ga_id: GA300603
+  publish_date: '2025-04-02'
+  value: 12661.44
+  reason: Increase in funding
+- ga_version_id: GA300603-V3
+  ga_id: GA300603
+  publish_date: '2026-05-20'
+  value: 8057.28
+  reason: Increase in funding
+- ga_version_id: GA300603-V4
+  ga_id: GA300603
+  publish_date: '2026-07-16'
+  value: 383680.0
+  reason: Change to End Date

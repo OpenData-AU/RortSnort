@@ -1,0 +1,78 @@
+award:
+  ga_id: GA316
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-01-01'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 5304025.0
+  variation_value: 13547228.59
+  recipient_name: Minda Incorporated
+  recipient_abn: '37020000711'
+  recipient_suburb: NORTH BRIGHTON
+  recipient_postcode: '5048'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18851253.59
+revisions:
+- ga_version_id: GA316-V1
+  ga_id: GA316
+  publish_date: '2018-03-02'
+  value: 873856.33
+  reason: GST
+- ga_version_id: GA316-V10
+  ga_id: GA316
+  publish_date: '2021-07-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA316-V2
+  ga_id: GA316
+  publish_date: '2018-04-04'
+  value: 14269.58
+  reason: Increased value
+- ga_version_id: GA316-V3
+  ga_id: GA316
+  publish_date: '2018-05-17'
+  value: -77117.24
+  reason: Decrease value
+- ga_version_id: GA316-V4
+  ga_id: GA316
+  publish_date: '2018-07-13'
+  value: 111058.75
+  reason: Increase in funding
+- ga_version_id: GA316-V5
+  ga_id: GA316
+  publish_date: '2018-11-21'
+  value: 1198497.7
+  reason: Increase in funding
+- ga_version_id: GA316-V6
+  ga_id: GA316
+  publish_date: '2020-08-26'
+  value: 11299386.87
+  reason: Change to End Date
+- ga_version_id: GA316-V7
+  ga_id: GA316
+  publish_date: '2020-09-24'
+  value: 10073.11
+  reason: Increase in funding
+- ga_version_id: GA316-V8
+  ga_id: GA316
+  publish_date: '2021-06-16'
+  value: 20778.86
+  reason: Increase in funding
+- ga_version_id: GA316-V9
+  ga_id: GA316
+  publish_date: '2021-07-19'
+  value: 96424.63
+  reason: Increase in funding

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA32099
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 115500.0
+  variation_value: -92400.0
+  recipient_name: The Frank Whiddon Masonic Homes of New South Wales
+  recipient_abn: '49082385091'
+  recipient_suburb: GLENFIELD
+  recipient_postcode: '2167'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23100.0
+revisions:
+- ga_version_id: GA32099-V1
+  ga_id: GA32099
+  publish_date: '2019-06-25'
+  value: -92400.0
+  reason: Decrease in funding
+- ga_version_id: GA32099-V2
+  ga_id: GA32099
+  publish_date: '2019-07-05'
+  value: null
+  reason: Change to End Date

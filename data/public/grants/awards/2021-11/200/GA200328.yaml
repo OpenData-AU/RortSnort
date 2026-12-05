@@ -1,0 +1,50 @@
+award:
+  ga_id: GA200328
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Rheumatic Fever
+  sub_program: Indigenous Rheumatic Fever
+  category: Indigenous Health
+  go_id: GO5082
+  selection_process: Closed Non-Competitive
+  purpose: Rheumatic Fever Co-ordination Unit
+  approval_date: '2021-10-08'
+  publish_date: '2021-11-04'
+  start_date: '2021-11-03'
+  end_date: '2025-06-30'
+  value: 13200000.0
+  variation_value: 64703630.199999996
+  recipient_name: National Aboriginal Community Controlled Health Organisation
+  recipient_abn: '89078949710'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 77903630.19999999
+revisions:
+- ga_version_id: GA200328-V1
+  ga_id: GA200328
+  publish_date: '2022-04-19'
+  value: 6600000.0
+  reason: Increase in funding
+- ga_version_id: GA200328-V2
+  ga_id: GA200328
+  publish_date: '2023-04-05'
+  value: 15328500.0
+  reason: Increase in funding
+- ga_version_id: GA200328-V3
+  ga_id: GA200328
+  publish_date: '2025-01-14'
+  value: 352569.8
+  reason: Increase in funding
+- ga_version_id: GA200328-V4
+  ga_id: GA200328
+  publish_date: '2025-06-26'
+  value: 32498930.2
+  reason: Change to End Date
+- ga_version_id: GA200328-V5
+  ga_id: GA200328
+  publish_date: '2026-05-20'
+  value: 9923630.2
+  reason: Increase in funding

@@ -1,0 +1,49 @@
+award:
+  ga_id: GA29148
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Energy big data analytics from a cybersecurity perspective
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a framework on energy big data analytics from
+    security and privacy perspectives. Unlike other big data analytics such as social
+    network big data analytics, energy big data analytics involve research challenges
+    on how to cope with real-time tight cyber-physical couplings, and security/safety
+    of the smart grid system. This project will develop advanced data-driven algorithms
+    that are capable of detecting coordinated cyber-attacks that will potentially
+    lead to catastrophic cascaded failures; and develop new solutions in detecting
+    the false data-injection attacks that are conventionally considered as unobservable.
+    This project will provide the benefit of enhancing our national critical infrastructure's
+    security.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2022-12-31'
+  value: 385000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA29148-V1
+  ga_id: GA29148
+  publish_date: '2020-06-23'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29148-V2
+  ga_id: GA29148
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29148-V3
+  ga_id: GA29148
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

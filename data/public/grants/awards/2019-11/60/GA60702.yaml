@@ -1,0 +1,42 @@
+award:
+  ga_id: GA60702
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Government International Exhibitions Insurance program
+  sub_program: International exhibition
+  category: Museums and Galleries
+  go_id: null
+  selection_process: Open Competitive
+  purpose: For the purpose of purchasing insurance for a significant international
+    exhibition.
+  approval_date: '2019-10-04'
+  publish_date: '2019-11-12'
+  start_date: '2019-10-16'
+  end_date: '2020-06-04'
+  value: 1229760.2
+  variation_value: 205394.77
+  recipient_name: Council Of Trustees Of The National Gallery Of Victoria
+  recipient_abn: '77884986472'
+  recipient_suburb: Melbourne
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1435154.97
+revisions:
+- ga_version_id: GA60702-V1
+  ga_id: GA60702
+  publish_date: '2020-01-13'
+  value: -234605.33
+  reason: Variation to final grant value.
+- ga_version_id: GA60702-V2
+  ga_id: GA60702
+  publish_date: '2020-04-07'
+  value: null
+  reason: Agreement completion date extended to 31 October 2020 due to COVID-19.
+- ga_version_id: GA60702-V3
+  ga_id: GA60702
+  publish_date: '2020-05-25'
+  value: 440000.1
+  reason: Due to Covid-19, additional funds granted and extension of end date.

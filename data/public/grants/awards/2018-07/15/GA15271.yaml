@@ -1,0 +1,47 @@
+award:
+  ga_id: GA15271
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called ?day
+    programmes?.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 5817.34
+  variation_value: 9018.7
+  recipient_name: Town & Country Community Options Limited
+  recipient_abn: '57065650964'
+  recipient_suburb: MARYBOROUGH
+  recipient_postcode: '4650'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14836.04
+revisions:
+- ga_version_id: GA15271-V1
+  ga_id: GA15271
+  publish_date: '2019-03-19'
+  value: 5962.77
+  reason: Increase in funding
+- ga_version_id: GA15271-V2
+  ga_id: GA15271
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15271-V3
+  ga_id: GA15271
+  publish_date: '2020-08-26'
+  value: 6111.84
+  reason: Change to End Date
+- ga_version_id: GA15271-V4
+  ga_id: GA15271
+  publish_date: '2020-12-17'
+  value: -3055.91
+  reason: Decrease in funding

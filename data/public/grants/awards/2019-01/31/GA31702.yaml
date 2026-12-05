@@ -1,0 +1,35 @@
+award:
+  ga_id: GA31702
+  uuid: null
+  agency: Department of Social Services
+  program: Emergency Relief - Service Continuity
+  sub_program: Emergency Relief - Service Continuation
+  category: Community Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2018-12-07'
+  publish_date: '2019-01-08'
+  start_date: '2019-01-01'
+  end_date: '2019-12-31'
+  value: 50265.93
+  variation_value: null
+  recipient_name: Launceston Benevolent Society Incorporated
+  recipient_abn: '51601595343'
+  recipient_suburb: KINGS MEADOWS
+  recipient_postcode: '7249'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA31702-V1
+  ga_id: GA31702
+  publish_date: '2019-11-29'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA31702-V2
+  ga_id: GA31702
+  publish_date: '2019-12-19'
+  value: null
+  reason: Decrease in funding

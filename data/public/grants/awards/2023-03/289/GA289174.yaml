@@ -1,0 +1,35 @@
+award:
+  ga_id: GA289174
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Digital MH Services Competitive
+  sub_program: Digital Mental Health Services Competitive
+  category: Mental Health
+  go_id: GO5957
+  selection_process: One-off/Ad hoc
+  purpose: Digital Mental Health Services Competitive
+  approval_date: '2023-02-08'
+  publish_date: '2023-03-20'
+  start_date: '2023-03-15'
+  end_date: '2024-12-01'
+  value: 1925000.0
+  variation_value: 602199.94
+  recipient_name: Raising Children Network (Australia) Limited
+  recipient_abn: '92114767949'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2527199.94
+revisions:
+- ga_version_id: GA289174-V1
+  ga_id: GA289174
+  publish_date: '2024-05-23'
+  value: 579986.46
+  reason: Change to End Date
+- ga_version_id: GA289174-V2
+  ga_id: GA289174
+  publish_date: '2025-06-05'
+  value: 22213.48
+  reason: Increase in funding

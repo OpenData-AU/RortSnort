@@ -1,0 +1,31 @@
+award:
+  ga_id: GA494735
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-08'
+  publish_date: '2025-07-23'
+  start_date: '2025-07-15'
+  end_date: '2026-11-30'
+  value: 2571618.84
+  variation_value: 103000.0
+  recipient_name: ECTARC
+  recipient_abn: '87002974076'
+  recipient_suburb: Port Kembla
+  recipient_postcode: '2505'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2674618.84
+revisions:
+- ga_version_id: GA494735-V1
+  ga_id: GA494735
+  publish_date: '2026-07-07'
+  value: 103000.0
+  reason: Updates to Maximum Cap values

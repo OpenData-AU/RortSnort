@@ -1,0 +1,42 @@
+award:
+  ga_id: GA352101
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Ideas Grants
+  sub_program: mRNA processing in development and disease
+  category: Medical Research
+  go_id: GO6133
+  selection_process: Open Competitive
+  purpose: The complement of genes which are active in any specific cell determines
+    how that cell will behave. This is highly dynamic and tightly regulated during
+    embryonic development but often altered in cancer. We have identified a novel
+    pathway regulating how genes are processed that regulates how embryos grow, but
+    is also coopted in cancer to evade certain drug treatments. Our research will
+    uncover how we can target these cancers to improve patient treatment.
+  approval_date: '2023-11-06'
+  publish_date: '2024-01-08'
+  start_date: '2024-01-01'
+  end_date: '2027-12-31'
+  value: 987952.57
+  variation_value: null
+  recipient_name: University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: Parkville
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA352101-V1
+  ga_id: GA352101
+  publish_date: '2024-12-04'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy
+- ga_version_id: GA352101-V2
+  ga_id: GA352101
+  publish_date: '2025-01-28'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

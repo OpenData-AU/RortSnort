@@ -1,0 +1,36 @@
+award:
+  ga_id: GA508249
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-09-07'
+  publish_date: '2025-10-03'
+  start_date: '2025-09-30'
+  end_date: '2026-11-30'
+  value: 165000.0
+  variation_value: 72521.06
+  recipient_name: Wimble Street Child Care Cooperative
+  recipient_abn: '74427674179'
+  recipient_suburb: Parkville
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 237521.06
+revisions:
+- ga_version_id: GA508249-V1
+  ga_id: GA508249
+  publish_date: '2026-01-14'
+  value: 33521.06
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA508249-V2
+  ga_id: GA508249
+  publish_date: '2026-03-24'
+  value: 39000.0
+  reason: Updates to Maximum Cap values

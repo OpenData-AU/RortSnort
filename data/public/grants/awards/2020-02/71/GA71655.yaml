@@ -1,0 +1,35 @@
+award:
+  ga_id: GA71655
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2019-11-15'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-17'
+  end_date: '2024-06-30'
+  value: 5295070.0
+  variation_value: 827.0100000000093
+  recipient_name: Villa Maria Catholic Homes Limited
+  recipient_abn: '32004364103'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5295897.01
+revisions:
+- ga_version_id: GA71655-V1
+  ga_id: GA71655
+  publish_date: '2020-05-25'
+  value: -250470.0
+  reason: Decrease in funding
+- ga_version_id: GA71655-V2
+  ga_id: GA71655
+  publish_date: '2024-05-02'
+  value: 251297.01
+  reason: Increase in funding

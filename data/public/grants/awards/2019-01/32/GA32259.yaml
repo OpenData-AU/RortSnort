@@ -1,0 +1,36 @@
+award:
+  ga_id: GA32259
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian General Practice Training Program (AGPTP)
+  sub_program: Australian General Practice Training Program (AGPTP)
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: A postgraduate vocational training program for registrars wanting to pursue
+    a career in General Practice in Australia.
+  approval_date: '2018-06-19'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 48240963.71
+  variation_value: -5694808.75
+  recipient_name: GPEx Limited
+  recipient_abn: '90608491621'
+  recipient_suburb: UNLEY
+  recipient_postcode: '5061'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 42546154.96
+revisions:
+- ga_version_id: GA32259-V1
+  ga_id: GA32259
+  publish_date: '2020-08-26'
+  value: -3677002.63
+  reason: Decrease in funding
+- ga_version_id: GA32259-V2
+  ga_id: GA32259
+  publish_date: '2020-12-09'
+  value: -2017806.12
+  reason: Decrease in funding

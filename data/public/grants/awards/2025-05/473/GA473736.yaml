@@ -1,0 +1,45 @@
+award:
+  ga_id: GA473736
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - QLD Postgraduate
+  category: Education Support
+  go_id: GO7331
+  selection_process: Demand Driven
+  purpose: Commonwealth Teaching Scholarships - Round 2
+  approval_date: '2025-05-15'
+  publish_date: '2025-05-20'
+  start_date: '2025-05-15'
+  end_date: '2036-06-30'
+  value: 180000.0
+  variation_value: -55000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 125000.0
+revisions:
+- ga_version_id: GA473736-V1
+  ga_id: GA473736
+  publish_date: '2025-06-05'
+  value: -15000.0
+  reason: A recipient withdrew from the program
+- ga_version_id: GA473736-V2
+  ga_id: GA473736
+  publish_date: '2025-11-11'
+  value: 5000.0
+  reason: Completion date extended
+- ga_version_id: GA473736-V3
+  ga_id: GA473736
+  publish_date: '2026-03-11'
+  value: -30000.0
+  reason: Withdrawal of Participants
+- ga_version_id: GA473736-V4
+  ga_id: GA473736
+  publish_date: '2026-05-18'
+  value: -15000.0
+  reason: Participant Withdrawal

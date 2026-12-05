@@ -1,0 +1,41 @@
+award:
+  ga_id: GA215411
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: The Zarankiewicz problem through linear hypergraphs and designs
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Zarankiewicz problem is a famous open problem with deep connections
+    to many different areas of mathematics. Despite continued attention from some
+    of the world's most celebrated mathematicians, it has remained unsolved for over
+    70 years. This project aims to make major progress on the Zarankiewicz problem
+    by utilising a novel approach based in the field of combinatorial design theory.
+    This approach will leverage recent major breakthroughs in design theory concerning
+    edge decompositions of dense hypergraphs.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 325000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA215411-V1
+  ga_id: GA215411
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215411-V2
+  ga_id: GA215411
+  publish_date: '2025-11-11'
+  value: null
+  reason: Variation to Grant

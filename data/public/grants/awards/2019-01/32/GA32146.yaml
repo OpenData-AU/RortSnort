@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32146
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-02'
+  end_date: '2021-06-30'
+  value: 138600.0
+  variation_value: 157958.94
+  recipient_name: Association for Educational Projects Ltd
+  recipient_abn: '22001350410'
+  recipient_suburb: KILLARA
+  recipient_postcode: '2071'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 296558.94
+revisions:
+- ga_version_id: GA32146-V1
+  ga_id: GA32146
+  publish_date: '2020-08-26'
+  value: 27720.0
+  reason: Increase in funding
+- ga_version_id: GA32146-V2
+  ga_id: GA32146
+  publish_date: '2021-04-12'
+  value: 58281.53
+  reason: Increase in funding
+- ga_version_id: GA32146-V3
+  ga_id: GA32146
+  publish_date: '2021-06-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32146-V4
+  ga_id: GA32146
+  publish_date: '2022-05-03'
+  value: 69300.0
+  reason: Increase in funding
+- ga_version_id: GA32146-V5
+  ga_id: GA32146
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32146-V6
+  ga_id: GA32146
+  publish_date: '2023-06-30'
+  value: 2657.41
+  reason: Increase in funding

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA166540
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Domestic Airports Security Costs Support
+  sub_program: The objective of the DASCS program is to assist eligible domestic airports
+    receiving Regular Public Transport (RPT) services to maintain regulated security
+    screening obligations that must be met regardless of the reduced volume of aviation
+    activity.
+  category: Transport
+  go_id: GO4747
+  selection_process: Demand Driven
+  purpose: The Domestic Airports Security Costs Support (DASCS) program is part of
+    the Australian Government’s continued economic response to the Novel Coronavirus
+    (COVID-19) pandemic, providing financial assistance to Australia’s eligible domestic
+    airports for eligible costs related to security screening as the aviation sector
+    recovers from the COVID-19 pandemic.
+  approval_date: '2021-04-29'
+  publish_date: '2021-05-26'
+  start_date: '2021-05-17'
+  end_date: '2022-01-31'
+  value: 660000.0
+  variation_value: 220000.0
+  recipient_name: Mildura Airport Pty Limited
+  recipient_abn: '54131457700'
+  recipient_suburb: Mildura
+  recipient_postcode: '3501'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3501
+  total_value: 880000.0
+revisions:
+- ga_version_id: GA166540-V1
+  ga_id: GA166540
+  publish_date: '2021-10-01'
+  value: 220000.0
+  reason: Increased amount, extend end date

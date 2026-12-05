@@ -1,0 +1,32 @@
+award:
+  ga_id: GA18707
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-07-16'
+  publish_date: '2018-08-22'
+  start_date: '2018-08-21'
+  end_date: '2019-09-20'
+  value: 55000.0
+  variation_value: 5000.0
+  recipient_name: SOUTHERN CROSS UNIVERSITY
+  recipient_abn: '41995651524'
+  recipient_suburb: LISMORE
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2594
+  total_value: 60000.0
+revisions:
+- ga_version_id: GA18707-V1
+  ga_id: GA18707
+  publish_date: '2019-01-23'
+  value: 5000.0
+  reason: Amend value to exclude GST

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA247170
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-05-19'
+  publish_date: '2022-06-14'
+  start_date: '2022-06-09'
+  end_date: '2022-06-30'
+  value: 96000.0
+  variation_value: 10590.0
+  recipient_name: Karingal St Laurence Limited
+  recipient_abn: '74614366031'
+  recipient_suburb: HIGHTON
+  recipient_postcode: '3216'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 106590.0
+revisions:
+- ga_version_id: GA247170-V1
+  ga_id: GA247170
+  publish_date: '2022-08-11'
+  value: 10590.0
+  reason: Increase in funding
+- ga_version_id: GA247170-V2
+  ga_id: GA247170
+  publish_date: '2022-09-16'
+  value: null
+  reason: Change to End Date

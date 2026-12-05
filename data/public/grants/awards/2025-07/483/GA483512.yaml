@@ -1,0 +1,42 @@
+award:
+  ga_id: GA483512
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 735149.48
+  variation_value: 112496.93000000001
+  recipient_name: City of Burnside
+  recipient_abn: '66452640504'
+  recipient_suburb: TUSMORE
+  recipient_postcode: '5065'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 847646.41
+revisions:
+- ga_version_id: GA483512-V1
+  ga_id: GA483512
+  publish_date: '2025-11-03'
+  value: 82850.52
+  reason: Increase in funding
+- ga_version_id: GA483512-V2
+  ga_id: GA483512
+  publish_date: '2026-01-28'
+  value: 17932.63
+  reason: Increase in funding
+- ga_version_id: GA483512-V3
+  ga_id: GA483512
+  publish_date: '2026-11-26'
+  value: 11713.78
+  reason: Increase in funding

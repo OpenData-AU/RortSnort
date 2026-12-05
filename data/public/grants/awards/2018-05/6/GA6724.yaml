@@ -1,0 +1,32 @@
+award:
+  ga_id: GA6724
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial assistance towards legal costs and related expenses – expenses
+    for witnesses to the Royal Commission into Misconduct in the Banking, Superannuation
+    and Financial Services Industry
+  sub_program: Financial Assistance
+  category: Legal Services
+  go_id: GO247
+  selection_process: Demand Driven
+  purpose: Financial assistance
+  approval_date: '2018-05-25'
+  publish_date: '2018-05-30'
+  start_date: '2018-05-25'
+  end_date: '2018-11-21'
+  value: 37474.32
+  variation_value: 7422.58
+  recipient_name: n/a
+  recipient_abn: null
+  recipient_suburb: n/a
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 44896.9
+revisions:
+- ga_version_id: GA6724-V1
+  ga_id: GA6724
+  publish_date: '2018-06-08'
+  value: 7422.58
+  reason: Applicant submitted an estimated costs adjustment.

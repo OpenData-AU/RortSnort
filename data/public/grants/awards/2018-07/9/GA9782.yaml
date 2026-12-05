@@ -1,0 +1,37 @@
+award:
+  ga_id: GA9782
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-07-17'
+  start_date: '2018-07-01'
+  end_date: '2023-06-30'
+  value: 67068.94
+  variation_value: 13506.08
+  recipient_name: Stepping Stones Childrens Centre
+  recipient_abn: '68339678933'
+  recipient_suburb: ULVERSTONE
+  recipient_postcode: '7315'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 80575.02
+revisions:
+- ga_version_id: GA9782-V1
+  ga_id: GA9782
+  publish_date: '2023-08-28'
+  value: 13506.08
+  reason: Increase in funding
+- ga_version_id: GA9782-V2
+  ga_id: GA9782
+  publish_date: '2023-09-05'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA215074
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: What predictions can I trust? Stability of chaotic random dynamical
+    systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to make significant progress on the intricate question
+    of global stability of non-autonomous chaotic dynamical systems. Using ergodic
+    theory, this project expects to determine when and how errors in dynamical models
+    that are small and frequent, or large and infrequent, can cause dramatic changes
+    in meaningful mathematical model outputs. Expected outcomes include the discovery
+    of mathematical mechanisms underlying large-scale (in)stability for time-dependent
+    dynamical systems, and reliable numerical methods for detecting instabilities.
+    This research is expected to lead to improved characterisations of shocks or collapse
+    in externally driven dynamical systems and assist scientists to gauge which predictions
+    they can trust.
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 341000.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA215074-V1
+  ga_id: GA215074
+  publish_date: '2022-07-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215074-V2
+  ga_id: GA215074
+  publish_date: '2025-06-24'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215074-V3
+  ga_id: GA215074
+  publish_date: '2026-05-12'
+  value: null
+  reason: Variation to Grant

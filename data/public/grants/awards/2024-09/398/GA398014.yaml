@@ -1,0 +1,41 @@
+award:
+  ga_id: GA398014
+  uuid: null
+  agency: Department of Social Services
+  program: Problem Gambling
+  sub_program: Problem Gambling
+  category: Community Development
+  go_id: GO1418
+  selection_process: One-off/Ad hoc
+  purpose: To offer targeted assistance for the delivery of financial counselling
+    to support people affected by problem gambling.
+  approval_date: '2022-09-14'
+  publish_date: '2024-09-30'
+  start_date: '2024-09-19'
+  end_date: '2025-06-30'
+  value: 66076.42
+  variation_value: 46344.79
+  recipient_name: Regional Counselling Limited
+  recipient_abn: '34657359576'
+  recipient_suburb: BATHURST
+  recipient_postcode: '2795'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 112421.20999999999
+revisions:
+- ga_version_id: GA398014-V1
+  ga_id: GA398014
+  publish_date: '2024-11-14'
+  value: 8438.28
+  reason: Increase in funding
+- ga_version_id: GA398014-V2
+  ga_id: GA398014
+  publish_date: '2025-07-08'
+  value: 33584.1
+  reason: Change to End Date
+- ga_version_id: GA398014-V3
+  ga_id: GA398014
+  publish_date: '2025-08-27'
+  value: 4322.41
+  reason: Increase in funding

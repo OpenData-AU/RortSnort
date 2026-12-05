@@ -1,0 +1,37 @@
+award:
+  ga_id: GA342559
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Kids Hubs
+  sub_program: NAB Medicare Mental Health Kids Hubs
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for headspace Enhancement. Excludes Head to Health Kids Hubs Primary Health
+    Network funding under the Primary Mental Health Care schedule.
+  approval_date: '2023-03-29'
+  publish_date: '2023-11-01'
+  start_date: '2023-06-30'
+  end_date: '2026-06-30'
+  value: 6904700.0
+  variation_value: 2217236.35
+  recipient_name: WA Primary Health Alliance Limited
+  recipient_abn: '11602416697'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9121936.35
+revisions:
+- ga_version_id: GA342559-V1
+  ga_id: GA342559
+  publish_date: '2024-05-20'
+  value: 106374.43
+  reason: Increase in funding
+- ga_version_id: GA342559-V2
+  ga_id: GA342559
+  publish_date: '2026-06-25'
+  value: 2110861.92
+  reason: Change to End Date

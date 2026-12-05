@@ -1,0 +1,42 @@
+award:
+  ga_id: GA272590
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Residential AC - AN-ACC Transition Fund
+  sub_program: Residential AC Services and Sustainability Final Agreement for AN ACC
+    Transition Fund
+  category: Aged Care
+  go_id: GO5670
+  selection_process: Demand Driven
+  purpose: Residential AC Services and Sustainability Final Agreement for AN ACC Transition
+    Fund
+  approval_date: '2022-09-16'
+  publish_date: '2022-11-09'
+  start_date: '2022-11-02'
+  end_date: '2024-09-30'
+  value: 242729.0
+  variation_value: -203001.13999999998
+  recipient_name: Shepparton Retirement Villages Inc.
+  recipient_abn: '94314031069'
+  recipient_suburb: KIALLA
+  recipient_postcode: '3631'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 39727.860000000015
+revisions:
+- ga_version_id: GA272590-V1
+  ga_id: GA272590
+  publish_date: '2023-06-13'
+  value: -173729.0
+  reason: Decrease in funding
+- ga_version_id: GA272590-V2
+  ga_id: GA272590
+  publish_date: '2023-06-30'
+  value: 9307.81
+  reason: Increase in funding
+- ga_version_id: GA272590-V3
+  ga_id: GA272590
+  publish_date: '2025-01-28'
+  value: -38579.95
+  reason: Decrease in funding

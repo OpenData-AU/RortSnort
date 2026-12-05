@@ -1,0 +1,32 @@
+award:
+  ga_id: GA287771
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO5843
+  selection_process: One-off/Ad hoc
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2022-11-23'
+  publish_date: '2023-03-10'
+  start_date: '2023-02-21'
+  end_date: '2026-06-30'
+  value: 11223300.0
+  variation_value: 6579100.0
+  recipient_name: Murdoch Children's Research Institute
+  recipient_abn: '21006566972'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17802400.0
+revisions:
+- ga_version_id: GA287771-V1
+  ga_id: GA287771
+  publish_date: '2026-06-25'
+  value: 6579100.0
+  reason: Change to End Date

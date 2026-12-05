@@ -1,0 +1,40 @@
+award:
+  ga_id: GA175908
+  uuid: null
+  agency: Department of Defence
+  program: Other
+  sub_program: This Grant will facilitate the implementation of the United Nations
+    Departments of Peace Operations and of Operational Support activities
+  category: Defence
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: 'This Grant will facilitate the implementation of the United Nations Departments
+    of Peace Operations and of Operational Support activities.
+
+    Total value of grant USD900,000  $1,179,243 AUD (13-Jul-2023)'
+  approval_date: '2021-05-21'
+  publish_date: '2021-07-05'
+  start_date: '2021-06-17'
+  end_date: '2023-06-30'
+  value: 1179243.0
+  variation_value: 528486.0
+  recipient_name: United Nations, Department of Peace Operations and of Operational
+    Support
+  recipient_abn: null
+  recipient_suburb: New York City
+  recipient_postcode: null
+  recipient_state: OVERSEAS
+  recipient_country: UNITED STATES
+  activity_location: null
+  total_value: 1707729.0
+revisions:
+- ga_version_id: GA175908-V1
+  ga_id: GA175908
+  publish_date: '2023-01-11'
+  value: 249243.0
+  reason: Express as USD total value
+- ga_version_id: GA175908-V2
+  ga_id: GA175908
+  publish_date: '2023-07-13'
+  value: 279243.0
+  reason: The value of the grant is expressed in USD$900,000. Should be AUD.

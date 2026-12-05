@@ -1,0 +1,58 @@
+award:
+  ga_id: GA71723
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-02-25'
+  start_date: '2020-02-19'
+  end_date: '2020-06-30'
+  value: 42051.44
+  variation_value: 176410.78999999998
+  recipient_name: All Care Health Services Group Pty Ltd
+  recipient_abn: '84620350334'
+  recipient_suburb: NORTH WOLLONGONG
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 218462.22999999998
+revisions:
+- ga_version_id: GA71723-V1
+  ga_id: GA71723
+  publish_date: '2020-04-20'
+  value: 86090.01
+  reason: Increase in funding
+- ga_version_id: GA71723-V2
+  ga_id: GA71723
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71723-V3
+  ga_id: GA71723
+  publish_date: '2022-03-11'
+  value: 44058.92
+  reason: Increase in funding
+- ga_version_id: GA71723-V4
+  ga_id: GA71723
+  publish_date: '2022-05-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71723-V5
+  ga_id: GA71723
+  publish_date: '2023-05-16'
+  value: 46261.86
+  reason: Increase in funding
+- ga_version_id: GA71723-V6
+  ga_id: GA71723
+  publish_date: '2023-06-13'
+  value: null
+  reason: Change to End Date

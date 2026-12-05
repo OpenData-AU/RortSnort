@@ -1,0 +1,50 @@
+award:
+  ga_id: GA54979
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 74698.28
+  variation_value: 235779.02
+  recipient_name: Mount Alexander Shire Council
+  recipient_abn: '12966477062'
+  recipient_suburb: CASTLEMAINE
+  recipient_postcode: '3450'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 310477.3
+revisions:
+- ga_version_id: GA54979-V1
+  ga_id: GA54979
+  publish_date: '2019-11-22'
+  value: 1120.47
+  reason: Increase in funding
+- ga_version_id: GA54979-V2
+  ga_id: GA54979
+  publish_date: '2020-04-20'
+  value: 155220.31
+  reason: Increase in funding
+- ga_version_id: GA54979-V3
+  ga_id: GA54979
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54979-V4
+  ga_id: GA54979
+  publish_date: '2022-04-11'
+  value: 79438.24
+  reason: Increase in funding
+- ga_version_id: GA54979-V5
+  ga_id: GA54979
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date

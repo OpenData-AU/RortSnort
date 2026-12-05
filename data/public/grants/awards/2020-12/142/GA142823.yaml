@@ -1,0 +1,54 @@
+award:
+  ga_id: GA142823
+  uuid: null
+  agency: Department of Education
+  program: National Collaborative Research Infrastructure Strategy
+  sub_program: National Collaborative Research Infrastructure Strategy (NCRIS) - Australian
+    Phenomics Network (APN) project.
+  category: Higher Education
+  go_id: GO1337
+  selection_process: Closed Non-Competitive
+  purpose: National Collaborative Research Infrastructure Strategy (NCRIS) - Australian
+    Phenomics Network (APN) project provides phenomics researchers with tools and
+    animal models to support the large-scale systematic study of gene function. PA
+    provides genetically engineered mice for ethics-approved research, as well as
+    the supporting pathology and imaging necessary to support research into human
+    disease.
+  approval_date: '2018-06-07'
+  publish_date: '2020-12-16'
+  start_date: '2018-06-18'
+  end_date: '2023-12-31'
+  value: 22041572.0
+  variation_value: 4090892.0
+  recipient_name: Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: Canberra
+  recipient_postcode: '0200'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 0200
+  total_value: 26132464.0
+revisions:
+- ga_version_id: GA142823-V1
+  ga_id: GA142823
+  publish_date: '2020-12-21'
+  value: 903000.0
+  reason: National Collaborative Research Infrastructure Strategy (NCRIS) - APN project
+    additional contingency reserve funding.
+- ga_version_id: GA142823-V2
+  ga_id: GA142823
+  publish_date: '2021-02-22'
+  value: 1028773.0
+  reason: National Collaborative Research Infrastructure Strategy (NCRIS) - PA (formerly
+    APN) project - contingency reserve additional funding.
+- ga_version_id: GA142823-V3
+  ga_id: GA142823
+  publish_date: '2021-11-03'
+  value: 1909119.0
+  reason: National Collaborative Research Infrastructure Strategy (NCRIS) - PA project
+    RIIP 2020 additional funding.
+- ga_version_id: GA142823-V4
+  ga_id: GA142823
+  publish_date: '2022-06-14'
+  value: 250000.0
+  reason: Additional fund through NCRIS contingency reserve

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA51905
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: MACBBVS
+  sub_program: Prevention, Preparedness, Resp - Annual
+  category: Medical Research
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Prevention, Preparedness, Resp - Annual
+  approval_date: '2019-05-30'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-25'
+  end_date: '2020-06-30'
+  value: 1510000.0
+  variation_value: null
+  recipient_name: University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA51905-V1
+  ga_id: GA51905
+  publish_date: '2020-09-16'
+  value: null
+  reason: Change to End Date

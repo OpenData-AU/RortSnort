@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486934
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 21109.73
+  variation_value: 765.0799999999999
+  recipient_name: Wowan Dululu Community Volunteer Group Inc
+  recipient_abn: '82176785410'
+  recipient_suburb: WOWAN
+  recipient_postcode: '4702'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 21874.809999999998
+revisions:
+- ga_version_id: GA486934-V1
+  ga_id: GA486934
+  publish_date: '2026-02-04'
+  value: 462.78
+  reason: Increase in funding
+- ga_version_id: GA486934-V2
+  ga_id: GA486934
+  publish_date: '2026-11-27'
+  value: 302.3
+  reason: Increase in funding

@@ -1,0 +1,65 @@
+award:
+  ga_id: GA32179
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: GO663
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 231000.0
+  variation_value: 218722.58
+  recipient_name: Wesley Mission Queensland
+  recipient_abn: '28746881862'
+  recipient_suburb: CHERMSIDE
+  recipient_postcode: '4032'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 449722.57999999996
+revisions:
+- ga_version_id: GA32179-V1
+  ga_id: GA32179
+  publish_date: '2021-04-12'
+  value: 34538.15
+  reason: Increase in funding
+- ga_version_id: GA32179-V2
+  ga_id: GA32179
+  publish_date: '2021-05-21'
+  value: 60257.77
+  reason: Increase in funding
+- ga_version_id: GA32179-V3
+  ga_id: GA32179
+  publish_date: '2021-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32179-V4
+  ga_id: GA32179
+  publish_date: '2022-05-03'
+  value: 38500.0
+  reason: Increase in funding
+- ga_version_id: GA32179-V5
+  ga_id: GA32179
+  publish_date: '2022-09-05'
+  value: -38500.0
+  reason: Decrease in funding
+- ga_version_id: GA32179-V6
+  ga_id: GA32179
+  publish_date: '2022-09-09'
+  value: 119350.0
+  reason: Increase in funding
+- ga_version_id: GA32179-V7
+  ga_id: GA32179
+  publish_date: '2022-09-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32179-V8
+  ga_id: GA32179
+  publish_date: '2023-07-07'
+  value: 4576.66
+  reason: Increase in funding

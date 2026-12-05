@@ -1,0 +1,40 @@
+award:
+  ga_id: GA304795
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO5504
+  selection_process: Targeted or Restricted Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2022-12-09'
+  publish_date: '2023-05-31'
+  start_date: '2023-05-25'
+  end_date: '2025-06-01'
+  value: 8866683.1
+  variation_value: 5874239.8
+  recipient_name: Bourke Aboriginal Corporation Health Services
+  recipient_abn: '98265677301'
+  recipient_suburb: BOURKE
+  recipient_postcode: '2840'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14740922.899999999
+revisions:
+- ga_version_id: GA304795-V1
+  ga_id: GA304795
+  publish_date: '2024-09-15'
+  value: 5874239.8
+  reason: Increase in funding
+- ga_version_id: GA304795-V2
+  ga_id: GA304795
+  publish_date: '2025-06-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA304795-V3
+  ga_id: GA304795
+  publish_date: '2026-07-09'
+  value: null
+  reason: Change to End Date

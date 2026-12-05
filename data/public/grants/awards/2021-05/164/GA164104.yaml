@@ -1,0 +1,47 @@
+award:
+  ga_id: GA164104
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme - Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2021-03-29'
+  publish_date: '2021-05-11'
+  start_date: '2021-05-11'
+  end_date: '2021-12-16'
+  value: 37950.0
+  variation_value: 17050.0
+  recipient_name: JENKINS ENGINEERING DEFENCE SYSTEMS PTY. LTD.
+  recipient_abn: '40003842126'
+  recipient_suburb: MATRAVILLE
+  recipient_postcode: '2036'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2036
+  total_value: 55000.0
+revisions:
+- ga_version_id: GA164104-V1
+  ga_id: GA164104
+  publish_date: '2021-10-27'
+  value: null
+  reason: Extended end date, move funds into 23FY
+- ga_version_id: GA164104-V2
+  ga_id: GA164104
+  publish_date: '2022-07-08'
+  value: null
+  reason: Extension of grant term
+- ga_version_id: GA164104-V3
+  ga_id: GA164104
+  publish_date: '2022-12-01'
+  value: null
+  reason: Extension of grant term
+- ga_version_id: GA164104-V4
+  ga_id: GA164104
+  publish_date: '2022-12-21'
+  value: 17050.0
+  reason: Increase in grant value

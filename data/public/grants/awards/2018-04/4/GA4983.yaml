@@ -1,0 +1,47 @@
+award:
+  ga_id: GA4983
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 133289.98
+  variation_value: 78951.94
+  recipient_name: Dame Pattie Menzies Centre Inc
+  recipient_abn: '51724115911'
+  recipient_suburb: ALEXANDRA
+  recipient_postcode: '3714'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 212241.92
+revisions:
+- ga_version_id: GA4983-V1
+  ga_id: GA4983
+  publish_date: '2018-05-17'
+  value: -40994.02
+  reason: Value decrease
+- ga_version_id: GA4983-V2
+  ga_id: GA4983
+  publish_date: '2019-03-19'
+  value: 67813.98
+  reason: Increase in funding
+- ga_version_id: GA4983-V3
+  ga_id: GA4983
+  publish_date: '2020-08-26'
+  value: 69509.32
+  reason: Change to End Date
+- ga_version_id: GA4983-V4
+  ga_id: GA4983
+  publish_date: '2021-02-22'
+  value: -17377.34
+  reason: Decrease in funding

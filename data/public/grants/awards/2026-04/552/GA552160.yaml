@@ -1,0 +1,31 @@
+award:
+  ga_id: GA552160
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2026-03-13'
+  publish_date: '2026-04-16'
+  start_date: '2026-04-16'
+  end_date: '2026-11-30'
+  value: 7221000.0
+  variation_value: 217000.0
+  recipient_name: Lutheran Church of Australia Queensland District
+  recipient_abn: '30051602996'
+  recipient_suburb: Milton
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7438000.0
+revisions:
+- ga_version_id: GA552160-V1
+  ga_id: GA552160
+  publish_date: '2026-09-03'
+  value: 217000.0
+  reason: Updates to Maximum Cap values

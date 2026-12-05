@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486698
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised support services CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-07-31'
+  value: 52427.28
+  variation_value: 1100.27
+  recipient_name: Broome Regional Aboriginal Medical Service (Aboriginal Corporation)
+  recipient_abn: '23750533168'
+  recipient_suburb: BROOME
+  recipient_postcode: '6725'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 53527.549999999996
+revisions:
+- ga_version_id: GA486698-V1
+  ga_id: GA486698
+  publish_date: '2026-01-29'
+  value: 1100.27
+  reason: Increase in funding

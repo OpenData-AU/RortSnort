@@ -1,0 +1,35 @@
+award:
+  ga_id: GA122199
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-08-17'
+  publish_date: '2020-09-14'
+  start_date: '2020-09-11'
+  end_date: '2021-06-30'
+  value: 97680.0
+  variation_value: 17465.0
+  recipient_name: Multicultural Aged Care Incorporated
+  recipient_abn: '33306791610'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 115145.0
+revisions:
+- ga_version_id: GA122199-V1
+  ga_id: GA122199
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA122199-V2
+  ga_id: GA122199
+  publish_date: '2022-04-11'
+  value: 17465.0
+  reason: Increase in funding

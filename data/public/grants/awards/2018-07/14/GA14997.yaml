@@ -1,0 +1,43 @@
+award:
+  ga_id: GA14997
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 135622.28
+  variation_value: -24831.16
+  recipient_name: Clarence Community Transport Inc
+  recipient_abn: '24534899276'
+  recipient_suburb: TOWNSEND
+  recipient_postcode: '2463'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 110791.12
+revisions:
+- ga_version_id: GA14997-V1
+  ga_id: GA14997
+  publish_date: '2018-12-06'
+  value: 9192.08
+  reason: Increase in funding
+- ga_version_id: GA14997-V2
+  ga_id: GA14997
+  publish_date: '2019-05-13'
+  value: 2172.22
+  reason: Increase in funding
+- ga_version_id: GA14997-V3
+  ga_id: GA14997
+  publish_date: '2020-08-26'
+  value: -36195.46
+  reason: Decrease in funding

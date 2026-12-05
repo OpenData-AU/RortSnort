@@ -1,0 +1,63 @@
+award:
+  ga_id: GA73812
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-12-23'
+  publish_date: '2020-04-09'
+  start_date: '2020-04-07'
+  end_date: '2020-06-30'
+  value: 153450.0
+  variation_value: 729998.18
+  recipient_name: PAWA Community Care Incorporated
+  recipient_abn: '89147202135'
+  recipient_suburb: WETHERILL PARK
+  recipient_postcode: '2164'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 883448.18
+revisions:
+- ga_version_id: GA73812-V1
+  ga_id: GA73812
+  publish_date: '2020-04-20'
+  value: 314151.28
+  reason: Increase in funding
+- ga_version_id: GA73812-V2
+  ga_id: GA73812
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA73812-V3
+  ga_id: GA73812
+  publish_date: '2020-10-21'
+  value: 1498.9
+  reason: Increase in funding
+- ga_version_id: GA73812-V4
+  ga_id: GA73812
+  publish_date: '2022-04-11'
+  value: 162296.91
+  reason: Increase in funding
+- ga_version_id: GA73812-V5
+  ga_id: GA73812
+  publish_date: '2022-05-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA73812-V6
+  ga_id: GA73812
+  publish_date: '2023-06-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA73812-V7
+  ga_id: GA73812
+  publish_date: '2024-09-10'
+  value: 252051.09
+  reason: Change to End Date

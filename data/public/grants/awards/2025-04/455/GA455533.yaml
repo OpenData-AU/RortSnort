@@ -1,0 +1,36 @@
+award:
+  ga_id: GA455533
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-28'
+  publish_date: '2025-04-07'
+  start_date: '2025-04-02'
+  end_date: '2026-11-30'
+  value: 488000.0
+  variation_value: 1035171.04
+  recipient_name: Eunoia Education Childcare and Kindergarten Berwick
+  recipient_abn: '83619947063'
+  recipient_suburb: Berwick
+  recipient_postcode: '3806'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1523171.04
+revisions:
+- ga_version_id: GA455533-V1
+  ga_id: GA455533
+  publish_date: '2025-07-28'
+  value: 324000.0
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA455533-V2
+  ga_id: GA455533
+  publish_date: '2026-01-14'
+  value: 711171.04
+  reason: Additional services resulting in increase to funding

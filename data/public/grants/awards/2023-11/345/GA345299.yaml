@@ -1,0 +1,30 @@
+award:
+  ga_id: GA345299
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-10-16'
+  publish_date: '2023-11-20'
+  start_date: '2023-11-17'
+  end_date: '2024-01-31'
+  value: 12477.65
+  variation_value: 2505.2
+  recipient_name: Multicultural Aged Care Services Geelong Inc.
+  recipient_abn: '81567107023'
+  recipient_suburb: NORTH GEELONG
+  recipient_postcode: '3215'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14982.849999999999
+revisions:
+- ga_version_id: GA345299-V1
+  ga_id: GA345299
+  publish_date: '2023-12-05'
+  value: 2505.2
+  reason: Increase in funding

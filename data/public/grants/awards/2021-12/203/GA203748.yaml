@@ -1,0 +1,60 @@
+award:
+  ga_id: GA203748
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-23'
+  end_date: '2022-12-31'
+  value: 4214593.48
+  variation_value: 3441585.14
+  recipient_name: Sylvanvale Limited
+  recipient_abn: '25639556988'
+  recipient_suburb: KIRRAWEE
+  recipient_postcode: '2232'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7656178.620000001
+revisions:
+- ga_version_id: GA203748-V1
+  ga_id: GA203748
+  publish_date: '2022-03-18'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA203748-V2
+  ga_id: GA203748
+  publish_date: '2022-06-09'
+  value: 71333.35
+  reason: Increase in funding
+- ga_version_id: GA203748-V3
+  ga_id: GA203748
+  publish_date: '2022-08-31'
+  value: 61005.73
+  reason: Increase in funding
+- ga_version_id: GA203748-V4
+  ga_id: GA203748
+  publish_date: '2022-10-19'
+  value: 3294763.62
+  reason: Increase in funding
+- ga_version_id: GA203748-V5
+  ga_id: GA203748
+  publish_date: '2022-11-01'
+  value: -45458.77
+  reason: Decrease in funding
+- ga_version_id: GA203748-V6
+  ga_id: GA203748
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203748-V7
+  ga_id: GA203748
+  publish_date: '2023-07-31'
+  value: 59941.21
+  reason: Increase in funding

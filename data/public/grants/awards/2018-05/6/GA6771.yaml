@@ -1,0 +1,38 @@
+award:
+  ga_id: GA6771
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Appeals
+  sub_program: NDIS Appeals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The NDIS Appeals (previously known as External Merits - Support Component)
+    provides funding for support services to assist applicants in navigating the process
+    of Administrative Appeals Tribunal review of National Disability Insurance Agency
+    decision
+  approval_date: '2017-11-15'
+  publish_date: '2018-05-31'
+  start_date: '2018-01-01'
+  end_date: '2020-06-30'
+  value: 197500.0
+  variation_value: null
+  recipient_name: Legal Aid Commission ACT
+  recipient_abn: '40848011291'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA6771-V1
+  ga_id: GA6771
+  publish_date: '2018-09-18'
+  value: null
+  reason: Increase
+- ga_version_id: GA6771-V2
+  ga_id: GA6771
+  publish_date: '2020-06-29'
+  value: null
+  reason: Increase in funding

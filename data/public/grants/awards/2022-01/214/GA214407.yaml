@@ -1,0 +1,44 @@
+award:
+  ga_id: GA214407
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Topological stability from spectral analysis
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: The aim is to use mathematical scattering theory to find and study new
+    topological features of the spectra of linear transformations on Hilbert space.
+    The significance derives from mathematical models of low temperature  conducting
+    quantum materials. These have revealed `topological phases of matter' that are
+    stable with respect to a range of variations in the parameters that determine
+    the system. The stability is desired for applications to quantum devices. Our
+    results will give topological stability from the scattering spectrum, a feature
+    not previously seen. The benefits stem from new results in mathematical scattering
+    theory with a primary novelty being the analysis of ``zero energy resonances''
+    in mathematical models of graphene.
+  approval_date: '2022-01-18'
+  publish_date: '2022-01-20'
+  start_date: '2022-01-18'
+  end_date: '2024-12-31'
+  value: 332000.0
+  variation_value: null
+  recipient_name: University of Wollongong
+  recipient_abn: '61060567686'
+  recipient_suburb: KEIRAVILLE
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2500
+  total_value: null
+revisions:
+- ga_version_id: GA214407-V1
+  ga_id: GA214407
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214407-V2
+  ga_id: GA214407
+  publish_date: '2025-06-17'
+  value: null
+  reason: Variation to Grant

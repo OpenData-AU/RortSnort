@@ -1,0 +1,39 @@
+award:
+  ga_id: GA521154
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Advancing Federated Learning for Unified Urban Spatio-Temporal Predictions
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7575
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to address pressing challenges in urban spatio-temporal
+    predictions, such as data sparsity and noise, privacy concerns, data heterogeneity,
+    and limited generalisability. It expects to generate transformative innovations
+    in federated learning for spatio-temporal foundation models. Key contributions
+    include a model transmission-free federated learning architecture featuring data
+    condensation to generate synthetic yet informative knowledge carriers, a physics-guided
+    spatio-temporal data enhancement framework, and robust defenses against potential
+    attacks. These outcomes will broadly benefit the transportation, environment,
+    and public safety sectors, enabling smarter, safer, more efficient, and sustainable
+    urban communities.
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-09'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 599032.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA521154-V1
+  ga_id: GA521154
+  publish_date: '2025-12-16'
+  value: null
+  reason: Variation to Grant

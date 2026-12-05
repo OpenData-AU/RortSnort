@@ -1,0 +1,43 @@
+award:
+  ga_id: GA32016
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-12-10'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 2717317.83
+  variation_value: 2719979.4099999997
+  recipient_name: S.c.o.p.e Inc
+  recipient_abn: '73534715669'
+  recipient_suburb: BURPENGARY
+  recipient_postcode: '4505'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5437297.24
+revisions:
+- ga_version_id: GA32016-V1
+  ga_id: GA32016
+  publish_date: '2020-08-26'
+  value: 1711075.17
+  reason: Change to End Date
+- ga_version_id: GA32016-V2
+  ga_id: GA32016
+  publish_date: '2020-09-25'
+  value: 1082375.42
+  reason: Increase in funding
+- ga_version_id: GA32016-V3
+  ga_id: GA32016
+  publish_date: '2021-02-04'
+  value: -73471.18
+  reason: Decrease in funding

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA362431
+  uuid: null
+  agency: Department of Home Affairs
+  program: Large Projects and National Support
+  sub_program: Large Projects and National Support
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Support Palestinian-Australian, Muslim and other communities affected by
+    the Israel-Palestine conflict
+  approval_date: '2024-01-23'
+  publish_date: '2024-04-09'
+  start_date: '2024-04-02'
+  end_date: '2025-06-30'
+  value: 2000000.0
+  variation_value: 250000.0
+  recipient_name: Special Broadcasting Service Corporation
+  recipient_abn: '91314398574'
+  recipient_suburb: ARTARMON
+  recipient_postcode: '2064'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2250000.0
+revisions:
+- ga_version_id: GA362431-V1
+  ga_id: GA362431
+  publish_date: '2025-06-11'
+  value: 250000.0
+  reason: Change to End Date

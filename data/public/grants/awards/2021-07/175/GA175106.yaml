@@ -1,0 +1,36 @@
+award:
+  ga_id: GA175106
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2021-02-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 131476.75
+  variation_value: 7527.6
+  recipient_name: Migrant Resource Centre of South Australia Incorporated
+  recipient_abn: '42131904410'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 139004.35
+revisions:
+- ga_version_id: GA175106-V1
+  ga_id: GA175106
+  publish_date: '2021-12-16'
+  value: 1577.73
+  reason: Increase in funding
+- ga_version_id: GA175106-V2
+  ga_id: GA175106
+  publish_date: '2023-02-10'
+  value: 5949.87
+  reason: Increase in funding

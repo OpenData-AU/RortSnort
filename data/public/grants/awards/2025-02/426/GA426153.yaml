@@ -1,0 +1,36 @@
+award:
+  ga_id: GA426153
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Provide funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-01-23'
+  publish_date: '2025-02-11'
+  start_date: '2025-02-10'
+  end_date: '2026-11-30'
+  value: 166876.94
+  variation_value: 339000.0
+  recipient_name: Green Leaves Early Learning High Wycombe
+  recipient_abn: '52660539631'
+  recipient_suburb: Murarrie
+  recipient_postcode: '4172'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 505876.94
+revisions:
+- ga_version_id: GA426153-V1
+  ga_id: GA426153
+  publish_date: '2025-10-29'
+  value: 266000.0
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA426153-V2
+  ga_id: GA426153
+  publish_date: '2026-08-25'
+  value: 73000.0
+  reason: Updates to Maximum Cap values

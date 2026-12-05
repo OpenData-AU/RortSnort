@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32586
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-07'
+  end_date: '2021-06-30'
+  value: 157850.0
+  variation_value: 179805.21000000002
+  recipient_name: Sydney Community Services
+  recipient_abn: '22000597697'
+  recipient_suburb: LANE COVE
+  recipient_postcode: '2066'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 337655.21
+revisions:
+- ga_version_id: GA32586-V1
+  ga_id: GA32586
+  publish_date: '2020-08-26'
+  value: 31570.0
+  reason: Increase in funding
+- ga_version_id: GA32586-V2
+  ga_id: GA32586
+  publish_date: '2021-04-12'
+  value: 66283.71
+  reason: Increase in funding
+- ga_version_id: GA32586-V3
+  ga_id: GA32586
+  publish_date: '2021-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32586-V4
+  ga_id: GA32586
+  publish_date: '2022-05-04'
+  value: 78925.0
+  reason: Increase in funding
+- ga_version_id: GA32586-V5
+  ga_id: GA32586
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32586-V6
+  ga_id: GA32586
+  publish_date: '2023-07-07'
+  value: 3026.5
+  reason: Increase in funding

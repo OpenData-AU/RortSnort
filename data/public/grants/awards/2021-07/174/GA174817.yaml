@@ -1,0 +1,50 @@
+award:
+  ga_id: GA174817
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 113115.88
+  variation_value: 35752.82
+  recipient_name: Independent Disability Services Inc
+  recipient_abn: '21157513691'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 148868.7
+revisions:
+- ga_version_id: GA174817-V1
+  ga_id: GA174817
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174817-V2
+  ga_id: GA174817
+  publish_date: '2022-07-19'
+  value: 34226.05
+  reason: Increase in funding
+- ga_version_id: GA174817-V3
+  ga_id: GA174817
+  publish_date: '2022-10-28'
+  value: 1526.77
+  reason: Increase in funding
+- ga_version_id: GA174817-V4
+  ga_id: GA174817
+  publish_date: '2022-11-21'
+  value: 56682.45
+  reason: Increase in funding
+- ga_version_id: GA174817-V5
+  ga_id: GA174817
+  publish_date: '2022-12-11'
+  value: -56682.45
+  reason: Decrease in funding

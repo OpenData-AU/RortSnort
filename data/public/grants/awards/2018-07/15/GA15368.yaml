@@ -1,0 +1,48 @@
+award:
+  ga_id: GA15368
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 254504.82
+  variation_value: -59794.33
+  recipient_name: Beresfield & District Community Care Incorporated
+  recipient_abn: '76642400453'
+  recipient_suburb: THORNTON
+  recipient_postcode: '2322'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 194710.49
+revisions:
+- ga_version_id: GA15368-V1
+  ga_id: GA15368
+  publish_date: '2019-02-26'
+  value: 3817.57
+  reason: Increase in funding
+- ga_version_id: GA15368-V2
+  ga_id: GA15368
+  publish_date: '2019-04-18'
+  value: -3817.57
+  reason: Decrease in funding
+- ga_version_id: GA15368-V3
+  ga_id: GA15368
+  publish_date: '2019-05-13'
+  value: 3817.57
+  reason: Increase in funding
+- ga_version_id: GA15368-V4
+  ga_id: GA15368
+  publish_date: '2020-08-26'
+  value: -63611.9
+  reason: Decrease in funding

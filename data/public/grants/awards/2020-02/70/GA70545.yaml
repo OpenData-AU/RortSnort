@@ -1,0 +1,37 @@
+award:
+  ga_id: GA70545
+  uuid: null
+  agency: Attorney-General's Department
+  program: Expensive Commonwealth Criminal Cases Fund Payments
+  sub_program: Expensive Commonwealth Criminal Cases Fund
+  category: Legal Services
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Expensive Commonwealth Criminal Cases Fund provides funding to support
+    legal aid commissions for costs incurred defending clients in serious, high cost,
+    Commonwealth criminal matters.
+  approval_date: '2020-01-07'
+  publish_date: '2020-02-06'
+  start_date: '2020-02-06'
+  end_date: '2020-06-30'
+  value: 53455.0
+  variation_value: null
+  recipient_name: Northern Territory Legal Aid Commission
+  recipient_abn: '74014891677'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA70545-V1
+  ga_id: GA70545
+  publish_date: '2020-07-29'
+  value: null
+  reason: change in end date
+- ga_version_id: GA70545-V2
+  ga_id: GA70545
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

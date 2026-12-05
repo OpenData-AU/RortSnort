@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486839
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Sector Support and Development
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-06-30'
+  value: 210223.87
+  variation_value: 210223.87
+  recipient_name: Social Futures Ltd
+  recipient_abn: '77398196862'
+  recipient_suburb: BALLINA
+  recipient_postcode: '2478'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 420447.74
+revisions:
+- ga_version_id: GA486839-V1
+  ga_id: GA486839
+  publish_date: '2026-08-11'
+  value: 210223.87
+  reason: Change to End Date

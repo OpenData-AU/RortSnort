@@ -1,0 +1,33 @@
+award:
+  ga_id: GA32547
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2015-10-08'
+  publish_date: '2019-01-18'
+  start_date: '2018-10-01'
+  end_date: '2019-06-30'
+  value: 14381.25
+  variation_value: 215.72
+  recipient_name: Mercy Aged and Community Care Ltd
+  recipient_abn: '77191901062'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14596.97
+revisions:
+- ga_version_id: GA32547-V1
+  ga_id: GA32547
+  publish_date: '2019-03-29'
+  value: 215.72
+  reason: Increase in funding

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA494139
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-03'
+  end_date: '2027-07-31'
+  value: 177294.7
+  variation_value: -147721.95
+  recipient_name: Sunnycare Home Services Trust
+  recipient_abn: '43843859886'
+  recipient_suburb: SUNNYBANK
+  recipient_postcode: '4109'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 29572.75
+revisions:
+- ga_version_id: GA494139-V1
+  ga_id: GA494139
+  publish_date: '2025-11-03'
+  value: -147721.95
+  reason: Decrease in funding

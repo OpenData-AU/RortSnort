@@ -1,0 +1,50 @@
+award:
+  ga_id: GA68120
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2020-01-02'
+  start_date: '2019-11-21'
+  end_date: '2020-06-30'
+  value: 242000.0
+  variation_value: 122815.00000000003
+  recipient_name: Australian Nursing Home Foundation Limited
+  recipient_abn: '73115456230'
+  recipient_suburb: BURWOOD
+  recipient_postcode: '2134'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 364815.0
+revisions:
+- ga_version_id: GA68120-V1
+  ga_id: GA68120
+  publish_date: '2020-04-20'
+  value: 495435.71
+  reason: Increase in funding
+- ga_version_id: GA68120-V2
+  ga_id: GA68120
+  publish_date: '2020-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA68120-V3
+  ga_id: GA68120
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA68120-V4
+  ga_id: GA68120
+  publish_date: '2020-11-11'
+  value: -372621.81
+  reason: Decrease in funding
+- ga_version_id: GA68120-V5
+  ga_id: GA68120
+  publish_date: '2020-12-21'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA353139
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-08'
+  publish_date: '2024-01-15'
+  start_date: '2024-01-12'
+  end_date: '2026-06-30'
+  value: 12295.05
+  variation_value: null
+  recipient_name: Headway Adult Development Program Inc
+  recipient_abn: '39140479013'
+  recipient_suburb: BANKSTOWN
+  recipient_postcode: '2200'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA353139-V1
+  ga_id: GA353139
+  publish_date: '2024-11-06'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA76634
+  uuid: null
+  agency: Cancer Australia
+  program: 2019 Priority-driven Collaborative Cancer Research Scheme
+  sub_program: The Preclinical Validation of Radio-labelled Girentuximab as a Theranostic
+    Agent in Metastatic Colorectal Cancer
+  category: Cancer
+  go_id: GO2426
+  selection_process: Targeted or Restricted Competitive
+  purpose: Bowel cancer is the second most commonly diagnosed cancer in Australia.
+    The long-term survival of patients with metastatic disease is poor, and treatment
+    options are limited for patients who do not respond to standard chemotherapy.
+    The Investigators’ project aims to validate preclinically a new potential radiopharmaceutical
+    treatment that would allow delivery of a drug directly to metastatic colorectal
+    tumour cells, with fewer toxic effects compared with traditional chemotherapy.
+  approval_date: '2020-03-18'
+  publish_date: '2020-05-06'
+  start_date: '2020-03-23'
+  end_date: '2023-03-23'
+  value: 506210.0
+  variation_value: null
+  recipient_name: University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: Carlton
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA76634-V1
+  ga_id: GA76634
+  publish_date: '2022-02-23'
+  value: null
+  reason: COVID-19-related delays

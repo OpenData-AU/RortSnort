@@ -1,0 +1,35 @@
+award:
+  ga_id: GA298332
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Aged Care Struct Adjustment Strategy
+  sub_program: Royal Commission - Aged Care Structural Adjustment Strategy
+  category: Aged Care
+  go_id: GO5325
+  selection_process: Open Competitive
+  purpose: Royal Commission Response
+  approval_date: '2022-10-19'
+  publish_date: '2023-04-28'
+  start_date: '2023-01-01'
+  end_date: '2023-06-30'
+  value: 173250.0
+  variation_value: null
+  recipient_name: Respect Group Limited
+  recipient_abn: '74121263545'
+  recipient_suburb: DEVONPORT
+  recipient_postcode: '7310'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA298332-V1
+  ga_id: GA298332
+  publish_date: '2023-07-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA298332-V2
+  ga_id: GA298332
+  publish_date: '2024-03-28'
+  value: null
+  reason: Change to End Date

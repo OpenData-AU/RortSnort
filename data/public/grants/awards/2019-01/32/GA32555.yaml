@@ -1,0 +1,32 @@
+award:
+  ga_id: GA32555
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-11-16'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 11412.57
+  variation_value: -5753.06
+  recipient_name: Lutheran Church of Australia Queensland District
+  recipient_abn: '47291464804'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5659.509999999999
+revisions:
+- ga_version_id: GA32555-V1
+  ga_id: GA32555
+  publish_date: '2019-09-27'
+  value: -5753.06
+  reason: Decrease in funding

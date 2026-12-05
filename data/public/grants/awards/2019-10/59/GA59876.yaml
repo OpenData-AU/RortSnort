@@ -1,0 +1,42 @@
+award:
+  ga_id: GA59876
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO1622
+  selection_process: Open Competitive
+  purpose: Review and reporting by a reviewing liquidator of companies in external
+    administration involving suspected illegal phoenix activity
+  approval_date: '2019-10-14'
+  publish_date: '2019-10-22'
+  start_date: '2019-10-17'
+  end_date: '2020-01-13'
+  value: 20000.0
+  variation_value: 88800.0
+  recipient_name: Bradley Hellen
+  recipient_abn: '58144064946'
+  recipient_suburb: Brisbane
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 108800.0
+revisions:
+- ga_version_id: GA59876-V1
+  ga_id: GA59876
+  publish_date: '2020-03-31'
+  value: 20000.0
+  reason: Increase funding
+- ga_version_id: GA59876-V2
+  ga_id: GA59876
+  publish_date: '2020-06-22'
+  value: 24000.0
+  reason: Funding increase
+- ga_version_id: GA59876-V3
+  ga_id: GA59876
+  publish_date: '2020-09-30'
+  value: 44800.0
+  reason: Funding increased. The grant award was not pursuant to a published grant
+    guideline, was in line with the former RG109 therefore no GO

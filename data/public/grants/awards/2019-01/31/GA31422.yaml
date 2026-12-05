@@ -1,0 +1,56 @@
+award:
+  ga_id: GA31422
+  uuid: null
+  agency: Department of Social Services
+  program: Problem Gambling
+  sub_program: Problem Gambling
+  category: Community Development
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: To offer targeted assistance for the delivery of financial counselling
+    to support people affected by problem gambling.
+  approval_date: '2018-09-25'
+  publish_date: '2019-01-08'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 720145.8
+  variation_value: 56990.94
+  recipient_name: The Salvation Army (New South Wales) Property Trust
+  recipient_abn: '57507607457'
+  recipient_suburb: REDFERN
+  recipient_postcode: '2016'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 777136.74
+revisions:
+- ga_version_id: GA31422-V1
+  ga_id: GA31422
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA31422-V2
+  ga_id: GA31422
+  publish_date: '2020-12-15'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA31422-V3
+  ga_id: GA31422
+  publish_date: '2021-03-22'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA31422-V4
+  ga_id: GA31422
+  publish_date: '2021-04-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA31422-V5
+  ga_id: GA31422
+  publish_date: '2022-02-01'
+  value: 10859.95
+  reason: Increase in funding
+- ga_version_id: GA31422-V6
+  ga_id: GA31422
+  publish_date: '2023-02-23'
+  value: 46130.99
+  reason: Increase in funding

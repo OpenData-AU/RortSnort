@@ -1,0 +1,50 @@
+award:
+  ga_id: GA207357
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Service Delivery
+  sub_program: Psychosocial Support Service Delivery
+  category: Mental Health
+  go_id: GO6372
+  selection_process: Closed Non-Competitive
+  purpose: Psychosocial Program Support
+  approval_date: '2021-08-30'
+  publish_date: '2021-12-24'
+  start_date: '2021-12-21'
+  end_date: '2023-06-30'
+  value: 3094428.66
+  variation_value: 7963069.02
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11057497.68
+revisions:
+- ga_version_id: GA207357-V1
+  ga_id: GA207357
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA207357-V2
+  ga_id: GA207357
+  publish_date: '2023-08-28'
+  value: 3833064.4
+  reason: Increase in funding
+- ga_version_id: GA207357-V3
+  ga_id: GA207357
+  publish_date: '2023-12-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA207357-V4
+  ga_id: GA207357
+  publish_date: '2024-05-23'
+  value: 48108.1
+  reason: Increase in funding
+- ga_version_id: GA207357-V5
+  ga_id: GA207357
+  publish_date: '2025-05-07'
+  value: 4081896.52
+  reason: Change to End Date

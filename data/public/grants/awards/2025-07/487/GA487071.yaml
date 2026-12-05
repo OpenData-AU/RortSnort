@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487071
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 558832.98
+  variation_value: 20253.54
+  recipient_name: Ngaanyatjarra Health Service (Aboriginal Corporation)
+  recipient_abn: '69635513283'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 579086.52
+revisions:
+- ga_version_id: GA487071-V1
+  ga_id: GA487071
+  publish_date: '2026-02-04'
+  value: 12251.04
+  reason: Increase in funding
+- ga_version_id: GA487071-V2
+  ga_id: GA487071
+  publish_date: '2026-11-27'
+  value: 8002.5
+  reason: Increase in funding

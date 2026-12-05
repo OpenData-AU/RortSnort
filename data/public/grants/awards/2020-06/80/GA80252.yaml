@@ -1,0 +1,30 @@
+award:
+  ga_id: GA80252
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Emergency Food Services
+  approval_date: '2020-04-08'
+  publish_date: '2020-06-02'
+  start_date: '2020-05-25'
+  end_date: '2021-06-30'
+  value: 8641.8
+  variation_value: null
+  recipient_name: Central and Upper Burnett District Home for the Aged
+  recipient_abn: '38030525380'
+  recipient_suburb: GAYNDAH
+  recipient_postcode: '4625'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA80252-V1
+  ga_id: GA80252
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

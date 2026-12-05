@@ -1,0 +1,42 @@
+award:
+  ga_id: GA485860
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1114219.68
+  variation_value: -164793.86
+  recipient_name: Interchange Australia Limited
+  recipient_abn: '20668257027'
+  recipient_suburb: BOWRAL
+  recipient_postcode: '2576'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 949425.82
+revisions:
+- ga_version_id: GA485860-V1
+  ga_id: GA485860
+  publish_date: '2025-08-26'
+  value: -198000.0
+  reason: Decrease in funding
+- ga_version_id: GA485860-V2
+  ga_id: GA485860
+  publish_date: '2026-02-04'
+  value: 20085.86
+  reason: Increase in funding
+- ga_version_id: GA485860-V3
+  ga_id: GA485860
+  publish_date: '2026-11-27'
+  value: 13120.28
+  reason: Increase in funding

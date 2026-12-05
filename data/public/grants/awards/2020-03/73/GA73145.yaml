@@ -1,0 +1,63 @@
+award:
+  ga_id: GA73145
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cottage Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-03-31'
+  start_date: '2020-03-18'
+  end_date: '2020-06-30'
+  value: 255750.0
+  variation_value: 1265683.03
+  recipient_name: Village Glen Flexicare Trust
+  recipient_abn: '76677396929'
+  recipient_suburb: CAPEL SOUND
+  recipient_postcode: '3940'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1521433.03
+revisions:
+- ga_version_id: GA73145-V1
+  ga_id: GA73145
+  publish_date: '2020-05-07'
+  value: 523585.47
+  reason: Increase in funding
+- ga_version_id: GA73145-V2
+  ga_id: GA73145
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA73145-V3
+  ga_id: GA73145
+  publish_date: '2022-03-11'
+  value: 267959.21
+  reason: Increase in funding
+- ga_version_id: GA73145-V4
+  ga_id: GA73145
+  publish_date: '2022-06-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA73145-V5
+  ga_id: GA73145
+  publish_date: '2023-04-20'
+  value: 226962.12
+  reason: Increase in funding
+- ga_version_id: GA73145-V6
+  ga_id: GA73145
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA73145-V7
+  ga_id: GA73145
+  publish_date: '2024-05-20'
+  value: 247176.23
+  reason: Change to End Date

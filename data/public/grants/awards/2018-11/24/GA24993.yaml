@@ -1,0 +1,43 @@
+award:
+  ga_id: GA24993
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Indigenous Rangers
+  sub_program: Botany Bay Ranger Program
+  category: Indigenous Employment and Business
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting Indigenous Australians into
+    work, fostering Indigenous business and assisting Indigenous people to generate
+    economic and social benefits from effective use of their land, particularly in
+    remote areas.
+  approval_date: '2018-07-19'
+  publish_date: '2018-11-07'
+  start_date: '2018-07-19'
+  end_date: '2021-06-30'
+  value: 1584000.0
+  variation_value: -84405.67
+  recipient_name: La Perouse Local Aboriginal Land Council
+  recipient_abn: '89136607167'
+  recipient_suburb: LA PEROUSE
+  recipient_postcode: '2036'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1499594.33
+revisions:
+- ga_version_id: GA24993-V1
+  ga_id: GA24993
+  publish_date: '2021-03-04'
+  value: -84405.67
+  reason: Decrease of the grant value.
+- ga_version_id: GA24993-V2
+  ga_id: GA24993
+  publish_date: '2021-10-27'
+  value: -0.01
+  reason: Decrease of the grant value.
+- ga_version_id: GA24993-V3
+  ga_id: GA24993
+  publish_date: '2021-11-04'
+  value: 0.01
+  reason: Increase of the grant value.

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA207668
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialist Training Program
+  sub_program: Specialist Training Program
+  category: Medical Research
+  go_id: GO5149
+  selection_process: Closed Non-Competitive
+  purpose: The Specialist Training Program provides funding to support training in
+    settings beyond traditional public teaching hospitals via partnerships between
+    States and Territories, training organizations and colleges, the private sector
+    and Commonwealth.
+  approval_date: '2021-11-10'
+  publish_date: '2022-01-04'
+  start_date: '2022-01-01'
+  end_date: '2026-02-28'
+  value: 2731332.13
+  variation_value: 705509.51
+  recipient_name: The Royal College of Pathologists of Australasia
+  recipient_abn: '52000173231'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3436841.6399999997
+revisions:
+- ga_version_id: GA207668-V1
+  ga_id: GA207668
+  publish_date: '2025-12-18'
+  value: 705509.51
+  reason: Change to End Date

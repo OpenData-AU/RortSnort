@@ -1,0 +1,55 @@
+award:
+  ga_id: GA13230
+  uuid: null
+  agency: Department of Education
+  program: Community Child Care Fund
+  sub_program: Community Child Care Fund Restricted non-competitive grant opportunity
+    (for specified services)
+  category: Child Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Community Child Care Fund (CCCF) program is a new grants program for
+    child care services designed to increase the number of children accessing child
+    care, particularly those children from vulnerable or disadvantaged families or
+    communities.
+  approval_date: '2018-04-24'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-02'
+  end_date: '2023-10-31'
+  value: 933856.0
+  variation_value: 866408.0
+  recipient_name: The Outback Mobile Resource Unit Inc
+  recipient_abn: '60069484918'
+  recipient_suburb: BROKEN HILL
+  recipient_postcode: '2880'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2880
+  total_value: 1800264.0
+revisions:
+- ga_version_id: GA13230-V1
+  ga_id: GA13230
+  publish_date: '2019-10-25'
+  value: 2930.0
+  reason: Funding to contribute towards the costs of travel and accommodation to the
+    Community Child Care Fund Restricted Services Forums.
+- ga_version_id: GA13230-V2
+  ga_id: GA13230
+  publish_date: '2022-11-09'
+  value: 16500.0
+  reason: Annual Review Additional sustainability
+- ga_version_id: GA13230-V3
+  ga_id: GA13230
+  publish_date: '2023-05-26'
+  value: 2930.4
+  reason: Data Clean Up
+- ga_version_id: GA13230-V4
+  ga_id: GA13230
+  publish_date: '2023-06-30'
+  value: 413650.6
+  reason: Extension grant agreement 2023-25
+- ga_version_id: GA13230-V5
+  ga_id: GA13230
+  publish_date: '2025-06-12'
+  value: 430397.0
+  reason: CCCF Restricted - Extension 2025-27

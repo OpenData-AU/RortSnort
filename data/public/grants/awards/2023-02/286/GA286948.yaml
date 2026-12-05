@@ -1,0 +1,51 @@
+award:
+  ga_id: GA286948
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: Non-establishment costs such as communications, branding and evaluation
+    to support implementation of the AMHCs and satellites.
+  approval_date: '2022-10-25'
+  publish_date: '2023-02-26'
+  start_date: '2023-02-10'
+  end_date: '2023-06-30'
+  value: 703296.0
+  variation_value: 10460213.61
+  recipient_name: Melbourne Primary Care Network Limited
+  recipient_abn: '93153323436'
+  recipient_suburb: DOCKLANDS
+  recipient_postcode: '3008'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11163509.61
+revisions:
+- ga_version_id: GA286948-V1
+  ga_id: GA286948
+  publish_date: '2023-08-01'
+  value: 2676198.8
+  reason: Change to End Date
+- ga_version_id: GA286948-V2
+  ga_id: GA286948
+  publish_date: '2024-09-15'
+  value: 2432130.06
+  reason: Change to End Date
+- ga_version_id: GA286948-V3
+  ga_id: GA286948
+  publish_date: '2025-01-14'
+  value: 262023.3
+  reason: Increase in funding
+- ga_version_id: GA286948-V4
+  ga_id: GA286948
+  publish_date: '2025-06-18'
+  value: 2314202.31
+  reason: Change to End Date
+- ga_version_id: GA286948-V5
+  ga_id: GA286948
+  publish_date: '2026-07-02'
+  value: 2775659.14
+  reason: Change to End Date

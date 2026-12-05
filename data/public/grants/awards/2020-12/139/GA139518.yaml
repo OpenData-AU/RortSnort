@@ -1,0 +1,32 @@
+award:
+  ga_id: GA139518
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: National Taxonomy Research Grants Program
+  sub_program: National Taxonomy Research Grants Program
+  category: Natural Resources - Conservation and Protection
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Grants are awarded for research projects where the primary aim is to undertake
+    taxonomic research on the Australian biota or to develop products that aid in
+    the dissemination of taxonomic information.
+  approval_date: '2020-03-05'
+  publish_date: '2020-12-01'
+  start_date: '2020-12-01'
+  end_date: '2023-11-30'
+  value: 33000.0
+  variation_value: null
+  recipient_name: Board of the Queensland Museum
+  recipient_abn: '91522611802'
+  recipient_suburb: SOUTH BRISBANE
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA139518-V1
+  ga_id: GA139518
+  publish_date: '2023-12-14'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA126181
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 MH - Add Gaps Serv for Vul Pop
+  sub_program: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  category: Mental Health
+  go_id: GO4199
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  approval_date: '2020-08-11'
+  publish_date: '2020-09-30'
+  start_date: '2020-09-29'
+  end_date: '2021-12-31'
+  value: 487730.54
+  variation_value: 123262.41
+  recipient_name: FirstHealth Limited
+  recipient_abn: '15111520168'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 610992.95
+revisions:
+- ga_version_id: GA126181-V1
+  ga_id: GA126181
+  publish_date: '2021-09-06'
+  value: 123262.41
+  reason: Increase in funding
+- ga_version_id: GA126181-V2
+  ga_id: GA126181
+  publish_date: '2021-09-21'
+  value: null
+  reason: Change to End Date

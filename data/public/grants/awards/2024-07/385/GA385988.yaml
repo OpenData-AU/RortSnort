@@ -1,0 +1,30 @@
+award:
+  ga_id: GA385988
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Outreach Indigenous Chronic Disease Programme
+  sub_program: Medical Outreach Indigenous Chronic Disease Programme
+  category: Indigenous Health
+  go_id: GO6766
+  selection_process: Closed Non-Competitive
+  purpose: Medical Outreach Indigenous Chronic Disease
+  approval_date: '2024-03-15'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2025-06-30'
+  value: 11027253.6
+  variation_value: 11313962.0
+  recipient_name: General Practice Queensland Limited
+  recipient_abn: '56123426111'
+  recipient_suburb: SOUTH BRISBANE
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22341215.6
+revisions:
+- ga_version_id: GA385988-V1
+  ga_id: GA385988
+  publish_date: '2024-12-05'
+  value: 11313962.0
+  reason: Change to End Date

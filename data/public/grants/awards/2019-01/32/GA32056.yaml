@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32056
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 134750.0
+  variation_value: 102084.58
+  recipient_name: Nuhra Life Enrichment Centre Incorporated
+  recipient_abn: '25101813977'
+  recipient_suburb: MT LAWLEY
+  recipient_postcode: '6050'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 236834.58000000002
+revisions:
+- ga_version_id: GA32056-V1
+  ga_id: GA32056
+  publish_date: '2020-10-21'
+  value: 6600.0
+  reason: Increase in funding
+- ga_version_id: GA32056-V2
+  ga_id: GA32056
+  publish_date: '2021-04-12'
+  value: 56219.14
+  reason: Increase in funding
+- ga_version_id: GA32056-V3
+  ga_id: GA32056
+  publish_date: '2021-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32056-V4
+  ga_id: GA32056
+  publish_date: '2021-11-09'
+  value: -28109.56
+  reason: Decrease in funding
+- ga_version_id: GA32056-V5
+  ga_id: GA32056
+  publish_date: '2022-05-03'
+  value: 67375.0
+  reason: Increase in funding
+- ga_version_id: GA32056-V6
+  ga_id: GA32056
+  publish_date: '2022-08-15'
+  value: null
+  reason: Decrease in funding

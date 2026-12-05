@@ -1,0 +1,44 @@
+award:
+  ga_id: GA411449
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Modelling critical mineral potential in copper-(iron)-sulphides
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: The behaviour of foreign atoms trapped-in and released-from mineral lattices
+    relative to solubility limits and crystal structure changes is an uncharted topic
+    for sulphide minerals. We will develop machine learning algorithms capable of
+    addressing the thermodynamic properties of large atomic systems comprising copper-iron-sulphides
+    hosting precious and critical metals. Results will be tested against ores from
+    world-class deposits. This computational toolkit can predict trace element behaviour,
+    solubility limits, and copper-iron-sulphide speciation, adaptable to other sulphide
+    systems. Outcomes are beneficial for Australia’s $10 bill. p.a. copper industry
+    as this information can provide new revenue sources from recovery of critical
+    minerals.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 894043.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA411449-V1
+  ga_id: GA411449
+  publish_date: '2025-08-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA411449-V2
+  ga_id: GA411449
+  publish_date: '2026-02-24'
+  value: null
+  reason: Variation to Grant

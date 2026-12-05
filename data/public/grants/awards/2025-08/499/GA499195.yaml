@@ -1,0 +1,31 @@
+award:
+  ga_id: GA499195
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-08-12'
+  publish_date: '2025-08-22'
+  start_date: '2025-08-19'
+  end_date: '2026-11-30'
+  value: 267000.0
+  variation_value: 198000.0
+  recipient_name: Harmony Early Education Currumbin
+  recipient_abn: '95616326320'
+  recipient_suburb: Helensvale
+  recipient_postcode: '4212'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 465000.0
+revisions:
+- ga_version_id: GA499195-V1
+  ga_id: GA499195
+  publish_date: '2026-05-19'
+  value: 198000.0
+  reason: Updates to Maximum Cap values

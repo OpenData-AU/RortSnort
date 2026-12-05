@@ -1,0 +1,35 @@
+award:
+  ga_id: GA239533
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Establish New Regional Forestry Hubs Program
+  sub_program: Regional Forestry Hubs
+  category: Business Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Forestry and Fisheries ? establish new Regional Forestry Hubs
+  approval_date: '2021-11-03'
+  publish_date: '2022-05-24'
+  start_date: '2022-05-19'
+  end_date: '2025-06-30'
+  value: 1100000.0
+  variation_value: 860000.0
+  recipient_name: South East Forestry Hub Incorporated
+  recipient_abn: '67962537058'
+  recipient_suburb: EDEN
+  recipient_postcode: '2551'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1960000.0
+revisions:
+- ga_version_id: GA239533-V1
+  ga_id: GA239533
+  publish_date: '2025-02-14'
+  value: 860000.0
+  reason: Extend end date, increase grant value to $1,960,000.00
+- ga_version_id: GA239533-V2
+  ga_id: GA239533
+  publish_date: '2025-10-03'
+  value: null
+  reason: Change to End Date

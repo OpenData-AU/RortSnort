@@ -1,0 +1,36 @@
+award:
+  ga_id: GA271437
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Agriculture Stewardship Package
+  sub_program: Carbon + Biodiversity Pilot (Round 2)
+  category: Farming
+  go_id: GO5335
+  selection_process: Targeted or Restricted Competitive
+  purpose: To undertake plantings for carbon sequestration and biodiversity outcomes
+    and other actions in accordance with the funding agreement.
+  approval_date: '2022-04-04'
+  publish_date: '2022-11-09'
+  start_date: '2022-08-29'
+  end_date: '2048-02-29'
+  value: 350000.0
+  variation_value: 74910.2
+  recipient_name: Fernhills Agriculture Pty Ltd
+  recipient_abn: '61651131430'
+  recipient_suburb: MOOROODUC
+  recipient_postcode: '3933'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3666
+  total_value: 424910.2
+revisions:
+- ga_version_id: GA271437-V1
+  ga_id: GA271437
+  publish_date: '2023-03-17'
+  value: 35000.0
+  reason: Updating the grant value to reflect the GST inclusive amount.
+- ga_version_id: GA271437-V3
+  ga_id: GA271437
+  publish_date: '2023-07-07'
+  value: 39910.2
+  reason: Project variation.

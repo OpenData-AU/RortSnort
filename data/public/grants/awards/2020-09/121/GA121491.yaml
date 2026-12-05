@@ -1,0 +1,35 @@
+award:
+  ga_id: GA121491
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 5040.0
+  variation_value: 2520.0
+  recipient_name: Moorabool Shire Council
+  recipient_abn: '29352754296'
+  recipient_suburb: DARLEY
+  recipient_postcode: '3342'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7560.0
+revisions:
+- ga_version_id: GA121491-V1
+  ga_id: GA121491
+  publish_date: '2021-02-11'
+  value: 2520.0
+  reason: Increase in funding
+- ga_version_id: GA121491-V2
+  ga_id: GA121491
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

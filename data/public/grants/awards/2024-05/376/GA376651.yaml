@@ -1,0 +1,42 @@
+award:
+  ga_id: GA376651
+  uuid: null
+  agency: Department of Social Services
+  program: First Action Plan Priority Fund
+  sub_program: First Action Plan Priority Fund
+  category: Family and Domestic Violence
+  go_id: GO6708
+  selection_process: Targeted or Restricted Competitive
+  purpose: The purpose of the program is to fund and support a number of small scale;
+    time limited grants to address emerging priorities in relation to the First Action
+    Plan under the National Plan.
+  approval_date: '2024-04-07'
+  publish_date: '2024-05-28'
+  start_date: '2024-05-28'
+  end_date: '2026-06-30'
+  value: 3472700.0
+  variation_value: 1476103.76
+  recipient_name: Settlement Services International Limited
+  recipient_abn: '38031375761'
+  recipient_suburb: ASHFIELD
+  recipient_postcode: '2131'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4948803.76
+revisions:
+- ga_version_id: GA376651-V1
+  ga_id: GA376651
+  publish_date: '2024-11-15'
+  value: 101348.72
+  reason: Increase in funding
+- ga_version_id: GA376651-V2
+  ga_id: GA376651
+  publish_date: '2025-08-15'
+  value: 54755.04
+  reason: Increase in funding
+- ga_version_id: GA376651-V3
+  ga_id: GA376651
+  publish_date: '2026-10-12'
+  value: 1320000.0
+  reason: Change to End Date

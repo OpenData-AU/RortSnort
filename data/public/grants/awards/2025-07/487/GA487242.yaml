@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487242
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 290133.62
+  variation_value: 10515.19
+  recipient_name: Hay Shire Council
+  recipient_abn: '84075604155'
+  recipient_suburb: HAY
+  recipient_postcode: '2711'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 300648.81
+revisions:
+- ga_version_id: GA487242-V1
+  ga_id: GA487242
+  publish_date: '2026-01-29'
+  value: 6360.47
+  reason: Increase in funding
+- ga_version_id: GA487242-V2
+  ga_id: GA487242
+  publish_date: '2026-11-27'
+  value: 4154.72
+  reason: Increase in funding

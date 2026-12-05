@@ -1,0 +1,32 @@
+award:
+  ga_id: GA228561
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC CSA Care Finder
+  sub_program: Royal Commission Connecting Senior Australians to Aged Care Services
+    - Care Finder
+  category: Aged Care
+  go_id: GO7205
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Connecting Senior Australians to Aged Care Services -
+    Care Finder
+  approval_date: '2021-11-01'
+  publish_date: '2022-04-11'
+  start_date: '2022-04-08'
+  end_date: '2025-06-30'
+  value: 13318212.51
+  variation_value: 20225897.3
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: ASHFIELD
+  recipient_postcode: '2131'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33544109.810000002
+revisions:
+- ga_version_id: GA228561-V1
+  ga_id: GA228561
+  publish_date: '2025-04-02'
+  value: 20225897.3
+  reason: Change to End Date

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA13285
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 22050.52
+  variation_value: 61401.79
+  recipient_name: Accommodation Network Pty. Limited
+  recipient_abn: '75065087210'
+  recipient_suburb: ROBINA
+  recipient_postcode: '4226'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 83452.31
+revisions:
+- ga_version_id: GA13285-V1
+  ga_id: GA13285
+  publish_date: '2019-03-19'
+  value: 22601.79
+  reason: Increase in funding
+- ga_version_id: GA13285-V2
+  ga_id: GA13285
+  publish_date: '2020-08-26'
+  value: 23166.84
+  reason: Change to End Date
+- ga_version_id: GA13285-V3
+  ga_id: GA13285
+  publish_date: '2021-05-26'
+  value: 15633.16
+  reason: Increase in funding

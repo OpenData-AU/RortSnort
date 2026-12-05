@@ -1,0 +1,42 @@
+award:
+  ga_id: GA21237
+  uuid: null
+  agency: Department of Social Services
+  program: Commonwealth Respite and Carelink Centres (CRCC)
+  sub_program: Commonwealth Respite and Carelink Centres
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: CRCC undertake a range of carer respite and support activities, providing
+    a link to carer support services and assisting carers with options to take a break
+    through short-term and emergency respite.
+  approval_date: '2018-06-30'
+  publish_date: '2018-09-04'
+  start_date: '2018-07-01'
+  end_date: '2019-11-30'
+  value: 2207093.13
+  variation_value: null
+  recipient_name: Cerebral Palsy League of Queensland
+  recipient_abn: '27009942269'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA21237-V1
+  ga_id: GA21237
+  publish_date: '2018-11-07'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA21237-V2
+  ga_id: GA21237
+  publish_date: '2019-06-03'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA21237-V3
+  ga_id: GA21237
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,52 @@
+award:
+  ga_id: GA325986
+  uuid: null
+  agency: Department of the Treasury
+  program: TRSY Reconnect Program Funding
+  sub_program: Reconnect
+  category: Homelessness
+  go_id: GO1047
+  selection_process: Closed Non-Competitive
+  purpose: A community-based early intervention and prevention program supporting
+    young people aged 12 to 18 years (and 12 to 21 years for young people newly arrived
+    to Australia) who are homeless or at risk of homelessness and their families.
+  approval_date: '2023-04-02'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 752470.29
+  variation_value: 432075.26
+  recipient_name: Mission Australia
+  recipient_abn: '15000002522'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1184545.55
+revisions:
+- ga_version_id: GA325986-V1
+  ga_id: GA325986
+  publish_date: '2023-10-24'
+  value: 50778.19
+  reason: Increase in funding
+- ga_version_id: GA325986-V2
+  ga_id: GA325986
+  publish_date: '2024-11-14'
+  value: 41981.39
+  reason: Increase in funding
+- ga_version_id: GA325986-V3
+  ga_id: GA325986
+  publish_date: '2025-08-15'
+  value: 34731.2
+  reason: Increase in funding
+- ga_version_id: GA325986-V4
+  ga_id: GA325986
+  publish_date: '2026-03-12'
+  value: 284201.46
+  reason: Change to End Date
+- ga_version_id: GA325986-V5
+  ga_id: GA325986
+  publish_date: '2026-11-20'
+  value: 20383.02
+  reason: Increase in funding

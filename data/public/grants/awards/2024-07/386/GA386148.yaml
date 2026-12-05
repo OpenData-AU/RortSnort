@@ -1,0 +1,40 @@
+award:
+  ga_id: GA386148
+  uuid: null
+  agency: Department of Social Services
+  program: Community-led Solutions Economic Development
+  sub_program: Community-led Solutions Economic Development
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Community-led Solutions Economic Development
+  approval_date: '2024-05-28'
+  publish_date: '2024-07-02'
+  start_date: '2024-06-28'
+  end_date: '2025-06-30'
+  value: 2475000.0
+  variation_value: 37895.0
+  recipient_name: The Goldfields Indigenous Housing Organisation Inc
+  recipient_abn: '11345673368'
+  recipient_suburb: KALGOORLIE
+  recipient_postcode: '6430'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2512895.0
+revisions:
+- ga_version_id: GA386148-V1
+  ga_id: GA386148
+  publish_date: '2024-11-20'
+  value: 37895.0
+  reason: Increase in funding
+- ga_version_id: GA386148-V2
+  ga_id: GA386148
+  publish_date: '2025-05-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA386148-V3
+  ga_id: GA386148
+  publish_date: '2026-08-11'
+  value: null
+  reason: Change to End Date

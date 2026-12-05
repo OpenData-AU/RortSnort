@@ -1,0 +1,31 @@
+award:
+  ga_id: GA475719
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-20'
+  publish_date: '2025-06-06'
+  start_date: '2025-06-06'
+  end_date: '2026-11-30'
+  value: 4562942.0
+  variation_value: 126000.0
+  recipient_name: Little Saints Early Learning Centre
+  recipient_abn: '79134719752'
+  recipient_suburb: Pakenham
+  recipient_postcode: '3810'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4688942.0
+revisions:
+- ga_version_id: GA475719-V1
+  ga_id: GA475719
+  publish_date: '2026-08-25'
+  value: 126000.0
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA351720
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-06'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 2094672.65
+  variation_value: -1458800.76
+  recipient_name: Community Care Options Limited
+  recipient_abn: '38716084913'
+  recipient_suburb: COFFS HARBOUR
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 635871.8899999999
+revisions:
+- ga_version_id: GA351720-V1
+  ga_id: GA351720
+  publish_date: '2024-08-20'
+  value: -94391.91
+  reason: Decrease in funding
+- ga_version_id: GA351720-V2
+  ga_id: GA351720
+  publish_date: '2024-09-15'
+  value: -912146.52
+  reason: Decrease in funding
+- ga_version_id: GA351720-V3
+  ga_id: GA351720
+  publish_date: '2025-01-21'
+  value: -452262.33
+  reason: Decrease in funding

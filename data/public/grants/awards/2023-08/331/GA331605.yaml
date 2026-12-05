@@ -1,0 +1,40 @@
+award:
+  ga_id: GA331605
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Wide Projects
+  sub_program: National Wide Projects
+  category: Addiction and Substance Abuse
+  go_id: GO6267
+  selection_process: Closed Non-Competitive
+  purpose: National Wide Projects
+  approval_date: '2023-06-14'
+  publish_date: '2023-08-18'
+  start_date: '2023-08-14'
+  end_date: '2026-06-30'
+  value: 401374.64
+  variation_value: 148934.79
+  recipient_name: Australasian Therapeutic Communities Association Inc
+  recipient_abn: '41893350365'
+  recipient_suburb: LEWISHAM
+  recipient_postcode: '2049'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 550309.43
+revisions:
+- ga_version_id: GA331605-V1
+  ga_id: GA331605
+  publish_date: '2024-09-20'
+  value: 998.41
+  reason: Increase in funding
+- ga_version_id: GA331605-V2
+  ga_id: GA331605
+  publish_date: '2025-02-28'
+  value: 5405.57
+  reason: Increase in funding
+- ga_version_id: GA331605-V3
+  ga_id: GA331605
+  publish_date: '2026-05-14'
+  value: 142530.81
+  reason: Change to End Date

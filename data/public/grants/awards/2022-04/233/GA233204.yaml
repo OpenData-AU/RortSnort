@@ -1,0 +1,37 @@
+award:
+  ga_id: GA233204
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: 'CURE-NG: a Human Challenge Model to Develop New Treatments for Gonorrhoea'
+  category: Medical Research
+  go_id: GO4542
+  selection_process: Open Competitive
+  purpose: The CURE-NG project will undertake translational research to develop treatments
+    that will address the rising incidence of gonorrhoea and the critical threat of
+    drug-resistant infection.
+  approval_date: '2022-03-28'
+  publish_date: '2022-04-27'
+  start_date: '2022-04-21'
+  end_date: '2025-09-07'
+  value: 2300321.0
+  variation_value: null
+  recipient_name: UNIVERSITY OF MELBOURNE
+  recipient_abn: '84002705224'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA233204-V1
+  ga_id: GA233204
+  publish_date: '2025-12-01'
+  value: null
+  reason: Extension of grant term
+- ga_version_id: GA233204-V2
+  ga_id: GA233204
+  publish_date: '2026-08-12'
+  value: null
+  reason: Extending end date

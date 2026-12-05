@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32176
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 192500.0
+  variation_value: 219274.65
+  recipient_name: Volunteering Gold Coast Inc.
+  recipient_abn: '47631886431'
+  recipient_suburb: MIAMI
+  recipient_postcode: '4220'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 411774.65
+revisions:
+- ga_version_id: GA32176-V1
+  ga_id: GA32176
+  publish_date: '2020-08-26'
+  value: 38500.0
+  reason: Increase in funding
+- ga_version_id: GA32176-V2
+  ga_id: GA32176
+  publish_date: '2021-04-12'
+  value: 80833.8
+  reason: Increase in funding
+- ga_version_id: GA32176-V3
+  ga_id: GA32176
+  publish_date: '2021-05-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32176-V4
+  ga_id: GA32176
+  publish_date: '2022-05-04'
+  value: 96250.0
+  reason: Increase in funding
+- ga_version_id: GA32176-V5
+  ga_id: GA32176
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32176-V6
+  ga_id: GA32176
+  publish_date: '2023-07-07'
+  value: 3690.85
+  reason: Increase in funding

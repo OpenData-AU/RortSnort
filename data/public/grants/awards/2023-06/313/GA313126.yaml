@@ -1,0 +1,39 @@
+award:
+  ga_id: GA313126
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Community Batteries for Household Solar
+  sub_program: Carrum Downs Community Battery
+  category: Energy Resources
+  go_id: GO5882
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project will install a 100kW/190kWh battery in Carrum Downs, Victoria,
+    which is estimated to service 138 households. The estimated emissions reduction
+    is 101 tonnes of CO2e. The project will include the procurement and commissioning
+    of the community battery. The project also involves community engagement and ongoing
+    management of the battery.
+  approval_date: '2023-05-12'
+  publish_date: '2023-06-20'
+  start_date: '2023-06-16'
+  end_date: '2027-08-07'
+  value: 550000.0
+  variation_value: null
+  recipient_name: UNITED ENERGY DISTRIBUTION PTY LIMITED
+  recipient_abn: '70064651029'
+  recipient_suburb: MOUNT WAVERLEY
+  recipient_postcode: '3149'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3201
+  total_value: null
+revisions:
+- ga_version_id: GA313126-V1
+  ga_id: GA313126
+  publish_date: '2025-10-28'
+  value: null
+  reason: Extending end date
+- ga_version_id: GA313126-V2
+  ga_id: GA313126
+  publish_date: '2026-06-03'
+  value: null
+  reason: Reprofiling of funds

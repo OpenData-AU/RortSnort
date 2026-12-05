@@ -1,0 +1,30 @@
+award:
+  ga_id: GA412459
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: DACS Support
+  sub_program: DACS Support
+  category: Aged Care
+  go_id: GO7252
+  selection_process: Closed Non-Competitive
+  purpose: DACS Support
+  approval_date: '2024-11-12'
+  publish_date: '2025-01-14'
+  start_date: '2025-01-06'
+  end_date: '2026-06-30'
+  value: 2860000.0
+  variation_value: 1870000.0
+  recipient_name: Aged Care Research & Industry Innovation Australia Limited
+  recipient_abn: '40670970331'
+  recipient_suburb: CLOVELLY PARK
+  recipient_postcode: '5042'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4730000.0
+revisions:
+- ga_version_id: GA412459-V1
+  ga_id: GA412459
+  publish_date: '2026-04-14'
+  value: 1870000.0
+  reason: Change to End Date

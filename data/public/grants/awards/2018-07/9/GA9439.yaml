@@ -1,0 +1,41 @@
+award:
+  ga_id: GA9439
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2018-05-04'
+  publish_date: '2018-07-13'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 171040.61
+  variation_value: null
+  recipient_name: Uniting (Victoria and Tasmania) Limited
+  recipient_abn: '81098317125'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA9439-V1
+  ga_id: GA9439
+  publish_date: '2018-12-24'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA9439-V2
+  ga_id: GA9439
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA9439-V3
+  ga_id: GA9439
+  publish_date: '2020-11-10'
+  value: null
+  reason: Increase in funding

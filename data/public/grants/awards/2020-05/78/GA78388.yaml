@@ -1,0 +1,49 @@
+award:
+  ga_id: GA78388
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-05-07'
+  publish_date: '2020-05-18'
+  start_date: '2020-05-15'
+  end_date: '2020-09-30'
+  value: 50000.0
+  variation_value: 9511.55
+  recipient_name: CAE Oxford Aviation Academy Pty Ltd
+  recipient_abn: '24004716929'
+  recipient_suburb: Mentone
+  recipient_postcode: '3194'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3194
+  total_value: 59511.55
+revisions:
+- ga_version_id: GA78388-V1
+  ga_id: GA78388
+  publish_date: '2020-09-22'
+  value: null
+  reason: Extension to end date, correction
+- ga_version_id: GA78388-V2
+  ga_id: GA78388
+  publish_date: '2020-10-15'
+  value: 20000.0
+  reason: Increase in value
+- ga_version_id: GA78388-V3
+  ga_id: GA78388
+  publish_date: '2021-07-28'
+  value: -10488.45
+  reason: Extend end date, reduce funding

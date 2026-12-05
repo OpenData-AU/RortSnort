@@ -1,0 +1,41 @@
+award:
+  ga_id: GA395330
+  uuid: null
+  agency: Australian Taxation Office
+  program: Gateway Network Governance Body
+  sub_program: Superannuation Transaction Network Management
+  category: Information Technology
+  go_id: GO7123
+  selection_process: Closed Non-Competitive
+  purpose: "The purpose of the Grant is aligned with the Government objective to support
+    the continuation of a governance framework for the Superannuation Transaction
+    Network (STN), which provides integrity and security to STN with wide benefits
+    to superannuation participants.\r\nThe ATO’s enduring sponsorship to support the
+    running of the governance body provides continued oversight of the STN.\r\nThis
+    grant is limited to the current operations as described in the GNGB Constitution."
+  approval_date: '2024-09-03'
+  publish_date: '2024-09-16'
+  start_date: '2024-09-03'
+  end_date: '2028-06-30'
+  value: 1483900.0
+  variation_value: 4673900.0
+  recipient_name: Gateway Network Governance Body
+  recipient_abn: '93615159101'
+  recipient_suburb: Sydney
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2000
+  total_value: 6157800.0
+revisions:
+- ga_version_id: GA395330-V1
+  ga_id: GA395330
+  publish_date: '2025-09-04'
+  value: 4664000.0
+  reason: This grant is of an ongoing nature and has been varied to account for the
+    total expected grant amount and period as published in GO7123.
+- ga_version_id: GA395330-V2
+  ga_id: GA395330
+  publish_date: '2026-06-09'
+  value: 9900.0
+  reason: Grant amount updated to reflect Wage Cost Indexation adjustments

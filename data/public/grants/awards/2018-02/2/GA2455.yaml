@@ -1,0 +1,50 @@
+award:
+  ga_id: GA2455
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: A unified model of amino acid homeostasis
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a unified model of amino acid homeostasis
+    in mammalian cells and apply it to brain cells. The model will be underpinned
+    by a mathematical algorithm that allows predicting amino acid levels in the cytosol
+    based on fundamental parameters such as transport and metabolism. This project
+    should provide the significant benefit of enabling the prediction of essential
+    functions such as cell growth and survival.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 429397.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA2455-V1
+  ga_id: GA2455
+  publish_date: '2019-07-16'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2455-V2
+  ga_id: GA2455
+  publish_date: '2021-06-22'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2455-V3
+  ga_id: GA2455
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2455-V4
+  ga_id: GA2455
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

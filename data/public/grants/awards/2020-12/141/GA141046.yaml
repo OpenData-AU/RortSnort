@@ -1,0 +1,44 @@
+award:
+  ga_id: GA141046
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: A System Behavioral Approach to Big Data-driven Nonlinear Process Control
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a novel process control approach that utilises
+    big process data to improve the cost-effectiveness of industrial processes. Existing
+    monitoring systems in the industry have been collecting a tremendous amount of
+    process operation data but little effort has been made to use the big process
+    data to enhance process operations. Based on the system behavioural approach and
+    dissipativity theory, integrated with machine learning techniques, this project
+    expects to develop a novel framework for data-driven control using big process
+    data. The outcomes are expected to benefit the Australian process industry, where
+    many processes are controlled by inadequate logic controllers, by improving their
+    operational efficiency.
+  approval_date: '2020-12-02'
+  publish_date: '2020-12-08'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 449440.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA141046-V1
+  ga_id: GA141046
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141046-V2
+  ga_id: GA141046
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

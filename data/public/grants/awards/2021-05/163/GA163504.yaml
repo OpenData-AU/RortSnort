@@ -1,0 +1,39 @@
+award:
+  ga_id: GA163504
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: Improve the quality, safety and efficiency of remote patient monitoring
+  category: Medical Research
+  go_id: null
+  selection_process: Open Competitive
+  purpose: 'The Grantee aims to improve the quality, safety and efficiency of remote
+    patient monitoring in virtual hospitals using the experience of Sydney Local Health
+    District''s rpavirtual with pulse oximetry in COVID-19 patients. It is currently
+    impossible to transfer data automatically from home devices to the CERNER Millennium
+    electronic medical record (eMR). We will: (1) study the use and performance of
+    pulse oximeters and their acceptability to staff and patients, and explore improvements;
+    (2) develop and implement an application programming interface (API) to transfer
+    pulse oximetry data to the eMR and a clinical interface for data extraction from
+    the eMR; and (3) assess potential future applications of pulse oximeters. Results
+    will apply Australia-wide.'
+  approval_date: '2020-11-19'
+  publish_date: '2021-05-06'
+  start_date: '2021-04-30'
+  end_date: '2023-03-16'
+  value: 670406.0
+  variation_value: null
+  recipient_name: UNIVERSITY OF SYDNEY
+  recipient_abn: '15211513464'
+  recipient_suburb: CAMPERDOWN
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2006
+  total_value: null
+revisions:
+- ga_version_id: GA163504-V1
+  ga_id: GA163504
+  publish_date: '2023-04-20'
+  value: null
+  reason: Extension of grant term

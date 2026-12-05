@@ -1,0 +1,50 @@
+award:
+  ga_id: GA84395
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-06-16'
+  start_date: '2020-06-11'
+  end_date: '2020-10-31'
+  value: 443412.44
+  variation_value: 740742.0
+  recipient_name: St John of God Outreach Services
+  recipient_abn: '36064831965'
+  recipient_suburb: GREENSBOROUGH
+  recipient_postcode: '3088'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1184154.44
+revisions:
+- ga_version_id: GA84395-V1
+  ga_id: GA84395
+  publish_date: '2020-09-07'
+  value: 721866.0
+  reason: Increase in funding
+- ga_version_id: GA84395-V2
+  ga_id: GA84395
+  publish_date: '2020-09-09'
+  value: -29436.0
+  reason: Decrease in funding
+- ga_version_id: GA84395-V3
+  ga_id: GA84395
+  publish_date: '2020-09-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA84395-V4
+  ga_id: GA84395
+  publish_date: '2020-10-21'
+  value: 23265.0
+  reason: Increase in funding
+- ga_version_id: GA84395-V5
+  ga_id: GA84395
+  publish_date: '2020-11-24'
+  value: 25047.0
+  reason: Increase in funding

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493884
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-10'
+  end_date: '2027-07-31'
+  value: 554106.34
+  variation_value: 12147.4
+  recipient_name: Barkuma Neighbourhood Centre Incorporated
+  recipient_abn: '58290659800'
+  recipient_suburb: KURRI KURRI
+  recipient_postcode: '2327'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 566253.74
+revisions:
+- ga_version_id: GA493884-V1
+  ga_id: GA493884
+  publish_date: '2026-02-04'
+  value: 12147.4
+  reason: Increase in funding

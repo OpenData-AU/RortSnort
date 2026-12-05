@@ -1,0 +1,42 @@
+award:
+  ga_id: GA269204
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO4195
+  selection_process: Open Non-competitive
+  purpose: Funding to a liquidator of an assetless company to take action to recover
+    certain assets, or for compensation for loss, where misconduct in relation to
+    the company has occurred which caused assets of the company to dissipate.
+  approval_date: '2022-10-03'
+  publish_date: '2022-10-11'
+  start_date: '2022-10-05'
+  end_date: '2022-11-30'
+  value: 10483.0
+  variation_value: 207143.25
+  recipient_name: Matthew Ormsby
+  recipient_abn: '29637575234'
+  recipient_suburb: Adelaide
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: 217626.25
+revisions:
+- ga_version_id: GA269204-V1
+  ga_id: GA269204
+  publish_date: '2023-01-20'
+  value: 46508.25
+  reason: Funding increase - stage 2
+- ga_version_id: GA269204-V2
+  ga_id: GA269204
+  publish_date: '2023-04-19'
+  value: 34397.0
+  reason: Funding increase
+- ga_version_id: GA269204-V4
+  ga_id: GA269204
+  publish_date: '2023-07-05'
+  value: 126238.0
+  reason: Funding increase

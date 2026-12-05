@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494050
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-09'
+  end_date: '2027-07-31'
+  value: 106981.49
+  variation_value: 3877.28
+  recipient_name: Goolum - Goolum Aboriginal Co-operative Limited
+  recipient_abn: '28010581385'
+  recipient_suburb: HORSHAM
+  recipient_postcode: '3400'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 110858.77
+revisions:
+- ga_version_id: GA494050-V1
+  ga_id: GA494050
+  publish_date: '2026-01-29'
+  value: 2345.3
+  reason: Increase in funding
+- ga_version_id: GA494050-V2
+  ga_id: GA494050
+  publish_date: '2026-11-27'
+  value: 1531.98
+  reason: Increase in funding

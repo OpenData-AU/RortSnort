@@ -1,0 +1,33 @@
+award:
+  ga_id: GA386090
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Comprehensive Primary Health Care
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: GO6742
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2024-05-10'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2028-06-30'
+  value: 13658604.45
+  variation_value: 31656822.99
+  recipient_name: Derbarl Yerrigan Health Service Aboriginal Corporation
+  recipient_abn: '60824221416'
+  recipient_suburb: EAST PERTH
+  recipient_postcode: '6004'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 45315427.44
+revisions:
+- ga_version_id: GA386090-V1
+  ga_id: GA386090
+  publish_date: '2026-07-09'
+  value: 31656822.99
+  reason: Change to End Date

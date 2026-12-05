@@ -1,0 +1,36 @@
+award:
+  ga_id: GA332
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Support
+  sub_program: Other Community Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community support services other than those outlined in other community
+    support service types.
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 37416.0
+  variation_value: 62803.189999999995
+  recipient_name: Orana Australia Ltd
+  recipient_abn: '60426516114'
+  recipient_suburb: NETLEY
+  recipient_postcode: '5037'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 100219.19
+revisions:
+- ga_version_id: GA332-V1
+  ga_id: GA332
+  publish_date: '2018-03-02'
+  value: 4427.56
+  reason: GST
+- ga_version_id: GA332-V2
+  ga_id: GA332
+  publish_date: '2020-08-26'
+  value: 58375.63
+  reason: Change to End Date

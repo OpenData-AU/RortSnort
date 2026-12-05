@@ -1,0 +1,35 @@
+award:
+  ga_id: GA228486
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-30'
+  publish_date: '2022-04-11'
+  start_date: '2022-04-08'
+  end_date: '2022-06-30'
+  value: 47280.0
+  variation_value: 520.0
+  recipient_name: Cedar Place Aged Care Facility Limited
+  recipient_abn: '33143602751'
+  recipient_suburb: KEMPSEY
+  recipient_postcode: '2440'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47800.0
+revisions:
+- ga_version_id: GA228486-V1
+  ga_id: GA228486
+  publish_date: '2022-08-05'
+  value: 520.0
+  reason: Increase in funding
+- ga_version_id: GA228486-V2
+  ga_id: GA228486
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

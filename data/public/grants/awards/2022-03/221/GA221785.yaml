@@ -1,0 +1,38 @@
+award:
+  ga_id: GA221785
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The designs of a new community facility and the upgrade of the existing
+    outdoor tennis and netball courts
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The purpose is to improve sporting facilities in the region for the community
+    and surrounding areas.
+  approval_date: '2022-02-09'
+  publish_date: '2022-03-22'
+  start_date: '2022-02-24'
+  end_date: '2023-05-01'
+  value: 1000000.0
+  variation_value: 410320.0
+  recipient_name: King Island Council
+  recipient_abn: '47537189282'
+  recipient_suburb: Currie
+  recipient_postcode: '7256'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7256
+  total_value: 1410320.0
+revisions:
+- ga_version_id: GA221785-V1
+  ga_id: GA221785
+  publish_date: '2023-01-27'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA221785-V2
+  ga_id: GA221785
+  publish_date: '2024-10-03'
+  value: 410320.0
+  reason: Extend project end date, decrease funding amount and rephrase activity

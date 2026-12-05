@@ -1,0 +1,59 @@
+award:
+  ga_id: GA2377
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: An efficient approach to the computation of bacterial evolutionary
+    distance
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to apply advanced mathematical tools to improve our understanding
+    of bacterial evolution. Bacteria account for as much total Earth biomass as all
+    plant species put together, and have an unparalleled ability to evolve quickly
+    and adapt to changing environments. Unfortunately, the existing mathematical models
+    used to model bacterial evolution are generally computationally intractable. This
+    project will rectify this situation by using representation theory to transform
+    combinatorial group theory into linear algebra, allowing for the application of
+    advanced methods of numeric approximation. This will provide a better understanding
+    of how bacteria evolve and improve our ability to manage their impact.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 338178.0
+  variation_value: null
+  recipient_name: University of Tasmania
+  recipient_abn: '30764374782'
+  recipient_suburb: SANDY BAY
+  recipient_postcode: '7005'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7005
+  total_value: null
+revisions:
+- ga_version_id: GA2377-V1
+  ga_id: GA2377
+  publish_date: '2019-07-16'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2377-V2
+  ga_id: GA2377
+  publish_date: '2021-06-22'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2377-V3
+  ga_id: GA2377
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2377-V4
+  ga_id: GA2377
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2377-V5
+  ga_id: GA2377
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant

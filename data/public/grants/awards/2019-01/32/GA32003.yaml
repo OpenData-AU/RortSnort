@@ -1,0 +1,42 @@
+award:
+  ga_id: GA32003
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-11-22'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 67371.95
+  variation_value: -56327.37
+  recipient_name: Caloundra Catholic Homes Foundation Limited
+  recipient_abn: '66010904622'
+  recipient_suburb: CALOUNDRA
+  recipient_postcode: '4551'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11044.579999999994
+revisions:
+- ga_version_id: GA32003-V1
+  ga_id: GA32003
+  publish_date: '2019-04-16'
+  value: -56327.37
+  reason: Decrease in funding
+- ga_version_id: GA32003-V2
+  ga_id: GA32003
+  publish_date: '2019-05-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32003-V3
+  ga_id: GA32003
+  publish_date: '2021-03-11'
+  value: null
+  reason: Change to End Date

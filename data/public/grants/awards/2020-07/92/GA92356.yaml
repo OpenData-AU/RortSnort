@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92356
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 17040.0
+  variation_value: 8520.0
+  recipient_name: Wendy's Home Care Pty Limited
+  recipient_abn: '80086986932'
+  recipient_suburb: WINDSOR
+  recipient_postcode: '2756'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 25560.0
+revisions:
+- ga_version_id: GA92356-V1
+  ga_id: GA92356
+  publish_date: '2021-02-11'
+  value: 8520.0
+  reason: Increase in funding
+- ga_version_id: GA92356-V2
+  ga_id: GA92356
+  publish_date: '2021-02-22'
+  value: null
+  reason: Change to End Date

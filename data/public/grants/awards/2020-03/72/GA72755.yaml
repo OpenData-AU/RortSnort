@@ -1,0 +1,43 @@
+award:
+  ga_id: GA72755
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-03-19'
+  start_date: '2020-03-16'
+  end_date: '2020-06-30'
+  value: 34206.16
+  variation_value: 90268.97
+  recipient_name: Calvary Home Care Services Limited
+  recipient_abn: '44118225559'
+  recipient_suburb: MOUNT WAVERLEY
+  recipient_postcode: '3149'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 124475.13
+revisions:
+- ga_version_id: GA72755-V1
+  ga_id: GA72755
+  publish_date: '2020-03-31'
+  value: 2858.59
+  reason: Increase in funding
+- ga_version_id: GA72755-V2
+  ga_id: GA72755
+  publish_date: '2020-04-23'
+  value: 81842.85
+  reason: Increase in funding
+- ga_version_id: GA72755-V3
+  ga_id: GA72755
+  publish_date: '2020-08-26'
+  value: 5567.53
+  reason: Change to End Date

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA90287
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program (SPGP)
+  sub_program: Strategic Policy Grants
+  category: Defence
+  go_id: GO2981
+  selection_process: Open Competitive
+  purpose: See DOV with Flinders University GA336391
+  approval_date: '2020-03-22'
+  publish_date: '2020-06-30'
+  start_date: '2020-06-20'
+  end_date: '2020-06-20'
+  value: 123604.8
+  variation_value: 87740.4
+  recipient_name: University of Adelaide - Prof Melissa de Zwart
+  recipient_abn: '61249878937'
+  recipient_suburb: Adelaide
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 211345.2
+revisions:
+- ga_version_id: GA90287-V1
+  ga_id: GA90287
+  publish_date: '2020-07-06'
+  value: null
+  reason: Correction end date
+- ga_version_id: GA90287-V2
+  ga_id: GA90287
+  publish_date: '2023-06-07'
+  value: null
+  reason: Cassie Variation Bulk - June 2023
+- ga_version_id: GA90287-V3
+  ga_id: GA90287
+  publish_date: '2023-09-25'
+  value: null
+  reason: New variation received to change from 09/23 to 03/24
+- ga_version_id: GA90287-V4
+  ga_id: GA90287
+  publish_date: '2023-09-28'
+  value: 87740.4
+  reason: To reflect deed of variation
+- ga_version_id: GA90287-V5
+  ga_id: GA90287
+  publish_date: '2024-11-20'
+  value: null
+  reason: Correction to end date

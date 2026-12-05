@@ -1,0 +1,35 @@
+award:
+  ga_id: GA129908
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 MH - Add Gaps Serv for Vul Pop
+  sub_program: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  category: Mental Health
+  go_id: GO4199
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  approval_date: '2020-08-11'
+  publish_date: '2020-10-20'
+  start_date: '2020-10-02'
+  end_date: '2021-12-31'
+  value: 586526.83
+  variation_value: 2592804.6
+  recipient_name: SNPHN Limited
+  recipient_abn: '38605353884'
+  recipient_suburb: CHATSWOOD
+  recipient_postcode: '2057'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3179331.43
+revisions:
+- ga_version_id: GA129908-V1
+  ga_id: GA129908
+  publish_date: '2021-09-06'
+  value: 2592804.6
+  reason: Increase in funding
+- ga_version_id: GA129908-V2
+  ga_id: GA129908
+  publish_date: '2021-09-13'
+  value: null
+  reason: Change to End Date

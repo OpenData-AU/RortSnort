@@ -1,0 +1,38 @@
+award:
+  ga_id: GA398297
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Blockchain-Enhanced Federated Learning for Secure Edge Computing
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6506
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to address the pressing requirement to secure edge computing
+    applications across diverse sectors such as healthcare, transportation, and manufacturing,
+    which are gaining significance in Australia and worldwide. This project expects
+    to generate new knowledge in federated learning by combining blockchain and graph
+    modelling technologies, aligning with national cybersecurity priorities and contributing
+    to a safer digital environment for individuals, businesses, and critical infrastructure.
+    Expected outcomes include improved edge computing performance, privacy preservation,
+    and attack resistance for both internal and external threats, benefiting the Australian
+    community and supporting the nation's digital transformation.
+  approval_date: '2024-09-27'
+  publish_date: '2024-10-01'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 478331.0
+  variation_value: null
+  recipient_name: Victoria University
+  recipient_abn: '83776954731'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3011
+  total_value: null
+revisions:
+- ga_version_id: GA398297-V1
+  ga_id: GA398297
+  publish_date: '2026-01-20'
+  value: null
+  reason: Variation to Grant

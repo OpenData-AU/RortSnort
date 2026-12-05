@@ -1,0 +1,51 @@
+award:
+  ga_id: GA351680
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 483115.71
+  variation_value: -106536.46
+  recipient_name: Calder Family Trust & The Trustee For The Upton Wanneroo Family
+    Trust
+  recipient_abn: '13811813123'
+  recipient_suburb: GUILFORD
+  recipient_postcode: '6055'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 376579.25
+revisions:
+- ga_version_id: GA351680-V1
+  ga_id: GA351680
+  publish_date: '2024-05-23'
+  value: -86385.82
+  reason: Decrease in funding
+- ga_version_id: GA351680-V2
+  ga_id: GA351680
+  publish_date: '2024-08-20'
+  value: 9582.48
+  reason: Increase in funding
+- ga_version_id: GA351680-V3
+  ga_id: GA351680
+  publish_date: '2025-07-08'
+  value: -34313.46
+  reason: Decrease in funding
+- ga_version_id: GA351680-V4
+  ga_id: GA351680
+  publish_date: '2025-09-26'
+  value: 4739.63
+  reason: Increase in funding
+- ga_version_id: GA351680-V5
+  ga_id: GA351680
+  publish_date: '2025-12-11'
+  value: -159.29
+  reason: Decrease in funding

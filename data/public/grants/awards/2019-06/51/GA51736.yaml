@@ -1,0 +1,38 @@
+award:
+  ga_id: GA51736
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: NAIDOC Week Grants
+  sub_program: NAIDOC Celebrations for New Norcia Stolen Generations
+  category: Indigenous Arts and Culture
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Strategic activities to support Indigenous Australians to maintain their
+    culture, participate equally in the economic and social life of the nation and
+    that Indigenous organisations are capable of delivering quality services to their
+    clients.
+  approval_date: '2019-04-18'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-03'
+  end_date: '2019-12-31'
+  value: 2500.0
+  variation_value: 2500.0
+  recipient_name: New Norcia Aboriginal Corporation
+  recipient_abn: '78475156365'
+  recipient_suburb: CANNING VALE
+  recipient_postcode: '6155'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5000.0
+revisions:
+- ga_version_id: GA51736-V1
+  ga_id: GA51736
+  publish_date: '2019-09-25'
+  value: 5000.0
+  reason: Increase of the grant value.
+- ga_version_id: GA51736-V2
+  ga_id: GA51736
+  publish_date: '2020-02-28'
+  value: -2500.0
+  reason: Reduction to the grant term and decrease of value.

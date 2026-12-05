@@ -1,0 +1,40 @@
+award:
+  ga_id: GA406768
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Networks - Health Care Home
+  sub_program: Primary Health Networks - Health Care Home
+  category: Mental Health
+  go_id: GO3011
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Health Care Home
+  approval_date: '2017-05-25'
+  publish_date: '2024-11-25'
+  start_date: '2017-06-01'
+  end_date: '2020-06-30'
+  value: 523875.0
+  variation_value: 603410.2899999999
+  recipient_name: Health Network Northern Territory Ltd
+  recipient_abn: '17158970480'
+  recipient_suburb: WINNELLIE
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: NT 0820
+  total_value: 1127285.29
+revisions:
+- ga_version_id: GA406768-V1
+  ga_id: GA406768
+  publish_date: '2024-11-25'
+  value: 842101.7
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406768-V2
+  ga_id: GA406768
+  publish_date: '2024-11-25'
+  value: -215058.59
+  reason: Variation to reduce funding
+- ga_version_id: GA406768-V3
+  ga_id: GA406768
+  publish_date: '2024-11-25'
+  value: -23632.82
+  reason: Variation to reduce funding

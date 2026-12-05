@@ -1,0 +1,37 @@
+award:
+  ga_id: GA342568
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Headspace Enhancement
+  sub_program: National Agreement and Bilateral Schedules - headspace Enhancement
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for headspace Enhancement. Excludes headspace Primary Health Network funding
+    under the Primary Mental Health Care schedule.
+  approval_date: '2023-03-29'
+  publish_date: '2023-11-01'
+  start_date: '2023-06-30'
+  end_date: '2026-06-30'
+  value: 7034307.01
+  variation_value: 2982446.55
+  recipient_name: Healthy North Coast Ltd
+  recipient_abn: '18154252132'
+  recipient_suburb: BALLINA
+  recipient_postcode: '2478'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10016753.559999999
+revisions:
+- ga_version_id: GA342568-V1
+  ga_id: GA342568
+  publish_date: '2024-05-20'
+  value: 118138.5
+  reason: Increase in funding
+- ga_version_id: GA342568-V2
+  ga_id: GA342568
+  publish_date: '2026-06-25'
+  value: 2864308.05
+  reason: Change to End Date

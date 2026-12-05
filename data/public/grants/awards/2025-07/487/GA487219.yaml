@@ -1,0 +1,42 @@
+award:
+  ga_id: GA487219
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 2535138.85
+  variation_value: 371820.73
+  recipient_name: D.E.G. Pty Ltd
+  recipient_abn: '84705272570'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2906959.58
+revisions:
+- ga_version_id: GA487219-V1
+  ga_id: GA487219
+  publish_date: '2026-01-29'
+  value: 55576.65
+  reason: Increase in funding
+- ga_version_id: GA487219-V2
+  ga_id: GA487219
+  publish_date: '2026-06-18'
+  value: 272316.0
+  reason: Increase in funding
+- ga_version_id: GA487219-V3
+  ga_id: GA487219
+  publish_date: '2026-11-27'
+  value: 43928.08
+  reason: Increase in funding

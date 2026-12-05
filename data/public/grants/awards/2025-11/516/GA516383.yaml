@@ -1,0 +1,46 @@
+award:
+  ga_id: GA516383
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-10-01'
+  publish_date: '2025-11-07'
+  start_date: '2025-11-06'
+  end_date: '2026-11-30'
+  value: 9355508.01
+  variation_value: 979000.0
+  recipient_name: One Tree Community Services Incorporated
+  recipient_abn: '74914567313'
+  recipient_suburb: Belmont
+  recipient_postcode: '6104'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10334508.01
+revisions:
+- ga_version_id: GA516383-V1
+  ga_id: GA516383
+  publish_date: '2026-06-17'
+  value: 153000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA516383-V2
+  ga_id: GA516383
+  publish_date: '2026-07-10'
+  value: 220000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA516383-V3
+  ga_id: GA516383
+  publish_date: '2026-07-22'
+  value: 261000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA516383-V4
+  ga_id: GA516383
+  publish_date: '2026-08-17'
+  value: 345000.0
+  reason: Variation to add service

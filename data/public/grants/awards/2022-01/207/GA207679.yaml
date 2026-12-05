@@ -1,0 +1,37 @@
+award:
+  ga_id: GA207679
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPTP - ACRRM College-led Training Prog
+  sub_program: Australian General Practice Training Program (AGPTP) - Australian College
+    of Rural and Remote Medicine (ACRRM) College-led Training Programs
+  category: Public Health Services
+  go_id: GO4714
+  selection_process: Closed Non-Competitive
+  purpose: A postgraduate vocational training program for registrars wanting to pursue
+    a career in General Practice in Australia.
+  approval_date: '2021-08-12'
+  publish_date: '2022-01-04'
+  start_date: '2022-01-01'
+  end_date: '2023-03-01'
+  value: 19206785.4
+  variation_value: -3560025.34
+  recipient_name: GPEx Limited
+  recipient_abn: '90608491621'
+  recipient_suburb: UNLEY
+  recipient_postcode: '5061'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15646760.059999999
+revisions:
+- ga_version_id: GA207679-V1
+  ga_id: GA207679
+  publish_date: '2022-08-31'
+  value: -3775736.44
+  reason: Decrease in funding
+- ga_version_id: GA207679-V2
+  ga_id: GA207679
+  publish_date: '2022-10-10'
+  value: 215711.1
+  reason: Increase in funding

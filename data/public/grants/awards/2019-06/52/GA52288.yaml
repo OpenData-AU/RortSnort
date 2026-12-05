@@ -1,0 +1,40 @@
+award:
+  ga_id: GA52288
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPT - Streamlining GP Training
+  sub_program: AGPT - Streamlining GP Training
+  category: Public Health Services
+  go_id: GO5140
+  selection_process: Closed Non-Competitive
+  purpose: Australian General Practice Training (AGPT) Program - Streamlining GP Training
+  approval_date: '2019-03-18'
+  publish_date: '2019-06-27'
+  start_date: '2019-04-08'
+  end_date: '2021-06-30'
+  value: 7253070.0
+  variation_value: null
+  recipient_name: Australian College of Rural and Remote Medicine
+  recipient_abn: '12078081848'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA52288-V1
+  ga_id: GA52288
+  publish_date: '2020-02-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA52288-V2
+  ga_id: GA52288
+  publish_date: '2021-12-02'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA52288-V3
+  ga_id: GA52288
+  publish_date: '2022-01-06'
+  value: null
+  reason: Change to End Date

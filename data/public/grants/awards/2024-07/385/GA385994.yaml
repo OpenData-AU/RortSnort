@@ -1,0 +1,40 @@
+award:
+  ga_id: GA385994
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Ear and Eyes Trachoma
+  sub_program: Ear and Eyes Trachoma
+  category: Indigenous Health
+  go_id: GO6764
+  selection_process: Closed Non-Competitive
+  purpose: Ear and Eyes Trachoma
+  approval_date: '2024-03-21'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2025-06-30'
+  value: 220000.0
+  variation_value: 473359.04
+  recipient_name: NSW Rural Doctors Network Ltd
+  recipient_abn: '52081388810'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 693359.04
+revisions:
+- ga_version_id: GA385994-V1
+  ga_id: GA385994
+  publish_date: '2024-12-05'
+  value: 240419.52
+  reason: Increase in funding
+- ga_version_id: GA385994-V2
+  ga_id: GA385994
+  publish_date: '2024-12-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA385994-V3
+  ga_id: GA385994
+  publish_date: '2026-04-21'
+  value: 232939.52
+  reason: Change to End Date

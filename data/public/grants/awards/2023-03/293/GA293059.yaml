@@ -1,0 +1,41 @@
+award:
+  ga_id: GA293059
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: Pharmacogenomics for better treatment of fungal infections in cancer
+  category: Medical Research
+  go_id: GO5554
+  selection_process: Open Competitive
+  purpose: 'PRAGMATIC will deliver a high-quality and cost-effective approach to optimise
+    the quality of care of cancer patients. This research will support pharmacists
+    working to the full scope of practice, applying their expertise in using diagnostic
+    and therapeutic innovations to provide patient-centred care.
+
+
+    We will achieve this by conducting a randomised clinical trial in cancer patients
+    (aged =2 years) and prescribed voriconazole, in which we will compare the effectiveness
+    of genomic-testing plus a genotype-based dosing guideline (ARM 1), with genomic-testing
+    plus software-informed dose optimisation (ARM 2); coupled with an implementation
+    project to ensure the future scalability of the interventions by tailoring them
+    to each study setting.'
+  approval_date: '2022-12-06'
+  publish_date: '2023-03-30'
+  start_date: '2023-03-29'
+  end_date: '2026-09-02'
+  value: 1499982.0
+  variation_value: null
+  recipient_name: THE UNIVERSITY OF QUEENSLAND
+  recipient_abn: '63942912684'
+  recipient_suburb: ST. LUCIA
+  recipient_postcode: '4072'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4029
+  total_value: null
+revisions:
+- ga_version_id: GA293059-V1
+  ga_id: GA293059
+  publish_date: '2026-02-20'
+  value: null
+  reason: Extending end date

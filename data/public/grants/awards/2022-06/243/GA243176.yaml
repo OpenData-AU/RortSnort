@@ -1,0 +1,45 @@
+award:
+  ga_id: GA243176
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2022-06-02'
+  start_date: '2022-05-27'
+  end_date: '2022-12-31'
+  value: 6014458.47
+  variation_value: 4371000.82
+  recipient_name: DH of WA
+  recipient_abn: '28684750332'
+  recipient_suburb: EAST PERTH
+  recipient_postcode: '6004'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10385459.29
+revisions:
+- ga_version_id: GA243176-V1
+  ga_id: GA243176
+  publish_date: '2022-08-05'
+  value: -181615.7
+  reason: Decrease in funding
+- ga_version_id: GA243176-V2
+  ga_id: GA243176
+  publish_date: '2022-10-28'
+  value: 4449574.58
+  reason: Increase in funding
+- ga_version_id: GA243176-V3
+  ga_id: GA243176
+  publish_date: '2023-02-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA243176-V4
+  ga_id: GA243176
+  publish_date: '2023-07-31'
+  value: 103041.94
+  reason: Increase in funding

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA472428
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-04-08'
+  publish_date: '2025-05-09'
+  start_date: '2025-05-07'
+  end_date: '2026-11-30'
+  value: 597870.45
+  variation_value: 307000.0
+  recipient_name: L.G. & L.L. MARKS PTY. LIMITED
+  recipient_abn: '90003739982'
+  recipient_suburb: Cameron Park
+  recipient_postcode: '2285'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 904870.45
+revisions:
+- ga_version_id: GA472428-V1
+  ga_id: GA472428
+  publish_date: '2025-11-27'
+  value: 92981.72
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA472428-V2
+  ga_id: GA472428
+  publish_date: '2026-07-02'
+  value: 104018.28
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA472428-V3
+  ga_id: GA472428
+  publish_date: '2026-09-30'
+  value: 110000.0
+  reason: Updates to Maximum Cap values

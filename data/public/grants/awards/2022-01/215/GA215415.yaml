@@ -1,0 +1,54 @@
+award:
+  ga_id: GA215415
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Estimation and Control of Noisy Riemannian Systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'Many application areas such as satellite control, computer vision, coordination
+    of rigid bodies, require the estimation and control of systems subject to geometric
+    constraints. Most current algorithms for doing this are deterministic and can
+    fail catastrophically in the presence of noise. This project aims to provide:
+
+    (i) Methods for analysing and then redesigning deterministic algorithms to ensure
+    stability in  the presence of noise;
+
+    (ii) New design methods that deal with noise in an optimal way;
+
+    (iii) Noise resistant methods for distributed consensus seeking systems and cooperative
+    control systems.
+
+    The outcomes will advance and benefit spatio-temporal data analysis and coordination
+    in areas such as transport, health and video-security.'
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 480000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA215415-V1
+  ga_id: GA215415
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215415-V2
+  ga_id: GA215415
+  publish_date: '2025-03-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215415-V3
+  ga_id: GA215415
+  publish_date: '2026-05-06'
+  value: null
+  reason: Variation to Grant

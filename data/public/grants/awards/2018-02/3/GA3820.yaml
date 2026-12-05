@@ -1,0 +1,32 @@
+award:
+  ga_id: GA3820
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cancer Control
+  sub_program: Cancer Control
+  category: Cancer
+  go_id: null
+  selection_process: Open Competitive
+  purpose: 'The Cancer Control Activity supports projects that assist the control
+    of all cancers across the cancer control continuum that is: from prevention, early
+    detection and screening, to treatment, care and survivorship.'
+  approval_date: '2018-01-01'
+  publish_date: '2018-02-26'
+  start_date: '2018-02-06'
+  end_date: '2021-06-30'
+  value: 3262806.8
+  variation_value: null
+  recipient_name: Ovarian Cancer Australia Limited
+  recipient_abn: '76097394593'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA3820-V1
+  ga_id: GA3820
+  publish_date: '2021-07-06'
+  value: null
+  reason: Change to End Date

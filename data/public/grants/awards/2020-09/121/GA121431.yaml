@@ -1,0 +1,35 @@
+award:
+  ga_id: GA121431
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 35280.0
+  variation_value: 17640.0
+  recipient_name: Extended Community Help Organisation Incorporated
+  recipient_abn: '44202237906'
+  recipient_suburb: BAYSWATER
+  recipient_postcode: '6053'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 52920.0
+revisions:
+- ga_version_id: GA121431-V1
+  ga_id: GA121431
+  publish_date: '2021-02-11'
+  value: 17640.0
+  reason: Increase in funding
+- ga_version_id: GA121431-V2
+  ga_id: GA121431
+  publish_date: '2021-06-02'
+  value: null
+  reason: Change to End Date

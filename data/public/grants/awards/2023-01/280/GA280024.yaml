@@ -1,0 +1,30 @@
+award:
+  ga_id: GA280024
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2022-12-02'
+  publish_date: '2023-01-30'
+  start_date: '2023-01-19'
+  end_date: '2023-01-20'
+  value: 5386.31
+  variation_value: 22229.64
+  recipient_name: Doutta Galla Aged Services Limited
+  recipient_abn: '96088097929'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27615.95
+revisions:
+- ga_version_id: GA280024-V1
+  ga_id: GA280024
+  publish_date: '2023-06-30'
+  value: 22229.64
+  reason: Change to End Date

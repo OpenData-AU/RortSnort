@@ -1,0 +1,36 @@
+award:
+  ga_id: GA44707
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre-based Respite/Respite Homes
+  sub_program: Centre-based Respite/Respite Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in a home-like environment in the community. This
+    service type is for overnight respite stays.
+  approval_date: '2019-03-27'
+  publish_date: '2019-06-03'
+  start_date: '2019-05-31'
+  end_date: '2020-06-30'
+  value: 202530.79
+  variation_value: 138855.13
+  recipient_name: Yooralla
+  recipient_abn: '14005304432'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 341385.92000000004
+revisions:
+- ga_version_id: GA44707-V1
+  ga_id: GA44707
+  publish_date: '2019-12-05'
+  value: -9191.53
+  reason: Decrease in funding
+- ga_version_id: GA44707-V2
+  ga_id: GA44707
+  publish_date: '2020-08-26'
+  value: 148046.66
+  reason: Change to End Date

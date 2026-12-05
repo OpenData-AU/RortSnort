@@ -1,0 +1,36 @@
+award:
+  ga_id: GA21250
+  uuid: null
+  agency: Department of Social Services
+  program: National Research grants
+  sub_program: National Research
+  category: Community Development
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: National projects and research grants aim to address national issues of
+    significance that impact on community resilience and cohesion in Australia.
+  approval_date: '2018-03-07'
+  publish_date: '2018-09-04'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 317213.6
+  variation_value: null
+  recipient_name: Royal Melbourne Institute of Technology
+  recipient_abn: '49781030034'
+  recipient_suburb: BUNDOORA
+  recipient_postcode: '3083'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA21250-V1
+  ga_id: GA21250
+  publish_date: '2018-12-24'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA21250-V2
+  ga_id: GA21250
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

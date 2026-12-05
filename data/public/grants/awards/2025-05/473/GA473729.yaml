@@ -1,0 +1,31 @@
+award:
+  ga_id: GA473729
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - NT Postgraduate
+  category: Education Support
+  go_id: GO7331
+  selection_process: Demand Driven
+  purpose: Commonwealth Teaching Scholarships - Round 2
+  approval_date: '2025-05-15'
+  publish_date: '2025-05-20'
+  start_date: '2025-05-15'
+  end_date: '2036-12-31'
+  value: 40000.0
+  variation_value: -20000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: NT 0800
+  total_value: 20000.0
+revisions:
+- ga_version_id: GA473729-V1
+  ga_id: GA473729
+  publish_date: '2026-03-19'
+  value: -20000.0
+  reason: Participant Withdrawal (Record published as aggregate but participation
+    is down to one person)

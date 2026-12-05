@@ -1,0 +1,32 @@
+award:
+  ga_id: GA225576
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-03-01'
+  publish_date: '2022-04-04'
+  start_date: '2022-03-01'
+  end_date: '2025-08-30'
+  value: 119487.5
+  variation_value: -10862.5
+  recipient_name: BUNDABERG REGION LIMITED
+  recipient_abn: '80009848542'
+  recipient_suburb: Bundaberg East
+  recipient_postcode: '4670'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4670
+  total_value: 108625.0
+revisions:
+- ga_version_id: GA225576-V1
+  ga_id: GA225576
+  publish_date: '2022-08-08'
+  value: -10862.5
+  reason: Remove GST from Grant Amount

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA319790
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied Health and Therapy Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2023-05-09'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2024-07-31'
+  value: 68552.0
+  variation_value: 70951.32
+  recipient_name: City of Whittlesea
+  recipient_abn: '72431091058'
+  recipient_suburb: MILL PARK
+  recipient_postcode: '3082'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 139503.32
+revisions:
+- ga_version_id: GA319790-V1
+  ga_id: GA319790
+  publish_date: '2024-05-02'
+  value: 70951.32
+  reason: Increase in funding
+- ga_version_id: GA319790-V2
+  ga_id: GA319790
+  publish_date: '2024-09-10'
+  value: null
+  reason: Change to End Date

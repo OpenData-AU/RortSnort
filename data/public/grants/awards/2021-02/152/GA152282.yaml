@@ -1,0 +1,39 @@
+award:
+  ga_id: GA152282
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-08-13'
+  publish_date: '2021-02-24'
+  start_date: '2020-08-13'
+  end_date: '2021-03-31'
+  value: 3200.0
+  variation_value: 326.05
+  recipient_name: Bathurst Aircraft Maintenance Centre (t/a Panair / Panorama Airways)
+  recipient_abn: '59058741123'
+  recipient_suburb: Bathurst
+  recipient_postcode: '2795'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2795
+  total_value: 3526.05
+revisions:
+- ga_version_id: GA152282-V1
+  ga_id: GA152282
+  publish_date: '2021-02-24'
+  value: 326.05
+  reason: Increase in payment.

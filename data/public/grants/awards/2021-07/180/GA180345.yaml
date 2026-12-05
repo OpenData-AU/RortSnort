@@ -1,0 +1,31 @@
+award:
+  ga_id: GA180345
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO1622
+  selection_process: Open Competitive
+  purpose: Review and reporting by a reviewing liquidator of companies in external
+    administration
+  approval_date: '2021-06-24'
+  publish_date: '2021-07-30'
+  start_date: '2021-07-30'
+  end_date: '2021-10-29'
+  value: 30000.0
+  variation_value: 7921.0
+  recipient_name: Paul Gidley
+  recipient_abn: '33990980380'
+  recipient_suburb: Charlestown
+  recipient_postcode: '2290'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2290
+  total_value: 37921.0
+revisions:
+- ga_version_id: GA180345-V1
+  ga_id: GA180345
+  publish_date: '2021-11-03'
+  value: 7921.0
+  reason: Funding increase

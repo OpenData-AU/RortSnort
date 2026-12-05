@@ -1,0 +1,54 @@
+award:
+  ga_id: GA120001
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: 'Declarative Networks: Towards Robust and Explainable Deep Learning'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3053
+  selection_process: Targeted or Restricted Competitive
+  purpose: The aim of this project is to develop declarative machine learning techniques
+    that exploit inherent structure and models of the world. Deep learning has become
+    the dominant approach for machine learning with many products and promises built
+    on this technology. But deep learning is expensive, opaque, brittle and relies
+    solely on human labelled data. This project intends to make deep learning more
+    reliable by establishing theory and algorithms that allow physical and mathematical
+    models to be embedded within a deep learning framework, providing performance
+    guarantees and interpretability. This would likely benefit machine learning based
+    products that can understand the world and interact with humans naturally through
+    vision and language.
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-01'
+  start_date: '2020-08-26'
+  end_date: '2024-06-30'
+  value: 1048712.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA120001-V1
+  ga_id: GA120001
+  publish_date: '2021-04-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA120001-V2
+  ga_id: GA120001
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA120001-V3
+  ga_id: GA120001
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA120001-V4
+  ga_id: GA120001
+  publish_date: '2026-01-20'
+  value: null
+  reason: Variation to Grant

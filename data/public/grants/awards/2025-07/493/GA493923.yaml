@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493923
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home or community general respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-10'
+  end_date: '2027-07-31'
+  value: 422219.69
+  variation_value: 15302.310000000001
+  recipient_name: South Eastern Community Connect Incorporated
+  recipient_abn: '15350811422'
+  recipient_suburb: EASTLAKES
+  recipient_postcode: '2018'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 437522.0
+revisions:
+- ga_version_id: GA493923-V1
+  ga_id: GA493923
+  publish_date: '2026-02-04'
+  value: 9256.11
+  reason: Increase in funding
+- ga_version_id: GA493923-V2
+  ga_id: GA493923
+  publish_date: '2026-11-27'
+  value: 6046.2
+  reason: Increase in funding

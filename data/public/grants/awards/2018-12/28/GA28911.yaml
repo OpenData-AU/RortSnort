@@ -1,0 +1,53 @@
+award:
+  ga_id: GA28911
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Efficient and effective analytics for real-world time series forecasting
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO896
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to create efficient, effective techniques that provide
+    accurate forecasts for heterogeneous sets of time series of varying sizes. Exploiting
+    similarities between time series means using many related series, not larger series
+    when building forecasts. The expected outcomes should be innovative methods that
+    improve accuracy and allow forecasting with shorter time series. The project addresses
+    the need to exploit properties of big data accurately in a short time frame, which
+    is transforming many industries. This should enable more accurate and reliable
+    forecasts across industries as diverse as retail, food manufacturing, transport,
+    mining, tourism, energy, and technology.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 377829.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: MULGRAVE
+  recipient_postcode: '3170'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3170
+  total_value: null
+revisions:
+- ga_version_id: GA28911-V1
+  ga_id: GA28911
+  publish_date: '2020-04-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28911-V2
+  ga_id: GA28911
+  publish_date: '2021-07-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28911-V3
+  ga_id: GA28911
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28911-V4
+  ga_id: GA28911
+  publish_date: '2022-04-29'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,56 @@
+award:
+  ga_id: GA60105
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-22'
+  end_date: '2020-06-30'
+  value: 219087.0
+  variation_value: 111186.66
+  recipient_name: Parkes and District Neighbourhood and Community Information Centre
+    Inc
+  recipient_abn: '31813464950'
+  recipient_suburb: PARKES
+  recipient_postcode: '2870'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 330273.66000000003
+revisions:
+- ga_version_id: GA60105-V1
+  ga_id: GA60105
+  publish_date: '2020-04-20'
+  value: 448526.96
+  reason: Increase in funding
+- ga_version_id: GA60105-V2
+  ga_id: GA60105
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60105-V3
+  ga_id: GA60105
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA60105-V4
+  ga_id: GA60105
+  publish_date: '2020-11-11'
+  value: -337341.4
+  reason: Decrease in funding
+- ga_version_id: GA60105-V5
+  ga_id: GA60105
+  publish_date: '2020-12-02'
+  value: 337340.3
+  reason: Increase in funding
+- ga_version_id: GA60105-V6
+  ga_id: GA60105
+  publish_date: '2020-12-03'
+  value: -337340.3
+  reason: Decrease in funding

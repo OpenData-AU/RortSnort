@@ -1,0 +1,35 @@
+award:
+  ga_id: GA224679
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-24'
+  publish_date: '2022-04-01'
+  start_date: '2022-04-01'
+  end_date: '2022-06-30'
+  value: 50800.0
+  variation_value: 800.0
+  recipient_name: Melaleuca Home for the Aged Incorporated
+  recipient_abn: '11358382701'
+  recipient_suburb: EAST DEVONPORT
+  recipient_postcode: '7310'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 51600.0
+revisions:
+- ga_version_id: GA224679-V1
+  ga_id: GA224679
+  publish_date: '2022-08-05'
+  value: 800.0
+  reason: Increase in funding
+- ga_version_id: GA224679-V2
+  ga_id: GA224679
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

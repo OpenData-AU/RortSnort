@@ -1,0 +1,41 @@
+award:
+  ga_id: GA265322
+  uuid: null
+  agency: Department of Social Services
+  program: 3AP1 Perpetrators
+  sub_program: 3AP The Perpetrator Support Innovation Fund
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Seed funding for new, innovative community based projects that identify
+    gaps in delivery of perpetrator services and trial of innovative solutions.
+  approval_date: '2022-03-25'
+  publish_date: '2022-08-15'
+  start_date: '2022-08-04'
+  end_date: '2023-06-30'
+  value: 66000.0
+  variation_value: 33000.0
+  recipient_name: Western Sydney Local Health District
+  recipient_abn: '48702394764'
+  recipient_suburb: NORTH PARRAMATTA
+  recipient_postcode: '2151'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 99000.0
+revisions:
+- ga_version_id: GA265322-V1
+  ga_id: GA265322
+  publish_date: '2023-02-10'
+  value: 66000.0
+  reason: Increase in funding
+- ga_version_id: GA265322-V2
+  ga_id: GA265322
+  publish_date: '2023-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA265322-V3
+  ga_id: GA265322
+  publish_date: '2024-05-20'
+  value: -33000.0
+  reason: Decrease in funding

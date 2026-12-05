@@ -1,0 +1,47 @@
+award:
+  ga_id: GA9019
+  uuid: null
+  agency: Department of Education
+  program: National Assessment Reform
+  sub_program: Online National Assessment Platform Maintenance
+  category: Education Support
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Provide funding for the costs of maintenance of the online national assessment
+    platform, developed by the recipient.
+  approval_date: '2018-06-21'
+  publish_date: '2018-07-11'
+  start_date: '2018-06-28'
+  end_date: '2021-08-31'
+  value: 11220000.0
+  variation_value: 12860980.0
+  recipient_name: Education Services Australia Limited
+  recipient_abn: '18007342421'
+  recipient_suburb: Melbourne
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 24080980.0
+revisions:
+- ga_version_id: GA9019-V1
+  ga_id: GA9019
+  publish_date: '2019-07-11'
+  value: -205260.0
+  reason: Reduction in total amount
+- ga_version_id: GA9019-V2
+  ga_id: GA9019
+  publish_date: '2020-08-25'
+  value: 106040.0
+  reason: Increase in funding
+- ga_version_id: GA9019-V3
+  ga_id: GA9019
+  publish_date: '2021-03-02'
+  value: 2420000.0
+  reason: Extension of time and additional funding
+- ga_version_id: GA9019-V4
+  ga_id: GA9019
+  publish_date: '2023-10-17'
+  value: 10540200.0
+  reason: Extension of Grant services to ensure ongoing delivery of NAPLAN, and to
+    support ESA to undertake NAPLAN Online Platform maintenance.

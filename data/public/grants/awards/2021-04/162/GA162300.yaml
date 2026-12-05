@@ -1,0 +1,41 @@
+award:
+  ga_id: GA162300
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Est Pest Animal and Weed Pipeline
+  sub_program: SFSE - Pest Animal and Weed Management
+  category: Rural Development
+  go_id: GO4210
+  selection_process: Open Competitive
+  purpose: To support development and implementation of new or improved control tools
+    or technologies for established pest animals and weeds.
+  approval_date: '2021-01-27'
+  publish_date: '2021-04-29'
+  start_date: '2021-04-28'
+  end_date: '2023-06-30'
+  value: 1529599.5
+  variation_value: 0.0
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1529599.5
+revisions:
+- ga_version_id: GA162300-V1
+  ga_id: GA162300
+  publish_date: '2023-03-16'
+  value: -275893.2
+  reason: Decrease in funding
+- ga_version_id: GA162300-V2
+  ga_id: GA162300
+  publish_date: '2023-05-01'
+  value: 275893.2
+  reason: Change to End Date
+- ga_version_id: GA162300-V3
+  ga_id: GA162300
+  publish_date: '2024-08-19'
+  value: null
+  reason: Change to End Date

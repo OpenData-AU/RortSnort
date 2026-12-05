@@ -1,0 +1,32 @@
+award:
+  ga_id: GA487389
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1167028.98
+  variation_value: 25584.21
+  recipient_name: Snowy Monaro Regional Council
+  recipient_abn: '72906802034'
+  recipient_suburb: COOMA
+  recipient_postcode: '2630'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1192613.19
+revisions:
+- ga_version_id: GA487389-V1
+  ga_id: GA487389
+  publish_date: '2026-02-04'
+  value: 25584.21
+  reason: Increase in funding

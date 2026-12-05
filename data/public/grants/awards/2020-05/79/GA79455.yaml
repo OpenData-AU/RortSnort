@@ -1,0 +1,35 @@
+award:
+  ga_id: GA79455
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Neurological Nurse Pilot
+  sub_program: Neurological Nurse Pilot
+  category: Public Health Services
+  go_id: GO2386
+  selection_process: Targeted or Restricted Competitive
+  purpose: Health Information Access & Counsel
+  approval_date: '2020-03-13'
+  publish_date: '2020-05-25'
+  start_date: '2020-05-20'
+  end_date: '2023-06-30'
+  value: 1051490.0
+  variation_value: 119680.0
+  recipient_name: HNECC Limited
+  recipient_abn: '51604341362'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1171170.0
+revisions:
+- ga_version_id: GA79455-V1
+  ga_id: GA79455
+  publish_date: '2022-11-10'
+  value: 119680.0
+  reason: Increase in funding
+- ga_version_id: GA79455-V2
+  ga_id: GA79455
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date

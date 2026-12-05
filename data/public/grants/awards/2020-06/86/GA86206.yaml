@@ -1,0 +1,40 @@
+award:
+  ga_id: GA86206
+  uuid: null
+  agency: Department of Social Services
+  program: National Plan
+  sub_program: National Plan to Reduce Violence against Women and their Children 2010-2022
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: National Plan to Reduce Violence against Women and their Children.
+  approval_date: '2020-04-22'
+  publish_date: '2020-06-25'
+  start_date: '2020-06-22'
+  end_date: '2021-06-30'
+  value: 2640000.0
+  variation_value: 330000.0
+  recipient_name: No to Violence
+  recipient_abn: '64524175321'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2970000.0
+revisions:
+- ga_version_id: GA86206-V1
+  ga_id: GA86206
+  publish_date: '2021-04-13'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA86206-V2
+  ga_id: GA86206
+  publish_date: '2021-05-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA86206-V3
+  ga_id: GA86206
+  publish_date: '2022-03-04'
+  value: 330000.0
+  reason: Increase in funding

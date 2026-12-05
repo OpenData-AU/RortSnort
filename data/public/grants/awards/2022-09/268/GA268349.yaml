@@ -1,0 +1,46 @@
+award:
+  ga_id: GA268349
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: 'Deep Pattern Mining for Brain Graph Analysis: A Data Mining Perspective'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4564
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project brings together experts in the fields of data mining and cognitive
+    neuroscience. This project aims to develop new data analytics tools, algorithms,
+    and models to combine complex multi-source neuroimage brain data and non-imaging
+    data, to explore the interplays among these different data structures and identify
+    novel functional patterns from complex brain graph structures. The research undertaken
+    in this project expects to provide practical data analysis approaches and establish
+    the theoretical foundations for data mining with multiple sources of brain data.
+  approval_date: '2022-09-26'
+  publish_date: '2022-09-28'
+  start_date: '2022-09-26'
+  end_date: '2025-06-30'
+  value: 351667.0
+  variation_value: null
+  recipient_name: Macquarie University
+  recipient_abn: '90952801237'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2113
+  total_value: null
+revisions:
+- ga_version_id: GA268349-V1
+  ga_id: GA268349
+  publish_date: '2023-03-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA268349-V2
+  ga_id: GA268349
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA268349-V3
+  ga_id: GA268349
+  publish_date: '2026-01-20'
+  value: null
+  reason: Variation to Grant

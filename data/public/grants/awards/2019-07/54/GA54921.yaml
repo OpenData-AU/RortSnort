@@ -1,0 +1,73 @@
+award:
+  ga_id: GA54921
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 4242.3
+  variation_value: 26926.24
+  recipient_name: Mentis Assist Limited
+  recipient_abn: '26026044692'
+  recipient_suburb: MORNINGTON
+  recipient_postcode: '3931'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 31168.54
+revisions:
+- ga_version_id: GA54921-V1
+  ga_id: GA54921
+  publish_date: '2019-11-18'
+  value: 63.64
+  reason: Increase in funding
+- ga_version_id: GA54921-V2
+  ga_id: GA54921
+  publish_date: '2020-02-07'
+  value: 8815.36
+  reason: Increase in funding
+- ga_version_id: GA54921-V3
+  ga_id: GA54921
+  publish_date: '2020-04-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54921-V4
+  ga_id: GA54921
+  publish_date: '2020-10-23'
+  value: 807.85
+  reason: Increase in funding
+- ga_version_id: GA54921-V5
+  ga_id: GA54921
+  publish_date: '2022-03-15'
+  value: 5331.47
+  reason: Increase in funding
+- ga_version_id: GA54921-V6
+  ga_id: GA54921
+  publish_date: '2022-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54921-V7
+  ga_id: GA54921
+  publish_date: '2023-02-10'
+  value: 5851.56
+  reason: Increase in funding
+- ga_version_id: GA54921-V8
+  ga_id: GA54921
+  publish_date: '2023-03-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54921-V9
+  ga_id: GA54921
+  publish_date: '2024-06-03'
+  value: 6056.36
+  reason: Change to End Date

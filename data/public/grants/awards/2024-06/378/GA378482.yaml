@@ -1,0 +1,30 @@
+award:
+  ga_id: GA378482
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Child and Schools Mental Health
+  sub_program: Child and Schools Mental Health
+  category: Mental Health
+  go_id: GO6861
+  selection_process: Closed Non-Competitive
+  purpose: Child and Schools Mental Health
+  approval_date: '2024-04-17'
+  publish_date: '2024-06-03'
+  start_date: '2024-06-01'
+  end_date: '2027-06-30'
+  value: 6000000.0
+  variation_value: -3000000.0
+  recipient_name: Royal Childrens Hospital Good Friday Appeal
+  recipient_abn: '69084797965'
+  recipient_suburb: SOUTHBANK
+  recipient_postcode: '3006'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3000000.0
+revisions:
+- ga_version_id: GA378482-V1
+  ga_id: GA378482
+  publish_date: '2025-03-19'
+  value: -3000000.0
+  reason: Decrease in funding

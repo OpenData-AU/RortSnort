@@ -1,0 +1,31 @@
+award:
+  ga_id: GA505269
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-08-04'
+  publish_date: '2025-09-05'
+  start_date: '2025-09-01'
+  end_date: '2026-11-30'
+  value: 191186.29
+  variation_value: 7342.96
+  recipient_name: Happy Days Preschool Proprietary Limited
+  recipient_abn: '62050098149'
+  recipient_suburb: Coffs Harbour
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 198529.25
+revisions:
+- ga_version_id: GA505269-V1
+  ga_id: GA505269
+  publish_date: '2026-07-29'
+  value: 7342.96
+  reason: Updates to Maximum Cap values

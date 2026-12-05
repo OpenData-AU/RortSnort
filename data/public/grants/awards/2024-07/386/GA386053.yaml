@@ -1,0 +1,33 @@
+award:
+  ga_id: GA386053
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Comprehensive Primary Health Care
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: GO8114
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2024-05-10'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2028-06-30'
+  value: 15531409.48
+  variation_value: 31766005.44
+  recipient_name: Mamu Health Service Limited
+  recipient_abn: '68011074347'
+  recipient_suburb: INNISFAIL
+  recipient_postcode: '4860'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47297414.92
+revisions:
+- ga_version_id: GA386053-V1
+  ga_id: GA386053
+  publish_date: '2026-08-05'
+  value: 31766005.44
+  reason: Change to End Date

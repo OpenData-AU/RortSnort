@@ -1,0 +1,35 @@
+award:
+  ga_id: GA51895
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug CHHP Projects
+  sub_program: Alcohol and Other Drug CHHP Projects
+  category: Addiction and Substance Abuse
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Alcohol and Other Drug CHHP Projects
+  approval_date: '2019-06-11'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-21'
+  end_date: '2024-09-01'
+  value: 4290000.0
+  variation_value: -2200000.0
+  recipient_name: Ozcare
+  recipient_abn: '58072422925'
+  recipient_suburb: KANGAROO POINT
+  recipient_postcode: '4169'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2090000.0
+revisions:
+- ga_version_id: GA51895-V1
+  ga_id: GA51895
+  publish_date: '2020-11-24'
+  value: -2200000.0
+  reason: Decrease in funding
+- ga_version_id: GA51895-V2
+  ga_id: GA51895
+  publish_date: '2020-11-24'
+  value: null
+  reason: Change to End Date

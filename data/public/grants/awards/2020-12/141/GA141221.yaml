@@ -1,0 +1,49 @@
+award:
+  ga_id: GA141221
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: The Life And Death Of Plant Genes
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3074
+  selection_process: Targeted or Restricted Competitive
+  purpose: My recent work has demonstrated that in contrast to animal genes, many
+    plant genes show presence/absence variation within a species, with associated
+    trait variation. In this project, I will explore models of gene birth and death
+    by comparing genomes of Brassicaceae, including the model Arabidopsis and Brassica
+    crop species. By comparing many genomes I will learn how new genes were born.
+    I will build models that predict the likelihood of gene loss based on a gene’s
+    physical environment, function, and expression.  The project will build on our
+    understanding of plant genetic diversity. Expected outcomes of this research include
+    the identification of key genomic elements in gene birth and loss and support
+    strategies to improve plant cultivars.
+  approval_date: '2020-12-01'
+  publish_date: '2020-12-08'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 448365.0
+  variation_value: null
+  recipient_name: The University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: NEDLANDS
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6009
+  total_value: null
+revisions:
+- ga_version_id: GA141221-V1
+  ga_id: GA141221
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141221-V2
+  ga_id: GA141221
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141221-V3
+  ga_id: GA141221
+  publish_date: '2022-10-05'
+  value: null
+  reason: Variation to Grant

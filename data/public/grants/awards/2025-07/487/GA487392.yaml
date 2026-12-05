@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487392
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 5057137.25
+  variation_value: 183283.52
+  recipient_name: Randwick Waverley Community Transport Group Limited
+  recipient_abn: '98106197647'
+  recipient_suburb: LITTLE BAY
+  recipient_postcode: '2036'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5240420.77
+revisions:
+- ga_version_id: GA487392-V1
+  ga_id: GA487392
+  publish_date: '2026-01-29'
+  value: 110865.23
+  reason: Increase in funding
+- ga_version_id: GA487392-V2
+  ga_id: GA487392
+  publish_date: '2026-11-27'
+  value: 72418.29
+  reason: Increase in funding

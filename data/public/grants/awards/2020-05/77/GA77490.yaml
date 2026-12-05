@@ -1,0 +1,59 @@
+award:
+  ga_id: GA77490
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-04-21'
+  publish_date: '2020-05-11'
+  start_date: '2020-04-28'
+  end_date: '2020-09-30'
+  value: 4400000.0
+  variation_value: 6120431.7299999995
+  recipient_name: Alliance Airlines Pty Limited
+  recipient_abn: '81107165980'
+  recipient_suburb: Eagle Farm
+  recipient_postcode: '4009'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10520431.73
+revisions:
+- ga_version_id: GA77490-V1
+  ga_id: GA77490
+  publish_date: '2020-09-22'
+  value: null
+  reason: Extension to end date
+- ga_version_id: GA77490-V2
+  ga_id: GA77490
+  publish_date: '2020-11-23'
+  value: 3820000.0
+  reason: Increase in total grant value
+- ga_version_id: GA77490-V3
+  ga_id: GA77490
+  publish_date: '2021-01-04'
+  value: 315438.77
+  reason: Increase to value.
+- ga_version_id: GA77490-V4
+  ga_id: GA77490
+  publish_date: '2021-03-03'
+  value: 1989357.13
+  reason: Increase to value and amend end date.
+- ga_version_id: GA77490-V5
+  ga_id: GA77490
+  publish_date: '2021-07-28'
+  value: -4364.17
+  reason: Extend end date, reduction in value

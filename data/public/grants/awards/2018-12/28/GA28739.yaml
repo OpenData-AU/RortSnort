@@ -1,0 +1,53 @@
+award:
+  ga_id: GA28739
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Self-coherent detection for data centre
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to explore the architecture of terabit data transport
+    using self-coherent detection that addresses the tight constraints of power, space
+    and cost in data centres. The project expects to create new knowledge in coherent
+    detection based on optical equalisation rather than conventional power-hungry
+    electronic equalisation. Expected outcomes of this project include advanced architecture
+    of polarisation effect equalisers and all-optical equalisation algorithms as well
+    as enhanced international collaboration with top experts in optical communications.
+    The outcomes will contribute to maintaining Australia’s high reputation in the
+    ICT arena.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 405000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA28739-V1
+  ga_id: GA28739
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28739-V2
+  ga_id: GA28739
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28739-V3
+  ga_id: GA28739
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28739-V4
+  ga_id: GA28739
+  publish_date: '2023-05-09'
+  value: null
+  reason: Variation to Grant

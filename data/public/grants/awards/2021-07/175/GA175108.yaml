@@ -1,0 +1,32 @@
+award:
+  ga_id: GA175108
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Supporting Veteran Owned Business
+  sub_program: Supporting Veteran Owned Business
+  category: Veterans
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The aim of SVOB is to deliver self-employment related programs and/or services
+    to assist veterans and veterans? families consider self-employment as a career
+    pathway and effectively transition into self-employment and compete in the marketplace.
+  approval_date: '2021-04-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2024-06-30'
+  value: 414000.0
+  variation_value: 300000.0
+  recipient_name: The Prince's Trust Australia Limited
+  recipient_abn: '73161872993'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 714000.0
+revisions:
+- ga_version_id: GA175108-V1
+  ga_id: GA175108
+  publish_date: '2025-10-03'
+  value: 300000.0
+  reason: Change to End Date

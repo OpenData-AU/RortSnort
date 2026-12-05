@@ -1,0 +1,35 @@
+award:
+  ga_id: GA35932
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: More Support Regional Rural & Remote
+  sub_program: More Support Regional Rural & Remote
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: More Support Regional Rural & Remote
+  approval_date: '2018-12-11'
+  publish_date: '2019-03-18'
+  start_date: '2019-03-04'
+  end_date: '2020-06-30'
+  value: 500000.0
+  variation_value: -65000.0
+  recipient_name: Roper Gulf Regional Council
+  recipient_abn: '94746956090'
+  recipient_suburb: KATHERINE EAST
+  recipient_postcode: 0850
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 435000.0
+revisions:
+- ga_version_id: GA35932-V1
+  ga_id: GA35932
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA35932-V2
+  ga_id: GA35932
+  publish_date: '2021-06-18'
+  value: -65000.0
+  reason: Decrease in funding

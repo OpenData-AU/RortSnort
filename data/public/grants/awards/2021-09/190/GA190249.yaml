@@ -1,0 +1,30 @@
+award:
+  ga_id: GA190249
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: FIBA Women's Basketball World Cup 2022
+  sub_program: FIBA Women's Basketball World Cup 2022
+  category: Recreation and Sport
+  go_id: GO4969
+  selection_process: One-off/Ad hoc
+  purpose: FIBA Women's Basketball World Cup 2022
+  approval_date: '2021-08-11'
+  publish_date: '2021-09-28'
+  start_date: '2021-09-27'
+  end_date: '2022-12-31'
+  value: 5500000.0
+  variation_value: null
+  recipient_name: BA Limited
+  recipient_abn: '57072484998'
+  recipient_suburb: WANTIRNA SOUTH
+  recipient_postcode: '3152'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA190249-V1
+  ga_id: GA190249
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date

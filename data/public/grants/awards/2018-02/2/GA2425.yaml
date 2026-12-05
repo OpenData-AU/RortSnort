@@ -1,0 +1,43 @@
+award:
+  ga_id: GA2425
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Fluorescent sensing of the intracellular redox environment
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop chemical approaches to measure the redox environment
+    of living cells. Oxidation and reduction (redox) reactions are crucial for cellular
+    health and disease and the redox status of cells is known to affect their response
+    to external stress, but surprisingly there remains no way of efficiently and accurately
+    determining cellular redox environments. In this project, new fluorescent redox
+    sensors will be designed and incorporated into assays that enable high-throughput
+    analysis of cell types. These fundamental chemical and biochemical studies could
+    provide the basis of future research into how redox environment can be used as
+    a predictor for disease and therapeutic outcomes.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 362045.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA2425-V1
+  ga_id: GA2425
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2425-V2
+  ga_id: GA2425
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

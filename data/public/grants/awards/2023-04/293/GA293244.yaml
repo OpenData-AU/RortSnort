@@ -1,0 +1,30 @@
+award:
+  ga_id: GA293244
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Prim Care Respiratory Clinics
+  sub_program: COVID-19 Prim Care Respiratory Clinics
+  category: Health Promotion and Prevention Programs
+  go_id: GO5423
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Prim Care Respiratory Clinics
+  approval_date: '2023-01-09'
+  publish_date: '2023-04-04'
+  start_date: '2023-04-01'
+  end_date: '2024-06-30'
+  value: 33016500.0
+  variation_value: null
+  recipient_name: National Aboriginal Community Controlled Health Organisation
+  recipient_abn: '89078949710'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA293244-V1
+  ga_id: GA293244
+  publish_date: '2024-03-28'
+  value: null
+  reason: Change to End Date

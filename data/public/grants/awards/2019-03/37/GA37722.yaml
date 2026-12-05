@@ -1,0 +1,50 @@
+award:
+  ga_id: GA37722
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: GO663
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-03-29'
+  start_date: '2019-03-02'
+  end_date: '2021-06-30'
+  value: 60060.0
+  variation_value: 36295.39
+  recipient_name: Integratedliving Australia Ltd
+  recipient_abn: '95130530844'
+  recipient_suburb: MUSWELLBROOK
+  recipient_postcode: '2333'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 96355.39
+revisions:
+- ga_version_id: GA37722-V1
+  ga_id: GA37722
+  publish_date: '2020-08-26'
+  value: 12012.0
+  reason: Increase in funding
+- ga_version_id: GA37722-V2
+  ga_id: GA37722
+  publish_date: '2021-04-12'
+  value: 24283.39
+  reason: Increase in funding
+- ga_version_id: GA37722-V3
+  ga_id: GA37722
+  publish_date: '2021-05-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA37722-V4
+  ga_id: GA37722
+  publish_date: '2022-05-03'
+  value: 28875.0
+  reason: Increase in funding
+- ga_version_id: GA37722-V5
+  ga_id: GA37722
+  publish_date: '2022-09-09'
+  value: -28875.0
+  reason: Decrease in funding

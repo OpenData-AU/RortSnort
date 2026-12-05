@@ -1,0 +1,65 @@
+award:
+  ga_id: GA55556
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 104384.21
+  variation_value: 818743.38
+  recipient_name: Anglican Aged Care Services Group
+  recipient_abn: '60082451992'
+  recipient_suburb: HAWTHORN EAST
+  recipient_postcode: '3123'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 923127.59
+revisions:
+- ga_version_id: GA55556-V1
+  ga_id: GA55556
+  publish_date: '2019-11-18'
+  value: 1565.77
+  reason: Increase in funding
+- ga_version_id: GA55556-V2
+  ga_id: GA55556
+  publish_date: '2020-04-20'
+  value: 216906.61
+  reason: Increase in funding
+- ga_version_id: GA55556-V3
+  ga_id: GA55556
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55556-V4
+  ga_id: GA55556
+  publish_date: '2022-05-24'
+  value: 195310.8
+  reason: Increase in funding
+- ga_version_id: GA55556-V5
+  ga_id: GA55556
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55556-V6
+  ga_id: GA55556
+  publish_date: '2023-06-13'
+  value: 205076.34
+  reason: Increase in funding
+- ga_version_id: GA55556-V7
+  ga_id: GA55556
+  publish_date: '2023-08-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55556-V8
+  ga_id: GA55556
+  publish_date: '2024-09-15'
+  value: 199883.86
+  reason: Change to End Date

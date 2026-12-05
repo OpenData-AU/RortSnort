@@ -1,0 +1,35 @@
+award:
+  ga_id: GA55741
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Wide Projects
+  sub_program: National Wide Projects
+  category: Addiction and Substance Abuse
+  go_id: GO2078
+  selection_process: Closed Non-Competitive
+  purpose: National Wide Projects
+  approval_date: '2019-03-25'
+  publish_date: '2019-07-12'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 2003799.15
+  variation_value: 971090.5
+  recipient_name: Eastern Health
+  recipient_abn: '68223819017'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2974889.65
+revisions:
+- ga_version_id: GA55741-V1
+  ga_id: GA55741
+  publish_date: '2021-09-09'
+  value: 971090.5
+  reason: Increase in funding
+- ga_version_id: GA55741-V2
+  ga_id: GA55741
+  publish_date: '2021-12-24'
+  value: null
+  reason: Change to End Date

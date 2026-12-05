@@ -1,0 +1,40 @@
+award:
+  ga_id: GA174975
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 45214.31
+  variation_value: 22607.16
+  recipient_name: Ozcare
+  recipient_abn: '58072422925'
+  recipient_suburb: KANGAROO POINT
+  recipient_postcode: '4169'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 67821.47
+revisions:
+- ga_version_id: GA174975-V1
+  ga_id: GA174975
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174975-V2
+  ga_id: GA174975
+  publish_date: '2022-10-19'
+  value: 22607.16
+  reason: Increase in funding
+- ga_version_id: GA174975-V3
+  ga_id: GA174975
+  publish_date: '2023-01-15'
+  value: null
+  reason: Change to End Date

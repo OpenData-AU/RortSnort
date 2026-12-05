@@ -1,0 +1,42 @@
+award:
+  ga_id: GA304773
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Womens Recovery Trauma Centre
+  sub_program: Women's Recovery Trauma Centre
+  category: Mental Health
+  go_id: GO6145
+  selection_process: Closed Non-Competitive
+  purpose: Strengething health system responses and trauma-informed recovery care
+    for survivors of family, domestic and sexual violence (Illawarra Women's Health
+    Centre)
+  approval_date: '2023-03-23'
+  publish_date: '2023-05-31'
+  start_date: '2023-05-25'
+  end_date: '2027-06-30'
+  value: 27500000.0
+  variation_value: -120493.01000000001
+  recipient_name: Illawarra Womens Health Centre
+  recipient_abn: '57253131534'
+  recipient_suburb: WARILLA
+  recipient_postcode: '2528'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27379506.99
+revisions:
+- ga_version_id: GA304773-V1
+  ga_id: GA304773
+  publish_date: '2024-05-23'
+  value: 294246.39
+  reason: Increase in funding
+- ga_version_id: GA304773-V2
+  ga_id: GA304773
+  publish_date: '2024-09-20'
+  value: -825000.0
+  reason: Decrease in funding
+- ga_version_id: GA304773-V3
+  ga_id: GA304773
+  publish_date: '2025-06-05'
+  value: 410260.6
+  reason: Increase in funding

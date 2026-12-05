@@ -1,0 +1,40 @@
+award:
+  ga_id: GA143306
+  uuid: null
+  agency: Department of Education
+  program: National Collaborative Research Infrastructure Strategy
+  sub_program: National Collaborative Research Infrastructure Strategy (NCIRS) - BPA
+    project.
+  category: Higher Education
+  go_id: GO1337
+  selection_process: Closed Non-Competitive
+  purpose: National Collaborative Research Infrastructure Strategy (NCIRS) - Bioplatforms
+    Australia (BPA) project - supports research in genomics, proteomics, metabolomics
+    and bioinformatics.
+  approval_date: '2018-06-07'
+  publish_date: '2020-12-21'
+  start_date: '2018-06-13'
+  end_date: '2023-12-31'
+  value: 122424123.8
+  variation_value: 26677061.39
+  recipient_name: Bioplatforms Australia Limited
+  recipient_abn: '40125905599'
+  recipient_suburb: Macquarie University
+  recipient_postcode: '2109'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2109
+  total_value: 149101185.19
+revisions:
+- ga_version_id: GA143306-V1
+  ga_id: GA143306
+  publish_date: '2021-02-22'
+  value: 1672000.0
+  reason: National Collaborative Research Infrastructure Strategy (NCRIS) - BPA project
+    - contingency reserve additional funding.
+- ga_version_id: GA143306-V2
+  ga_id: GA143306
+  publish_date: '2021-11-03'
+  value: 25005061.39
+  reason: National Collaborative Research Infrastructure Strategy (NCRIS) BPA project
+    RIIP 2020 addition funding.

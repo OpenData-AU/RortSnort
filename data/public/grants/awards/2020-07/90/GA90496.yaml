@@ -1,0 +1,37 @@
+award:
+  ga_id: GA90496
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Workforce Access
+  sub_program: Health Workforce Access
+  category: Public Health Services
+  go_id: GO3423
+  selection_process: Targeted or Restricted Competitive
+  purpose: The objective of the Rural Health Workforce Support Activity is to contribute
+    to addressing health workforce shortages and maldistribution in regional, rural
+    and remote Australia.
+  approval_date: '2020-05-15'
+  publish_date: '2020-07-03'
+  start_date: '2020-07-01'
+  end_date: '2021-06-30'
+  value: 696986.4
+  variation_value: 180559.5
+  recipient_name: General Practice Workforce Inc
+  recipient_abn: '33922612254'
+  recipient_suburb: LAUNCESTON
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 877545.9
+revisions:
+- ga_version_id: GA90496-V1
+  ga_id: GA90496
+  publish_date: '2021-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90496-V2
+  ga_id: GA90496
+  publish_date: '2021-07-05'
+  value: 180559.5
+  reason: Increase in funding

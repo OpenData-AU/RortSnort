@@ -1,0 +1,46 @@
+award:
+  ga_id: GA73539
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2020-03-13'
+  publish_date: '2020-04-06'
+  start_date: '2020-04-01'
+  end_date: '2020-06-30'
+  value: 2033.63
+  variation_value: 4168.93
+  recipient_name: Carers and Disability Link Incorporated
+  recipient_abn: '35139389561'
+  recipient_suburb: NURIOOTPA
+  recipient_postcode: '5355'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6202.56
+revisions:
+- ga_version_id: GA73539-V1
+  ga_id: GA73539
+  publish_date: '2020-04-23'
+  value: 8337.86
+  reason: Increase in funding
+- ga_version_id: GA73539-V2
+  ga_id: GA73539
+  publish_date: '2020-05-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA73539-V3
+  ga_id: GA73539
+  publish_date: '2020-12-16'
+  value: -4168.93
+  reason: Decrease in funding
+- ga_version_id: GA73539-V4
+  ga_id: GA73539
+  publish_date: '2020-12-18'
+  value: null
+  reason: Change to End Date

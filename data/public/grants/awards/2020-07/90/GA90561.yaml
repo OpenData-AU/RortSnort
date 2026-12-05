@@ -1,0 +1,45 @@
+award:
+  ga_id: GA90561
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Fetal Alcohol Spectrum Disorder
+  sub_program: Fetal Alcohol Spectrum Disorder
+  category: Addiction and Substance Abuse
+  go_id: GO2535
+  selection_process: Targeted or Restricted Competitive
+  purpose: Fetal Alcohol Spectrum Disorder
+  approval_date: '2020-03-20'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-19'
+  end_date: '2023-09-30'
+  value: 440000.0
+  variation_value: 553300.0
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: CAMPERDOWN
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 993300.0
+revisions:
+- ga_version_id: GA90561-V1
+  ga_id: GA90561
+  publish_date: '2021-06-15'
+  value: 275000.0
+  reason: Increase in funding
+- ga_version_id: GA90561-V2
+  ga_id: GA90561
+  publish_date: '2021-08-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90561-V3
+  ga_id: GA90561
+  publish_date: '2025-11-21'
+  value: 137500.0
+  reason: Change to End Date
+- ga_version_id: GA90561-V4
+  ga_id: GA90561
+  publish_date: '2026-05-27'
+  value: 140800.0
+  reason: Change to End Date

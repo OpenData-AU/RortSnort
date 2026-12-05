@@ -1,0 +1,32 @@
+award:
+  ga_id: GA250918
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-05-27'
+  publish_date: '2022-06-22'
+  start_date: '2022-05-27'
+  end_date: '2025-08-30'
+  value: 9982.5
+  variation_value: -907.5
+  recipient_name: Pacific Whale Foundation Eco Adventures Australia Pty Ltd
+  recipient_abn: '74151638194'
+  recipient_suburb: Urangan
+  recipient_postcode: '4655'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4655
+  total_value: 9075.0
+revisions:
+- ga_version_id: GA250918-V1
+  ga_id: GA250918
+  publish_date: '2022-08-11'
+  value: -907.5
+  reason: Remove GST from Grant Value

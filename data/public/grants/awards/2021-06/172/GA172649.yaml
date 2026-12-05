@@ -1,0 +1,37 @@
+award:
+  ga_id: GA172649
+  uuid: null
+  agency: Cancer Australia
+  program: 2020 Priority-driven Collaborative Cancer Research Scheme
+  sub_program: Comprehensively identifying causal risk factors for breast cancer with
+    applications of contemporary causation assessment methods to inform prevention
+    and risk prediction
+  category: Cancer
+  go_id: GO3751
+  selection_process: Targeted or Restricted Competitive
+  purpose: This research project aims to find which risk factors that actually cause
+    breast cancer using modern techniques for assessing causation, in order to discover
+    how breast cancer might be prevented. This research project will develop comprehensive
+    risk prediction models that combine causal risk factors with genetic markers,
+    to provide accurate personalised breast cancer risk prediction for millions of
+    women.
+  approval_date: '2021-05-28'
+  publish_date: '2021-06-21'
+  start_date: '2021-06-30'
+  end_date: '2022-06-29'
+  value: 99849.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: Carlton
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3053
+  total_value: null
+revisions:
+- ga_version_id: GA172649-V1
+  ga_id: GA172649
+  publish_date: '2022-08-22'
+  value: null
+  reason: COVID-19-related delays

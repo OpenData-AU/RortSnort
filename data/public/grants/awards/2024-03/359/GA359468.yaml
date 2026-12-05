@@ -1,0 +1,37 @@
+award:
+  ga_id: GA359468
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Investment in Rural Medical Training
+  sub_program: Increasing rural medical schools and Commonwealth supported medical
+    places
+  category: Health Promotion and Prevention Programs
+  go_id: GO6321
+  selection_process: Targeted or Restricted Competitive
+  purpose: Funding for the establishment of up to eight additional rural medical school
+    campuses to support an increase in rural medical Commonwealth supported places
+  approval_date: '2023-10-17'
+  publish_date: '2024-03-17'
+  start_date: '2024-03-06'
+  end_date: '2026-06-30'
+  value: 6195000.0
+  variation_value: 153916.0
+  recipient_name: Flinders University
+  recipient_abn: '65542596200'
+  recipient_suburb: BEDFORD PARK
+  recipient_postcode: '5042'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6348916.0
+revisions:
+- ga_version_id: GA359468-V1
+  ga_id: GA359468
+  publish_date: '2026-02-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA359468-V2
+  ga_id: GA359468
+  publish_date: '2026-05-27'
+  value: 153916.0
+  reason: Increase in funding

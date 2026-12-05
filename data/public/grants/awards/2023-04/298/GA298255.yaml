@@ -1,0 +1,30 @@
+award:
+  ga_id: GA298255
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Stillbirth Action Plan
+  sub_program: Stillbirth Action Plan
+  category: Reproductive Health
+  go_id: GO6066
+  selection_process: Closed Non-Competitive
+  purpose: Access to Allied Health for Aged Care
+  approval_date: '2023-03-20'
+  publish_date: '2023-04-28'
+  start_date: '2023-04-21'
+  end_date: '2025-06-30'
+  value: 364100.0
+  variation_value: 138600.0
+  recipient_name: The Royal College of Pathologists of Australasia
+  recipient_abn: '52000173231'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 502700.0
+revisions:
+- ga_version_id: GA298255-V1
+  ga_id: GA298255
+  publish_date: '2025-06-26'
+  value: 138600.0
+  reason: Change to End Date

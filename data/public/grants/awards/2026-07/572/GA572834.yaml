@@ -1,0 +1,35 @@
+award:
+  ga_id: GA572834
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-23'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 46563421.04
+  variation_value: 1255977.0699999998
+  recipient_name: Endeavour Foundation Limited
+  recipient_abn: '80009670704'
+  recipient_suburb: CANNON HILL
+  recipient_postcode: '4170'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47819398.11
+revisions:
+- ga_version_id: GA572834-V1
+  ga_id: GA572834
+  publish_date: '2026-09-02'
+  value: 2076453.19
+  reason: Increase in funding
+- ga_version_id: GA572834-V2
+  ga_id: GA572834
+  publish_date: '2026-09-10'
+  value: -820476.12
+  reason: Decrease in funding

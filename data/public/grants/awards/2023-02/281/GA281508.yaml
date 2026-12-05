@@ -1,0 +1,43 @@
+award:
+  ga_id: GA281508
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Computational modelling of nanofluids for industrial applications
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: The use of nanoparticles in heat transfer fluids, then known as nanofluids,
+    increases their specific heat and thermal conductivity. Recent experimental works
+    highlight that anomalous transport phenomena are evident in nanofluids that cannot
+    be adequately described by classical conservation laws. We will extend these conservation
+    laws to incorporate fractional operators to capture the fluid memory effects and
+    the impact of particle clustering. Computational modelling and experimental investigations
+    will be undertaken to identify the heat transfer mechanisms of various nanofluids.
+    The outcomes of the work will increase knowledge on nanofluids and offer a significant
+    opportunity to improve the efficiency of many thermal engineering systems.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 373000.0
+  variation_value: null
+  recipient_name: Queensland University of Technology
+  recipient_abn: '83791724622'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: null
+revisions:
+- ga_version_id: GA281508-V1
+  ga_id: GA281508
+  publish_date: '2026-05-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281508-V2
+  ga_id: GA281508
+  publish_date: '2026-11-17'
+  value: null
+  reason: Variation to Grant

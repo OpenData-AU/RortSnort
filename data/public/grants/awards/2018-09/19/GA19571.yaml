@@ -1,0 +1,35 @@
+award:
+  ga_id: GA19571
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health National Jobs Creation Package
+  sub_program: National Jobs Creation Package
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Open Competitive
+  purpose: National Jobs Creation Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 292315.92
+  variation_value: 296408.34
+  recipient_name: Hope Vale Aboriginal Shire Council
+  recipient_abn: '46485582013'
+  recipient_suburb: HOPE VALE
+  recipient_postcode: '4895'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 588724.26
+revisions:
+- ga_version_id: GA19571-V1
+  ga_id: GA19571
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA19571-V2
+  ga_id: GA19571
+  publish_date: '2020-08-26'
+  value: 296408.34
+  reason: Change to End Date

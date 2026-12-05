@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16916
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian General Practice Training Program - Research
+  sub_program: Australian General Practice
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Australian General Practice Training Program - Research
+  approval_date: '2018-05-31'
+  publish_date: '2018-07-26'
+  start_date: '2018-06-27'
+  end_date: '2022-06-30'
+  value: 2460589.99
+  variation_value: -528193.12
+  recipient_name: Australian College of Rural and Remote Medicine
+  recipient_abn: '12078081848'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1932396.87
+revisions:
+- ga_version_id: GA16916-V1
+  ga_id: GA16916
+  publish_date: '2019-06-20'
+  value: -528193.12
+  reason: Decrease in funding
+- ga_version_id: GA16916-V2
+  ga_id: GA16916
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

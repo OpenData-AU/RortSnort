@@ -1,0 +1,38 @@
+award:
+  ga_id: GA13826
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 362765.7
+  variation_value: 55620.06
+  recipient_name: City of Holdfast Bay
+  recipient_abn: '62551270492'
+  recipient_suburb: BRIGHTON
+  recipient_postcode: '5048'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 418385.76
+revisions:
+- ga_version_id: GA13826-V1
+  ga_id: GA13826
+  publish_date: '2019-03-19'
+  value: 5441.48
+  reason: Increase in funding
+- ga_version_id: GA13826-V2
+  ga_id: GA13826
+  publish_date: '2020-08-26'
+  value: 50178.58
+  reason: Change to End Date

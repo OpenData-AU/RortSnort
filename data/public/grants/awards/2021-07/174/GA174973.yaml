@@ -1,0 +1,55 @@
+award:
+  ga_id: GA174973
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 105101.61
+  variation_value: 56630.689999999995
+  recipient_name: Peace Lutheran Church Gatton T/as Anuha
+  recipient_abn: '31545166079'
+  recipient_suburb: GATTON
+  recipient_postcode: '4343'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 161732.3
+revisions:
+- ga_version_id: GA174973-V1
+  ga_id: GA174973
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174973-V2
+  ga_id: GA174973
+  publish_date: '2022-08-15'
+  value: 748.86
+  reason: Increase in funding
+- ga_version_id: GA174973-V3
+  ga_id: GA174973
+  publish_date: '2022-10-19'
+  value: 55005.59
+  reason: Increase in funding
+- ga_version_id: GA174973-V4
+  ga_id: GA174973
+  publish_date: '2022-10-28'
+  value: -25.83
+  reason: Decrease in funding
+- ga_version_id: GA174973-V5
+  ga_id: GA174973
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174973-V6
+  ga_id: GA174973
+  publish_date: '2023-07-31'
+  value: 902.07
+  reason: Increase in funding

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA53412
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian Nurse Family Partnership Programme (ANFPP)
+  sub_program: Australian Nurse Family Partnership Programme (ANFPP)
+  category: Indigenous Health
+  go_id: GO5421
+  selection_process: Closed Non-Competitive
+  purpose: Health at Home Plus
+  approval_date: '2019-03-26'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 3539817.01
+  variation_value: 4977734.23
+  recipient_name: Wuchopperen Health Service Limited
+  recipient_abn: '15010112580'
+  recipient_suburb: MANOORA
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8517551.24
+revisions:
+- ga_version_id: GA53412-V1
+  ga_id: GA53412
+  publish_date: '2022-03-15'
+  value: 3683307.03
+  reason: Increase in funding
+- ga_version_id: GA53412-V2
+  ga_id: GA53412
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53412-V3
+  ga_id: GA53412
+  publish_date: '2025-06-26'
+  value: 5293523.4
+  reason: Change to End Date
+- ga_version_id: GA53412-V4
+  ga_id: GA53412
+  publish_date: '2026-04-14'
+  value: -3999096.2
+  reason: Decrease in funding

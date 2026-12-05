@@ -1,0 +1,31 @@
+award:
+  ga_id: GA305134
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Support Informal Carers - DBMAS
+  sub_program: RC Support Informal Carers - DBMAS
+  category: Aged Care
+  go_id: GO5835
+  selection_process: Open Competitive
+  purpose: Royal Commission - Home Care - Support Informal Carers - Dementia Behaviour
+    Management Advisory Service (DBMAS)
+  approval_date: '2023-03-21'
+  publish_date: '2023-05-31'
+  start_date: '2023-05-29'
+  end_date: '2026-06-30'
+  value: 674850.0
+  variation_value: 7092.09
+  recipient_name: CASS Care Limited
+  recipient_abn: '74099853755'
+  recipient_suburb: CAMPSIE
+  recipient_postcode: '2194'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 681942.09
+revisions:
+- ga_version_id: GA305134-V1
+  ga_id: GA305134
+  publish_date: '2024-03-28'
+  value: 7092.09
+  reason: Increase in funding

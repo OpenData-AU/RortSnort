@@ -1,0 +1,49 @@
+award:
+  ga_id: GA28446
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Superconducting hybrid quantum technologies
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO896
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to extend the density and coherence of qubits stored
+    in superconducting-based quantum processors, by exploring the concept of hybrid
+    quantum systems. Quantum computers are expected to impact a diverse range of sectors,
+    from medicine to national security. This project seeks to develop an enabling
+    technology, a memory, for scaling a quantum computer constructed from superconducting
+    circuits, such as those being developed in commercial laboratories. Such scaling
+    would improve the capacity of these processors to tackle complex problems. The
+    quantum technology developed in this project will have immediate application in
+    transforming a widely-used technique for studying the nanoscale structure of biomolecules
+    - distance measurements in electron spin resonance spectroscopy.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 405000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA28446-V1
+  ga_id: GA28446
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28446-V2
+  ga_id: GA28446
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28446-V3
+  ga_id: GA28446
+  publish_date: '2022-05-10'
+  value: null
+  reason: Variation to Grant

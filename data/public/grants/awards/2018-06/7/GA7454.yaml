@@ -1,0 +1,37 @@
+award:
+  ga_id: GA7454
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-03-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 5580.4
+  variation_value: 4598.36
+  recipient_name: City Of Port Phillip
+  recipient_abn: '21762977945'
+  recipient_suburb: ST KILDA
+  recipient_postcode: '3182'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10178.759999999998
+revisions:
+- ga_version_id: GA7454-V1
+  ga_id: GA7454
+  publish_date: '2019-03-19'
+  value: 4598.36
+  reason: Increase in funding
+- ga_version_id: GA7454-V2
+  ga_id: GA7454
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date

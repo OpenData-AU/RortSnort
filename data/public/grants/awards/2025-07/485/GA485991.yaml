@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485991
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 238783.84
+  variation_value: 8654.13
+  recipient_name: Moyne Shire Council
+  recipient_abn: '69056376923'
+  recipient_suburb: PORT FAIRY
+  recipient_postcode: '3284'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 247437.97
+revisions:
+- ga_version_id: GA485991-V1
+  ga_id: GA485991
+  publish_date: '2026-02-04'
+  value: 5234.74
+  reason: Increase in funding
+- ga_version_id: GA485991-V2
+  ga_id: GA485991
+  publish_date: '2026-11-27'
+  value: 3419.39
+  reason: Increase in funding

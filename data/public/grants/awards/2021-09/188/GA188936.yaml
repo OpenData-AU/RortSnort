@@ -1,0 +1,43 @@
+award:
+  ga_id: GA188936
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Multiscale modelling of fluid"“particle transport in porous media
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4383
+  selection_process: Targeted or Restricted Competitive
+  purpose: The aim is to use a multiscale approach to rigorously model fluid"“particle
+    transport in porous media "“ a fundamental process in many engineering problems.
+    With advanced parallel-computing tools, a microscale model is developed to incorporate
+    interacting grains, water, and particles. The model and innovative upscaling methods
+    will transform our understanding of mechanisms, and allow development of predictive
+    models for particle transport in both steady and unsteady porous flows. The fundamental
+    knowledge and new-generation numerical models will support technological advances
+    to directly benefit rail and road construction and their maintenance, fuel and
+    renewable-energy extraction, coastal soil and water protection, and bushfire control.
+  approval_date: '2021-09-09'
+  publish_date: '2021-09-14'
+  start_date: '2022-01-01'
+  end_date: '2024-12-31'
+  value: 443630.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA188936-V1
+  ga_id: GA188936
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA188936-V2
+  ga_id: GA188936
+  publish_date: '2025-06-24'
+  value: null
+  reason: Variation to Grant

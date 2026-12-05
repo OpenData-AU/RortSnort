@@ -1,0 +1,48 @@
+award:
+  ga_id: GA231272
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The project is the Installation of communication materials, trail extension
+    and enhancements, safety and access improvements, as well as new and upgraded
+    public amenities and open space infrastructure at Raymond Island.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The purpose is to improve Koala habitat and monitoring on Raymond Island.
+  approval_date: '2021-12-03'
+  publish_date: '2022-04-13'
+  start_date: '2022-04-05'
+  end_date: '2023-06-30'
+  value: 500000.0
+  variation_value: 136565.0
+  recipient_name: East Gippsland Shire Council
+  recipient_abn: '81957967765'
+  recipient_suburb: Bairnsdale
+  recipient_postcode: '3875'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3880
+  total_value: 636565.0
+revisions:
+- ga_version_id: GA231272-V1
+  ga_id: GA231272
+  publish_date: '2023-08-11'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA231272-V2
+  ga_id: GA231272
+  publish_date: '2024-02-14'
+  value: null
+  reason: To extend activity end date.
+- ga_version_id: GA231272-V3
+  ga_id: GA231272
+  publish_date: '2026-07-09'
+  value: null
+  reason: Extension to End Date
+- ga_version_id: GA231272-V4
+  ga_id: GA231272
+  publish_date: '2026-07-09'
+  value: 136565.0
+  reason: Project Terminated

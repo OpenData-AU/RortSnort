@@ -1,0 +1,38 @@
+award:
+  ga_id: GA270614
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: International Cultural Diplomacy Arts Fund (ICDAF)
+  sub_program: Exhibition booth at ART SG
+  category: Humanities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Exhibition booth for Indigenous artists at contemporary art fair, ART SG.
+    The fair will be held in January 2023 and will feature over 150 leading international
+    galleries from Southeast Asia, Asia Pacific and around the world.
+  approval_date: '2022-09-26'
+  publish_date: '2022-10-25'
+  start_date: '2022-10-12'
+  end_date: '2023-03-15'
+  value: 50000.0
+  variation_value: 5000.0
+  recipient_name: The Trustee for Agency Projects Trust
+  recipient_abn: '16481427134'
+  recipient_suburb: Collingwood
+  recipient_postcode: '3066'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 55000.0
+revisions:
+- ga_version_id: GA270614-V1
+  ga_id: GA270614
+  publish_date: '2022-11-24'
+  value: 5000.0
+  reason: Added GST value
+- ga_version_id: GA270614-V2
+  ga_id: GA270614
+  publish_date: '2023-01-12'
+  value: null
+  reason: Variation to contract end date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA302944
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: Construction of a Vietnamese Community Centre
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: Construct a facility that provides the Vietnamese and wider community a
+    facility to gather for meetings and functions.
+  approval_date: '2023-04-12'
+  publish_date: '2023-05-17'
+  start_date: '2023-04-28'
+  end_date: '2025-05-01'
+  value: 825000.0
+  variation_value: 618750.0
+  recipient_name: Vietnamese Community In Australia/Western Australia Chapter Incorporated
+  recipient_abn: '78936522494'
+  recipient_suburb: Girrawheen
+  recipient_postcode: '6064'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6064
+  total_value: 1443750.0
+revisions:
+- ga_version_id: GA302944-V1
+  ga_id: GA302944
+  publish_date: '2025-06-17'
+  value: null
+  reason: Extended project end date.
+- ga_version_id: GA302944-V2
+  ga_id: GA302944
+  publish_date: '2026-07-08'
+  value: 618750.0
+  reason: Project Terminated

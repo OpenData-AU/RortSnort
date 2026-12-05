@@ -1,0 +1,50 @@
+award:
+  ga_id: GA174686
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 192508.29
+  variation_value: 46583.76
+  recipient_name: The Mamre Association Inc
+  recipient_abn: '54858607455'
+  recipient_suburb: NEWMARKET
+  recipient_postcode: '4051'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 239092.05000000002
+revisions:
+- ga_version_id: GA174686-V1
+  ga_id: GA174686
+  publish_date: '2021-08-11'
+  value: 2095.33
+  reason: Increase in funding
+- ga_version_id: GA174686-V2
+  ga_id: GA174686
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174686-V3
+  ga_id: GA174686
+  publish_date: '2022-03-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174686-V4
+  ga_id: GA174686
+  publish_date: '2022-03-11'
+  value: 44488.43
+  reason: Increase in funding
+- ga_version_id: GA174686-V5
+  ga_id: GA174686
+  publish_date: '2022-03-31'
+  value: null
+  reason: Decrease in funding

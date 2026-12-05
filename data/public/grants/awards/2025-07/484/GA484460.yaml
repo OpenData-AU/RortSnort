@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484460
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 116733.26
+  variation_value: 4230.71
+  recipient_name: Borough of Queenscliffe
+  recipient_abn: '47294157406'
+  recipient_suburb: QUEENSCLIFF
+  recipient_postcode: '3225'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 120963.97
+revisions:
+- ga_version_id: GA484460-V1
+  ga_id: GA484460
+  publish_date: '2026-01-29'
+  value: 2559.08
+  reason: Increase in funding
+- ga_version_id: GA484460-V2
+  ga_id: GA484460
+  publish_date: '2026-11-27'
+  value: 1671.63
+  reason: Increase in funding

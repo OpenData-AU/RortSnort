@@ -1,0 +1,34 @@
+award:
+  ga_id: GA186785
+  uuid: null
+  agency: Department of Defence
+  program: Departmental Programs
+  sub_program: AUSMURI–US–Australia International Multidisciplinary University Research
+    Initiat
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4678
+  selection_process: Demand Driven
+  purpose: A grant has been awarded to strengthen Australian university research capacity,
+    skills and global networks in research topics of priority to Defence future capabilities.
+    The project will focus on cyber autonomy through robust learning and effective
+    human/bot teaming.
+  approval_date: '2021-06-24'
+  publish_date: '2021-08-23'
+  start_date: '2021-08-11'
+  end_date: '2024-12-04'
+  value: 2999753.0
+  variation_value: null
+  recipient_name: UNIVERSITY OF MELBOURNE
+  recipient_abn: '84002705224'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3053
+  total_value: null
+revisions:
+- ga_version_id: GA186785-V1
+  ga_id: GA186785
+  publish_date: '2023-09-04'
+  value: null
+  reason: Remediation identified start date difference

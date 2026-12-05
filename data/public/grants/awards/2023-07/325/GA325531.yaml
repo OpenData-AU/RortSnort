@@ -1,0 +1,42 @@
+award:
+  ga_id: GA325531
+  uuid: null
+  agency: Department of Social Services
+  program: Community-led Support Services - Job Support Hubs
+  sub_program: Community-led Support Services CLSS - Job Support Hubs JSH
+  category: Transition to Work
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To support Social Security recipient/s with their self-development, health
+    and well-being, career readiness and ultimately their transition to meaningful
+    social and economic participation.
+  approval_date: '2023-04-21'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-10'
+  end_date: '2024-06-30'
+  value: 321950.2
+  variation_value: 0.0
+  recipient_name: Shire of Laverton
+  recipient_abn: '50942408557'
+  recipient_suburb: LAVERTON
+  recipient_postcode: '6440'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 321950.2
+revisions:
+- ga_version_id: GA325531-V1
+  ga_id: GA325531
+  publish_date: '2024-04-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA325531-V2
+  ga_id: GA325531
+  publish_date: '2024-08-19'
+  value: 321950.2
+  reason: Increase in funding
+- ga_version_id: GA325531-V3
+  ga_id: GA325531
+  publish_date: '2024-08-22'
+  value: -321950.2
+  reason: Decrease in funding

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA90960
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: ATODB COVID-19 Response
+  sub_program: ATODB COVID-19 Response
+  category: Health Promotion and Prevention Programs
+  go_id: GO3982
+  selection_process: One-off/Ad hoc
+  purpose: ATODB COVID-19 Response
+  approval_date: '2020-05-26'
+  publish_date: '2020-07-04'
+  start_date: '2020-06-30'
+  end_date: '2021-06-30'
+  value: 440000.0
+  variation_value: null
+  recipient_name: Smart Recovery Trust
+  recipient_abn: '68217832949'
+  recipient_suburb: WOOLLOOMOOLOO
+  recipient_postcode: '2011'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90960-V1
+  ga_id: GA90960
+  publish_date: '2021-06-18'
+  value: null
+  reason: Change to End Date

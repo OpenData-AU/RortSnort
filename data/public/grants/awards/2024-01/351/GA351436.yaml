@@ -1,0 +1,42 @@
+award:
+  ga_id: GA351436
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Synergy Grants
+  sub_program: Developing innovative new treatments for stroke
+  category: Medical Research
+  go_id: GO6057
+  selection_process: Targeted or Restricted Competitive
+  purpose: Stroke is a leading cause of death/disability worldwide. Identification
+    of novel drugs that can break down blood clots and improve blood flow to the brain
+    would represent a major advance in stroke treatment. We are developing a suite
+    of anticlotting drugs that targets discrete elements of blood clots. These agents
+    have potential to dramatically improve the quality-of-life of 1000's of stroke
+    sufferers in Australia.
+  approval_date: '2023-09-27'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2028-12-31'
+  value: 5502750.0
+  variation_value: null
+  recipient_name: Heart Research Institute
+  recipient_abn: '41003209952'
+  recipient_suburb: Newtown
+  recipient_postcode: '2042'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA351436-V1
+  ga_id: GA351436
+  publish_date: '2025-01-03'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy
+- ga_version_id: GA351436-V2
+  ga_id: GA351436
+  publish_date: '2025-01-28'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

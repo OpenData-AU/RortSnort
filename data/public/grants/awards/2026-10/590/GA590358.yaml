@@ -1,0 +1,31 @@
+award:
+  ga_id: GA590358
+  uuid: null
+  agency: Department of Social Services
+  program: Changing Children's Chances
+  sub_program: Changing Childrens Chances
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To provide funding for the Changing Children's Chances research project
+  approval_date: '2024-05-08'
+  publish_date: '2026-10-22'
+  start_date: '2026-05-25'
+  end_date: '2029-06-30'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Murdoch Children's Research Institute
+  recipient_abn: '21006566972'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590358-V1
+  ga_id: GA590358
+  publish_date: '2026-10-22'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA386147.

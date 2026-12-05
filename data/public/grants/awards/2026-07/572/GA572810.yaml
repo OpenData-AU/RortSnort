@@ -1,0 +1,35 @@
+award:
+  ga_id: GA572810
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 2380964.26
+  variation_value: -2225386.88
+  recipient_name: Carpentaria Disability Services Ltd
+  recipient_abn: '85940440965'
+  recipient_suburb: TIWI
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 155577.3799999999
+revisions:
+- ga_version_id: GA572810-V1
+  ga_id: GA572810
+  publish_date: '2026-09-02'
+  value: 108273.83
+  reason: Increase in funding
+- ga_version_id: GA572810-V2
+  ga_id: GA572810
+  publish_date: '2026-09-30'
+  value: -2333660.71
+  reason: Decrease in funding

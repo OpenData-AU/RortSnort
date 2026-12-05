@@ -1,0 +1,44 @@
+award:
+  ga_id: GA261314
+  uuid: null
+  agency: Department of Defence
+  program: National Intelligence and Security Discovery Research Grants
+  sub_program: Defending Artificial Intelligence against deception attacks
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5099
+  selection_process: Targeted or Restricted Competitive
+  purpose: Artificial Intelligence relies on deep learning as its central driving
+    tool. However, deep learning is vulnerable to malicious attacks that can manipulate
+    data or embed Trojans in the deep models to gain full control over the AI system.
+    This project aims to secure AI systems for defense applications by comprehensively
+    addressing its vulnerabilities to attacks.  The outcomes are likely to enable
+    the detection of malicious attacks on deep learning, identification of the attack
+    sources, estimation of attackers' capabilities and cleansing of the model and
+    data of the malignant effects. This will significantly advance our capability
+    to understand and defend against AI vulnerabilities, thereby benefiting defense
+    and modern technologies alike.
+  approval_date: '2022-08-10'
+  publish_date: '2022-08-11'
+  start_date: '2022-08-10'
+  end_date: '2025-06-30'
+  value: 573693.0
+  variation_value: null
+  recipient_name: The University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: NEDLANDS
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6009
+  total_value: null
+revisions:
+- ga_version_id: GA261314-V1
+  ga_id: GA261314
+  publish_date: '2022-09-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA261314-V2
+  ga_id: GA261314
+  publish_date: '2026-05-19'
+  value: null
+  reason: Variation to Grant

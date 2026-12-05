@@ -1,0 +1,33 @@
+award:
+  ga_id: GA73434
+  uuid: null
+  agency: NDIS Quality and Safeguards Commission
+  program: Support for NDIS Providers
+  sub_program: Self-Managing Participants - New Rules, New Solutions
+  category: Services for People with Disabilities
+  go_id: GO3344
+  selection_process: Closed Non-Competitive
+  purpose: To establish a mechanism to support self-managing participants and their
+    families in understanding their need, if any, to be registered as providers with
+    the NDIS Commission and what the registration process involves.
+  approval_date: '2020-03-16'
+  publish_date: '2020-04-17'
+  start_date: '2020-04-01'
+  end_date: '2021-06-30'
+  value: 220000.0
+  variation_value: null
+  recipient_name: Inclusion Australia (NCID) Limited
+  recipient_abn: '60084254809'
+  recipient_suburb: Cremorne
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA73434-V1
+  ga_id: GA73434
+  publish_date: '2020-06-18'
+  value: null
+  reason: '''End Date'' field changed to reflect ''Agreement End Date'' instead of
+    ''Activity End Date''.'

@@ -1,0 +1,47 @@
+award:
+  ga_id: GA486241
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1484413.11
+  variation_value: 71344.12
+  recipient_name: Colac Area Health
+  recipient_abn: '39087165191'
+  recipient_suburb: COLAC
+  recipient_postcode: '3250'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1555757.23
+revisions:
+- ga_version_id: GA486241-V1
+  ga_id: GA486241
+  publish_date: '2025-10-10'
+  value: 1860.91
+  reason: Increase in funding
+- ga_version_id: GA486241-V2
+  ga_id: GA486241
+  publish_date: '2025-11-21'
+  value: 31417.96
+  reason: Increase in funding
+- ga_version_id: GA486241-V3
+  ga_id: GA486241
+  publish_date: '2026-09-02'
+  value: 16297.2
+  reason: Increase in funding
+- ga_version_id: GA486241-V4
+  ga_id: GA486241
+  publish_date: '2026-11-27'
+  value: 21768.05
+  reason: Increase in funding

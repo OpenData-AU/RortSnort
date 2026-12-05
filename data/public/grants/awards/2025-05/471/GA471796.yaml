@@ -1,0 +1,31 @@
+award:
+  ga_id: GA471796
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-04-08'
+  publish_date: '2025-05-06'
+  start_date: '2025-04-29'
+  end_date: '2026-11-30'
+  value: 1046830.69
+  variation_value: 144000.0
+  recipient_name: The Grove Academy - Mt Annan
+  recipient_abn: '73620806395'
+  recipient_suburb: Mount Annan
+  recipient_postcode: '2567'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1190830.69
+revisions:
+- ga_version_id: GA471796-V1
+  ga_id: GA471796
+  publish_date: '2026-05-18'
+  value: 144000.0
+  reason: Updates to Maximum Cap values

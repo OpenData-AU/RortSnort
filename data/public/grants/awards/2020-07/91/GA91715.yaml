@@ -1,0 +1,35 @@
+award:
+  ga_id: GA91715
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Aged Care Peak Body Funding
+  sub_program: Dementia and Aged Care Services Fund (DACS)
+  category: Dementia
+  go_id: GO3338
+  selection_process: Closed Non-Competitive
+  purpose: Dementia and Aged Care Services Fund (DACS)
+  approval_date: '2020-06-15'
+  publish_date: '2020-07-08'
+  start_date: '2020-07-01'
+  end_date: '2022-06-30'
+  value: 1552064.8
+  variation_value: 1740930.07
+  recipient_name: Australian Association of Gerontology Limited
+  recipient_abn: '62162569986'
+  recipient_suburb: ST KILDA
+  recipient_postcode: '3182'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3292994.87
+revisions:
+- ga_version_id: GA91715-V1
+  ga_id: GA91715
+  publish_date: '2022-05-17'
+  value: 1740930.07
+  reason: Increase in funding
+- ga_version_id: GA91715-V2
+  ga_id: GA91715
+  publish_date: '2022-06-29'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,51 @@
+award:
+  ga_id: GA146894
+  uuid: null
+  agency: Department of Education
+  program: Connected Beginnings
+  sub_program: Connected Beginnings project for the Department of Communities for
+    Roebourne WA
+  category: Education Support
+  go_id: GO6172
+  selection_process: Closed Non-Competitive
+  purpose: The objective of Connected Beginnings is to support the integration of
+    early childhood, maternal and child health, and family support services with schools
+    in a number of Indigenous communities experiencing disadvantage so that children
+    are well prepared for school
+  approval_date: '2020-06-23'
+  publish_date: '2021-01-14'
+  start_date: '2020-06-23'
+  end_date: '2023-06-30'
+  value: 525000.0
+  variation_value: 2459783.0
+  recipient_name: Department of Communities
+  recipient_abn: '41889424592'
+  recipient_suburb: Karratha
+  recipient_postcode: '6714'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6714
+  total_value: 2984783.0
+revisions:
+- ga_version_id: GA146894-V1
+  ga_id: GA146894
+  publish_date: '2021-01-15'
+  value: 1347783.0
+  reason: The Connected Beginnings Roebourne site required additional funding to completed
+    their projects.
+- ga_version_id: GA146894-V2
+  ga_id: GA146894
+  publish_date: '2023-06-29'
+  value: 1518000.0
+  reason: Variation 2 to provide additional funding of $1,518,000 (GST exclusive)
+    and extend the agreement until 30 June 2025
+- ga_version_id: GA146894-V3
+  ga_id: GA146894
+  publish_date: '2025-06-23'
+  value: null
+  reason: Extension of grant end date. No additional funds provided.
+- ga_version_id: GA146894-V4
+  ga_id: GA146894
+  publish_date: '2025-07-02'
+  value: -406000.0
+  reason: Variation 4 to remove milestone 8 and include an execution payment.

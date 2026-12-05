@@ -1,0 +1,60 @@
+award:
+  ga_id: GA375493
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - VIC Postgraduate
+  category: Education Support
+  go_id: GO6611
+  selection_process: Demand Driven
+  purpose: Round 1 Commonwealth Teaching Scholarships
+  approval_date: '2024-05-21'
+  publish_date: '2024-05-22'
+  start_date: '2024-05-21'
+  end_date: '2035-12-31'
+  value: 680000.0
+  variation_value: -125000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: 555000.0
+revisions:
+- ga_version_id: GA375493-V1
+  ga_id: GA375493
+  publish_date: '2024-09-20'
+  value: -20000.0
+  reason: Withdrawal from Scholarhips Program
+- ga_version_id: GA375493-V2
+  ga_id: GA375493
+  publish_date: '2025-06-25'
+  value: -20000.0
+  reason: Withdrawal PG24-01296
+- ga_version_id: GA375493-V3
+  ga_id: GA375493
+  publish_date: '2025-07-17'
+  value: -20000.0
+  reason: Withdrawal of participant
+- ga_version_id: GA375493-V4
+  ga_id: GA375493
+  publish_date: '2025-08-04'
+  value: -5000.0
+  reason: One recipient reduced funding
+- ga_version_id: GA375493-V5
+  ga_id: GA375493
+  publish_date: '2025-10-20'
+  value: -20000.0
+  reason: Recipient withdrawal
+- ga_version_id: GA375493-V6
+  ga_id: GA375493
+  publish_date: '2026-04-24'
+  value: -20000.0
+  reason: Participant Withdrawal
+- ga_version_id: GA375493-V7
+  ga_id: GA375493
+  publish_date: '2026-08-25'
+  value: -20000.0
+  reason: Participant Withdrawal

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA572772
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-04-29'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 69936559.66
+  variation_value: 4504613.16
+  recipient_name: Minda Incorporated
+  recipient_abn: '37020000711'
+  recipient_suburb: NORTH BRIGHTON
+  recipient_postcode: '5048'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 74441172.82
+revisions:
+- ga_version_id: GA572772-V1
+  ga_id: GA572772
+  publish_date: '2026-09-10'
+  value: 2069783.42
+  reason: Increase in funding
+- ga_version_id: GA572772-V2
+  ga_id: GA572772
+  publish_date: '2026-09-30'
+  value: 2434829.74
+  reason: Increase in funding

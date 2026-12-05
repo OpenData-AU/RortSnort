@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487327
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 28221.36
+  variation_value: 1022.8199999999999
+  recipient_name: Mabunji Aboriginal Resource Indigenous Corporation
+  recipient_abn: '50048081897'
+  recipient_suburb: BORROLOOLA
+  recipient_postcode: 0854
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 29244.18
+revisions:
+- ga_version_id: GA487327-V1
+  ga_id: GA487327
+  publish_date: '2026-02-04'
+  value: 618.68
+  reason: Increase in funding
+- ga_version_id: GA487327-V2
+  ga_id: GA487327
+  publish_date: '2026-11-27'
+  value: 404.14
+  reason: Increase in funding

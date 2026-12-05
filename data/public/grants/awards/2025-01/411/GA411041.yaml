@@ -1,0 +1,38 @@
+award:
+  ga_id: GA411041
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: A Bayesian model for inferred streamflow in absence of in-situ observations
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: A novel Bayesian framework for specifying hydrological models when no streamflow
+    measurements exist is proposed. The framework uses a new likelihood function that
+    operates with inferred, scaleless measurements of streamflow, enabling use of
+    satellite reflectance and altimetry as surrogates of streamflow, while incorporating
+    hydrologic signatures to introduce scale. A new temporal differencing-based reflectance
+    surrogate overcomes deficiencies in existing alternatives, the framework enabling
+    semi-distributed estimation for high order catchments. Streamflow data from Australian
+    Hydrologic Reference Stations are to be used to assess the viability of the proposed
+    framework, before application to ungauged catchments in remote settings worldwide.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2028-12-31'
+  value: 715254.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA411041-V1
+  ga_id: GA411041
+  publish_date: '2026-02-03'
+  value: null
+  reason: Variation to Grant

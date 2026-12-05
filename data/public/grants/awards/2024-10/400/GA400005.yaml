@@ -1,0 +1,42 @@
+award:
+  ga_id: GA400005
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Centres of Research Excellence
+  sub_program: Australian Centre for Epidemic Forecasting and Analytics
+  category: Medical Research
+  go_id: GO6536
+  selection_process: Targeted or Restricted Competitive
+  purpose: Our Vision is to reduce disease and deaths associated with epidemic diseases
+    in Australia. The Centre aims to advance methods and software tools in epidemic
+    forecasting and analytics, and improve the utility of data collected by disease
+    surveillance systems. Centre-led national Forecasting and Scenario Modelling Hubs
+    will coordinate the provision of timely and high-quality evidence to decision-makers,
+    improving public health responses.
+  approval_date: '2024-07-05'
+  publish_date: '2024-10-21'
+  start_date: '2024-11-01'
+  end_date: '2029-10-31'
+  value: 3000000.0
+  variation_value: null
+  recipient_name: University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: Parkville
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA400005-V1
+  ga_id: GA400005
+  publish_date: '2025-01-03'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy
+- ga_version_id: GA400005-V2
+  ga_id: GA400005
+  publish_date: '2025-01-28'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

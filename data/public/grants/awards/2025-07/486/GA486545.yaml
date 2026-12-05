@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486545
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 99692.48
+  variation_value: 2185.51
+  recipient_name: Northern Peninsula Area Regional Council
+  recipient_abn: '27853926592'
+  recipient_suburb: BAMAGA
+  recipient_postcode: '4876'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 101877.98999999999
+revisions:
+- ga_version_id: GA486545-V1
+  ga_id: GA486545
+  publish_date: '2026-02-04'
+  value: 2185.51
+  reason: Increase in funding

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA517947
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-10-16'
+  publish_date: '2025-11-19'
+  start_date: '2025-11-17'
+  end_date: '2026-11-30'
+  value: 1614000.0
+  variation_value: 1398000.0
+  recipient_name: Melbourne Archdiocese Catholic Schools Early Years Education Limited
+  recipient_abn: '37653741612'
+  recipient_suburb: East Melbourne
+  recipient_postcode: '3002'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3012000.0
+revisions:
+- ga_version_id: GA517947-V1
+  ga_id: GA517947
+  publish_date: '2026-08-17'
+  value: 814000.0
+  reason: Variation to add service
+- ga_version_id: GA517947-V2
+  ga_id: GA517947
+  publish_date: '2026-10-13'
+  value: 584000.0
+  reason: Updates to Maximum Cap values

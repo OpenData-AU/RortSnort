@@ -1,0 +1,42 @@
+award:
+  ga_id: GA71664
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite - CoS
+  sub_program: Flexible Respite - CoS
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Flexible respite is services that offer any combination of own home, community
+    based, recreation activities and overnight centre-based respite. Flexible respite
+    may include sub-contracting only when the funding dollars come from respite resources.
+  approval_date: '2019-11-21'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-06'
+  end_date: '2020-06-30'
+  value: 4083.86
+  variation_value: 2092.9799999999996
+  recipient_name: South Burnett C.T.C. Inc.
+  recipient_abn: '85399349965'
+  recipient_suburb: KINGAROY
+  recipient_postcode: '4610'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6176.84
+revisions:
+- ga_version_id: GA71664-V1
+  ga_id: GA71664
+  publish_date: '2020-04-20'
+  value: 8371.91
+  reason: Increase in funding
+- ga_version_id: GA71664-V2
+  ga_id: GA71664
+  publish_date: '2020-04-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71664-V3
+  ga_id: GA71664
+  publish_date: '2020-08-26'
+  value: -6278.93
+  reason: Decrease in funding

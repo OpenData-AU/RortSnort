@@ -1,0 +1,45 @@
+award:
+  ga_id: GA29614
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Smart Cities and Suburbs
+  sub_program: 'Reducing urban glow: supporting sea turtle survival using open data'
+  category: Regional Development
+  go_id: GO1140
+  selection_process: Open Competitive
+  purpose: Bundaberg Region Council is committed to conserving the largest concentration
+    of nesting marine turtles on the east coast of Australia using smart technology
+    and open data. The project includes deploying urban glow sensors to measure light
+    pollution during nesting season, the data from which will be used to create a
+    publicly accessible web–based heat map. This real–time platform will raise public
+    awareness and support citizen engagement for protecting turtle populations through
+    place–specific interventions that reduce urban glow. The platform will also guide
+    deployment of smart lighting technology in precincts of highest urban glow and
+    provide open data to measure the subsequent impact of reduced glow on the survival
+    rate of marine turtles.
+  approval_date: '2018-11-07'
+  publish_date: '2018-12-19'
+  start_date: '2018-12-14'
+  end_date: '2020-12-07'
+  value: 660000.0
+  variation_value: null
+  recipient_name: BUNDABERG REGIONAL COUNCIL
+  recipient_abn: '72427835198'
+  recipient_suburb: BUNDABERG
+  recipient_postcode: '4670'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4670
+  total_value: null
+revisions:
+- ga_version_id: GA29614-V1
+  ga_id: GA29614
+  publish_date: '2019-01-17'
+  value: null
+  reason: Amendment to end date
+- ga_version_id: GA29614-V2
+  ga_id: GA29614
+  publish_date: '2020-07-09'
+  value: null
+  reason: Extend end date

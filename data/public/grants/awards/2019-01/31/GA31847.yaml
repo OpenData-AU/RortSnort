@@ -1,0 +1,45 @@
+award:
+  ga_id: GA31847
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Smart Cities and Suburbs
+  sub_program: Northern Melbourne Smart Cities Network, enabling data to drive change
+  category: Regional Development
+  go_id: GO1140
+  selection_process: Open Competitive
+  purpose: This project will provide an IoT–based Smart Cities network to drive the
+    first steps toward smart cities transformation. Public smart cities networks represent
+    the next frontier of council infrastructure investment. This project will design,
+    implement and optimise a Smart Cities Low Power Wide Area Network (WAN) covering
+    Moreland City Council, Banyule City Council, City of Whittlesea, Mitchell Shire
+    Council and Nillumbik Shire Council. In addition, the LoraWan network chosen for
+    this project features an open standard aspect called 'The Things Network’ (TTN),
+    which will allow community members to integrate their own network of sensors.
+    TTN will enable the community to create sensors to achieve data–driven solutions
+    to key issues.
+  approval_date: '2018-11-07'
+  publish_date: '2019-01-09'
+  start_date: '2018-12-21'
+  end_date: '2020-12-07'
+  value: 528250.0
+  variation_value: null
+  recipient_name: CITY OF WHITTLESEA
+  recipient_abn: '72431091058'
+  recipient_suburb: BUNDOORA
+  recipient_postcode: '3083'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3752
+  total_value: null
+revisions:
+- ga_version_id: GA31847-V1
+  ga_id: GA31847
+  publish_date: '2019-01-17'
+  value: null
+  reason: Amendment to end date
+- ga_version_id: GA31847-V2
+  ga_id: GA31847
+  publish_date: '2021-07-09'
+  value: null
+  reason: Decommitment

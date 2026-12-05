@@ -1,0 +1,36 @@
+award:
+  ga_id: GA175110
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2021-02-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 306312.86
+  variation_value: 17537.68
+  recipient_name: Hackham West Community Centre Incorporated
+  recipient_abn: '37164327634'
+  recipient_suburb: HACKHAM WEST
+  recipient_postcode: '5163'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 323850.54
+revisions:
+- ga_version_id: GA175110-V1
+  ga_id: GA175110
+  publish_date: '2021-12-16'
+  value: 3675.76
+  reason: Increase in funding
+- ga_version_id: GA175110-V2
+  ga_id: GA175110
+  publish_date: '2023-02-10'
+  value: 13861.92
+  reason: Increase in funding

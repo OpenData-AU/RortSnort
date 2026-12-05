@@ -1,0 +1,36 @@
+award:
+  ga_id: GA314921
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-05-02'
+  publish_date: '2023-06-23'
+  start_date: '2023-06-17'
+  end_date: '2023-06-30'
+  value: 3927.65
+  variation_value: 11291.64
+  recipient_name: The Ethnic Communities Council of Queensland Limited
+  recipient_abn: '55010151256'
+  recipient_suburb: WEST END
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15219.289999999999
+revisions:
+- ga_version_id: GA314921-V1
+  ga_id: GA314921
+  publish_date: '2023-12-05'
+  value: 11291.64
+  reason: Increase in funding
+- ga_version_id: GA314921-V2
+  ga_id: GA314921
+  publish_date: '2023-12-15'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA15262
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 65531.93
+  variation_value: 67170.22
+  recipient_name: Horizon Foundation Inc.
+  recipient_abn: '14260253412'
+  recipient_suburb: CAPALABA
+  recipient_postcode: '4157'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 132702.15
+revisions:
+- ga_version_id: GA15262-V1
+  ga_id: GA15262
+  publish_date: '2019-03-19'
+  value: 67170.22
+  reason: Increase in funding
+- ga_version_id: GA15262-V2
+  ga_id: GA15262
+  publish_date: '2019-04-18'
+  value: null
+  reason: Change to End Date

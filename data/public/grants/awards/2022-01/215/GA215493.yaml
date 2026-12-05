@@ -1,0 +1,43 @@
+award:
+  ga_id: GA215493
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Mapping the physics of planet formation
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: The 2019 Nobel prize in Physics was awarded for the discovery of the first
+    extra-solar planet around a Sun-like star. But we do not know how these planets,
+    or those in our solar system, formed. In the last two years our group at Monash
+    pioneered a new technique for detecting `baby' planets --- observed still embedded
+    in the disc of gas and dust from which they are born. The aim is to grow this
+    new field of protoplanet detection and characterisation. The project aims to capture
+    images of these planets, and to provide 3D modelling of the environment in which
+    they form. The project will develop state of the art computer algorithms for simulating
+    fluid flow that can be applied to problems here on Earth.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 300000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA215493-V1
+  ga_id: GA215493
+  publish_date: '2023-10-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215493-V2
+  ga_id: GA215493
+  publish_date: '2025-08-27'
+  value: null
+  reason: Variation to Grant

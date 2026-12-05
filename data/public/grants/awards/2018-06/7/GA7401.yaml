@@ -1,0 +1,38 @@
+award:
+  ga_id: GA7401
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Recreation / Holiday Programs
+  sub_program: Recreation / Holiday Programs
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: These aim to facilitate the integration and participation of people with
+    disability in recreation and leisure activities available in the community and
+    may enhance the capacity of mainstream organisations to provide for people with
+    disability.
+  approval_date: '2018-04-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 4643.96
+  variation_value: -2799.86
+  recipient_name: Novita Children's Services
+  recipient_abn: '53137537636'
+  recipient_suburb: REGENCY PARK
+  recipient_postcode: '5010'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1844.1
+revisions:
+- ga_version_id: GA7401-V1
+  ga_id: GA7401
+  publish_date: '2018-10-23'
+  value: -2799.86
+  reason: Funding decrease
+- ga_version_id: GA7401-V2
+  ga_id: GA7401
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to End Date

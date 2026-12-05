@@ -1,0 +1,41 @@
+award:
+  ga_id: GA256629
+  uuid: null
+  agency: Department of Social Services
+  program: Inclusive Communities Grants
+  sub_program: Strong and Resilient Communities - Inclusive Communities Grants
+  category: Community Development
+  go_id: GO5106
+  selection_process: Open Competitive
+  purpose: Inclusive Communities grants aim to improve the social and economic participation
+    of vulnerable and disadvantaged individuals.
+  approval_date: '2022-03-07'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2024-06-30'
+  value: 246502.87
+  variation_value: 216717.27
+  recipient_name: Autism CRC Ltd
+  recipient_abn: '55162632180'
+  recipient_suburb: INDOOROOPILLY
+  recipient_postcode: '4068'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 463220.14
+revisions:
+- ga_version_id: GA256629-V1
+  ga_id: GA256629
+  publish_date: '2023-02-10'
+  value: 14920.09
+  reason: Increase in funding
+- ga_version_id: GA256629-V2
+  ga_id: GA256629
+  publish_date: '2023-12-04'
+  value: 3797.18
+  reason: Increase in funding
+- ga_version_id: GA256629-V3
+  ga_id: GA256629
+  publish_date: '2024-08-19'
+  value: 198000.0
+  reason: Change to End Date

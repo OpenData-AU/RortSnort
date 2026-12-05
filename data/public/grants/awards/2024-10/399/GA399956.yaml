@@ -1,0 +1,51 @@
+award:
+  ga_id: GA399956
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Integrated Team Care PRG (prev CCSS)
+  sub_program: Integrated Team Care
+  category: Indigenous Health
+  go_id: GO6837
+  selection_process: Closed Non-Competitive
+  purpose: Integrated Team Care Program
+  approval_date: '2016-04-15'
+  publish_date: '2024-10-18'
+  start_date: '2016-07-01'
+  end_date: '2021-10-30'
+  value: 8533095.04
+  variation_value: 38663195.4
+  recipient_name: Healthy North Coast Ltd
+  recipient_abn: '18154252132'
+  recipient_suburb: BALLINA
+  recipient_postcode: '2478'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47196290.44
+revisions:
+- ga_version_id: GA399956-V1
+  ga_id: GA399956
+  publish_date: '2024-12-03'
+  value: 9049927.7
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA399956-V2
+  ga_id: GA399956
+  publish_date: '2024-12-03'
+  value: 3173483.37
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA399956-V3
+  ga_id: GA399956
+  publish_date: '2025-07-01'
+  value: 3249646.96
+  reason: Variation to add funding
+- ga_version_id: GA399956-V4
+  ga_id: GA399956
+  publish_date: '2025-08-05'
+  value: 19865748.52
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA399956-V5
+  ga_id: GA399956
+  publish_date: '2026-01-14'
+  value: 3324388.85
+  reason: Change to End Date

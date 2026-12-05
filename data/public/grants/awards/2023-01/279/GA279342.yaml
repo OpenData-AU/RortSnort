@@ -1,0 +1,42 @@
+award:
+  ga_id: GA279342
+  uuid: null
+  agency: Department of Foreign Affairs and Trade
+  program: 2023 New Colombo Plan Mobility Program
+  sub_program: The New Colombo Plan (NCP) Mobility Program funds Australian universities
+    to deliver projects for Australian university undergraduate students to participate
+    in study, internships, mentorships, practicums and research in up to 40 Indo-Pacific
+    locations.
+  category: Higher Education
+  go_id: GO5563
+  selection_process: Open Competitive
+  purpose: "The purpose of New Colombo Plan Program is:\r\n• increased number and
+    diversity of Australian university undergraduates with Indo-Pacific capability;\r\n•
+    deeper people-to-people and institutional relationships between Australia and
+    the Indo-Pacific region, and\r\n• students and alumni connected with leaders in
+    government, business and civil society in the Indo-Pacific."
+  approval_date: '2023-01-10'
+  publish_date: '2023-01-20'
+  start_date: '2023-01-10'
+  end_date: '2024-09-30'
+  value: 54450.0
+  variation_value: 4950.0
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: Clayton
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: 59400.0
+revisions:
+- ga_version_id: GA279342-V1
+  ga_id: GA279342
+  publish_date: '2024-01-29'
+  value: 4950.0
+  reason: Removing GST - not applicable
+- ga_version_id: GA279342-V2
+  ga_id: GA279342
+  publish_date: '2025-07-03'
+  value: null
+  reason: Administrative Correction

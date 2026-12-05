@@ -1,0 +1,31 @@
+award:
+  ga_id: GA504844
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-08-12'
+  publish_date: '2025-08-29'
+  start_date: '2025-08-26'
+  end_date: '2026-11-30'
+  value: 71811.28
+  variation_value: 14759475.59
+  recipient_name: Hackham East Primary School OSHC
+  recipient_abn: '86424739187'
+  recipient_suburb: Hackham
+  recipient_postcode: '5163'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14831286.87
+revisions:
+- ga_version_id: GA504844-V1
+  ga_id: GA504844
+  publish_date: '2026-08-17'
+  value: 14759475.59
+  reason: Variation to add service

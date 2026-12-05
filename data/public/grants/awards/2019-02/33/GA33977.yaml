@@ -1,0 +1,42 @@
+award:
+  ga_id: GA33977
+  uuid: null
+  agency: Department of Defence
+  program: New Air Combat Capability - Industry Support Program
+  sub_program: New Air Combat Capability - Industry Grant
+  category: Defence
+  go_id: GO601
+  selection_process: Open Competitive
+  purpose: Technical transfer to and qualification of Cablex to enable the manufacture
+    in Australia of electrical assemblies for the F-35 Joint Strike Fighter Ejection
+    Seat.
+  approval_date: '2018-06-01'
+  publish_date: '2019-02-19'
+  start_date: '2018-10-30'
+  end_date: '2019-11-30'
+  value: 275000.0
+  variation_value: null
+  recipient_name: Cablex Pty. Ltd.
+  recipient_abn: '81007442382'
+  recipient_suburb: East Bentleigh
+  recipient_postcode: '3165'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3122
+  total_value: null
+revisions:
+- ga_version_id: GA33977-V1
+  ga_id: GA33977
+  publish_date: '2020-05-15'
+  value: null
+  reason: Variation dates
+- ga_version_id: GA33977-V2
+  ga_id: GA33977
+  publish_date: '2020-08-12'
+  value: null
+  reason: Vary dates
+- ga_version_id: GA33977-V3
+  ga_id: GA33977
+  publish_date: '2021-06-28'
+  value: null
+  reason: Variation End date

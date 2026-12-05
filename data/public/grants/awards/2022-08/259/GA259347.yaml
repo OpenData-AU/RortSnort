@@ -1,0 +1,32 @@
+award:
+  ga_id: GA259347
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO4195
+  selection_process: Open Non-competitive
+  purpose: Funding to a liquidator of an assetless company to take action to recover
+    certain assets, or for compensation for loss, where misconduct in relation to
+    the company has occurred which caused assets of the company to dissipate.
+  approval_date: '2022-07-27'
+  publish_date: '2022-08-03'
+  start_date: '2022-08-02'
+  end_date: '2022-12-15'
+  value: 225500.0
+  variation_value: 20707.5
+  recipient_name: Anthony Elkerton
+  recipient_abn: '80208006148'
+  recipient_suburb: Sydney
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2000
+  total_value: 246207.5
+revisions:
+- ga_version_id: GA259347-V1
+  ga_id: GA259347
+  publish_date: '2022-12-20'
+  value: 20707.5
+  reason: Funding increase

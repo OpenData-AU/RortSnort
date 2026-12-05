@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486143
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 654935.42
+  variation_value: 30616.52
+  recipient_name: South Gippsland Hospital
+  recipient_abn: '35364836505'
+  recipient_suburb: FOSTER
+  recipient_postcode: '3960'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 685551.9400000001
+revisions:
+- ga_version_id: GA486143-V1
+  ga_id: GA486143
+  publish_date: '2025-11-21'
+  value: 13843.75
+  reason: Increase in funding
+- ga_version_id: GA486143-V2
+  ga_id: GA486143
+  publish_date: '2026-09-02'
+  value: 7181.07
+  reason: Increase in funding
+- ga_version_id: GA486143-V3
+  ga_id: GA486143
+  publish_date: '2026-11-27'
+  value: 9591.7
+  reason: Increase in funding

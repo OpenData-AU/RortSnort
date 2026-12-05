@@ -1,0 +1,60 @@
+award:
+  ga_id: GA354773
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-18'
+  publish_date: '2024-01-30'
+  start_date: '2024-01-25'
+  end_date: '2026-06-30'
+  value: 1807338.74
+  variation_value: -754602.29
+  recipient_name: Dolleina Pty Limited
+  recipient_abn: '84089578950'
+  recipient_suburb: TORONTO
+  recipient_postcode: '2283'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1052736.45
+revisions:
+- ga_version_id: GA354773-V1
+  ga_id: GA354773
+  publish_date: '2024-08-20'
+  value: -176167.9
+  reason: Decrease in funding
+- ga_version_id: GA354773-V2
+  ga_id: GA354773
+  publish_date: '2024-09-29'
+  value: -252205.91
+  reason: Decrease in funding
+- ga_version_id: GA354773-V3
+  ga_id: GA354773
+  publish_date: '2024-12-05'
+  value: -272280.6
+  reason: Decrease in funding
+- ga_version_id: GA354773-V4
+  ga_id: GA354773
+  publish_date: '2025-06-18'
+  value: 77351.23
+  reason: Increase in funding
+- ga_version_id: GA354773-V5
+  ga_id: GA354773
+  publish_date: '2025-10-10'
+  value: 10579.92
+  reason: Increase in funding
+- ga_version_id: GA354773-V6
+  ga_id: GA354773
+  publish_date: '2025-12-04'
+  value: -139290.51
+  reason: Decrease in funding
+- ga_version_id: GA354773-V7
+  ga_id: GA354773
+  publish_date: '2026-01-14'
+  value: -2588.52
+  reason: Decrease in funding

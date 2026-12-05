@@ -1,0 +1,36 @@
+award:
+  ga_id: GA471820
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-28'
+  publish_date: '2025-05-07'
+  start_date: '2025-04-16'
+  end_date: '2026-11-30'
+  value: 4443994.0
+  variation_value: 191000.0
+  recipient_name: MAG NSW Operations
+  recipient_abn: '13624133179'
+  recipient_suburb: Summer Hill
+  recipient_postcode: '2130'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4634994.0
+revisions:
+- ga_version_id: GA471820-V1
+  ga_id: GA471820
+  publish_date: '2026-01-13'
+  value: 88000.0
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA471820-V2
+  ga_id: GA471820
+  publish_date: '2026-08-17'
+  value: 103000.0
+  reason: Variation to add service

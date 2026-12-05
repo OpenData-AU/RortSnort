@@ -1,0 +1,48 @@
+award:
+  ga_id: GA100005
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 76127.85
+  variation_value: 13533.84
+  recipient_name: Glen Eira City Council
+  recipient_abn: '65952882314'
+  recipient_suburb: Caulfield
+  recipient_postcode: '3161'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3162
+  total_value: 89661.69
+revisions:
+- ga_version_id: GA100005-V1
+  ga_id: GA100005
+  publish_date: '2020-09-01'
+  value: 10150.38
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA100005-V2
+  ga_id: GA100005
+  publish_date: '2020-09-07'
+  value: 50751.9
+  reason: Additional support payment eligibility
+- ga_version_id: GA100005-V3
+  ga_id: GA100005
+  publish_date: '2020-09-29'
+  value: 3383.46
+  reason: Two Week Extension Victoria
+- ga_version_id: GA100005-V4
+  ga_id: GA100005
+  publish_date: '2021-10-07'
+  value: -50751.9
+  reason: Change in Service Eligibility

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA335610
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Departmental Programs
+  sub_program: Australia-Vietnam Science, Technology and Innovation Cooperation Initiative
+  category: Science
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Australia-Vietnam Science, Technology and Innovation Cooperation Initiative
+    (AVSTICI) grants program aims to build linkages between Australia and Vietnam
+    in the fields of science, technology and innovation. The program will fund collaborative
+    research grants to eligible Australian institutes to support the Australian costs
+    of collaborative bi-lateral research projects. Projects are expected to be 24-36
+    months in duration. Approved Australian institutes will be awarded funding for
+    research costs by the Australian Academy of Science. Vietnamese project partners
+    will receive funding from the Ministry of Science and Technology of Vietnam (MOST).
+  approval_date: '2023-07-07'
+  publish_date: '2023-09-14'
+  start_date: '2023-09-13'
+  end_date: '2028-09-07'
+  value: 1650000.0
+  variation_value: null
+  recipient_name: AUSTRALIAN ACADEMY OF SCIENCE
+  recipient_abn: '90700613342'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA335610-V1
+  ga_id: GA335610
+  publish_date: '2025-12-19'
+  value: null
+  reason: Extending end date

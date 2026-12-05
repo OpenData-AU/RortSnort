@@ -1,0 +1,30 @@
+award:
+  ga_id: GA240719
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: 'Drought: Resilience Innovation Grants'
+  sub_program: Future Drought Fund Drought Resilience Innovation Grants
+  category: Drought
+  go_id: GO5232
+  selection_process: Targeted or Restricted Competitive
+  purpose: Legislative Requirement
+  approval_date: '2022-02-16'
+  publish_date: '2022-05-26'
+  start_date: '2022-05-03'
+  end_date: '2023-05-03'
+  value: 33000.0
+  variation_value: -28050.0
+  recipient_name: Lawson Grains Pty Limited
+  recipient_abn: '54142723617'
+  recipient_suburb: ALBURY
+  recipient_postcode: '2640'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4950.0
+revisions:
+- ga_version_id: GA240719-V1
+  ga_id: GA240719
+  publish_date: '2022-08-16'
+  value: -28050.0
+  reason: Decrease in funding

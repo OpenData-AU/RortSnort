@@ -1,0 +1,42 @@
+award:
+  ga_id: GA35969
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: AWAY FROM BASE
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2018-12-20'
+  publish_date: '2019-03-18'
+  start_date: '2019-01-01'
+  end_date: '2019-12-31'
+  value: 484410.26
+  variation_value: -24322.86
+  recipient_name: Charles Sturt University
+  recipient_abn: '83878708551'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2678'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 460087.4
+revisions:
+- ga_version_id: GA35969-V1
+  ga_id: GA35969
+  publish_date: '2020-03-11'
+  value: -24322.86
+  reason: Decrease of the grant value.
+- ga_version_id: GA35969-V2
+  ga_id: GA35969
+  publish_date: '2021-10-27'
+  value: -0.01
+  reason: Decrease of the grant value.
+- ga_version_id: GA35969-V3
+  ga_id: GA35969
+  publish_date: '2021-11-04'
+  value: 0.01
+  reason: Increase of the grant value.

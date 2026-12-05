@@ -1,0 +1,39 @@
+award:
+  ga_id: GA216863
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The project will create a multi-purpose stadium capable of hosting
+    major regional events. It will include a 7,500 seat grandstand, an 800 seat ballroom,
+    office and storage and a multi-purpose field with lighting.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To provide a multipurpose stadium capable of hosting major sporting events,
+    carnivals, concerts and festivals
+  approval_date: '2021-08-22'
+  publish_date: '2022-02-09'
+  start_date: '2022-01-20'
+  end_date: '2023-07-01'
+  value: 25300000.0
+  variation_value: 23293105.0
+  recipient_name: Rocky Sports Club Ltd
+  recipient_abn: '98621435872'
+  recipient_suburb: Wandal
+  recipient_postcode: '4700'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4700
+  total_value: 48593105.0
+revisions:
+- ga_version_id: GA216863-V1
+  ga_id: GA216863
+  publish_date: '2026-05-14'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA216863-V2
+  ga_id: GA216863
+  publish_date: '2026-05-15'
+  value: 23293105.0
+  reason: Project Terminated

@@ -1,0 +1,46 @@
+award:
+  ga_id: GA13284
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 29597.41
+  variation_value: -2775.8500000000004
+  recipient_name: Lutheran Church of Australia Queensland District
+  recipient_abn: '47291464804'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 26821.559999999998
+revisions:
+- ga_version_id: GA13284-V1
+  ga_id: GA13284
+  publish_date: '2018-11-21'
+  value: -14798.69
+  reason: Decrease in funding
+- ga_version_id: GA13284-V2
+  ga_id: GA13284
+  publish_date: '2019-01-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13284-V3
+  ga_id: GA13284
+  publish_date: '2019-01-18'
+  value: 24244.41
+  reason: Change to End Date
+- ga_version_id: GA13284-V4
+  ga_id: GA13284
+  publish_date: '2020-08-26'
+  value: -12221.57
+  reason: Decrease in funding

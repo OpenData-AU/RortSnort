@@ -1,0 +1,44 @@
+award:
+  ga_id: GA214582
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Interpretable Behaviour Analysis with External Structured Knowledge
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop novel interpretable neural models for predictive
+    analytics tasks on human behaviour, operating on sequence behaviour data associated
+    with external supportive structured knowledge. It is expected to present theoretical
+    foundations for robust representation learning on heterogeneous behaviour data
+    and interpretable machine reasoning models, which can support a broad scope of
+    intelligent systems. Expected outcomes will be a next-generation interpretable
+    behaviour analysis system with versatile abilities to reason over various data
+    structures and provide a high-level interpretability about its reasoning procedure.
+    The benefits will span the research and industry sectors, e.g., retail, healthcare,
+    service provider.
+  approval_date: '2022-01-14'
+  publish_date: '2022-01-20'
+  start_date: '2022-01-14'
+  end_date: '2024-12-31'
+  value: 345000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA214582-V1
+  ga_id: GA214582
+  publish_date: '2024-05-29'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214582-V2
+  ga_id: GA214582
+  publish_date: '2026-02-24'
+  value: null
+  reason: Variation to Grant

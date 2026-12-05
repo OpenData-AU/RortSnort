@@ -1,0 +1,35 @@
+award:
+  ga_id: GA84394
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-06-16'
+  start_date: '2020-06-12'
+  end_date: '2020-10-31'
+  value: 243082.83
+  variation_value: 10541.0
+  recipient_name: Community Options Australia Limited
+  recipient_abn: '36606404127'
+  recipient_suburb: ARTARMON
+  recipient_postcode: '2064'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 253623.83
+revisions:
+- ga_version_id: GA84394-V1
+  ga_id: GA84394
+  publish_date: '2020-08-26'
+  value: 10541.0
+  reason: Increase in funding
+- ga_version_id: GA84394-V2
+  ga_id: GA84394
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA145274
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Food Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-10-14'
+  publish_date: '2021-01-04'
+  start_date: '2021-01-01'
+  end_date: '2022-06-30'
+  value: 101620.75
+  variation_value: 69148.67
+  recipient_name: Hawkesbury City Council
+  recipient_abn: '54659038834'
+  recipient_suburb: WINDSOR
+  recipient_postcode: '2756'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 170769.41999999998
+revisions:
+- ga_version_id: GA145274-V1
+  ga_id: GA145274
+  publish_date: '2022-06-15'
+  value: 69148.67
+  reason: Increase in funding
+- ga_version_id: GA145274-V2
+  ga_id: GA145274
+  publish_date: '2022-07-19'
+  value: null
+  reason: Change to End Date

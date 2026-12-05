@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486182
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 132722.19
+  variation_value: 6204.42
+  recipient_name: Mutkin Residential and Community Care Indigenous Corporation
+  recipient_abn: '25655876205'
+  recipient_suburb: YARRABAH
+  recipient_postcode: '4871'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 138926.61000000002
+revisions:
+- ga_version_id: GA486182-V1
+  ga_id: GA486182
+  publish_date: '2025-11-21'
+  value: 2805.43
+  reason: Increase in funding
+- ga_version_id: GA486182-V2
+  ga_id: GA486182
+  publish_date: '2026-09-02'
+  value: 1455.24
+  reason: Increase in funding
+- ga_version_id: GA486182-V3
+  ga_id: GA486182
+  publish_date: '2026-11-26'
+  value: 1943.75
+  reason: Increase in funding

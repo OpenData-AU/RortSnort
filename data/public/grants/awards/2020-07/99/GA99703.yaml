@@ -1,0 +1,43 @@
+award:
+  ga_id: GA99703
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 7842.69
+  variation_value: 6971.280000000001
+  recipient_name: Gumnuts Early Learning Centre INC.
+  recipient_abn: '40584319641'
+  recipient_suburb: Sale
+  recipient_postcode: '3850'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3860
+  total_value: 14813.970000000001
+revisions:
+- ga_version_id: GA99703-V1
+  ga_id: GA99703
+  publish_date: '2020-09-07'
+  value: 3137.08
+  reason: Additional support payment eligibility
+- ga_version_id: GA99703-V2
+  ga_id: GA99703
+  publish_date: '2020-09-29'
+  value: 1045.69
+  reason: Two Week Extension Victoria
+- ga_version_id: GA99703-V3
+  ga_id: GA99703
+  publish_date: '2020-10-16'
+  value: 2788.51
+  reason: OSHC Extension

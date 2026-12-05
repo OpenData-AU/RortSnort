@@ -1,0 +1,40 @@
+award:
+  ga_id: GA351615
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 54555.47
+  variation_value: 9984.76
+  recipient_name: Homeplace Living Supports Incorporated
+  recipient_abn: '67505353553'
+  recipient_suburb: WOODVILLE
+  recipient_postcode: '5011'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 64540.23
+revisions:
+- ga_version_id: GA351615-V1
+  ga_id: GA351615
+  publish_date: '2024-08-20'
+  value: 722.14
+  reason: Increase in funding
+- ga_version_id: GA351615-V2
+  ga_id: GA351615
+  publish_date: '2025-02-11'
+  value: 9262.62
+  reason: Increase in funding
+- ga_version_id: GA351615-V3
+  ga_id: GA351615
+  publish_date: '2025-04-28'
+  value: null
+  reason: Change to End Date

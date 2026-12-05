@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483415
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 24150.92
+  variation_value: -3773.6600000000003
+  recipient_name: Napranum Aboriginal Shire Council
+  recipient_abn: '43593215992'
+  recipient_suburb: MISSION RIVER
+  recipient_postcode: '4874'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20377.26
+revisions:
+- ga_version_id: GA483415-V1
+  ga_id: GA483415
+  publish_date: '2026-02-04'
+  value: 529.44
+  reason: Increase in funding
+- ga_version_id: GA483415-V2
+  ga_id: GA483415
+  publish_date: '2026-10-19'
+  value: -4303.1
+  reason: Decrease in funding

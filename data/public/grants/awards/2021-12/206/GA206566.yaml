@@ -1,0 +1,35 @@
+award:
+  ga_id: GA206566
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5258
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-11-01'
+  publish_date: '2021-12-17'
+  start_date: '2021-12-10'
+  end_date: '2025-06-30'
+  value: 2177496.2
+  variation_value: 875407.8
+  recipient_name: Murray PHN Limited
+  recipient_abn: '92156423755'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3052904.0
+revisions:
+- ga_version_id: GA206566-V1
+  ga_id: GA206566
+  publish_date: '2023-08-28'
+  value: 286146.95
+  reason: Increase in funding
+- ga_version_id: GA206566-V2
+  ga_id: GA206566
+  publish_date: '2025-06-26'
+  value: 589260.85
+  reason: Change to End Date

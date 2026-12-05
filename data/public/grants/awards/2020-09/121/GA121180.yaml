@@ -1,0 +1,40 @@
+award:
+  ga_id: GA121180
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Youth Service Delivery
+  sub_program: PHN Youth Service Delivery
+  category: Public Health Services
+  go_id: GO3462
+  selection_process: Targeted or Restricted Competitive
+  purpose: PHN Youth Service Delivery
+  approval_date: '2020-06-11'
+  publish_date: '2020-09-07'
+  start_date: '2020-09-01'
+  end_date: '2023-06-30'
+  value: 165000.0
+  variation_value: 2798260.76
+  recipient_name: Melbourne Primary Care Network Limited
+  recipient_abn: '93153323436'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2963260.76
+revisions:
+- ga_version_id: GA121180-V1
+  ga_id: GA121180
+  publish_date: '2021-07-21'
+  value: 2038967.04
+  reason: Increase in funding
+- ga_version_id: GA121180-V2
+  ga_id: GA121180
+  publish_date: '2021-08-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA121180-V3
+  ga_id: GA121180
+  publish_date: '2022-12-11'
+  value: 759293.72
+  reason: Increase in funding

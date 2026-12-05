@@ -1,0 +1,53 @@
+award:
+  ga_id: GA95066
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 27526.77
+  variation_value: 66675.95
+  recipient_name: Brunswick North West Primary School Council
+  recipient_abn: '38797622737'
+  recipient_suburb: Brunswick West
+  recipient_postcode: '3055'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3055
+  total_value: 94202.72
+revisions:
+- ga_version_id: GA95066-V1
+  ga_id: GA95066
+  publish_date: '2020-08-20'
+  value: 14680.94
+  reason: Additional Viability Support Payment
+- ga_version_id: GA95066-V2
+  ga_id: GA95066
+  publish_date: '2020-09-01'
+  value: 3670.24
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA95066-V3
+  ga_id: GA95066
+  publish_date: '2020-09-29'
+  value: 4893.64
+  reason: Two Week Extension Victoria
+- ga_version_id: GA95066-V4
+  ga_id: GA95066
+  publish_date: '2020-10-16'
+  value: 26915.07
+  reason: Low Charged Hours
+- ga_version_id: GA95066-V5
+  ga_id: GA95066
+  publish_date: '2020-10-16'
+  value: 16516.06
+  reason: OSHC Extension

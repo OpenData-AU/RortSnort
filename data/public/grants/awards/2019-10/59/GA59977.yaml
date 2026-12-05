@@ -1,0 +1,50 @@
+award:
+  ga_id: GA59977
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Joint Replacement Registry
+  sub_program: National Joint Replacement Registry
+  category: Medical Research
+  go_id: GO2646
+  selection_process: Closed Non-Competitive
+  purpose: National Joint Replacement Registry
+  approval_date: '2019-09-23'
+  publish_date: '2019-10-25'
+  start_date: '2019-10-10'
+  end_date: '2023-06-30'
+  value: 10454400.0
+  variation_value: 9696480.2
+  recipient_name: Australian Orthopaedic Association
+  recipient_abn: '45000759795'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20150880.2
+revisions:
+- ga_version_id: GA59977-V1
+  ga_id: GA59977
+  publish_date: '2020-04-06'
+  value: 221150.6
+  reason: Increase in funding
+- ga_version_id: GA59977-V2
+  ga_id: GA59977
+  publish_date: '2021-03-17'
+  value: 561243.1
+  reason: Increase in funding
+- ga_version_id: GA59977-V3
+  ga_id: GA59977
+  publish_date: '2023-10-03'
+  value: 2941744.3
+  reason: Change to End Date
+- ga_version_id: GA59977-V4
+  ga_id: GA59977
+  publish_date: '2024-05-02'
+  value: 1373374.2
+  reason: Increase in funding
+- ga_version_id: GA59977-V5
+  ga_id: GA59977
+  publish_date: '2024-09-15'
+  value: 4598968.0
+  reason: Change to End Date

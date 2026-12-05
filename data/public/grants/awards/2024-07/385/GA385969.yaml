@@ -1,0 +1,40 @@
+award:
+  ga_id: GA385969
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Fetal Alcohol Spectrum Disorder
+  sub_program: Fetal Alcohol Spectrum Disorder
+  category: Addiction and Substance Abuse
+  go_id: GO6430
+  selection_process: Closed Non-Competitive
+  purpose: Fetal Alcohol Spectrum Disorder
+  approval_date: '2023-11-08'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2025-06-30'
+  value: 1072000.0
+  variation_value: 3384215.0
+  recipient_name: Monash Health
+  recipient_abn: '82142080338'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4456215.0
+revisions:
+- ga_version_id: GA385969-V1
+  ga_id: GA385969
+  publish_date: '2025-07-17'
+  value: 1095462.0
+  reason: Change to End Date
+- ga_version_id: GA385969-V2
+  ga_id: GA385969
+  publish_date: '2026-05-14'
+  value: 1121753.0
+  reason: Change to End Date
+- ga_version_id: GA385969-V3
+  ga_id: GA385969
+  publish_date: '2026-09-17'
+  value: 1167000.0
+  reason: Increase in funding

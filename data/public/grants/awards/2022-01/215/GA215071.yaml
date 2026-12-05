@@ -1,0 +1,44 @@
+award:
+  ga_id: GA215071
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Why do neutrophils swarm?
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to combine novel immunology, microscopy and computational
+    approaches to investigate how immune cells called neutrophils cooperate to protect
+    the host against microbes. Neutrophils are rapidly recruited to sites of inflammation
+    and then utilise a type of highly coordinated collective behaviour termed swarming.
+    However, the role of neutrophil swarms in fighting off infection is poorly understood.
+    The project is poised to generate new knowledge on the importance of immune cell
+    cooperation by developing in silico models of the immune response. The project
+    will provide benefit through enhanced understanding of fundamental principles
+    of immunity and develop new computational tools to model complex immune function
+    in silico.
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 560107.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA215071-V1
+  ga_id: GA215071
+  publish_date: '2023-07-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215071-V2
+  ga_id: GA215071
+  publish_date: '2025-04-01'
+  value: null
+  reason: Variation to Grant

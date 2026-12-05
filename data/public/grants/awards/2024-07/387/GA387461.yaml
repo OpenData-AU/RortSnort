@@ -1,0 +1,37 @@
+award:
+  ga_id: GA387461
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: GO6796
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2024-06-18'
+  publish_date: '2024-07-23'
+  start_date: '2024-07-01'
+  end_date: '2026-06-30'
+  value: 66000.0
+  variation_value: null
+  recipient_name: Uniting (Victoria and Tasmania) Limited
+  recipient_abn: '81098317125'
+  recipient_suburb: BAGDAD
+  recipient_postcode: '7030'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA387461-V1
+  ga_id: GA387461
+  publish_date: '2024-08-21'
+  value: null
+  reason: Incorrect Start Date provided
+- ga_version_id: GA387461-V2
+  ga_id: GA387461
+  publish_date: '2025-07-10'
+  value: null
+  reason: Correcting Start Date

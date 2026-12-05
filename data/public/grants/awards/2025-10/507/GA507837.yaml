@@ -1,0 +1,36 @@
+award:
+  ga_id: GA507837
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO7846
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2025-08-25'
+  publish_date: '2025-10-02'
+  start_date: '2025-09-29'
+  end_date: '2028-06-30'
+  value: 16676008.17
+  variation_value: 6650903.05
+  recipient_name: SA Rural Health Network Limited
+  recipient_abn: '27152430914'
+  recipient_suburb: NURIOOTPA
+  recipient_postcode: '5355'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23326911.22
+revisions:
+- ga_version_id: GA507837-V1
+  ga_id: GA507837
+  publish_date: '2026-05-27'
+  value: 6545440.55
+  reason: Increase in funding
+- ga_version_id: GA507837-V2
+  ga_id: GA507837
+  publish_date: '2026-08-05'
+  value: 105462.5
+  reason: Increase in funding

@@ -1,0 +1,63 @@
+award:
+  ga_id: GA15969
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 299144.74
+  variation_value: 856261.15
+  recipient_name: Corporation of the City of Campbelltown
+  recipient_abn: '37379133969'
+  recipient_suburb: ROSTREVOR
+  recipient_postcode: '5073'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1155405.8900000001
+revisions:
+- ga_version_id: GA15969-V1
+  ga_id: GA15969
+  publish_date: '2019-05-13'
+  value: 4487.18
+  reason: Increase in funding
+- ga_version_id: GA15969-V2
+  ga_id: GA15969
+  publish_date: '2020-08-26'
+  value: 317745.32
+  reason: Change to End Date
+- ga_version_id: GA15969-V3
+  ga_id: GA15969
+  publish_date: '2022-04-12'
+  value: 164900.0
+  reason: Increase in funding
+- ga_version_id: GA15969-V4
+  ga_id: GA15969
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15969-V5
+  ga_id: GA15969
+  publish_date: '2023-02-10'
+  value: 181390.0
+  reason: Increase in funding
+- ga_version_id: GA15969-V6
+  ga_id: GA15969
+  publish_date: '2023-03-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15969-V7
+  ga_id: GA15969
+  publish_date: '2024-06-25'
+  value: 187738.65
+  reason: Change to End Date

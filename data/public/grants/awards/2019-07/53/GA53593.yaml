@@ -1,0 +1,43 @@
+award:
+  ga_id: GA53593
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 8482.05
+  variation_value: 17752.62
+  recipient_name: Mansfield Shire Council
+  recipient_abn: '74566834923'
+  recipient_suburb: MANSFIELD
+  recipient_postcode: '3722'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 26234.67
+revisions:
+- ga_version_id: GA53593-V1
+  ga_id: GA53593
+  publish_date: '2019-11-18'
+  value: 127.23
+  reason: Increase in funding
+- ga_version_id: GA53593-V2
+  ga_id: GA53593
+  publish_date: '2020-04-20'
+  value: 17625.39
+  reason: Increase in funding
+- ga_version_id: GA53593-V3
+  ga_id: GA53593
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date

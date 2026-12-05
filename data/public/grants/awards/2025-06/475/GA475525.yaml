@@ -1,0 +1,30 @@
+award:
+  ga_id: GA475525
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Fight Motor Neuron Disease
+  sub_program: Fight Motor Neuron Disease
+  category: Medical Research
+  go_id: GO7414
+  selection_process: Closed Non-Competitive
+  purpose: Fight Motor Neuron Disease
+  approval_date: '2025-03-11'
+  publish_date: '2025-06-05'
+  start_date: '2025-05-27'
+  end_date: '2026-05-30'
+  value: 2200000.0
+  variation_value: null
+  recipient_name: Cure for MND Foundation Inc.
+  recipient_abn: '62740350704'
+  recipient_suburb: BURNLEY
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA475525-V1
+  ga_id: GA475525
+  publish_date: '2025-12-18'
+  value: null
+  reason: Change to End Date

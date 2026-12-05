@@ -1,0 +1,30 @@
+award:
+  ga_id: GA122160
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Package Assisting Small Exporters
+  sub_program: Package Assisting Small Exporters
+  category: Business Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Support Package Assisting Small Exporters
+  approval_date: '2020-06-24'
+  publish_date: '2020-09-14'
+  start_date: '2020-08-31'
+  end_date: '2021-06-30'
+  value: 101200.0
+  variation_value: null
+  recipient_name: Grain Trade Australia Ltd
+  recipient_abn: '70979095411'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA122160-V1
+  ga_id: GA122160
+  publish_date: '2021-10-08'
+  value: null
+  reason: Change to End Date

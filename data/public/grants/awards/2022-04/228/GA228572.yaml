@@ -1,0 +1,30 @@
+award:
+  ga_id: GA228572
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Implement Improved Payment in Home Care
+  sub_program: Implement Improved Payments in Home Care
+  category: Aged Care
+  go_id: GO4565
+  selection_process: Closed Non-Competitive
+  purpose: Implement Improved Payments in Home Care
+  approval_date: '2022-01-10'
+  publish_date: '2022-04-11'
+  start_date: '2022-04-08'
+  end_date: '2022-09-30'
+  value: 65000.0
+  variation_value: null
+  recipient_name: Shire of Dowerin
+  recipient_abn: '35939977194'
+  recipient_suburb: DOWERIN
+  recipient_postcode: '6461'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA228572-V1
+  ga_id: GA228572
+  publish_date: '2022-09-16'
+  value: null
+  reason: Change to End Date

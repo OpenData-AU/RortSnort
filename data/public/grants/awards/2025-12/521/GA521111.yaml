@@ -1,0 +1,40 @@
+award:
+  ga_id: GA521111
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Advancing 3D Generative Foundation Model for Multi-scale Biomedical
+    Images
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7575
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to enhance 2D multi-scale biomedical image analysis by
+    leveraging 3D information through advanced generative artificial intelligence
+    (AI) algorithms. While 3D biomedical imaging offers detailed insights, its high-cost
+    limits accessibility, making 2D imaging more common. We propose developing a 3D
+    generative foundation model for multi-scale biomedical images (3DGBio), trained
+    on extensive multi-scale 2D-3D images, to generate 3D images from 2D counterparts.
+    Our goals include creating a 2D-3D generative algorithm, fine-tuning it for specific
+    biological scales. This approach will make advanced 3D insights more accessible
+    and practical for various research applications and lead to potential long-term
+    health sector benefits.
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-09'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 549163.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA521111-V1
+  ga_id: GA521111
+  publish_date: '2026-02-03'
+  value: null
+  reason: Variation to Grant

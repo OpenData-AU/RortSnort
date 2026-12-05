@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483348
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 43438.12
+  variation_value: -21263.239999999998
+  recipient_name: Carrathool Shire Council
+  recipient_abn: '86008844676'
+  recipient_suburb: GOOLGOWI
+  recipient_postcode: '2652'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22174.880000000005
+revisions:
+- ga_version_id: GA483348-V1
+  ga_id: GA483348
+  publish_date: '2026-01-28'
+  value: 952.29
+  reason: Increase in funding
+- ga_version_id: GA483348-V2
+  ga_id: GA483348
+  publish_date: '2026-06-25'
+  value: -22215.53
+  reason: Decrease in funding

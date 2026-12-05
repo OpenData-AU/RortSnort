@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486777
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Sector Support and Development
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-06-30'
+  value: 73129.25
+  variation_value: 73129.25
+  recipient_name: Cardinia Shire Council
+  recipient_abn: '32210906807'
+  recipient_suburb: OFFICER
+  recipient_postcode: '3809'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 146258.5
+revisions:
+- ga_version_id: GA486777-V1
+  ga_id: GA486777
+  publish_date: '2026-08-05'
+  value: 73129.25
+  reason: Change to End Date

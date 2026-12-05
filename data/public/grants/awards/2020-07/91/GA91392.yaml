@@ -1,0 +1,43 @@
+award:
+  ga_id: GA91392
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre Based Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-03-12'
+  publish_date: '2020-07-06'
+  start_date: '2020-07-01'
+  end_date: '2022-06-30'
+  value: 118566.78
+  variation_value: 73421.65
+  recipient_name: Cooinda Coonabarabran Limited
+  recipient_abn: '59457905483'
+  recipient_suburb: COONABARABRAN
+  recipient_postcode: '2357'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 191988.43
+revisions:
+- ga_version_id: GA91392-V1
+  ga_id: GA91392
+  publish_date: '2021-10-12'
+  value: 4205.23
+  reason: Increase in funding
+- ga_version_id: GA91392-V2
+  ga_id: GA91392
+  publish_date: '2022-03-11'
+  value: 69216.42
+  reason: Increase in funding
+- ga_version_id: GA91392-V3
+  ga_id: GA91392
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date

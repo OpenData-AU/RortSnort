@@ -1,0 +1,50 @@
+award:
+  ga_id: GA184751
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-08-03'
+  start_date: '2021-08-02'
+  end_date: '2023-06-30'
+  value: 109557.01
+  variation_value: 55878.81
+  recipient_name: UnitingCare Lithgow
+  recipient_abn: '84529378370'
+  recipient_suburb: LITHGOW
+  recipient_postcode: '2790'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 165435.82
+revisions:
+- ga_version_id: GA184751-V1
+  ga_id: GA184751
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA184751-V2
+  ga_id: GA184751
+  publish_date: '2022-08-15'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA184751-V3
+  ga_id: GA184751
+  publish_date: '2022-11-01'
+  value: 55092.09
+  reason: Increase in funding
+- ga_version_id: GA184751-V4
+  ga_id: GA184751
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA184751-V5
+  ga_id: GA184751
+  publish_date: '2023-07-31'
+  value: 786.72
+  reason: Increase in funding

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA411075
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Post-quantum Biometrics-based Authentication Key Exchange Protocol
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Australian Competition and Consumer Commission reported over $10m in
+    identity theft loss in 2022.  Bio-cryptography is emerging as a promising theoretical
+    framework combining the advantages of cryptography and biometrics.  Recently,
+    bio-cryptography development has largely stalled due to the challenge of integrating
+    biometrics authentication capability into the cryptography key generation/distribution.
+    This project aims to develop a unified theoretical framework, removing the technical
+    obstacles hindering the bio-cryptography's progress. A new knowledge base will
+    be established. The project deliverables can address the issue of identity theft
+    effectively and protect Australia from cyberattacks.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 501636.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA411075-V1
+  ga_id: GA411075
+  publish_date: '2026-03-03'
+  value: null
+  reason: Variation to Grant

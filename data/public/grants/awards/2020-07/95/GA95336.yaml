@@ -1,0 +1,53 @@
+award:
+  ga_id: GA95336
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 5076.0
+  variation_value: 12295.199999999999
+  recipient_name: Tooradin Primary School
+  recipient_abn: '67998753903'
+  recipient_suburb: Tooradin
+  recipient_postcode: '3977'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3977
+  total_value: 17371.199999999997
+revisions:
+- ga_version_id: GA95336-V1
+  ga_id: GA95336
+  publish_date: '2020-08-20'
+  value: 2707.2
+  reason: Additional Viability Support Payment
+- ga_version_id: GA95336-V2
+  ga_id: GA95336
+  publish_date: '2020-09-01'
+  value: 676.8
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA95336-V3
+  ga_id: GA95336
+  publish_date: '2020-09-29'
+  value: 902.4
+  reason: Two Week Extension Victoria
+- ga_version_id: GA95336-V4
+  ga_id: GA95336
+  publish_date: '2020-10-16'
+  value: 4963.2
+  reason: Low Charged Hours
+- ga_version_id: GA95336-V5
+  ga_id: GA95336
+  publish_date: '2020-10-16'
+  value: 3045.6
+  reason: OSHC Extension

@@ -1,0 +1,34 @@
+award:
+  ga_id: GA32694
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Infrastructure Investment Program
+  sub_program: Port Botany Rail Line Duplication Development Phase and Delivery Phase
+  category: Infrastructure
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Australian Rail Track Corporation to undertake the Development Phase
+    and Delivery Phase for the Port Botany Rail Line Duplication project, comprising
+    the Botany Rail Line Duplication between Mascot and Botany, and the Cabramatta
+    Loop on the Southern Sydney Freight Line.
+  approval_date: '2019-01-15'
+  publish_date: '2019-01-22'
+  start_date: '2019-01-15'
+  end_date: '2020-06-30'
+  value: 30000000.0
+  variation_value: 370000000.0
+  recipient_name: Australian Rail Track Corporation Limited
+  recipient_abn: '75081455754'
+  recipient_suburb: Keswick Terminal
+  recipient_postcode: '5035'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2020
+  total_value: 400000000.0
+revisions:
+- ga_version_id: GA32694-V1
+  ga_id: GA32694
+  publish_date: '2020-01-07'
+  value: 370000000.0
+  reason: Extension to end date, increased value, updated scope

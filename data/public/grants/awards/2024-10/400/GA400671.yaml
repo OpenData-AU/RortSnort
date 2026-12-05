@@ -1,0 +1,36 @@
+award:
+  ga_id: GA400671
+  uuid: null
+  agency: Department of Social Services
+  program: Inclusive Communities Grants
+  sub_program: Strong and Resilient Communities - Inclusive Communities Grants
+  category: Community Development
+  go_id: GO6638
+  selection_process: Open Competitive
+  purpose: Inclusive Communities grants aim to improve the social and economic participation
+    of vulnerable and disadvantaged individuals.
+  approval_date: '2024-07-25'
+  publish_date: '2024-10-31'
+  start_date: '2024-10-23'
+  end_date: '2026-06-30'
+  value: 364650.0
+  variation_value: 8241.09
+  recipient_name: WomenCAN Australasia Ltd
+  recipient_abn: '63636406972'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 372891.09
+revisions:
+- ga_version_id: GA400671-V1
+  ga_id: GA400671
+  publish_date: '2025-08-15'
+  value: 8241.09
+  reason: Increase in funding
+- ga_version_id: GA400671-V2
+  ga_id: GA400671
+  publish_date: '2026-03-12'
+  value: null
+  reason: Change to End Date

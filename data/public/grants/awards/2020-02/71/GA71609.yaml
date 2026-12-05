@@ -1,0 +1,35 @@
+award:
+  ga_id: GA71609
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: GO2036
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2019-11-15'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-22'
+  end_date: '2024-06-30'
+  value: 5142610.0
+  variation_value: 118355.03
+  recipient_name: The Trustee for Good Shepherd Lodge Charitable Trust
+  recipient_abn: '99062125034'
+  recipient_suburb: MACKAY
+  recipient_postcode: '4740'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5260965.03
+revisions:
+- ga_version_id: GA71609-V1
+  ga_id: GA71609
+  publish_date: '2023-07-31'
+  value: -123530.0
+  reason: Decrease in funding
+- ga_version_id: GA71609-V2
+  ga_id: GA71609
+  publish_date: '2024-03-28'
+  value: 241885.03
+  reason: Increase in funding

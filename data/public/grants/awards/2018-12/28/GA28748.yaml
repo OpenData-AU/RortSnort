@@ -1,0 +1,75 @@
+award:
+  ga_id: GA28748
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Principled statistical methods for high-dimensional correlation networks
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a novel and principled approach for building
+    correlation networks. Correlation networks aim to identify the most significant
+    associations present in modern massive datasets, and have numerous applications,
+    ranging from the biomedical and environmental sciences to the social sciences.
+    Nodes of such networks represent features, and edges represent associations, or
+    the lack thereof. Current methods are not readily scalable to modern ultra-high
+    dimensional settings, and do not account for uncertainty in the estimated associations.
+    This project will develop a principled, highly scalable methodology for building
+    such networks, which incorporates uncertainty quantification. Emphasis is placed
+    on modern ultra-high dimensional settings in which differentiating a true correlation
+    from a spurious one is a notoriously difficult task.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 300000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA28748-V1
+  ga_id: GA28748
+  publish_date: '2019-01-22'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28748-V2
+  ga_id: GA28748
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28748-V3
+  ga_id: GA28748
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28748-V4
+  ga_id: GA28748
+  publish_date: '2022-07-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28748-V5
+  ga_id: GA28748
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28748-V6
+  ga_id: GA28748
+  publish_date: '2024-05-08'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28748-V7
+  ga_id: GA28748
+  publish_date: '2025-09-16'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28748-V8
+  ga_id: GA28748
+  publish_date: '2026-06-23'
+  value: null
+  reason: Variation to Grant

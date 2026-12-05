@@ -1,0 +1,33 @@
+award:
+  ga_id: GA215887
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Business Research and Innovation Initiative
+  sub_program: Continuous update of rules for RAS-AI technologies
+  category: Industry Innovation
+  go_id: GO4622
+  selection_process: Open Competitive
+  purpose: ComplAI tests RAS-AI technologies by simulating their behaviour in a set
+    of scenarios to measure compliance against rules defined by regulators. The simulator
+    takes a user-provided model of their robot and control logic and simulates it
+    in an artificial environment. Its behaviour is measured against rules, which may
+    include things such as collision avoidance, respect for geofencing, and harm avoidance
+    to marine wildlife. The scenarios are designed to cover common RAS-AI use-cases,
+    but also include AI-generated scenarios to pre-emptively identify possible failure
+    modes. Through close collaboration with regulators, rules will be continuously
+    updated to ensure a more streamlined certification process for new RAS-AI technologies.
+  approval_date: '2021-10-06'
+  publish_date: '2022-01-31'
+  start_date: '2022-01-25'
+  end_date: '2022-10-07'
+  value: 110000.0
+  variation_value: null
+  recipient_name: THAUM PTY LTD
+  recipient_abn: '94623810337'
+  recipient_suburb: BRADDON
+  recipient_postcode: '2612'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: 110000.0
+revisions: []

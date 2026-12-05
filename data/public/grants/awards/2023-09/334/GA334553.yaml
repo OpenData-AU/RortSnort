@@ -1,0 +1,38 @@
+award:
+  ga_id: GA334553
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Deep Adder Networks on Edge Devices
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5767
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to empower edge devices with intelligence by developing
+    advanced deep neural networks that address the conflict between the high resource
+    requirements of deep learning and the generally inadequate performance of the
+    edge. Multiplication has been the dominant type of operation in deep learning,
+    though the addition is known to be much cheaper. This project expects to yield
+    theories and algorithms that allow deep neural networks consisting of nearly pure
+    additions to fulfil the requisites of accuracy, robustness, calibration and generalisation
+    in real-world computer vision tasks. The success of this project will benefit
+    deep learning-based products on smartphones or robots in health and cybersecurity.
+  approval_date: '2023-08-30'
+  publish_date: '2023-09-06'
+  start_date: '2023-08-30'
+  end_date: '2027-06-30'
+  value: 960341.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA334553-V1
+  ga_id: GA334553
+  publish_date: '2023-10-25'
+  value: null
+  reason: Variation to Grant

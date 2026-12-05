@@ -1,0 +1,65 @@
+award:
+  ga_id: GA53425
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5363
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2019-03-25'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-24'
+  end_date: '2022-06-30'
+  value: 271381.8
+  variation_value: 516834.49
+  recipient_name: The Salvation Army (Queensland) Property Trust
+  recipient_abn: '32234126186'
+  recipient_suburb: REDFERN
+  recipient_postcode: '2016'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 788216.29
+revisions:
+- ga_version_id: GA53425-V1
+  ga_id: GA53425
+  publish_date: '2022-02-01'
+  value: 92736.05
+  reason: Increase in funding
+- ga_version_id: GA53425-V2
+  ga_id: GA53425
+  publish_date: '2022-02-03'
+  value: 995.07
+  reason: Increase in funding
+- ga_version_id: GA53425-V3
+  ga_id: GA53425
+  publish_date: '2022-04-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53425-V4
+  ga_id: GA53425
+  publish_date: '2023-04-20'
+  value: 291838.74
+  reason: Increase in funding
+- ga_version_id: GA53425-V5
+  ga_id: GA53425
+  publish_date: '2023-06-30'
+  value: 3556.1
+  reason: Change to End Date
+- ga_version_id: GA53425-V6
+  ga_id: GA53425
+  publish_date: '2024-08-20'
+  value: 11903.36
+  reason: Increase in funding
+- ga_version_id: GA53425-V7
+  ga_id: GA53425
+  publish_date: '2025-02-28'
+  value: 4080.92
+  reason: Increase in funding
+- ga_version_id: GA53425-V8
+  ga_id: GA53425
+  publish_date: '2026-06-10'
+  value: 111724.25
+  reason: Change to End Date

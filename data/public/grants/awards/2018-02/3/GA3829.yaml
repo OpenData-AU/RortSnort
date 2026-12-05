@@ -1,0 +1,42 @@
+award:
+  ga_id: GA3829
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-02-02'
+  publish_date: '2018-02-26'
+  start_date: '2018-02-22'
+  end_date: '2018-07-01'
+  value: 5500.0
+  variation_value: null
+  recipient_name: COLD LOGIC PTY LTD
+  recipient_abn: '63087198249'
+  recipient_suburb: PORT ADELAIDE
+  recipient_postcode: '5015'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5015
+  total_value: null
+revisions:
+- ga_version_id: GA3829-V1
+  ga_id: GA3829
+  publish_date: '2018-03-22'
+  value: null
+  reason: update end date
+- ga_version_id: GA3829-V2
+  ga_id: GA3829
+  publish_date: '2018-05-29'
+  value: null
+  reason: Update finish date
+- ga_version_id: GA3829-V3
+  ga_id: GA3829
+  publish_date: '2018-07-30'
+  value: null
+  reason: Extend end date

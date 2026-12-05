@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109226
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 25200.0
+  variation_value: 13800.0
+  recipient_name: Ravenshoe Rural & Remote Aged & Disabled Care (RADCARE) Inc.
+  recipient_abn: '79115909900'
+  recipient_suburb: RAVENSHOE
+  recipient_postcode: '4888'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 39000.0
+revisions:
+- ga_version_id: GA109226-V1
+  ga_id: GA109226
+  publish_date: '2020-09-16'
+  value: 480.0
+  reason: Increase in funding
+- ga_version_id: GA109226-V2
+  ga_id: GA109226
+  publish_date: '2021-02-26'
+  value: 13320.0
+  reason: Increase in funding
+- ga_version_id: GA109226-V3
+  ga_id: GA109226
+  publish_date: '2021-03-09'
+  value: null
+  reason: Change to End Date

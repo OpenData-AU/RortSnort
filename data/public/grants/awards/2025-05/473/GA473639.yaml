@@ -1,0 +1,31 @@
+award:
+  ga_id: GA473639
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-07'
+  publish_date: '2025-05-15'
+  start_date: '2025-05-14'
+  end_date: '2026-11-30'
+  value: 218819.9
+  variation_value: 2753.6
+  recipient_name: The trustee for Abweh Family Trust
+  recipient_abn: '44531384922'
+  recipient_suburb: Woodlands
+  recipient_postcode: '6018'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 221573.5
+revisions:
+- ga_version_id: GA473639-V1
+  ga_id: GA473639
+  publish_date: '2026-06-24'
+  value: 2753.6
+  reason: Updates to Maximum Cap values

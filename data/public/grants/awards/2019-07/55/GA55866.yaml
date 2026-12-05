@@ -1,0 +1,43 @@
+award:
+  ga_id: GA55866
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program
+  sub_program: Strategic Policy Grant
+  category: Defence
+  go_id: GO2412
+  selection_process: Open Competitive
+  purpose: "This Grant is being provided as part of the Strategic Outreach Grants
+    Program (2019 round).\r\nThe purpose of the Grant is to deliver outcomes that
+    support Defence's policy objective to improve and increase the strategic policy
+    workforce's capability to deliver high quality policy advice to Defence and Government."
+  approval_date: '2018-12-14'
+  publish_date: '2019-07-16'
+  start_date: '2019-09-01'
+  end_date: '2022-08-31'
+  value: 1993350.0
+  variation_value: null
+  recipient_name: Lowy Institute
+  recipient_abn: '40102792174'
+  recipient_suburb: Sydney
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2000
+  total_value: null
+revisions:
+- ga_version_id: GA55866-V1
+  ga_id: GA55866
+  publish_date: '2020-05-11'
+  value: null
+  reason: Correction amount
+- ga_version_id: GA55866-V2
+  ga_id: GA55866
+  publish_date: '2023-06-07'
+  value: null
+  reason: Cassie Variation Bulk - June 2023
+- ga_version_id: GA55866-V3
+  ga_id: GA55866
+  publish_date: '2026-02-02'
+  value: null
+  reason: 'Correction: Internal Ref and end date'

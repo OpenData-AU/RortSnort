@@ -1,0 +1,50 @@
+award:
+  ga_id: GA190631
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2021-06-30'
+  publish_date: '2021-10-01'
+  start_date: '2021-10-01'
+  end_date: '2022-06-30'
+  value: 60386.08
+  variation_value: 256343.05
+  recipient_name: Multicultural Community Services Geelong Inc.
+  recipient_abn: '71355229834'
+  recipient_suburb: NORTH GEELONG
+  recipient_postcode: '3215'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 316729.13
+revisions:
+- ga_version_id: GA190631-V1
+  ga_id: GA190631
+  publish_date: '2022-04-11'
+  value: 81722.5
+  reason: Increase in funding
+- ga_version_id: GA190631-V2
+  ga_id: GA190631
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA190631-V3
+  ga_id: GA190631
+  publish_date: '2023-06-13'
+  value: 85808.63
+  reason: Increase in funding
+- ga_version_id: GA190631-V4
+  ga_id: GA190631
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA190631-V5
+  ga_id: GA190631
+  publish_date: '2024-09-13'
+  value: 88811.92
+  reason: Change to End Date

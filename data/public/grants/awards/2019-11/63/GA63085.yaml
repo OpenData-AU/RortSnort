@@ -1,0 +1,42 @@
+award:
+  ga_id: GA63085
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-08-09'
+  publish_date: '2019-11-21'
+  start_date: '2019-11-01'
+  end_date: '2021-06-30'
+  value: 1296298.22
+  variation_value: 24068.45
+  recipient_name: UnitingCare West
+  recipient_abn: '75467729203'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1320366.67
+revisions:
+- ga_version_id: GA63085-V1
+  ga_id: GA63085
+  publish_date: '2019-11-22'
+  value: 41529.26
+  reason: Increase in funding
+- ga_version_id: GA63085-V2
+  ga_id: GA63085
+  publish_date: '2019-12-02'
+  value: -4666.89
+  reason: Decrease in funding
+- ga_version_id: GA63085-V3
+  ga_id: GA63085
+  publish_date: '2020-10-21'
+  value: -12793.92
+  reason: Decrease in funding

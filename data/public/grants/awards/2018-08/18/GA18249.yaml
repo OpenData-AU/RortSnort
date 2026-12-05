@@ -1,0 +1,37 @@
+award:
+  ga_id: GA18249
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-08-10'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 44000.0
+  variation_value: null
+  recipient_name: Warawyn Early Learning Centre
+  recipient_abn: '63230661513'
+  recipient_suburb: WYNYARD
+  recipient_postcode: '7325'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA18249-V1
+  ga_id: GA18249
+  publish_date: '2018-11-02'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA18249-V2
+  ga_id: GA18249
+  publish_date: '2020-09-07'
+  value: null
+  reason: Change to End Date

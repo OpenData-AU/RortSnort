@@ -1,0 +1,38 @@
+award:
+  ga_id: GA68739
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Structure guided mapping of protein interactions and their perturbation
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1742
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'Protein interactions are central to most biological processes, and significant
+    effort has been devoted to trying to unravel these complicated networks. This
+    project aims to develop new approaches to better understand these interactions,
+    and the consequences of their perturbation. The main expected contributions will
+    be: (i) methods to identify likely protein interaction sites using population
+    conservation; (ii) computational approaches to assess the effects of any type
+    of mutation on the interaction; and (iii) an understanding of how disruption of
+    a specific interaction can affect the complicated biological network within a
+    cell.'
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 427098.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3053
+  total_value: null
+revisions:
+- ga_version_id: GA68739-V1
+  ga_id: GA68739
+  publish_date: '2020-02-07'
+  value: null
+  reason: Variation to Grant

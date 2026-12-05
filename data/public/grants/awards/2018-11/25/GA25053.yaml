@@ -1,0 +1,52 @@
+award:
+  ga_id: GA25053
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users? physical, cognitive and perceptual abilities.
+  approval_date: '2018-07-01'
+  publish_date: '2018-11-09'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 441282.91
+  variation_value: 834696.42
+  recipient_name: Cerebral Palsy Alliance
+  recipient_abn: '45000062288'
+  recipient_suburb: ALLAMBIE HEIGHTS
+  recipient_postcode: '2100'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1275979.33
+revisions:
+- ga_version_id: GA25053-V1
+  ga_id: GA25053
+  publish_date: '2019-04-16'
+  value: -8121.76
+  reason: Decrease in funding
+- ga_version_id: GA25053-V2
+  ga_id: GA25053
+  publish_date: '2019-06-11'
+  value: 419015.71
+  reason: Increase in funding
+- ga_version_id: GA25053-V3
+  ga_id: GA25053
+  publish_date: '2019-06-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA25053-V4
+  ga_id: GA25053
+  publish_date: '2020-08-26'
+  value: 429491.09
+  reason: Change to End Date
+- ga_version_id: GA25053-V5
+  ga_id: GA25053
+  publish_date: '2021-01-28'
+  value: -5688.62
+  reason: Decrease in funding

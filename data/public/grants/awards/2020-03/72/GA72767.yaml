@@ -1,0 +1,35 @@
+award:
+  ga_id: GA72767
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Emergency Funding
+  sub_program: Dementia and Aged Care Services Fund (DACS)
+  category: Dementia
+  go_id: GO3681
+  selection_process: One-off/Ad hoc
+  purpose: Dementia and Aged Care Services Fund (DACS)
+  approval_date: '2020-03-02'
+  publish_date: '2020-03-19'
+  start_date: '2020-03-18'
+  end_date: '2020-06-30'
+  value: 990000.0
+  variation_value: 742500.0
+  recipient_name: North and West Remote Health Limited
+  recipient_abn: '88150599027'
+  recipient_suburb: CURRAJONG
+  recipient_postcode: '4812'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1732500.0
+revisions:
+- ga_version_id: GA72767-V1
+  ga_id: GA72767
+  publish_date: '2020-08-26'
+  value: 891000.0
+  reason: Change to End Date
+- ga_version_id: GA72767-V2
+  ga_id: GA72767
+  publish_date: '2021-09-16'
+  value: -148500.0
+  reason: Decrease in funding

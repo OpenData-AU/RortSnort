@@ -1,0 +1,68 @@
+award:
+  ga_id: GA222
+  uuid: null
+  agency: Department of Social Services
+  program: Intensive Family Support Services
+  sub_program: Intensive Family Support Services
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'To reduce child neglect IFSS: increases parent and carer capacity; supports
+    the development and implementation of evidence-informed and outcomes focused services
+    and strengthens the capacity of local organisations and the workforce to deliver
+    IFSS.'
+  approval_date: '2015-01-16'
+  publish_date: '2018-01-16'
+  start_date: '2018-01-01'
+  end_date: '2020-06-30'
+  value: 2046147.77
+  variation_value: null
+  recipient_name: The Trustee for SAVE THE CHILDREN AUSTRALIA TRUST
+  recipient_abn: '79685451696'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA222-V1
+  ga_id: GA222
+  publish_date: '2018-03-01'
+  value: null
+  reason: GST
+- ga_version_id: GA222-V2
+  ga_id: GA222
+  publish_date: '2018-12-17'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA222-V3
+  ga_id: GA222
+  publish_date: '2020-06-29'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA222-V4
+  ga_id: GA222
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA222-V5
+  ga_id: GA222
+  publish_date: '2020-07-23'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA222-V6
+  ga_id: GA222
+  publish_date: '2020-11-24'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA222-V7
+  ga_id: GA222
+  publish_date: '2021-01-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA222-V8
+  ga_id: GA222
+  publish_date: '2021-03-19'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA102371
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-24'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 25344.45
+  variation_value: 4505.68
+  recipient_name: Uniting (Victoria and Tasmania) Limited
+  recipient_abn: '81098317125'
+  recipient_suburb: Melbourne
+  recipient_postcode: '3001'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3121
+  total_value: 29850.13
+revisions:
+- ga_version_id: GA102371-V1
+  ga_id: GA102371
+  publish_date: '2020-09-01'
+  value: 3379.26
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA102371-V2
+  ga_id: GA102371
+  publish_date: '2020-09-29'
+  value: 1126.42
+  reason: Two Week Extension Victoria

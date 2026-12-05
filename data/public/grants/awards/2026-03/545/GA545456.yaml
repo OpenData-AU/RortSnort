@@ -1,0 +1,31 @@
+award:
+  ga_id: GA545456
+  uuid: null
+  agency: Department of Education
+  program: ECEC Worker Retention Payment
+  sub_program: Early Childhood Worker Retention Payment (WRP)
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2026-02-26'
+  publish_date: '2026-03-25'
+  start_date: '2026-03-18'
+  end_date: '2026-11-30'
+  value: 13000.0
+  variation_value: 2000.0
+  recipient_name: Napoleons Primary School
+  recipient_abn: '15016745422'
+  recipient_suburb: Napoleons
+  recipient_postcode: '3352'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3352
+  total_value: 15000.0
+revisions:
+- ga_version_id: GA545456-V1
+  ga_id: GA545456
+  publish_date: '2026-08-18'
+  value: 2000.0
+  reason: Max Cap Increase

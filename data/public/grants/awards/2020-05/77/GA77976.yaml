@@ -1,0 +1,30 @@
+award:
+  ga_id: GA77976
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Rural Generalist Pathway
+  sub_program: National Rural Generalist Pathway
+  category: Public Health Services
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: National Rural Generalist Pathway
+  approval_date: '2020-02-18'
+  publish_date: '2020-05-13'
+  start_date: '2020-05-08'
+  end_date: '2020-08-31'
+  value: 523600.0
+  variation_value: null
+  recipient_name: Darling Downs Hospital and Health Service
+  recipient_abn: '64109516141'
+  recipient_suburb: TOOWOOMBA
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA77976-V1
+  ga_id: GA77976
+  publish_date: '2020-09-21'
+  value: null
+  reason: Change to End Date

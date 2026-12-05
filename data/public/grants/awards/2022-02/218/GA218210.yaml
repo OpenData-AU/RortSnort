@@ -1,0 +1,35 @@
+award:
+  ga_id: GA218210
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NPCP Grants
+  sub_program: National Palliative Care Project Grants
+  category: Palliative Care
+  go_id: GO1995
+  selection_process: Open Competitive
+  purpose: National Palliative Care Project Grants
+  approval_date: '2021-08-01'
+  publish_date: '2022-02-18'
+  start_date: '2022-02-10'
+  end_date: '2023-06-30'
+  value: 691221.75
+  variation_value: null
+  recipient_name: The Queensland University of Technology
+  recipient_abn: '83791724622'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA218210-V1
+  ga_id: GA218210
+  publish_date: '2023-03-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA218210-V2
+  ga_id: GA218210
+  publish_date: '2025-07-17'
+  value: null
+  reason: Change to End Date

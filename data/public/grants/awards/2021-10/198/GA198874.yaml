@@ -1,0 +1,35 @@
+award:
+  ga_id: GA198874
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Program Support
+  sub_program: Psychosocial Program Support
+  category: Mental Health
+  go_id: GO4764
+  selection_process: One-off/Ad hoc
+  purpose: Psychosocial Program Support
+  approval_date: '2021-09-20'
+  publish_date: '2021-10-21'
+  start_date: '2021-10-20'
+  end_date: '2022-06-30'
+  value: 330000.0
+  variation_value: 685308.69
+  recipient_name: Kindred Clubhouse Inc
+  recipient_abn: '76507279935'
+  recipient_suburb: HASTINGS
+  recipient_postcode: '3915'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1015308.69
+revisions:
+- ga_version_id: GA198874-V1
+  ga_id: GA198874
+  publish_date: '2022-08-05'
+  value: 660000.0
+  reason: Change to End Date
+- ga_version_id: GA198874-V2
+  ga_id: GA198874
+  publish_date: '2023-07-31'
+  value: 25308.69
+  reason: Increase in funding

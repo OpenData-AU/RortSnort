@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493700
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Sector Support and Development
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-03'
+  end_date: '2026-06-30'
+  value: 10548.6
+  variation_value: 10548.6
+  recipient_name: Kerang District Health
+  recipient_abn: '43863112728'
+  recipient_suburb: KERANG
+  recipient_postcode: '3579'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 21097.2
+revisions:
+- ga_version_id: GA493700-V1
+  ga_id: GA493700
+  publish_date: '2026-08-05'
+  value: 10548.6
+  reason: Change to End Date

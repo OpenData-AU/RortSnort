@@ -1,0 +1,36 @@
+award:
+  ga_id: GA494868
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-03'
+  publish_date: '2025-07-24'
+  start_date: '2025-07-15'
+  end_date: '2026-11-30'
+  value: 133047.52
+  variation_value: -77679.28000000001
+  recipient_name: Mother's Love Early Education and Childcare Service Limited
+  recipient_abn: '35608484537'
+  recipient_suburb: Burwood
+  recipient_postcode: '2134'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 55368.239999999976
+revisions:
+- ga_version_id: GA494868-V1
+  ga_id: GA494868
+  publish_date: '2026-02-23'
+  value: 63636.2
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA494868-V2
+  ga_id: GA494868
+  publish_date: '2026-10-09'
+  value: -141315.48
+  reason: Grant Agreement Cancellation - CCS Cancelled Provider

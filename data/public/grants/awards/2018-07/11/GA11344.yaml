@@ -1,0 +1,53 @@
+award:
+  ga_id: GA11344
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO4265
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 22043.46
+  variation_value: 40175.74
+  recipient_name: Coorong District Council
+  recipient_abn: '36233436743'
+  recipient_suburb: TAILEM BEND
+  recipient_postcode: '5260'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 62219.2
+revisions:
+- ga_version_id: GA11344-V1
+  ga_id: GA11344
+  publish_date: '2018-11-21'
+  value: 12306.82
+  reason: Increase in funding
+- ga_version_id: GA11344-V2
+  ga_id: GA11344
+  publish_date: '2019-03-19'
+  value: 515.26
+  reason: Increase in funding
+- ga_version_id: GA11344-V3
+  ga_id: GA11344
+  publish_date: '2020-08-26'
+  value: 36486.14
+  reason: Change to End Date
+- ga_version_id: GA11344-V4
+  ga_id: GA11344
+  publish_date: '2021-11-19'
+  value: -9132.48
+  reason: Decrease in funding
+- ga_version_id: GA11344-V5
+  ga_id: GA11344
+  publish_date: '2022-02-01'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483553
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 202756.55
+  variation_value: 7348.43
+  recipient_name: Winnam Aboriginal and Torres Strait Islanders Corporation
+  recipient_abn: '83593023581'
+  recipient_suburb: LOTA
+  recipient_postcode: '4179'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 210104.97999999998
+revisions:
+- ga_version_id: GA483553-V1
+  ga_id: GA483553
+  publish_date: '2026-02-04'
+  value: 4444.95
+  reason: Increase in funding
+- ga_version_id: GA483553-V2
+  ga_id: GA483553
+  publish_date: '2026-11-27'
+  value: 2903.48
+  reason: Increase in funding

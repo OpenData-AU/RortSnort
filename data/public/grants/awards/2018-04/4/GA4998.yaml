@@ -1,0 +1,37 @@
+award:
+  ga_id: GA4998
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 24552.58
+  variation_value: -19738.12
+  recipient_name: Skills Innovative Training Enterprises Incorporated
+  recipient_abn: '26689352818'
+  recipient_suburb: WODONGA
+  recipient_postcode: '3690'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4814.460000000003
+revisions:
+- ga_version_id: GA4998-V1
+  ga_id: GA4998
+  publish_date: '2018-05-17'
+  value: -19738.12
+  reason: Value decrease
+- ga_version_id: GA4998-V2
+  ga_id: GA4998
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to End Date

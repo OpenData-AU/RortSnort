@@ -1,0 +1,38 @@
+award:
+  ga_id: GA485455
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 230634.47
+  variation_value: -93222.5
+  recipient_name: The Gold Coast and Districts Home Care "Meals On Wheels" and Senior
+    Citizens Welfare Association Incorporated
+  recipient_abn: '32088289100'
+  recipient_suburb: SOUTHPORT
+  recipient_postcode: '4215'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 137411.97
+revisions:
+- ga_version_id: GA485455-V1
+  ga_id: GA485455
+  publish_date: '2026-01-29'
+  value: 5056.1
+  reason: Increase in funding
+- ga_version_id: GA485455-V2
+  ga_id: GA485455
+  publish_date: '2026-10-19'
+  value: -98278.6
+  reason: Decrease in funding

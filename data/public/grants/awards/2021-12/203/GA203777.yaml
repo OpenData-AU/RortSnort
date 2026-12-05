@@ -1,0 +1,50 @@
+award:
+  ga_id: GA203777
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-29'
+  end_date: '2022-12-31'
+  value: 597134.78
+  variation_value: 2170817.02
+  recipient_name: Cootharinga North Queensland
+  recipient_abn: '92009656679'
+  recipient_suburb: CURRAJONG
+  recipient_postcode: '4812'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2767951.8
+revisions:
+- ga_version_id: GA203777-V1
+  ga_id: GA203777
+  publish_date: '2022-05-17'
+  value: 761260.9
+  reason: Increase in funding
+- ga_version_id: GA203777-V2
+  ga_id: GA203777
+  publish_date: '2022-08-15'
+  value: 26579.58
+  reason: Increase in funding
+- ga_version_id: GA203777-V3
+  ga_id: GA203777
+  publish_date: '2022-10-28'
+  value: 1349528.09
+  reason: Increase in funding
+- ga_version_id: GA203777-V4
+  ga_id: GA203777
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203777-V5
+  ga_id: GA203777
+  publish_date: '2023-07-31'
+  value: 33448.45
+  reason: Increase in funding

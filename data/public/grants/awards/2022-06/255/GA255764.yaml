@@ -1,0 +1,35 @@
+award:
+  ga_id: GA255764
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-30'
+  publish_date: '2022-06-29'
+  start_date: '2022-06-28'
+  end_date: '2022-06-30'
+  value: 26720.0
+  variation_value: 1560.0
+  recipient_name: Menarock Aged Care Services (Highett) Pty Ltd
+  recipient_abn: null
+  recipient_suburb: MONT ALBERT
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 28280.0
+revisions:
+- ga_version_id: GA255764-V1
+  ga_id: GA255764
+  publish_date: '2022-11-09'
+  value: 1560.0
+  reason: Increase in funding
+- ga_version_id: GA255764-V2
+  ga_id: GA255764
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date

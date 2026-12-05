@@ -1,0 +1,63 @@
+award:
+  ga_id: GA11591
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 50475.24
+  variation_value: 167747.88
+  recipient_name: Crookwell/Taralga Aged Care Ltd
+  recipient_abn: '49129121259'
+  recipient_suburb: CROOKWELL
+  recipient_postcode: '2583'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 218223.12
+revisions:
+- ga_version_id: GA11591-V1
+  ga_id: GA11591
+  publish_date: '2019-05-13'
+  value: 757.13
+  reason: Increase in funding
+- ga_version_id: GA11591-V2
+  ga_id: GA11591
+  publish_date: '2020-08-26'
+  value: 143730.06
+  reason: Change to End Date
+- ga_version_id: GA11591-V3
+  ga_id: GA11591
+  publish_date: '2020-10-23'
+  value: 615.6
+  reason: Increase in funding
+- ga_version_id: GA11591-V4
+  ga_id: GA11591
+  publish_date: '2022-05-04'
+  value: 67881.0
+  reason: Increase in funding
+- ga_version_id: GA11591-V5
+  ga_id: GA11591
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA11591-V6
+  ga_id: GA11591
+  publish_date: '2022-09-23'
+  value: -45235.91
+  reason: Decrease in funding
+- ga_version_id: GA11591-V7
+  ga_id: GA11591
+  publish_date: '2022-10-10'
+  value: null
+  reason: Change to End Date

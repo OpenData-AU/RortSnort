@@ -1,0 +1,37 @@
+award:
+  ga_id: GA4588
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-03-15'
+  publish_date: '2018-03-20'
+  start_date: '2018-03-16'
+  end_date: '2019-03-19'
+  value: 55000.0
+  variation_value: 2500.0
+  recipient_name: WA RECREATIONAL & SPORTFISHING COUNCIL
+  recipient_abn: '77922817608'
+  recipient_suburb: HILLARYS
+  recipient_postcode: '6025'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6151
+  total_value: 57500.0
+revisions:
+- ga_version_id: GA4588-V1
+  ga_id: GA4588
+  publish_date: '2019-01-24'
+  value: 2500.0
+  reason: Amend value to exclude GST
+- ga_version_id: GA4588-V2
+  ga_id: GA4588
+  publish_date: '2019-04-23'
+  value: null
+  reason: Extend end date, move funds into 1920FY

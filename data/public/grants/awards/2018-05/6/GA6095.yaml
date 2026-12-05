@@ -1,0 +1,36 @@
+award:
+  ga_id: GA6095
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre-based Respite/Respite Homes
+  sub_program: Centre-based Respite/Respite Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in a home-like environment in the community. This
+    service type is for overnight respite stays.
+  approval_date: '2018-01-16'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 6249.11
+  variation_value: 43320.99
+  recipient_name: The Estia Foundation of Australia
+  recipient_abn: '28070330997'
+  recipient_suburb: GLADESVILLE
+  recipient_postcode: '2111'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 49570.1
+revisions:
+- ga_version_id: GA6095-V1
+  ga_id: GA6095
+  publish_date: '2019-03-29'
+  value: 20127.8
+  reason: Increase in funding
+- ga_version_id: GA6095-V2
+  ga_id: GA6095
+  publish_date: '2020-08-26'
+  value: 23193.19
+  reason: Change to End Date

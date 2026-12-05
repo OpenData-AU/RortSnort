@@ -1,0 +1,30 @@
+award:
+  ga_id: GA509765
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug CHHP Projects
+  sub_program: Alcohol and Other Drug CHHP Projects
+  category: Addiction and Substance Abuse
+  go_id: GO7757
+  selection_process: Closed Non-Competitive
+  purpose: Alcohol and Other Drug CHHP Projects
+  approval_date: '2025-09-09'
+  publish_date: '2025-10-10'
+  start_date: '2025-10-02'
+  end_date: '2026-06-30'
+  value: 777700.0
+  variation_value: 796364.8
+  recipient_name: Capital Health Network Ltd
+  recipient_abn: '82098499471'
+  recipient_suburb: BELCONNEN
+  recipient_postcode: '2617'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1574064.8
+revisions:
+- ga_version_id: GA509765-V1
+  ga_id: GA509765
+  publish_date: '2026-06-25'
+  value: 796364.8
+  reason: Change to End Date

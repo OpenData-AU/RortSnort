@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487617
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 14846872.57
+  variation_value: 538088.42
+  recipient_name: Hornsby Ku-Ring-Gai Aged/Disabled Transport Service Inc
+  recipient_abn: '93115497208'
+  recipient_suburb: TURRAMURRA
+  recipient_postcode: '2074'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15384960.99
+revisions:
+- ga_version_id: GA487617-V1
+  ga_id: GA487617
+  publish_date: '2026-01-29'
+  value: 325480.96
+  reason: Increase in funding
+- ga_version_id: GA487617-V2
+  ga_id: GA487617
+  publish_date: '2026-11-27'
+  value: 212607.46
+  reason: Increase in funding

@@ -1,0 +1,49 @@
+award:
+  ga_id: GA142464
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Walking the city: Digital infrastructure for pedestrian mobility'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: Pedestrian access, flow and management are critical for urban life. However,
+    compared to other forms of mobility pedestrian mobility is significantly more
+    complex. Currently, various incompatible pedestrian route graphs in both outdoor
+    and indoor environments render any analysis biased and non-transparent. This project
+    aims to solve this problem by developing a universal and necessarily hierarchical
+    pedestrian route graph to support critical applications such as urban walkability
+    (health), space and asset management (guidance, flow management), and public safety
+    (evacuation). In contrast to conventional algorithms, we will take a novel approach
+    based on human cognition to define this universal graph and then integrate topology
+    and geometry.
+  approval_date: '2020-12-11'
+  publish_date: '2020-12-15'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 347000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA142464-V1
+  ga_id: GA142464
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142464-V2
+  ga_id: GA142464
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142464-V3
+  ga_id: GA142464
+  publish_date: '2022-05-18'
+  value: null
+  reason: Variation to Grant

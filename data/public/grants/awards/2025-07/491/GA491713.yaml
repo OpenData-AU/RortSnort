@@ -1,0 +1,37 @@
+award:
+  ga_id: GA491713
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Networks Operational and Flexible Funding
+  sub_program: Primary Health Networks Operational & Flexible Funding
+  category: Public Health Services
+  go_id: GO6901
+  selection_process: Closed Non-Competitive
+  purpose: Operational funding is for administration, governance, core functions,
+    stakeholder management, practice support, conducting needs assessments and population
+    health planning. Flexible funding addresses identified national and local priorities.
+  approval_date: '2015-06-01'
+  publish_date: '2025-07-11'
+  start_date: '2015-06-01'
+  end_date: '2027-06-30'
+  value: 392956636.26
+  variation_value: -3794534.52
+  recipient_name: WA Primary Health Alliance Limited
+  recipient_abn: '11602416697'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 389162101.74
+revisions:
+- ga_version_id: GA491713-V1
+  ga_id: GA491713
+  publish_date: '2026-01-21'
+  value: 727228.86
+  reason: Increase in funding
+- ga_version_id: GA491713-V2
+  ga_id: GA491713
+  publish_date: '2026-09-10'
+  value: -4521763.38
+  reason: Decrease in funding

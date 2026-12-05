@@ -1,0 +1,30 @@
+award:
+  ga_id: GA76667
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Meals on Wheels
+  approval_date: '2020-04-08'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-29'
+  end_date: '2021-06-30'
+  value: 44681.04
+  variation_value: null
+  recipient_name: Deniliquin Meals on Wheels Inc
+  recipient_abn: '21372972773'
+  recipient_suburb: DENILIQUIN
+  recipient_postcode: '2710'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA76667-V1
+  ga_id: GA76667
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

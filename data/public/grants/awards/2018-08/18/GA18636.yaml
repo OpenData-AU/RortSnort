@@ -1,0 +1,32 @@
+award:
+  ga_id: GA18636
+  uuid: null
+  agency: Department of Home Affairs
+  program: Dob in a Dealer Campaign
+  sub_program: Dob in a Dealer Campaign
+  category: Addiction and Substance Abuse
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To fight against the impact of both drug use and drug dealing by seeking
+    Australian community support to report persons suspected of dealing in illicit
+    drugs.
+  approval_date: '2018-08-09'
+  publish_date: '2018-08-20'
+  start_date: '2018-08-09'
+  end_date: '2018-08-30'
+  value: 1000000.0
+  variation_value: 100000.0
+  recipient_name: Crime Stoppers Australia Ltd
+  recipient_abn: '98085860206'
+  recipient_suburb: Grange
+  recipient_postcode: '4051'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1100000.0
+revisions:
+- ga_version_id: GA18636-V1
+  ga_id: GA18636
+  publish_date: '2018-09-11'
+  value: 100000.0
+  reason: Correction to amount and term

@@ -1,0 +1,58 @@
+award:
+  ga_id: GA53211
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 123255.55
+  variation_value: 231791.40999999997
+  recipient_name: Yarriambiack Shire Council
+  recipient_abn: '24640824591'
+  recipient_suburb: WARRACKNABEAL
+  recipient_postcode: '3393'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 355046.95999999996
+revisions:
+- ga_version_id: GA53211-V1
+  ga_id: GA53211
+  publish_date: '2019-11-18'
+  value: 1848.83
+  reason: Increase in funding
+- ga_version_id: GA53211-V2
+  ga_id: GA53211
+  publish_date: '2020-04-20'
+  value: 76691.39
+  reason: Increase in funding
+- ga_version_id: GA53211-V3
+  ga_id: GA53211
+  publish_date: '2020-04-22'
+  value: 75409.43
+  reason: Increase in funding
+- ga_version_id: GA53211-V4
+  ga_id: GA53211
+  publish_date: '2020-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53211-V5
+  ga_id: GA53211
+  publish_date: '2022-05-04'
+  value: 77841.76
+  reason: Increase in funding
+- ga_version_id: GA53211-V6
+  ga_id: GA53211
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date

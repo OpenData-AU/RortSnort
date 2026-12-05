@@ -1,0 +1,40 @@
+award:
+  ga_id: GA387077
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Ear and Eyes Trachoma
+  sub_program: Ear and Eyes Trachoma
+  category: Indigenous Health
+  go_id: GO6764
+  selection_process: Closed Non-Competitive
+  purpose: Ear and Eyes Trachoma
+  approval_date: '2024-03-21'
+  publish_date: '2024-07-16'
+  start_date: '2024-07-12'
+  end_date: '2025-06-30'
+  value: 200000.0
+  variation_value: 430326.4
+  recipient_name: State of Tasmania acting through the DoHAC
+  recipient_abn: '11255872006'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 630326.4
+revisions:
+- ga_version_id: GA387077-V1
+  ga_id: GA387077
+  publish_date: '2024-12-05'
+  value: 218563.2
+  reason: Increase in funding
+- ga_version_id: GA387077-V2
+  ga_id: GA387077
+  publish_date: '2025-01-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA387077-V3
+  ga_id: GA387077
+  publish_date: '2026-05-14'
+  value: 211763.2
+  reason: Change to End Date

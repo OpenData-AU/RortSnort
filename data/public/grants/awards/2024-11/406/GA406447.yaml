@@ -1,0 +1,32 @@
+award:
+  ga_id: GA406447
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Enroute Scheme
+  sub_program: Enroute Scheme
+  category: Transport
+  go_id: GO6105
+  selection_process: Demand Driven
+  purpose: To provide financial assistance to certain air service operators in respect
+    of the cost of enroute charges imposed by Airservices Australia.
+  approval_date: '2024-11-08'
+  publish_date: '2024-11-22'
+  start_date: '2024-11-13'
+  end_date: '2025-11-30'
+  value: 200000.0
+  variation_value: null
+  recipient_name: Pel-Air Aviation Pty Limited
+  recipient_abn: '47002858013'
+  recipient_suburb: MASCOT
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA406447-V1
+  ga_id: GA406447
+  publish_date: '2025-08-18'
+  value: null
+  reason: Correcting End Date to match agreement

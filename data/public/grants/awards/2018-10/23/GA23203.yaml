@@ -1,0 +1,30 @@
+award:
+  ga_id: GA23203
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health National Jobs Creation Package
+  sub_program: National Jobs Creation Package
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Open Competitive
+  purpose: National Jobs Creation Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-10-17'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 44900.43
+  variation_value: 45529.03
+  recipient_name: Tasmanian Aboriginal Corporation
+  recipient_abn: '48212321102'
+  recipient_suburb: HOBART
+  recipient_postcode: '7001'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 90429.45999999999
+revisions:
+- ga_version_id: GA23203-V1
+  ga_id: GA23203
+  publish_date: '2020-08-26'
+  value: 45529.03
+  reason: Change to End Date

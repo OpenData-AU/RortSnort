@@ -1,0 +1,39 @@
+award:
+  ga_id: GA337489
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Automated Modelling Assistance for the Creation of Complex Planning
+    Models
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5768
+  selection_process: Targeted or Restricted Competitive
+  purpose: Artificial Intelligence (AI) planning technology is used to control systems
+    like automated factories, robots, or to solve complex optimisation problems. Creating
+    these models is however rather complex and error-prone and requires experts to
+    create them in the first place. This project aims at developing techniques and
+    tools for automated modelling support. They will make the modelling process easier
+    and guarantee desired model properties such as the desired system behaviour. The
+    tools will thus contribute towards making the technology more easily accessible
+    to companies that might want to deploy them, while reducing costs for doing so
+    and increasing the quality of these models.
+  approval_date: '2023-09-28'
+  publish_date: '2023-10-04'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 445047.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA337489-V1
+  ga_id: GA337489
+  publish_date: '2024-08-06'
+  value: null
+  reason: Variation to Grant

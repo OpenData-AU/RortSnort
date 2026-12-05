@@ -1,0 +1,31 @@
+award:
+  ga_id: GA481838
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN MH Residential Aged Care
+  sub_program: PHN MH Residential Aged Care
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: Improved access to psychological services for people in Residential Aged
+    Care Facilities
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-06-30'
+  value: 1517888.55
+  variation_value: 1563746.8
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3081635.35
+revisions:
+- ga_version_id: GA481838-V1
+  ga_id: GA481838
+  publish_date: '2026-11-11'
+  value: 1563746.8
+  reason: Change to End Date

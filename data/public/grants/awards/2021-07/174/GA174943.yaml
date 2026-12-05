@@ -1,0 +1,50 @@
+award:
+  ga_id: GA174943
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 221891.1
+  variation_value: 126418.3
+  recipient_name: South Burnett C.T.C. Inc.
+  recipient_abn: '85399349965'
+  recipient_suburb: KINGAROY
+  recipient_postcode: '4610'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 348309.4
+revisions:
+- ga_version_id: GA174943-V1
+  ga_id: GA174943
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174943-V2
+  ga_id: GA174943
+  publish_date: '2022-08-15'
+  value: 2916.37
+  reason: Increase in funding
+- ga_version_id: GA174943-V3
+  ga_id: GA174943
+  publish_date: '2022-10-19'
+  value: 120323.11
+  reason: Increase in funding
+- ga_version_id: GA174943-V4
+  ga_id: GA174943
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174943-V5
+  ga_id: GA174943
+  publish_date: '2023-07-31'
+  value: 3178.82
+  reason: Increase in funding

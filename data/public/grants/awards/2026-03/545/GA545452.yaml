@@ -1,0 +1,36 @@
+award:
+  ga_id: GA545452
+  uuid: null
+  agency: Department of Education
+  program: ECEC Worker Retention Payment
+  sub_program: Early Childhood Worker Retention Payment (WRP) Year 2
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2026-03-13'
+  publish_date: '2026-03-25'
+  start_date: '2026-03-18'
+  end_date: '2026-11-30'
+  value: 168000.0
+  variation_value: 110000.0
+  recipient_name: Enlighten Early Learning
+  recipient_abn: '45374003061'
+  recipient_suburb: Rosanna
+  recipient_postcode: '3084'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3084
+  total_value: 278000.0
+revisions:
+- ga_version_id: GA545452-V1
+  ga_id: GA545452
+  publish_date: '2026-07-29'
+  value: 22000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA545452-V2
+  ga_id: GA545452
+  publish_date: '2026-08-28'
+  value: 88000.0
+  reason: Updates to Maximum Cap values

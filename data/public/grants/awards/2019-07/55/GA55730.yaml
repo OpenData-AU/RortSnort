@@ -1,0 +1,35 @@
+award:
+  ga_id: GA55730
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Research Centres - ATODB
+  sub_program: Research Centres ? ATODB
+  category: Addiction and Substance Abuse
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Research Centres - ATODB
+  approval_date: '2019-03-22'
+  publish_date: '2019-07-12'
+  start_date: '2019-06-27'
+  end_date: '2022-06-30'
+  value: 12003000.0
+  variation_value: 4001000.0
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 16004000.0
+revisions:
+- ga_version_id: GA55730-V1
+  ga_id: GA55730
+  publish_date: '2022-02-03'
+  value: 4001000.0
+  reason: Increase in funding
+- ga_version_id: GA55730-V2
+  ga_id: GA55730
+  publish_date: '2022-04-11'
+  value: null
+  reason: Change to End Date

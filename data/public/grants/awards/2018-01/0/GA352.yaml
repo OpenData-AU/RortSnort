@@ -1,0 +1,42 @@
+award:
+  ga_id: GA352
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 17778.0
+  variation_value: 29840.579999999998
+  recipient_name: Bedford Phoenix Incorporated
+  recipient_abn: '24839364005'
+  recipient_suburb: PANORAMA
+  recipient_postcode: '5041'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47618.58
+revisions:
+- ga_version_id: GA352-V1
+  ga_id: GA352
+  publish_date: '2018-03-02'
+  value: 1777.8
+  reason: GST
+- ga_version_id: GA352-V2
+  ga_id: GA352
+  publish_date: '2018-06-04'
+  value: 325.93
+  reason: Value increase
+- ga_version_id: GA352-V3
+  ga_id: GA352
+  publish_date: '2020-08-26'
+  value: 27736.85
+  reason: Change to End Date

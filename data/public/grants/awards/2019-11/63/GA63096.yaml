@@ -1,0 +1,47 @@
+award:
+  ga_id: GA63096
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-08-09'
+  publish_date: '2019-11-21'
+  start_date: '2019-11-01'
+  end_date: '2021-06-30'
+  value: 750094.62
+  variation_value: -54613.27
+  recipient_name: Rise Network Inc
+  recipient_abn: '84378990136'
+  recipient_suburb: MIDDLE SWAN
+  recipient_postcode: '6056'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 695481.35
+revisions:
+- ga_version_id: GA63096-V1
+  ga_id: GA63096
+  publish_date: '2020-08-26'
+  value: 12342.0
+  reason: Increase in funding
+- ga_version_id: GA63096-V2
+  ga_id: GA63096
+  publish_date: '2020-10-23'
+  value: -2367.77
+  reason: Decrease in funding
+- ga_version_id: GA63096-V3
+  ga_id: GA63096
+  publish_date: '2021-02-11'
+  value: -2642.25
+  reason: Decrease in funding
+- ga_version_id: GA63096-V4
+  ga_id: GA63096
+  publish_date: '2021-03-18'
+  value: -61945.25
+  reason: Decrease in funding

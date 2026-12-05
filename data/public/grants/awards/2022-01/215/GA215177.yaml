@@ -1,0 +1,48 @@
+award:
+  ga_id: GA215177
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: A coordinate-independent theory for multi-time-scale dynamical systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: Biochemical reaction networks operate inherently on many disparate timescales,
+    and identifying this temporal hierarchy is key to understanding biological behaviour.
+    Currently, the existing dynamical systems theory is not able to rigorously analyse
+    many important biological systems and networks due to this inherent non-standard
+    multi-time-scale splitting. This project aims to remove these stumbling blocks
+    and develop a coordinate-independent mathematical theory that weaves together
+    results from geometric singular perturbation theory, differential and algebraic
+    geometry and reaction network theory to decompose and explain the structure in
+    the dynamic hierarchy of events in non-standard multi-time-scale systems and networks.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 432000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA215177-V1
+  ga_id: GA215177
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215177-V2
+  ga_id: GA215177
+  publish_date: '2025-01-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215177-V3
+  ga_id: GA215177
+  publish_date: '2025-11-18'
+  value: null
+  reason: Variation to Grant

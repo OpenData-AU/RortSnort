@@ -1,0 +1,35 @@
+award:
+  ga_id: GA8523
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Plant Health Preparedness
+  sub_program: Plant Health Preparedness
+  category: Business Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Support Plant Health Preparedness
+  approval_date: '2018-04-19'
+  publish_date: '2018-07-03'
+  start_date: '2018-06-01'
+  end_date: '2019-06-30'
+  value: 40000.0
+  variation_value: null
+  recipient_name: Department of Agriculture and Fisheries
+  recipient_abn: '66934348189'
+  recipient_suburb: DUTTON PARK
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA8523-V1
+  ga_id: GA8523
+  publish_date: '2019-01-08'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA8523-V2
+  ga_id: GA8523
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

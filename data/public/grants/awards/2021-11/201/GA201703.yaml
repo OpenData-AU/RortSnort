@@ -1,0 +1,30 @@
+award:
+  ga_id: GA201703
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-11'
+  start_date: '2021-11-09'
+  end_date: '2022-12-31'
+  value: 2121547.09
+  variation_value: -1273046.38
+  recipient_name: Australian Community Support Organisation Ltd.
+  recipient_abn: '43037816628'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 848500.71
+revisions:
+- ga_version_id: GA201703-V1
+  ga_id: GA201703
+  publish_date: '2022-09-09'
+  value: -1273046.38
+  reason: Decrease in funding

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA64983
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Langwarrin Soccer Club Lighting project will install upgraded lighting
+    for pitch three at Lawton Reserve.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To encourage participation in sport and provide a safer environment for
+    players and officials.
+  approval_date: '2019-09-19'
+  publish_date: '2019-12-09'
+  start_date: '2019-11-20'
+  end_date: '2020-07-31'
+  value: 375000.0
+  variation_value: null
+  recipient_name: 351002 - Regional Development
+  recipient_abn: '49454768065'
+  recipient_suburb: Frankston
+  recipient_postcode: '3199'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3911
+  total_value: null
+revisions:
+- ga_version_id: GA64983-V1
+  ga_id: GA64983
+  publish_date: '2021-11-25'
+  value: null
+  reason: Extend end date, add GO Reference

@@ -1,0 +1,44 @@
+award:
+  ga_id: GA214441
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Multiscale modelling of systems with complex microscale detail
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: In modern science and engineering many complex systems are described by
+    distinctly different microscale physical models within different regions of space.
+    This project is to develop systematic mathematical and computational methods for
+    the compact and accurate macroscale modelling and computation of such systems
+    for application in industrial research and development. Our sparse simulations,
+    justified with mathematical analysis, use small bursts of particle/agent simulations,
+    PDEs, or difference equations, to efficiently evaluate macroscale system-level
+    behaviour. The objective is to accurately interface between disparate microscale
+    models and establish provable predictions on how the microscale parameter spaces
+    resolve at the macroscale.
+  approval_date: '2022-01-14'
+  publish_date: '2022-01-20'
+  start_date: '2022-01-14'
+  end_date: '2024-12-31'
+  value: 375000.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA214441-V1
+  ga_id: GA214441
+  publish_date: '2023-09-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214441-V2
+  ga_id: GA214441
+  publish_date: '2025-03-25'
+  value: null
+  reason: Variation to Grant

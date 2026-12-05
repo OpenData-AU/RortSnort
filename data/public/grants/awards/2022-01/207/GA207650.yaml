@@ -1,0 +1,32 @@
+award:
+  ga_id: GA207650
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: National Taxonomy Research Grants Program
+  sub_program: National Taxonomy Research Grants Program
+  category: Natural Resources - Conservation and Protection
+  go_id: GO4524
+  selection_process: Targeted or Restricted Competitive
+  purpose: Grants are awarded for research projects where the primary aim is to undertake
+    taxonomic research on the Australian biota or to develop products that aid in
+    the dissemination of taxonomic information.
+  approval_date: '2021-03-17'
+  publish_date: '2022-01-04'
+  start_date: '2022-01-01'
+  end_date: '2024-12-31'
+  value: 330000.0
+  variation_value: -110000.0
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 220000.0
+revisions:
+- ga_version_id: GA207650-V1
+  ga_id: GA207650
+  publish_date: '2024-03-26'
+  value: -110000.0
+  reason: Decrease in funding

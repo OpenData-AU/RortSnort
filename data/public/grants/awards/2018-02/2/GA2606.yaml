@@ -1,0 +1,48 @@
+award:
+  ga_id: GA2606
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: A neural fuzzy fusion engine for human-machine autonomous systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop an intelligent engine to adaptively fuse multiple
+    trust-based information from various agents in human machine autonomous systems
+    (HMAS). The project will develop new techniques to detect covert-state drift,
+    model trustworthiness between humans and machines, and adaptively fuse information
+    under various kinds of uncertainty and trust levels. These techniques will be
+    integrated to produce a general framework to facilitate human-machine interaction
+    and enable better collaborative decisions in HMAS. The outcomes will benefit human-centric
+    automation systems in general and next-generation autonomous vehicles in particular,
+    which will contribute to the Australian economy.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 354592.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA2606-V1
+  ga_id: GA2606
+  publish_date: '2021-07-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2606-V2
+  ga_id: GA2606
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2606-V3
+  ga_id: GA2606
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

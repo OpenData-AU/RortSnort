@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319609
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO6775
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2023-03-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 4713363.6
+  variation_value: -1135926.0
+  recipient_name: Apunipima Cape York Health Council Limited
+  recipient_abn: '26089437717'
+  recipient_suburb: BUNGALOW
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3577437.5999999996
+revisions:
+- ga_version_id: GA319609-V1
+  ga_id: GA319609
+  publish_date: '2024-03-28'
+  value: -1135926.0
+  reason: Decrease in funding
+- ga_version_id: GA319609-V2
+  ga_id: GA319609
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date

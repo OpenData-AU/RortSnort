@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484810
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 392025.44
+  variation_value: 14208.0
+  recipient_name: Griffith Meals on Wheels Incorporated
+  recipient_abn: '28396493298'
+  recipient_suburb: GRIFFITH
+  recipient_postcode: '2680'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 406233.44
+revisions:
+- ga_version_id: GA484810-V1
+  ga_id: GA484810
+  publish_date: '2026-01-29'
+  value: 8594.19
+  reason: Increase in funding
+- ga_version_id: GA484810-V2
+  ga_id: GA484810
+  publish_date: '2026-11-27'
+  value: 5613.81
+  reason: Increase in funding

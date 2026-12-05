@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485055
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home or community general respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 341593.49
+  variation_value: 12380.24
+  recipient_name: Fronditha Care
+  recipient_abn: '71424124816'
+  recipient_suburb: CLAYTON SOUTH
+  recipient_postcode: '3169'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 353973.73
+revisions:
+- ga_version_id: GA485055-V1
+  ga_id: GA485055
+  publish_date: '2026-02-04'
+  value: 7488.61
+  reason: Increase in funding
+- ga_version_id: GA485055-V2
+  ga_id: GA485055
+  publish_date: '2026-11-27'
+  value: 4891.63
+  reason: Increase in funding

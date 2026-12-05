@@ -1,0 +1,38 @@
+award:
+  ga_id: GA352556
+  uuid: null
+  agency: Department of Social Services
+  program: Keeping Women Safe in Homes
+  sub_program: Keeping Women Safe in Homes
+  category: Women
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Keep Women Safer At Home measure is designed to undertake risk assessment,
+    safety planning and security upgrades for women and children experiencing domestic
+    and family violence so that they can stay in their own homes, or a home of their
+    choice.
+  approval_date: '2023-11-15'
+  publish_date: '2024-01-09'
+  start_date: '2024-01-03'
+  end_date: '2027-06-30'
+  value: 4480000.0
+  variation_value: -1022112.0
+  recipient_name: Department of Justice and Attorney-General
+  recipient_abn: '13846673994'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3457888.0
+revisions:
+- ga_version_id: GA352556-V1
+  ga_id: GA352556
+  publish_date: '2024-11-14'
+  value: 138208.0
+  reason: Increase in funding
+- ga_version_id: GA352556-V2
+  ga_id: GA352556
+  publish_date: '2026-06-10'
+  value: -1160320.0
+  reason: Decrease in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494618
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-23'
+  start_date: '2025-07-14'
+  end_date: '2027-07-31'
+  value: 342554.87
+  variation_value: 12415.05
+  recipient_name: Moe District Meals on Wheels Inc.
+  recipient_abn: '92747151868'
+  recipient_suburb: NEWBOROUGH
+  recipient_postcode: '3825'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 354969.92
+revisions:
+- ga_version_id: GA494618-V1
+  ga_id: GA494618
+  publish_date: '2026-01-29'
+  value: 7509.66
+  reason: Increase in funding
+- ga_version_id: GA494618-V2
+  ga_id: GA494618
+  publish_date: '2026-11-27'
+  value: 4905.39
+  reason: Increase in funding

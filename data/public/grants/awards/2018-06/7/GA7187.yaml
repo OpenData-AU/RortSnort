@@ -1,0 +1,32 @@
+award:
+  ga_id: GA7187
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-04-13'
+  publish_date: '2018-06-18'
+  start_date: '2018-06-15'
+  end_date: '2019-03-03'
+  value: 55000.0
+  variation_value: 2500.0
+  recipient_name: THE GARVAN INSTITUTE OF MEDICAL RESEARCH
+  recipient_abn: '62330391937'
+  recipient_suburb: DARLINGHURST
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: 57500.0
+revisions:
+- ga_version_id: GA7187-V1
+  ga_id: GA7187
+  publish_date: '2019-01-30'
+  value: 2500.0
+  reason: Amend value to exclude GST

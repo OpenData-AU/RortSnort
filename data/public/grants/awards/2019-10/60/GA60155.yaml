@@ -1,0 +1,31 @@
+award:
+  ga_id: GA60155
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Joint Venture
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO1006
+  selection_process: Open Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2019-08-22'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-23'
+  end_date: '2020-08-22'
+  value: 8945.45
+  variation_value: null
+  recipient_name: The Naval Association of Australia Coral Coast Sub Section
+  recipient_abn: null
+  recipient_suburb: EAST BRISBANE
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA60155-V1
+  ga_id: GA60155
+  publish_date: '2020-11-10'
+  value: null
+  reason: Change to End Date

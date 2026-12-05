@@ -1,0 +1,54 @@
+award:
+  ga_id: GA11866
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2018-04-01'
+  publish_date: '2018-07-23'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 3043532.1
+  variation_value: 780032.25
+  recipient_name: Minister for Human Services as represented by the Department of
+    Human Services
+  recipient_abn: '11525031744'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3823564.35
+revisions:
+- ga_version_id: GA11866-V1
+  ga_id: GA11866
+  publish_date: '2018-11-21'
+  value: -70763.46
+  reason: Decrease in funding
+- ga_version_id: GA11866-V2
+  ga_id: GA11866
+  publish_date: '2018-12-06'
+  value: -30610.11
+  reason: Decrease in funding
+- ga_version_id: GA11866-V3
+  ga_id: GA11866
+  publish_date: '2018-12-24'
+  value: -51123.78
+  reason: Decrease in funding
+- ga_version_id: GA11866-V4
+  ga_id: GA11866
+  publish_date: '2019-03-29'
+  value: -48286.21
+  reason: Decrease in funding
+- ga_version_id: GA11866-V5
+  ga_id: GA11866
+  publish_date: '2020-08-26'
+  value: 980815.81
+  reason: Change to End Date

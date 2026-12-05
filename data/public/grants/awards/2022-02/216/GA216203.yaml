@@ -1,0 +1,41 @@
+award:
+  ga_id: GA216203
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Economic and Community Participation Grant Round 2019-20
+  sub_program: Economic and Community Participation ECP - Information Linkages and
+    Capacity Building ILC Grant Round 2019-20
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To increase social and community participation for people with disability.
+  approval_date: '2020-02-20'
+  publish_date: '2022-02-01'
+  start_date: '2022-01-21'
+  end_date: '2023-02-28'
+  value: 410449.12
+  variation_value: 11.0
+  recipient_name: Solve-TAD Limited
+  recipient_abn: '98645874479'
+  recipient_suburb: ABBOTSFORD
+  recipient_postcode: '3067'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 410460.12
+revisions:
+- ga_version_id: GA216203-V1
+  ga_id: GA216203
+  publish_date: '2022-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA216203-V2
+  ga_id: GA216203
+  publish_date: '2022-10-10'
+  value: 11.0
+  reason: Increase in funding
+- ga_version_id: GA216203-V3
+  ga_id: GA216203
+  publish_date: '2022-10-28'
+  value: null
+  reason: Change to End Date

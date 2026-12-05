@@ -1,0 +1,45 @@
+award:
+  ga_id: GA1221
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Network Palliative Care
+  sub_program: Primary Health Network Palliative Care
+  category: Palliative Care
+  go_id: GO3342
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Network Palliative Care
+  approval_date: '2017-11-15'
+  publish_date: '2018-02-02'
+  start_date: '2018-01-17'
+  end_date: '2020-06-30'
+  value: 750000.0
+  variation_value: 405000.0
+  recipient_name: WA Primary Health Alliance Limited
+  recipient_abn: '11602416697'
+  recipient_suburb: RIVERVALE
+  recipient_postcode: '6103'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1155000.0
+revisions:
+- ga_version_id: GA1221-V1
+  ga_id: GA1221
+  publish_date: '2018-03-06'
+  value: 75000.0
+  reason: GST
+- ga_version_id: GA1221-V2
+  ga_id: GA1221
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA1221-V3
+  ga_id: GA1221
+  publish_date: '2020-09-17'
+  value: 330000.0
+  reason: Increase in funding
+- ga_version_id: GA1221-V4
+  ga_id: GA1221
+  publish_date: '2020-10-30'
+  value: null
+  reason: Change to End Date

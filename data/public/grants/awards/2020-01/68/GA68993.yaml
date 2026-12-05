@@ -1,0 +1,64 @@
+award:
+  ga_id: GA68993
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Efficient phylogenetic methods that manage the curse of genomic complexity
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop new methods and software to infer the evolutionary
+    history of organisms using genomic data. These new phylogenomic methods need to
+    take account of the complexity of evolutionary processes and/or patterns in time
+    (along the evolutionary tree) and space (along the genome).  This project is significant
+    because these methods must merge mathematics and statistics with High-Performance
+    Computing to handle the huge quantities of genetic data and the complexity of
+    evolution itself. An important expected outcome of this project will be the development
+    and release of freely-available software that incorporates these new methods.
+    This project expects to benefit scientists who need to infer phylogenies from
+    genomic data.
+  approval_date: '2020-01-06'
+  publish_date: '2020-01-10'
+  start_date: '2020-01-06'
+  end_date: '2022-12-31'
+  value: 422697.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA68993-V1
+  ga_id: GA68993
+  publish_date: '2021-04-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68993-V2
+  ga_id: GA68993
+  publish_date: '2021-05-11'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68993-V3
+  ga_id: GA68993
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68993-V4
+  ga_id: GA68993
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68993-V5
+  ga_id: GA68993
+  publish_date: '2024-04-03'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68993-V6
+  ga_id: GA68993
+  publish_date: '2024-11-05'
+  value: null
+  reason: Variation to Grant

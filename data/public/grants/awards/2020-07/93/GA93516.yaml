@@ -1,0 +1,38 @@
+award:
+  ga_id: GA93516
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 82657.17
+  variation_value: 14694.609999999999
+  recipient_name: Little Joeys Early Learning
+  recipient_abn: '69165745148'
+  recipient_suburb: Narre Warren East
+  recipient_postcode: '3804'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3804
+  total_value: 97351.78
+revisions:
+- ga_version_id: GA93516-V1
+  ga_id: GA93516
+  publish_date: '2020-09-01'
+  value: 11020.96
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA93516-V2
+  ga_id: GA93516
+  publish_date: '2020-09-29'
+  value: 3673.65
+  reason: Two Week Extension Victoria

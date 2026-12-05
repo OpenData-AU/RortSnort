@@ -1,0 +1,40 @@
+award:
+  ga_id: GA122835
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Regional Airports Program
+  sub_program: Leongatha Aerodrome Airside Upgrade
+  category: Regional Development
+  go_id: GO2986
+  selection_process: Open Competitive
+  purpose: The project will upgrade and reseal two runways with hot mix asphalt and
+    two taxiways and the apron with fibrecrete concrete at the Leongatha Aerodrome.
+    This will improve the safety and accessibility of the aerodrome, enhancing pilot
+    and passenger safety and access for all users, especially for essential services
+    such as aeromedical and other emergency services in the region.
+  approval_date: '2020-09-14'
+  publish_date: '2020-09-18'
+  start_date: '2020-09-17'
+  end_date: '2021-11-07'
+  value: 975950.0
+  variation_value: 57595.0
+  recipient_name: THE TRUSTEE FOR LEONGATHA AERODROME USERS UNIT TRUST
+  recipient_abn: '98706683485'
+  recipient_suburb: LEONGATHA
+  recipient_postcode: '3953'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3953
+  total_value: 1033545.0
+revisions:
+- ga_version_id: GA122835-V1
+  ga_id: GA122835
+  publish_date: '2021-03-18'
+  value: 57595.0
+  reason: GST status change/max value amended
+- ga_version_id: GA122835-V2
+  ga_id: GA122835
+  publish_date: '2022-06-22'
+  value: null
+  reason: Extension of grant term

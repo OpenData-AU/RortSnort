@@ -1,0 +1,35 @@
+award:
+  ga_id: GA12434
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Early Detection of Bowel Cancer
+  sub_program: Early Detection of Bowel Cancer
+  category: Cancer
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Early Detection of Bowel Cancer
+  approval_date: '2018-06-18'
+  publish_date: '2018-07-23'
+  start_date: '2018-06-26'
+  end_date: '2019-06-30'
+  value: 55000.0
+  variation_value: 1500000.0
+  recipient_name: The Trustee for the Jodi Lee Foundation
+  recipient_abn: '22313584765'
+  recipient_suburb: KENT TOWN
+  recipient_postcode: '5067'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1555000.0
+revisions:
+- ga_version_id: GA12434-V1
+  ga_id: GA12434
+  publish_date: '2018-10-23'
+  value: 1500000.0
+  reason: Increase in funding
+- ga_version_id: GA12434-V2
+  ga_id: GA12434
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date

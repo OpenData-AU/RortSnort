@@ -1,0 +1,37 @@
+award:
+  ga_id: GA471841
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO7576
+  selection_process: Closed Non-Competitive
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2025-03-21'
+  publish_date: '2025-05-07'
+  start_date: '2025-05-02'
+  end_date: '2026-01-29'
+  value: 16500000.0
+  variation_value: 16698000.0
+  recipient_name: Australian Stroke Alliance Limited
+  recipient_abn: '88641733628'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3050'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33198000.0
+revisions:
+- ga_version_id: GA471841-V1
+  ga_id: GA471841
+  publish_date: '2025-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA471841-V2
+  ga_id: GA471841
+  publish_date: '2026-04-21'
+  value: 16698000.0
+  reason: Change to End Date

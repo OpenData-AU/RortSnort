@@ -1,0 +1,35 @@
+award:
+  ga_id: GA53023
+  uuid: null
+  agency: Department of Social Services
+  program: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  sub_program: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  approval_date: '2019-04-04'
+  publish_date: '2019-07-08'
+  start_date: '2019-07-01'
+  end_date: '2021-06-30'
+  value: 354530.0
+  variation_value: null
+  recipient_name: Springvale Learning and Activities Centre Inc.
+  recipient_abn: '45461492430'
+  recipient_suburb: SPRINGVALE
+  recipient_postcode: '3171'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA53023-V1
+  ga_id: GA53023
+  publish_date: '2019-11-15'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA53023-V2
+  ga_id: GA53023
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

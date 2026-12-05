@@ -1,0 +1,37 @@
+award:
+  ga_id: GA7412
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-01-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 574380.21
+  variation_value: 1286798.57
+  recipient_name: Holistic Care (SA) Pty Ltd
+  recipient_abn: '93164054700'
+  recipient_suburb: KENT TOWN
+  recipient_postcode: '5067'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1861178.78
+revisions:
+- ga_version_id: GA7412-V1
+  ga_id: GA7412
+  publish_date: '2018-07-13'
+  value: -40930.5
+  reason: decrease in funding
+- ga_version_id: GA7412-V2
+  ga_id: GA7412
+  publish_date: '2020-08-26'
+  value: 1327729.07
+  reason: Change to End Date

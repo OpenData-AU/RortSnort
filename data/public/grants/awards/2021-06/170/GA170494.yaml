@@ -1,0 +1,31 @@
+award:
+  ga_id: GA170494
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Saluting Their Service Commemorations Grants
+  sub_program: Saluting Their Service Commemorations
+  category: Veterans
+  go_id: GO3854
+  selection_process: Open Competitive
+  purpose: To acknowledge and commemorate the service and sacrifice of the men and
+    women who served Australia and its allies in wars, conflicts and peace operations.
+  approval_date: '2021-04-22'
+  publish_date: '2021-06-09'
+  start_date: '2021-06-04'
+  end_date: '2022-04-21'
+  value: 10000.0
+  variation_value: null
+  recipient_name: City of Greater Geelong
+  recipient_abn: '18374210672'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA170494-V1
+  ga_id: GA170494
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date

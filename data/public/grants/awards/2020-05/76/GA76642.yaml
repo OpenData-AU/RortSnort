@@ -1,0 +1,53 @@
+award:
+  ga_id: GA76642
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Ear Health
+  sub_program: Indigenous Ear Health
+  category: Indigenous Health
+  go_id: GO2893
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2020-02-26'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-30'
+  end_date: '2022-06-30'
+  value: 353053.8
+  variation_value: 387200.0
+  recipient_name: NSW Rural Doctors Network Ltd
+  recipient_abn: '52081388810'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 740253.8
+revisions:
+- ga_version_id: GA76642-V1
+  ga_id: GA76642
+  publish_date: '2020-12-09'
+  value: 222200.0
+  reason: Increase in funding
+- ga_version_id: GA76642-V2
+  ga_id: GA76642
+  publish_date: '2021-12-24'
+  value: 165000.0
+  reason: Increase in funding
+- ga_version_id: GA76642-V3
+  ga_id: GA76642
+  publish_date: '2022-03-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76642-V4
+  ga_id: GA76642
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76642-V5
+  ga_id: GA76642
+  publish_date: '2023-02-10'
+  value: null
+  reason: Change to End Date

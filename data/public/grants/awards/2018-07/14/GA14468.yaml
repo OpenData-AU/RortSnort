@@ -1,0 +1,45 @@
+award:
+  ga_id: GA14468
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Psychosocial Support
+  sub_program: Partners in Recovery and Day
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Partners in Recovery and Day to Day Living
+  approval_date: '2018-05-14'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2021-10-31'
+  value: 4547496.8
+  variation_value: 7745648.1899999995
+  recipient_name: Eastern Melbourne Healthcare Network Ltd
+  recipient_abn: '13603658895'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12293144.989999998
+revisions:
+- ga_version_id: GA14468-V1
+  ga_id: GA14468
+  publish_date: '2019-03-29'
+  value: 6909054.3
+  reason: Change to End Date
+- ga_version_id: GA14468-V2
+  ga_id: GA14468
+  publish_date: '2020-08-26'
+  value: 586960.47
+  reason: Increase in funding
+- ga_version_id: GA14468-V3
+  ga_id: GA14468
+  publish_date: '2020-11-11'
+  value: 249633.42
+  reason: Increase in funding
+- ga_version_id: GA14468-V4
+  ga_id: GA14468
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date

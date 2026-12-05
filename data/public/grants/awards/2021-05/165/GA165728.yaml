@@ -1,0 +1,33 @@
+award:
+  ga_id: GA165728
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Food Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO3632
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-20'
+  publish_date: '2021-05-24'
+  start_date: '2021-05-21'
+  end_date: '2022-06-30'
+  value: 126662.36
+  variation_value: -98867.36
+  recipient_name: Eddison and Clare Pty Ltd
+  recipient_abn: null
+  recipient_suburb: CALAMVALE
+  recipient_postcode: '4116'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27795.0
+revisions:
+- ga_version_id: GA165728-V1
+  ga_id: GA165728
+  publish_date: '2021-06-11'
+  value: -98867.36
+  reason: Decrease in funding

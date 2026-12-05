@@ -1,0 +1,41 @@
+award:
+  ga_id: GA275901
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Individual Capacity Building Grant Round 2019-20
+  sub_program: Individual Capacity Building ICB - Information Linkages and Capacity
+    Building ILC Grant Round 2019-20
+  category: Services for People with Disabilities
+  go_id: GO5407
+  selection_process: Open Competitive
+  purpose: To increase social and community participation for people with disability.
+  approval_date: '2022-09-20'
+  publish_date: '2022-12-13'
+  start_date: '2022-11-29'
+  end_date: '2024-06-30'
+  value: 497200.0
+  variation_value: 47933.090000000004
+  recipient_name: The Migrant Resource Centre (Northern Tasmania) Inc.
+  recipient_abn: '58269822032'
+  recipient_suburb: LAUNCESTON
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 545133.09
+revisions:
+- ga_version_id: GA275901-V1
+  ga_id: GA275901
+  publish_date: '2023-06-09'
+  value: 39951.55
+  reason: Increase in funding
+- ga_version_id: GA275901-V2
+  ga_id: GA275901
+  publish_date: '2023-10-16'
+  value: 7981.54
+  reason: Increase in funding
+- ga_version_id: GA275901-V3
+  ga_id: GA275901
+  publish_date: '2024-11-14'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA342554
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: Non-establishment costs such as communications, branding and evaluation
+    to support implementation of the AMHCs and satellites.
+  approval_date: '2023-03-29'
+  publish_date: '2023-11-01'
+  start_date: '2023-08-07'
+  end_date: '2026-06-30'
+  value: 10760396.25
+  variation_value: 12302875.23
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23063271.48
+revisions:
+- ga_version_id: GA342554-V1
+  ga_id: GA342554
+  publish_date: '2025-05-07'
+  value: 6790557.7
+  reason: Increase in funding
+- ga_version_id: GA342554-V2
+  ga_id: GA342554
+  publish_date: '2026-07-02'
+  value: 5512317.53
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90238
+  uuid: null
+  agency: Department of Defence
+  program: Centre for Defence Industry Capability Program
+  sub_program: Capability Improvement Grant
+  category: Defence
+  go_id: GO224
+  selection_process: Open Non-competitive
+  purpose: A Capability Improvement Grant was awarded to improve internal systems.
+  approval_date: '2020-06-08'
+  publish_date: '2020-06-30'
+  start_date: '2020-06-26'
+  end_date: '2021-06-24'
+  value: 500468.0
+  variation_value: null
+  recipient_name: Inovor Technologies
+  recipient_abn: '97159954659'
+  recipient_suburb: Walkerville
+  recipient_postcode: '5081'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90238-V1
+  ga_id: GA90238
+  publish_date: '2020-07-06'
+  value: null
+  reason: Correction start date
+- ga_version_id: GA90238-V2
+  ga_id: GA90238
+  publish_date: '2020-07-06'
+  value: null
+  reason: Correct amount

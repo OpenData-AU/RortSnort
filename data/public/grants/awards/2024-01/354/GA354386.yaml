@@ -1,0 +1,45 @@
+award:
+  ga_id: GA354386
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-04'
+  publish_date: '2024-01-23'
+  start_date: '2024-01-19'
+  end_date: '2026-06-30'
+  value: 961676.38
+  variation_value: -566269.41
+  recipient_name: Diversity South Inc
+  recipient_abn: '19915903663'
+  recipient_suburb: MANDURAH
+  recipient_postcode: '6210'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 395406.97
+revisions:
+- ga_version_id: GA354386-V1
+  ga_id: GA354386
+  publish_date: '2024-08-20'
+  value: 17963.15
+  reason: Increase in funding
+- ga_version_id: GA354386-V2
+  ga_id: GA354386
+  publish_date: '2024-11-06'
+  value: 25233.55
+  reason: Increase in funding
+- ga_version_id: GA354386-V3
+  ga_id: GA354386
+  publish_date: '2025-01-08'
+  value: -4684.95
+  reason: Decrease in funding
+- ga_version_id: GA354386-V4
+  ga_id: GA354386
+  publish_date: '2025-01-21'
+  value: -604781.16
+  reason: Decrease in funding

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA228244
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-03-25'
+  publish_date: '2022-04-11'
+  start_date: '2022-03-25'
+  end_date: '2024-08-29'
+  value: 16500.0
+  variation_value: -1500.0
+  recipient_name: LUMILA FILMS PTY LTD
+  recipient_abn: '63131955523'
+  recipient_suburb: Bilgola Plateau
+  recipient_postcode: '2107'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2107
+  total_value: 15000.0
+revisions:
+- ga_version_id: GA228244-V1
+  ga_id: GA228244
+  publish_date: '2022-08-08'
+  value: -1500.0
+  reason: Remove GST from Grant Amount

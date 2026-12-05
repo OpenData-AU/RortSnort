@@ -1,0 +1,31 @@
+award:
+  ga_id: GA461404
+  uuid: null
+  agency: Department of Education
+  program: ECEC Worker Retention Payment
+  sub_program: Early Childhood Worker Retention Payment (WRP)
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-26'
+  publish_date: '2025-04-15'
+  start_date: '2025-04-15'
+  end_date: '2026-11-30'
+  value: 365660.49
+  variation_value: 163000.0
+  recipient_name: Only About Children Croydon Park
+  recipient_abn: '76603033745'
+  recipient_suburb: St Leonards
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2065
+  total_value: 528660.49
+revisions:
+- ga_version_id: GA461404-V1
+  ga_id: GA461404
+  publish_date: '2026-12-01'
+  value: 163000.0
+  reason: WRP Extension

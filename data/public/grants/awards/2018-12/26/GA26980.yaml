@@ -1,0 +1,41 @@
+award:
+  ga_id: GA26980
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Promotion/Prevention Program Support
+  sub_program: Early Psychosis Youth Centres Implementation
+  category: Mental Health
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Support the AADHDPA deliver support for people impacted by ADHD and agree
+    best practice for the diagnosis and treatment of ADHD nationally.
+  approval_date: '2018-11-08'
+  publish_date: '2018-12-06'
+  start_date: '2018-11-30'
+  end_date: '2021-06-30'
+  value: 1650000.0
+  variation_value: null
+  recipient_name: Australian ADHD Professionals Association Ltd
+  recipient_abn: '85616076049'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA26980-V1
+  ga_id: GA26980
+  publish_date: '2019-10-25'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA26980-V2
+  ga_id: GA26980
+  publish_date: '2021-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA26980-V3
+  ga_id: GA26980
+  publish_date: '2022-03-31'
+  value: null
+  reason: Change to End Date

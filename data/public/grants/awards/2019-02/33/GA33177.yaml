@@ -1,0 +1,40 @@
+award:
+  ga_id: GA33177
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Smart Cities and Suburbs
+  sub_program: Maranoa Regional Council SCADA Implementation for Water, Sewerage,
+    Gas
+  category: Regional Development
+  go_id: GO1140
+  selection_process: Open Competitive
+  purpose: Council will install supervisory control and data acquisition (SCADA) ()
+    across the region in the water, sewerage and gas services. Base equipment will
+    be installed in Roma (regional centre), with sub stations in the other towns.
+    Equipment at each plant site will be upgraded to allow control of the site and
+    collection and transmission of data, providing an early warning system when deviations
+    or failures occur. Data collection will allow real time access and remove the
+    risk of human error. This innovative equipment has not been used in our region,
+    and will automate activities that are labour intensive and inefficient and provide
+    an improved level of service to the community.
+  approval_date: '2018-11-07'
+  publish_date: '2019-02-04'
+  start_date: '2019-01-29'
+  end_date: '2020-06-30'
+  value: 500000.0
+  variation_value: null
+  recipient_name: MARANOA REGIONAL COUNCIL
+  recipient_abn: '99324089164'
+  recipient_suburb: ROMA
+  recipient_postcode: '4455'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4455
+  total_value: null
+revisions:
+- ga_version_id: GA33177-V1
+  ga_id: GA33177
+  publish_date: '2020-07-08'
+  value: null
+  reason: Extend end date

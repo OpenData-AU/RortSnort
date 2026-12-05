@@ -1,0 +1,34 @@
+award:
+  ga_id: GA13425
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Volunteers Reducing Social Exclusion for Australians in Residential
+    Care Facilities
+  sub_program: Individual Volunteers Reducing Social Exclusion for Australians in
+    Residential Care Facilities
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Visitors Scheme provides volunteer visitors to recipients
+    of Australian Government subsidised aged care services who are socially isolated
+    and whose quality of life would be improved by friendship and companionship.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2018-12-31'
+  value: 43292.68
+  variation_value: 9417.69
+  recipient_name: Corporation of the Synod of the Diocese of Brisbane
+  recipient_abn: '14905180164'
+  recipient_suburb: CALOUNDRA
+  recipient_postcode: '4551'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 52710.37
+revisions:
+- ga_version_id: GA13425-V1
+  ga_id: GA13425
+  publish_date: '2019-03-29'
+  value: 9417.69
+  reason: Change to End Date

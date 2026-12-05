@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319672
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: ACVVS Aged Care Volunteer Visitor Scheme
+  sub_program: ACVVS Aged Care Volunteer Visitor Scheme
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 2867325.12
+  variation_value: 49677.14
+  recipient_name: Catholic Healthcare Limited
+  recipient_abn: '69064946318'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2917002.2600000002
+revisions:
+- ga_version_id: GA319672-V1
+  ga_id: GA319672
+  publish_date: '2024-10-31'
+  value: 16914.74
+  reason: Increase in funding
+- ga_version_id: GA319672-V2
+  ga_id: GA319672
+  publish_date: '2025-10-02'
+  value: 32762.4
+  reason: Increase in funding

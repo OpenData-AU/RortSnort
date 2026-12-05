@@ -1,0 +1,73 @@
+award:
+  ga_id: GA15453
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 152970.6
+  variation_value: 383167.33
+  recipient_name: Macarthur Disability Services Ltd
+  recipient_abn: '98003008928'
+  recipient_suburb: CAMPELLTOWN
+  recipient_postcode: '2560'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 536137.93
+revisions:
+- ga_version_id: GA15453-V1
+  ga_id: GA15453
+  publish_date: '2019-02-26'
+  value: 2294.55
+  reason: Increase in funding
+- ga_version_id: GA15453-V2
+  ga_id: GA15453
+  publish_date: '2019-04-18'
+  value: -2294.55
+  reason: Decrease in funding
+- ga_version_id: GA15453-V3
+  ga_id: GA15453
+  publish_date: '2019-05-13'
+  value: 2294.55
+  reason: Increase in funding
+- ga_version_id: GA15453-V4
+  ga_id: GA15453
+  publish_date: '2020-08-26'
+  value: 162482.2
+  reason: Change to End Date
+- ga_version_id: GA15453-V5
+  ga_id: GA15453
+  publish_date: '2020-10-26'
+  value: 15952.32
+  reason: Increase in funding
+- ga_version_id: GA15453-V6
+  ga_id: GA15453
+  publish_date: '2022-04-12'
+  value: 98750.37
+  reason: Increase in funding
+- ga_version_id: GA15453-V7
+  ga_id: GA15453
+  publish_date: '2022-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15453-V8
+  ga_id: GA15453
+  publish_date: '2023-03-20'
+  value: 103687.89
+  reason: Increase in funding
+- ga_version_id: GA15453-V9
+  ga_id: GA15453
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date

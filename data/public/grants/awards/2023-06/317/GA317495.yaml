@@ -1,0 +1,41 @@
+award:
+  ga_id: GA317495
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-06-16'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-28'
+  end_date: '2023-06-30'
+  value: 459114.81
+  variation_value: 22598.22999999998
+  recipient_name: Ozcare
+  recipient_abn: '58072422925'
+  recipient_suburb: KANGAROO POINT
+  recipient_postcode: '4169'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 481713.04
+revisions:
+- ga_version_id: GA317495-V1
+  ga_id: GA317495
+  publish_date: '2023-10-13'
+  value: 459114.81
+  reason: Increase in funding
+- ga_version_id: GA317495-V2
+  ga_id: GA317495
+  publish_date: '2023-10-21'
+  value: -436516.58
+  reason: Decrease in funding
+- ga_version_id: GA317495-V3
+  ga_id: GA317495
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

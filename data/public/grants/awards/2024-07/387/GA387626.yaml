@@ -1,0 +1,37 @@
+award:
+  ga_id: GA387626
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: GO6796
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2024-06-18'
+  publish_date: '2024-07-25'
+  start_date: '2024-07-01'
+  end_date: '2026-06-30'
+  value: 311300.0
+  variation_value: null
+  recipient_name: Collie Early Education Incorporated
+  recipient_abn: '85989068225'
+  recipient_suburb: COLLIE
+  recipient_postcode: '6225'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA387626-V1
+  ga_id: GA387626
+  publish_date: '2024-07-30'
+  value: null
+  reason: Incorrectly reported start date by program area.
+- ga_version_id: GA387626-V2
+  ga_id: GA387626
+  publish_date: '2026-10-19'
+  value: null
+  reason: Change to End Date

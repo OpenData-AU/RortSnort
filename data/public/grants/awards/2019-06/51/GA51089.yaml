@@ -1,0 +1,56 @@
+award:
+  ga_id: GA51089
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO1532
+  selection_process: Targeted or Restricted Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2019-04-09'
+  publish_date: '2019-06-20'
+  start_date: '2019-05-23'
+  end_date: '2031-04-30'
+  value: 3481079.25
+  variation_value: 139190.57000000007
+  recipient_name: Durri Aboriginal Corporation Medical Service
+  recipient_abn: '52730046875'
+  recipient_suburb: Canberra
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3620269.8200000003
+revisions:
+- ga_version_id: GA51089-V1
+  ga_id: GA51089
+  publish_date: '2020-04-20'
+  value: -1392431.69
+  reason: Decrease in funding
+- ga_version_id: GA51089-V2
+  ga_id: GA51089
+  publish_date: '2020-08-26'
+  value: -1218377.74
+  reason: Decrease in funding
+- ga_version_id: GA51089-V3
+  ga_id: GA51089
+  publish_date: '2021-12-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51089-V4
+  ga_id: GA51089
+  publish_date: '2024-05-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51089-V5
+  ga_id: GA51089
+  publish_date: '2026-01-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51089-V6
+  ga_id: GA51089
+  publish_date: '2026-09-22'
+  value: 2750000.0
+  reason: Increased funding, change to project location and  extension of milestone
+    due dates

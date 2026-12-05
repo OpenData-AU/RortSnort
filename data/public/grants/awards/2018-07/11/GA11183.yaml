@@ -1,0 +1,63 @@
+award:
+  ga_id: GA11183
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 111430.0
+  variation_value: 31649.69999999999
+  recipient_name: St Louis Community Care Packages Pty Ltd
+  recipient_abn: '34090966180'
+  recipient_suburb: MARRYATVILLE
+  recipient_postcode: '5068'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 143079.69999999998
+revisions:
+- ga_version_id: GA11183-V1
+  ga_id: GA11183
+  publish_date: '2019-03-19'
+  value: 1671.45
+  reason: Increase in funding
+- ga_version_id: GA11183-V2
+  ga_id: GA11183
+  publish_date: '2020-08-26'
+  value: 118358.62
+  reason: Change to End Date
+- ga_version_id: GA11183-V3
+  ga_id: GA11183
+  publish_date: '2020-08-27'
+  value: 0.01
+  reason: '-'
+- ga_version_id: GA11183-V4
+  ga_id: GA11183
+  publish_date: '2020-08-31'
+  value: -0.01
+  reason: '-'
+- ga_version_id: GA11183-V5
+  ga_id: GA11183
+  publish_date: '2020-09-07'
+  value: 0.01
+  reason: '-'
+- ga_version_id: GA11183-V6
+  ga_id: GA11183
+  publish_date: '2020-09-14'
+  value: -88380.38
+  reason: Decrease in funding
+- ga_version_id: GA11183-V7
+  ga_id: GA11183
+  publish_date: '2020-09-21'
+  value: null
+  reason: Change to End Date

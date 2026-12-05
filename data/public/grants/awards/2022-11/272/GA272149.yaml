@@ -1,0 +1,36 @@
+award:
+  ga_id: GA272149
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Agriculture Stewardship Package
+  sub_program: Carbon + Biodiversity Pilot (Round 2)
+  category: Farming
+  go_id: GO5335
+  selection_process: Targeted or Restricted Competitive
+  purpose: To undertake plantings for carbon sequestration and biodiversity outcomes
+    and other actions in accordance with the funding agreement.
+  approval_date: '2022-04-04'
+  publish_date: '2022-11-09'
+  start_date: '2022-08-29'
+  end_date: '2048-02-29'
+  value: 89314.0
+  variation_value: 5355.299999999999
+  recipient_name: Collingwood Rural Pty Ltd ATF Marramarrum Trust
+  recipient_abn: '24213664265'
+  recipient_suburb: BEGGAN BEGGAN
+  recipient_postcode: '2587'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2587
+  total_value: 94669.3
+revisions:
+- ga_version_id: GA272149-V1
+  ga_id: GA272149
+  publish_date: '2023-03-17'
+  value: 8931.4
+  reason: Updating the grant value to reflect the GST inclusive amount.
+- ga_version_id: GA272149-V2
+  ga_id: GA272149
+  publish_date: '2023-07-07'
+  value: -3576.1
+  reason: Project variation.

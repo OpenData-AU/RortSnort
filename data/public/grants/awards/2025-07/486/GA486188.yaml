@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486188
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 2617042.12
+  variation_value: 122339.85
+  recipient_name: Cairns and Hinterland Hospital and Health Service
+  recipient_abn: '25285907786'
+  recipient_suburb: CAIRNS
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2739381.97
+revisions:
+- ga_version_id: GA486188-V1
+  ga_id: GA486188
+  publish_date: '2025-11-26'
+  value: 55317.95
+  reason: Increase in funding
+- ga_version_id: GA486188-V2
+  ga_id: GA486188
+  publish_date: '2026-09-02'
+  value: 28694.67
+  reason: Increase in funding
+- ga_version_id: GA486188-V3
+  ga_id: GA486188
+  publish_date: '2026-11-27'
+  value: 38327.23
+  reason: Increase in funding

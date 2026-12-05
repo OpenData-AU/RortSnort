@@ -1,0 +1,30 @@
+award:
+  ga_id: GA90954
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Preventive Health Initiatives
+  sub_program: Preventive Health Initiatives
+  category: Public Health Services
+  go_id: GO2543
+  selection_process: One-off/Ad hoc
+  purpose: Preventive Health Initiatives
+  approval_date: '2020-06-04'
+  publish_date: '2020-07-04'
+  start_date: '2020-06-29'
+  end_date: '2022-06-30'
+  value: 2241800.0
+  variation_value: null
+  recipient_name: Australian Red Cross Society
+  recipient_abn: '50169561394'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90954-V1
+  ga_id: GA90954
+  publish_date: '2022-02-16'
+  value: null
+  reason: Change to End Date

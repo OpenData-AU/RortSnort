@@ -1,0 +1,47 @@
+award:
+  ga_id: GA64926
+  uuid: null
+  agency: Attorney-General's Department
+  program: Legal advisory service for persons engaging with the Disability Royal Commission
+  sub_program: Legal advice service supporting the Royal Commission into Violence,
+    Abuse, Neglect and Exploitation of People with Disability.
+  category: Legal Services
+  go_id: GO2857
+  selection_process: Targeted or Restricted Competitive
+  purpose: The legal advisory service seeks to assist persons with disability, their
+    families, carers and supporters to access and engage with the Royal Commission.
+  approval_date: '2019-09-02'
+  publish_date: '2019-12-05'
+  start_date: '2019-11-22'
+  end_date: '2022-06-30'
+  value: 13647582.58
+  variation_value: 4163511.01
+  recipient_name: Legal Aid Commission of New South Wales
+  recipient_abn: '81173463438'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17811093.59
+revisions:
+- ga_version_id: GA64926-V1
+  ga_id: GA64926
+  publish_date: '2022-02-11'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA64926-V2
+  ga_id: GA64926
+  publish_date: '2022-02-14'
+  value: 4813303.01
+  reason: Increase in funding
+- ga_version_id: GA64926-V3
+  ga_id: GA64926
+  publish_date: '2022-03-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA64926-V4
+  ga_id: GA64926
+  publish_date: '2023-05-31'
+  value: -649792.0
+  reason: Decrease in funding

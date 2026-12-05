@@ -1,0 +1,38 @@
+award:
+  ga_id: GA351244
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Health Promotion
+  sub_program: Indigenous Health Promotion
+  category: Indigenous Health
+  go_id: GO6320
+  selection_process: One-off/Ad hoc
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2023-10-13'
+  publish_date: '2023-12-24'
+  start_date: '2023-12-14'
+  end_date: '2026-06-30'
+  value: 4062000.0
+  variation_value: 1547982.5
+  recipient_name: Edith Cowan University
+  recipient_abn: '54361485361'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5609982.5
+revisions:
+- ga_version_id: GA351244-V1
+  ga_id: GA351244
+  publish_date: '2025-05-20'
+  value: 78532.0
+  reason: Increase in funding
+- ga_version_id: GA351244-V2
+  ga_id: GA351244
+  publish_date: '2026-04-21'
+  value: 1469450.5
+  reason: Change to End Date

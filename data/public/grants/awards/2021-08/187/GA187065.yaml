@@ -1,0 +1,30 @@
+award:
+  ga_id: GA187065
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial assistance towards legal costs and related expenses
+  sub_program: Financial assistance towards legal costs
+  category: Legal Services
+  go_id: GO247
+  selection_process: Demand Driven
+  purpose: Financial assistance towards legal costs
+  approval_date: '2021-08-12'
+  publish_date: '2021-08-26'
+  start_date: '2021-08-19'
+  end_date: '2021-12-28'
+  value: 13050.0
+  variation_value: 136386.0
+  recipient_name: n/a
+  recipient_abn: null
+  recipient_suburb: n/a
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: 149436.0
+revisions:
+- ga_version_id: GA187065-V1
+  ga_id: GA187065
+  publish_date: '2021-12-15'
+  value: 136386.0
+  reason: Amendment to total grant award on internal review

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA407753
+  uuid: null
+  agency: Department of Foreign Affairs and Trade
+  program: Australia-India Cyber and Critical Technology Partnership
+  sub_program: Joint Impact Assessment of Critical Emerging Technologies in Support
+    of Peace and Stability
+  category: Technology
+  go_id: GO6851
+  selection_process: Open Competitive
+  purpose: This project will develop a consensus framework for joint impact assessment
+    by Indian and Australian stakeholders for critical emerging technologies involving
+    risks to peace and stability.
+  approval_date: '2024-11-04'
+  publish_date: '2024-12-05'
+  start_date: '2024-11-08'
+  end_date: '2025-11-15'
+  value: 245520.0
+  variation_value: 22320.0
+  recipient_name: Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: Acton
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 267840.0
+revisions:
+- ga_version_id: GA407753-V1
+  ga_id: GA407753
+  publish_date: '2025-03-05'
+  value: 22320.0
+  reason: Removal of gst

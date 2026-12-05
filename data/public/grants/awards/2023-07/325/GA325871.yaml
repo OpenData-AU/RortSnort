@@ -1,0 +1,51 @@
+award:
+  ga_id: GA325871
+  uuid: null
+  agency: Department of Social Services
+  program: Problem Gambling
+  sub_program: Problem Gambling
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To offer targeted assistance for the delivery of financial counselling
+    to support people affected by problem gambling.
+  approval_date: '2022-09-14'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 249532.01
+  variation_value: 80062.89
+  recipient_name: Odyssey House, Victoria
+  recipient_abn: '11005583960'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 329594.9
+revisions:
+- ga_version_id: GA325871-V1
+  ga_id: GA325871
+  publish_date: '2023-09-29'
+  value: 4242.04
+  reason: Increase in funding
+- ga_version_id: GA325871-V2
+  ga_id: GA325871
+  publish_date: '2023-11-17'
+  value: 20421.95
+  reason: Increase in funding
+- ga_version_id: GA325871-V3
+  ga_id: GA325871
+  publish_date: '2024-11-14'
+  value: 16876.57
+  reason: Increase in funding
+- ga_version_id: GA325871-V4
+  ga_id: GA325871
+  publish_date: '2025-07-17'
+  value: 34129.7
+  reason: Change to End Date
+- ga_version_id: GA325871-V5
+  ga_id: GA325871
+  publish_date: '2025-08-27'
+  value: 4392.63
+  reason: Increase in funding

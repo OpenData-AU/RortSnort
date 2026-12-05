@@ -1,0 +1,30 @@
+award:
+  ga_id: GA243168
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-05-19'
+  publish_date: '2022-06-02'
+  start_date: '2022-05-27'
+  end_date: '2022-06-30'
+  value: 27016.0
+  variation_value: null
+  recipient_name: Unified Care Pty Ltd
+  recipient_abn: null
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA243168-V1
+  ga_id: GA243168
+  publish_date: '2022-06-23'
+  value: null
+  reason: Decrease in funding

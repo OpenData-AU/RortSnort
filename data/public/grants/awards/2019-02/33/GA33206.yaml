@@ -1,0 +1,36 @@
+award:
+  ga_id: GA33206
+  uuid: null
+  agency: Department of Social Services
+  program: Emergency Relief - Service Continuity
+  sub_program: Emergency Relief - Service Continuation
+  category: Community Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2018-12-24'
+  publish_date: '2019-02-04'
+  start_date: '2019-01-31'
+  end_date: '2019-12-31'
+  value: 131902.1
+  variation_value: null
+  recipient_name: The Corporation of the Trustees of the Roman Catholic Archdiocese
+    of Brisbane
+  recipient_abn: '35020644975'
+  recipient_suburb: FORTITUDE VALLEY
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA33206-V1
+  ga_id: GA33206
+  publish_date: '2019-11-22'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA33206-V2
+  ga_id: GA33206
+  publish_date: '2019-12-19'
+  value: null
+  reason: Decrease in funding

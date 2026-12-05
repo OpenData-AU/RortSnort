@@ -1,0 +1,42 @@
+award:
+  ga_id: GA507982
+  uuid: null
+  agency: Department of Social Services
+  program: Financial Wellbeing Hubs
+  sub_program: Financial Wellbeing Hubs
+  category: Social Inclusion
+  go_id: GO7240
+  selection_process: Open Competitive
+  purpose: Financial Wellbeing Hubs provide integrated, co-located financial wellbeing
+    services, including financial counselling, financial capability and emergency
+    relief services, and access to microfinance products.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2027-09-30'
+  value: 6306907.2
+  variation_value: -2088922.2099999997
+  recipient_name: Catholiccare NT Resources Limited
+  recipient_abn: '12651710824'
+  recipient_suburb: DARWIN CITY
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4217984.99
+revisions:
+- ga_version_id: GA507982-V1
+  ga_id: GA507982
+  publish_date: '2026-04-21'
+  value: 108719.6
+  reason: Increase in funding
+- ga_version_id: GA507982-V2
+  ga_id: GA507982
+  publish_date: '2026-09-25'
+  value: 209310.49
+  reason: Increase in funding
+- ga_version_id: GA507982-V3
+  ga_id: GA507982
+  publish_date: '2026-11-11'
+  value: -2406952.3
+  reason: Decrease in funding

@@ -1,0 +1,49 @@
+award:
+  ga_id: GA268668
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Building a synthetic chemical synapse through harnessed stochasticity
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: At the molecular level, biology is noisy, and life has evolved a plethora
+    of mechanisms to harness this noise for useful output. If we want to construct
+    de novo living systems to learn more about biology and the origin of life, then
+    we must not ignore noise. This project aims to apply a design philosophy that
+    embraces randomness to construct an artificial chemical synapse. Expected outcomes
+    include creating a blueprint for the next generation of more dynamic artificial
+    cells, developing vital tools for the elucidation of principles in biophysics
+    and systems biology, and deepening our understanding of how noisy molecular level
+    events have downstream effects on macro-scale behaviours. Several international
+    collaborations are involved.
+  approval_date: '2022-09-29'
+  publish_date: '2022-10-05'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 433654.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KEIRAVILLE
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2500
+  total_value: null
+revisions:
+- ga_version_id: GA268668-V1
+  ga_id: GA268668
+  publish_date: '2023-03-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA268668-V2
+  ga_id: GA268668
+  publish_date: '2023-12-12'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA268668-V3
+  ga_id: GA268668
+  publish_date: '2024-05-22'
+  value: null
+  reason: Variation to Grant

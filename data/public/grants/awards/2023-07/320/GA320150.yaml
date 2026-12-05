@@ -1,0 +1,37 @@
+award:
+  ga_id: GA320150
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: NINA-National Infrastructure for federated learning in Digital health
+  category: Medical Research
+  go_id: GO5456
+  selection_process: Open Competitive
+  purpose: NINA-National Infrastructure for federated learning in Digital health will
+    improve the care of Australians with chronic disease through a disruptive approach
+    led by Australia's leading clinicians and digital health experts. NINA will establish,
+    evaluate and scale privacy preserving federated learning technology and analytics
+    using synthetic data sets prior to validation on real data to answer unmet clinical
+    questions in chronic disease. NINA will pioneer new ways of learning from different
+    data sets across geographical boundaries and the care continuum, with the data
+    remaining where it is generated and sending the analysis to the data.
+  approval_date: '2023-03-27'
+  publish_date: '2023-07-05'
+  start_date: '2023-06-15'
+  end_date: '2028-12-06'
+  value: 6012148.0
+  variation_value: null
+  recipient_name: THE UNIVERSITY OF QUEENSLAND
+  recipient_abn: '63942912684'
+  recipient_suburb: ST. LUCIA
+  recipient_postcode: '4072'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4029
+  total_value: null
+revisions:
+- ga_version_id: GA320150-V1
+  ga_id: GA320150
+  publish_date: '2026-05-19'
+  value: null
+  reason: Extending end date

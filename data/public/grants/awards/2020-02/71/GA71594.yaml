@@ -1,0 +1,39 @@
+award:
+  ga_id: GA71594
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-14'
+  end_date: '2020-06-30'
+  value: 6384.05
+  variation_value: 13087.31
+  recipient_name: The Trustee for Lady Kathleen Trust & The Trustee for McGinley Family
+    Trust & Th
+  recipient_abn: '66595951482'
+  recipient_suburb: FULLARTON
+  recipient_postcode: '5063'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 19471.36
+revisions:
+- ga_version_id: GA71594-V1
+  ga_id: GA71594
+  publish_date: '2020-04-29'
+  value: 13087.31
+  reason: Increase in funding
+- ga_version_id: GA71594-V2
+  ga_id: GA71594
+  publish_date: '2020-05-07'
+  value: null
+  reason: Change to End Date

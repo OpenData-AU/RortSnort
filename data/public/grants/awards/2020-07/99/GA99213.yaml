@@ -1,0 +1,38 @@
+award:
+  ga_id: GA99213
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 45887.4
+  variation_value: 8157.76
+  recipient_name: Little Stars Child Care & Early Learning Centre Pty Ltd
+  recipient_abn: '49166942249'
+  recipient_suburb: Endeavour Hills
+  recipient_postcode: '3802'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3802
+  total_value: 54045.16
+revisions:
+- ga_version_id: GA99213-V1
+  ga_id: GA99213
+  publish_date: '2020-09-01'
+  value: 6118.32
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA99213-V2
+  ga_id: GA99213
+  publish_date: '2020-09-29'
+  value: 2039.44
+  reason: Two Week Extension Victoria

@@ -1,0 +1,47 @@
+award:
+  ga_id: GA486203
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 5810140.38
+  variation_value: 647704.72
+  recipient_name: Northern NSW Local Health District
+  recipient_abn: '67284856520'
+  recipient_suburb: LISMORE
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6457845.1
+revisions:
+- ga_version_id: GA486203-V1
+  ga_id: GA486203
+  publish_date: '2025-11-21'
+  value: 122812.33
+  reason: Increase in funding
+- ga_version_id: GA486203-V2
+  ga_id: GA486203
+  publish_date: '2026-06-25'
+  value: 358182.73
+  reason: Increase in funding
+- ga_version_id: GA486203-V3
+  ga_id: GA486203
+  publish_date: '2026-09-02'
+  value: 71374.86
+  reason: Increase in funding
+- ga_version_id: GA486203-V4
+  ga_id: GA486203
+  publish_date: '2026-11-27'
+  value: 95334.8
+  reason: Increase in funding

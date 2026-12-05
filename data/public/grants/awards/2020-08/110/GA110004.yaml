@@ -1,0 +1,40 @@
+award:
+  ga_id: GA110004
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Youth Service Delivery
+  sub_program: PHN Youth Service Delivery
+  category: Public Health Services
+  go_id: GO3462
+  selection_process: Targeted or Restricted Competitive
+  purpose: PHN Youth Service Delivery
+  approval_date: '2020-06-17'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-19'
+  end_date: '2023-06-30'
+  value: 810193.13
+  variation_value: 2433022.08
+  recipient_name: Adelaide Primary Health Network Limited
+  recipient_abn: '18155472067'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3243215.21
+revisions:
+- ga_version_id: GA110004-V1
+  ga_id: GA110004
+  publish_date: '2021-07-21'
+  value: 1433749.89
+  reason: Increase in funding
+- ga_version_id: GA110004-V2
+  ga_id: GA110004
+  publish_date: '2021-08-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA110004-V3
+  ga_id: GA110004
+  publish_date: '2022-12-11'
+  value: 999272.19
+  reason: Increase in funding

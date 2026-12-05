@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109504
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Biomedical Cancer Research Institute SA
+  sub_program: Biomedical Cancer Research Institute SA
+  category: Medical Research
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Biomedical Cancer Research Institute SA
+  approval_date: '2020-07-28'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-17'
+  end_date: '2024-06-30'
+  value: 80000000.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5005'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA109504-V1
+  ga_id: GA109504
+  publish_date: '2022-02-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA109504-V2
+  ga_id: GA109504
+  publish_date: '2025-06-26'
+  value: null
+  reason: Change to End Date

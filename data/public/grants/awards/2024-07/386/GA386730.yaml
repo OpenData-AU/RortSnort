@@ -1,0 +1,40 @@
+award:
+  ga_id: GA386730
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: GO5304
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2024-01-05'
+  publish_date: '2024-07-09'
+  start_date: '2024-06-27'
+  end_date: '2028-06-30'
+  value: 5199900.2
+  variation_value: -1132813.1099999999
+  recipient_name: The Corporation of the Synod of the Diocese of Brisbane
+  recipient_abn: '39906010979'
+  recipient_suburb: FORTITUDE VALLEY
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4067087.0900000003
+revisions:
+- ga_version_id: GA386730-V1
+  ga_id: GA386730
+  publish_date: '2025-04-28'
+  value: -824138.7
+  reason: Decrease in funding
+- ga_version_id: GA386730-V2
+  ga_id: GA386730
+  publish_date: '2025-10-10'
+  value: -361072.14
+  reason: Decrease in funding
+- ga_version_id: GA386730-V3
+  ga_id: GA386730
+  publish_date: '2026-05-27'
+  value: 52397.73
+  reason: Increase in funding

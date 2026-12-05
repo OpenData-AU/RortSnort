@@ -1,0 +1,40 @@
+award:
+  ga_id: GA92304
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 312960.0
+  variation_value: 166400.0
+  recipient_name: Noosacare Inc.
+  recipient_abn: '51107446651'
+  recipient_suburb: TEWANTIN
+  recipient_postcode: '4565'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 479360.0
+revisions:
+- ga_version_id: GA92304-V1
+  ga_id: GA92304
+  publish_date: '2020-09-16'
+  value: 4960.0
+  reason: Increase in funding
+- ga_version_id: GA92304-V2
+  ga_id: GA92304
+  publish_date: '2021-02-11'
+  value: 161440.0
+  reason: Increase in funding
+- ga_version_id: GA92304-V3
+  ga_id: GA92304
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date

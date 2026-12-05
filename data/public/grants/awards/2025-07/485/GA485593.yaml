@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485593
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 354332.68
+  variation_value: 12841.91
+  recipient_name: Goulburn Mulwaree Council
+  recipient_abn: '84049849319'
+  recipient_suburb: GOULBURN
+  recipient_postcode: '2580'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 367174.58999999997
+revisions:
+- ga_version_id: GA485593-V1
+  ga_id: GA485593
+  publish_date: '2026-01-29'
+  value: 7767.86
+  reason: Increase in funding
+- ga_version_id: GA485593-V2
+  ga_id: GA485593
+  publish_date: '2026-11-27'
+  value: 5074.05
+  reason: Increase in funding

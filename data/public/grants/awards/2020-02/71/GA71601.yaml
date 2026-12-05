@@ -1,0 +1,53 @@
+award:
+  ga_id: GA71601
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-02-25'
+  start_date: '2020-02-12'
+  end_date: '2020-06-30'
+  value: 8964.7
+  variation_value: 27204.719999999998
+  recipient_name: Enhanced Lifestyles Incorporated
+  recipient_abn: '97693974414'
+  recipient_suburb: WELLAND
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 36169.42
+revisions:
+- ga_version_id: GA71601-V1
+  ga_id: GA71601
+  publish_date: '2020-04-06'
+  value: 2626.09
+  reason: Increase in funding
+- ga_version_id: GA71601-V2
+  ga_id: GA71601
+  publish_date: '2020-05-07'
+  value: 29144.6
+  reason: Increase in funding
+- ga_version_id: GA71601-V3
+  ga_id: GA71601
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71601-V4
+  ga_id: GA71601
+  publish_date: '2020-08-26'
+  value: -2453.87
+  reason: Decrease in funding
+- ga_version_id: GA71601-V5
+  ga_id: GA71601
+  publish_date: '2020-10-23'
+  value: -2112.1
+  reason: Decrease in funding

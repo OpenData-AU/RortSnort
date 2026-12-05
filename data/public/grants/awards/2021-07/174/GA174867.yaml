@@ -1,0 +1,35 @@
+award:
+  ga_id: GA174867
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-04-27'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 900731.88
+  variation_value: -788140.39
+  recipient_name: Handihome Sunnybank Inc
+  recipient_abn: '46500526776'
+  recipient_suburb: SUNNYBANK HILLS
+  recipient_postcode: '4109'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 112591.48999999999
+revisions:
+- ga_version_id: GA174867-V1
+  ga_id: GA174867
+  publish_date: '2021-08-16'
+  value: -788140.39
+  reason: Decrease in funding
+- ga_version_id: GA174867-V2
+  ga_id: GA174867
+  publish_date: '2021-10-08'
+  value: null
+  reason: Change to End Date

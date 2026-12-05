@@ -1,0 +1,37 @@
+award:
+  ga_id: GA35958
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Digital Mental Health Services
+  sub_program: e-Mental Health Teleweb
+  category: Mental Health
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Increase evidence-based phone and web-based counselling and online tools
+    for those with anxiety and depression or in psychosocial crisis.  These services
+    can either supplement or substitute for existing face to face services.
+  approval_date: '2019-01-24'
+  publish_date: '2019-03-18'
+  start_date: '2019-02-28'
+  end_date: '2020-06-30'
+  value: 1100000.0
+  variation_value: null
+  recipient_name: Virtualpsychologist Pty Ltd
+  recipient_abn: '36622283621'
+  recipient_suburb: ROBINA
+  recipient_postcode: '4226'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA35958-V1
+  ga_id: GA35958
+  publish_date: '2020-02-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA35958-V2
+  ga_id: GA35958
+  publish_date: '2020-09-09'
+  value: null
+  reason: Change to End Date

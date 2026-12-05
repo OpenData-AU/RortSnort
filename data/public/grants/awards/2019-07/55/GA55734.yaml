@@ -1,0 +1,37 @@
+award:
+  ga_id: GA55734
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Media and Communications Strategies
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO4288
+  selection_process: Closed Non-Competitive
+  purpose: Reduce the stigma around suicide and raise awareness of suicide prevention
+    through population based campaigns and web-based resources as well as reduce inappropriate
+    media coverage of suicide.
+  approval_date: '2019-03-05'
+  publish_date: '2019-07-12'
+  start_date: '2019-07-01'
+  end_date: '2021-06-30'
+  value: 824945.0
+  variation_value: 412473.6
+  recipient_name: RUOK? Limited
+  recipient_abn: '25138676829'
+  recipient_suburb: MILLERS POINT
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1237418.6
+revisions:
+- ga_version_id: GA55734-V1
+  ga_id: GA55734
+  publish_date: '2021-02-26'
+  value: 412473.6
+  reason: Increase in funding
+- ga_version_id: GA55734-V2
+  ga_id: GA55734
+  publish_date: '2021-03-22'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA31663
+  uuid: null
+  agency: Department of Social Services
+  program: Emergency Relief - Service Continuity
+  sub_program: Emergency Relief - Service Continuation
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2018-12-07'
+  publish_date: '2019-01-08'
+  start_date: '2019-01-01'
+  end_date: '2019-12-31'
+  value: 45489.4
+  variation_value: null
+  recipient_name: IFYS Limited
+  recipient_abn: '69131388102'
+  recipient_suburb: MAROOCHYDORE
+  recipient_postcode: '4558'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA31663-V1
+  ga_id: GA31663
+  publish_date: '2019-11-29'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA31663-V2
+  ga_id: GA31663
+  publish_date: '2019-12-19'
+  value: null
+  reason: Decrease in funding

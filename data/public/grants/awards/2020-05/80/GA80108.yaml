@@ -1,0 +1,51 @@
+award:
+  ga_id: GA80108
+  uuid: null
+  agency: Department of Defence
+  program: Other
+  sub_program: Defence research and policy
+  category: Defence
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: "To support the continuation of the US Studies Centre located at the University
+    of Sydney and the Perth US Asia Centre located at the University of Western Australia.\r\nApproval
+    was provided to vary the original grant on 11/05/2021 to extend the duration for
+    four years to 9 January 2026 and to provide additional funding of $13,750,000
+    (GST Incl.)\r\nApproval was provided to further vary the grant on 24/05/2025 to
+    extend the duration to 30 September 2027 and to provide additional funding of
+    $7,920,000 (GST Incl.)"
+  approval_date: '2017-12-06'
+  publish_date: '2020-05-29'
+  start_date: '2018-01-09'
+  end_date: '2022-01-09'
+  value: 13200000.0
+  variation_value: 10370000.0
+  recipient_name: American Australian Association (AAA) Limited
+  recipient_abn: '65119727847'
+  recipient_suburb: University of Sydney
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23570000.0
+revisions:
+- ga_version_id: GA80108-V1
+  ga_id: GA80108
+  publish_date: '2021-07-06'
+  value: null
+  reason: Variation to original agreement
+- ga_version_id: GA80108-V2
+  ga_id: GA80108
+  publish_date: '2024-01-09'
+  value: null
+  reason: Correction to end date
+- ga_version_id: GA80108-V3
+  ga_id: GA80108
+  publish_date: '2025-09-23'
+  value: 10370000.0
+  reason: Record variation
+- ga_version_id: GA80108-V4
+  ga_id: GA80108
+  publish_date: '2025-09-23'
+  value: null
+  reason: Change end date per variation

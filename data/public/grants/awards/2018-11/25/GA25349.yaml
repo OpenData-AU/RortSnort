@@ -1,0 +1,37 @@
+award:
+  ga_id: GA25349
+  uuid: null
+  agency: Attorney-General's Department
+  program: Family Law Counselling
+  sub_program: Family Law Counselling
+  category: Legal Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Family Law Counselling services help people with relationship difficulties
+    to better manage their personal or interpersonal issues to do with children and
+    family during separation.
+  approval_date: '2014-05-21'
+  publish_date: '2018-11-20'
+  start_date: '2018-09-01'
+  end_date: '2019-06-30'
+  value: 80383.04
+  variation_value: null
+  recipient_name: Roman Catholic Trust Corporation for the Diocese of Townsville
+  recipient_abn: '79786799140'
+  recipient_suburb: CRANBROOK
+  recipient_postcode: '4814'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA25349-V1
+  ga_id: GA25349
+  publish_date: '2019-03-18'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA25349-V2
+  ga_id: GA25349
+  publish_date: '2019-03-26'
+  value: null
+  reason: Increase in funding

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA199927
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-09-27'
+  publish_date: '2021-11-01'
+  start_date: '2021-10-29'
+  end_date: '2022-12-31'
+  value: 61861.17
+  variation_value: 607.69
+  recipient_name: Colac-Otway Disability Accomodation Inc
+  recipient_abn: '58918924965'
+  recipient_suburb: COLAC
+  recipient_postcode: '3250'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 62468.86
+revisions:
+- ga_version_id: GA199927-V1
+  ga_id: GA199927
+  publish_date: '2022-08-31'
+  value: 607.69
+  reason: Increase in funding
+- ga_version_id: GA199927-V2
+  ga_id: GA199927
+  publish_date: '2022-10-19'
+  value: 50877.51
+  reason: Increase in funding
+- ga_version_id: GA199927-V3
+  ga_id: GA199927
+  publish_date: '2023-01-15'
+  value: -50877.51
+  reason: Decrease in funding

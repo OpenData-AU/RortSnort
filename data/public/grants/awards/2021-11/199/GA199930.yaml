@@ -1,0 +1,65 @@
+award:
+  ga_id: GA199930
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-01'
+  start_date: '2021-10-29'
+  end_date: '2022-12-31'
+  value: 5167158.76
+  variation_value: 3760259.3600000003
+  recipient_name: S.C.O.P.E Inc.
+  recipient_abn: '73534715669'
+  recipient_suburb: BURPENGARY
+  recipient_postcode: '4505'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8927418.120000001
+revisions:
+- ga_version_id: GA199930-V1
+  ga_id: GA199930
+  publish_date: '2022-05-26'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA199930-V2
+  ga_id: GA199930
+  publish_date: '2022-08-15'
+  value: 302327.0
+  reason: Increase in funding
+- ga_version_id: GA199930-V3
+  ga_id: GA199930
+  publish_date: '2022-10-19'
+  value: 4060256.89
+  reason: Increase in funding
+- ga_version_id: GA199930-V4
+  ga_id: GA199930
+  publish_date: '2022-11-01'
+  value: -207719.45
+  reason: Decrease in funding
+- ga_version_id: GA199930-V5
+  ga_id: GA199930
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA199930-V6
+  ga_id: GA199930
+  publish_date: '2023-04-05'
+  value: -596309.77
+  reason: Decrease in funding
+- ga_version_id: GA199930-V7
+  ga_id: GA199930
+  publish_date: '2023-07-31'
+  value: 32072.5
+  reason: Increase in funding
+- ga_version_id: GA199930-V8
+  ga_id: GA199930
+  publish_date: '2023-10-03'
+  value: 169632.19
+  reason: Increase in funding

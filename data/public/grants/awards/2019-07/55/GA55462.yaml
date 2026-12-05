@@ -1,0 +1,58 @@
+award:
+  ga_id: GA55462
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 136656.04
+  variation_value: 184044.27000000002
+  recipient_name: Geelong Ethnic Communities Council Incorporated
+  recipient_abn: '29252806279'
+  recipient_suburb: GEELONG WEST
+  recipient_postcode: '3218'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 320700.31000000006
+revisions:
+- ga_version_id: GA55462-V1
+  ga_id: GA55462
+  publish_date: '2019-11-01'
+  value: 2049.84
+  reason: Increase in funding
+- ga_version_id: GA55462-V2
+  ga_id: GA55462
+  publish_date: '2020-04-20'
+  value: 140786.45
+  reason: Increase in funding
+- ga_version_id: GA55462-V3
+  ga_id: GA55462
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55462-V4
+  ga_id: GA55462
+  publish_date: '2021-01-28'
+  value: 164831.92
+  reason: Increase in funding
+- ga_version_id: GA55462-V5
+  ga_id: GA55462
+  publish_date: '2021-02-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55462-V6
+  ga_id: GA55462
+  publish_date: '2021-08-13'
+  value: -123623.94
+  reason: Decrease in funding

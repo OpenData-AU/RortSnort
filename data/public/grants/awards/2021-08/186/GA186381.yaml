@@ -1,0 +1,53 @@
+award:
+  ga_id: GA186381
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Ross Billabong Blockbank Removal Project
+  sub_program: Ross Billabong Blockbank Removal Project
+  category: Water Resources
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The purpose of this grant is to restore natural connectivity between Ross
+    Billabong and the Warrego and Darlings Rivers, and to reinstate a more natural
+    flood frequency and duration for the billabong, which is a significant wetland
+    feature
+  approval_date: '2021-06-07'
+  publish_date: '2021-08-18'
+  start_date: '2021-08-17'
+  end_date: '2022-03-31'
+  value: 300000.0
+  variation_value: 0.0
+  recipient_name: Department of Planning, Industry and Environment
+  recipient_abn: '20770707468'
+  recipient_suburb: PARRAMATTA
+  recipient_postcode: '2150'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 300000.0
+revisions:
+- ga_version_id: GA186381-V1
+  ga_id: GA186381
+  publish_date: '2022-05-17'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA186381-V2
+  ga_id: GA186381
+  publish_date: '2022-05-24'
+  value: 200000.0
+  reason: Increase in funding
+- ga_version_id: GA186381-V3
+  ga_id: GA186381
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA186381-V4
+  ga_id: GA186381
+  publish_date: '2023-07-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA186381-V5
+  ga_id: GA186381
+  publish_date: '2024-08-19'
+  value: -200000.0
+  reason: Decrease in funding

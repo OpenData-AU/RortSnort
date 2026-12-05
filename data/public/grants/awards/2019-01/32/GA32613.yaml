@@ -1,0 +1,38 @@
+award:
+  ga_id: GA32613
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2018-11-16'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 16732.22
+  variation_value: -11246.24
+  recipient_name: Your Home Care Pty Ltd
+  recipient_abn: null
+  recipient_suburb: BIRTINYA
+  recipient_postcode: '4575'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5485.980000000001
+revisions:
+- ga_version_id: GA32613-V1
+  ga_id: GA32613
+  publish_date: '2019-05-13'
+  value: -11246.24
+  reason: Decrease in funding
+- ga_version_id: GA32613-V2
+  ga_id: GA32613
+  publish_date: '2019-07-05'
+  value: null
+  reason: Change to End Date

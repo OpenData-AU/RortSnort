@@ -1,0 +1,47 @@
+award:
+  ga_id: GA2203
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: New insights from point event data in ecology
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop new tools for analysing point event data from
+    multiple species and sources, to better predict species distribution and potential
+    response to climate change. The project proposes joint statistical models for
+    such multivariate data, for greater accuracy and for insights about which species
+    are related in distribution and in environmental response. The new toolset expects
+    to provide significant benefits including improved understanding of the drivers
+    of species distribution and interaction, and potential response to a changing
+    climate.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 371923.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA2203-V1
+  ga_id: GA2203
+  publish_date: '2021-05-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2203-V2
+  ga_id: GA2203
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2203-V3
+  ga_id: GA2203
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

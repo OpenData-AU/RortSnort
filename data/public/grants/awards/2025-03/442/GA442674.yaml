@@ -1,0 +1,45 @@
+award:
+  ga_id: GA442674
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2024-11-22'
+  publish_date: '2025-03-19'
+  start_date: '2025-03-11'
+  end_date: '2026-06-30'
+  value: 2324349.47
+  variation_value: -155083.0
+  recipient_name: Unitingcare Queensland Limited
+  recipient_abn: '84675001493'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2169266.47
+revisions:
+- ga_version_id: GA442674-V1
+  ga_id: GA442674
+  publish_date: '2025-05-13'
+  value: 1321.78
+  reason: Increase in funding
+- ga_version_id: GA442674-V2
+  ga_id: GA442674
+  publish_date: '2025-11-21'
+  value: 56457.18
+  reason: Increase in funding
+- ga_version_id: GA442674-V3
+  ga_id: GA442674
+  publish_date: '2025-12-18'
+  value: -4788.43
+  reason: Decrease in funding
+- ga_version_id: GA442674-V4
+  ga_id: GA442674
+  publish_date: '2026-03-19'
+  value: -208073.53
+  reason: Decrease in funding

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA351717
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-24'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 5199599.18
+  variation_value: -1959485.72
+  recipient_name: Brightwater Care Group Limited
+  recipient_abn: '23445460050'
+  recipient_suburb: INGLEWOOD
+  recipient_postcode: '6052'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3240113.46
+revisions:
+- ga_version_id: GA351717-V1
+  ga_id: GA351717
+  publish_date: '2024-03-28'
+  value: -164876.56
+  reason: Decrease in funding
+- ga_version_id: GA351717-V2
+  ga_id: GA351717
+  publish_date: '2024-08-20'
+  value: 28102.17
+  reason: Increase in funding
+- ga_version_id: GA351717-V3
+  ga_id: GA351717
+  publish_date: '2024-09-15'
+  value: -998062.09
+  reason: Decrease in funding
+- ga_version_id: GA351717-V4
+  ga_id: GA351717
+  publish_date: '2024-12-19'
+  value: -864700.76
+  reason: Decrease in funding
+- ga_version_id: GA351717-V5
+  ga_id: GA351717
+  publish_date: '2025-10-02'
+  value: 40051.52
+  reason: Increase in funding

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA572794
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 8698078.84
+  variation_value: 364049.0
+  recipient_name: Crosslinks Incorporated
+  recipient_abn: '51543927884'
+  recipient_suburb: MIDLAND
+  recipient_postcode: '6056'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9062127.84
+revisions:
+- ga_version_id: GA572794-V1
+  ga_id: GA572794
+  publish_date: '2026-07-16'
+  value: -20913.16
+  reason: Decrease in funding
+- ga_version_id: GA572794-V2
+  ga_id: GA572794
+  publish_date: '2026-09-23'
+  value: 384962.16
+  reason: Increase in funding

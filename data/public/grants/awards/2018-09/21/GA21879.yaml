@@ -1,0 +1,32 @@
+award:
+  ga_id: GA21879
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural and Remote Training Programme
+  sub_program: Rural and Remote Training Project -  Health Workforce
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Provides funding to registered training organisations to deliver accredited
+    aged care training to Aboriginal and Torres Strait Islander personal care workers
+    in remote areas of Queensland, Western Australia, and South Australia
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-18'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 760500.0
+  variation_value: 771147.0
+  recipient_name: North Regional TAFE
+  recipient_abn: '85116774747'
+  recipient_suburb: BROOME
+  recipient_postcode: '6725'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1531647.0
+revisions:
+- ga_version_id: GA21879-V1
+  ga_id: GA21879
+  publish_date: '2020-08-26'
+  value: 771147.0
+  reason: Change to End Date

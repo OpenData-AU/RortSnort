@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486981
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 108350.75
+  variation_value: 3926.92
+  recipient_name: Liberty Community Connect Inc.
+  recipient_abn: '34180958508'
+  recipient_suburb: NERANG
+  recipient_postcode: '4211'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 112277.67
+revisions:
+- ga_version_id: GA486981-V1
+  ga_id: GA486981
+  publish_date: '2026-02-04'
+  value: 2375.33
+  reason: Increase in funding
+- ga_version_id: GA486981-V2
+  ga_id: GA486981
+  publish_date: '2026-11-27'
+  value: 1551.59
+  reason: Increase in funding

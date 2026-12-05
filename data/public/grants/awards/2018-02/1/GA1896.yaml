@@ -1,0 +1,44 @@
+award:
+  ga_id: GA1896
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Infrastructure, Equipment and Facilities
+  sub_program: Electrophysiology facility for cell phenotyping and drug discovery
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to establish a high-throughput, automated patch clamp
+    facility to enable research at the forefront of cell phenotyping and drug discovery.
+    Ion channels are membrane proteins that underlie cell function and are therefore
+    important drug targets. The patch clamp technique is the most powerful tool available
+    to functionally characterise cells and study the function of ion channels. The
+    significant advance provided by the high-throughput, automated patch clamp system
+    is that it allows up to 384 cells to be recorded simultaneously. This project
+    expects to enhance capacity to automate and standardise the quality of recordings,
+    substantially increase the rate of data production, and enable greater access
+    to patch clamp technology.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2018-12-31'
+  value: 443311.0
+  variation_value: null
+  recipient_name: University of Wollongong
+  recipient_abn: '61060567686'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2522'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2522
+  total_value: null
+revisions:
+- ga_version_id: GA1896-V1
+  ga_id: GA1896
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA1896-V2
+  ga_id: GA1896
+  publish_date: '2021-10-19'
+  value: null
+  reason: Variation to Grant

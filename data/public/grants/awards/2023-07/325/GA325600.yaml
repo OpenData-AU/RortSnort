@@ -1,0 +1,37 @@
+award:
+  ga_id: GA325600
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parent Support Services
+  sub_program: Children and Parent Support Services
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides funding to early intervention and prevention services and resources
+    that are aimed at improving children?s development and wellbeing and supporting
+    the capacity of those in a parenting role.
+  approval_date: '2023-02-02'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 342170.4
+  variation_value: -214489.97999999998
+  recipient_name: Christie Downs Community House Incorporated
+  recipient_abn: '15728968173'
+  recipient_suburb: CHRISTIE DOWNS
+  recipient_postcode: '5164'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 127680.42000000004
+revisions:
+- ga_version_id: GA325600-V1
+  ga_id: GA325600
+  publish_date: '2023-11-06'
+  value: 23090.33
+  reason: Increase in funding
+- ga_version_id: GA325600-V2
+  ga_id: GA325600
+  publish_date: '2024-08-30'
+  value: -237580.31
+  reason: Decrease in funding

@@ -1,0 +1,47 @@
+award:
+  ga_id: GA206595
+  uuid: null
+  agency: Department of Social Services
+  program: Microfinance
+  sub_program: Financial Resilience
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Microfinance provides financially vulnerable people with access to safe
+    and affordable financial products including no interest loans, low interest loans
+    or other appropriate loans, and matched savings.
+  approval_date: '2021-11-04'
+  publish_date: '2021-12-17'
+  start_date: '2021-12-16'
+  end_date: '2023-01-31'
+  value: 1960283.59
+  variation_value: 616964.41
+  recipient_name: Good Shepherd Australia New Zealand
+  recipient_abn: '61354551576'
+  recipient_suburb: ABBOTSFORD
+  recipient_postcode: '3067'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2577248.0
+revisions:
+- ga_version_id: GA206595-V1
+  ga_id: GA206595
+  publish_date: '2022-02-01'
+  value: 33324.82
+  reason: Increase in funding
+- ga_version_id: GA206595-V2
+  ga_id: GA206595
+  publish_date: '2023-03-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA206595-V3
+  ga_id: GA206595
+  publish_date: '2023-03-16'
+  value: 29239.59
+  reason: Increase in funding
+- ga_version_id: GA206595-V4
+  ga_id: GA206595
+  publish_date: '2023-06-30'
+  value: 554400.0
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA54389
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Peak & Advisory Bodies
+  sub_program: Health Peak & Advisory Bodies
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This Programme aims to provide the Australian Government with access to
+    high quality health sector information to improve the capacity, quality and safety
+    of Australia's health care system.
+  approval_date: '2019-03-15'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2022-09-30'
+  value: 717268.2
+  variation_value: 239089.4
+  recipient_name: Allergy & Anaphylaxis Australia
+  recipient_abn: '70693242620'
+  recipient_suburb: CASTLE HILL
+  recipient_postcode: '2154'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 956357.6
+revisions:
+- ga_version_id: GA54389-V1
+  ga_id: GA54389
+  publish_date: '2022-02-11'
+  value: 239089.4
+  reason: Increase in funding
+- ga_version_id: GA54389-V2
+  ga_id: GA54389
+  publish_date: '2022-03-09'
+  value: null
+  reason: Change to End Date

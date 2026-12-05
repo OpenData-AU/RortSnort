@@ -1,0 +1,40 @@
+award:
+  ga_id: GA382167
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: NAB Head to Health Adult Mental Health Centres & Satellites
+  approval_date: '2023-12-22'
+  publish_date: '2024-06-20'
+  start_date: '2024-06-11'
+  end_date: '2026-06-30'
+  value: 20046954.92
+  variation_value: 9070676.35
+  recipient_name: Primary Health Tasmania Limited
+  recipient_abn: '47082572629'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 29117631.270000003
+revisions:
+- ga_version_id: GA382167-V1
+  ga_id: GA382167
+  publish_date: '2025-07-08'
+  value: 392586.99
+  reason: Increase in funding
+- ga_version_id: GA382167-V2
+  ga_id: GA382167
+  publish_date: '2025-10-16'
+  value: -57968.83
+  reason: Decrease in funding
+- ga_version_id: GA382167-V3
+  ga_id: GA382167
+  publish_date: '2026-07-02'
+  value: 8736058.19
+  reason: Change to End Date

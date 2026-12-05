@@ -1,0 +1,31 @@
+award:
+  ga_id: GA481074
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-25'
+  publish_date: '2025-07-04'
+  start_date: '2025-07-01'
+  end_date: '2026-11-30'
+  value: 138389.1
+  variation_value: 100000.0
+  recipient_name: Stepping Stones Early Learning Centre
+  recipient_abn: '80655242783'
+  recipient_suburb: Quakers Hill
+  recipient_postcode: '2763'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 238389.1
+revisions:
+- ga_version_id: GA481074-V1
+  ga_id: GA481074
+  publish_date: '2026-07-07'
+  value: 100000.0
+  reason: Updates to Maximum Cap values

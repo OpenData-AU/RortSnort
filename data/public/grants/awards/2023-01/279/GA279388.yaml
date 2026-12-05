@@ -1,0 +1,40 @@
+award:
+  ga_id: GA279388
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: GO5304
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2022-09-21'
+  publish_date: '2023-01-20'
+  start_date: '2023-01-12'
+  end_date: '2027-06-30'
+  value: 5476240.0
+  variation_value: 457773.68
+  recipient_name: Uniting (NSW.ACT)
+  recipient_abn: '78722539923'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5934013.68
+revisions:
+- ga_version_id: GA279388-V1
+  ga_id: GA279388
+  publish_date: '2024-03-28'
+  value: 129002.32
+  reason: Increase in funding
+- ga_version_id: GA279388-V2
+  ga_id: GA279388
+  publish_date: '2025-06-05'
+  value: 150767.71
+  reason: Increase in funding
+- ga_version_id: GA279388-V3
+  ga_id: GA279388
+  publish_date: '2026-05-27'
+  value: 178003.65
+  reason: Increase in funding

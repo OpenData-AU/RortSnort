@@ -1,0 +1,45 @@
+award:
+  ga_id: GA193651
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-10-14'
+  start_date: '2021-10-13'
+  end_date: '2022-12-31'
+  value: 38062.86
+  variation_value: 35385.799999999996
+  recipient_name: Focal Community Living Inc
+  recipient_abn: '67343639607'
+  recipient_suburb: NORTH IPSWICH
+  recipient_postcode: '4305'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 73448.66
+revisions:
+- ga_version_id: GA193651-V1
+  ga_id: GA193651
+  publish_date: '2022-08-15'
+  value: 1351.87
+  reason: Increase in funding
+- ga_version_id: GA193651-V2
+  ga_id: GA193651
+  publish_date: '2022-10-19'
+  value: 33154.02
+  reason: Increase in funding
+- ga_version_id: GA193651-V3
+  ga_id: GA193651
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA193651-V4
+  ga_id: GA193651
+  publish_date: '2023-07-31'
+  value: 879.91
+  reason: Increase in funding

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA315798
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Eating Disorders
+  sub_program: Eating Disorders
+  category: Mental Health
+  go_id: GO5852
+  selection_process: Open Competitive
+  purpose: Eating Disorders
+  approval_date: '2023-03-24'
+  publish_date: '2023-06-26'
+  start_date: '2023-06-22'
+  end_date: '2026-06-30'
+  value: 3128400.0
+  variation_value: 1863090.74
+  recipient_name: Butterfly Foundation
+  recipient_abn: '42102193582'
+  recipient_suburb: CROWS NEST
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4991490.74
+revisions:
+- ga_version_id: GA315798-V1
+  ga_id: GA315798
+  publish_date: '2024-05-23'
+  value: 103090.74
+  reason: Increase in funding
+- ga_version_id: GA315798-V2
+  ga_id: GA315798
+  publish_date: '2026-06-25'
+  value: 1760000.0
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA4481
+  uuid: null
+  agency: Department of Education
+  program: Community Support Programme
+  sub_program: Community Support
+  category: Child Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community support delivers improved access to child care through support
+    for establishment of new services and maintenance of services, especially in areas
+    where the market would otherwise fail to provide child care services.
+  approval_date: '2018-02-28'
+  publish_date: '2018-03-15'
+  start_date: '2018-03-01'
+  end_date: '2018-05-15'
+  value: 3410.0
+  variation_value: null
+  recipient_name: Fun-A-Rama Frederick Irwin
+  recipient_abn: '26107593813'
+  recipient_suburb: MANDURAH
+  recipient_postcode: '6210'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA4481-V1
+  ga_id: GA4481
+  publish_date: '2020-08-31'
+  value: null
+  reason: Change to End Date

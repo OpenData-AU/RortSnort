@@ -1,0 +1,35 @@
+award:
+  ga_id: GA257393
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian Nurse Family Partnership Programme (ANFPP)
+  sub_program: Australian Nurse Family Partnership Programme (ANFPP)
+  category: Indigenous Health
+  go_id: GO5526
+  selection_process: Closed Non-Competitive
+  purpose: Health at Home Plus
+  approval_date: '2022-03-24'
+  publish_date: '2022-07-08'
+  start_date: '2022-06-30'
+  end_date: '2025-06-30'
+  value: 5445000.0
+  variation_value: 2163371.1000000006
+  recipient_name: Kimberley Aboriginal Medical Services Limited
+  recipient_abn: '67169851861'
+  recipient_suburb: BROOME
+  recipient_postcode: '6725'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7608371.100000001
+revisions:
+- ga_version_id: GA257393-V1
+  ga_id: GA257393
+  publish_date: '2025-07-23'
+  value: 8262866.7
+  reason: Change to End Date
+- ga_version_id: GA257393-V2
+  ga_id: GA257393
+  publish_date: '2026-04-14'
+  value: -6099495.6
+  reason: Decrease in funding

@@ -1,0 +1,58 @@
+award:
+  ga_id: GA15275
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Large Residential/Institutions
+  sub_program: Large Residential/Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Large residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate setting of more than
+    20 beds.
+  approval_date: '2018-04-01'
+  publish_date: '2018-07-24'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 10630343.1
+  variation_value: 12878022.85
+  recipient_name: Minister for Human Services as represented by the Department of
+    Human Services
+  recipient_abn: '11525031744'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23508365.95
+revisions:
+- ga_version_id: GA15275-V1
+  ga_id: GA15275
+  publish_date: '2018-09-28'
+  value: -787103.14
+  reason: Decrease in funding
+- ga_version_id: GA15275-V2
+  ga_id: GA15275
+  publish_date: '2018-12-06'
+  value: 403472.0
+  reason: Increase in funding
+- ga_version_id: GA15275-V3
+  ga_id: GA15275
+  publish_date: '2020-08-26'
+  value: 13809399.33
+  reason: Change to End Date
+- ga_version_id: GA15275-V4
+  ga_id: GA15275
+  publish_date: '2020-12-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15275-V5
+  ga_id: GA15275
+  publish_date: '2020-12-15'
+  value: -519308.43
+  reason: Decrease in funding
+- ga_version_id: GA15275-V6
+  ga_id: GA15275
+  publish_date: '2021-02-16'
+  value: -28436.91
+  reason: Decrease in funding

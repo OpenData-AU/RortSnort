@@ -1,0 +1,30 @@
+award:
+  ga_id: GA202782
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-23'
+  start_date: '2021-11-19'
+  end_date: '2022-12-31'
+  value: 21976.24
+  variation_value: -2511.56
+  recipient_name: Muscular Dystrophy Association Inc.
+  recipient_abn: '33376893530'
+  recipient_suburb: NORTH MELBOURNE
+  recipient_postcode: '3051'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 19464.68
+revisions:
+- ga_version_id: GA202782-V1
+  ga_id: GA202782
+  publish_date: '2022-10-10'
+  value: -2511.56
+  reason: Decrease in funding

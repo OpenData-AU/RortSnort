@@ -1,0 +1,53 @@
+award:
+  ga_id: GA53866
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 251816.69
+  variation_value: 794838.9099999999
+  recipient_name: Loddon Shire Council
+  recipient_abn: '90925450534'
+  recipient_suburb: WEDDERBURN
+  recipient_postcode: '3518'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1046655.5999999999
+revisions:
+- ga_version_id: GA53866-V1
+  ga_id: GA53866
+  publish_date: '2019-11-22'
+  value: 3777.25
+  reason: Increase in funding
+- ga_version_id: GA53866-V2
+  ga_id: GA53866
+  publish_date: '2020-04-20'
+  value: 523265.97
+  reason: Increase in funding
+- ga_version_id: GA53866-V3
+  ga_id: GA53866
+  publish_date: '2020-06-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53866-V4
+  ga_id: GA53866
+  publish_date: '2022-05-24'
+  value: 267795.69
+  reason: Increase in funding
+- ga_version_id: GA53866-V5
+  ga_id: GA53866
+  publish_date: '2022-06-29'
+  value: null
+  reason: Change to End Date

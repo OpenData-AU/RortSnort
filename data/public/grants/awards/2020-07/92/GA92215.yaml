@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92215
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 64960.0
+  variation_value: 32480.0
+  recipient_name: Ardrossan Community Hospital Incorporated
+  recipient_abn: '17142913461'
+  recipient_suburb: ARDROSSAN
+  recipient_postcode: '5571'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 97440.0
+revisions:
+- ga_version_id: GA92215-V1
+  ga_id: GA92215
+  publish_date: '2021-02-11'
+  value: 32480.0
+  reason: Increase in funding
+- ga_version_id: GA92215-V2
+  ga_id: GA92215
+  publish_date: '2021-02-22'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA589845
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Knowledge-in-the-Loop Learning for Hidden Renewable Energy System Dynamics
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7921
+  selection_process: Targeted or Restricted Competitive
+  purpose: While machine learning can effectively fit models to the data, safety-critical
+    infrastructure such as energy systems also demands that dynamic models are consistently
+    transparent and interpretable. This project aims to establish a knowledge-in-the-loop
+    learning paradigm that fuses limited prior physics and partially observed data
+    in a closed loop to deliver expressive, adaptive, and robust modelling of evolving
+    system dynamics, with maintained model interpretability for practitioners. Expected
+    outcomes include an explainable knowledge-data-driven framework with tailored
+    machine learning toolsets. Benefits include enhanced AI responsibility in fostering
+    secure, economical, and sustainable integration of renewables towards Net Zero.
+  approval_date: '2026-10-16'
+  publish_date: '2026-10-20'
+  start_date: '2026-10-16'
+  end_date: '2030-06-30'
+  value: 994404.0
+  variation_value: null
+  recipient_name: Queensland University of Technology
+  recipient_abn: '83791724622'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: null
+revisions:
+- ga_version_id: GA589845-V1
+  ga_id: GA589845
+  publish_date: '2026-11-10'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA8220
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Business Management
+  sub_program: Business Growth Grant
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: A Business Growth Grant has been awarded to undertake strategic business
+    activities and financial management systems activities.
+  approval_date: '2018-06-13'
+  publish_date: '2018-06-26'
+  start_date: '2018-06-14'
+  end_date: '2018-12-31'
+  value: 19250.0
+  variation_value: 2750.0
+  recipient_name: THE TRUSTEE FOR THE TOJUMI TRUST
+  recipient_abn: '55658215792'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0871
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: NT 0800
+  total_value: 22000.0
+revisions:
+- ga_version_id: GA8220-V1
+  ga_id: GA8220
+  publish_date: '2018-12-12'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA8220-V2
+  ga_id: GA8220
+  publish_date: '2019-01-29'
+  value: 2750.0
+  reason: Increase value

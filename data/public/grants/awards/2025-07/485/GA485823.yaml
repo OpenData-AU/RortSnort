@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485823
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1011115.2
+  variation_value: 36645.39
+  recipient_name: ECH Incorporated
+  recipient_abn: '32930142652'
+  recipient_suburb: PARKSIDE
+  recipient_postcode: '5063'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1047760.59
+revisions:
+- ga_version_id: GA485823-V1
+  ga_id: GA485823
+  publish_date: '2026-01-29'
+  value: 22166.2
+  reason: Increase in funding
+- ga_version_id: GA485823-V2
+  ga_id: GA485823
+  publish_date: '2026-11-27'
+  value: 14479.19
+  reason: Increase in funding

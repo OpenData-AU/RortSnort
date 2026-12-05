@@ -1,0 +1,31 @@
+award:
+  ga_id: GA531137
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-12-03'
+  publish_date: '2026-01-16'
+  start_date: '2026-01-12'
+  end_date: '2026-11-30'
+  value: 153000.0
+  variation_value: 35000.0
+  recipient_name: Olive Garden Early Learning
+  recipient_abn: '39917087762'
+  recipient_suburb: MacGregor
+  recipient_postcode: '4109'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 188000.0
+revisions:
+- ga_version_id: GA531137-V1
+  ga_id: GA531137
+  publish_date: '2026-09-30'
+  value: 35000.0
+  reason: Updates to Maximum Cap values

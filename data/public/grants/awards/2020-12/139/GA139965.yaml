@@ -1,0 +1,66 @@
+award:
+  ga_id: GA139965
+  uuid: null
+  agency: Department of Education
+  program: National Collaborative Research Infrastructure Strategy
+  sub_program: National Collaborative Research Infrastructure Strategy (NCRIS) - ARDC
+    project
+  category: Higher Education
+  go_id: GO1337
+  selection_process: Closed Non-Competitive
+  purpose: National Collaborative Research Infrastructure Strategy (NCRIS) - Australian
+    Research Data Commons (ARDC) project. Funding is provided for the operation of
+    infrastructure to provide digital research tools to accelerate research by providing
+    access to data and the associated data manipulation and visualisation tools for
+    specific research fields, facilitating researcher collaboration by promoting common
+    standards and protocols, and ensuring the ongoing storage of data sets of national
+    significance.
+  approval_date: '2018-06-07'
+  publish_date: '2020-12-04'
+  start_date: '2019-10-16'
+  end_date: '2023-12-31'
+  value: 113342539.0
+  variation_value: 273718936.0
+  recipient_name: Australian Research Data Commons Limited
+  recipient_abn: '64633798857'
+  recipient_suburb: Caulfield East
+  recipient_postcode: '3145'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3145
+  total_value: 387061475.0
+revisions:
+- ga_version_id: GA139965-V1
+  ga_id: GA139965
+  publish_date: '2021-11-04'
+  value: 27449255.9
+  reason: National Collaborative Research Infrastructure Strategy (NCRIS) - ARDC project
+    RIIP 2020 additional funding.
+- ga_version_id: GA139965-V2
+  ga_id: GA139965
+  publish_date: '2022-06-14'
+  value: 9471000.0
+  reason: Additional fund through NCRIS contingency reserve
+- ga_version_id: GA139965-V3
+  ga_id: GA139965
+  publish_date: '2023-11-21'
+  value: 11334253.91
+  reason: ARDC original grant agreement reported without GST, this will add the GST
+    component as advised by the Grant Team.
+- ga_version_id: GA139965-V4
+  ga_id: GA139965
+  publish_date: '2023-11-22'
+  value: 131651619.19
+  reason: Australian Research Data Commons (ADRC) National Collaborative Research
+    Infrastructure Strategy (NCRIS) project - Stage 1 funding
+- ga_version_id: GA139965-V5
+  ga_id: GA139965
+  publish_date: '2023-11-22'
+  value: 51144357.0
+  reason: Australian Research Data Commons (ARDC) National Collaborative Research
+    Infrastructure Strategy (NCRIS) project - 2023 submission funding
+- ga_version_id: GA139965-V6
+  ga_id: GA139965
+  publish_date: '2026-06-15'
+  value: 42668450.0
+  reason: Extension & Funding Increase

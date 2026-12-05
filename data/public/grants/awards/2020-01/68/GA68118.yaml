@@ -1,0 +1,50 @@
+award:
+  ga_id: GA68118
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2020-01-02'
+  start_date: '2019-11-21'
+  end_date: '2020-06-30'
+  value: 121266.0
+  variation_value: 61542.5
+  recipient_name: Tweed Shire Council
+  recipient_abn: '90178732496'
+  recipient_suburb: MURWILLUMBAH
+  recipient_postcode: '2484'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 182808.5
+revisions:
+- ga_version_id: GA68118-V1
+  ga_id: GA68118
+  publish_date: '2020-05-07'
+  value: 248262.42
+  reason: Increase in funding
+- ga_version_id: GA68118-V2
+  ga_id: GA68118
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA68118-V3
+  ga_id: GA68118
+  publish_date: '2020-11-09'
+  value: 1.0
+  reason: Increase in funding
+- ga_version_id: GA68118-V4
+  ga_id: GA68118
+  publish_date: '2020-11-11'
+  value: -186720.92
+  reason: Decrease in funding
+- ga_version_id: GA68118-V5
+  ga_id: GA68118
+  publish_date: '2020-12-10'
+  value: null
+  reason: Change to End Date

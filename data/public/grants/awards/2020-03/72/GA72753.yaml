@@ -1,0 +1,43 @@
+award:
+  ga_id: GA72753
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-03-19'
+  start_date: '2020-03-02'
+  end_date: '2020-06-30'
+  value: 18136.26
+  variation_value: 53757.299999999996
+  recipient_name: Minda Incorporated
+  recipient_abn: '37020000711'
+  recipient_suburb: NORTH BRIGHTON
+  recipient_postcode: '5048'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 71893.56
+revisions:
+- ga_version_id: GA72753-V1
+  ga_id: GA72753
+  publish_date: '2020-03-31'
+  value: 4440.75
+  reason: Increase in funding
+- ga_version_id: GA72753-V2
+  ga_id: GA72753
+  publish_date: '2020-06-02'
+  value: 55386.35
+  reason: Increase in funding
+- ga_version_id: GA72753-V3
+  ga_id: GA72753
+  publish_date: '2020-08-26'
+  value: -6069.8
+  reason: Decrease in funding

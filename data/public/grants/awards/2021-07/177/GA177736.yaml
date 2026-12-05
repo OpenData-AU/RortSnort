@@ -1,0 +1,42 @@
+award:
+  ga_id: GA177736
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants Programme
+  sub_program: Data gathering and evaluation of the 1000 steps visitor attraction
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To design and develop improved parking solutions and pedestrian/bicycle
+    connections to the 1000 Steps visitor attraction.
+  approval_date: '2019-01-15'
+  publish_date: '2021-07-21'
+  start_date: '2019-04-11'
+  end_date: '2019-12-15'
+  value: 300000.0
+  variation_value: 192033.23
+  recipient_name: Knox City Council
+  recipient_abn: '24477480661'
+  recipient_suburb: Ferntree Gully
+  recipient_postcode: '3156'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3156
+  total_value: 492033.23
+revisions:
+- ga_version_id: GA177736-V1
+  ga_id: GA177736
+  publish_date: '2024-04-12'
+  value: null
+  reason: Extend Project end date
+- ga_version_id: GA177736-V2
+  ga_id: GA177736
+  publish_date: '2024-04-12'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA177736-V3
+  ga_id: GA177736
+  publish_date: '2024-04-12'
+  value: 192033.23
+  reason: Extend project end date, update funding amount, and update the grant activity

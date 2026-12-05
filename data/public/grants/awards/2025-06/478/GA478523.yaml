@@ -1,0 +1,31 @@
+award:
+  ga_id: GA478523
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-16'
+  publish_date: '2025-06-24'
+  start_date: '2025-06-23'
+  end_date: '2026-11-30'
+  value: 465012.84
+  variation_value: 51148.34
+  recipient_name: Grandma's Place
+  recipient_abn: '48320616730'
+  recipient_suburb: Sarina
+  recipient_postcode: '4737'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 516161.18000000005
+revisions:
+- ga_version_id: GA478523-V1
+  ga_id: GA478523
+  publish_date: '2025-12-05'
+  value: 51148.34
+  reason: Additional services resulting in increase to funding

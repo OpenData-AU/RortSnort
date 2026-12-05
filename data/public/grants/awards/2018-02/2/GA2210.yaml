@@ -1,0 +1,55 @@
+award:
+  ga_id: GA2210
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Fluid-structural interactions in high-speed flows
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to perform experiments to measure fluid-structure interaction
+    in hypersonic flows. The work will improve the accuracy of simulation tools that
+    are urgently required to aid industry in the design of more structurally efficient
+    and robust high-speed vehicles. These tools will in turn be used to reveal the
+    underlying physics of the fluid-structure interactions and establish the relative
+    significance of the driving parameters. Accurate prediction of the behaviour and
+    lifetime of structural components subject to these fluid-structural interactions,
+    in which the deformation of the structure induced by the local flow field, can
+    in turn influence this flow field. This coupling can result in damage or even
+    catastrophic structural failure and thus robust design tools must be developed
+    to avoid this.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 352752.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA2210-V1
+  ga_id: GA2210
+  publish_date: '2019-07-16'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2210-V2
+  ga_id: GA2210
+  publish_date: '2021-05-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2210-V3
+  ga_id: GA2210
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2210-V4
+  ga_id: GA2210
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

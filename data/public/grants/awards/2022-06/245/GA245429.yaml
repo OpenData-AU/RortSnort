@@ -1,0 +1,31 @@
+award:
+  ga_id: GA245429
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: MyGP - Voluntary Patient Registration
+  sub_program: MyGP-Voluntary Patient Registration
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Demand Driven
+  purpose: A platform to reinforce continuity of care between general practices and
+    their patients.
+  approval_date: '2022-03-30'
+  publish_date: '2022-06-09'
+  start_date: '2022-06-07'
+  end_date: '2022-06-30'
+  value: 19724.45
+  variation_value: null
+  recipient_name: ISRA Medical Group Pty Ltd
+  recipient_abn: '26135154862'
+  recipient_suburb: PARRAMATTA
+  recipient_postcode: '2150'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA245429-V1
+  ga_id: GA245429
+  publish_date: '2022-08-15'
+  value: null
+  reason: Change to End Date

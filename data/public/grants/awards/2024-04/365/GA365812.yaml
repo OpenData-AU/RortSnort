@@ -1,0 +1,40 @@
+award:
+  ga_id: GA365812
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CALD PASTT Program
+  sub_program: CALD - Program of Assistance for Survivors of Torture and Trauma
+  category: Mental Health
+  go_id: GO6711
+  selection_process: One-off/Ad hoc
+  purpose: CALD - Program of Assistance for Survivors of Torture and Trauma
+  approval_date: '2024-03-08'
+  publish_date: '2024-04-30'
+  start_date: '2024-04-26'
+  end_date: '2025-06-30'
+  value: 5922.11
+  variation_value: 22494.42
+  recipient_name: Migrant Resource Centre (Southern Tasmania) Inc.
+  recipient_abn: '63028115942'
+  recipient_suburb: GLENORCHY
+  recipient_postcode: '7010'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 28416.53
+revisions:
+- ga_version_id: GA365812-V1
+  ga_id: GA365812
+  publish_date: '2024-09-15'
+  value: 230.42
+  reason: Increase in funding
+- ga_version_id: GA365812-V2
+  ga_id: GA365812
+  publish_date: '2025-07-08'
+  value: 11000.0
+  reason: Change to End Date
+- ga_version_id: GA365812-V3
+  ga_id: GA365812
+  publish_date: '2026-06-25'
+  value: 11264.0
+  reason: Change to End Date

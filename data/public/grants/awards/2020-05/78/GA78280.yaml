@@ -1,0 +1,51 @@
+award:
+  ga_id: GA78280
+  uuid: null
+  agency: Department of Defence
+  program: New Air Combat Capability - Industry Support Program
+  sub_program: New Air Combat Capability - Industry Grant
+  category: Defence
+  go_id: GO601
+  selection_process: Open Competitive
+  purpose: Coating technology to extend operational life in support of F35.
+  approval_date: '2019-08-21'
+  publish_date: '2020-05-15'
+  start_date: '2019-08-21'
+  end_date: '2021-02-28'
+  value: 1100000.0
+  variation_value: null
+  recipient_name: Norseld Pty Ltd
+  recipient_abn: '36008119793'
+  recipient_suburb: Adelaide
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA78280-V1
+  ga_id: GA78280
+  publish_date: '2020-08-12'
+  value: null
+  reason: Vary start and end dates
+- ga_version_id: GA78280-V2
+  ga_id: GA78280
+  publish_date: '2021-05-27'
+  value: null
+  reason: The project officially ceased on 27 May 2021 by mutual agreement prior to
+    the project end of 24 July 2022
+- ga_version_id: GA78280-V3
+  ga_id: GA78280
+  publish_date: '2021-06-02'
+  value: null
+  reason: Variation end date - Per Diser request
+- ga_version_id: GA78280-V4
+  ga_id: GA78280
+  publish_date: '2022-01-06'
+  value: null
+  reason: amendment to approval date
+- ga_version_id: GA78280-V5
+  ga_id: GA78280
+  publish_date: '2026-10-14'
+  value: null
+  reason: Update to start date

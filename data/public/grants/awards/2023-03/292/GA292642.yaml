@@ -1,0 +1,31 @@
+award:
+  ga_id: GA292642
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO5736
+  selection_process: Targeted or Restricted Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia.
+  approval_date: '2023-01-24'
+  publish_date: '2023-03-29'
+  start_date: '2023-03-28'
+  end_date: '2027-06-30'
+  value: 1386000.0
+  variation_value: -115500.0
+  recipient_name: Edith Cowan University
+  recipient_abn: '54361485361'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1270500.0
+revisions:
+- ga_version_id: GA292642-V1
+  ga_id: GA292642
+  publish_date: '2024-05-07'
+  value: -115500.0
+  reason: Decrease in funding

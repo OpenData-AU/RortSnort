@@ -1,0 +1,54 @@
+award:
+  ga_id: GA119954
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: 'Parameter estimation for genetic time-series data: Theory and methods'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3053
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a novel computational framework for solving
+    parameter estimation problems in evolutionary modelling by leveraging genetic
+    time-series data measured by Next-Generation Sequencing technologies. It will
+    foster international collaboration, cutting across disciplines. By introducing
+    new techniques from signal processing and tools from random matrix theory commonly
+    employed for mobile wireless communications, it seeks to design scalable inference
+    methods for resolving mutational fitness effects from genetic time-series measurements
+    of complex evolving populations. This would enable new understanding of complex
+    adaptive systems, such as pathogen evolution, host-immune dynamics, and acquisition
+    of drug resistance.
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-01'
+  start_date: '2020-08-26'
+  end_date: '2024-06-30'
+  value: 1081355.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA119954-V1
+  ga_id: GA119954
+  publish_date: '2021-03-09'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA119954-V2
+  ga_id: GA119954
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA119954-V3
+  ga_id: GA119954
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA119954-V4
+  ga_id: GA119954
+  publish_date: '2026-05-06'
+  value: null
+  reason: Variation to Grant

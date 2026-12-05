@@ -1,0 +1,31 @@
+award:
+  ga_id: GA455349
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-26'
+  publish_date: '2025-04-04'
+  start_date: '2025-04-03'
+  end_date: '2026-11-30'
+  value: 356788.4
+  variation_value: 16118.63
+  recipient_name: Willetton Child Care Centre
+  recipient_abn: '46271766933'
+  recipient_suburb: Warrane
+  recipient_postcode: '7018'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 372907.03
+revisions:
+- ga_version_id: GA455349-V1
+  ga_id: GA455349
+  publish_date: '2025-04-04'
+  value: 16118.63
+  reason: Updating incorrect recipient details and value

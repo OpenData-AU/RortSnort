@@ -1,0 +1,36 @@
+award:
+  ga_id: GA32
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Departmental Programmes
+  sub_program: Implementation of the Maintaining Australia's Optical Astronomy Capability
+  category: Science
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Astronomy Australia Limited (AAL) support for the implementation of the
+    Maintaining Australia's Optical Astronomy Capability Budget measure 2017/18
+  approval_date: '2017-12-22'
+  publish_date: '2018-01-02'
+  start_date: '2017-12-22'
+  end_date: '2018-06-30'
+  value: 93500.0
+  variation_value: 313500.0
+  recipient_name: ASTRONOMY AUSTRALIA LIMITED
+  recipient_abn: '19124973584'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3122
+  total_value: 407000.0
+revisions:
+- ga_version_id: GA32-V1
+  ga_id: GA32
+  publish_date: '2018-06-20'
+  value: null
+  reason: Increase in Milestone Acitivities 1-6
+- ga_version_id: GA32-V2
+  ga_id: GA32
+  publish_date: '2018-07-17'
+  value: 313500.0
+  reason: Increased grant value as per additional milestones

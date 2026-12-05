@@ -1,0 +1,36 @@
+award:
+  ga_id: GA321293
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-06-16'
+  publish_date: '2023-07-07'
+  start_date: '2023-06-30'
+  end_date: '2023-06-30'
+  value: 61593.36
+  variation_value: 15625.81
+  recipient_name: Flinders and Upper North Local Health Network Incorporated
+  recipient_abn: '53549572794'
+  recipient_suburb: PORT AUGUSTA
+  recipient_postcode: '5700'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 77219.17
+revisions:
+- ga_version_id: GA321293-V1
+  ga_id: GA321293
+  publish_date: '2023-12-05'
+  value: 15625.81
+  reason: Increase in funding
+- ga_version_id: GA321293-V2
+  ga_id: GA321293
+  publish_date: '2024-01-09'
+  value: null
+  reason: Change to End Date

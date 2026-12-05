@@ -1,0 +1,37 @@
+award:
+  ga_id: GA5638
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: These are specialised, therapeutic care services including occupational
+    therapy, physiotherapy and speech therapy that are intended to improve, maintain
+    or slow deterioration of a person�s functional abilities.
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 2425.02
+  variation_value: 503.0
+  recipient_name: Able Australia Services
+  recipient_abn: '83024339234'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2928.02
+revisions:
+- ga_version_id: GA5638-V1
+  ga_id: GA5638
+  publish_date: '2019-02-26'
+  value: 2012.02
+  reason: Increase in funding
+- ga_version_id: GA5638-V2
+  ga_id: GA5638
+  publish_date: '2020-08-26'
+  value: -1509.02
+  reason: Decrease in funding

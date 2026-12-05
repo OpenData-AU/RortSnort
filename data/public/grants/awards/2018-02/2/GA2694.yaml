@@ -1,0 +1,49 @@
+award:
+  ga_id: GA2694
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Towards interpretable deep learning with limited examples
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'Existing visual concept detection systems are incapable of detecting ever-evolving
+    concepts in daily life. This project aims to extract patterns that describe the
+    semantics of visual concepts and to develop or adapt knowledge transfer learning
+    technologies for new concepts with limited examples. The expected outcomes will
+    provide major technological breakthroughs for building efficient and interpretable
+    learning systems for visual analysis and will open an entirely new research direction:
+    interpretable deep learning with communication mechanism. This new field and its
+    technologies will help us to recognise misuse of home patient medical devices
+    and unauthorised activity, and enable us to devise effective responses to prevent
+    cyberattacks.'
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 392884.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA2694-V1
+  ga_id: GA2694
+  publish_date: '2021-05-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2694-V2
+  ga_id: GA2694
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2694-V3
+  ga_id: GA2694
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

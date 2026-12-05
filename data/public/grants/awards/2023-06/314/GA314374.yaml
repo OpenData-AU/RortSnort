@@ -1,0 +1,30 @@
+award:
+  ga_id: GA314374
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID19 AC Infectn Prev Cntrol Training
+  sub_program: COVID19 AC Infection Prev and Control Training
+  category: Aged Care
+  go_id: GO5867
+  selection_process: Demand Driven
+  purpose: COVID19 Aged Care Infection Prevention and Control Training
+  approval_date: '2023-03-24'
+  publish_date: '2023-06-21'
+  start_date: '2023-06-08'
+  end_date: '2023-12-12'
+  value: 25456.38
+  variation_value: null
+  recipient_name: Aged Care Deloraine Inc.
+  recipient_abn: '41461770404'
+  recipient_suburb: DELORAINE
+  recipient_postcode: '7304'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA314374-V1
+  ga_id: GA314374
+  publish_date: '2024-05-20'
+  value: null
+  reason: Change to End Date

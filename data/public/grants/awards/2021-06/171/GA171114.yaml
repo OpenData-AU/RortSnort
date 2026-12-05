@@ -1,0 +1,40 @@
+award:
+  ga_id: GA171114
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: Pharmacy-based screening and quality use of medicines in kidney disease
+  category: Medical Research
+  go_id: GO4453
+  selection_process: Open Competitive
+  purpose: 'Chronic Kidney Disease (CKD) is a growing public health concern with over
+    1.7 million Australians unaware that they have indicators of CKD. Community pharmacists
+    in Australia are a largely untapped health resource for the identification and
+    management of patients with CKD.
+
+    The overall goal is to screen people for CKD via community pharmacies and provide
+    a quality use of medicines service which includes identifying medications that
+    are potentially inappropriate (as per the kidney function) and/or nephrotoxic
+    and provide recommendations to optimise use of medications. The benefits include
+    reduced medication-related harm; improved public knowledge and awareness of CKD
+    risk factors; and expanded public health roles for community pharmacists.'
+  approval_date: '2021-05-20'
+  publish_date: '2021-06-11'
+  start_date: '2021-06-10'
+  end_date: '2025-12-06'
+  value: 1894075.0
+  variation_value: null
+  recipient_name: UNIVERSITY OF SYDNEY
+  recipient_abn: '15211513464'
+  recipient_suburb: CAMPERDOWN
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2006
+  total_value: null
+revisions:
+- ga_version_id: GA171114-V1
+  ga_id: GA171114
+  publish_date: '2026-05-01'
+  value: null
+  reason: Extending end date

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA22234
+  uuid: null
+  agency: Attorney-General's Department
+  program: Grants to Australian Organisations Program
+  sub_program: Grants for the operational funding of the National Judicial College
+    of Australia
+  category: Legal Services
+  go_id: GO140
+  selection_process: Closed Non-Competitive
+  purpose: "This grant provides operational funding for the NJCA for the period 2018-19
+    to 2020-21, amounting to $362,327.35 (GST exclusive) per annum, increased in 2019-20
+    and 2020-21 in accordance with consumer price index. The grant was in varied to
+    provide an additional year of operational funding of $369,314.24 for the 2021-22
+    financial year.\r\nThe NJCA was established in 2003 as a result of a decision
+    of the then Standing Committee of Attorneys-General. Its role is to provide high
+    quality, professional judicial education programs for all judges and magistrates
+    in Australia, focusing on skills relevant to judicial officers across all jurisdictions.
+    This includes training on family law and family violence issues, delivered under
+    contracts entered into between the Department and the NJCA.\r\nA variation has
+    been entered to the grant value due to a clerical error. The original value entered
+    was $1,106,272.88, which is the GST exclusive value. The grant value has been
+    amended to reflect the GST inclusive value which is $1,216,900. There are no other
+    factors which led to this variation apart from the clerical error."
+  approval_date: '2018-07-01'
+  publish_date: '2018-09-27'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 1106272.88
+  variation_value: 479986.36
+  recipient_name: The National Judicial College of Australia
+  recipient_abn: '20100577544'
+  recipient_suburb: Acton
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1586259.2399999998
+revisions:
+- ga_version_id: GA22234-V1
+  ga_id: GA22234
+  publish_date: '2018-10-12'
+  value: 110672.12
+  reason: Correct clerical error to report GST inclusive award value
+- ga_version_id: GA22234-V2
+  ga_id: GA22234
+  publish_date: '2021-06-29'
+  value: 369314.24
+  reason: Extension of operational funding for an additional financial year as the
+    GAOP guidelines have expired and have not yet been renewed

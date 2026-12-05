@@ -1,0 +1,51 @@
+award:
+  ga_id: GA286949
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: Non-establishment costs such as communications, branding and evaluation
+    to support implementation of the AMHCs and satellites.
+  approval_date: '2022-10-25'
+  publish_date: '2023-02-26'
+  start_date: '2023-02-08'
+  end_date: '2023-06-30'
+  value: 1024724.8
+  variation_value: 5856472.68
+  recipient_name: Eastern Melbourne Healthcare Network Ltd
+  recipient_abn: '13603658895'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6881197.4799999995
+revisions:
+- ga_version_id: GA286949-V1
+  ga_id: GA286949
+  publish_date: '2023-08-01'
+  value: 2409039.6
+  reason: Change to End Date
+- ga_version_id: GA286949-V2
+  ga_id: GA286949
+  publish_date: '2024-09-15'
+  value: 33351.16
+  reason: Change to End Date
+- ga_version_id: GA286949-V3
+  ga_id: GA286949
+  publish_date: '2025-01-14'
+  value: 540522.4
+  reason: Increase in funding
+- ga_version_id: GA286949-V4
+  ga_id: GA286949
+  publish_date: '2025-07-08'
+  value: 1047665.12
+  reason: Change to End Date
+- ga_version_id: GA286949-V5
+  ga_id: GA286949
+  publish_date: '2026-07-02'
+  value: 1825894.4
+  reason: Change to End Date

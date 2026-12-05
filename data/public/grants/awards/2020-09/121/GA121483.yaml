@@ -1,0 +1,35 @@
+award:
+  ga_id: GA121483
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 2880.0
+  variation_value: 1440.0
+  recipient_name: Julalikari Council Aboriginal Corporation
+  recipient_abn: '52109391552'
+  recipient_suburb: TENNANT CREEK
+  recipient_postcode: 0860
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4320.0
+revisions:
+- ga_version_id: GA121483-V1
+  ga_id: GA121483
+  publish_date: '2021-02-11'
+  value: 1440.0
+  reason: Increase in funding
+- ga_version_id: GA121483-V2
+  ga_id: GA121483
+  publish_date: '2021-04-01'
+  value: null
+  reason: Change to End Date

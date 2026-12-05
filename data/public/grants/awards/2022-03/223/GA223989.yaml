@@ -1,0 +1,35 @@
+award:
+  ga_id: GA223989
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-15'
+  publish_date: '2022-03-28'
+  start_date: '2022-03-25'
+  end_date: '2022-06-30'
+  value: 7360.0
+  variation_value: 520.0
+  recipient_name: Waratah Respite Centre (Mid North Coast) Incorporated
+  recipient_abn: '68181413460'
+  recipient_suburb: COFFS HARBOUR
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7880.0
+revisions:
+- ga_version_id: GA223989-V1
+  ga_id: GA223989
+  publish_date: '2022-08-11'
+  value: 520.0
+  reason: Increase in funding
+- ga_version_id: GA223989-V2
+  ga_id: GA223989
+  publish_date: '2022-09-13'
+  value: null
+  reason: Change to End Date

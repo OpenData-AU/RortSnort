@@ -1,0 +1,55 @@
+award:
+  ga_id: GA194698
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-09-27'
+  publish_date: '2021-10-18'
+  start_date: '2021-10-15'
+  end_date: '2022-12-31'
+  value: 210793.06
+  variation_value: 121087.39
+  recipient_name: Nepean Area Disabilities Organisation Limited
+  recipient_abn: '83188045596'
+  recipient_suburb: ST MARYS
+  recipient_postcode: '2760'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 331880.45
+revisions:
+- ga_version_id: GA194698-V1
+  ga_id: GA194698
+  publish_date: '2022-05-24'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA194698-V2
+  ga_id: GA194698
+  publish_date: '2022-08-11'
+  value: 2540.38
+  reason: Increase in funding
+- ga_version_id: GA194698-V3
+  ga_id: GA194698
+  publish_date: '2022-10-19'
+  value: 84867.55
+  reason: Increase in funding
+- ga_version_id: GA194698-V4
+  ga_id: GA194698
+  publish_date: '2022-11-01'
+  value: 32025.95
+  reason: Increase in funding
+- ga_version_id: GA194698-V5
+  ga_id: GA194698
+  publish_date: '2022-11-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA194698-V6
+  ga_id: GA194698
+  publish_date: '2023-07-31'
+  value: 1653.51
+  reason: Increase in funding

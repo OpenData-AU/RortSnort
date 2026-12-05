@@ -1,0 +1,36 @@
+award:
+  ga_id: GA52371
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2019-04-05'
+  publish_date: '2019-07-01'
+  start_date: '2019-04-05'
+  end_date: '2020-06-30'
+  value: 19069.17
+  variation_value: -11497.59
+  recipient_name: Country Health SA Local Health Network Incorporated
+  recipient_abn: '96157660816'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7571.579999999998
+revisions:
+- ga_version_id: GA52371-V1
+  ga_id: GA52371
+  publish_date: '2019-09-13'
+  value: -11497.59
+  reason: Decrease in funding
+- ga_version_id: GA52371-V2
+  ga_id: GA52371
+  publish_date: '2019-09-20'
+  value: null
+  reason: Change to End Date

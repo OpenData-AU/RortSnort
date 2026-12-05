@@ -1,0 +1,31 @@
+award:
+  ga_id: GA92679
+  uuid: null
+  agency: Organ and Tissue Authority
+  program: National Program
+  sub_program: Funding Agreement
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Funding to support the agreed national program to improve the opportunities
+    for transplantation through increased organ and tissue donation.
+  approval_date: '2020-05-08'
+  publish_date: '2020-07-20'
+  start_date: '2020-07-06'
+  end_date: '2022-06-30'
+  value: 23514019.0
+  variation_value: 30000.0
+  recipient_name: NSW Ministry of Health
+  recipient_abn: '92697899630'
+  recipient_suburb: St Leonards
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2065
+  total_value: 23544019.0
+revisions:
+- ga_version_id: GA92679-V1
+  ga_id: GA92679
+  publish_date: '2023-03-23'
+  value: 30000.0
+  reason: Additional funding  - conference travel

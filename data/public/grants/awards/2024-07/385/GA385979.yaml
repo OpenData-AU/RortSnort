@@ -1,0 +1,43 @@
+award:
+  ga_id: GA385979
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Eye and Ear Surgical Support
+  sub_program: Indigenous Eye and Ear Surgical Support
+  category: Indigenous Health
+  go_id: GO6812
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2024-03-13'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2025-06-30'
+  value: 112121.9
+  variation_value: 230139.8
+  recipient_name: Rural Workforce Agency, Victoria Limited
+  recipient_abn: '31081163519'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 342261.69999999995
+revisions:
+- ga_version_id: GA385979-V1
+  ga_id: GA385979
+  publish_date: '2024-12-05'
+  value: 115069.9
+  reason: Increase in funding
+- ga_version_id: GA385979-V2
+  ga_id: GA385979
+  publish_date: '2024-12-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA385979-V3
+  ga_id: GA385979
+  publish_date: '2026-04-21'
+  value: 115069.9
+  reason: Change to End Date

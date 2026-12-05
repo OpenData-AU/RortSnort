@@ -1,0 +1,35 @@
+award:
+  ga_id: GA32949
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Smart Cities and Suburbs
+  sub_program: Coogee Smart New Technologies at the Beach
+  category: Regional Development
+  go_id: GO1140
+  selection_process: Open Competitive
+  purpose: Randwick City Council's Coogee Smart – New Technologies at the Beach project
+    improves beach safety by integrating CCTV safety cameras, crowd analytics software,
+    public WiFi, parking management, water safety information and transport information
+    for the public. The data will be exposed through open data to service providers
+    such as Google to integrate into their platforms.
+  approval_date: '2018-11-07'
+  publish_date: '2019-01-29'
+  start_date: '2019-01-24'
+  end_date: '2020-03-30'
+  value: 299999.0
+  variation_value: null
+  recipient_name: RANDWICK CITY COUNCIL
+  recipient_abn: '77362844121'
+  recipient_suburb: RANDWICK
+  recipient_postcode: '2031'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2031
+  total_value: null
+revisions:
+- ga_version_id: GA32949-V1
+  ga_id: GA32949
+  publish_date: '2020-07-09'
+  value: null
+  reason: Extend end date

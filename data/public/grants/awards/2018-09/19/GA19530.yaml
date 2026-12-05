@@ -1,0 +1,53 @@
+award:
+  ga_id: GA19530
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are specialised, therapeutic care services including occupational
+    therapy, physiotherapy and speech therapy that are intended to improve, maintain
+    or slow deterioration of a person?s functional abilities.
+  approval_date: '2018-01-24'
+  publish_date: '2018-09-03'
+  start_date: '2018-06-21'
+  end_date: '2018-06-21'
+  value: 7970.19
+  variation_value: 25783.76
+  recipient_name: The Corporation of the Trustees of the Roman Catholic Archdiocese
+    of Brisbane
+  recipient_abn: '35020644975'
+  recipient_suburb: STONES CORNER
+  recipient_postcode: '4120'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33753.95
+revisions:
+- ga_version_id: GA19530-V1
+  ga_id: GA19530
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA19530-V2
+  ga_id: GA19530
+  publish_date: '2018-12-18'
+  value: 8169.45
+  reason: Increase in funding
+- ga_version_id: GA19530-V3
+  ga_id: GA19530
+  publish_date: '2019-01-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA19530-V4
+  ga_id: GA19530
+  publish_date: '2020-08-26'
+  value: 13773.31
+  reason: Change to End Date
+- ga_version_id: GA19530-V5
+  ga_id: GA19530
+  publish_date: '2021-05-06'
+  value: 3841.0
+  reason: Increase in funding

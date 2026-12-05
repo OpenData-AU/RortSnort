@@ -1,0 +1,45 @@
+award:
+  ga_id: GA14493
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Psychosocial Support
+  sub_program: Partners in Recovery and Day
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Partners in Recovery and Day to Day Living
+  approval_date: '2018-05-14'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2021-10-31'
+  value: 1222118.7
+  variation_value: 2290625.02
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3512743.7199999997
+revisions:
+- ga_version_id: GA14493-V1
+  ga_id: GA14493
+  publish_date: '2019-03-29'
+  value: 1799495.82
+  reason: Change to End Date
+- ga_version_id: GA14493-V2
+  ga_id: GA14493
+  publish_date: '2020-08-26'
+  value: 424051.33
+  reason: Increase in funding
+- ga_version_id: GA14493-V3
+  ga_id: GA14493
+  publish_date: '2020-11-11'
+  value: 67077.87
+  reason: Increase in funding
+- ga_version_id: GA14493-V4
+  ga_id: GA14493
+  publish_date: '2021-02-11'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA23526
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2018-07-01'
+  publish_date: '2018-10-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 1540.4
+  variation_value: 3197.28
+  recipient_name: Barossa Enterprises Incorporated
+  recipient_abn: '54270249817'
+  recipient_suburb: NURIOOTPA
+  recipient_postcode: '5355'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4737.68
+revisions:
+- ga_version_id: GA23526-V1
+  ga_id: GA23526
+  publish_date: '2019-06-11'
+  value: 1578.9
+  reason: Increase in funding
+- ga_version_id: GA23526-V2
+  ga_id: GA23526
+  publish_date: '2020-08-26'
+  value: 1618.38
+  reason: Change to End Date

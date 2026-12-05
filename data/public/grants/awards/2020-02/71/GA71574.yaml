@@ -1,0 +1,42 @@
+award:
+  ga_id: GA71574
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Mental Health and Suicide Prevention Operational and Flexible
+  sub_program: Mental Health and Suicide Prevention Operational and Flexible
+  category: Mental Health
+  go_id: GO4184
+  selection_process: Targeted or Restricted Competitive
+  purpose: increasing the efficiency and effectiveness of primary mental health and
+    suicide prevention services for people with or at risk of mental illness and/or
+    suicide; improving access to and integration of these services;
+  approval_date: '2020-01-13'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-30'
+  end_date: '2022-06-30'
+  value: 1612600.0
+  variation_value: 1531904.0
+  recipient_name: FirstHealth Limited
+  recipient_abn: '15111520168'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3144504.0
+revisions:
+- ga_version_id: GA71574-V1
+  ga_id: GA71574
+  publish_date: '2020-08-26'
+  value: 1182104.0
+  reason: Increase in funding
+- ga_version_id: GA71574-V2
+  ga_id: GA71574
+  publish_date: '2021-09-21'
+  value: 349800.0
+  reason: Increase in funding
+- ga_version_id: GA71574-V3
+  ga_id: GA71574
+  publish_date: '2021-09-30'
+  value: null
+  reason: Change to End Date

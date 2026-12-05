@@ -1,0 +1,42 @@
+award:
+  ga_id: GA4448
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: Maclean Community Preschool Project
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2017-11-13'
+  publish_date: '2018-03-14'
+  start_date: '2018-01-01'
+  end_date: '2018-12-31'
+  value: 88000.0
+  variation_value: 44000.0
+  recipient_name: Maclean Community Preschool Incorporated
+  recipient_abn: '55087311975'
+  recipient_suburb: MACLEAN
+  recipient_postcode: '2463'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 132000.0
+revisions:
+- ga_version_id: GA4448-V1
+  ga_id: GA4448
+  publish_date: '2018-12-18'
+  value: 44000.0
+  reason: Extension to the grant term and increase of value.
+- ga_version_id: GA4448-V2
+  ga_id: GA4448
+  publish_date: '2019-01-07'
+  value: 44000.0
+  reason: Increase of the grant value.
+- ga_version_id: GA4448-V3
+  ga_id: GA4448
+  publish_date: '2019-01-14'
+  value: -44000.0
+  reason: Decrease of the grant value.

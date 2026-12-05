@@ -1,0 +1,37 @@
+award:
+  ga_id: GA55061
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-06-03'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 5464.32
+  variation_value: 5600.92
+  recipient_name: Multicap Tasmania Inc.
+  recipient_abn: '87395581892'
+  recipient_suburb: BURNIE
+  recipient_postcode: '7320'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11065.24
+revisions:
+- ga_version_id: GA55061-V1
+  ga_id: GA55061
+  publish_date: '2020-04-09'
+  value: 5600.92
+  reason: Increase in funding
+- ga_version_id: GA55061-V2
+  ga_id: GA55061
+  publish_date: '2020-04-29'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484206
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 711771.94
+  variation_value: -257339.07000000004
+  recipient_name: Capital Region Community Services Limited
+  recipient_abn: '24597445592'
+  recipient_suburb: BELCONNEN
+  recipient_postcode: '2617'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 454432.8699999999
+revisions:
+- ga_version_id: GA484206-V1
+  ga_id: GA484206
+  publish_date: '2026-01-29'
+  value: 15603.83
+  reason: Increase in funding
+- ga_version_id: GA484206-V2
+  ga_id: GA484206
+  publish_date: '2026-09-30'
+  value: -272942.9
+  reason: Decrease in funding

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA16131
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1453717.1
+  variation_value: -1090287.81
+  recipient_name: Alzheimer's Australia WA Ltd
+  recipient_abn: '82102951986'
+  recipient_suburb: OSBORNE PARK
+  recipient_postcode: '6017'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 363429.29000000004
+revisions:
+- ga_version_id: GA16131-V1
+  ga_id: GA16131
+  publish_date: '2018-12-18'
+  value: -1090287.81
+  reason: Decrease in funding

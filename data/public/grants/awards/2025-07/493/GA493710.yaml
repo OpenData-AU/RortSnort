@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493710
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-08'
+  end_date: '2027-07-31'
+  value: 434937.84
+  variation_value: 9534.93
+  recipient_name: Alpine Health
+  recipient_abn: '14484712285'
+  recipient_suburb: MYRTLEFORD
+  recipient_postcode: '3737'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 444472.77
+revisions:
+- ga_version_id: GA493710-V1
+  ga_id: GA493710
+  publish_date: '2026-01-29'
+  value: 9534.93
+  reason: Increase in funding

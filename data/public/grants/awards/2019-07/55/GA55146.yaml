@@ -1,0 +1,50 @@
+award:
+  ga_id: GA55146
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-05-02'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2019-12-31'
+  value: 132231.95
+  variation_value: 136198.89
+  recipient_name: Australian Red Cross Society
+  recipient_abn: '50169561394'
+  recipient_suburb: NORTH MELBOURNE
+  recipient_postcode: '3051'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 268430.84
+revisions:
+- ga_version_id: GA55146-V1
+  ga_id: GA55146
+  publish_date: '2019-11-18'
+  value: 1983.47
+  reason: Increase in funding
+- ga_version_id: GA55146-V2
+  ga_id: GA55146
+  publish_date: '2019-12-19'
+  value: 134215.42
+  reason: Increase in funding
+- ga_version_id: GA55146-V3
+  ga_id: GA55146
+  publish_date: '2020-01-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55146-V4
+  ga_id: GA55146
+  publish_date: '2020-06-11'
+  value: 274773.2
+  reason: Increase in funding
+- ga_version_id: GA55146-V5
+  ga_id: GA55146
+  publish_date: '2020-08-26'
+  value: -274773.2
+  reason: Decrease in funding

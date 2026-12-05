@@ -1,0 +1,31 @@
+award:
+  ga_id: GA59329
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Preliminary investigations and reports by liquidators into the failure
+    of companies with few or no assets
+  approval_date: '2019-09-30'
+  publish_date: '2019-10-16'
+  start_date: '2019-10-08'
+  end_date: '2020-03-22'
+  value: 72295.3
+  variation_value: 19251.17
+  recipient_name: Geoffrey Handberg
+  recipient_abn: '60368674192'
+  recipient_suburb: Melbourne
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: 91546.47
+revisions:
+- ga_version_id: GA59329-V1
+  ga_id: GA59329
+  publish_date: '2020-06-26'
+  value: 19251.17
+  reason: Funding increase

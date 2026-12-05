@@ -1,0 +1,33 @@
+award:
+  ga_id: GA48912
+  uuid: null
+  agency: Department of Social Services
+  program: Volunteer Grants 2018
+  sub_program: Volunteer Grants
+  category: Community Development
+  go_id: GO1514
+  selection_process: Open Competitive
+  purpose: Volunteer Grants provide grants between $1,000 and $5,000 for purchases
+    of small equipment or training to community organisations, which rely on volunteers
+    to run their services.
+  approval_date: '2019-03-17'
+  publish_date: '2019-06-17'
+  start_date: '2019-06-03'
+  end_date: '2020-06-30'
+  value: 2100.0
+  variation_value: null
+  recipient_name: Riding for the Disabled Association of Western Australia Midwest
+    Group Inc
+  recipient_abn: '91154611743'
+  recipient_suburb: UTAKARRA
+  recipient_postcode: '6530'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA48912-V1
+  ga_id: GA48912
+  publish_date: '2021-05-03'
+  value: null
+  reason: Change to End Date

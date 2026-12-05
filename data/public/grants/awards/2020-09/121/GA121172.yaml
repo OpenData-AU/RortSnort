@@ -1,0 +1,35 @@
+award:
+  ga_id: GA121172
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-07-29'
+  publish_date: '2020-09-07'
+  start_date: '2020-08-31'
+  end_date: '2021-06-30'
+  value: 92955.63
+  variation_value: 191978.87
+  recipient_name: Gateway Health Limited
+  recipient_abn: '76640576694'
+  recipient_suburb: WODONGA
+  recipient_postcode: '3690'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 284934.5
+revisions:
+- ga_version_id: GA121172-V1
+  ga_id: GA121172
+  publish_date: '2021-06-18'
+  value: 191978.87
+  reason: Increase in funding
+- ga_version_id: GA121172-V2
+  ga_id: GA121172
+  publish_date: '2021-06-25'
+  value: null
+  reason: Decrease in funding

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA77954
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Meals on Wheels
+  approval_date: '2020-04-08'
+  publish_date: '2020-05-13'
+  start_date: '2020-05-06'
+  end_date: '2021-06-30'
+  value: 79964.13
+  variation_value: null
+  recipient_name: Melton City Council
+  recipient_abn: '22862073889'
+  recipient_suburb: MELTON
+  recipient_postcode: '3337'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA77954-V1
+  ga_id: GA77954
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

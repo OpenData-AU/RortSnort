@@ -1,0 +1,40 @@
+award:
+  ga_id: GA572859
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 4399691.82
+  variation_value: 499676.98
+  recipient_name: Wesley Community Services Limited
+  recipient_abn: '42164655145'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4899368.800000001
+revisions:
+- ga_version_id: GA572859-V1
+  ga_id: GA572859
+  publish_date: '2026-08-05'
+  value: 443818.54
+  reason: Increase in funding
+- ga_version_id: GA572859-V2
+  ga_id: GA572859
+  publish_date: '2026-09-17'
+  value: 206226.55
+  reason: Increase in funding
+- ga_version_id: GA572859-V3
+  ga_id: GA572859
+  publish_date: '2026-09-30'
+  value: -150368.11
+  reason: Decrease in funding

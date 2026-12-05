@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483895
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 852889.88
+  variation_value: 30910.9
+  recipient_name: The Metropolitan Senior Citizens Centre
+  recipient_abn: '38203353087'
+  recipient_suburb: WOOLLOONGABBA
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 883800.78
+revisions:
+- ga_version_id: GA483895-V1
+  ga_id: GA483895
+  publish_date: '2026-01-29'
+  value: 18697.5
+  reason: Increase in funding
+- ga_version_id: GA483895-V2
+  ga_id: GA483895
+  publish_date: '2026-11-27'
+  value: 12213.4
+  reason: Increase in funding

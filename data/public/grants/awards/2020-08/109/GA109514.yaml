@@ -1,0 +1,45 @@
+award:
+  ga_id: GA109514
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 8640.0
+  variation_value: 10080.0
+  recipient_name: Kinder Caring Home Support Services Pty. Limited
+  recipient_abn: '68085075618'
+  recipient_suburb: EDGECLIFF
+  recipient_postcode: '2027'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18720.0
+revisions:
+- ga_version_id: GA109514-V1
+  ga_id: GA109514
+  publish_date: '2021-02-11'
+  value: 4320.0
+  reason: Increase in funding
+- ga_version_id: GA109514-V2
+  ga_id: GA109514
+  publish_date: '2021-04-13'
+  value: -4320.0
+  reason: Decrease in funding
+- ga_version_id: GA109514-V3
+  ga_id: GA109514
+  publish_date: '2021-04-21'
+  value: 10080.0
+  reason: Increase in funding
+- ga_version_id: GA109514-V4
+  ga_id: GA109514
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

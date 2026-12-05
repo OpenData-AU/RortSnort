@@ -1,0 +1,49 @@
+award:
+  ga_id: GA188702
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Fuzzy transfer learning for real-time decision making under uncertainty
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4383
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project’s objective is to build new tools for the next generation
+    of real-time decision making. As the datasphere grows more complex, meaningful
+    decision support already requires a strong capacity for knowledge transfer, substantial
+    robustness to uncertainty, and real-time analytics. Today’s methods are struggling
+    to meet these challenges. The new schema to be devised combines fuzzy logic, transfer
+    learning, reinforcement learning and deep neural networks. These integrations
+    will lay the foundations for real-time decision-making solutions over the next
+    decade and will advance machine learning under uncertainty. Immediate applications
+    include structural health monitoring, climate prediction and telecommunications
+    maintenance.
+  approval_date: '2021-09-09'
+  publish_date: '2021-09-14'
+  start_date: '2022-01-01'
+  end_date: '2024-12-31'
+  value: 457402.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA188702-V1
+  ga_id: GA188702
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA188702-V2
+  ga_id: GA188702
+  publish_date: '2023-12-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA188702-V3
+  ga_id: GA188702
+  publish_date: '2025-02-18'
+  value: null
+  reason: Variation to Grant

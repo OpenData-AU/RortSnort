@@ -1,0 +1,31 @@
+award:
+  ga_id: GA475136
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-30'
+  publish_date: '2025-06-04'
+  start_date: '2025-05-30'
+  end_date: '2026-11-30'
+  value: 1548000.0
+  variation_value: 42000.0
+  recipient_name: Kool Kidz West Cranbourne, Learning Ladder ELC Wyndham Vale
+  recipient_abn: '90589844578'
+  recipient_suburb: Cranbourne west
+  recipient_postcode: '3977'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1590000.0
+revisions:
+- ga_version_id: GA475136-V1
+  ga_id: GA475136
+  publish_date: '2026-10-13'
+  value: 42000.0
+  reason: Updates to Maximum Cap values

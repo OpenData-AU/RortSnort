@@ -1,0 +1,50 @@
+award:
+  ga_id: GA54840
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 98902.1
+  variation_value: 52429.25000000001
+  recipient_name: Cobaw Community Health Services Limited
+  recipient_abn: '35823252867'
+  recipient_suburb: KYNETON
+  recipient_postcode: '3444'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 151331.35
+revisions:
+- ga_version_id: GA54840-V1
+  ga_id: GA54840
+  publish_date: '2019-11-18'
+  value: 1483.54
+  reason: Increase in funding
+- ga_version_id: GA54840-V2
+  ga_id: GA54840
+  publish_date: '2020-04-20'
+  value: 205515.01
+  reason: Increase in funding
+- ga_version_id: GA54840-V3
+  ga_id: GA54840
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54840-V4
+  ga_id: GA54840
+  publish_date: '2020-11-24'
+  value: 2.2
+  reason: Increase in funding
+- ga_version_id: GA54840-V5
+  ga_id: GA54840
+  publish_date: '2020-11-25'
+  value: -154571.5
+  reason: Decrease in funding

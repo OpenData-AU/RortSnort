@@ -1,0 +1,49 @@
+award:
+  ga_id: GA82017
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-06-03'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-04'
+  end_date: '2020-09-30'
+  value: 8769.3
+  variation_value: 2185.06
+  recipient_name: Austrek Aviation Pty Ltd as trustee for Austrek Aviation Unit Trust
+  recipient_abn: '35276962596'
+  recipient_suburb: Toowoomba
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4350
+  total_value: 10954.359999999999
+revisions:
+- ga_version_id: GA82017-V1
+  ga_id: GA82017
+  publish_date: '2020-09-22'
+  value: null
+  reason: Extension to end date
+- ga_version_id: GA82017-V2
+  ga_id: GA82017
+  publish_date: '2021-01-03'
+  value: 2580.7
+  reason: Increase in Grant amount
+- ga_version_id: GA82017-V3
+  ga_id: GA82017
+  publish_date: '2021-07-28'
+  value: -395.64
+  reason: Reduced amount, extend date

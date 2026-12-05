@@ -1,0 +1,73 @@
+award:
+  ga_id: GA12542
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 937098.14
+  variation_value: 3362476.6500000004
+  recipient_name: Warrigal Care
+  recipient_abn: '34002392636'
+  recipient_suburb: ALBION PARK RAIL
+  recipient_postcode: '2527'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4299574.79
+revisions:
+- ga_version_id: GA12542-V1
+  ga_id: GA12542
+  publish_date: '2018-12-06'
+  value: 63513.85
+  reason: Increase in funding
+- ga_version_id: GA12542-V2
+  ga_id: GA12542
+  publish_date: '2019-05-13'
+  value: 15009.17
+  reason: Increase in funding
+- ga_version_id: GA12542-V3
+  ga_id: GA12542
+  publish_date: '2020-08-26'
+  value: 1220467.87
+  reason: Change to End Date
+- ga_version_id: GA12542-V4
+  ga_id: GA12542
+  publish_date: '2020-10-26'
+  value: 5786.85
+  reason: Increase in funding
+- ga_version_id: GA12542-V5
+  ga_id: GA12542
+  publish_date: '2022-04-12'
+  value: 626583.23
+  reason: Increase in funding
+- ga_version_id: GA12542-V6
+  ga_id: GA12542
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12542-V7
+  ga_id: GA12542
+  publish_date: '2023-01-30'
+  value: 677270.88
+  reason: Increase in funding
+- ga_version_id: GA12542-V8
+  ga_id: GA12542
+  publish_date: '2023-03-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12542-V9
+  ga_id: GA12542
+  publish_date: '2024-06-03'
+  value: 753844.8
+  reason: Change to End Date

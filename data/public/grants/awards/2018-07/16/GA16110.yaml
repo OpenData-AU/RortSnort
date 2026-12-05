@@ -1,0 +1,39 @@
+award:
+  ga_id: GA16110
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Stronger Futures in the Northern Territory National Partnership Agreement
+    Remote Area Health Corps
+  sub_program: Stronger Futures in the Northern Territory National Partnership Agreement
+    Remote Area Health Corps
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Address critical short-term workforce shortages in remote Indigenous communities
+    in the Northern Territory by recruiting urban-based health professionals for short-term
+    deployments
+  approval_date: '2018-04-20'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 6600000.0
+  variation_value: 20602612.8
+  recipient_name: Aspen Medical Pty Limited
+  recipient_abn: '32105250413'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27202612.8
+revisions:
+- ga_version_id: GA16110-V1
+  ga_id: GA16110
+  publish_date: '2019-05-08'
+  value: 20602612.8
+  reason: Increase in funding
+- ga_version_id: GA16110-V2
+  ga_id: GA16110
+  publish_date: '2019-06-25'
+  value: null
+  reason: Change to End Date

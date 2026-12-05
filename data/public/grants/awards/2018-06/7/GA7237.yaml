@@ -1,0 +1,51 @@
+award:
+  ga_id: GA7237
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Targeting electrical stimulation of neural tissue
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO505
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a platform of mathematical methods for targeting
+    electrical stimulation of neural tissue. The proposed methods work by selecting
+    the amplitude and polarity of each stimulating electrode in an array based on
+    a desired pattern of neural activation. The algorithms are particularly applicable
+    to high-density electrode arrays. The project will work with an Australian industry
+    leader to provide significant benefits to Australia’s high-tech sector through
+    increased knowledge and capacity.
+  approval_date: '2018-06-15'
+  publish_date: '2018-06-19'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 196570.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA7237-V1
+  ga_id: GA7237
+  publish_date: '2019-01-15'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA7237-V2
+  ga_id: GA7237
+  publish_date: '2021-03-23'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA7237-V3
+  ga_id: GA7237
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA7237-V4
+  ga_id: GA7237
+  publish_date: '2021-10-19'
+  value: null
+  reason: Variation to Grant

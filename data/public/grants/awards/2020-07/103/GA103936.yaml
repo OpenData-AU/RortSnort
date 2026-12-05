@@ -1,0 +1,37 @@
+award:
+  ga_id: GA103936
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Regional Agricultural Show Development Grants
+  sub_program: Regional Agricultural Show Development Program
+  category: Rural Development
+  go_id: GO3044
+  selection_process: Open Competitive
+  purpose: Provides funding for the maintenance and upgrade of existing infrastructure
+    and the building, purchasing and construction of new infrastructure related to
+    the running of an agricultural show
+  approval_date: '2020-04-01'
+  publish_date: '2020-07-27'
+  start_date: '2020-07-23'
+  end_date: '2021-06-30'
+  value: 548515.0
+  variation_value: null
+  recipient_name: Proserpine Agricultural Pastoral and Industrial Association Inc.
+  recipient_abn: '45548895172'
+  recipient_suburb: PROSERPINE
+  recipient_postcode: '4800'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA103936-V1
+  ga_id: GA103936
+  publish_date: '2020-11-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA103936-V2
+  ga_id: GA103936
+  publish_date: '2022-02-11'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,68 @@
+award:
+  ga_id: GA53915
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO4265
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 675390.58
+  variation_value: 2017391.2999999998
+  recipient_name: Apto Group Pty Ltd
+  recipient_abn: '94109187868'
+  recipient_suburb: CROYDON
+  recipient_postcode: '3136'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2692781.88
+revisions:
+- ga_version_id: GA53915-V1
+  ga_id: GA53915
+  publish_date: '2019-11-18'
+  value: 10130.86
+  reason: Increase in funding
+- ga_version_id: GA53915-V2
+  ga_id: GA53915
+  publish_date: '2020-02-25'
+  value: 499127.2
+  reason: Increase in funding
+- ga_version_id: GA53915-V3
+  ga_id: GA53915
+  publish_date: '2020-04-20'
+  value: 2425277.86
+  reason: Increase in funding
+- ga_version_id: GA53915-V4
+  ga_id: GA53915
+  publish_date: '2020-06-16'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA53915-V5
+  ga_id: GA53915
+  publish_date: '2021-06-09'
+  value: -917144.62
+  reason: Decrease in funding
+- ga_version_id: GA53915-V6
+  ga_id: GA53915
+  publish_date: '2021-08-05'
+  value: 917144.62
+  reason: Increase in funding
+- ga_version_id: GA53915-V7
+  ga_id: GA53915
+  publish_date: '2021-08-11'
+  value: -917144.62
+  reason: Decrease in funding
+- ga_version_id: GA53915-V8
+  ga_id: GA53915
+  publish_date: '2021-08-24'
+  value: null
+  reason: Change to End Date

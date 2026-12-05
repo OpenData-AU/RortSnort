@@ -1,0 +1,33 @@
+award:
+  ga_id: GA387079
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Comprehensive Primary Health Care
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: GO6742
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2024-05-10'
+  publish_date: '2024-07-16'
+  start_date: '2024-07-10'
+  end_date: '2028-06-30'
+  value: 57905468.2
+  variation_value: 123080175.5
+  recipient_name: Miwatj Health Aboriginal Corporation
+  recipient_abn: '96843428729'
+  recipient_suburb: NHULUNBUY
+  recipient_postcode: 0881
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 180985643.7
+revisions:
+- ga_version_id: GA387079-V1
+  ga_id: GA387079
+  publish_date: '2026-07-02'
+  value: 123080175.5
+  reason: Change to End Date

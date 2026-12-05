@@ -1,0 +1,36 @@
+award:
+  ga_id: GA175151
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2021-02-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 360732.22
+  variation_value: 20653.4
+  recipient_name: Anglicare SA Ltd.
+  recipient_abn: '69187578153'
+  recipient_suburb: HINDMARSH
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 381385.62
+revisions:
+- ga_version_id: GA175151-V1
+  ga_id: GA175151
+  publish_date: '2021-12-16'
+  value: 4328.78
+  reason: Increase in funding
+- ga_version_id: GA175151-V2
+  ga_id: GA175151
+  publish_date: '2023-02-10'
+  value: 16324.62
+  reason: Increase in funding

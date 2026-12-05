@@ -1,0 +1,35 @@
+award:
+  ga_id: GA121487
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 21840.0
+  variation_value: 10920.0
+  recipient_name: Lifetime Connect Limited
+  recipient_abn: '81147226069'
+  recipient_suburb: MACKSVILLE
+  recipient_postcode: '2447'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 32760.0
+revisions:
+- ga_version_id: GA121487-V1
+  ga_id: GA121487
+  publish_date: '2021-02-11'
+  value: 10920.0
+  reason: Increase in funding
+- ga_version_id: GA121487-V2
+  ga_id: GA121487
+  publish_date: '2021-06-23'
+  value: null
+  reason: Change to End Date

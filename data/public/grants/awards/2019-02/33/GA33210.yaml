@@ -1,0 +1,35 @@
+award:
+  ga_id: GA33210
+  uuid: null
+  agency: Department of Social Services
+  program: Emergency Relief - Service Continuity
+  sub_program: Emergency Relief - Service Continuation
+  category: Community Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2018-12-07'
+  publish_date: '2019-02-04'
+  start_date: '2019-01-01'
+  end_date: '2019-12-31'
+  value: 26400.0
+  variation_value: null
+  recipient_name: Alice Springs Youth Accommodation and Support Services Incorporated
+  recipient_abn: '35451745525'
+  recipient_suburb: EAST SIDE
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA33210-V1
+  ga_id: GA33210
+  publish_date: '2019-11-22'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA33210-V2
+  ga_id: GA33210
+  publish_date: '2019-12-19'
+  value: null
+  reason: Decrease in funding

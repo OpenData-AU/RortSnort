@@ -1,0 +1,35 @@
+award:
+  ga_id: GA572905
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-04-29'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 10639105.18
+  variation_value: -1434862.67
+  recipient_name: Yooralla
+  recipient_abn: '14005304432'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9204242.51
+revisions:
+- ga_version_id: GA572905-V1
+  ga_id: GA572905
+  publish_date: '2026-08-05'
+  value: -1016829.35
+  reason: Decrease in funding
+- ga_version_id: GA572905-V2
+  ga_id: GA572905
+  publish_date: '2026-11-20'
+  value: -418033.32
+  reason: Decrease in funding

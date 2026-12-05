@@ -1,0 +1,37 @@
+award:
+  ga_id: GA4207
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2017-10-11'
+  publish_date: '2018-03-07'
+  start_date: '2018-03-02'
+  end_date: '2018-12-31'
+  value: 50121.5
+  variation_value: 4556.5
+  recipient_name: CSIRO
+  recipient_abn: '41687119230'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2540
+  total_value: 54678.0
+revisions:
+- ga_version_id: GA4207-V1
+  ga_id: GA4207
+  publish_date: '2018-05-17'
+  value: null
+  reason: Update finish date
+- ga_version_id: GA4207-V2
+  ga_id: GA4207
+  publish_date: '2019-01-16'
+  value: 4556.5
+  reason: Amend value to exclude GST

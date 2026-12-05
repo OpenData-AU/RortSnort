@@ -1,0 +1,31 @@
+award:
+  ga_id: GA177543
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Joint Venture
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO4499
+  selection_process: Targeted or Restricted Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2021-06-16'
+  publish_date: '2021-07-20'
+  start_date: '2021-07-19'
+  end_date: '2022-06-15'
+  value: 150000.0
+  variation_value: null
+  recipient_name: Melbourne Legacy
+  recipient_abn: '78043769632'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA177543-V1
+  ga_id: GA177543
+  publish_date: '2022-10-06'
+  value: null
+  reason: Change to End Date

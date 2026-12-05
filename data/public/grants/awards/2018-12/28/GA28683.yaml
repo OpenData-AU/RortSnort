@@ -1,0 +1,53 @@
+award:
+  ga_id: GA28683
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Novel mathematics and numerical methods for ferromagnetic problems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop novel mathematical theories and numerical
+    methods for ferromagnetic problems. These problems arise from many real-life applications,
+    for example in storage devices and magnetic sensors, which are often affected
+    by random (thermal) noise. Since thermal noise limits the data-retention time
+    of the devices, analysing the effect of noise is highly significant. Expected
+    outcomes will be novel computational techniques to solve the underlying equations
+    and deal with randomness. The project aims to put Australia in the forefront of
+    international research in numerical methods in micromagnetism. The new computational
+    methods are expected to be used to advance technology in magnetic memory devices.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 315000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA28683-V1
+  ga_id: GA28683
+  publish_date: '2019-10-15'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28683-V2
+  ga_id: GA28683
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28683-V3
+  ga_id: GA28683
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28683-V4
+  ga_id: GA28683
+  publish_date: '2022-04-05'
+  value: null
+  reason: Variation to Grant

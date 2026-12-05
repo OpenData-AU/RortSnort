@@ -1,0 +1,50 @@
+award:
+  ga_id: GA200317
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-09-29'
+  publish_date: '2021-11-04'
+  start_date: '2021-11-01'
+  end_date: '2022-12-31'
+  value: 89719.43
+  variation_value: 27999.42
+  recipient_name: Limestone Coast Local Health Network Incorporated
+  recipient_abn: '16739520069'
+  recipient_suburb: MOUNT GAMBIER
+  recipient_postcode: '5290'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 117718.84999999999
+revisions:
+- ga_version_id: GA200317-V1
+  ga_id: GA200317
+  publish_date: '2022-08-15'
+  value: -10309.97
+  reason: Decrease in funding
+- ga_version_id: GA200317-V2
+  ga_id: GA200317
+  publish_date: '2022-10-19'
+  value: 76622.7
+  reason: Increase in funding
+- ga_version_id: GA200317-V3
+  ga_id: GA200317
+  publish_date: '2022-11-01'
+  value: -25543.52
+  reason: Decrease in funding
+- ga_version_id: GA200317-V4
+  ga_id: GA200317
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA200317-V5
+  ga_id: GA200317
+  publish_date: '2023-08-22'
+  value: -12769.79
+  reason: Decrease in funding

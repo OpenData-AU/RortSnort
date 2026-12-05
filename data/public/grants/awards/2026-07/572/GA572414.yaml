@@ -1,0 +1,32 @@
+award:
+  ga_id: GA572414
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO1430
+  selection_process: One-off/Ad hoc
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2026-02-05'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-09-30'
+  value: 378221.8
+  variation_value: 10968.44
+  recipient_name: Migrant Womens Emergency Support Service Inc
+  recipient_abn: '64324279260'
+  recipient_suburb: CONFIDENTIAL
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 389190.24
+revisions:
+- ga_version_id: GA572414-V1
+  ga_id: GA572414
+  publish_date: '2026-09-24'
+  value: 10968.44
+  reason: Increase in funding

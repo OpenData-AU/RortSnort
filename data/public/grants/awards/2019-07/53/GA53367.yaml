@@ -1,0 +1,35 @@
+award:
+  ga_id: GA53367
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHHP and Other 19 20 Budget Measures
+  sub_program: Community Health and Hospital Program and Other 19 20 Budget Measures
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Community Health & Hospitals Program - Primary Care
+  approval_date: '2019-06-11'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-25'
+  end_date: '2025-06-30'
+  value: 4000000.0
+  variation_value: null
+  recipient_name: The Esther Foundation Incorporated
+  recipient_abn: '54154517827'
+  recipient_suburb: KALAMUNDA
+  recipient_postcode: '6076'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA53367-V1
+  ga_id: GA53367
+  publish_date: '2022-07-05'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA53367-V2
+  ga_id: GA53367
+  publish_date: '2022-07-19'
+  value: null
+  reason: Change to End Date

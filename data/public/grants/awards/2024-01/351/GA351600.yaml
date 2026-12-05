@@ -1,0 +1,45 @@
+award:
+  ga_id: GA351600
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-13'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 248069.69
+  variation_value: 27993.92
+  recipient_name: Interaction Disability Services Ltd
+  recipient_abn: '23002979928'
+  recipient_suburb: BELLA VISTA
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 276063.61
+revisions:
+- ga_version_id: GA351600-V1
+  ga_id: GA351600
+  publish_date: '2024-12-19'
+  value: -1468.25
+  reason: Decrease in funding
+- ga_version_id: GA351600-V2
+  ga_id: GA351600
+  publish_date: '2025-02-24'
+  value: 27154.3
+  reason: Increase in funding
+- ga_version_id: GA351600-V3
+  ga_id: GA351600
+  publish_date: '2025-07-08'
+  value: -17.76
+  reason: Decrease in funding
+- ga_version_id: GA351600-V4
+  ga_id: GA351600
+  publish_date: '2025-10-10'
+  value: 2325.63
+  reason: Increase in funding

@@ -1,0 +1,57 @@
+award:
+  ga_id: GA317
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Small Residential Institutions
+  sub_program: Small Residential Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Small residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate or cluster setting
+    of 7 to 20 beds.
+  approval_date: '2017-12-01'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 2372400.0
+  variation_value: 4572599.64
+  recipient_name: Minda Incorporated
+  recipient_abn: '37020000711'
+  recipient_suburb: NORTH BRIGHTON
+  recipient_postcode: '5048'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6944999.64
+revisions:
+- ga_version_id: GA317-V1
+  ga_id: GA317
+  publish_date: '2018-03-02'
+  value: 280734.0
+  reason: GST
+- ga_version_id: GA317-V2
+  ga_id: GA317
+  publish_date: '2018-11-21'
+  value: 164046.52
+  reason: Increase in funding
+- ga_version_id: GA317-V3
+  ga_id: GA317
+  publish_date: '2020-08-26'
+  value: 4180369.37
+  reason: Change to End Date
+- ga_version_id: GA317-V4
+  ga_id: GA317
+  publish_date: '2020-12-17'
+  value: -142352.47
+  reason: Decrease in funding
+- ga_version_id: GA317-V5
+  ga_id: GA317
+  publish_date: '2021-03-31'
+  value: 76791.37
+  reason: Increase in funding
+- ga_version_id: GA317-V6
+  ga_id: GA317
+  publish_date: '2021-06-16'
+  value: 13010.85
+  reason: Increase in funding

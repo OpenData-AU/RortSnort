@@ -1,0 +1,30 @@
+award:
+  ga_id: GA23232
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Brain Cancer Research
+  sub_program: Brain Cancer Research
+  category: Medical Research
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Brain Cancer Research
+  approval_date: '2018-09-20'
+  publish_date: '2018-10-17'
+  start_date: '2018-09-28'
+  end_date: '2024-02-29'
+  value: 2500000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA23232-V1
+  ga_id: GA23232
+  publish_date: '2021-02-01'
+  value: null
+  reason: Decrease in funding

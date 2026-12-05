@@ -1,0 +1,40 @@
+award:
+  ga_id: GA92256
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 48640.0
+  variation_value: 24960.0
+  recipient_name: Aberlea Inc.
+  recipient_abn: '72521425914'
+  recipient_suburb: MORTLAKE
+  recipient_postcode: '3272'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 73600.0
+revisions:
+- ga_version_id: GA92256-V1
+  ga_id: GA92256
+  publish_date: '2020-09-16'
+  value: 800.0
+  reason: Increase in funding
+- ga_version_id: GA92256-V2
+  ga_id: GA92256
+  publish_date: '2021-02-26'
+  value: 24160.0
+  reason: Increase in funding
+- ga_version_id: GA92256-V3
+  ga_id: GA92256
+  publish_date: '2021-03-09'
+  value: null
+  reason: Change to End Date

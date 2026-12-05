@@ -1,0 +1,50 @@
+award:
+  ga_id: GA69757
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Rural Financial Counselling Service Programme 2016-2019
+  sub_program: Rural Financial Counselling Service Programme 2016-2019
+  category: Rural Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Support Rural Financial Counselling Service Programme 2015-2019
+  approval_date: '2019-12-09'
+  publish_date: '2020-01-28'
+  start_date: '2020-01-14'
+  end_date: '2021-06-30'
+  value: 700000.0
+  variation_value: 1010983.22
+  recipient_name: Rural Financial Counselling Service, NSW - Southern Region Incorporated
+  recipient_abn: '24641712065'
+  recipient_suburb: COOMA
+  recipient_postcode: '2630'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1710983.22
+revisions:
+- ga_version_id: GA69757-V1
+  ga_id: GA69757
+  publish_date: '2021-06-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA69757-V2
+  ga_id: GA69757
+  publish_date: '2022-04-19'
+  value: 1010983.22
+  reason: Increase in funding
+- ga_version_id: GA69757-V3
+  ga_id: GA69757
+  publish_date: '2022-05-10'
+  value: 969381.19
+  reason: Increase in funding
+- ga_version_id: GA69757-V4
+  ga_id: GA69757
+  publish_date: '2022-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA69757-V5
+  ga_id: GA69757
+  publish_date: '2022-08-16'
+  value: -969381.19
+  reason: Decrease in funding

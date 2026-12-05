@@ -1,0 +1,35 @@
+award:
+  ga_id: GA314623
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO5504
+  selection_process: Targeted or Restricted Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2022-12-09'
+  publish_date: '2023-06-21'
+  start_date: '2023-06-15'
+  end_date: '2025-06-01'
+  value: 7464490.0
+  variation_value: 2200000.0
+  recipient_name: Kimberley Aboriginal Medical Services Limited
+  recipient_abn: '67169851861'
+  recipient_suburb: BROOME
+  recipient_postcode: '6725'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9664490.0
+revisions:
+- ga_version_id: GA314623-V1
+  ga_id: GA314623
+  publish_date: '2025-06-11'
+  value: 2200000.0
+  reason: Change to End Date
+- ga_version_id: GA314623-V2
+  ga_id: GA314623
+  publish_date: '2026-04-14'
+  value: null
+  reason: Change to End Date

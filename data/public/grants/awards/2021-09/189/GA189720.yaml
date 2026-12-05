@@ -1,0 +1,36 @@
+award:
+  ga_id: GA189720
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Clinical Trials and Cohort Studies
+  sub_program: Combination immune therapy for type 1 diabetes
+  category: Health and Medical Research
+  go_id: GO3714
+  selection_process: Targeted or Restricted Competitive
+  purpose: This clinical trial will test whether a combination of two safe therapies,
+    abatacept and nasal insulin, can stop the immune attack that causes type 1 diabetes.
+    Sixty-two children and young adults with recently-diagnosed type 1 diabetes will
+    receive either abatacept and nasal insulin or abatacept and nasal placebo for
+    one year to determine if combined immune therapy preserves pancreas function and
+    decreases the need for insulin therapy.
+  approval_date: '2021-05-25'
+  publish_date: '2021-09-21'
+  start_date: '2021-09-01'
+  end_date: '2025-06-30'
+  value: 1803801.5
+  variation_value: null
+  recipient_name: Melbourne Health
+  recipient_abn: '73802706972'
+  recipient_suburb: Parkville
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA189720-V1
+  ga_id: GA189720
+  publish_date: '2026-08-24'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

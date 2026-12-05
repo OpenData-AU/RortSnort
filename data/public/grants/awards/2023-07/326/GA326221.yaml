@@ -1,0 +1,36 @@
+award:
+  ga_id: GA326221
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National COE Intellectual Disability
+  sub_program: National Centre of Excellence in Intellectual Disability Health
+  category: Public Health Services
+  go_id: GO6011
+  selection_process: Open Competitive
+  purpose: For establishment and operation of National Centre of Excellence in Intellectual
+    Disability Health
+  approval_date: '2023-05-12'
+  publish_date: '2023-07-21'
+  start_date: '2023-07-11'
+  end_date: '2026-06-30'
+  value: 22064000.0
+  variation_value: 13212720.0
+  recipient_name: University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 35276720.0
+revisions:
+- ga_version_id: GA326221-V1
+  ga_id: GA326221
+  publish_date: '2025-06-11'
+  value: 6590160.0
+  reason: Change to End Date
+- ga_version_id: GA326221-V2
+  ga_id: GA326221
+  publish_date: '2026-05-14'
+  value: 6622560.0
+  reason: Change to End Date

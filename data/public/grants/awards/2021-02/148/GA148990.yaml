@@ -1,0 +1,37 @@
+award:
+  ga_id: GA148990
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2021-01-05'
+  publish_date: '2021-02-02'
+  start_date: '2021-02-01'
+  end_date: '2021-08-31'
+  value: 55000.0
+  variation_value: 5000.0
+  recipient_name: BESTON PURE DAIRIES PTY LTD
+  recipient_abn: '71606417994'
+  recipient_suburb: BROADWAY
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: 60000.0
+revisions:
+- ga_version_id: GA148990-V1
+  ga_id: GA148990
+  publish_date: '2021-02-05'
+  value: 5000.0
+  reason: Amend creditor code and GST
+- ga_version_id: GA148990-V2
+  ga_id: GA148990
+  publish_date: '2021-07-12'
+  value: null
+  reason: Extend end date.

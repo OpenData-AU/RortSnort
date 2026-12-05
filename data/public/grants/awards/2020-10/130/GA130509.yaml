@@ -1,0 +1,35 @@
+award:
+  ga_id: GA130509
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-10-06'
+  publish_date: '2020-10-22'
+  start_date: '2020-10-15'
+  end_date: '2021-02-28'
+  value: 2880.0
+  variation_value: 1440.0
+  recipient_name: Care Companions (Monash) Pty Ltd
+  recipient_abn: '65605460035'
+  recipient_suburb: GLEN WAVERLEY
+  recipient_postcode: '3150'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4320.0
+revisions:
+- ga_version_id: GA130509-V1
+  ga_id: GA130509
+  publish_date: '2021-02-11'
+  value: 1440.0
+  reason: Increase in funding
+- ga_version_id: GA130509-V2
+  ga_id: GA130509
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date

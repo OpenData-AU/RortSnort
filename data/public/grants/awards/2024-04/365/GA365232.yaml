@@ -1,0 +1,40 @@
+award:
+  ga_id: GA365232
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-08'
+  publish_date: '2024-04-29'
+  start_date: '2024-04-12'
+  end_date: '2026-06-30'
+  value: 822265.55
+  variation_value: -24678.4
+  recipient_name: Mind Australia Limited
+  recipient_abn: '22005063589'
+  recipient_suburb: BURNLEY
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 797587.15
+revisions:
+- ga_version_id: GA365232-V1
+  ga_id: GA365232
+  publish_date: '2024-08-20'
+  value: -23973.0
+  reason: Decrease in funding
+- ga_version_id: GA365232-V2
+  ga_id: GA365232
+  publish_date: '2024-12-19'
+  value: -3961.42
+  reason: Decrease in funding
+- ga_version_id: GA365232-V3
+  ga_id: GA365232
+  publish_date: '2026-01-28'
+  value: 3256.02
+  reason: Increase in funding

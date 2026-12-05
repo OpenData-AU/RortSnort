@@ -1,0 +1,38 @@
+award:
+  ga_id: GA319462
+  uuid: null
+  agency: Department of Education
+  program: Australian Plant Phenomics Network (APPN) project
+  sub_program: Australian Plant Phenomics Network (APPN) project
+  category: Higher Education
+  go_id: GO6102
+  selection_process: Closed Non-Competitive
+  purpose: National Collaborative Research Infrastructure Strategy (NCRIS) - continue
+    to support operations to 30 June 2028 for the Australian Plant Phenomics Facility
+    (APPF) project.
+  approval_date: '2023-03-28'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2028-12-31'
+  value: 22754665.0
+  variation_value: -27342719.0
+  recipient_name: Adelaide University
+  recipient_abn: '41202953738'
+  recipient_suburb: Adelaide
+  recipient_postcode: '5005'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5005
+  total_value: -4588054.0
+revisions:
+- ga_version_id: GA319462-V1
+  ga_id: GA319462
+  publish_date: '2026-08-31'
+  value: 13007729.0
+  reason: Increased Funding - NCRIS 2025 Step Change Round and NCRIS 2026 Capability
+    Gap Round
+- ga_version_id: GA319462-V2
+  ga_id: GA319462
+  publish_date: '2026-09-15'
+  value: -40350448.0
+  reason: To correct value due to novation - refer former grant GA142824

@@ -1,0 +1,65 @@
+award:
+  ga_id: GA352489
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-13'
+  publish_date: '2024-01-09'
+  start_date: '2024-01-02'
+  end_date: '2026-06-30'
+  value: 1158879.79
+  variation_value: -190334.68
+  recipient_name: Community Based Support Limited
+  recipient_abn: '91874273928'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 968545.1100000001
+revisions:
+- ga_version_id: GA352489-V1
+  ga_id: GA352489
+  publish_date: '2024-08-20'
+  value: -5673.55
+  reason: Decrease in funding
+- ga_version_id: GA352489-V2
+  ga_id: GA352489
+  publish_date: '2024-12-19'
+  value: -17612.09
+  reason: Decrease in funding
+- ga_version_id: GA352489-V3
+  ga_id: GA352489
+  publish_date: '2025-04-28'
+  value: -27.72
+  reason: Decrease in funding
+- ga_version_id: GA352489-V4
+  ga_id: GA352489
+  publish_date: '2025-06-05'
+  value: -897.5
+  reason: Decrease in funding
+- ga_version_id: GA352489-V5
+  ga_id: GA352489
+  publish_date: '2025-09-04'
+  value: 18640.17
+  reason: Increase in funding
+- ga_version_id: GA352489-V6
+  ga_id: GA352489
+  publish_date: '2025-12-11'
+  value: -103975.91
+  reason: Decrease in funding
+- ga_version_id: GA352489-V7
+  ga_id: GA352489
+  publish_date: '2026-02-04'
+  value: -123487.62
+  reason: Decrease in funding
+- ga_version_id: GA352489-V8
+  ga_id: GA352489
+  publish_date: '2026-06-10'
+  value: 42699.54
+  reason: Increase in funding

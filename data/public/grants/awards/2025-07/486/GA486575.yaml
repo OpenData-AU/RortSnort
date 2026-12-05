@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486575
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 794405.66
+  variation_value: 28791.28
+  recipient_name: City of Liverpool Meals on Wheels Inc
+  recipient_abn: '58159158265'
+  recipient_suburb: LIVERPOOL
+  recipient_postcode: '2170'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 823196.9400000001
+revisions:
+- ga_version_id: GA486575-V1
+  ga_id: GA486575
+  publish_date: '2026-01-21'
+  value: 17415.37
+  reason: Increase in funding
+- ga_version_id: GA486575-V2
+  ga_id: GA486575
+  publish_date: '2026-11-27'
+  value: 11375.91
+  reason: Increase in funding

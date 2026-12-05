@@ -1,0 +1,40 @@
+award:
+  ga_id: GA55077
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-05-09'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 183571.84
+  variation_value: 308891.78
+  recipient_name: Yorke and Northern Local Health Network Incorporated
+  recipient_abn: '11810453593'
+  recipient_suburb: PORT PIRIE
+  recipient_postcode: '5540'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 492463.62
+revisions:
+- ga_version_id: GA55077-V1
+  ga_id: GA55077
+  publish_date: '2019-11-18'
+  value: 2753.58
+  reason: Increase in funding
+- ga_version_id: GA55077-V2
+  ga_id: GA55077
+  publish_date: '2020-05-07'
+  value: 306138.2
+  reason: Increase in funding
+- ga_version_id: GA55077-V3
+  ga_id: GA55077
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

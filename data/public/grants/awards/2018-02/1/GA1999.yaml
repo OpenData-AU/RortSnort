@@ -1,0 +1,44 @@
+award:
+  ga_id: GA1999
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Understanding image segmentation in the human brain
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to understand how the human brain segments complex visual
+    scenes into individual objects. Image segmentation is a prerequisite for everyday
+    tasks such as visual search, object recognition, and visual navigation, yet the
+    underlying neural mechanisms are only partially understood. This project will
+    apply advanced neuroimaging techniques to investigate image segmentation in the
+    human brain at multiple levels of the visual processing hierarchy.  Outcomes from
+    this project will strengthen Australia's contribution to the fields of visual
+    neuroscience and neuroimaging. In the long-term, a deeper understanding of complex
+    visual processing in the human brain has the potential to inform the development
+    of artificial vision systems.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 393996.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA1999-V1
+  ga_id: GA1999
+  publish_date: '2018-02-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA1999-V2
+  ga_id: GA1999
+  publish_date: '2018-08-01'
+  value: null
+  reason: Variation to Grant

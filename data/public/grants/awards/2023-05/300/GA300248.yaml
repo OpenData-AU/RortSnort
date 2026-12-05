@@ -1,0 +1,40 @@
+award:
+  ga_id: GA300248
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO5504
+  selection_process: Targeted or Restricted Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2022-12-09'
+  publish_date: '2023-05-11'
+  start_date: '2023-05-09'
+  end_date: '2025-06-01'
+  value: 1918092.26
+  variation_value: 2186321.5
+  recipient_name: Karadi Aboriginal Corporation
+  recipient_abn: '40776871469'
+  recipient_suburb: GOODWOOD
+  recipient_postcode: '7010'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4104413.76
+revisions:
+- ga_version_id: GA300248-V1
+  ga_id: GA300248
+  publish_date: '2024-05-20'
+  value: 1801321.5
+  reason: Increase in funding
+- ga_version_id: GA300248-V2
+  ga_id: GA300248
+  publish_date: '2025-04-28'
+  value: 385000.0
+  reason: Change to End Date
+- ga_version_id: GA300248-V3
+  ga_id: GA300248
+  publish_date: '2025-12-11'
+  value: null
+  reason: Change to End Date

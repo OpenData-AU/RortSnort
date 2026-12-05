@@ -1,0 +1,38 @@
+award:
+  ga_id: GA91401
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Assistance with Care and Housing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-03-03'
+  publish_date: '2020-07-06'
+  start_date: '2020-07-01'
+  end_date: '2022-06-30'
+  value: 34589.75
+  variation_value: 8851.13
+  recipient_name: Star Health Group Limited
+  recipient_abn: '74711038580'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 43440.88
+revisions:
+- ga_version_id: GA91401-V1
+  ga_id: GA91401
+  publish_date: '2022-04-11'
+  value: 8851.13
+  reason: Increase in funding
+- ga_version_id: GA91401-V2
+  ga_id: GA91401
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date

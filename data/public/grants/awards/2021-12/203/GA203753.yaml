@@ -1,0 +1,65 @@
+award:
+  ga_id: GA203753
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-25'
+  end_date: '2022-12-31'
+  value: 131511.47
+  variation_value: 174634.01
+  recipient_name: Community Care NESB Inc
+  recipient_abn: '79671001075'
+  recipient_suburb: LAUNCESTON
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 306145.48
+revisions:
+- ga_version_id: GA203753-V1
+  ga_id: GA203753
+  publish_date: '2022-08-04'
+  value: 2775.79
+  reason: Increase in funding
+- ga_version_id: GA203753-V2
+  ga_id: GA203753
+  publish_date: '2022-10-19'
+  value: 110676.64
+  reason: Increase in funding
+- ga_version_id: GA203753-V3
+  ga_id: GA203753
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203753-V4
+  ga_id: GA203753
+  publish_date: '2023-04-05'
+  value: 23457.62
+  reason: Increase in funding
+- ga_version_id: GA203753-V5
+  ga_id: GA203753
+  publish_date: '2023-06-09'
+  value: 35104.46
+  reason: Increase in funding
+- ga_version_id: GA203753-V6
+  ga_id: GA203753
+  publish_date: '2023-07-31'
+  value: -34754.04
+  reason: Decrease in funding
+- ga_version_id: GA203753-V7
+  ga_id: GA203753
+  publish_date: '2023-10-03'
+  value: 34754.04
+  reason: Increase in funding
+- ga_version_id: GA203753-V8
+  ga_id: GA203753
+  publish_date: '2023-10-13'
+  value: 2619.5
+  reason: Increase in funding

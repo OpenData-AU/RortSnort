@@ -1,0 +1,45 @@
+award:
+  ga_id: GA348781
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Good Sports Initiative
+  sub_program: Good Sports Initiative
+  category: Recreation and Sport
+  go_id: GO6574
+  selection_process: Closed Non-Competitive
+  purpose: Good Sports Initiative
+  approval_date: '2023-11-14'
+  publish_date: '2023-12-07'
+  start_date: '2023-12-06'
+  end_date: '2024-06-30'
+  value: 6490000.0
+  variation_value: 21886441.63
+  recipient_name: Alcohol and Drug Foundation Incorporated
+  recipient_abn: '66057731192'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 28376441.63
+revisions:
+- ga_version_id: GA348781-V1
+  ga_id: GA348781
+  publish_date: '2024-09-20'
+  value: 13712391.0
+  reason: Change to End Date
+- ga_version_id: GA348781-V2
+  ga_id: GA348781
+  publish_date: '2024-11-06'
+  value: 513775.35
+  reason: Increase in funding
+- ga_version_id: GA348781-V3
+  ga_id: GA348781
+  publish_date: '2025-02-28'
+  value: 278979.42
+  reason: Increase in funding
+- ga_version_id: GA348781-V4
+  ga_id: GA348781
+  publish_date: '2026-05-01'
+  value: 7381295.86
+  reason: Change to End Date

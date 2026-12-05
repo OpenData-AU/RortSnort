@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109444
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 34080.0
+  variation_value: 17040.0
+  recipient_name: Omeo District Health
+  recipient_abn: '24479149504'
+  recipient_suburb: OMEO
+  recipient_postcode: '3898'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 51120.0
+revisions:
+- ga_version_id: GA109444-V1
+  ga_id: GA109444
+  publish_date: '2021-02-11'
+  value: 17040.0
+  reason: Increase in funding
+- ga_version_id: GA109444-V2
+  ga_id: GA109444
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date

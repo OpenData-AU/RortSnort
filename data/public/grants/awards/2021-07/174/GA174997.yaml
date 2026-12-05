@@ -1,0 +1,55 @@
+award:
+  ga_id: GA174997
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 506808.98
+  variation_value: 288798.62
+  recipient_name: Allevia Limited
+  recipient_abn: '78554047325'
+  recipient_suburb: BANKSTOWN AERODROME
+  recipient_postcode: '2200'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 795607.6
+revisions:
+- ga_version_id: GA174997-V1
+  ga_id: GA174997
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174997-V2
+  ga_id: GA174997
+  publish_date: '2022-08-05'
+  value: 4620.48
+  reason: Increase in funding
+- ga_version_id: GA174997-V3
+  ga_id: GA174997
+  publish_date: '2022-10-10'
+  value: 2123.27
+  reason: Increase in funding
+- ga_version_id: GA174997-V4
+  ga_id: GA174997
+  publish_date: '2022-10-28'
+  value: 274930.57
+  reason: Increase in funding
+- ga_version_id: GA174997-V5
+  ga_id: GA174997
+  publish_date: '2022-11-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174997-V6
+  ga_id: GA174997
+  publish_date: '2023-07-31'
+  value: 7124.3
+  reason: Increase in funding

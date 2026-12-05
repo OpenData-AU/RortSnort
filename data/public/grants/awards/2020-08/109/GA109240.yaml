@@ -1,0 +1,45 @@
+award:
+  ga_id: GA109240
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 446800.0
+  variation_value: 291360.0
+  recipient_name: Australian Regional and Remote Community Services Limited
+  recipient_abn: '88167926132'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 738160.0
+revisions:
+- ga_version_id: GA109240-V1
+  ga_id: GA109240
+  publish_date: '2021-02-26'
+  value: 259240.0
+  reason: Increase in funding
+- ga_version_id: GA109240-V2
+  ga_id: GA109240
+  publish_date: '2021-03-24'
+  value: -259240.0
+  reason: Decrease in funding
+- ga_version_id: GA109240-V3
+  ga_id: GA109240
+  publish_date: '2021-03-26'
+  value: 291360.0
+  reason: Increase in funding
+- ga_version_id: GA109240-V4
+  ga_id: GA109240
+  publish_date: '2021-04-07'
+  value: null
+  reason: Change to End Date

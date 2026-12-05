@@ -1,0 +1,41 @@
+award:
+  ga_id: GA325505
+  uuid: null
+  agency: Department of Employment and Workplace Relations
+  program: Reading Writing Hotline
+  sub_program: Reading Writing Hotline
+  category: Literacy and Numeracy Support
+  go_id: GO6195
+  selection_process: Closed Non-Competitive
+  purpose: Maximising opportunity and prosperity through national leadership on education
+    and training.
+  approval_date: '2023-03-08'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 3692700.0
+  variation_value: 8262940.4
+  recipient_name: Technical and Further Education Commission
+  recipient_abn: '89755348137'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11955640.4
+revisions:
+- ga_version_id: GA325505-V1
+  ga_id: GA325505
+  publish_date: '2025-08-15'
+  value: 116932.2
+  reason: Increase in funding
+- ga_version_id: GA325505-V2
+  ga_id: GA325505
+  publish_date: '2026-03-19'
+  value: 21496.2
+  reason: Increase in funding
+- ga_version_id: GA325505-V3
+  ga_id: GA325505
+  publish_date: '2026-07-30'
+  value: 8124512.0
+  reason: Change to End Date

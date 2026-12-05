@@ -1,0 +1,54 @@
+award:
+  ga_id: GA85541
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Machine learning techniques for fuel loss detection at service stations
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2093
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop effective techniques to identify the sources
+    of fuel losses, such as leaks and calibration errors in underground storage tanks
+    at service stations. Monitoring fuel losses at service stations is influenced
+    by many external factors which can be difficult to predict. The project expects
+    to use machine learning to develop the techniques and test them with live data
+    at service stations. The expected outcomes are a set of tailor-made machine learning
+    techniques for effective fuel loss detection and a software suite that can be
+    easily incorporated into the normal operation of service stations. This should
+    reduce the costs to the petroleum industry from wasteful leaks and the environmental
+    damage caused by these leaks.
+  approval_date: '2020-06-19'
+  publish_date: '2020-06-23'
+  start_date: '2020-07-01'
+  end_date: '2023-06-30'
+  value: 315000.0
+  variation_value: null
+  recipient_name: RMIT University
+  recipient_abn: '49781030034'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA85541-V1
+  ga_id: GA85541
+  publish_date: '2021-02-23'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA85541-V2
+  ga_id: GA85541
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA85541-V3
+  ga_id: GA85541
+  publish_date: '2021-10-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA85541-V4
+  ga_id: GA85541
+  publish_date: '2023-05-30'
+  value: null
+  reason: Variation to Grant

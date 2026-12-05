@@ -1,0 +1,45 @@
+award:
+  ga_id: GA350884
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Preventing Exfiltration of Sensitive Data by Malicious Insiders or
+    Malwares
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: Data exfiltration is a serious threat as highlighted in recent leakage
+    of sensitive data that resulted in huge economic losses as well as unprecedented
+    breaches of national security. The aim of this project is to develop a comprehensive
+    and robust solution for detection and prevention of sensitive data exfiltration
+    attempts by malware and unauthorised human users. Expected outcomes include scalable
+    monitoring methods and efficient algorithms that will be able to prevent real-time
+    exfiltration and identify previously undetected exfiltration of sensitive data.
+    This should provide significant benefits to governments, defence networks as well
+    as businesses and health sectors, as it will protect them from sophisticated cyber
+    attacks.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 513374.0
+  variation_value: null
+  recipient_name: RMIT University
+  recipient_abn: '49781030034'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA350884-V1
+  ga_id: GA350884
+  publish_date: '2025-06-24'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA350884-V2
+  ga_id: GA350884
+  publish_date: '2026-06-23'
+  value: null
+  reason: Variation to Grant

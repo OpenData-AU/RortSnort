@@ -1,0 +1,35 @@
+award:
+  ga_id: GA103945
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-06-30'
+  publish_date: '2020-07-27'
+  start_date: '2020-07-23'
+  end_date: '2021-06-30'
+  value: 339791.76
+  variation_value: 406208.0
+  recipient_name: Anglican Care
+  recipient_abn: '94273103460'
+  recipient_suburb: BOORAGUL
+  recipient_postcode: '2284'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 745999.76
+revisions:
+- ga_version_id: GA103945-V1
+  ga_id: GA103945
+  publish_date: '2020-08-26'
+  value: 406208.0
+  reason: Increase in funding
+- ga_version_id: GA103945-V2
+  ga_id: GA103945
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

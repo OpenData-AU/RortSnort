@@ -1,0 +1,45 @@
+award:
+  ga_id: GA109578
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 296480.0
+  variation_value: 231640.0
+  recipient_name: On Call Staffing Solutions Pty Ltd
+  recipient_abn: null
+  recipient_suburb: STRATHFIELD
+  recipient_postcode: '2135'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 528120.0
+revisions:
+- ga_version_id: GA109578-V1
+  ga_id: GA109578
+  publish_date: '2020-11-17'
+  value: 28640.0
+  reason: Increase in funding
+- ga_version_id: GA109578-V2
+  ga_id: GA109578
+  publish_date: '2020-11-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA109578-V3
+  ga_id: GA109578
+  publish_date: '2021-02-26'
+  value: 203000.0
+  reason: Increase in funding
+- ga_version_id: GA109578-V4
+  ga_id: GA109578
+  publish_date: '2021-03-10'
+  value: null
+  reason: Change to End Date

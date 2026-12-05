@@ -1,0 +1,32 @@
+award:
+  ga_id: GA92134
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Regional Agricultural Show Development Grants
+  sub_program: Regional Agricultural Show Development Program
+  category: Rural Development
+  go_id: GO3044
+  selection_process: Targeted or Restricted Competitive
+  purpose: Provides funding for the maintenance and upgrade of existing infrastructure
+    and the building, purchasing and construction of new infrastructure related to
+    the running of an agricultural show
+  approval_date: '2020-04-01'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-06'
+  end_date: '2021-06-30'
+  value: 132825.0
+  variation_value: null
+  recipient_name: Upper Hunter Show Incorporated
+  recipient_abn: '42248723760'
+  recipient_suburb: MUSWELLBROOK
+  recipient_postcode: '2333'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA92134-V1
+  ga_id: GA92134
+  publish_date: '2022-02-01'
+  value: null
+  reason: Change to End Date

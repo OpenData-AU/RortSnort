@@ -1,0 +1,48 @@
+award:
+  ga_id: GA79300
+  uuid: null
+  agency: Department of Defence
+  program: Australia-United States Multidisciplinary University Research Initiative
+  sub_program: Australia-United States Multidisciplinary University Research Initiative
+  category: Defence
+  go_id: GO1108
+  selection_process: Closed Non-Competitive
+  purpose: A grant has been awarded to strengthen Australian university research capacity,
+    skills and global networks in research topics of priority to Defence future capabilities.
+    Science, Technology, Engineering and Mathematics (STEM) Research.
+  approval_date: '2018-06-01'
+  publish_date: '2020-05-22'
+  start_date: '2018-06-01'
+  end_date: '2021-06-01'
+  value: 3300000.0
+  variation_value: 5100000.0
+  recipient_name: University of Sydney - Australia-United States Multidisciplinary
+    University Research Initiative (AUSMURI)
+  recipient_abn: '15211513464'
+  recipient_suburb: Forest Lodge
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8400000.0
+revisions:
+- ga_version_id: GA79300-V1
+  ga_id: GA79300
+  publish_date: '2022-09-02'
+  value: 1700000.0
+  reason: Increase in grant value and correction to end date
+- ga_version_id: GA79300-V2
+  ga_id: GA79300
+  publish_date: '2023-01-12'
+  value: 1700000.0
+  reason: Correction total value
+- ga_version_id: GA79300-V3
+  ga_id: GA79300
+  publish_date: '2023-01-17'
+  value: null
+  reason: Internal reference details
+- ga_version_id: GA79300-V4
+  ga_id: GA79300
+  publish_date: '2023-02-07'
+  value: 1700000.0
+  reason: extending end date and updating value

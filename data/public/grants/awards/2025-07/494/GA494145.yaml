@@ -1,0 +1,32 @@
+award:
+  ga_id: GA494145
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-07'
+  end_date: '2027-07-31'
+  value: 398790.94
+  variation_value: 8742.51
+  recipient_name: We United Aus Pty Ltd
+  recipient_abn: '91666900358'
+  recipient_suburb: ALEXANDRIA
+  recipient_postcode: '2015'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 407533.45
+revisions:
+- ga_version_id: GA494145-V1
+  ga_id: GA494145
+  publish_date: '2026-02-25'
+  value: 8742.51
+  reason: Increase in funding

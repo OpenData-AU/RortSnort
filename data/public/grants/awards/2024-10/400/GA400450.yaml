@@ -1,0 +1,38 @@
+award:
+  ga_id: GA400450
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Commissioning MDT and Prac Support
+  sub_program: PHN commissioning of mulitidisciplinary teams, practice support and
+    creation of an allied health practice support toolkit
+  category: Health Promotion and Prevention Programs
+  go_id: GO6901
+  selection_process: Closed Non-Competitive
+  purpose: Funds for PHNs to commission mutlidisciplinary teams to support small GP
+    practices in areas of highest need, provide practice support to these practices
+    and fund the development of an allied health practice support toolkit
+  approval_date: '2024-06-27'
+  publish_date: '2024-10-31'
+  start_date: '2024-10-17'
+  end_date: '2027-06-30'
+  value: 2673221.1
+  variation_value: 15324.96
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2688546.06
+revisions:
+- ga_version_id: GA400450-V1
+  ga_id: GA400450
+  publish_date: '2025-07-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA400450-V2
+  ga_id: GA400450
+  publish_date: '2026-01-14'
+  value: 15324.96
+  reason: Increase in funding

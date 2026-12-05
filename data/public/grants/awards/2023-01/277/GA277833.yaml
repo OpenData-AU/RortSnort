@@ -1,0 +1,48 @@
+award:
+  ga_id: GA277833
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-10-13'
+  publish_date: '2023-01-06'
+  start_date: '2022-11-14'
+  end_date: '2023-07-31'
+  value: 15143.7
+  variation_value: 33948.4
+  recipient_name: Australian-Filipino Community Services (CPCA Victoria) Inc.
+  recipient_abn: '72796896282'
+  recipient_suburb: DOVETON
+  recipient_postcode: '3177'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 49092.100000000006
+revisions:
+- ga_version_id: GA277833-V1
+  ga_id: GA277833
+  publish_date: '2023-03-27'
+  value: 15900.89
+  reason: Increase in funding
+- ga_version_id: GA277833-V2
+  ga_id: GA277833
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA277833-V3
+  ga_id: GA277833
+  publish_date: '2024-09-11'
+  value: 16457.41
+  reason: Change to End Date
+- ga_version_id: GA277833-V4
+  ga_id: GA277833
+  publish_date: '2025-01-08'
+  value: 1590.1
+  reason: Increase in funding

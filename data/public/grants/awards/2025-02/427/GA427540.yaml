@@ -1,0 +1,38 @@
+award:
+  ga_id: GA427540
+  uuid: null
+  agency: Attorney-General's Department
+  program: Justice Reinvestment in Central Australia Initiatives
+  sub_program: Justice Reinvestment in Central Australia
+  category: Indigenous Communities
+  go_id: GO6929
+  selection_process: Open Non-competitive
+  purpose: Prevent and reduce First Nations contact with the justice system through
+    place-based and community-led crime prevention initiatives, measures relating
+    to treatment of drug and alcohol addiction, or diversionary measures relating
+    to illegal drug use
+  approval_date: '2024-11-07'
+  publish_date: '2025-02-24'
+  start_date: '2025-02-21'
+  end_date: '2027-06-30'
+  value: 3212555.0
+  variation_value: -2819486.0
+  recipient_name: Northern Territory of Australia
+  recipient_abn: '84085734992'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 393069.0
+revisions:
+- ga_version_id: GA427540-V1
+  ga_id: GA427540
+  publish_date: '2026-07-06'
+  value: null
+  reason: novation
+- ga_version_id: GA427540-V2
+  ga_id: GA427540
+  publish_date: '2026-09-24'
+  value: -2819486.0
+  reason: Decrease in funding

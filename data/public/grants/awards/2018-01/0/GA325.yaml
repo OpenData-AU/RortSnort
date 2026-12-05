@@ -1,0 +1,41 @@
+award:
+  ga_id: GA325
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-01-01'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 291761.0
+  variation_value: 502911.7
+  recipient_name: Calvary Home Care Services Limited
+  recipient_abn: '44118225559'
+  recipient_suburb: MOUNT WAVERLEY
+  recipient_postcode: '3149'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 794672.7
+revisions:
+- ga_version_id: GA325-V1
+  ga_id: GA325
+  publish_date: '2018-03-02'
+  value: 60943.61
+  reason: GST
+- ga_version_id: GA325-V2
+  ga_id: GA325
+  publish_date: '2018-07-13'
+  value: -7418.92
+  reason: Decrease in funding
+- ga_version_id: GA325-V3
+  ga_id: GA325
+  publish_date: '2020-08-26'
+  value: 449387.01
+  reason: Change to End Date

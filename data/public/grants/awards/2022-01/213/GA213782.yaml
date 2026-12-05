@@ -1,0 +1,58 @@
+award:
+  ga_id: GA213782
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialist Training Program
+  sub_program: Specialist Training Program
+  category: Medical Research
+  go_id: GO5149
+  selection_process: Closed Non-Competitive
+  purpose: The Specialist Training Program provides funding to support training in
+    settings beyond traditional public teaching hospitals via partnerships between
+    States and Territories, training organizations and colleges, the private sector
+    and Commonwealth.
+  approval_date: '2021-11-10'
+  publish_date: '2022-01-13'
+  start_date: '2022-01-07'
+  end_date: '2026-02-28'
+  value: 11479168.82
+  variation_value: 1508318.31
+  recipient_name: Royal Australaisian College of Surgeons
+  recipient_abn: '29004167766'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12987487.13
+revisions:
+- ga_version_id: GA213782-V1
+  ga_id: GA213782
+  publish_date: '2023-04-20'
+  value: -1446937.21
+  reason: Decrease in funding
+- ga_version_id: GA213782-V2
+  ga_id: GA213782
+  publish_date: '2023-12-04'
+  value: 1446937.21
+  reason: Increase in funding
+- ga_version_id: GA213782-V3
+  ga_id: GA213782
+  publish_date: '2024-01-09'
+  value: -1446937.21
+  reason: Decrease in funding
+- ga_version_id: GA213782-V4
+  ga_id: GA213782
+  publish_date: '2024-01-19'
+  value: 11816.14
+  reason: Increase in funding
+- ga_version_id: GA213782-V5
+  ga_id: GA213782
+  publish_date: '2024-02-09'
+  value: -21656.91
+  reason: Decrease in funding
+- ga_version_id: GA213782-V6
+  ga_id: GA213782
+  publish_date: '2026-02-11'
+  value: 2965096.29
+  reason: Change to End Date

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA305183
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO5504
+  selection_process: Targeted or Restricted Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2022-12-09'
+  publish_date: '2023-05-31'
+  start_date: '2023-05-30'
+  end_date: '2025-06-01'
+  value: 1813111.3
+  variation_value: 0.0
+  recipient_name: Goolburri Aboriginal Health Advancement Company Limited
+  recipient_abn: '33139659331'
+  recipient_suburb: EAST TOOWOOMBA
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1813111.3
+revisions:
+- ga_version_id: GA305183-V1
+  ga_id: GA305183
+  publish_date: '2024-09-15'
+  value: 543933.39
+  reason: Increase in funding
+- ga_version_id: GA305183-V2
+  ga_id: GA305183
+  publish_date: '2025-06-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA305183-V3
+  ga_id: GA305183
+  publish_date: '2026-03-19'
+  value: -543933.39
+  reason: Decrease in funding
+- ga_version_id: GA305183-V4
+  ga_id: GA305183
+  publish_date: '2026-06-18'
+  value: null
+  reason: Change to End Date

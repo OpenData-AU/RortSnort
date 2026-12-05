@@ -1,0 +1,63 @@
+award:
+  ga_id: GA54336
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO2731
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 330923.32
+  variation_value: 200896.55000000002
+  recipient_name: EACH
+  recipient_abn: '46197549317'
+  recipient_suburb: BAYSWATER
+  recipient_postcode: '3153'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 531819.87
+revisions:
+- ga_version_id: GA54336-V1
+  ga_id: GA54336
+  publish_date: '2019-11-18'
+  value: 4963.85
+  reason: Increase in funding
+- ga_version_id: GA54336-V2
+  ga_id: GA54336
+  publish_date: '2020-06-11'
+  value: 395196.27
+  reason: Increase in funding
+- ga_version_id: GA54336-V3
+  ga_id: GA54336
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54336-V4
+  ga_id: GA54336
+  publish_date: '2020-10-23'
+  value: 3664.97
+  reason: Increase in funding
+- ga_version_id: GA54336-V5
+  ga_id: GA54336
+  publish_date: '2021-04-30'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA54336-V6
+  ga_id: GA54336
+  publish_date: '2021-05-06'
+  value: -202929.64
+  reason: Decrease in funding
+- ga_version_id: GA54336-V7
+  ga_id: GA54336
+  publish_date: '2021-05-17'
+  value: null
+  reason: Change to End Date

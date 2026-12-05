@@ -1,0 +1,30 @@
+award:
+  ga_id: GA331884
+  uuid: null
+  agency: Attorney-General's Department
+  program: Afghanistan Inquiry Legal Assistance Scheme
+  sub_program: Financial assistance
+  category: Legal Services
+  go_id: GO5113
+  selection_process: Demand Driven
+  purpose: Financial assistance
+  approval_date: '2023-08-16'
+  publish_date: '2023-08-18'
+  start_date: '2023-08-17'
+  end_date: '2024-06-24'
+  value: 31118.0
+  variation_value: null
+  recipient_name: n/a
+  recipient_abn: null
+  recipient_suburb: n/a
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: null
+revisions:
+- ga_version_id: GA331884-V1
+  ga_id: GA331884
+  publish_date: '2023-10-03'
+  value: null
+  reason: Amendment to end date, correction due to administrative error

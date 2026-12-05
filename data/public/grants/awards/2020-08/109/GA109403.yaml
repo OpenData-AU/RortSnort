@@ -1,0 +1,45 @@
+award:
+  ga_id: GA109403
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 18880.0
+  variation_value: 10880.0
+  recipient_name: Balranald Shire Council
+  recipient_abn: '74678751581'
+  recipient_suburb: BALRANALD
+  recipient_postcode: '2715'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 29760.0
+revisions:
+- ga_version_id: GA109403-V1
+  ga_id: GA109403
+  publish_date: '2020-11-17'
+  value: 1440.0
+  reason: Increase in funding
+- ga_version_id: GA109403-V2
+  ga_id: GA109403
+  publish_date: '2020-11-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA109403-V3
+  ga_id: GA109403
+  publish_date: '2021-02-11'
+  value: 9440.0
+  reason: Increase in funding
+- ga_version_id: GA109403-V4
+  ga_id: GA109403
+  publish_date: '2021-03-09'
+  value: null
+  reason: Change to End Date

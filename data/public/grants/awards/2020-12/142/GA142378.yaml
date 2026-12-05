@@ -1,0 +1,59 @@
+award:
+  ga_id: GA142378
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: An efficient optical interconnect for superconducting quantum computers
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'This project aims to develop the technology to connect superconducting
+    quantum computers to the future quantum internet: an optical interconnect. Superconducting
+    qubits are a leading quantum computing system, but their practical use is limited
+    by their microwave operation frequency, as global quantum networks will operate
+    at optical frequencies. This project aims to solve this problem by converting
+    the microwave photons that carry superconducting quantum information to optical
+    photons. To achieve high efficiency the project will investigate magnetically
+    ordered rare-earth crystals, which uniquely possess the strong optical and microwave
+    coupling required, to build a converter that could greatly enhance the capabilities
+    of quantum computers.'
+  approval_date: '2020-12-11'
+  publish_date: '2020-12-15'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 515000.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA142378-V1
+  ga_id: GA142378
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142378-V2
+  ga_id: GA142378
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142378-V3
+  ga_id: GA142378
+  publish_date: '2022-05-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142378-V4
+  ga_id: GA142378
+  publish_date: '2024-05-22'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142378-V5
+  ga_id: GA142378
+  publish_date: '2025-03-11'
+  value: null
+  reason: Variation to Grant

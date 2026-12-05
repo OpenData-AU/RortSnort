@@ -1,0 +1,48 @@
+award:
+  ga_id: GA93397
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 131791.23
+  variation_value: 23429.55
+  recipient_name: Arthurton Investments P/L ATF The Arthurton Investments Trust
+  recipient_abn: '95604690022'
+  recipient_suburb: Preston
+  recipient_postcode: '3072'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3070
+  total_value: 155220.78
+revisions:
+- ga_version_id: GA93397-V1
+  ga_id: GA93397
+  publish_date: '2020-09-01'
+  value: 17572.16
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA93397-V2
+  ga_id: GA93397
+  publish_date: '2020-09-13'
+  value: 87860.82
+  reason: Additional support payment eligibility
+- ga_version_id: GA93397-V3
+  ga_id: GA93397
+  publish_date: '2020-09-29'
+  value: 5857.39
+  reason: Two Week Extension Victoria
+- ga_version_id: GA93397-V4
+  ga_id: GA93397
+  publish_date: '2021-10-06'
+  value: -87860.82
+  reason: Change in Service Eligibility

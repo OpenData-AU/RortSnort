@@ -1,0 +1,53 @@
+award:
+  ga_id: GA2707
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Multiscale modelling of systems with complex microscale detail
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop systematic mathematical and computational
+    methods for the compact and accurate macroscale modelling of systems with microscopic
+    irregular details. The methodology, justified with mathematical analysis and computation,
+    uses small bursts of particle/agent simulations, partial differential equation
+    (PDEs), or difference equations, to efficiently predict macroscale behaviour.
+    This project’s mathematical methodology aims to efficiently and accurately extract
+    and simulate the collective dynamics which emerge on macroscales, leading to improved
+    prediction and understanding of the significant features of these complex systems
+    at the scale relevant to engineers and scientists.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 327234.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA2707-V1
+  ga_id: GA2707
+  publish_date: '2019-07-16'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2707-V2
+  ga_id: GA2707
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2707-V3
+  ga_id: GA2707
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2707-V4
+  ga_id: GA2707
+  publish_date: '2022-07-27'
+  value: null
+  reason: Variation to Grant

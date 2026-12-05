@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485587
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 672487.64
+  variation_value: 24372.660000000003
+  recipient_name: Charlestown & District Meals on Wheels Inc
+  recipient_abn: '52508175736'
+  recipient_suburb: CHARLESTOWN
+  recipient_postcode: '2290'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 696860.3
+revisions:
+- ga_version_id: GA485587-V1
+  ga_id: GA485587
+  publish_date: '2026-01-21'
+  value: 14742.62
+  reason: Increase in funding
+- ga_version_id: GA485587-V2
+  ga_id: GA485587
+  publish_date: '2026-11-27'
+  value: 9630.04
+  reason: Increase in funding

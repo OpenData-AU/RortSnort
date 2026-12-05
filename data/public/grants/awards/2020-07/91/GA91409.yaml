@@ -1,0 +1,50 @@
+award:
+  ga_id: GA91409
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Aged Care Peak Body Funding
+  sub_program: Dementia and Aged Care Services Fund (DACS)
+  category: Dementia
+  go_id: GO3338
+  selection_process: Closed Non-Competitive
+  purpose: Dementia and Aged Care Services Fund (DACS)
+  approval_date: '2020-06-15'
+  publish_date: '2020-07-06'
+  start_date: '2020-07-02'
+  end_date: '2022-06-30'
+  value: 919600.0
+  variation_value: 1358004.9999999998
+  recipient_name: Victorian Aboriginal Community Controlled Health Organisation Inc.
+  recipient_abn: '67498114972'
+  recipient_suburb: COLLINGWOOD
+  recipient_postcode: '3066'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2277605.0
+revisions:
+- ga_version_id: GA91409-V1
+  ga_id: GA91409
+  publish_date: '2022-03-18'
+  value: 438405.0
+  reason: Increase in funding
+- ga_version_id: GA91409-V2
+  ga_id: GA91409
+  publish_date: '2022-04-08'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA91409-V3
+  ga_id: GA91409
+  publish_date: '2022-05-17'
+  value: 2801322.3
+  reason: Increase in funding
+- ga_version_id: GA91409-V4
+  ga_id: GA91409
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA91409-V5
+  ga_id: GA91409
+  publish_date: '2023-04-20'
+  value: -1881722.3
+  reason: Decrease in funding

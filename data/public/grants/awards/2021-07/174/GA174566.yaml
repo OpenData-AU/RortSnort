@@ -1,0 +1,68 @@
+award:
+  ga_id: GA174566
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-03-16'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2022-06-30'
+  value: 1800115.25
+  variation_value: 6362213.87
+  recipient_name: Baptcare Ltd
+  recipient_abn: '12069130463'
+  recipient_suburb: CAMBERWELL
+  recipient_postcode: '3124'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8162329.12
+revisions:
+- ga_version_id: GA174566-V1
+  ga_id: GA174566
+  publish_date: '2022-04-11'
+  value: 1827116.99
+  reason: Increase in funding
+- ga_version_id: GA174566-V2
+  ga_id: GA174566
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174566-V3
+  ga_id: GA174566
+  publish_date: '2022-10-28'
+  value: 253968.0
+  reason: Increase in funding
+- ga_version_id: GA174566-V4
+  ga_id: GA174566
+  publish_date: '2023-05-16'
+  value: 2275766.3
+  reason: Increase in funding
+- ga_version_id: GA174566-V5
+  ga_id: GA174566
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174566-V6
+  ga_id: GA174566
+  publish_date: '2024-05-31'
+  value: 2702473.54
+  reason: Increase in funding
+- ga_version_id: GA174566-V7
+  ga_id: GA174566
+  publish_date: '2024-09-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174566-V8
+  ga_id: GA174566
+  publish_date: '2024-09-23'
+  value: -697110.96
+  reason: Decrease in funding

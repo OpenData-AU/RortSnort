@@ -1,0 +1,45 @@
+award:
+  ga_id: GA273168
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Viability Fund Expansion
+  sub_program: COVID-19 Viability Fund Expansion
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 Viability Fund Expansion
+  approval_date: '2022-08-10'
+  publish_date: '2022-11-14'
+  start_date: '2022-08-12'
+  end_date: '2023-01-31'
+  value: 2026000.0
+  variation_value: 2520000.0
+  recipient_name: Illaroo Co-operative Aboriginal Corporation
+  recipient_abn: '11603822593'
+  recipient_suburb: NORTH NOWRA
+  recipient_postcode: '2541'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4546000.0
+revisions:
+- ga_version_id: GA273168-V1
+  ga_id: GA273168
+  publish_date: '2023-01-06'
+  value: 1200000.0
+  reason: Change to Start Date
+- ga_version_id: GA273168-V2
+  ga_id: GA273168
+  publish_date: '2023-01-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA273168-V3
+  ga_id: GA273168
+  publish_date: '2023-10-13'
+  value: 1320000.0
+  reason: Increase in funding
+- ga_version_id: GA273168-V4
+  ga_id: GA273168
+  publish_date: '2023-12-15'
+  value: null
+  reason: Change to End Date

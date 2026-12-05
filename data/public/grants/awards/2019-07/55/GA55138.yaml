@@ -1,0 +1,55 @@
+award:
+  ga_id: GA55138
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-05-02'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 1869831.22
+  variation_value: 1542234.98
+  recipient_name: Uniting (Victoria and Tasmania) Limited
+  recipient_abn: '81098317125'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3412066.2
+revisions:
+- ga_version_id: GA55138-V1
+  ga_id: GA55138
+  publish_date: '2019-11-18'
+  value: 28047.47
+  reason: Increase in funding
+- ga_version_id: GA55138-V2
+  ga_id: GA55138
+  publish_date: '2020-04-20'
+  value: 3885441.62
+  reason: Increase in funding
+- ga_version_id: GA55138-V3
+  ga_id: GA55138
+  publish_date: '2020-06-11'
+  value: -1773576.53
+  reason: Decrease in funding
+- ga_version_id: GA55138-V4
+  ga_id: GA55138
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55138-V5
+  ga_id: GA55138
+  publish_date: '2020-11-24'
+  value: 2.2
+  reason: Increase in funding
+- ga_version_id: GA55138-V6
+  ga_id: GA55138
+  publish_date: '2020-11-25'
+  value: -597679.78
+  reason: Decrease in funding

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA411337
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Abelian integrals and Hilbert’s 16th problem
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'Hilbert’s 16th problem asks for H(n) - the maximal number of limit cycles
+    (isolated periodic orbits) the family of 2D polynomial vector fields of degree
+    n can display. The restricted version of this problem asks for Z(n) - the number
+    of limit cycles that can bifurcate from a perturbation of a Hamiltonian system.
+
+
+    The aim of this project is to significantly improve our knowledge about the solution
+    to Hilbert’s 16th problem and its infinitesimal version by proving upper and lower
+    bounds for important families of planar polynomial vector fields. We will use
+    a combination of tools from dynamical systems, validated numerics, and formal
+    proofs to put the findings on a truly solid foundation.'
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 540000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA411337-V1
+  ga_id: GA411337
+  publish_date: '2025-08-27'
+  value: null
+  reason: Variation to Grant

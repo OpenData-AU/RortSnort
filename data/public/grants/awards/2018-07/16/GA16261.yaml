@@ -1,0 +1,43 @@
+award:
+  ga_id: GA16261
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 13278.21
+  variation_value: 14479.34
+  recipient_name: All About Living Inc
+  recipient_abn: '57735061306'
+  recipient_suburb: SANDGATE
+  recipient_postcode: '4017'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27757.55
+revisions:
+- ga_version_id: GA16261-V1
+  ga_id: GA16261
+  publish_date: '2019-05-31'
+  value: 199.17
+  reason: Increase in funding
+- ga_version_id: GA16261-V2
+  ga_id: GA16261
+  publish_date: '2020-08-26'
+  value: 14103.82
+  reason: Change to End Date
+- ga_version_id: GA16261-V3
+  ga_id: GA16261
+  publish_date: '2020-10-26'
+  value: 176.35
+  reason: Increase in funding

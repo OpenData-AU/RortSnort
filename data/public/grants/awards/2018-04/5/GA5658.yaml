@@ -1,0 +1,47 @@
+award:
+  ga_id: GA5658
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called ?day
+    programmes?.
+  approval_date: '2018-03-21'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 195005.86
+  variation_value: 474958.64
+  recipient_name: The Hobart City Mission Incorporated
+  recipient_abn: '45880587855'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 669964.5
+revisions:
+- ga_version_id: GA5658-V1
+  ga_id: GA5658
+  publish_date: '2019-02-08'
+  value: -8635.8
+  reason: Decrease in funding
+- ga_version_id: GA5658-V2
+  ga_id: GA5658
+  publish_date: '2019-03-19'
+  value: 125282.31
+  reason: Increase in funding
+- ga_version_id: GA5658-V3
+  ga_id: GA5658
+  publish_date: '2020-08-26'
+  value: 363824.99
+  reason: Change to End Date
+- ga_version_id: GA5658-V4
+  ga_id: GA5658
+  publish_date: '2021-02-04'
+  value: -5512.86
+  reason: Decrease in funding

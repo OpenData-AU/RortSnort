@@ -1,0 +1,38 @@
+award:
+  ga_id: GA102960
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-24'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 103511.25
+  variation_value: 18402.0
+  recipient_name: THINK CHILDCARE SERVICES PTY LTD
+  recipient_abn: '14160028277'
+  recipient_suburb: Drummoyne
+  recipient_postcode: '2047'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3765
+  total_value: 121913.25
+revisions:
+- ga_version_id: GA102960-V1
+  ga_id: GA102960
+  publish_date: '2020-09-01'
+  value: 13801.5
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA102960-V2
+  ga_id: GA102960
+  publish_date: '2020-09-29'
+  value: 4600.5
+  reason: Two Week Extension Victoria

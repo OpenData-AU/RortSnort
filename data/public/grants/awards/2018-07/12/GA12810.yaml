@@ -1,0 +1,83 @@
+award:
+  ga_id: GA12810
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 30006.1
+  variation_value: 165290.2
+  recipient_name: Glen Innes Severn Council
+  recipient_abn: '81365002718'
+  recipient_suburb: GLEN INNES
+  recipient_postcode: '2370'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 195296.30000000002
+revisions:
+- ga_version_id: GA12810-V1
+  ga_id: GA12810
+  publish_date: '2018-11-21'
+  value: 21055.1
+  reason: Increase in funding
+- ga_version_id: GA12810-V10
+  ga_id: GA12810
+  publish_date: '2024-05-14'
+  value: 31367.95
+  reason: Increase in funding
+- ga_version_id: GA12810-V11
+  ga_id: GA12810
+  publish_date: '2024-09-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12810-V2
+  ga_id: GA12810
+  publish_date: '2019-03-19'
+  value: 765.92
+  reason: Increase in funding
+- ga_version_id: GA12810-V3
+  ga_id: GA12810
+  publish_date: '2020-08-26'
+  value: 54236.13
+  reason: Change to End Date
+- ga_version_id: GA12810-V4
+  ga_id: GA12810
+  publish_date: '2022-04-12'
+  value: 27557.9
+  reason: Increase in funding
+- ga_version_id: GA12810-V5
+  ga_id: GA12810
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12810-V6
+  ga_id: GA12810
+  publish_date: '2023-04-05'
+  value: 30307.2
+  reason: Increase in funding
+- ga_version_id: GA12810-V7
+  ga_id: GA12810
+  publish_date: '2023-05-01'
+  value: -30307.2
+  reason: Decrease in funding
+- ga_version_id: GA12810-V8
+  ga_id: GA12810
+  publish_date: '2023-05-16'
+  value: 30307.2
+  reason: Increase in funding
+- ga_version_id: GA12810-V9
+  ga_id: GA12810
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date

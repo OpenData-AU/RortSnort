@@ -1,0 +1,58 @@
+award:
+  ga_id: GA16309
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 3444064.38
+  variation_value: 978224.82
+  recipient_name: Sarmace Pty Ltd
+  recipient_abn: '12003063590'
+  recipient_suburb: ERINA
+  recipient_postcode: '2250'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4422289.2
+revisions:
+- ga_version_id: GA16309-V1
+  ga_id: GA16309
+  publish_date: '2019-02-26'
+  value: 51660.97
+  reason: Increase in funding
+- ga_version_id: GA16309-V2
+  ga_id: GA16309
+  publish_date: '2019-04-18'
+  value: -51660.97
+  reason: Decrease in funding
+- ga_version_id: GA16309-V3
+  ga_id: GA16309
+  publish_date: '2019-05-13'
+  value: 51660.97
+  reason: Increase in funding
+- ga_version_id: GA16309-V4
+  ga_id: GA16309
+  publish_date: '2020-08-26'
+  value: 3658213.35
+  reason: Change to End Date
+- ga_version_id: GA16309-V5
+  ga_id: GA16309
+  publish_date: '2020-11-24'
+  value: 2.2
+  reason: Increase in funding
+- ga_version_id: GA16309-V6
+  ga_id: GA16309
+  publish_date: '2020-11-25'
+  value: -2731651.7
+  reason: Decrease in funding

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA107553
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-07-21'
+  publish_date: '2020-08-10'
+  start_date: '2020-08-07'
+  end_date: '2021-06-30'
+  value: 94875.0
+  variation_value: 65756.9
+  recipient_name: Coffs Harbour Home Modification & Maintenance Service Inc
+  recipient_abn: '13624760627'
+  recipient_suburb: COFFS HARBOUR
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 160631.9
+revisions:
+- ga_version_id: GA107553-V1
+  ga_id: GA107553
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA107553-V2
+  ga_id: GA107553
+  publish_date: '2022-04-11'
+  value: 65756.9
+  reason: Increase in funding

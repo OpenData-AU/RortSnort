@@ -1,0 +1,36 @@
+award:
+  ga_id: GA314858
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-05-02'
+  publish_date: '2023-06-23'
+  start_date: '2023-06-21'
+  end_date: '2023-06-30'
+  value: 22314.07
+  variation_value: 353.33
+  recipient_name: Wickro Pty. Limited
+  recipient_abn: null
+  recipient_suburb: BENTLEIGH
+  recipient_postcode: '3204'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22667.4
+revisions:
+- ga_version_id: GA314858-V1
+  ga_id: GA314858
+  publish_date: '2023-12-05'
+  value: 353.33
+  reason: Increase in funding
+- ga_version_id: GA314858-V2
+  ga_id: GA314858
+  publish_date: '2023-12-15'
+  value: null
+  reason: Change to End Date

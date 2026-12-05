@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494021
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-14'
+  end_date: '2027-07-31'
+  value: 554220.39
+  variation_value: 20086.38
+  recipient_name: The Benevolent Society
+  recipient_abn: '95084695045'
+  recipient_suburb: GLEBE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 574306.77
+revisions:
+- ga_version_id: GA494021-V1
+  ga_id: GA494021
+  publish_date: '2026-02-04'
+  value: 12149.92
+  reason: Increase in funding
+- ga_version_id: GA494021-V2
+  ga_id: GA494021
+  publish_date: '2026-11-27'
+  value: 7936.46
+  reason: Increase in funding

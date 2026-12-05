@@ -1,0 +1,37 @@
+award:
+  ga_id: GA190038
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Biosecurity Business Grants
+  sub_program: Biosecurity Business Grants
+  category: Rural Development
+  go_id: GO4709
+  selection_process: Open Competitive
+  purpose: Safeguard Australia's animal and plant health status to maintain overseas
+    markets and protect the economy and environment from the impact of exotic pests
+    and diseases.
+  approval_date: '2021-07-26'
+  publish_date: '2021-09-24'
+  start_date: '2021-09-24'
+  end_date: '2023-06-30'
+  value: 678000.0
+  variation_value: null
+  recipient_name: Plant Health Australia Limited
+  recipient_abn: '97092607997'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA190038-V1
+  ga_id: GA190038
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA190038-V2
+  ga_id: GA190038
+  publish_date: '2024-01-23'
+  value: null
+  reason: Change to End Date

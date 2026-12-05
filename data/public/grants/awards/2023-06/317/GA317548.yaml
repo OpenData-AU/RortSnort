@@ -1,0 +1,36 @@
+award:
+  ga_id: GA317548
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-05-24'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-27'
+  end_date: '2023-06-30'
+  value: 35842.4
+  variation_value: 2018.71
+  recipient_name: Catholic Healthcare Limited
+  recipient_abn: '69064946318'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 37861.11
+revisions:
+- ga_version_id: GA317548-V1
+  ga_id: GA317548
+  publish_date: '2023-12-05'
+  value: 2018.71
+  reason: Increase in funding
+- ga_version_id: GA317548-V2
+  ga_id: GA317548
+  publish_date: '2023-12-15'
+  value: null
+  reason: Change to End Date

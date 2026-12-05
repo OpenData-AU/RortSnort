@@ -1,0 +1,35 @@
+award:
+  ga_id: GA188609
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO3844
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Support Program (ACSP GO 3844)
+  approval_date: '2021-08-05'
+  publish_date: '2021-09-14'
+  start_date: '2021-09-13'
+  end_date: '2021-09-13'
+  value: 428950.52
+  variation_value: 45483.52
+  recipient_name: Boroondara Aged Services Society
+  recipient_abn: '66004574547'
+  recipient_suburb: CANTERBURY
+  recipient_postcode: '3126'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 474434.04000000004
+revisions:
+- ga_version_id: GA188609-V1
+  ga_id: GA188609
+  publish_date: '2021-11-04'
+  value: 45483.52
+  reason: Increase in funding
+- ga_version_id: GA188609-V2
+  ga_id: GA188609
+  publish_date: '2021-11-18'
+  value: null
+  reason: Change to End Date

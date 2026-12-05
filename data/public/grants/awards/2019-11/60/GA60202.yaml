@@ -1,0 +1,45 @@
+award:
+  ga_id: GA60202
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO2731
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-11-01'
+  start_date: '2019-10-30'
+  end_date: '2020-06-30'
+  value: 400710.2
+  variation_value: 305040.64999999997
+  recipient_name: Mandurah Retirement Village Inc
+  recipient_abn: '79817156681'
+  recipient_suburb: MANDURAH
+  recipient_postcode: '6210'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 705750.85
+revisions:
+- ga_version_id: GA60202-V1
+  ga_id: GA60202
+  publish_date: '2020-04-20'
+  value: 820355.97
+  reason: Increase in funding
+- ga_version_id: GA60202-V2
+  ga_id: GA60202
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60202-V3
+  ga_id: GA60202
+  publish_date: '2021-04-15'
+  value: -515315.32
+  reason: Decrease in funding
+- ga_version_id: GA60202-V4
+  ga_id: GA60202
+  publish_date: '2021-05-06'
+  value: null
+  reason: Change to End Date

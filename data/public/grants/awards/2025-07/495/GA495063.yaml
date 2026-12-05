@@ -1,0 +1,31 @@
+award:
+  ga_id: GA495063
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-23'
+  publish_date: '2025-07-24'
+  start_date: '2025-07-22'
+  end_date: '2026-11-30'
+  value: 64280.54
+  variation_value: 16000.0
+  recipient_name: Dingley Village Neighbourhood Centre
+  recipient_abn: '71463442675'
+  recipient_suburb: Dingley Village
+  recipient_postcode: '3172'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 80280.54000000001
+revisions:
+- ga_version_id: GA495063-V1
+  ga_id: GA495063
+  publish_date: '2026-08-17'
+  value: 16000.0
+  reason: Max Cap Increase

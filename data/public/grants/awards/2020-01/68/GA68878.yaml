@@ -1,0 +1,75 @@
+award:
+  ga_id: GA68878
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Junior Doctor Training - Private Hospital Stream
+  sub_program: Junior Dr Training - Private Hospital Stream
+  category: Public Health Services
+  go_id: GO5622
+  selection_process: One-off/Ad hoc
+  purpose: Junior Dr Training - Private Hospital Stream
+  approval_date: '2019-09-27'
+  publish_date: '2020-01-06'
+  start_date: '2019-11-22'
+  end_date: '2023-03-31'
+  value: 25175005.45
+  variation_value: 28058019.330000002
+  recipient_name: Ramsay Health Care Australia Pty Limited
+  recipient_abn: '36003184889'
+  recipient_suburb: GREENSLOPES
+  recipient_postcode: '4120'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 53233024.78
+revisions:
+- ga_version_id: GA68878-V1
+  ga_id: GA68878
+  publish_date: '2022-09-05'
+  value: 8523314.47
+  reason: Increase in funding
+- ga_version_id: GA68878-V10
+  ga_id: GA68878
+  publish_date: '2026-10-19'
+  value: -947735.8
+  reason: Decrease in funding
+- ga_version_id: GA68878-V2
+  ga_id: GA68878
+  publish_date: '2022-09-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA68878-V3
+  ga_id: GA68878
+  publish_date: '2023-12-04'
+  value: 8391668.49
+  reason: Increase in funding
+- ga_version_id: GA68878-V4
+  ga_id: GA68878
+  publish_date: '2024-02-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA68878-V5
+  ga_id: GA68878
+  publish_date: '2024-11-07'
+  value: 8391668.49
+  reason: Increase in funding
+- ga_version_id: GA68878-V6
+  ga_id: GA68878
+  publish_date: '2024-12-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA68878-V7
+  ga_id: GA68878
+  publish_date: '2025-02-13'
+  value: -2880799.9
+  reason: Decrease in funding
+- ga_version_id: GA68878-V8
+  ga_id: GA68878
+  publish_date: '2025-07-08'
+  value: -1811764.9
+  reason: Decrease in funding
+- ga_version_id: GA68878-V9
+  ga_id: GA68878
+  publish_date: '2026-02-25'
+  value: 8391668.48
+  reason: Change to End Date

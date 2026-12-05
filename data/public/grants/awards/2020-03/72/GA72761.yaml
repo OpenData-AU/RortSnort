@@ -1,0 +1,78 @@
+award:
+  ga_id: GA72761
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre Based Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-03-19'
+  start_date: '2020-03-04'
+  end_date: '2020-06-30'
+  value: 27830.0
+  variation_value: 134775.06
+  recipient_name: Pu-Fam Pty Ltd
+  recipient_abn: '66008752538'
+  recipient_suburb: KEWDALE
+  recipient_postcode: '6105'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 162605.06
+revisions:
+- ga_version_id: GA72761-V1
+  ga_id: GA72761
+  publish_date: '2020-05-07'
+  value: 56975.11
+  reason: Increase in funding
+- ga_version_id: GA72761-V10
+  ga_id: GA72761
+  publish_date: '2024-12-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72761-V2
+  ga_id: GA72761
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72761-V3
+  ga_id: GA72761
+  publish_date: '2022-04-11'
+  value: 29158.56
+  reason: Increase in funding
+- ga_version_id: GA72761-V4
+  ga_id: GA72761
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72761-V5
+  ga_id: GA72761
+  publish_date: '2023-03-27'
+  value: 32049.27
+  reason: Increase in funding
+- ga_version_id: GA72761-V6
+  ga_id: GA72761
+  publish_date: '2023-05-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72761-V7
+  ga_id: GA72761
+  publish_date: '2024-04-10'
+  value: 33171.0
+  reason: Increase in funding
+- ga_version_id: GA72761-V8
+  ga_id: GA72761
+  publish_date: '2024-09-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72761-V9
+  ga_id: GA72761
+  publish_date: '2024-12-19'
+  value: -16578.88
+  reason: Decrease in funding

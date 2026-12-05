@@ -1,0 +1,54 @@
+award:
+  ga_id: GA28673
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Efficient and effective location-aware search on social networks
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO896
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop, analyse, implement, and evaluate novel indexing
+    techniques and algorithms to support effective and efficient search on large scale
+    social networks with location awareness. Most existing techniques for social network
+    searches do not support or have very limited support for location-aware searches.
+    The project expects to utilise the geographical information of both users and
+    locations to advance the existing social network search mechanisms by providing
+    users more relevant results. This will significantly contribute to Australia’s
+    society, economy, and national security and enhance a wide range of applications
+    that involve using social networks data, such as marketing and advertising, public
+    health, tourism and transport management.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 402000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA28673-V1
+  ga_id: GA28673
+  publish_date: '2020-04-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28673-V2
+  ga_id: GA28673
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28673-V3
+  ga_id: GA28673
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28673-V4
+  ga_id: GA28673
+  publish_date: '2022-04-29'
+  value: null
+  reason: Variation to Grant

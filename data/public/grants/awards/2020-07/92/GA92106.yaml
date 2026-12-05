@@ -1,0 +1,61 @@
+award:
+  ga_id: GA92106
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Regional Airline Network Support
+  sub_program: Provision of services on each RPT route as set out in the Grant Agreement
+  category: Transport
+  go_id: GO3880
+  selection_process: Closed Non-Competitive
+  purpose: To assist domestic commercial airlines operating services at the Regular
+    Public Transport (RPT) aviation safety standard to regional locations to maintain
+    a basic level of connectivity across their network of regional routes. The program
+    supports critical air services to connect regional Australia to freight, medical
+    testing, supplies and essential personnel.
+  approval_date: '2020-06-26'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-01'
+  end_date: '2020-09-30'
+  value: 11343466.64
+  variation_value: 9989153.36
+  recipient_name: Virgin Australia Airlines Pty Ltd
+  recipient_abn: '36090670965'
+  recipient_suburb: Bowen Hills
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 21332620.0
+revisions:
+- ga_version_id: GA92106-V1
+  ga_id: GA92106
+  publish_date: '2020-11-03'
+  value: 5492346.45
+  reason: Increase to value, extension to end date
+- ga_version_id: GA92106-V2
+  ga_id: GA92106
+  publish_date: '2020-11-30'
+  value: 1351029.5
+  reason: Increase to value.
+- ga_version_id: GA92106-V3
+  ga_id: GA92106
+  publish_date: '2021-06-01'
+  value: null
+  reason: Extension to end date
+- ga_version_id: GA92106-V4
+  ga_id: GA92106
+  publish_date: '2021-11-19'
+  value: 2131161.84
+  reason: Increased amount, extend end date
+- ga_version_id: GA92106-V5
+  ga_id: GA92106
+  publish_date: '2022-02-24'
+  value: 2812323.51
+  reason: Extend end date, increase funding
+- ga_version_id: GA92106-V6
+  ga_id: GA92106
+  publish_date: '2022-04-08'
+  value: -1797707.94
+  reason: 'Decreased funding, extend end date. Note: Variation 5 end date should have
+    been 31 March not 31 May.'

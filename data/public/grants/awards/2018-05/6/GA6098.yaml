@@ -1,0 +1,32 @@
+award:
+  ga_id: GA6098
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-01-16'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 161569.12
+  variation_value: 288454.5
+  recipient_name: Acquired Brain Injury Service NSW Inc
+  recipient_abn: '57826171639'
+  recipient_suburb: AUBURN
+  recipient_postcode: '2144'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 450023.62
+revisions:
+- ga_version_id: GA6098-V1
+  ga_id: GA6098
+  publish_date: '2020-08-26'
+  value: 288454.5
+  reason: Change to End Date

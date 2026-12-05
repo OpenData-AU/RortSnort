@@ -1,0 +1,45 @@
+award:
+  ga_id: GA79499
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health Early Intervention
+  sub_program: COVID-19 Mental Health Early Intervention
+  category: Mental Health
+  go_id: GO5071
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Mental Health Support Services
+  approval_date: '2020-04-09'
+  publish_date: '2020-05-25'
+  start_date: '2020-05-20'
+  end_date: '2021-01-03'
+  value: 5500000.0
+  variation_value: 7150000.0
+  recipient_name: Lifeline Australia
+  recipient_abn: '84081031263'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12650000.0
+revisions:
+- ga_version_id: GA79499-V1
+  ga_id: GA79499
+  publish_date: '2020-09-16'
+  value: 2750000.0
+  reason: Increase in funding
+- ga_version_id: GA79499-V2
+  ga_id: GA79499
+  publish_date: '2020-10-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA79499-V3
+  ga_id: GA79499
+  publish_date: '2021-11-08'
+  value: 4400000.0
+  reason: Increase in funding
+- ga_version_id: GA79499-V4
+  ga_id: GA79499
+  publish_date: '2022-02-01'
+  value: null
+  reason: Change to End Date

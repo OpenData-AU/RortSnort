@@ -1,0 +1,35 @@
+award:
+  ga_id: GA23233
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Brain Cancer Research
+  sub_program: Brain Cancer Research
+  category: Medical Research
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Brain Cancer Research
+  approval_date: '2018-09-20'
+  publish_date: '2018-10-17'
+  start_date: '2018-09-25'
+  end_date: '2023-11-30'
+  value: 2500000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA23233-V1
+  ga_id: GA23233
+  publish_date: '2020-08-26'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA23233-V2
+  ga_id: GA23233
+  publish_date: '2021-01-20'
+  value: null
+  reason: Decrease in funding

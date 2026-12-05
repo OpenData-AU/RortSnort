@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32244
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-03'
+  end_date: '2021-06-30'
+  value: 77000.0
+  variation_value: 87694.24
+  recipient_name: Co.As.It. Community Services Ltd
+  recipient_abn: '32068267816'
+  recipient_suburb: LUTWYCHE
+  recipient_postcode: '4030'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 164694.24
+revisions:
+- ga_version_id: GA32244-V1
+  ga_id: GA32244
+  publish_date: '2020-08-26'
+  value: 15400.0
+  reason: Increase in funding
+- ga_version_id: GA32244-V2
+  ga_id: GA32244
+  publish_date: '2021-04-12'
+  value: 32317.9
+  reason: Increase in funding
+- ga_version_id: GA32244-V3
+  ga_id: GA32244
+  publish_date: '2021-05-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32244-V4
+  ga_id: GA32244
+  publish_date: '2022-05-03'
+  value: 38500.0
+  reason: Increase in funding
+- ga_version_id: GA32244-V5
+  ga_id: GA32244
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32244-V6
+  ga_id: GA32244
+  publish_date: '2023-07-07'
+  value: 1476.34
+  reason: Increase in funding

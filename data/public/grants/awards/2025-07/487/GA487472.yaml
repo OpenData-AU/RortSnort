@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487472
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 512384.11
+  variation_value: 196584.6
+  recipient_name: Australian Unity Home Care Service Pty Ltd
+  recipient_abn: '73609694475'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 708968.71
+revisions:
+- ga_version_id: GA487472-V1
+  ga_id: GA487472
+  publish_date: '2026-05-27'
+  value: 185351.84
+  reason: Increase in funding
+- ga_version_id: GA487472-V2
+  ga_id: GA487472
+  publish_date: '2026-07-02'
+  value: 11232.76
+  reason: Increase in funding

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16064
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 3859169.6
+  variation_value: 981950.2
+  recipient_name: Puntukurnu Aboriginal Medical Service
+  recipient_abn: '49134881272'
+  recipient_suburb: NEWMAN
+  recipient_postcode: '6753'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4841119.8
+revisions:
+- ga_version_id: GA16064-V1
+  ga_id: GA16064
+  publish_date: '2022-05-02'
+  value: 981950.2
+  reason: Increase in funding
+- ga_version_id: GA16064-V2
+  ga_id: GA16064
+  publish_date: '2022-06-16'
+  value: null
+  reason: Change to End Date

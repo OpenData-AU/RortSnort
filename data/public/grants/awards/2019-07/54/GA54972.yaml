@@ -1,0 +1,58 @@
+award:
+  ga_id: GA54972
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 8490.26
+  variation_value: 24512.92
+  recipient_name: Southern Grampians Shire Council
+  recipient_abn: '55135536448'
+  recipient_suburb: HAMILTON
+  recipient_postcode: '3300'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33003.18
+revisions:
+- ga_version_id: GA54972-V1
+  ga_id: GA54972
+  publish_date: '2019-11-22'
+  value: 127.35
+  reason: Increase in funding
+- ga_version_id: GA54972-V2
+  ga_id: GA54972
+  publish_date: '2020-04-22'
+  value: 17642.44
+  reason: Increase in funding
+- ga_version_id: GA54972-V3
+  ga_id: GA54972
+  publish_date: '2020-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54972-V4
+  ga_id: GA54972
+  publish_date: '2021-10-12'
+  value: 2975.71
+  reason: Increase in funding
+- ga_version_id: GA54972-V5
+  ga_id: GA54972
+  publish_date: '2022-06-15'
+  value: 3767.42
+  reason: Increase in funding
+- ga_version_id: GA54972-V6
+  ga_id: GA54972
+  publish_date: '2022-07-19'
+  value: null
+  reason: Change to End Date

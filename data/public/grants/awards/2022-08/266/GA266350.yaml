@@ -1,0 +1,35 @@
+award:
+  ga_id: GA266350
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Aged Care Struct Adjustment Strategy
+  sub_program: Royal Commission - Aged Care Structural Adjustment Strategy
+  category: Aged Care
+  go_id: GO5325
+  selection_process: Open Competitive
+  purpose: Royal Commission Response
+  approval_date: '2022-07-14'
+  publish_date: '2022-08-31'
+  start_date: '2022-08-31'
+  end_date: '2023-06-30'
+  value: 223151.5
+  variation_value: -78103.02
+  recipient_name: Neerim District Soldiers' Memorial Hospital Inc.
+  recipient_abn: '77228450675'
+  recipient_suburb: NEERIM SOUTH
+  recipient_postcode: '3831'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 145048.47999999998
+revisions:
+- ga_version_id: GA266350-V1
+  ga_id: GA266350
+  publish_date: '2023-07-31'
+  value: -78103.02
+  reason: Decrease in funding
+- ga_version_id: GA266350-V2
+  ga_id: GA266350
+  publish_date: '2023-10-03'
+  value: null
+  reason: Change to End Date

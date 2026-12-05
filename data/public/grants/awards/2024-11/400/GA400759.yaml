@@ -1,0 +1,51 @@
+award:
+  ga_id: GA400759
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Integrated Team Care PRG (prev CCSS)
+  sub_program: Integrated Team Care
+  category: Indigenous Health
+  go_id: GO6837
+  selection_process: Closed Non-Competitive
+  purpose: Integrated Team Care Program
+  approval_date: '2016-04-15'
+  publish_date: '2024-11-01'
+  start_date: '2016-07-01'
+  end_date: '2021-10-30'
+  value: 8208586.21
+  variation_value: 23404407.53
+  recipient_name: Primary Health Tasmania Limited
+  recipient_abn: '47082572629'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 31612993.740000002
+revisions:
+- ga_version_id: GA400759-V1
+  ga_id: GA400759
+  publish_date: '2024-11-01'
+  value: 8705632.1
+  reason: Variation to add funding and extend end dates.
+- ga_version_id: GA400759-V2
+  ga_id: GA400759
+  publish_date: '2024-11-01'
+  value: 3052787.56
+  reason: Variation to add funding and extend end dates.
+- ga_version_id: GA400759-V3
+  ga_id: GA400759
+  publish_date: '2025-07-21'
+  value: 3126054.46
+  reason: Variation to add funding
+- ga_version_id: GA400759-V4
+  ga_id: GA400759
+  publish_date: '2025-08-05'
+  value: 5321979.7
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA400759-V5
+  ga_id: GA400759
+  publish_date: '2026-01-07'
+  value: 3197953.71
+  reason: Change to End Date

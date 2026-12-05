@@ -1,0 +1,36 @@
+award:
+  ga_id: GA185026
+  uuid: null
+  agency: Department of Home Affairs
+  program: Settlement Engagement and Transition Support
+  sub_program: Settlement Engagement and Transition Support
+  category: Settlement Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Deliver services which assist eligible clients to become self reliant and
+    participate equitably in Australian society as soon as possible after arrival.
+  approval_date: '2020-12-14'
+  publish_date: '2021-08-05'
+  start_date: '2021-08-04'
+  end_date: '2023-06-30'
+  value: 2164800.0
+  variation_value: null
+  recipient_name: Settlement Services International Limited
+  recipient_abn: '38031375761'
+  recipient_suburb: ASHFIELD
+  recipient_postcode: '2131'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA185026-V1
+  ga_id: GA185026
+  publish_date: '2021-08-13'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA185026-V2
+  ga_id: GA185026
+  publish_date: '2023-12-08'
+  value: null
+  reason: Change to End Date

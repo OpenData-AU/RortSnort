@@ -1,0 +1,36 @@
+award:
+  ga_id: GA30359
+  uuid: null
+  agency: National Disability Insurance Agency (NDIA)
+  program: Early Childhood Early Intervention Transition Services
+  sub_program: Early Childhood Early InterventionI Transition Services
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: To support capacity and capability of the Early Childhood Early Intervention
+    sector for children with disability aged 0-6 years to be maintained during transition.
+  approval_date: '2018-06-30'
+  publish_date: '2018-12-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 398587.17
+  variation_value: null
+  recipient_name: MacKillop Family Services Limited
+  recipient_abn: '79078299288'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA30359-V1
+  ga_id: GA30359
+  publish_date: '2019-06-21'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA30359-V2
+  ga_id: GA30359
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA341083
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-09-28'
+  publish_date: '2023-10-24'
+  start_date: '2023-10-19'
+  end_date: '2024-01-31'
+  value: 132839.7
+  variation_value: 254.44
+  recipient_name: Baptistcare WA Limited
+  recipient_abn: '17138445819'
+  recipient_suburb: BELMONT
+  recipient_postcode: '6104'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 133094.14
+revisions:
+- ga_version_id: GA341083-V1
+  ga_id: GA341083
+  publish_date: '2024-02-09'
+  value: 254.44
+  reason: Increase in funding
+- ga_version_id: GA341083-V2
+  ga_id: GA341083
+  publish_date: '2024-05-13'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,62 @@
+award:
+  ga_id: GA11889
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 137780.03
+  variation_value: 105431.08000000002
+  recipient_name: Mobile Attendant Care Service Inc
+  recipient_abn: '33056258032'
+  recipient_suburb: KEDRON
+  recipient_postcode: '4031'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 243211.11000000002
+revisions:
+- ga_version_id: GA11889-V1
+  ga_id: GA11889
+  publish_date: '2018-10-29'
+  value: -5061.49
+  reason: Decrease in funding
+- ga_version_id: GA11889-V2
+  ga_id: GA11889
+  publish_date: '2019-01-18'
+  value: 132360.64
+  reason: Increase in funding
+- ga_version_id: GA11889-V3
+  ga_id: GA11889
+  publish_date: '2019-02-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA11889-V4
+  ga_id: GA11889
+  publish_date: '2019-05-08'
+  value: -17538.2
+  reason: Decrease in funding
+- ga_version_id: GA11889-V5
+  ga_id: GA11889
+  publish_date: '2019-05-13'
+  value: -26812.38
+  reason: Decrease in funding
+- ga_version_id: GA11889-V6
+  ga_id: GA11889
+  publish_date: '2020-08-26'
+  value: 21612.27
+  reason: Change to End Date
+- ga_version_id: GA11889-V7
+  ga_id: GA11889
+  publish_date: '2021-06-09'
+  value: 870.24
+  reason: Increase in funding

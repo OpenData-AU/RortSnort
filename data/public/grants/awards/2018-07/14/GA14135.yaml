@@ -1,0 +1,48 @@
+award:
+  ga_id: GA14135
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 81954.64
+  variation_value: 228037.82
+  recipient_name: Deaf Services Limited
+  recipient_abn: '62118664298'
+  recipient_suburb: MOOROOKA
+  recipient_postcode: '4105'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 309992.46
+revisions:
+- ga_version_id: GA14135-V1
+  ga_id: GA14135
+  publish_date: '2018-09-18'
+  value: 18835.43
+  reason: Increase
+- ga_version_id: GA14135-V2
+  ga_id: GA14135
+  publish_date: '2018-12-18'
+  value: 103309.83
+  reason: Increase in funding
+- ga_version_id: GA14135-V3
+  ga_id: GA14135
+  publish_date: '2019-01-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14135-V4
+  ga_id: GA14135
+  publish_date: '2020-08-26'
+  value: 105892.56
+  reason: Change to End Date

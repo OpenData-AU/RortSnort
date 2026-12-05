@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32076
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 24500.0
+  variation_value: 27687.940000000002
+  recipient_name: Orange City Council
+  recipient_abn: '85985402386'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 52187.94
+revisions:
+- ga_version_id: GA32076-V1
+  ga_id: GA32076
+  publish_date: '2020-08-26'
+  value: 4900.0
+  reason: Increase in funding
+- ga_version_id: GA32076-V2
+  ga_id: GA32076
+  publish_date: '2021-04-12'
+  value: 10287.94
+  reason: Increase in funding
+- ga_version_id: GA32076-V3
+  ga_id: GA32076
+  publish_date: '2021-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32076-V4
+  ga_id: GA32076
+  publish_date: '2022-05-03'
+  value: 12500.0
+  reason: Increase in funding
+- ga_version_id: GA32076-V5
+  ga_id: GA32076
+  publish_date: '2022-05-10'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA32076-V6
+  ga_id: GA32076
+  publish_date: '2022-08-15'
+  value: null
+  reason: Change to End Date

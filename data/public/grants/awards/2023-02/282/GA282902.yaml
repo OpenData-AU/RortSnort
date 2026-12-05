@@ -1,0 +1,48 @@
+award:
+  ga_id: GA282902
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-11-07'
+  publish_date: '2023-02-10'
+  start_date: '2023-02-06'
+  end_date: '2023-07-31'
+  value: 74646.0
+  variation_value: 159499.85
+  recipient_name: Armenian Community Welfare Centre Limited
+  recipient_abn: '88627077936'
+  recipient_suburb: CHATSWOOD
+  recipient_postcode: '2067'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 234145.85
+revisions:
+- ga_version_id: GA282902-V1
+  ga_id: GA282902
+  publish_date: '2023-06-13'
+  value: 78378.3
+  reason: Increase in funding
+- ga_version_id: GA282902-V2
+  ga_id: GA282902
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA282902-V3
+  ga_id: GA282902
+  publish_date: '2024-05-16'
+  value: 81121.55
+  reason: Increase in funding
+- ga_version_id: GA282902-V4
+  ga_id: GA282902
+  publish_date: '2024-09-11'
+  value: null
+  reason: Change to End Date

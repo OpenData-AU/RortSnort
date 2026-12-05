@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486658
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 761864.66
+  variation_value: 27611.940000000002
+  recipient_name: Bungree Aboriginal Association Limited
+  recipient_abn: '59718397028'
+  recipient_suburb: GOSFORD
+  recipient_postcode: '2250'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 789476.6000000001
+revisions:
+- ga_version_id: GA486658-V1
+  ga_id: GA486658
+  publish_date: '2026-01-29'
+  value: 16702.02
+  reason: Increase in funding
+- ga_version_id: GA486658-V2
+  ga_id: GA486658
+  publish_date: '2026-11-27'
+  value: 10909.92
+  reason: Increase in funding

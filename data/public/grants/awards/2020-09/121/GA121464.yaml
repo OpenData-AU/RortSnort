@@ -1,0 +1,35 @@
+award:
+  ga_id: GA121464
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 361520.0
+  variation_value: 180760.0
+  recipient_name: Eyre and Far North Local Health Network Incorporated
+  recipient_abn: '34412710120'
+  recipient_suburb: PORT LINCOLN
+  recipient_postcode: '5606'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 542280.0
+revisions:
+- ga_version_id: GA121464-V1
+  ga_id: GA121464
+  publish_date: '2021-02-11'
+  value: 180760.0
+  reason: Increase in funding
+- ga_version_id: GA121464-V2
+  ga_id: GA121464
+  publish_date: '2021-06-03'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA90451
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-06-11'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-26'
+  end_date: '2021-06-30'
+  value: 48061.49
+  variation_value: 60899.93
+  recipient_name: The Nimbin Health and Welfare Association Inc
+  recipient_abn: '18327592990'
+  recipient_suburb: NIMBIN
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 108961.42
+revisions:
+- ga_version_id: GA90451-V1
+  ga_id: GA90451
+  publish_date: '2021-06-18'
+  value: 39622.0
+  reason: Increase in funding
+- ga_version_id: GA90451-V2
+  ga_id: GA90451
+  publish_date: '2021-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90451-V3
+  ga_id: GA90451
+  publish_date: '2022-06-09'
+  value: 21277.93
+  reason: Increase in funding

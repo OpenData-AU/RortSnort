@@ -1,0 +1,37 @@
+award:
+  ga_id: GA8158
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: Away from Base
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2017-11-13'
+  publish_date: '2018-06-26'
+  start_date: '2018-01-01'
+  end_date: '2019-04-30'
+  value: 243306.02
+  variation_value: 204889.28
+  recipient_name: University of South Australia
+  recipient_abn: '37191313308'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 448195.3
+revisions:
+- ga_version_id: GA8158-V1
+  ga_id: GA8158
+  publish_date: '2018-09-05'
+  value: null
+  reason: Reduction to the grant term.
+- ga_version_id: GA8158-V2
+  ga_id: GA8158
+  publish_date: '2018-10-16'
+  value: 204889.28
+  reason: Increase of the grant value.

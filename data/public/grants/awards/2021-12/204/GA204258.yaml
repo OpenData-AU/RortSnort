@@ -1,0 +1,37 @@
+award:
+  ga_id: GA204258
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Synergy Grants
+  sub_program: 'IMPACT: IMplementation of x-ray PhAse-Contrast Tomography to transform
+    cancer diagnosis'
+  category: Medical Research
+  go_id: GO4658
+  selection_process: Targeted or Restricted Competitive
+  purpose: Techniques used for breast and lung cancer imaging miss 20-40% of cancers
+    and use unnecessary radiation. We will clinically implement a novel technique
+    called propagation-based phase-contrast computed tomography (PB-CT) which will
+    exploit X-ray refraction in addition to X-ray absorption. PB-CT increases image
+    signal, offering significantly improved cancer detection and reduced radiation
+    dose. This work will transform cancer diagnosis in Australia and internationally.
+  approval_date: '2021-09-09'
+  publish_date: '2021-12-06'
+  start_date: '2022-01-01'
+  end_date: '2026-12-31'
+  value: 5000000.0
+  variation_value: null
+  recipient_name: University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: University of Sydney
+  recipient_postcode: '2050'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA204258-V1
+  ga_id: GA204258
+  publish_date: '2025-05-05'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

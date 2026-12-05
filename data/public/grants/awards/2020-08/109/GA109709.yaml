@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109709
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 387760.0
+  variation_value: 195320.0
+  recipient_name: The Salvation Army (New South Wales) Property Trust
+  recipient_abn: '57507607457'
+  recipient_suburb: REDFERN
+  recipient_postcode: '2016'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 583080.0
+revisions:
+- ga_version_id: GA109709-V1
+  ga_id: GA109709
+  publish_date: '2020-09-16'
+  value: 720.0
+  reason: Increase in funding
+- ga_version_id: GA109709-V2
+  ga_id: GA109709
+  publish_date: '2021-02-11'
+  value: 194600.0
+  reason: Increase in funding
+- ga_version_id: GA109709-V3
+  ga_id: GA109709
+  publish_date: '2021-02-26'
+  value: null
+  reason: Change to End Date

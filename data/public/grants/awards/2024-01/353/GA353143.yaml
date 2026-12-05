@@ -1,0 +1,50 @@
+award:
+  ga_id: GA353143
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-15'
+  start_date: '2024-01-11'
+  end_date: '2026-06-30'
+  value: 186944.01
+  variation_value: 11791.990000000002
+  recipient_name: Mareeba District Flexi-Support Association Inc.
+  recipient_abn: '54025226464'
+  recipient_suburb: MAREEBA
+  recipient_postcode: '4880'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 198736.0
+revisions:
+- ga_version_id: GA353143-V1
+  ga_id: GA353143
+  publish_date: '2024-08-20'
+  value: -14341.71
+  reason: Decrease in funding
+- ga_version_id: GA353143-V2
+  ga_id: GA353143
+  publish_date: '2025-02-19'
+  value: 15462.19
+  reason: Increase in funding
+- ga_version_id: GA353143-V3
+  ga_id: GA353143
+  publish_date: '2025-07-17'
+  value: 15462.19
+  reason: Increase in funding
+- ga_version_id: GA353143-V4
+  ga_id: GA353143
+  publish_date: '2025-09-15'
+  value: 3167.93
+  reason: Increase in funding
+- ga_version_id: GA353143-V5
+  ga_id: GA353143
+  publish_date: '2025-11-03'
+  value: -7958.61
+  reason: Decrease in funding

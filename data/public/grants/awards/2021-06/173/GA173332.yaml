@@ -1,0 +1,36 @@
+award:
+  ga_id: GA173332
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: 'The Stroke Golden Hour: delivering urgent stroke care to all Australians'
+  category: Academic Medical Research
+  go_id: GO4096
+  selection_process: Open Competitive
+  purpose: Poor access of Australian stroke patients, particularly in rural and remote
+    communities, to acute stroke therapy because of lack of brain imaging and expertise.
+    Our program aims to solve this problem by developing lightweight brain scanners,
+    to rapidly deliver pre-hospital stroke care by air and road ambulances to all
+    Australians, underpinned by education and national telehealth platform. By increasing
+    access to acute stroke care, we will gain over 235,000 years of healthy life by
+    2050 and deliver $15.6 billion in economic benefit including 1,700 new jobs.
+  approval_date: '2021-02-23'
+  publish_date: '2021-06-24'
+  start_date: '2021-06-23'
+  end_date: '2026-11-27'
+  value: 40167052.0
+  variation_value: null
+  recipient_name: UNIVERSITY OF MELBOURNE
+  recipient_abn: '84002705224'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3052
+  total_value: null
+revisions:
+- ga_version_id: GA173332-V1
+  ga_id: GA173332
+  publish_date: '2026-06-23'
+  value: null
+  reason: Extending end date

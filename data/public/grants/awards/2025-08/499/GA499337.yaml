@@ -1,0 +1,30 @@
+award:
+  ga_id: GA499337
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Precision Oncology
+  sub_program: Precision Oncology
+  category: Cancer
+  go_id: GO7703
+  selection_process: One-off/Ad hoc
+  purpose: Precision Oncology
+  approval_date: '2025-07-04'
+  publish_date: '2025-08-26'
+  start_date: '2025-08-08'
+  end_date: '2028-06-30'
+  value: 123830300.0
+  variation_value: -100706650.0
+  recipient_name: Children's Cancer Institute Australia
+  recipient_abn: '41072279559'
+  recipient_suburb: RANDWICK
+  recipient_postcode: '2031'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23123650.0
+revisions:
+- ga_version_id: GA499337-V1
+  ga_id: GA499337
+  publish_date: '2025-12-04'
+  value: -100706650.0
+  reason: Decrease in funding

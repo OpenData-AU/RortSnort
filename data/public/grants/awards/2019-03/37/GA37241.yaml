@@ -1,0 +1,37 @@
+award:
+  ga_id: GA37241
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: One-off / Ad hoc
+  sub_program: Intergovernmental Panel on Climate Change Sixth Assessment Report -
+    Dr Uday Nidumolu, Dr Mario Herrero, Dr Simon Marsland, and Dr Pep Canadell (CSIRO)
+  category: Climate Change
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To support the participation of leading Australian experts in Intergovernmental
+    Panel on Climate Change processes.
+  approval_date: '2018-11-19'
+  publish_date: '2019-03-20'
+  start_date: '2019-02-12'
+  end_date: '2021-10-31'
+  value: 47000.0
+  variation_value: 9000.0
+  recipient_name: Commonwealth Scientific and Industrial Research Organisation
+  recipient_abn: '41687119230'
+  recipient_suburb: Dutton Park
+  recipient_postcode: '4001'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4001
+  total_value: 56000.0
+revisions:
+- ga_version_id: GA37241-V1
+  ga_id: GA37241
+  publish_date: '2019-06-13'
+  value: 9000.0
+  reason: Additional funding for increase in scope of project activities.
+- ga_version_id: GA37241-V2
+  ga_id: GA37241
+  publish_date: '2021-11-05'
+  value: null
+  reason: Amended end date.

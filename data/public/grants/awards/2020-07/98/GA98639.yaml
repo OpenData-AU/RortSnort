@@ -1,0 +1,38 @@
+award:
+  ga_id: GA98639
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-22'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 5407.11
+  variation_value: 961.26
+  recipient_name: Maroondah City Council
+  recipient_abn: '98606522719'
+  recipient_suburb: Ringwood
+  recipient_postcode: '3134'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3135
+  total_value: 6368.37
+revisions:
+- ga_version_id: GA98639-V1
+  ga_id: GA98639
+  publish_date: '2020-09-01'
+  value: 720.95
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA98639-V2
+  ga_id: GA98639
+  publish_date: '2020-09-29'
+  value: 240.31
+  reason: Two Week Extension Victoria

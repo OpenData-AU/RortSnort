@@ -1,0 +1,35 @@
+award:
+  ga_id: GA51891
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHHP - Primary Care
+  sub_program: Primary Health Care Development
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Community Health & Hospitals Program - Primary Care
+  approval_date: '2019-06-11'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-20'
+  end_date: '2021-06-30'
+  value: 825000.0
+  variation_value: null
+  recipient_name: George Church Community Medical Centre Inc.
+  recipient_abn: '93433985984'
+  recipient_suburb: KOJONUP
+  recipient_postcode: '6395'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA51891-V1
+  ga_id: GA51891
+  publish_date: '2019-09-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51891-V2
+  ga_id: GA51891
+  publish_date: '2020-01-15'
+  value: null
+  reason: Change to End Date

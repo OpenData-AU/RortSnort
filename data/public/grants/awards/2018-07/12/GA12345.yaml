@@ -1,0 +1,38 @@
+award:
+  ga_id: GA12345
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 46381.22
+  variation_value: 1048.8
+  recipient_name: City of Belmont
+  recipient_abn: '41768752077'
+  recipient_suburb: CLOVERDALE
+  recipient_postcode: '6105'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47430.020000000004
+revisions:
+- ga_version_id: GA12345-V1
+  ga_id: GA12345
+  publish_date: '2019-03-29'
+  value: 695.72
+  reason: Increase in funding
+- ga_version_id: GA12345-V2
+  ga_id: GA12345
+  publish_date: '2020-08-26'
+  value: 353.08
+  reason: Increase in funding

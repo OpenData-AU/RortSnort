@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493984
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-07'
+  end_date: '2027-07-31'
+  value: 795060.9
+  variation_value: 28815.04
+  recipient_name: City of Whittlesea
+  recipient_abn: '72431091058'
+  recipient_suburb: SOUTH MORANG
+  recipient_postcode: '3752'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 823875.9400000001
+revisions:
+- ga_version_id: GA493984-V1
+  ga_id: GA493984
+  publish_date: '2026-01-29'
+  value: 17429.75
+  reason: Increase in funding
+- ga_version_id: GA493984-V2
+  ga_id: GA493984
+  publish_date: '2026-11-27'
+  value: 11385.29
+  reason: Increase in funding

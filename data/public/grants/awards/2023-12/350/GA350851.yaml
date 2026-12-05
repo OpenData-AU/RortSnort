@@ -1,0 +1,33 @@
+award:
+  ga_id: GA350851
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Using cognitive models to understand memorability of real world images
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: This proposal aims to understand and make predictions about which real
+    world images -- specifically living things, objects, and human faces -- that people
+    will remember remember via an integration of cognitive models of memory and machine
+    learning techniques. Computer vision models and similarity scaling techniques
+    will be used to produce psychological representations of the images. These representations
+    will then be integrated with cognitive models of memory, which predict that images
+    are more likely to be recognized if they are similar to each of the representations
+    in memory. Large scale memory and similarity rating datasets will be used to develop
+    and test the model.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2027-12-31'
+  value: 586979.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3052
+  total_value: 586979.0
+revisions: []

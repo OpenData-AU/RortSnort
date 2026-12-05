@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572886
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-04-17'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 1307734.08
+  variation_value: 59469.25
+  recipient_name: Community Based Support Limited
+  recipient_abn: '91874273928'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1367203.33
+revisions:
+- ga_version_id: GA572886-V1
+  ga_id: GA572886
+  publish_date: '2026-08-19'
+  value: 59469.25
+  reason: Increase in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA41397
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2019-01-01'
+  publish_date: '2019-05-08'
+  start_date: '2019-03-02'
+  end_date: '2020-06-30'
+  value: 32246.04
+  variation_value: 83091.08
+  recipient_name: Langford Support Services Inc
+  recipient_abn: '99804549321'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 115337.12
+revisions:
+- ga_version_id: GA41397-V1
+  ga_id: GA41397
+  publish_date: '2019-06-25'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA41397-V2
+  ga_id: GA41397
+  publish_date: '2020-08-26'
+  value: 83091.08
+  reason: Change to End Date

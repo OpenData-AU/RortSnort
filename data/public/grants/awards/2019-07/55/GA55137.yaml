@@ -1,0 +1,37 @@
+award:
+  ga_id: GA55137
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-04-05'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-02'
+  end_date: '2020-06-30'
+  value: 120373.03
+  variation_value: 123382.36
+  recipient_name: YWCA Australia
+  recipient_abn: '74111663873'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 243755.39
+revisions:
+- ga_version_id: GA55137-V1
+  ga_id: GA55137
+  publish_date: '2020-04-20'
+  value: 123382.36
+  reason: Increase in funding
+- ga_version_id: GA55137-V2
+  ga_id: GA55137
+  publish_date: '2020-05-07'
+  value: null
+  reason: Change to End Date

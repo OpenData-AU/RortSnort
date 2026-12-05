@@ -1,0 +1,45 @@
+award:
+  ga_id: GA14494
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Psychosocial Support
+  sub_program: Partners in Recovery and Day
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Partners in Recovery and Day to Day Living
+  approval_date: '2018-05-14'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2021-10-31'
+  value: 878814.2
+  variation_value: 8780298.790000001
+  recipient_name: Health Network Northern Territory
+  recipient_abn: '17158970480'
+  recipient_suburb: WINNELLIE
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9659112.99
+revisions:
+- ga_version_id: GA14494-V1
+  ga_id: GA14494
+  publish_date: '2019-03-29'
+  value: 7475563.4
+  reason: Change to End Date
+- ga_version_id: GA14494-V2
+  ga_id: GA14494
+  publish_date: '2020-08-26'
+  value: 1256504.08
+  reason: Increase in funding
+- ga_version_id: GA14494-V3
+  ga_id: GA14494
+  publish_date: '2020-11-11'
+  value: 48231.31
+  reason: Increase in funding
+- ga_version_id: GA14494-V4
+  ga_id: GA14494
+  publish_date: '2021-01-20'
+  value: null
+  reason: Change to End Date

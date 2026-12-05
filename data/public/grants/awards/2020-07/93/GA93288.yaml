@@ -1,0 +1,48 @@
+award:
+  ga_id: GA93288
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 3654.0
+  variation_value: 2111.2000000000003
+  recipient_name: Upper Ferntree Gully Primary School
+  recipient_abn: '83763361877'
+  recipient_suburb: Upper Ferntree Gully
+  recipient_postcode: '3156'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3156
+  total_value: 5765.200000000001
+revisions:
+- ga_version_id: GA93288-V1
+  ga_id: GA93288
+  publish_date: '2020-08-20'
+  value: 1948.8
+  reason: Additional Viability Support Payment
+- ga_version_id: GA93288-V2
+  ga_id: GA93288
+  publish_date: '2020-09-01'
+  value: 487.2
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA93288-V3
+  ga_id: GA93288
+  publish_date: '2020-10-16'
+  value: 2192.4
+  reason: OSHC Extension
+- ga_version_id: GA93288-V4
+  ga_id: GA93288
+  publish_date: '2021-10-06'
+  value: -2517.2
+  reason: Change in Service Eligibility

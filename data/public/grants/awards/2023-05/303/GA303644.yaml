@@ -1,0 +1,35 @@
+award:
+  ga_id: GA303644
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO6043
+  selection_process: Closed Non-Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2023-04-18'
+  publish_date: '2023-05-22'
+  start_date: '2023-05-18'
+  end_date: '2034-08-01'
+  value: 2750000.0
+  variation_value: 3370000.0
+  recipient_name: Kambu Aboriginal and Torres Strait Islander Corporation for Health
+  recipient_abn: '83155632836'
+  recipient_suburb: IPSWICH
+  recipient_postcode: '4305'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6120000.0
+revisions:
+- ga_version_id: GA303644-V1
+  ga_id: GA303644
+  publish_date: '2025-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA303644-V2
+  ga_id: GA303644
+  publish_date: '2026-04-14'
+  value: 3370000.0
+  reason: Change to End Date

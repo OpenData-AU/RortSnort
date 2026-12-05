@@ -1,0 +1,40 @@
+award:
+  ga_id: GA222930
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5231
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-10-21'
+  publish_date: '2022-03-21'
+  start_date: '2022-03-15'
+  end_date: '2024-06-30'
+  value: 1353503.84
+  variation_value: 1418160.64
+  recipient_name: Melbourne Primary Care Network Limited
+  recipient_abn: '93153323436'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2771664.48
+revisions:
+- ga_version_id: GA222930-V1
+  ga_id: GA222930
+  publish_date: '2022-04-28'
+  value: 463558.06
+  reason: Increase in funding
+- ga_version_id: GA222930-V2
+  ga_id: GA222930
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA222930-V3
+  ga_id: GA222930
+  publish_date: '2025-06-26'
+  value: 954602.58
+  reason: Change to End Date

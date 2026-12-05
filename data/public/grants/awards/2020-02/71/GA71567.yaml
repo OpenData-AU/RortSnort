@@ -1,0 +1,68 @@
+award:
+  ga_id: GA71567
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-12-20'
+  publish_date: '2020-02-25'
+  start_date: '2020-02-06'
+  end_date: '2020-06-30'
+  value: 176253.0
+  variation_value: 755834.5700000001
+  recipient_name: The Arc Unit Trust Malvern East
+  recipient_abn: '96443678906'
+  recipient_suburb: MALVERN EAST
+  recipient_postcode: '3145'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 932087.5700000001
+revisions:
+- ga_version_id: GA71567-V1
+  ga_id: GA71567
+  publish_date: '2020-05-07'
+  value: 360834.84
+  reason: Increase in funding
+- ga_version_id: GA71567-V2
+  ga_id: GA71567
+  publish_date: '2020-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71567-V3
+  ga_id: GA71567
+  publish_date: '2022-03-11'
+  value: 184667.11
+  reason: Increase in funding
+- ga_version_id: GA71567-V4
+  ga_id: GA71567
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71567-V5
+  ga_id: GA71567
+  publish_date: '2023-05-16'
+  value: 36381.67
+  reason: Increase in funding
+- ga_version_id: GA71567-V6
+  ga_id: GA71567
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71567-V7
+  ga_id: GA71567
+  publish_date: '2024-09-10'
+  value: 231903.7
+  reason: Change to End Date
+- ga_version_id: GA71567-V8
+  ga_id: GA71567
+  publish_date: '2025-06-05'
+  value: -57952.75
+  reason: Decrease in funding

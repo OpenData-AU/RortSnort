@@ -1,0 +1,31 @@
+award:
+  ga_id: GA575793
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial assistance towards legal costs and related expenses
+  sub_program: Financial assistance
+  category: Legal Services
+  go_id: GO247
+  selection_process: Open Non-competitive
+  purpose: To provide legal financial assistance for eligible individuals facing legal
+    action, either in Australia or overseas.
+  approval_date: '2026-06-18'
+  publish_date: '2026-07-24'
+  start_date: '2026-07-06'
+  end_date: '2026-10-26'
+  value: 11500.0
+  variation_value: null
+  recipient_name: n/a
+  recipient_abn: null
+  recipient_suburb: n/a
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: null
+revisions:
+- ga_version_id: GA575793-V1
+  ga_id: GA575793
+  publish_date: '2026-10-28'
+  value: null
+  reason: Amendment to end date, extension of grant.

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA72765
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Behaviour/Specialist Intervention
+  sub_program: Behaviour/Specialist Intervention
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These include the range of services relating to supporting people with
+    challenging behaviours and include intensive intervention support, training and
+    education in positive behaviour support and consultancy services for other professionals.
+  approval_date: '2019-10-01'
+  publish_date: '2020-03-19'
+  start_date: '2020-03-09'
+  end_date: '2020-06-30'
+  value: 19659.87
+  variation_value: 26868.49
+  recipient_name: CRANES Community Support Programs Limited
+  recipient_abn: '16158701912'
+  recipient_suburb: GRAFTON
+  recipient_postcode: '2460'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 46528.36
+revisions:
+- ga_version_id: GA72765-V1
+  ga_id: GA72765
+  publish_date: '2020-04-22'
+  value: 26868.49
+  reason: Increase in funding
+- ga_version_id: GA72765-V2
+  ga_id: GA72765
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date

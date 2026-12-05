@@ -1,0 +1,50 @@
+award:
+  ga_id: GA58391
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2019-07-22'
+  publish_date: '2019-09-20'
+  start_date: '2019-09-09'
+  end_date: '2020-10-31'
+  value: 2957.79
+  variation_value: 17140.02
+  recipient_name: Mosaic Support Services (Tas) Inc
+  recipient_abn: '72733048258'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20097.81
+revisions:
+- ga_version_id: GA58391-V1
+  ga_id: GA58391
+  publish_date: '2020-01-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA58391-V2
+  ga_id: GA58391
+  publish_date: '2020-04-09'
+  value: 3031.73
+  reason: Increase in funding
+- ga_version_id: GA58391-V3
+  ga_id: GA58391
+  publish_date: '2020-05-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA58391-V4
+  ga_id: GA58391
+  publish_date: '2020-12-15'
+  value: 11547.63
+  reason: Increase in funding
+- ga_version_id: GA58391-V5
+  ga_id: GA58391
+  publish_date: '2021-01-08'
+  value: 2560.66
+  reason: Increase in funding

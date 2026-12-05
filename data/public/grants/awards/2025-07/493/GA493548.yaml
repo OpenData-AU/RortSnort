@@ -1,0 +1,31 @@
+award:
+  ga_id: GA493548
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN MH Residential Aged Care
+  sub_program: PHN MH Residential Aged Care
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: Improved access to psychological services for people in Residential Aged
+    Care Facilities
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-03'
+  end_date: '2027-06-30'
+  value: 1060198.56
+  variation_value: 1092229.6
+  recipient_name: FirstHealth Limited
+  recipient_abn: '15111520168'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2152428.16
+revisions:
+- ga_version_id: GA493548-V1
+  ga_id: GA493548
+  publish_date: '2026-10-28'
+  value: 1092229.6
+  reason: Change to End Date

@@ -1,0 +1,43 @@
+award:
+  ga_id: GA187387
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psycological Services
+  sub_program: Service Delivery - Mental Health Services in Rural & Remote Areas Programme
+  category: Mental Health
+  go_id: GO4624
+  selection_process: Closed Non-Competitive
+  purpose: Increases access to mental health services for those living with a mild
+    to moderate mental disorder in rural and remote Australia by funding mental health
+    professionals in communities that would otherwise have little or no access to
+    the MBS
+  approval_date: '2021-05-21'
+  publish_date: '2021-08-30'
+  start_date: '2021-08-27'
+  end_date: '2022-06-30'
+  value: 1000000.0
+  variation_value: 300000.0
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: CAMPERDOWN
+  recipient_postcode: '2006'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1300000.0
+revisions:
+- ga_version_id: GA187387-V1
+  ga_id: GA187387
+  publish_date: '2021-09-07'
+  value: 100000.0
+  reason: Increase in funding
+- ga_version_id: GA187387-V2
+  ga_id: GA187387
+  publish_date: '2021-11-01'
+  value: 200000.0
+  reason: Increase in funding
+- ga_version_id: GA187387-V3
+  ga_id: GA187387
+  publish_date: '2022-07-19'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,53 @@
+award:
+  ga_id: GA335605
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parent Support Services
+  sub_program: Children and Parent Support Services
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Provides funding to early intervention and prevention services and resources
+    that are aimed at improving children's development and wellbeing and supporting
+    the capacity of those in a parenting role.
+  approval_date: '2021-04-12'
+  publish_date: '2023-09-14'
+  start_date: '2023-09-11'
+  end_date: '2026-06-30'
+  value: 1084160.0
+  variation_value: 634917.33
+  recipient_name: The Trustees of the Roman Catholic Church for the Archdiocese of
+    Canberra and Go
+  recipient_abn: '90046512373'
+  recipient_suburb: BRADDON
+  recipient_postcode: '2612'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1719077.33
+revisions:
+- ga_version_id: GA335605-V1
+  ga_id: GA335605
+  publish_date: '2024-11-14'
+  value: 70125.64
+  reason: Increase in funding
+- ga_version_id: GA335605-V2
+  ga_id: GA335605
+  publish_date: '2025-08-27'
+  value: 57711.98
+  reason: Increase in funding
+- ga_version_id: GA335605-V3
+  ga_id: GA335605
+  publish_date: '2026-01-07'
+  value: 267326.25
+  reason: Change to End Date
+- ga_version_id: GA335605-V4
+  ga_id: GA335605
+  publish_date: '2026-06-03'
+  value: 190947.32
+  reason: Change to End Date
+- ga_version_id: GA335605-V5
+  ga_id: GA335605
+  publish_date: '2026-09-24'
+  value: 48806.14
+  reason: Increase in funding

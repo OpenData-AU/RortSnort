@@ -1,0 +1,35 @@
+award:
+  ga_id: GA228460
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: MPS Minor Capital Grants
+  sub_program: Multi-Purpose Services (MPS) Minor Capital Grants
+  category: Aged Care
+  go_id: GO4856
+  selection_process: Targeted or Restricted Competitive
+  purpose: Multi-Purpose Services (MPS) Minor Capital Grants
+  approval_date: '2022-01-07'
+  publish_date: '2022-04-11'
+  start_date: '2022-03-28'
+  end_date: '2022-06-30'
+  value: 600000.0
+  variation_value: null
+  recipient_name: Alpine Health
+  recipient_abn: '14484712285'
+  recipient_suburb: MYRTLEFORD
+  recipient_postcode: '3737'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA228460-V1
+  ga_id: GA228460
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA228460-V2
+  ga_id: GA228460
+  publish_date: '2023-10-17'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA51019
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: More Support Regional Rural & Remote
+  sub_program: More Support Regional Rural & Remote
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: More Support Regional Rural & Remote
+  approval_date: '2018-12-11'
+  publish_date: '2019-06-18'
+  start_date: '2019-06-14'
+  end_date: '2020-06-30'
+  value: 183713.2
+  variation_value: -45928.3
+  recipient_name: Illawarra Retirement Trust
+  recipient_abn: '52000726536'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 137784.90000000002
+revisions:
+- ga_version_id: GA51019-V1
+  ga_id: GA51019
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51019-V2
+  ga_id: GA51019
+  publish_date: '2021-02-01'
+  value: -45928.3
+  reason: Decrease in funding

@@ -1,0 +1,57 @@
+award:
+  ga_id: GA15257
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 110274.18
+  variation_value: 32589.869999999995
+  recipient_name: Micah Projects Limited
+  recipient_abn: '76409721192'
+  recipient_suburb: WEST END
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 142864.05
+revisions:
+- ga_version_id: GA15257-V1
+  ga_id: GA15257
+  publish_date: '2018-09-18'
+  value: 10159.35
+  reason: Increase
+- ga_version_id: GA15257-V2
+  ga_id: GA15257
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA15257-V3
+  ga_id: GA15257
+  publish_date: '2019-02-08'
+  value: -3024.41
+  reason: Decrease in funding
+- ga_version_id: GA15257-V4
+  ga_id: GA15257
+  publish_date: '2019-03-29'
+  value: -756.11
+  reason: Decrease in funding
+- ga_version_id: GA15257-V5
+  ga_id: GA15257
+  publish_date: '2019-06-11'
+  value: 104844.18
+  reason: Increase in funding
+- ga_version_id: GA15257-V6
+  ga_id: GA15257
+  publish_date: '2020-08-26'
+  value: -78633.14
+  reason: Decrease in funding

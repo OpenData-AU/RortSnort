@@ -1,0 +1,30 @@
+award:
+  ga_id: GA35918
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Quality Use of Pathology
+  sub_program: Quality Use of Pathology
+  category: Medical Research
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Pathology Reform Implementation
+  approval_date: '2019-01-07'
+  publish_date: '2019-03-18'
+  start_date: '2019-02-26'
+  end_date: '2020-04-30'
+  value: 165220.0
+  variation_value: null
+  recipient_name: RCPA Quality Assurance Programs Pty Limited
+  recipient_abn: '32003520072'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA35918-V1
+  ga_id: GA35918
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

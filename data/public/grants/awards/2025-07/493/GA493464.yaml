@@ -1,0 +1,41 @@
+award:
+  ga_id: GA493464
+  uuid: null
+  agency: Office of National Intelligence
+  program: National Intelligence Discovery Grants (NIDG)
+  sub_program: Next generation brain-machine interfaces using optoelectronic technology
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7246
+  selection_process: Targeted or Restricted Competitive
+  purpose: Brain-machine interfaces (BMIs) use technologies like electrodes, wires,
+    and microelectronics to detect and transmit signals from the body. However, packaging
+    constraints significantly limit the number of recording sites, creating a major
+    barrier to achieving high-bandwidth, real-time connectivity between humans and
+    technology. This research program introduces a disruptive optical alternative
+    to the traditional wired approach for measuring biopotentials, using a novel array
+    of optical electrodes (optrodes) that convert electrical signals into light. Light
+    enables much higher signal bandwidth than wires, while the passive nature of optrodes
+    eliminates the need for electronic circuits in signal detection. This patented
+    technology has been successfully demonstrated in preclinical experiments, recording
+    biopotentials from excitable tissue. Key defense applications include neural augmentation,
+    exoskeleton control, remote asset command, enhanced communication, and rehabilitation.
+  approval_date: '2025-07-14'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-14'
+  end_date: '2028-06-30'
+  value: 799580.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA493464-V1
+  ga_id: GA493464
+  publish_date: '2025-12-16'
+  value: null
+  reason: Variation to Grant

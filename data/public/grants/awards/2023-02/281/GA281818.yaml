@@ -1,0 +1,39 @@
+award:
+  ga_id: GA281818
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Automatic detection and modelling of acoustic markers of speech timing
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to create new automatic sensing, analysis and assessment
+    of cognitive, affective, mental and physical state from voice for mobile and computing
+    devices. This project expects to generate new understanding of the effects of
+    these states on detailed timing indicators of speech motor control, and new signal
+    processing and machine learning methods that best exploit it. Expected outcomes
+    from this project include a new and accurate deep neural network framework for
+    learning, analysing and detecting human states from speech automatically using
+    articulatory timing markers. This should provide significant benefits, such as
+    individually-tailored, frequent and low-cost automatic detection, monitoring and
+    analytics for adverse states.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 409290.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA281818-V1
+  ga_id: GA281818
+  publish_date: '2026-02-24'
+  value: null
+  reason: Variation to Grant

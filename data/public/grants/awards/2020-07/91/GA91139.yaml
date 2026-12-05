@@ -1,0 +1,49 @@
+award:
+  ga_id: GA91139
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-06-30'
+  publish_date: '2020-07-06'
+  start_date: '2020-07-02'
+  end_date: '2020-09-30'
+  value: 13841.9
+  variation_value: 5316.57
+  recipient_name: Rotorwest Pty Ltd t/a Heliwest
+  recipient_abn: '93097762340'
+  recipient_suburb: Jandakot
+  recipient_postcode: '6107'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6107
+  total_value: 19158.47
+revisions:
+- ga_version_id: GA91139-V1
+  ga_id: GA91139
+  publish_date: '2020-10-15'
+  value: null
+  reason: Extension to end date
+- ga_version_id: GA91139-V2
+  ga_id: GA91139
+  publish_date: '2020-10-15'
+  value: 4596.92
+  reason: Increase in value
+- ga_version_id: GA91139-V3
+  ga_id: GA91139
+  publish_date: '2021-03-11'
+  value: 719.65
+  reason: Increase to value, change to end date.

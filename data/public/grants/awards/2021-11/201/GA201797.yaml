@@ -1,0 +1,50 @@
+award:
+  ga_id: GA201797
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-12'
+  start_date: '2021-11-10'
+  end_date: '2022-12-31'
+  value: 182921.4
+  variation_value: 281709.05
+  recipient_name: Illawarra Retirement Trust
+  recipient_abn: '52000726536'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 464630.44999999995
+revisions:
+- ga_version_id: GA201797-V1
+  ga_id: GA201797
+  publish_date: '2022-08-15'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA201797-V2
+  ga_id: GA201797
+  publish_date: '2022-10-19'
+  value: 145620.77
+  reason: Increase in funding
+- ga_version_id: GA201797-V3
+  ga_id: GA201797
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA201797-V4
+  ga_id: GA201797
+  publish_date: '2023-03-02'
+  value: 126343.03
+  reason: Increase in funding
+- ga_version_id: GA201797-V5
+  ga_id: GA201797
+  publish_date: '2023-07-31'
+  value: 9745.25
+  reason: Increase in funding

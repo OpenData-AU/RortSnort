@@ -1,0 +1,60 @@
+award:
+  ga_id: GA351624
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-08'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 947787.31
+  variation_value: -186291.57
+  recipient_name: Providing All Living Supports (PALS) Inc.
+  recipient_abn: '38788328554'
+  recipient_suburb: YARRAWONGA
+  recipient_postcode: '3730'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 761495.74
+revisions:
+- ga_version_id: GA351624-V1
+  ga_id: GA351624
+  publish_date: '2024-03-28'
+  value: -108843.13
+  reason: Decrease in funding
+- ga_version_id: GA351624-V2
+  ga_id: GA351624
+  publish_date: '2024-08-20'
+  value: -329.6
+  reason: Decrease in funding
+- ga_version_id: GA351624-V3
+  ga_id: GA351624
+  publish_date: '2024-12-19'
+  value: -6308.4
+  reason: Decrease in funding
+- ga_version_id: GA351624-V4
+  ga_id: GA351624
+  publish_date: '2025-09-04'
+  value: 7835.9
+  reason: Increase in funding
+- ga_version_id: GA351624-V5
+  ga_id: GA351624
+  publish_date: '2025-11-03'
+  value: -27.03
+  reason: Decrease in funding
+- ga_version_id: GA351624-V6
+  ga_id: GA351624
+  publish_date: '2026-01-07'
+  value: -21232.79
+  reason: Decrease in funding
+- ga_version_id: GA351624-V7
+  ga_id: GA351624
+  publish_date: '2026-04-09'
+  value: -57386.52
+  reason: Decrease in funding

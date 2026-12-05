@@ -1,0 +1,37 @@
+award:
+  ga_id: GA243177
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Severe Behaviour Response Teams
+  sub_program: Severe Behaviour Response Teams
+  category: Dementia
+  go_id: GO5397
+  selection_process: Closed Non-Competitive
+  purpose: To establish a mobile workforce of specialists to provide expert advice
+    to residential aged care providers who request assistance to manage people with
+    very severe and extreme behavioural and psychological symptoms of dementia.
+  approval_date: '2022-03-21'
+  publish_date: '2022-06-02'
+  start_date: '2022-05-30'
+  end_date: '2025-06-30'
+  value: 70457750.0
+  variation_value: 109333.57
+  recipient_name: HammondCare
+  recipient_abn: '48000026219'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 70567083.57
+revisions:
+- ga_version_id: GA243177-V1
+  ga_id: GA243177
+  publish_date: '2023-05-01'
+  value: 59228.85
+  reason: Increase in funding
+- ga_version_id: GA243177-V2
+  ga_id: GA243177
+  publish_date: '2024-03-28'
+  value: 50104.72
+  reason: Increase in funding

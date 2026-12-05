@@ -1,0 +1,55 @@
+award:
+  ga_id: GA306905
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Emergency Service Workers MH Support
+  sub_program: Emergency Service Workers MH Support
+  category: Mental Health
+  go_id: GO6061
+  selection_process: Closed Non-Competitive
+  purpose: Black Dog Institute Emergency Service Workers and Volunteers
+  approval_date: '2023-03-15'
+  publish_date: '2023-06-09'
+  start_date: '2023-06-02'
+  end_date: '2024-04-30'
+  value: 4400000.0
+  variation_value: 12381004.96
+  recipient_name: Black Dog Institute
+  recipient_abn: '12115954197'
+  recipient_suburb: RANDWICK
+  recipient_postcode: '2031'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 16781004.96
+revisions:
+- ga_version_id: GA306905-V1
+  ga_id: GA306905
+  publish_date: '2023-08-28'
+  value: 4474963.9
+  reason: Increase in funding
+- ga_version_id: GA306905-V2
+  ga_id: GA306905
+  publish_date: '2023-10-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA306905-V3
+  ga_id: GA306905
+  publish_date: '2024-05-23'
+  value: 240105.86
+  reason: Increase in funding
+- ga_version_id: GA306905-V4
+  ga_id: GA306905
+  publish_date: '2025-07-08'
+  value: 1516900.0
+  reason: Change to End Date
+- ga_version_id: GA306905-V5
+  ga_id: GA306905
+  publish_date: '2025-11-12'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA306905-V6
+  ga_id: GA306905
+  publish_date: '2026-01-21'
+  value: 6149035.2
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA121412
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Youth Service Delivery
+  sub_program: PHN Youth Service Delivery
+  category: Public Health Services
+  go_id: GO3462
+  selection_process: Targeted or Restricted Competitive
+  purpose: PHN Youth Service Delivery
+  approval_date: '2020-06-11'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2023-06-30'
+  value: 1506689.54
+  variation_value: 2255324.77
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: ASHFIELD
+  recipient_postcode: '2131'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3762014.31
+revisions:
+- ga_version_id: GA121412-V1
+  ga_id: GA121412
+  publish_date: '2021-07-21'
+  value: 542763.15
+  reason: Increase in funding
+- ga_version_id: GA121412-V2
+  ga_id: GA121412
+  publish_date: '2022-12-11'
+  value: 1712561.62
+  reason: Increase in funding
+- ga_version_id: GA121412-V3
+  ga_id: GA121412
+  publish_date: '2023-03-02'
+  value: null
+  reason: Change to End Date

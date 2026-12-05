@@ -1,0 +1,31 @@
+award:
+  ga_id: GA511886
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-10-08'
+  publish_date: '2025-10-13'
+  start_date: '2025-10-10'
+  end_date: '2026-11-30'
+  value: 1296000.0
+  variation_value: -980499.64
+  recipient_name: Vertical 4
+  recipient_abn: '66603513604'
+  recipient_suburb: Sydney
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 315500.36
+revisions:
+- ga_version_id: GA511886-V1
+  ga_id: GA511886
+  publish_date: '2026-10-12'
+  value: -980499.64
+  reason: Grant Agreement Cancellation - CCS Cancelled Provider

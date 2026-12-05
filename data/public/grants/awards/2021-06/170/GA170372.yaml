@@ -1,0 +1,45 @@
+award:
+  ga_id: GA170372
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Eating Disorders
+  sub_program: Eating Disorders
+  category: Mental Health
+  go_id: GO4814
+  selection_process: Closed Non-Competitive
+  purpose: Eating Disorders
+  approval_date: '2021-05-17'
+  publish_date: '2021-06-09'
+  start_date: '2021-06-07'
+  end_date: '2022-06-30'
+  value: 2750000.0
+  variation_value: 1427726.44
+  recipient_name: Butterfly Residential Care Pty Ltd
+  recipient_abn: '99635346833'
+  recipient_suburb: MOOLOOLAH VALLEY
+  recipient_postcode: '4553'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4177726.44
+revisions:
+- ga_version_id: GA170372-V1
+  ga_id: GA170372
+  publish_date: '2022-07-11'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA170372-V2
+  ga_id: GA170372
+  publish_date: '2022-08-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA170372-V3
+  ga_id: GA170372
+  publish_date: '2023-07-31'
+  value: 52726.44
+  reason: Increase in funding
+- ga_version_id: GA170372-V4
+  ga_id: GA170372
+  publish_date: '2023-08-28'
+  value: 1375000.0
+  reason: Change to End Date

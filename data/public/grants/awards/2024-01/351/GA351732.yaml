@@ -1,0 +1,35 @@
+award:
+  ga_id: GA351732
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 23023.12
+  variation_value: 152.71
+  recipient_name: Arafmi Ltd
+  recipient_abn: '43336198526'
+  recipient_suburb: WEST END
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23175.829999999998
+revisions:
+- ga_version_id: GA351732-V1
+  ga_id: GA351732
+  publish_date: '2024-08-20'
+  value: 152.71
+  reason: Increase in funding
+- ga_version_id: GA351732-V2
+  ga_id: GA351732
+  publish_date: '2025-04-02'
+  value: null
+  reason: Change to End Date

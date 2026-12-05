@@ -1,0 +1,49 @@
+award:
+  ga_id: GA142408
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Identification of Biological pathways regulated by circular RNAs
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: Circular RNAs (circRNAs) are a, recently discovered molecule. circRNAs
+    are highly abundant and expressed in a tissue and disease specific manner. Yet,
+    currently the understanding of how circRNAs regulate biological processes is very
+    poor. This project aims to use pooled shRNA libraries to screen a large panel
+    of cell lines and systematically identify cellular activities that are regulated
+    by circRNAs. The expected outcome of this study will be a catalogue of functionally
+    active circRNAs. Over the past decades, the wealth of knowledge on the function
+    of linear mRNAs has had a significant impact on medicine and agriculture. Similarly
+    understanding how circRNAs regulate cellular activities may have an analogous
+    impact on humans.
+  approval_date: '2020-12-11'
+  publish_date: '2020-12-15'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 504850.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: MULGRAVE
+  recipient_postcode: '3170'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3170
+  total_value: null
+revisions:
+- ga_version_id: GA142408-V1
+  ga_id: GA142408
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142408-V2
+  ga_id: GA142408
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA142408-V3
+  ga_id: GA142408
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant

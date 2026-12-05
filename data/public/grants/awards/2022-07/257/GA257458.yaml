@@ -1,0 +1,40 @@
+award:
+  ga_id: GA257458
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: 'Appropriate Antimicrobial Use: Scaling Surveillance Using Digital
+    Health'
+  category: Medical Research
+  go_id: GO5083
+  selection_process: Open Competitive
+  purpose: Antimicrobial resistance is a major global challenge. This research collaboration
+    brings a multidisciplinary team of antimicrobial stewardship experts from human
+    and animal health with digital health experts to establish a new research platform
+    for antimicrobial appropriateness surveillance. We will use large existing databases
+    of manual surveys and electronic medical records. Natural language processing,
+    machine learning algorithms, and common data models for antimicrobial use metrics
+    and infection indications will be developed to support automation and scaling
+    of antimicrobial prescribing surveys. The platform will facilitate data aggregation
+    and linkage for the first time across all areas of health, and will improve healthcare
+    delivery.
+  approval_date: '2022-06-17'
+  publish_date: '2022-07-08'
+  start_date: '2022-07-05'
+  end_date: '2026-11-07'
+  value: 2962654.0
+  variation_value: null
+  recipient_name: UNIVERSITY OF MELBOURNE
+  recipient_abn: '84002705224'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3052
+  total_value: null
+revisions:
+- ga_version_id: GA257458-V1
+  ga_id: GA257458
+  publish_date: '2026-05-01'
+  value: null
+  reason: Extending end date

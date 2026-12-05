@@ -1,0 +1,40 @@
+award:
+  ga_id: GA352490
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-09'
+  start_date: '2024-01-02'
+  end_date: '2026-06-30'
+  value: 23343.69
+  variation_value: -4966.52
+  recipient_name: Alinea Inc.
+  recipient_abn: '63279515027'
+  recipient_suburb: SHENTON PARK
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18377.17
+revisions:
+- ga_version_id: GA352490-V1
+  ga_id: GA352490
+  publish_date: '2025-02-11'
+  value: 1068.03
+  reason: Increase in funding
+- ga_version_id: GA352490-V2
+  ga_id: GA352490
+  publish_date: '2025-04-02'
+  value: -313.08
+  reason: Decrease in funding
+- ga_version_id: GA352490-V3
+  ga_id: GA352490
+  publish_date: '2025-11-21'
+  value: -5721.47
+  reason: Decrease in funding

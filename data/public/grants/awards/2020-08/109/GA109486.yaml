@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109486
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 3200.0
+  variation_value: 1600.0
+  recipient_name: Physiocorp Pty. Ltd.
+  recipient_abn: '77603228155'
+  recipient_suburb: NORTH SYDNEY
+  recipient_postcode: '2060'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4800.0
+revisions:
+- ga_version_id: GA109486-V1
+  ga_id: GA109486
+  publish_date: '2021-02-11'
+  value: 1600.0
+  reason: Increase in funding
+- ga_version_id: GA109486-V2
+  ga_id: GA109486
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date

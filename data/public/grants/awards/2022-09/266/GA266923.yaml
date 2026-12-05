@@ -1,0 +1,38 @@
+award:
+  ga_id: GA266923
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialist Training Program
+  sub_program: Specialist Training Program
+  category: Medical Research
+  go_id: GO5318
+  selection_process: Closed Non-Competitive
+  purpose: The Specialist Training Program provides funding to support training in
+    settings beyond traditional public teaching hospitals via partnerships between
+    States and Territories, training organizations and colleges, the private sector
+    and Commonwealth.
+  approval_date: '2022-02-22'
+  publish_date: '2022-09-05'
+  start_date: '2022-08-30'
+  end_date: '2025-12-31'
+  value: 6600000.0
+  variation_value: 3300000.0
+  recipient_name: Australasian College Of Physical Scientists And Engineers In Medicine
+  recipient_abn: '44005379162'
+  recipient_suburb: MASCOT
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9900000.0
+revisions:
+- ga_version_id: GA266923-V1
+  ga_id: GA266923
+  publish_date: '2026-01-07'
+  value: 1650000.0
+  reason: Change to End Date
+- ga_version_id: GA266923-V2
+  ga_id: GA266923
+  publish_date: '2026-11-04'
+  value: 1650000.0
+  reason: Change to End Date

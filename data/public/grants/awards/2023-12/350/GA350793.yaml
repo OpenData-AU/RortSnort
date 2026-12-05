@@ -1,0 +1,45 @@
+award:
+  ga_id: GA350793
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Comparative analysis of sensor noise for target detection in dragonfly
+    eyes
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: Dragonflies hunt tiny prey in the low-light conditions of late dusk, a
+    signal-to-noise problem that challenges any engineered system. Using a comparative
+    approach across dragonfly species, we aim to use novel optical and physiological
+    measures to determine how sensors with noise underlie target-detection, in varying
+    scene brightness. The project outcomes will be a comparative characterisation
+    of signal-to-noise measures of dragonfly eye optics (including eye size) and early
+    sensory neurons. We will match detection thresholds with downstream target-detecting
+    neurons and dragonfly behaviour. This will provide insight into signal detection,
+    which is a ubiquitous problem across information processing, computer vision and
+    autonomous systems.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 540834.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA350793-V1
+  ga_id: GA350793
+  publish_date: '2025-03-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA350793-V2
+  ga_id: GA350793
+  publish_date: '2025-11-18'
+  value: null
+  reason: Variation to Grant

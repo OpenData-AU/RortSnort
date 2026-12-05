@@ -1,0 +1,31 @@
+award:
+  ga_id: GA355011
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO6324
+  selection_process: Targeted or Restricted Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia.
+  approval_date: '2023-11-15'
+  publish_date: '2024-01-30'
+  start_date: '2024-01-30'
+  end_date: '2028-06-30'
+  value: 990000.0
+  variation_value: -396000.0
+  recipient_name: James Cook University
+  recipient_abn: '46253211955'
+  recipient_suburb: DOUGLAS
+  recipient_postcode: '4811'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 594000.0
+revisions:
+- ga_version_id: GA355011-V1
+  ga_id: GA355011
+  publish_date: '2026-01-07'
+  value: -396000.0
+  reason: Decrease in funding

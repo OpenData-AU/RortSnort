@@ -1,0 +1,35 @@
+award:
+  ga_id: GA39991
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Day Therapy Centres
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2018-07-01'
+  publish_date: '2019-04-16'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 54880.28
+  variation_value: 56252.28
+  recipient_name: Nambucca Valley Disability Services Incorporated
+  recipient_abn: '58323585257'
+  recipient_suburb: NAMBUCCA HEADS
+  recipient_postcode: '2448'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 111132.56
+revisions:
+- ga_version_id: GA39991-V1
+  ga_id: GA39991
+  publish_date: '2019-05-24'
+  value: 56252.28
+  reason: Increase in funding
+- ga_version_id: GA39991-V2
+  ga_id: GA39991
+  publish_date: '2019-06-21'
+  value: null
+  reason: Change to End Date

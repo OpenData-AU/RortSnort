@@ -1,0 +1,52 @@
+award:
+  ga_id: GA325568
+  uuid: null
+  agency: Department of Social Services
+  program: Commonwealth Financial Counselling and Financial Capability
+  sub_program: Commonwealth Financial Counselling and Financial Capability
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To provide assistance to people in financial difficulty by helping them
+    to address their financial problems, make informed choices and build longer-term
+    capability to budget and manage their money.
+  approval_date: '2022-09-14'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 321012.87
+  variation_value: 102997.70999999999
+  recipient_name: C.A.R.E.
+  recipient_abn: '45037269595'
+  recipient_suburb: TURNER
+  recipient_postcode: '2612'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 424010.57999999996
+revisions:
+- ga_version_id: GA325568-V1
+  ga_id: GA325568
+  publish_date: '2023-10-06'
+  value: 5457.21
+  reason: Increase in funding
+- ga_version_id: GA325568-V2
+  ga_id: GA325568
+  publish_date: '2023-11-17'
+  value: 26272.01
+  reason: Increase in funding
+- ga_version_id: GA325568-V3
+  ga_id: GA325568
+  publish_date: '2024-11-20'
+  value: 21711.04
+  reason: Increase in funding
+- ga_version_id: GA325568-V4
+  ga_id: GA325568
+  publish_date: '2025-07-08'
+  value: 43906.5
+  reason: Change to End Date
+- ga_version_id: GA325568-V5
+  ga_id: GA325568
+  publish_date: '2025-08-27'
+  value: 5650.95
+  reason: Increase in funding

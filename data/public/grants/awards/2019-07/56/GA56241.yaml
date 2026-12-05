@@ -1,0 +1,42 @@
+award:
+  ga_id: GA56241
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nat Depression Anxiety Initiative
+  sub_program: BeyondBlue Base
+  category: Mental Health
+  go_id: GO1626
+  selection_process: Closed Non-Competitive
+  purpose: 'BeyondBlue: the National Depression Initiative aims to improve awareness
+    of depression, anxiety and related disorders. It also works to reduce stigma associated
+    with the illness.'
+  approval_date: '2019-03-25'
+  publish_date: '2019-07-18'
+  start_date: '2019-07-04'
+  end_date: '2021-06-30'
+  value: 33858122.0
+  variation_value: 52085523.6
+  recipient_name: Beyond Blue Limited
+  recipient_abn: '87093865840'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 85943645.6
+revisions:
+- ga_version_id: GA56241-V1
+  ga_id: GA56241
+  publish_date: '2021-06-23'
+  value: 50787183.0
+  reason: Increase in funding
+- ga_version_id: GA56241-V2
+  ga_id: GA56241
+  publish_date: '2021-07-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA56241-V3
+  ga_id: GA56241
+  publish_date: '2023-07-31'
+  value: 1298340.6
+  reason: Increase in funding

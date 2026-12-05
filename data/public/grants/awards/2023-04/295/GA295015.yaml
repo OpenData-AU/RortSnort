@@ -1,0 +1,35 @@
+award:
+  ga_id: GA295015
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Emerging Child and Maternal Priorities
+  sub_program: Emerging Child and Maternal Priorities
+  category: Indigenous Health
+  go_id: GO5842
+  selection_process: Open Competitive
+  purpose: Emerging Child and Maternal Priorities
+  approval_date: '2023-01-23'
+  publish_date: '2023-04-13'
+  start_date: '2023-04-06'
+  end_date: '2025-06-30'
+  value: 2532812.7
+  variation_value: 539723.82
+  recipient_name: South-West Aboriginal Medical Service Aboriginal Corporation
+  recipient_abn: '98241772591'
+  recipient_suburb: BUNBURY
+  recipient_postcode: '6230'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3072536.52
+revisions:
+- ga_version_id: GA295015-V1
+  ga_id: GA295015
+  publish_date: '2025-07-17'
+  value: 1079447.66
+  reason: Change to End Date
+- ga_version_id: GA295015-V2
+  ga_id: GA295015
+  publish_date: '2025-11-21'
+  value: -539723.84
+  reason: Decrease in funding

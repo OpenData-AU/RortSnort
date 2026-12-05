@@ -1,0 +1,32 @@
+award:
+  ga_id: GA252947
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-05-30'
+  publish_date: '2022-06-23'
+  start_date: '2022-05-30'
+  end_date: '2025-08-30'
+  value: 81180.0
+  variation_value: -7380.0
+  recipient_name: JQ HEALTH PTY LTD
+  recipient_abn: '81629224335'
+  recipient_suburb: Mount Waverley
+  recipient_postcode: '3149'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3149
+  total_value: 73800.0
+revisions:
+- ga_version_id: GA252947-V1
+  ga_id: GA252947
+  publish_date: '2022-08-15'
+  value: -7380.0
+  reason: Remove GST from Grant Amount

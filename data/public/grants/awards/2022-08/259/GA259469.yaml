@@ -1,0 +1,37 @@
+award:
+  ga_id: GA259469
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO5248
+  selection_process: Open Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2022-03-31'
+  publish_date: '2022-08-04'
+  start_date: '2022-07-18'
+  end_date: '2025-06-30'
+  value: 926548.7
+  variation_value: 648183.2300000001
+  recipient_name: Anglican Community Services
+  recipient_abn: '39922848563'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1574731.9300000002
+revisions:
+- ga_version_id: GA259469-V1
+  ga_id: GA259469
+  publish_date: '2024-05-02'
+  value: 7710.43
+  reason: Increase in funding
+- ga_version_id: GA259469-V2
+  ga_id: GA259469
+  publish_date: '2025-06-11'
+  value: 640472.8
+  reason: Change to End Date

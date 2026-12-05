@@ -1,0 +1,40 @@
+award:
+  ga_id: GA107046
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 129200.0
+  variation_value: 74360.0
+  recipient_name: Hibernian (QLD) Friendly Society Ltd
+  recipient_abn: '66425322497'
+  recipient_suburb: NEWPORT
+  recipient_postcode: '4020'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 203560.0
+revisions:
+- ga_version_id: GA107046-V1
+  ga_id: GA107046
+  publish_date: '2020-09-16'
+  value: 4880.0
+  reason: Increase in funding
+- ga_version_id: GA107046-V2
+  ga_id: GA107046
+  publish_date: '2021-02-11'
+  value: 69480.0
+  reason: Increase in funding
+- ga_version_id: GA107046-V3
+  ga_id: GA107046
+  publish_date: '2021-02-22'
+  value: null
+  reason: Change to End Date

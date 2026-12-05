@@ -1,0 +1,45 @@
+award:
+  ga_id: GA7512
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual?s own home.
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 170413.88
+  variation_value: 203837.55000000002
+  recipient_name: Brotherhood of St Laurence
+  recipient_abn: '24603467024'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 374251.43000000005
+revisions:
+- ga_version_id: GA7512-V1
+  ga_id: GA7512
+  publish_date: '2020-08-26'
+  value: 176849.38
+  reason: Change to End Date
+- ga_version_id: GA7512-V2
+  ga_id: GA7512
+  publish_date: '2020-10-27'
+  value: 53976.33
+  reason: Increase in funding
+- ga_version_id: GA7512-V3
+  ga_id: GA7512
+  publish_date: '2020-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA7512-V4
+  ga_id: GA7512
+  publish_date: '2020-12-24'
+  value: -26988.16
+  reason: Decrease in funding

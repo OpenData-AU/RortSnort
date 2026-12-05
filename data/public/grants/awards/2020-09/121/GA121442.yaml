@@ -1,0 +1,35 @@
+award:
+  ga_id: GA121442
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-27'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 4080.0
+  variation_value: 9600.0
+  recipient_name: SSF Services Pty Ltd
+  recipient_abn: '84632877902'
+  recipient_suburb: RYDE
+  recipient_postcode: '2112'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13680.0
+revisions:
+- ga_version_id: GA121442-V1
+  ga_id: GA121442
+  publish_date: '2021-02-26'
+  value: 9600.0
+  reason: Increase in funding
+- ga_version_id: GA121442-V2
+  ga_id: GA121442
+  publish_date: '2021-05-26'
+  value: null
+  reason: Change to End Date

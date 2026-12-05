@@ -1,0 +1,30 @@
+award:
+  ga_id: GA254419
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Quality Use of Pathology
+  sub_program: Quality Use of Pathology
+  category: Medical Research
+  go_id: GO5049
+  selection_process: Open Competitive
+  purpose: Pathology Reform Implementation
+  approval_date: '2022-03-19'
+  publish_date: '2022-06-27'
+  start_date: '2022-06-25'
+  end_date: '2023-09-29'
+  value: 387490.4
+  variation_value: null
+  recipient_name: Australian and New Zealand Society of Blood Transfusion Limited
+  recipient_abn: '32107937717'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA254419-V1
+  ga_id: GA254419
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to End Date

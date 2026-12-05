@@ -1,0 +1,37 @@
+award:
+  ga_id: GA508057
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO7242
+  selection_process: Open Competitive
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2030-09-30'
+  value: 1342858.0
+  variation_value: 73386.73000000001
+  recipient_name: Communify Queensland Ltd
+  recipient_abn: '65114782948'
+  recipient_suburb: BARDON
+  recipient_postcode: '4065'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1416244.73
+revisions:
+- ga_version_id: GA508057-V1
+  ga_id: GA508057
+  publish_date: '2026-05-01'
+  value: 40285.3
+  reason: Increase in funding
+- ga_version_id: GA508057-V2
+  ga_id: GA508057
+  publish_date: '2026-09-25'
+  value: 33101.43
+  reason: Increase in funding

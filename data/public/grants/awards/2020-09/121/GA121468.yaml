@@ -1,0 +1,40 @@
+award:
+  ga_id: GA121468
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 1841920.0
+  variation_value: 925120.0
+  recipient_name: Southern Cross Care (NSW & ACT) Limited
+  recipient_abn: '76131082374'
+  recipient_suburb: EPPING
+  recipient_postcode: '2121'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2767040.0
+revisions:
+- ga_version_id: GA121468-V1
+  ga_id: GA121468
+  publish_date: '2020-09-16'
+  value: 2080.0
+  reason: Increase in funding
+- ga_version_id: GA121468-V2
+  ga_id: GA121468
+  publish_date: '2021-02-11'
+  value: 923040.0
+  reason: Increase in funding
+- ga_version_id: GA121468-V3
+  ga_id: GA121468
+  publish_date: '2021-03-19'
+  value: null
+  reason: Change to End Date

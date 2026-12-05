@@ -1,0 +1,40 @@
+award:
+  ga_id: GA160479
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Inland Rail - Development Phase
+  sub_program: Inland Rail Preconstruction Works
+  category: Infrastructure
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: "The Australian Government is providing grant funding to the Australian
+    Rail Track Corporation for pre-construction works associated with the Melbourne
+    - Brisbane Inland Rail..\r\nThe original funding agreement commenced in June 2014
+    and predates the establishment of GrantConnect. The previous grant value was $285
+    million."
+  approval_date: '2014-06-12'
+  publish_date: '2021-04-14'
+  start_date: '2014-06-20'
+  end_date: '2022-01-31'
+  value: 290253000.0
+  variation_value: null
+  recipient_name: Australian Rail Track Corporation
+  recipient_abn: '75081455754'
+  recipient_suburb: Mile End
+  recipient_postcode: '5035'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA160479-V1
+  ga_id: GA160479
+  publish_date: '2021-12-15'
+  value: null
+  reason: Extension to end date
+- ga_version_id: GA160479-V2
+  ga_id: GA160479
+  publish_date: '2022-07-15'
+  value: null
+  reason: Extend end date, update purpose.

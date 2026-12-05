@@ -1,0 +1,45 @@
+award:
+  ga_id: GA107079
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 138880.0
+  variation_value: 71840.0
+  recipient_name: West Gippsland Healthcare Group
+  recipient_abn: '39261883406'
+  recipient_suburb: WARRAGUL
+  recipient_postcode: '3820'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 210720.0
+revisions:
+- ga_version_id: GA107079-V1
+  ga_id: GA107079
+  publish_date: '2021-02-11'
+  value: 69440.0
+  reason: Increase in funding
+- ga_version_id: GA107079-V2
+  ga_id: GA107079
+  publish_date: '2021-04-14'
+  value: -69440.0
+  reason: Decrease in funding
+- ga_version_id: GA107079-V3
+  ga_id: GA107079
+  publish_date: '2021-04-21'
+  value: 71840.0
+  reason: Increase in funding
+- ga_version_id: GA107079-V4
+  ga_id: GA107079
+  publish_date: '2021-04-22'
+  value: null
+  reason: Change to End Date

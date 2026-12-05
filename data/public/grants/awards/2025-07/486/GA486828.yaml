@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486828
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Sector Support and Development
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-06-30'
+  value: 567263.25
+  variation_value: 567263.24
+  recipient_name: Western Sydney Community Forum Incorporated
+  recipient_abn: '15171624226'
+  recipient_suburb: PARRAMATTA
+  recipient_postcode: '2150'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1134526.49
+revisions:
+- ga_version_id: GA486828-V1
+  ga_id: GA486828
+  publish_date: '2026-08-19'
+  value: 567263.24
+  reason: Change to End Date

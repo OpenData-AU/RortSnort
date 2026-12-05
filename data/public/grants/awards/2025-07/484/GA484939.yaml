@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484939
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 441360.2
+  variation_value: -216048.75
+  recipient_name: City of Charles Sturt
+  recipient_abn: '42124960161'
+  recipient_suburb: WOODVILLE
+  recipient_postcode: '5011'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 225311.45
+revisions:
+- ga_version_id: GA484939-V1
+  ga_id: GA484939
+  publish_date: '2026-01-29'
+  value: 9675.72
+  reason: Increase in funding
+- ga_version_id: GA484939-V2
+  ga_id: GA484939
+  publish_date: '2026-06-18'
+  value: -225724.47
+  reason: Decrease in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA173352
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme - Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2021-06-16'
+  publish_date: '2021-06-24'
+  start_date: '2021-06-23'
+  end_date: '2022-07-30'
+  value: 500000.0
+  variation_value: 450000.0
+  recipient_name: THE FLINDERS UNIVERSITY OF SOUTH AUSTRALIA
+  recipient_abn: '65542596200'
+  recipient_suburb: BEDFORD
+  recipient_postcode: '5042'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4101
+  total_value: 950000.0
+revisions:
+- ga_version_id: GA173352-V1
+  ga_id: GA173352
+  publish_date: '2021-07-15'
+  value: 450000.0
+  reason: amend MCV. Incorret amount.
+- ga_version_id: GA173352-V2
+  ga_id: GA173352
+  publish_date: '2022-02-21'
+  value: null
+  reason: Extension of grant term

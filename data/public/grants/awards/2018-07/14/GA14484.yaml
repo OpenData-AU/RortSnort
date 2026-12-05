@@ -1,0 +1,45 @@
+award:
+  ga_id: GA14484
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Psychosocial Support
+  sub_program: Partners in Recovery and Day
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Partners in Recovery and Day to Day Living
+  approval_date: '2018-05-14'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2021-10-31'
+  value: 2436231.6
+  variation_value: 3672248.31
+  recipient_name: Coordinare Limited
+  recipient_abn: '27603799088'
+  recipient_suburb: NORTH WOLLONGONG
+  recipient_postcode: '2519'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6108479.91
+revisions:
+- ga_version_id: GA14484-V1
+  ga_id: GA14484
+  publish_date: '2019-03-29'
+  value: 2526932.47
+  reason: Change to End Date
+- ga_version_id: GA14484-V2
+  ga_id: GA14484
+  publish_date: '2020-08-26'
+  value: 1011585.94
+  reason: Increase in funding
+- ga_version_id: GA14484-V3
+  ga_id: GA14484
+  publish_date: '2020-11-11'
+  value: 133729.9
+  reason: Increase in funding
+- ga_version_id: GA14484-V4
+  ga_id: GA14484
+  publish_date: '2020-12-24'
+  value: null
+  reason: Change to End Date

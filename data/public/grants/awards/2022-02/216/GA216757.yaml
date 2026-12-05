@@ -1,0 +1,36 @@
+award:
+  ga_id: GA216757
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO4791
+  selection_process: Open Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia.
+  approval_date: '2021-11-05'
+  publish_date: '2022-02-03'
+  start_date: '2022-01-18'
+  end_date: '2024-12-31'
+  value: 231000.0
+  variation_value: 462000.0
+  recipient_name: Flinders University
+  recipient_abn: '65542596200'
+  recipient_suburb: BEDFORD PARK
+  recipient_postcode: '5042'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 693000.0
+revisions:
+- ga_version_id: GA216757-V1
+  ga_id: GA216757
+  publish_date: '2022-04-08'
+  value: 462000.0
+  reason: Increase in funding
+- ga_version_id: GA216757-V2
+  ga_id: GA216757
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA315706
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO6260
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2023-05-15'
+  publish_date: '2023-06-26'
+  start_date: '2023-06-22'
+  end_date: '2026-06-30'
+  value: 4994748.0
+  variation_value: 499805.16
+  recipient_name: Murray PHN Limited
+  recipient_abn: '92156423755'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5494553.16
+revisions:
+- ga_version_id: GA315706-V1
+  ga_id: GA315706
+  publish_date: '2024-09-16'
+  value: 499805.16
+  reason: Increase in funding

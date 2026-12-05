@@ -1,0 +1,60 @@
+award:
+  ga_id: GA55508
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 1743567.75
+  variation_value: 888922.1000000001
+  recipient_name: Northern Health
+  recipient_abn: '42986169981'
+  recipient_suburb: EPPING
+  recipient_postcode: '3076'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2632489.85
+revisions:
+- ga_version_id: GA55508-V1
+  ga_id: GA55508
+  publish_date: '2019-11-18'
+  value: 26153.51
+  reason: Increase in funding
+- ga_version_id: GA55508-V2
+  ga_id: GA55508
+  publish_date: '2020-02-25'
+  value: -391714.79
+  reason: Decrease in funding
+- ga_version_id: GA55508-V3
+  ga_id: GA55508
+  publish_date: '2020-04-20'
+  value: 2100517.79
+  reason: Increase in funding
+- ga_version_id: GA55508-V4
+  ga_id: GA55508
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55508-V5
+  ga_id: GA55508
+  publish_date: '2021-01-08'
+  value: -1058580.91
+  reason: Decrease in funding
+- ga_version_id: GA55508-V6
+  ga_id: GA55508
+  publish_date: '2022-04-11'
+  value: 212546.5
+  reason: Increase in funding
+- ga_version_id: GA55508-V7
+  ga_id: GA55508
+  publish_date: '2022-06-28'
+  value: null
+  reason: Change to End Date

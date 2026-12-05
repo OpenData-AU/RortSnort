@@ -1,0 +1,33 @@
+award:
+  ga_id: GA74216
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-04-20'
+  start_date: '2020-04-14'
+  end_date: '2020-06-30'
+  value: 341164.57
+  variation_value: -229206.57
+  recipient_name: Royal Freemasons' Benevolent Institution
+  recipient_abn: '76115117274'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 111958.0
+revisions:
+- ga_version_id: GA74216-V1
+  ga_id: GA74216
+  publish_date: '2020-08-26'
+  value: -229206.57
+  reason: Decrease in funding

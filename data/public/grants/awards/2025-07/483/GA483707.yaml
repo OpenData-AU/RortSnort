@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483707
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 2557723.89
+  variation_value: 92698.41
+  recipient_name: Blackall Range Care Group Limited
+  recipient_abn: '79727336591'
+  recipient_suburb: FLAXTON
+  recipient_postcode: '4560'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2650422.3000000003
+revisions:
+- ga_version_id: GA483707-V1
+  ga_id: GA483707
+  publish_date: '2026-01-29'
+  value: 56071.76
+  reason: Increase in funding
+- ga_version_id: GA483707-V2
+  ga_id: GA483707
+  publish_date: '2026-11-27'
+  value: 36626.65
+  reason: Increase in funding

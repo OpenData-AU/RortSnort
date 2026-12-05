@@ -1,0 +1,32 @@
+award:
+  ga_id: GA508435
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Enroute Scheme
+  sub_program: Enroute Scheme
+  category: Transport
+  go_id: GO6105
+  selection_process: Demand Driven
+  purpose: To provide financial assistance to certain air service operators in respect
+    of the cost of enroute charges imposed by Airservices Australia.
+  approval_date: '2025-09-08'
+  publish_date: '2025-10-07'
+  start_date: '2025-09-18'
+  end_date: '2026-11-30'
+  value: 125000.0
+  variation_value: null
+  recipient_name: Vee H Aviation Pty Ltd
+  recipient_abn: '66008493338'
+  recipient_suburb: FYSHWICK
+  recipient_postcode: '2609'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA508435-V1
+  ga_id: GA508435
+  publish_date: '2026-02-10'
+  value: null
+  reason: Amending End Date to match Agreement

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92311
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 28480.0
+  variation_value: 14560.0
+  recipient_name: Jallarah Homes Incorporated
+  recipient_abn: '13238944953'
+  recipient_suburb: MENINGIE
+  recipient_postcode: '5264'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 43040.0
+revisions:
+- ga_version_id: GA92311-V1
+  ga_id: GA92311
+  publish_date: '2021-02-26'
+  value: 14560.0
+  reason: Increase in funding
+- ga_version_id: GA92311-V2
+  ga_id: GA92311
+  publish_date: '2021-03-09'
+  value: null
+  reason: Change to End Date

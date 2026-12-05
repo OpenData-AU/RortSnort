@@ -1,0 +1,32 @@
+award:
+  ga_id: GA247175
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC CSA Care Finder
+  sub_program: Royal Commission Connecting Senior Australians to Aged Care Services
+    - Care Finder
+  category: Aged Care
+  go_id: GO7205
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Connecting Senior Australians to Aged Care Services -
+    Care Finder
+  approval_date: '2021-11-01'
+  publish_date: '2022-06-14'
+  start_date: '2022-06-09'
+  end_date: '2025-06-30'
+  value: 3620861.19
+  variation_value: 5795817.69
+  recipient_name: FirstHealth Limited
+  recipient_abn: '15111520168'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9416678.88
+revisions:
+- ga_version_id: GA247175-V1
+  ga_id: GA247175
+  publish_date: '2025-05-20'
+  value: 5795817.69
+  reason: Change to End Date

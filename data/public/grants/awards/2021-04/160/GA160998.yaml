@@ -1,0 +1,54 @@
+award:
+  ga_id: GA160998
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: Precision Public Health in Australia through Integrated Pathogen Genomics
+    (PPHAGE)
+  category: Medical Research
+  go_id: GO2481
+  selection_process: Open Competitive
+  purpose: The PPHAGE multidisciplinary team will deliver a large scale integrated
+    public health pathogen genomics research program, to demonstrate utility, cost-effectiveness,
+    and capacity for translation of genomics into public health nationally. The program
+    will deploy a national genomic platform (AusTrakka), for consistent analysis and
+    reporting, and working with health departments and public health laboratories,
+    will implement national genomics based responses to major infectious disease,
+    focussing on respiratory and vaccine preventable diseases, foodborne diseases,
+    sexually transmitted infections and antimicrobial resistance. Evaluation programs
+    will determine cost-effectiveness and public health utility of PPHAGE.
+  approval_date: '2020-10-01'
+  publish_date: '2021-04-20'
+  start_date: '2021-03-31'
+  end_date: '2024-06-30'
+  value: 9999499.0
+  variation_value: null
+  recipient_name: University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: University of Melbourne
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA160998-V1
+  ga_id: GA160998
+  publish_date: '2021-05-27'
+  value: null
+  reason: Correction to grant details
+- ga_version_id: GA160998-V2
+  ga_id: GA160998
+  publish_date: '2022-11-09'
+  value: null
+  reason: Extending end date
+- ga_version_id: GA160998-V3
+  ga_id: GA160998
+  publish_date: '2026-03-17'
+  value: null
+  reason: Extending end date
+- ga_version_id: GA160998-V4
+  ga_id: GA160998
+  publish_date: '2026-05-01'
+  value: null
+  reason: Updating end date

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA9432
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2018-05-04'
+  publish_date: '2018-07-13'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 387458.3
+  variation_value: null
+  recipient_name: Smile A Mile Fun Bus and Toy Library Inc
+  recipient_abn: '39224475764'
+  recipient_suburb: BEES CREEK
+  recipient_postcode: 0836
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA9432-V1
+  ga_id: GA9432
+  publish_date: '2018-11-07'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA9432-V2
+  ga_id: GA9432
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA9432-V3
+  ga_id: GA9432
+  publish_date: '2020-11-10'
+  value: null
+  reason: Increase in funding

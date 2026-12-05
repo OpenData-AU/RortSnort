@@ -1,0 +1,48 @@
+award:
+  ga_id: GA96342
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 2160.9
+  variation_value: 3121.3
+  recipient_name: Carrington Primary School Council
+  recipient_abn: '18653203184'
+  recipient_suburb: Knoxfield
+  recipient_postcode: '3180'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3180
+  total_value: 5282.200000000001
+revisions:
+- ga_version_id: GA96342-V1
+  ga_id: GA96342
+  publish_date: '2020-08-20'
+  value: 1152.48
+  reason: Additional Viability Support Payment
+- ga_version_id: GA96342-V2
+  ga_id: GA96342
+  publish_date: '2020-09-01'
+  value: 288.12
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA96342-V3
+  ga_id: GA96342
+  publish_date: '2020-09-29'
+  value: 384.16
+  reason: Two Week Extension Victoria
+- ga_version_id: GA96342-V4
+  ga_id: GA96342
+  publish_date: '2020-10-16'
+  value: 1296.54
+  reason: OSHC Extension

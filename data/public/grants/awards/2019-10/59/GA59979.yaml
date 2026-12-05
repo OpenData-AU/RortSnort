@@ -1,0 +1,50 @@
+award:
+  ga_id: GA59979
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-25'
+  start_date: '2019-10-16'
+  end_date: '2020-06-30'
+  value: 231000.0
+  variation_value: 117232.49999999997
+  recipient_name: Matthew Flinders Home Incorporated
+  recipient_abn: '65803896330'
+  recipient_suburb: PORT LINCOLN
+  recipient_postcode: '5606'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 348232.5
+revisions:
+- ga_version_id: GA59979-V1
+  ga_id: GA59979
+  publish_date: '2020-04-20'
+  value: 472915.91
+  reason: Increase in funding
+- ga_version_id: GA59979-V2
+  ga_id: GA59979
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA59979-V3
+  ga_id: GA59979
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA59979-V4
+  ga_id: GA59979
+  publish_date: '2020-11-11'
+  value: -355684.51
+  reason: Decrease in funding
+- ga_version_id: GA59979-V5
+  ga_id: GA59979
+  publish_date: '2020-12-18'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,58 @@
+award:
+  ga_id: GA161650
+  uuid: null
+  agency: Department of Education
+  program: STEM - Lets Count
+  sub_program: STEM - Let's Count
+  category: Primary and Secondary Schools
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Student Support Program seeks to improve outcomes for students, particularly
+    for vulnerable and disadvantaged school students and their families including
+    those in regional and remote areas who have been disproportionately impacted by
+    COVID.
+  approval_date: '2021-02-12'
+  publish_date: '2021-04-27'
+  start_date: '2021-04-22'
+  end_date: '2024-06-30'
+  value: 4532000.0
+  variation_value: 4856647.48
+  recipient_name: The Smith Family
+  recipient_abn: '28000030179'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9388647.48
+revisions:
+- ga_version_id: GA161650-V1
+  ga_id: GA161650
+  publish_date: '2024-06-14'
+  value: 1094635.19
+  reason: Change to End Date
+- ga_version_id: GA161650-V2
+  ga_id: GA161650
+  publish_date: '2025-04-09'
+  value: 1455000.0
+  reason: Additional funding announced in the 2025-26 budget for program extension
+- ga_version_id: GA161650-V3
+  ga_id: GA161650
+  publish_date: '2025-10-03'
+  value: -943487.71
+  reason: Decrease in funding
+- ga_version_id: GA161650-V4
+  ga_id: GA161650
+  publish_date: '2025-10-07'
+  value: 1600500.0
+  reason: Previous grant variation reduction incorrect. GST also added.
+- ga_version_id: GA161650-V5
+  ga_id: GA161650
+  publish_date: '2026-08-03'
+  value: 1650000.0
+  reason: Extension of grant agreement as announced in 2026-27 Budget
+- ga_version_id: GA161650-V6
+  ga_id: GA161650
+  publish_date: '2026-08-03'
+  value: null
+  reason: Extension of grant agreement as announced in 2026-27 Budget

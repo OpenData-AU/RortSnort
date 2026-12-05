@@ -1,0 +1,55 @@
+award:
+  ga_id: GA203775
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-09-27'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-29'
+  end_date: '2022-12-31'
+  value: 1164474.91
+  variation_value: 637746.41
+  recipient_name: North West Support Services Inc.
+  recipient_abn: '57559571582'
+  recipient_suburb: WYNYARD
+  recipient_postcode: '7325'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1802221.3199999998
+revisions:
+- ga_version_id: GA203775-V1
+  ga_id: GA203775
+  publish_date: '2022-05-24'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA203775-V2
+  ga_id: GA203775
+  publish_date: '2022-08-04'
+  value: 15081.69
+  reason: Increase in funding
+- ga_version_id: GA203775-V3
+  ga_id: GA203775
+  publish_date: '2022-12-07'
+  value: 929213.72
+  reason: Increase in funding
+- ga_version_id: GA203775-V4
+  ga_id: GA203775
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203775-V5
+  ga_id: GA203775
+  publish_date: '2023-02-10'
+  value: -316287.98
+  reason: Decrease in funding
+- ga_version_id: GA203775-V6
+  ga_id: GA203775
+  publish_date: '2023-07-31'
+  value: 9738.98
+  reason: Increase in funding

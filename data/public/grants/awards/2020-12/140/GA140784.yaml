@@ -1,0 +1,47 @@
+award:
+  ga_id: GA140784
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2020-07-01'
+  publish_date: '2020-12-07'
+  start_date: '2020-12-04'
+  end_date: '2021-06-30'
+  value: 23354.09
+  variation_value: 11522.15
+  recipient_name: Minda Incorporated
+  recipient_abn: '37020000711'
+  recipient_suburb: NORTH BRIGHTON
+  recipient_postcode: '5048'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 34876.24
+revisions:
+- ga_version_id: GA140784-V1
+  ga_id: GA140784
+  publish_date: '2021-04-01'
+  value: 4411.18
+  reason: Increase in funding
+- ga_version_id: GA140784-V2
+  ga_id: GA140784
+  publish_date: '2021-06-16'
+  value: 2519.44
+  reason: Increase in funding
+- ga_version_id: GA140784-V3
+  ga_id: GA140784
+  publish_date: '2021-07-19'
+  value: 4591.53
+  reason: Increase in funding
+- ga_version_id: GA140784-V4
+  ga_id: GA140784
+  publish_date: '2021-07-30'
+  value: null
+  reason: Change to End Date

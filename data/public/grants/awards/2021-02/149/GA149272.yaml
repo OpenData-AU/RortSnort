@@ -1,0 +1,42 @@
+award:
+  ga_id: GA149272
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: National Women's Alliances
+  sub_program: National Women's Alliance - Australian Women Against Violence Alliance
+    (AWAVA)
+  category: Women
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The purpose of the Grant is to support the formation and maintenance of
+    the Australian Woman Against Violence (AWAVA), National Women's Alliance.
+  approval_date: '2017-09-11'
+  publish_date: '2021-02-08'
+  start_date: '2017-10-01'
+  end_date: '2020-06-30'
+  value: 866641.6
+  variation_value: 359811.43
+  recipient_name: WESNET (Women's Services Network)
+  recipient_abn: '16068548631'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3500'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1226453.03
+revisions:
+- ga_version_id: GA149272-V1
+  ga_id: GA149272
+  publish_date: '2021-02-12'
+  value: 359811.43
+  reason: Increase In Funding
+- ga_version_id: GA149272-V2
+  ga_id: GA149272
+  publish_date: '2021-02-22'
+  value: 60658.4
+  reason: Correction to Funding Value
+- ga_version_id: GA149272-V3
+  ga_id: GA149272
+  publish_date: '2021-03-03'
+  value: -60658.4
+  reason: Correction to Funding Value

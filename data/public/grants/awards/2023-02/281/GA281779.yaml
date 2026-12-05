@@ -1,0 +1,43 @@
+award:
+  ga_id: GA281779
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Harnessing Business Insights from Unstructured Customer Data
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: Resulting from customers’ widespread uptake of online channels to buy and
+    communicate has been a surge in online reviews and social media posts. This textual
+    information offers a viable alternative to surveys that Australian businesses
+    currently conduct to obtain customer insights. However, these reviews are unstructured
+    and require substantial pre-processing to extract underlying customer perceptions.
+    Therefore, this project aims to develop a novel machine learning approach to quantify
+    the business-relevant information contained in textual information shared by customers
+    online. This alternative approach will provide significant cost-saving benefits
+    for a range of Australian companies, such as retailers, hotels, airlines and restaurants.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 309220.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA281779-V1
+  ga_id: GA281779
+  publish_date: '2024-06-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281779-V2
+  ga_id: GA281779
+  publish_date: '2025-12-16'
+  value: null
+  reason: Variation to Grant

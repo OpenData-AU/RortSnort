@@ -1,0 +1,40 @@
+award:
+  ga_id: GA299698
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO6043
+  selection_process: Closed Non-Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2023-03-10'
+  publish_date: '2023-05-08'
+  start_date: '2023-05-04'
+  end_date: '2026-06-01'
+  value: 12760000.0
+  variation_value: 5057379.8
+  recipient_name: Danila Dilba Biluru Butji Binnilutlum Health Service Limited
+  recipient_abn: '57024747460'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17817379.8
+revisions:
+- ga_version_id: GA299698-V1
+  ga_id: GA299698
+  publish_date: '2023-08-01'
+  value: 220000.0
+  reason: Increase in funding
+- ga_version_id: GA299698-V2
+  ga_id: GA299698
+  publish_date: '2024-09-20'
+  value: 987379.8
+  reason: Increase in funding
+- ga_version_id: GA299698-V3
+  ga_id: GA299698
+  publish_date: '2026-05-14'
+  value: 3850000.0
+  reason: Change to End Date

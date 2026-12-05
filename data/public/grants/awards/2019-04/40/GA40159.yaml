@@ -1,0 +1,33 @@
+award:
+  ga_id: GA40159
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2019-04-18'
+  start_date: '2019-04-01'
+  end_date: '2020-06-30'
+  value: 91073.44
+  variation_value: 1092.89
+  recipient_name: Aurous Ltd
+  recipient_abn: '43627072815'
+  recipient_suburb: NUNDAH
+  recipient_postcode: '4012'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 92166.33
+revisions:
+- ga_version_id: GA40159-V1
+  ga_id: GA40159
+  publish_date: '2019-11-18'
+  value: 1092.89
+  reason: Increase in funding

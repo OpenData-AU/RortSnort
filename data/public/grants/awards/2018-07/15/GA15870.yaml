@@ -1,0 +1,38 @@
+award:
+  ga_id: GA15870
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 568795.26
+  variation_value: -133634.9
+  recipient_name: North Ryde Community Aid & Information Centre Inc
+  recipient_abn: '70919772959'
+  recipient_suburb: NORTH RYDE
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 435160.36
+revisions:
+- ga_version_id: GA15870-V1
+  ga_id: GA15870
+  publish_date: '2019-05-13'
+  value: 8531.93
+  reason: Increase in funding
+- ga_version_id: GA15870-V2
+  ga_id: GA15870
+  publish_date: '2020-08-26'
+  value: -142166.83
+  reason: Decrease in funding

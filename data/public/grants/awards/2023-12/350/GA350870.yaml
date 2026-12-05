@@ -1,0 +1,44 @@
+award:
+  ga_id: GA350870
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Privacy-Aware and Personalised Explanation Overlays for Recommender
+    Systems
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: AI-powered recommender systems provide recommendations for daily lives,
+    but they need to be legally interpretable and explainable.  This project aims
+    to transform existing black-box recommender models into transparent and trustworthy
+    decision-support systems. The resulting tools will offer granular, explorable
+    rationales for the recommendations in real time, creating greater public confidence
+    while advancing the field. The expected outcomes include graph embedding methods
+    for capturing real-world relationships in all their messiness and complexity.
+    The anticipated contributions include impartial and accountable recommender models
+    that are resistant to adversarial attacks and that slow the spread of misinformation.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 376482.0
+  variation_value: null
+  recipient_name: Griffith University
+  recipient_abn: '78106094461'
+  recipient_suburb: SOUTHPORT
+  recipient_postcode: '4215'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4215
+  total_value: null
+revisions:
+- ga_version_id: GA350870-V1
+  ga_id: GA350870
+  publish_date: '2025-03-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA350870-V2
+  ga_id: GA350870
+  publish_date: '2026-06-23'
+  value: null
+  reason: Variation to Grant

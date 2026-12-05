@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494020
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Hoarding and squalor assistance
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 39018.54
+  variation_value: 1414.1399999999999
+  recipient_name: Gunnedah Shire Council
+  recipient_abn: '80183655793'
+  recipient_suburb: GUNNEDAH
+  recipient_postcode: '2380'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 40432.68
+revisions:
+- ga_version_id: GA494020-V1
+  ga_id: GA494020
+  publish_date: '2026-01-29'
+  value: 855.39
+  reason: Increase in funding
+- ga_version_id: GA494020-V2
+  ga_id: GA494020
+  publish_date: '2026-11-27'
+  value: 558.75
+  reason: Increase in funding

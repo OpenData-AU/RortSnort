@@ -1,0 +1,30 @@
+award:
+  ga_id: GA56234
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Continuity of Support
+  sub_program: Continuity of Support
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Continuity of Support
+  approval_date: '2019-03-20'
+  publish_date: '2019-07-18'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 6156800.46
+  variation_value: 106458.52
+  recipient_name: South Eastern Melbourne Primary Health Network Ltd.
+  recipient_abn: '65603858751'
+  recipient_suburb: HEATHERTON
+  recipient_postcode: '3202'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6263258.9799999995
+revisions:
+- ga_version_id: GA56234-V1
+  ga_id: GA56234
+  publish_date: '2020-11-09'
+  value: 106458.52
+  reason: Increase in funding

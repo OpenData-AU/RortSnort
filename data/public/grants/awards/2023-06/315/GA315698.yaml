@@ -1,0 +1,35 @@
+award:
+  ga_id: GA315698
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Aged Care Struct Adjustment Strategy
+  sub_program: Royal Commission - Aged Care Structural Adjustment Strategy
+  category: Aged Care
+  go_id: GO5420
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Response
+  approval_date: '2023-06-16'
+  publish_date: '2023-06-26'
+  start_date: '2023-06-23'
+  end_date: '2023-12-31'
+  value: 12596452.0
+  variation_value: -6821568.32
+  recipient_name: Lyndoch Living Limited
+  recipient_abn: '26066985408'
+  recipient_suburb: WARRNAMBOOL
+  recipient_postcode: '3280'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5774883.68
+revisions:
+- ga_version_id: GA315698-V1
+  ga_id: GA315698
+  publish_date: '2024-01-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA315698-V2
+  ga_id: GA315698
+  publish_date: '2024-09-15'
+  value: -6821568.32
+  reason: Decrease in funding

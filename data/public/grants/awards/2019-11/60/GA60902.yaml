@@ -1,0 +1,51 @@
+award:
+  ga_id: GA60902
+  uuid: null
+  agency: Department of Social Services
+  program: Disability Royal Commission counselling and referral services
+  sub_program: Disability Royal Commission counselling and referral services
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Royal Commission into Violence Abuse Neglect and Exploitation of People
+    with Disability - counselling and referral services
+  approval_date: '2019-10-23'
+  publish_date: '2019-11-15'
+  start_date: '2019-11-12'
+  end_date: '2022-06-30'
+  value: 2864129.4
+  variation_value: 2908664.61
+  recipient_name: Relationships Australia South Australia Limited
+  recipient_abn: '19119188500'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5772794.01
+revisions:
+- ga_version_id: GA60902-V1
+  ga_id: GA60902
+  publish_date: '2022-03-02'
+  value: 2736800.0
+  reason: Increase in funding
+- ga_version_id: GA60902-V2
+  ga_id: GA60902
+  publish_date: '2022-03-21'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA60902-V3
+  ga_id: GA60902
+  publish_date: '2022-05-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60902-V4
+  ga_id: GA60902
+  publish_date: '2023-02-23'
+  value: 105569.32
+  reason: Increase in funding
+- ga_version_id: GA60902-V5
+  ga_id: GA60902
+  publish_date: '2023-10-17'
+  value: 66295.29
+  reason: Increase in funding

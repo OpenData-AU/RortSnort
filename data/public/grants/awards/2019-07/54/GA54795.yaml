@@ -1,0 +1,32 @@
+award:
+  ga_id: GA54795
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Maternity Peer Support
+  sub_program: Maternity Peer Support - Post Natal Depression Peer Support
+  category: Mental Health
+  go_id: GO1770
+  selection_process: Closed Non-Competitive
+  purpose: The Australian Government supports specialist organisations to provide
+    telephone-based peer support for women experiencing post or antenatal depression,
+    or grief following the loss of a baby.
+  approval_date: '2019-07-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 1458598.9
+  variation_value: 729299.45
+  recipient_name: PANDA - Perinatal Anxiety & Depression Australia Inc
+  recipient_abn: '64063647374'
+  recipient_suburb: NORTH FITZROY
+  recipient_postcode: '3068'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2187898.3499999996
+revisions:
+- ga_version_id: GA54795-V1
+  ga_id: GA54795
+  publish_date: '2020-08-26'
+  value: 729299.45
+  reason: Change to End Date

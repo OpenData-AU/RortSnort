@@ -1,0 +1,30 @@
+award:
+  ga_id: GA385982
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Prostate Cancer Nurses
+  sub_program: Prostate Cancer Nurses
+  category: Cancer
+  go_id: GO6800
+  selection_process: Closed Non-Competitive
+  purpose: Prostate Cancer Nurses
+  approval_date: '2024-04-29'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2027-06-30'
+  value: 30104701.0
+  variation_value: 2998600.0
+  recipient_name: Prostate Cancer Foundation of Australia Limited
+  recipient_abn: null
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33103301.0
+revisions:
+- ga_version_id: GA385982-V1
+  ga_id: GA385982
+  publish_date: '2025-06-11'
+  value: 2998600.0
+  reason: Increase in funding

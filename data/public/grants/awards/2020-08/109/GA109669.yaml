@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109669
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 13920.0
+  variation_value: 7320.0
+  recipient_name: Burdekin Community Association Inc.
+  recipient_abn: '97257970913'
+  recipient_suburb: AYR
+  recipient_postcode: '4807'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 21240.0
+revisions:
+- ga_version_id: GA109669-V1
+  ga_id: GA109669
+  publish_date: '2020-09-21'
+  value: -720.0
+  reason: Decrease in funding
+- ga_version_id: GA109669-V2
+  ga_id: GA109669
+  publish_date: '2021-02-26'
+  value: 8040.0
+  reason: Increase in funding
+- ga_version_id: GA109669-V3
+  ga_id: GA109669
+  publish_date: '2021-03-12'
+  value: null
+  reason: Change to End Date

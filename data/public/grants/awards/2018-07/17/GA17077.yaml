@@ -1,0 +1,37 @@
+award:
+  ga_id: GA17077
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-07-06'
+  publish_date: '2018-07-30'
+  start_date: '2018-07-20'
+  end_date: '2019-08-31'
+  value: 55000.0
+  variation_value: 5000.0
+  recipient_name: MONASH UNIVERSITY
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3052
+  total_value: 60000.0
+revisions:
+- ga_version_id: GA17077-V1
+  ga_id: GA17077
+  publish_date: '2019-01-23'
+  value: 5000.0
+  reason: Amend value to exclude GST
+- ga_version_id: GA17077-V2
+  ga_id: GA17077
+  publish_date: '2019-06-04'
+  value: null
+  reason: Extend end date

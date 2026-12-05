@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32129
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 385000.0
+  variation_value: 438549.29
+  recipient_name: Central Bayside Community Health Services Limited
+  recipient_abn: '50362120798'
+  recipient_suburb: PARKDALE
+  recipient_postcode: '3195'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 823549.29
+revisions:
+- ga_version_id: GA32129-V1
+  ga_id: GA32129
+  publish_date: '2020-08-26'
+  value: 77000.0
+  reason: Increase in funding
+- ga_version_id: GA32129-V2
+  ga_id: GA32129
+  publish_date: '2021-04-12'
+  value: 161667.58
+  reason: Increase in funding
+- ga_version_id: GA32129-V3
+  ga_id: GA32129
+  publish_date: '2021-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32129-V4
+  ga_id: GA32129
+  publish_date: '2022-05-04'
+  value: 192500.0
+  reason: Increase in funding
+- ga_version_id: GA32129-V5
+  ga_id: GA32129
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32129-V6
+  ga_id: GA32129
+  publish_date: '2023-06-30'
+  value: 7381.71
+  reason: Increase in funding

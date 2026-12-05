@@ -1,0 +1,38 @@
+award:
+  ga_id: GA396698
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Understanding and Defeating Leakage Attacks Against Encrypted Databases
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6492
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to conduct a systematic investigation on leakage exploitation
+    and corresponding mitigations for encrypted databases. Encrypted databases allow
+    users to make confidential queries over encrypted data. Despite fruitful progress
+    on improved efficiency and functionality, they face obstacles in leakage exploitation
+    during deployment. This project expects to formally understand those obstacles
+    and lay a foundation for designing mitigations. Expected outcomes will push forward
+    the widespread adoption of encrypted databases in the real world, and will bring
+    significant benefits for Australia, such as promoting data analytics in a privacy-preserving
+    fashion and delivering new initiatives for cybersecurity-centric IT infrastructures.
+  approval_date: '2024-09-06'
+  publish_date: '2024-09-17'
+  start_date: '2024-09-06'
+  end_date: '2028-06-30'
+  value: 1066792.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA396698-V1
+  ga_id: GA396698
+  publish_date: '2025-07-02'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA414905
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Preventing Preterm Birth
+  sub_program: Preventing Preterm Birth
+  category: Reproductive Health
+  go_id: GO7122
+  selection_process: Targeted or Restricted Competitive
+  purpose: Preventing Preterm Birth
+  approval_date: '2024-10-16'
+  publish_date: '2025-02-03'
+  start_date: '2025-02-01'
+  end_date: '2026-06-30'
+  value: 5861900.0
+  variation_value: 7473400.0
+  recipient_name: Women's Hospitals Australasia Incorporated
+  recipient_abn: '50065080239'
+  recipient_suburb: MITCHELL
+  recipient_postcode: '2911'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13335300.0
+revisions:
+- ga_version_id: GA414905-V1
+  ga_id: GA414905
+  publish_date: '2026-06-18'
+  value: 7473400.0
+  reason: Change to End Date

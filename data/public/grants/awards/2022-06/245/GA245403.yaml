@@ -1,0 +1,50 @@
+award:
+  ga_id: GA245403
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Mainstream - AOD Treatment
+  sub_program: PHN AOD Transition Funding
+  category: Addiction and Substance Abuse
+  go_id: GO5364
+  selection_process: Closed Non-Competitive
+  purpose: PHN AOD Mainstream - AOD Treatment
+  approval_date: '2022-03-08'
+  publish_date: '2022-06-09'
+  start_date: '2022-06-06'
+  end_date: '2023-06-30'
+  value: 35855.16
+  variation_value: 74183.90000000001
+  recipient_name: Gippsland Health Network Limited
+  recipient_abn: '52155514702'
+  recipient_suburb: TRARALGON
+  recipient_postcode: '3844'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 110039.06000000001
+revisions:
+- ga_version_id: GA245403-V1
+  ga_id: GA245403
+  publish_date: '2023-12-13'
+  value: 17927.58
+  reason: Change to End Date
+- ga_version_id: GA245403-V2
+  ga_id: GA245403
+  publish_date: '2024-03-28'
+  value: 17927.58
+  reason: Increase in funding
+- ga_version_id: GA245403-V3
+  ga_id: GA245403
+  publish_date: '2024-05-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA245403-V4
+  ga_id: GA245403
+  publish_date: '2025-06-18'
+  value: 18937.13
+  reason: Change to End Date
+- ga_version_id: GA245403-V5
+  ga_id: GA245403
+  publish_date: '2026-06-25'
+  value: 19391.61
+  reason: Change to End Date

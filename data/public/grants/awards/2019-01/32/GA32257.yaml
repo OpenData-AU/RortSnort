@@ -1,0 +1,41 @@
+award:
+  ga_id: GA32257
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian General Practice Training Program (AGPTP)
+  sub_program: Australian General Practice Training Program (AGPTP)
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: A postgraduate vocational training program for registrars wanting to pursue
+    a career in General Practice in Australia.
+  approval_date: '2018-06-19'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 171019084.57
+  variation_value: -3932752.94
+  recipient_name: GP Synergy Limited
+  recipient_abn: '62099141689'
+  recipient_suburb: CHIPPENDALE
+  recipient_postcode: '2008'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 167086331.63
+revisions:
+- ga_version_id: GA32257-V1
+  ga_id: GA32257
+  publish_date: '2019-08-29'
+  value: -921790.1
+  reason: Decrease in funding
+- ga_version_id: GA32257-V2
+  ga_id: GA32257
+  publish_date: '2020-08-26'
+  value: -315983.02
+  reason: Decrease in funding
+- ga_version_id: GA32257-V3
+  ga_id: GA32257
+  publish_date: '2020-12-09'
+  value: -2694979.82
+  reason: Decrease in funding

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA74241
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Behaviour/Specialist Intervention
+  sub_program: Behaviour/Specialist Intervention
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These include the range of services relating to supporting people with
+    challenging behaviours and include intensive intervention support, training and
+    education in positive behaviour support and consultancy services for other professionals.
+  approval_date: '2019-07-01'
+  publish_date: '2020-04-20'
+  start_date: '2020-04-14'
+  end_date: '2020-06-30'
+  value: 29576.59
+  variation_value: 35437.34
+  recipient_name: Community Accommodation and Respite Agency Incorporated
+  recipient_abn: '22813645129'
+  recipient_suburb: HINDMARSH
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 65013.92999999999
+revisions:
+- ga_version_id: GA74241-V1
+  ga_id: GA74241
+  publish_date: '2020-04-29'
+  value: 30316.0
+  reason: Increase in funding
+- ga_version_id: GA74241-V2
+  ga_id: GA74241
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA74241-V3
+  ga_id: GA74241
+  publish_date: '2020-10-21'
+  value: 5121.34
+  reason: Increase in funding

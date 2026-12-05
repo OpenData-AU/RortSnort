@@ -1,0 +1,40 @@
+award:
+  ga_id: GA256522
+  uuid: null
+  agency: Department of Social Services
+  program: 4AP1 Community led prevention
+  sub_program: 4AP1 Community led prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community led prevention
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 250415.2
+  variation_value: 307856.7
+  recipient_name: Women's Health East Inc.
+  recipient_abn: '72895788372'
+  recipient_suburb: DONCASTER EAST
+  recipient_postcode: '3109'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 558271.9
+revisions:
+- ga_version_id: GA256522-V1
+  ga_id: GA256522
+  publish_date: '2023-02-10'
+  value: 24649.62
+  reason: Increase in funding
+- ga_version_id: GA256522-V2
+  ga_id: GA256522
+  publish_date: '2023-06-09'
+  value: 250416.1
+  reason: Change to End Date
+- ga_version_id: GA256522-V3
+  ga_id: GA256522
+  publish_date: '2023-10-12'
+  value: 32790.98
+  reason: Increase in funding

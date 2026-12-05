@@ -1,0 +1,108 @@
+award:
+  ga_id: GA53585
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 321765.25
+  variation_value: 4038529.47
+  recipient_name: Care Connect Limited
+  recipient_abn: '23094121810'
+  recipient_suburb: ABBOTSFORD
+  recipient_postcode: '3067'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4360294.720000001
+revisions:
+- ga_version_id: GA53585-V1
+  ga_id: GA53585
+  publish_date: '2019-11-18'
+  value: 4826.48
+  reason: Increase in funding
+- ga_version_id: GA53585-V10
+  ga_id: GA53585
+  publish_date: '2022-04-11'
+  value: 1166923.8
+  reason: Increase in funding
+- ga_version_id: GA53585-V11
+  ga_id: GA53585
+  publish_date: '2022-05-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53585-V12
+  ga_id: GA53585
+  publish_date: '2023-03-27'
+  value: 290984.61
+  reason: Increase in funding
+- ga_version_id: GA53585-V13
+  ga_id: GA53585
+  publish_date: '2023-05-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53585-V14
+  ga_id: GA53585
+  publish_date: '2023-10-20'
+  value: 120035.3
+  reason: Increase in funding
+- ga_version_id: GA53585-V15
+  ga_id: GA53585
+  publish_date: '2024-06-21'
+  value: 590388.45
+  reason: Increase in funding
+- ga_version_id: GA53585-V16
+  ga_id: GA53585
+  publish_date: '2024-09-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53585-V2
+  ga_id: GA53585
+  publish_date: '2020-04-20'
+  value: 668616.54
+  reason: Increase in funding
+- ga_version_id: GA53585-V3
+  ga_id: GA53585
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53585-V4
+  ga_id: GA53585
+  publish_date: '2020-11-09'
+  value: 2.2
+  reason: Increase in funding
+- ga_version_id: GA53585-V5
+  ga_id: GA53585
+  publish_date: '2020-11-11'
+  value: 1196752.09
+  reason: Increase in funding
+- ga_version_id: GA53585-V6
+  ga_id: GA53585
+  publish_date: '2020-11-27'
+  value: -549946.93
+  reason: Decrease in funding
+- ga_version_id: GA53585-V7
+  ga_id: GA53585
+  publish_date: '2020-12-02'
+  value: 549946.93
+  reason: Increase in funding
+- ga_version_id: GA53585-V8
+  ga_id: GA53585
+  publish_date: '2021-03-12'
+  value: -1196754.29
+  reason: Decrease in funding
+- ga_version_id: GA53585-V9
+  ga_id: GA53585
+  publish_date: '2021-04-09'
+  value: 1196754.29
+  reason: Increase in funding

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA413078
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-01-08'
+  publish_date: '2025-01-17'
+  start_date: '2025-01-14'
+  end_date: '2026-11-30'
+  value: 292958.22
+  variation_value: 212000.0
+  recipient_name: Green Leaves Early Learning Woodcroft
+  recipient_abn: '88649816651'
+  recipient_suburb: Murarrie
+  recipient_postcode: '4172'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 504958.22
+revisions:
+- ga_version_id: GA413078-V1
+  ga_id: GA413078
+  publish_date: '2026-02-10'
+  value: 201041.78
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA413078-V2
+  ga_id: GA413078
+  publish_date: '2026-03-03'
+  value: 10958.22
+  reason: Updates made to max cap

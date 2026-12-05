@@ -1,0 +1,33 @@
+award:
+  ga_id: GA590188
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Smart Farms Small Grants
+  sub_program: Smart Farms Small Grants
+  category: Farming
+  go_id: GO4255
+  selection_process: One-off/Ad hoc
+  purpose: Smart Farms Small Grants is an open, competitive grants to fund short-term
+    projects to support farming communities to increase awareness, knowledge, skills
+    and capacity to adopt best management practices.
+  approval_date: '2021-02-01'
+  publish_date: '2026-10-20'
+  start_date: '2021-10-06'
+  end_date: '2022-11-01'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Bioresed Pty Ltd
+  recipient_abn: '71653078801'
+  recipient_suburb: MOUNT SAMSON
+  recipient_postcode: '4520'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590188-V1
+  ga_id: GA590188
+  publish_date: '2026-10-20'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA163692.

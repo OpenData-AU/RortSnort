@@ -1,0 +1,48 @@
+award:
+  ga_id: GA71725
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-02-25'
+  start_date: '2020-02-21'
+  end_date: '2020-06-30'
+  value: 42350.0
+  variation_value: 131073.0
+  recipient_name: Dementia Venture Pty Ltd
+  recipient_abn: '38605090122'
+  recipient_suburb: BOORAGOON
+  recipient_postcode: '6154'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 173423.0
+revisions:
+- ga_version_id: GA71725-V1
+  ga_id: GA71725
+  publish_date: '2020-05-07'
+  value: 86701.25
+  reason: Increase in funding
+- ga_version_id: GA71725-V2
+  ga_id: GA71725
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71725-V3
+  ga_id: GA71725
+  publish_date: '2022-03-11'
+  value: 44371.75
+  reason: Increase in funding
+- ga_version_id: GA71725-V4
+  ga_id: GA71725
+  publish_date: '2022-05-18'
+  value: null
+  reason: Change to End Date

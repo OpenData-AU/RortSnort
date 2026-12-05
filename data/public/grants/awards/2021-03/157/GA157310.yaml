@@ -1,0 +1,40 @@
+award:
+  ga_id: GA157310
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Care - Expansion Round
+  sub_program: Primary Health Care - Expansion Round
+  category: Indigenous Health
+  go_id: GO4166
+  selection_process: Targeted or Restricted Competitive
+  purpose: Primary Health Care - Expansion Round
+  approval_date: '2020-12-24'
+  publish_date: '2021-03-24'
+  start_date: '2021-03-23'
+  end_date: '2023-06-30'
+  value: 3270114.1
+  variation_value: 70289.4
+  recipient_name: The Victorian Aboriginal Health Service Co-operative Limited
+  recipient_abn: '51825578859'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3340403.5
+revisions:
+- ga_version_id: GA157310-V1
+  ga_id: GA157310
+  publish_date: '2021-11-09'
+  value: 33724.83
+  reason: Increase in funding
+- ga_version_id: GA157310-V2
+  ga_id: GA157310
+  publish_date: '2023-01-06'
+  value: 36564.57
+  reason: Increase in funding
+- ga_version_id: GA157310-V3
+  ga_id: GA157310
+  publish_date: '2023-07-04'
+  value: null
+  reason: Decrease in funding

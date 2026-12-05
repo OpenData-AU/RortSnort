@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493729
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-09'
+  end_date: '2027-07-31'
+  value: 99250.06
+  variation_value: 3597.09
+  recipient_name: Gold Coast Hospital and Health Service
+  recipient_abn: '82616992416'
+  recipient_suburb: SOUTHPORT
+  recipient_postcode: '4215'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 102847.15
+revisions:
+- ga_version_id: GA493729-V1
+  ga_id: GA493729
+  publish_date: '2026-01-29'
+  value: 2175.82
+  reason: Increase in funding
+- ga_version_id: GA493729-V2
+  ga_id: GA493729
+  publish_date: '2026-11-27'
+  value: 1421.27
+  reason: Increase in funding

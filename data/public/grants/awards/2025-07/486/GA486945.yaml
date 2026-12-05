@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486945
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 456241.37
+  variation_value: 16535.34
+  recipient_name: Starcode Pty Ltd
+  recipient_abn: '25117164315'
+  recipient_suburb: OSBORNE PARK
+  recipient_postcode: '6017'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 472776.71
+revisions:
+- ga_version_id: GA486945-V1
+  ga_id: GA486945
+  publish_date: '2026-02-04'
+  value: 10001.96
+  reason: Increase in funding
+- ga_version_id: GA486945-V2
+  ga_id: GA486945
+  publish_date: '2026-11-27'
+  value: 6533.38
+  reason: Increase in funding

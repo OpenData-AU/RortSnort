@@ -1,0 +1,39 @@
+award:
+  ga_id: GA257457
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: 'Next-gen clinical registries: common data models, AI & cloud computing'
+  category: Medical Research
+  go_id: GO5083
+  selection_process: Open Competitive
+  purpose: The project will create and deploy a software framework (NextCR, comprising
+    software code, documentation, training materials) that organisations can use to
+    establish and operate highly secure, cloud-based next-generation clinical registries.
+    It will address new national requirements for clinical quality registries in domains
+    including orthopaedics, cardiovascular disease and cancer. It will use advanced
+    software engineering and AI methods to transform near real-time data drawn directly
+    from electronic medical records (EMRs) and other electronic data, including imaging.
+    NextCR registries will provide highly-detailed, research-ready clinical data,
+    leveraging international Common Data Models and terminologies to maximise data
+    interoperability.
+  approval_date: '2022-06-17'
+  publish_date: '2022-07-08'
+  start_date: '2022-07-05'
+  end_date: '2026-11-07'
+  value: 2645724.0
+  variation_value: null
+  recipient_name: UNIVERSITY OF NEW SOUTH WALES
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2052
+  total_value: null
+revisions:
+- ga_version_id: GA257457-V1
+  ga_id: GA257457
+  publish_date: '2023-05-04'
+  value: null
+  reason: Extension of grant term

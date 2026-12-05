@@ -1,0 +1,53 @@
+award:
+  ga_id: GA175171
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parent Support Services
+  sub_program: Children and Parent Support Services
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides funding to early intervention and prevention services and resources
+    that are aimed at improving children?s development and wellbeing and supporting
+    the capacity of those in a parenting role.
+  approval_date: '2021-04-12'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 857890.44
+  variation_value: 267221.81
+  recipient_name: Trustees of the Roman Catholic Church for the Archdiocese of Canberra
+    & Goulburn
+  recipient_abn: '90677510841'
+  recipient_suburb: NARRABUNDAH
+  recipient_postcode: '2604'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1125112.25
+revisions:
+- ga_version_id: GA175171-V1
+  ga_id: GA175171
+  publish_date: '2021-12-16'
+  value: 9436.79
+  reason: Increase in funding
+- ga_version_id: GA175171-V2
+  ga_id: GA175171
+  publish_date: '2023-02-23'
+  value: 40953.02
+  reason: Increase in funding
+- ga_version_id: GA175171-V3
+  ga_id: GA175171
+  publish_date: '2023-03-30'
+  value: 1300992.0
+  reason: Increase in funding
+- ga_version_id: GA175171-V4
+  ga_id: GA175171
+  publish_date: '2023-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA175171-V5
+  ga_id: GA175171
+  publish_date: '2023-08-28'
+  value: -1084160.0
+  reason: Decrease in funding

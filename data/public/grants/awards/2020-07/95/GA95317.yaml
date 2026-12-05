@@ -1,0 +1,53 @@
+award:
+  ga_id: GA95317
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 7262.19
+  variation_value: 9521.539999999999
+  recipient_name: Templestowe Valley Primary School Council
+  recipient_abn: '24360352187'
+  recipient_suburb: Lower Templestowe
+  recipient_postcode: '3107'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3107
+  total_value: 16783.73
+revisions:
+- ga_version_id: GA95317-V1
+  ga_id: GA95317
+  publish_date: '2020-08-20'
+  value: 3873.17
+  reason: Additional Viability Support Payment
+- ga_version_id: GA95317-V2
+  ga_id: GA95317
+  publish_date: '2020-09-01'
+  value: 968.29
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA95317-V3
+  ga_id: GA95317
+  publish_date: '2020-09-13'
+  value: 1936.58
+  reason: Additional support payment eligibility
+- ga_version_id: GA95317-V4
+  ga_id: GA95317
+  publish_date: '2020-10-16'
+  value: 4357.32
+  reason: OSHC Extension
+- ga_version_id: GA95317-V5
+  ga_id: GA95317
+  publish_date: '2021-10-06'
+  value: -1613.82
+  reason: Change in Service Eligibility

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA117218
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-27'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 1356400.0
+  variation_value: 745240.0
+  recipient_name: Warrigal Care
+  recipient_abn: '34002392636'
+  recipient_suburb: ALBION PARK RAIL
+  recipient_postcode: '2527'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2101640.0
+revisions:
+- ga_version_id: GA117218-V1
+  ga_id: GA117218
+  publish_date: '2020-09-16'
+  value: 33520.0
+  reason: Increase in funding
+- ga_version_id: GA117218-V2
+  ga_id: GA117218
+  publish_date: '2021-02-11'
+  value: 711720.0
+  reason: Increase in funding
+- ga_version_id: GA117218-V3
+  ga_id: GA117218
+  publish_date: '2021-02-22'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,70 @@
+award:
+  ga_id: GA32217
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: GO663
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 38500.0
+  variation_value: 7308.55
+  recipient_name: Lifeline Harbour to Hawkesbury Incorporated
+  recipient_abn: '56766506533'
+  recipient_suburb: GORDON
+  recipient_postcode: '2072'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 45808.55
+revisions:
+- ga_version_id: GA32217-V1
+  ga_id: GA32217
+  publish_date: '2019-06-25'
+  value: -15400.0
+  reason: Decrease in funding
+- ga_version_id: GA32217-V2
+  ga_id: GA32217
+  publish_date: '2020-08-26'
+  value: 4620.0
+  reason: Increase in funding
+- ga_version_id: GA32217-V3
+  ga_id: GA32217
+  publish_date: '2021-04-12'
+  value: 8094.47
+  reason: Increase in funding
+- ga_version_id: GA32217-V4
+  ga_id: GA32217
+  publish_date: '2021-07-05'
+  value: -8094.47
+  reason: Decrease in funding
+- ga_version_id: GA32217-V5
+  ga_id: GA32217
+  publish_date: '2021-07-07'
+  value: 8094.47
+  reason: Increase in funding
+- ga_version_id: GA32217-V6
+  ga_id: GA32217
+  publish_date: '2021-08-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32217-V7
+  ga_id: GA32217
+  publish_date: '2022-05-03'
+  value: 9625.0
+  reason: Increase in funding
+- ga_version_id: GA32217-V8
+  ga_id: GA32217
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32217-V9
+  ga_id: GA32217
+  publish_date: '2023-07-07'
+  value: 369.08
+  reason: Increase in funding

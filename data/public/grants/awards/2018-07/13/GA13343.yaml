@@ -1,0 +1,39 @@
+award:
+  ga_id: GA13343
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Volunteers Reducing Social Exclusion for Australians Receiving
+    Home Care Packages
+  sub_program: Individual Volunteers Reducing Social Exclusion for Australians Ageing
+    in Place
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Visitors Scheme provides volunteer visitors to recipients
+    of Australian Government subsidised aged care services who are socially isolated
+    and whose quality of life would be improved by friendship and companionship.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2018-12-31'
+  value: 16320.77
+  variation_value: 3553.84
+  recipient_name: Riverstone Neighbourhood Centre and Community Aid Service Inc
+  recipient_abn: '56840049683'
+  recipient_suburb: RIVERSTONE
+  recipient_postcode: '2765'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 19874.61
+revisions:
+- ga_version_id: GA13343-V1
+  ga_id: GA13343
+  publish_date: '2019-03-29'
+  value: 3553.84
+  reason: Increase in funding
+- ga_version_id: GA13343-V2
+  ga_id: GA13343
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date

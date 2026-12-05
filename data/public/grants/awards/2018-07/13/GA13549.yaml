@@ -1,0 +1,32 @@
+award:
+  ga_id: GA13549
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-04-23'
+  publish_date: '2018-07-24'
+  start_date: '2018-04-23'
+  end_date: '2019-06-30'
+  value: 44407.28
+  variation_value: 48215.36
+  recipient_name: Community Support Incorporated
+  recipient_abn: '27298052261'
+  recipient_suburb: WAYVILLE
+  recipient_postcode: '5034'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 92622.64
+revisions:
+- ga_version_id: GA13549-V1
+  ga_id: GA13549
+  publish_date: '2020-08-26'
+  value: 48215.36
+  reason: Change to End Date

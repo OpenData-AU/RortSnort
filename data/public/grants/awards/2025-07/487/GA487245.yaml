@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487245
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 41095.56
+  variation_value: 1489.42
+  recipient_name: Glenview Community Services Inc.
+  recipient_abn: '57626897081'
+  recipient_suburb: GLENORCHY
+  recipient_postcode: '7010'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 42584.979999999996
+revisions:
+- ga_version_id: GA487245-V1
+  ga_id: GA487245
+  publish_date: '2026-01-29'
+  value: 900.92
+  reason: Increase in funding
+- ga_version_id: GA487245-V2
+  ga_id: GA487245
+  publish_date: '2026-11-27'
+  value: 588.5
+  reason: Increase in funding

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA4625
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Dementia consumer and provider support
+  sub_program: Dementia and Aged Care Services Fund (DACS)
+  category: Dementia
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Dementia and Aged Care Services Fund (DACS)
+  approval_date: '2017-05-09'
+  publish_date: '2018-03-21'
+  start_date: '2018-01-10'
+  end_date: '2019-08-31'
+  value: 792238.65
+  variation_value: null
+  recipient_name: University Of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: CAMPERDOWN
+  recipient_postcode: '2050'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA4625-V1
+  ga_id: GA4625
+  publish_date: '2018-12-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA4625-V2
+  ga_id: GA4625
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

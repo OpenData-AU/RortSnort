@@ -1,0 +1,38 @@
+award:
+  ga_id: GA40044
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2019-02-28'
+  publish_date: '2019-04-16'
+  start_date: '2019-04-01'
+  end_date: '2020-06-30'
+  value: 34549.11
+  variation_value: 21221.67
+  recipient_name: The Salvation Army (Victoria) Property Trust
+  recipient_abn: '64472238844'
+  recipient_suburb: BLACKBURN
+  recipient_postcode: '3130'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 55770.78
+revisions:
+- ga_version_id: GA40044-V1
+  ga_id: GA40044
+  publish_date: '2020-08-26'
+  value: 28295.55
+  reason: Change to End Date
+- ga_version_id: GA40044-V2
+  ga_id: GA40044
+  publish_date: '2021-02-22'
+  value: -7073.88
+  reason: Decrease in funding

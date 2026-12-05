@@ -1,0 +1,35 @@
+award:
+  ga_id: GA168170
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Ear and Eyes Trachoma
+  sub_program: Ear and Eyes Trachoma
+  category: Indigenous Health
+  go_id: GO4300
+  selection_process: Open Competitive
+  purpose: Ear and Eyes Trachoma
+  approval_date: '2021-03-23'
+  publish_date: '2021-06-01'
+  start_date: '2021-05-31'
+  end_date: '2022-06-30'
+  value: 511733.2
+  variation_value: null
+  recipient_name: Ngaanyatjarra Health Service (Aboriginal Corporation)
+  recipient_abn: '69635513283'
+  recipient_suburb: BRAITLING
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA168170-V1
+  ga_id: GA168170
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA168170-V2
+  ga_id: GA168170
+  publish_date: '2024-01-19'
+  value: null
+  reason: Change to End Date

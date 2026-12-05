@@ -1,0 +1,38 @@
+award:
+  ga_id: GA213371
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialist Training Program
+  sub_program: Specialist Training Program
+  category: Medical Research
+  go_id: GO5149
+  selection_process: Closed Non-Competitive
+  purpose: The Specialist Training Program provides funding to support training in
+    settings beyond traditional public teaching hospitals via partnerships between
+    States and Territories, training organizations and colleges, the private sector
+    and Commonwealth.
+  approval_date: '2021-11-10'
+  publish_date: '2022-01-10'
+  start_date: '2022-01-06'
+  end_date: '2026-02-28'
+  value: 3398632.38
+  variation_value: 1083872.13
+  recipient_name: The Royal Australian and New Zealand College of Radiologists
+  recipient_abn: '37000029863'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4482504.51
+revisions:
+- ga_version_id: GA213371-V1
+  ga_id: GA213371
+  publish_date: '2023-10-03'
+  value: 345007.23
+  reason: Increase in funding
+- ga_version_id: GA213371-V2
+  ga_id: GA213371
+  publish_date: '2025-12-18'
+  value: 738864.9
+  reason: Change to End Date

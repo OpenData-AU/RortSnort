@@ -1,0 +1,43 @@
+award:
+  ga_id: GA215143
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: A dynamical systems theory approach to machine learning
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: Forecasting the future state of a high-dimensional complex multi-scale
+    system is a challenge we face in areas ranging from climate science to epidemiology.
+    Even when basic physical mechanisms have been identified, the actual  evolution
+    equations are often unknown. This project will develop a computationally cheap
+    machine learning framework for forecasting. The proposed mathematical framework
+    provides a forecast together with a quantification of its uncertainty. We will
+    develop sophisticated mathematical theory underpinning the novel methodology,
+    as well as applying it to the perennial problem of subgrid-scale parametrisation
+    of tropical convection, a missing key element in current climate models.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 356000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA215143-V1
+  ga_id: GA215143
+  publish_date: '2022-04-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215143-V2
+  ga_id: GA215143
+  publish_date: '2025-02-11'
+  value: null
+  reason: Variation to Grant

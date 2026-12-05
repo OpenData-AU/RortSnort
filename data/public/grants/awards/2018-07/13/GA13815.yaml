@@ -1,0 +1,63 @@
+award:
+  ga_id: GA13815
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 452405.8
+  variation_value: 859724.87
+  recipient_name: City of Mitcham
+  recipient_abn: '92180069793'
+  recipient_suburb: TORRENS PARK
+  recipient_postcode: '5062'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1312130.67
+revisions:
+- ga_version_id: GA13815-V1
+  ga_id: GA13815
+  publish_date: '2019-03-19'
+  value: 6786.08
+  reason: Increase in funding
+- ga_version_id: GA13815-V2
+  ga_id: GA13815
+  publish_date: '2020-08-26'
+  value: 480536.0
+  reason: Change to End Date
+- ga_version_id: GA13815-V3
+  ga_id: GA13815
+  publish_date: '2022-03-11'
+  value: 244164.93
+  reason: Increase in funding
+- ga_version_id: GA13815-V4
+  ga_id: GA13815
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13815-V5
+  ga_id: GA13815
+  publish_date: '2023-02-10'
+  value: 256373.18
+  reason: Increase in funding
+- ga_version_id: GA13815-V6
+  ga_id: GA13815
+  publish_date: '2023-03-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13815-V7
+  ga_id: GA13815
+  publish_date: '2023-10-03'
+  value: -128135.32
+  reason: Decrease in funding

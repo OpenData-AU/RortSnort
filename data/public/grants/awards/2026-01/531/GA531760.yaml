@@ -1,0 +1,31 @@
+award:
+  ga_id: GA531760
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2026-01-21'
+  publish_date: '2026-01-23'
+  start_date: '2026-01-22'
+  end_date: '2026-11-30'
+  value: 197000.0
+  variation_value: 169000.0
+  recipient_name: INFINITE EARLY LEARNING MORISSET
+  recipient_abn: '25660301726'
+  recipient_suburb: Wingham
+  recipient_postcode: '2429'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 366000.0
+revisions:
+- ga_version_id: GA531760-V1
+  ga_id: GA531760
+  publish_date: '2026-04-13'
+  value: 169000.0
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA245404
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Mainstream - AOD Treatment
+  sub_program: PHN AOD Transition Funding
+  category: Addiction and Substance Abuse
+  go_id: GO5364
+  selection_process: Closed Non-Competitive
+  purpose: PHN AOD Mainstream - AOD Treatment
+  approval_date: '2022-03-08'
+  publish_date: '2022-06-09'
+  start_date: '2022-06-06'
+  end_date: '2023-06-30'
+  value: 46791.14
+  variation_value: 96810.31
+  recipient_name: Darling Downs and West Moreton Primary Health Network Limited
+  recipient_abn: '51605975602'
+  recipient_suburb: TOOWOOMBA
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 143601.45
+revisions:
+- ga_version_id: GA245404-V1
+  ga_id: GA245404
+  publish_date: '2023-12-13'
+  value: 23395.57
+  reason: Change to End Date
+- ga_version_id: GA245404-V2
+  ga_id: GA245404
+  publish_date: '2024-03-28'
+  value: 23395.57
+  reason: Increase in funding
+- ga_version_id: GA245404-V3
+  ga_id: GA245404
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA245404-V4
+  ga_id: GA245404
+  publish_date: '2025-07-08'
+  value: 24713.03
+  reason: Change to End Date
+- ga_version_id: GA245404-V5
+  ga_id: GA245404
+  publish_date: '2026-07-02'
+  value: 25306.14
+  reason: Change to End Date

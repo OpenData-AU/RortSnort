@@ -1,0 +1,38 @@
+award:
+  ga_id: GA16186
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 264930.4
+  variation_value: 285377.49
+  recipient_name: Independent Living Centre NSW
+  recipient_abn: '44103681572'
+  recipient_suburb: BLACKTOWN
+  recipient_postcode: '2148'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 550307.89
+revisions:
+- ga_version_id: GA16186-V1
+  ga_id: GA16186
+  publish_date: '2019-03-19'
+  value: 3973.95
+  reason: Increase in funding
+- ga_version_id: GA16186-V2
+  ga_id: GA16186
+  publish_date: '2020-08-26'
+  value: 281403.54
+  reason: Change to End Date

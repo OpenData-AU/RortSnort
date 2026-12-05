@@ -1,0 +1,30 @@
+award:
+  ga_id: GA78056
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-05-13'
+  start_date: '2020-05-11'
+  end_date: '2020-10-31'
+  value: 9300.0
+  variation_value: null
+  recipient_name: Hills Community Options Incorporated
+  recipient_abn: '38068202746'
+  recipient_suburb: MT BARKER
+  recipient_postcode: '5251'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA78056-V1
+  ga_id: GA78056
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

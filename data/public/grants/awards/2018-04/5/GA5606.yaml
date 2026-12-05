@@ -1,0 +1,36 @@
+award:
+  ga_id: GA5606
+  uuid: null
+  agency: Department of Social Services
+  program: Inclusive Communities Grants
+  sub_program: Strong and Resilient Communities - Inclusive Communities Grants
+  category: Community Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Inclusive Communities grants aim to improve the social and economic participation
+    of vulnerable and disadvantaged individuals.
+  approval_date: '2018-02-27'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2021-06-30'
+  value: 361205.9
+  variation_value: null
+  recipient_name: Young Women's Christian Association of Adelaide Incorporated
+  recipient_abn: '92376697580'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA5606-V1
+  ga_id: GA5606
+  publish_date: '2018-09-18'
+  value: null
+  reason: Decrease
+- ga_version_id: GA5606-V2
+  ga_id: GA5606
+  publish_date: '2018-11-07'
+  value: null
+  reason: Change to End Date

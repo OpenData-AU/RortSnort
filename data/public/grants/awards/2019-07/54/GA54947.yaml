@@ -1,0 +1,68 @@
+award:
+  ga_id: GA54947
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO2731
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 92089.04
+  variation_value: 30331.63000000001
+  recipient_name: Corangamite Shire Council
+  recipient_abn: '87042518438'
+  recipient_suburb: CAMPERDOWN
+  recipient_postcode: '3260'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 122420.67
+revisions:
+- ga_version_id: GA54947-V1
+  ga_id: GA54947
+  publish_date: '2019-11-01'
+  value: 1381.34
+  reason: Increase in funding
+- ga_version_id: GA54947-V2
+  ga_id: GA54947
+  publish_date: '2020-04-20'
+  value: 94872.44
+  reason: Increase in funding
+- ga_version_id: GA54947-V3
+  ga_id: GA54947
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54947-V4
+  ga_id: GA54947
+  publish_date: '2020-09-07'
+  value: -65922.15
+  reason: Decrease in funding
+- ga_version_id: GA54947-V5
+  ga_id: GA54947
+  publish_date: '2021-01-28'
+  value: 29442.44
+  reason: Increase in funding
+- ga_version_id: GA54947-V6
+  ga_id: GA54947
+  publish_date: '2021-02-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54947-V7
+  ga_id: GA54947
+  publish_date: '2021-05-17'
+  value: -29442.44
+  reason: Decrease in funding
+- ga_version_id: GA54947-V8
+  ga_id: GA54947
+  publish_date: '2021-07-02'
+  value: null
+  reason: Change to End Date

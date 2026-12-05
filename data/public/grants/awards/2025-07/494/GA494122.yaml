@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494122
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 2709672.68
+  variation_value: 98205.44
+  recipient_name: Chinese Community Social Services Centre Limited
+  recipient_abn: '95428365701'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2807878.12
+revisions:
+- ga_version_id: GA494122-V1
+  ga_id: GA494122
+  publish_date: '2026-01-28'
+  value: 59402.87
+  reason: Increase in funding
+- ga_version_id: GA494122-V2
+  ga_id: GA494122
+  publish_date: '2026-11-26'
+  value: 38802.57
+  reason: Increase in funding

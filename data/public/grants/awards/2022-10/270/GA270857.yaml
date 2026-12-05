@@ -1,0 +1,35 @@
+award:
+  ga_id: GA270857
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Aged Care Struct Adjustment Strategy
+  sub_program: Royal Commission - Aged Care Structural Adjustment Strategy
+  category: Aged Care
+  go_id: GO5420
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Response
+  approval_date: '2022-10-04'
+  publish_date: '2022-10-28'
+  start_date: '2022-10-24'
+  end_date: '2023-04-01'
+  value: 4993450.0
+  variation_value: null
+  recipient_name: Helping Hand Aged Care Incorporated
+  recipient_abn: '19636743675'
+  recipient_suburb: NORTH ADELAIDE
+  recipient_postcode: '5006'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA270857-V1
+  ga_id: GA270857
+  publish_date: '2023-10-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA270857-V2
+  ga_id: GA270857
+  publish_date: '2024-05-13'
+  value: null
+  reason: Change to End Date

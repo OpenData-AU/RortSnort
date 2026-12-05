@@ -1,0 +1,49 @@
+award:
+  ga_id: GA23123
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Jobs, Land and Economy
+  sub_program: Business Advisory Service  - Northern Territory
+  category: Indigenous Employment and Business
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting Indigenous Australians into
+    work, fostering Indigenous business and assisting Indigenous people to generate
+    economic and social benefits from effective use of their land, particularly in
+    remote areas.
+  approval_date: '2018-05-01'
+  publish_date: '2018-10-16'
+  start_date: '2018-07-02'
+  end_date: '2019-10-31'
+  value: 341000.0
+  variation_value: 43656.21
+  recipient_name: North Australian Rural Management Consultants Pty Ltd
+  recipient_abn: '62103522498'
+  recipient_suburb: KATHERINE
+  recipient_postcode: 0850
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 384656.21
+revisions:
+- ga_version_id: GA23123-V1
+  ga_id: GA23123
+  publish_date: '2018-11-14'
+  value: null
+  reason: Reduction to the grant term.
+- ga_version_id: GA23123-V2
+  ga_id: GA23123
+  publish_date: '2019-07-02'
+  value: 341000.0
+  reason: Increase funding amount
+- ga_version_id: GA23123-V3
+  ga_id: GA23123
+  publish_date: '2019-07-08'
+  value: -341000.0
+  reason: Previous increase in grant value was due to an error in the grant system
+    (GPS).
+- ga_version_id: GA23123-V4
+  ga_id: GA23123
+  publish_date: '2019-11-19'
+  value: 43656.21
+  reason: Extension to the grant term and increase of value.

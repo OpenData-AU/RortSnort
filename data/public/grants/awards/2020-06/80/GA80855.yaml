@@ -1,0 +1,46 @@
+award:
+  ga_id: GA80855
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: National - Forestry Industries Plan
+  sub_program: National - Forestry Industries Plan
+  category: Rural Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Supports research and innovation, identification of infrastructure needs
+    and potential forest resources.
+  approval_date: '2020-03-21'
+  publish_date: '2020-06-03'
+  start_date: '2020-05-26'
+  end_date: '2022-06-30'
+  value: 1100000.0
+  variation_value: null
+  recipient_name: Timber Queensland Limited
+  recipient_abn: '50092686756'
+  recipient_suburb: KEDRON
+  recipient_postcode: '4031'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA80855-V1
+  ga_id: GA80855
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA80855-V2
+  ga_id: GA80855
+  publish_date: '2022-05-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA80855-V3
+  ga_id: GA80855
+  publish_date: '2025-02-18'
+  value: null
+  reason: Extend grant term
+- ga_version_id: GA80855-V4
+  ga_id: GA80855
+  publish_date: '2025-10-03'
+  value: null
+  reason: Change to End Date

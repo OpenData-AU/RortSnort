@@ -1,0 +1,38 @@
+award:
+  ga_id: GA16387
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1108883.64
+  variation_value: 1194466.35
+  recipient_name: South Eastern Sydney Local Health District
+  recipient_abn: '70442041439'
+  recipient_suburb: CARINGBAH
+  recipient_postcode: '2229'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2303349.99
+revisions:
+- ga_version_id: GA16387-V1
+  ga_id: GA16387
+  publish_date: '2019-02-26'
+  value: 16633.26
+  reason: Increase in funding
+- ga_version_id: GA16387-V2
+  ga_id: GA16387
+  publish_date: '2020-08-26'
+  value: 1177833.09
+  reason: Change to End Date

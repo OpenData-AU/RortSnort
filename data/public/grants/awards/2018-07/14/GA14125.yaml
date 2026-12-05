@@ -1,0 +1,33 @@
+award:
+  ga_id: GA14125
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-03-01'
+  publish_date: '2018-07-24'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 484621.35
+  variation_value: 661473.2
+  recipient_name: Southern Stay Disability Services Inc.
+  recipient_abn: '40293510471'
+  recipient_suburb: WARRNAMBOOL
+  recipient_postcode: '3280'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1146094.5499999998
+revisions:
+- ga_version_id: GA14125-V1
+  ga_id: GA14125
+  publish_date: '2020-08-26'
+  value: 661473.2
+  reason: Change to End Date

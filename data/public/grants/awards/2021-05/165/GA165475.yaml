@@ -1,0 +1,36 @@
+award:
+  ga_id: GA165475
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: Blood Born Viruses and STIs
+  sub_program: Blood Born Viruses and STIs
+  category: Indigenous Health
+  go_id: GO4656
+  selection_process: Open Competitive
+  purpose: Blood Born Viruses and STIs
+  approval_date: '2021-04-12'
+  publish_date: '2021-05-21'
+  start_date: '2021-05-20'
+  end_date: '2022-06-30'
+  value: 275000.0
+  variation_value: null
+  recipient_name: Cherbourg Regional Aboriginal and Islander Community Controlled
+    Health Services
+  recipient_abn: '26601820535'
+  recipient_suburb: CHERBOURG
+  recipient_postcode: '4605'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA165475-V1
+  ga_id: GA165475
+  publish_date: '2023-07-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA165475-V2
+  ga_id: GA165475
+  publish_date: '2024-09-20'
+  value: null
+  reason: Change to End Date

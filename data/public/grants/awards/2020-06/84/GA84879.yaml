@@ -1,0 +1,37 @@
+award:
+  ga_id: GA84879
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Supporting Younger Veterans
+  sub_program: Supporting Younger Veterans
+  category: Veterans
+  go_id: GO2906
+  selection_process: Targeted or Restricted Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2020-05-15'
+  publish_date: '2020-06-18'
+  start_date: '2020-06-16'
+  end_date: '2021-05-14'
+  value: 25000.0
+  variation_value: null
+  recipient_name: The Returned and Services League of Australia, Woden Valley Sub-Branch
+    Inc
+  recipient_abn: '56498267624'
+  recipient_suburb: HOLDER
+  recipient_postcode: '2611'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA84879-V1
+  ga_id: GA84879
+  publish_date: '2021-08-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA84879-V2
+  ga_id: GA84879
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA86228
+  uuid: null
+  agency: Department of Social Services
+  program: Temporary Viability Support
+  sub_program: Disability Employment Assistance - Temporary Viability Support (Crisis
+    Intervention)
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Temporary Viability Support
+  approval_date: '2020-04-24'
+  publish_date: '2020-06-25'
+  start_date: '2020-06-19'
+  end_date: '2021-03-31'
+  value: 19250.0
+  variation_value: null
+  recipient_name: Plane Tree Studio Incorporated
+  recipient_abn: '96218852671'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA86228-V1
+  ga_id: GA86228
+  publish_date: '2021-03-19'
+  value: null
+  reason: Change to End Date

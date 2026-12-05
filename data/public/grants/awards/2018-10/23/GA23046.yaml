@@ -1,0 +1,45 @@
+award:
+  ga_id: GA23046
+  uuid: null
+  agency: Department of Social Services
+  program: National Disability Advocacy Program
+  sub_program: National Disability Advocacy Program
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: National Disability Advocacy Program
+  approval_date: '2018-07-19'
+  publish_date: '2018-10-12'
+  start_date: '2018-09-14'
+  end_date: '2020-06-30'
+  value: 1312374.8
+  variation_value: null
+  recipient_name: Advocacy Law Alliance Incorporated
+  recipient_abn: '93984383421'
+  recipient_suburb: NEWCASTLE WEST
+  recipient_postcode: '2302'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA23046-V1
+  ga_id: GA23046
+  publish_date: '2018-12-24'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA23046-V2
+  ga_id: GA23046
+  publish_date: '2020-06-29'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA23046-V3
+  ga_id: GA23046
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA23046-V4
+  ga_id: GA23046
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA412464
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Clinical Quality Registry
+  sub_program: National Clinical Quality Registry
+  category: Public Health Services
+  go_id: GO7064
+  selection_process: Open Competitive
+  purpose: To support the CQRs to improve their capability
+  approval_date: '2024-11-05'
+  publish_date: '2025-01-14'
+  start_date: '2025-01-08'
+  end_date: '2025-12-31'
+  value: 265100.0
+  variation_value: null
+  recipient_name: South Australian Health and Medical Research Institute Limited
+  recipient_abn: '54141228346'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA412464-V1
+  ga_id: GA412464
+  publish_date: '2025-12-04'
+  value: null
+  reason: Change to End Date

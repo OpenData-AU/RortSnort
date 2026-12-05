@@ -1,0 +1,58 @@
+award:
+  ga_id: GA2133
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Securing systems against code-reuse attacks with modular pointer analysis
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to build secure defences against code-reuse attacks in
+    large-scale C++ applications with millions of lines of code, by enforcing control
+    flow integrity with modular pointer analysis. The state-of-the-art mitigation
+    techniques that are deployed in mainstream computer operating systems can all
+    be bypassed by advanced code-reuse attacks, resulting in security exploits in
+    all major web browsers. The outcomes of this project will be an exploit mitigation
+    technology and an open-source tool that can significantly raise the bar against
+    advanced code-reuse attacks, thereby providing a foundation for eliminating such
+    security threats.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 362616.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA2133-V1
+  ga_id: GA2133
+  publish_date: '2019-07-16'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2133-V2
+  ga_id: GA2133
+  publish_date: '2021-04-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2133-V3
+  ga_id: GA2133
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2133-V4
+  ga_id: GA2133
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2133-V5
+  ga_id: GA2133
+  publish_date: '2022-04-21'
+  value: null
+  reason: Variation to Grant

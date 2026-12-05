@@ -1,0 +1,42 @@
+award:
+  ga_id: GA54796
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Maternity Peer Support
+  sub_program: Maternity Peer Support - Post Natal Depression Peer Support
+  category: Mental Health
+  go_id: GO1770
+  selection_process: Closed Non-Competitive
+  purpose: The Australian Government supports specialist organisations to provide
+    telephone-based peer support for women experiencing post or antenatal depression,
+    or grief following the loss of a baby.
+  approval_date: '2019-07-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 816439.8
+  variation_value: 408219.9
+  recipient_name: Sands - Miscarriage, Stillbirth, Newborn Death Support Limited
+  recipient_abn: '71624742123'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1224659.7000000002
+revisions:
+- ga_version_id: GA54796-V1
+  ga_id: GA54796
+  publish_date: '2020-08-26'
+  value: 408219.9
+  reason: Increase in funding
+- ga_version_id: GA54796-V2
+  ga_id: GA54796
+  publish_date: '2020-09-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54796-V3
+  ga_id: GA54796
+  publish_date: '2021-02-03'
+  value: null
+  reason: Change to End Date

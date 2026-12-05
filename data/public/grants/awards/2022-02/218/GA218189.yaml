@@ -1,0 +1,36 @@
+award:
+  ga_id: GA218189
+  uuid: null
+  agency: Cancer Australia
+  program: 2021 Priority-driven Collaborative Cancer Research Scheme
+  sub_program: Targeting fatty acid oxidation, a novel approach for prostate cancer
+    treatment
+  category: Cancer
+  go_id: GO4813
+  selection_process: Targeted or Restricted Competitive
+  purpose: Cancer cells are characterised by uncontrolled cell proliferation, the
+    ability to migrate and invade into other tissue, and resistance to treatment.
+    These cellular capabilities require the production of additional energy by the
+    cell. Prostate cancer cells rely mainly on lipids as fuel to supply the increasing
+    demands on energy. Targeting the machineries (enzymes) that the cells use to break
+    down lipids into energy may be a new way to slow tumour growth and metastasis.
+  approval_date: '2022-02-16'
+  publish_date: '2022-02-17'
+  start_date: '2022-06-30'
+  end_date: '2024-06-29'
+  value: 99948.0
+  variation_value: 63348.0
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: The University of Adelaide
+  recipient_postcode: '5005'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5005
+  total_value: 163296.0
+revisions:
+- ga_version_id: GA218189-V1
+  ga_id: GA218189
+  publish_date: '2022-03-30'
+  value: 63348.0
+  reason: Reduced scope

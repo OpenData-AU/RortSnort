@@ -1,0 +1,37 @@
+award:
+  ga_id: GA55106
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2019-04-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-25'
+  end_date: '2020-10-31'
+  value: 59277.91
+  variation_value: 48846.18
+  recipient_name: Headway ABI Australia Limited
+  recipient_abn: '64639044056'
+  recipient_suburb: MOLENDINAR
+  recipient_postcode: '4214'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 108124.09
+revisions:
+- ga_version_id: GA55106-V1
+  ga_id: GA55106
+  publish_date: '2020-01-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55106-V2
+  ga_id: GA55106
+  publish_date: '2020-08-26'
+  value: 48846.18
+  reason: Change to End Date

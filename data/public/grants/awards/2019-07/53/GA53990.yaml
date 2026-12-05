@@ -1,0 +1,73 @@
+award:
+  ga_id: GA53990
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 265483.38
+  variation_value: 1865930.72
+  recipient_name: Bendigo Health Care Group
+  recipient_abn: '26875445912'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2131414.1
+revisions:
+- ga_version_id: GA53990-V1
+  ga_id: GA53990
+  publish_date: '2019-11-18'
+  value: 3982.25
+  reason: Increase in funding
+- ga_version_id: GA53990-V2
+  ga_id: GA53990
+  publish_date: '2020-04-20'
+  value: 551664.85
+  reason: Increase in funding
+- ga_version_id: GA53990-V3
+  ga_id: GA53990
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53990-V4
+  ga_id: GA53990
+  publish_date: '2022-03-15'
+  value: 282329.6
+  reason: Increase in funding
+- ga_version_id: GA53990-V5
+  ga_id: GA53990
+  publish_date: '2022-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53990-V6
+  ga_id: GA53990
+  publish_date: '2023-02-10'
+  value: 307671.1
+  reason: Increase in funding
+- ga_version_id: GA53990-V7
+  ga_id: GA53990
+  publish_date: '2023-04-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53990-V8
+  ga_id: GA53990
+  publish_date: '2023-05-16'
+  value: 190469.58
+  reason: Increase in funding
+- ga_version_id: GA53990-V9
+  ga_id: GA53990
+  publish_date: '2024-05-17'
+  value: 529813.34
+  reason: Change to End Date

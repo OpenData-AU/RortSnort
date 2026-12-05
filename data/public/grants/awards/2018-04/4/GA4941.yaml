@@ -1,0 +1,33 @@
+award:
+  ga_id: GA4941
+  uuid: null
+  agency: Department of Education
+  program: Community Support Programme
+  sub_program: Community Support
+  category: Child Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community support delivers improved access to child care through support
+    for establishment of new services and maintenance of services, especially in areas
+    where the market would otherwise fail to provide child care services.
+  approval_date: '2018-03-05'
+  publish_date: '2018-04-04'
+  start_date: '2018-03-14'
+  end_date: '2018-08-20'
+  value: 5753.0
+  variation_value: -1435.5
+  recipient_name: Camp Australia - Immaculate Heart of Mary Catholic Primary School
+    OSHC
+  recipient_abn: '96060703120'
+  recipient_suburb: SEFTON
+  recipient_postcode: '2162'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4317.5
+revisions:
+- ga_version_id: GA4941-V1
+  ga_id: GA4941
+  publish_date: '2020-08-31'
+  value: -1435.5
+  reason: Decrease in funding

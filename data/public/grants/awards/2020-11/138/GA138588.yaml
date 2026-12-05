@@ -1,0 +1,49 @@
+award:
+  ga_id: GA138588
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Learning to Pinpoint Emerging Software Vulnerabilities
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop learning-based software vulnerability detection
+    techniques to improve the reliability and security of modern software systems.
+    The existing techniques relying on conventional yet rigid software analysis and
+    testing techniques are ineffective and/or inefficient when detecting a wide variety
+    of emerging software vulnerabilities.  The outcomes of this project will be a
+    deep-learning-based detection approach and an open-source tool that can capture
+    precision correlations between deep code features and diverse vulnerabilities
+    to pinpoint emerging vulnerabilities without the need for bug specifications.  Significant
+    benefits include greatly improved quality, reliability and security for modern
+    software systems.
+  approval_date: '2020-11-24'
+  publish_date: '2020-11-25'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 300000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA138588-V1
+  ga_id: GA138588
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138588-V2
+  ga_id: GA138588
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138588-V3
+  ga_id: GA138588
+  publish_date: '2023-10-25'
+  value: null
+  reason: Variation to Grant

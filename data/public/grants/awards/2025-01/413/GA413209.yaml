@@ -1,0 +1,41 @@
+award:
+  ga_id: GA413209
+  uuid: null
+  agency: Attorney-General's Department
+  program: Family Dispute Resolution
+  sub_program: Family Dispute Resolution
+  category: Legal Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Family Dispute Resolution activities assist separating or separated families
+    to resolve disputes and improve their management of issues relating to separation.
+  approval_date: '2019-03-20'
+  publish_date: '2025-01-21'
+  start_date: '2025-01-17'
+  end_date: '2026-06-30'
+  value: 660059.77
+  variation_value: 1354574.6700000002
+  recipient_name: Unitingcare Queensland Limited
+  recipient_abn: '84675001493'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2014634.4400000002
+revisions:
+- ga_version_id: GA413209-V1
+  ga_id: GA413209
+  publish_date: '2025-11-21'
+  value: 13531.23
+  reason: Increase in funding
+- ga_version_id: GA413209-V2
+  ga_id: GA413209
+  publish_date: '2026-05-20'
+  value: 1323485.85
+  reason: Change to End Date
+- ga_version_id: GA413209-V3
+  ga_id: GA413209
+  publish_date: '2026-08-11'
+  value: 17557.59
+  reason: Increase in funding

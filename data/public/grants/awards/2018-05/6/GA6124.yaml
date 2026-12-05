@@ -1,0 +1,37 @@
+award:
+  ga_id: GA6124
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-03-09'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 525700.42
+  variation_value: 879962.5599999999
+  recipient_name: Windgap Foundation Limited
+  recipient_abn: '14050095077'
+  recipient_suburb: BANKSMEADOW
+  recipient_postcode: '2019'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1405662.98
+revisions:
+- ga_version_id: GA6124-V1
+  ga_id: GA6124
+  publish_date: '2018-06-04'
+  value: -19048.38
+  reason: Value decrease
+- ga_version_id: GA6124-V2
+  ga_id: GA6124
+  publish_date: '2020-08-26'
+  value: 899010.94
+  reason: Change to End Date

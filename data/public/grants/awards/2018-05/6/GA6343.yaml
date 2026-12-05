@@ -1,0 +1,32 @@
+award:
+  ga_id: GA6343
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-03-14'
+  publish_date: '2018-05-14'
+  start_date: '2018-05-09'
+  end_date: '2019-02-27'
+  value: 55000.0
+  variation_value: 2500.0
+  recipient_name: AUSTRALIAN NATIONAL UNIVERSITY
+  recipient_abn: '52234063906'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '0200'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4113
+  total_value: 57500.0
+revisions:
+- ga_version_id: GA6343-V1
+  ga_id: GA6343
+  publish_date: '2019-01-23'
+  value: 2500.0
+  reason: Amend value to exclude GST

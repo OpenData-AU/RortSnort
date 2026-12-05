@@ -1,0 +1,35 @@
+award:
+  ga_id: GA279387
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: National Dust Disease Taskforce
+  sub_program: National Dust Disease Taskforce
+  category: Health Promotion and Prevention Programs
+  go_id: GO5678
+  selection_process: Closed Non-Competitive
+  purpose: National Dust Disease Taskforce
+  approval_date: '2022-11-14'
+  publish_date: '2023-01-20'
+  start_date: '2022-12-21'
+  end_date: '2025-06-30'
+  value: 1967461.66
+  variation_value: 658850.5
+  recipient_name: Lung Foundation Australia
+  recipient_abn: '36051131901'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2626312.16
+revisions:
+- ga_version_id: GA279387-V1
+  ga_id: GA279387
+  publish_date: '2023-08-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA279387-V2
+  ga_id: GA279387
+  publish_date: '2025-05-13'
+  value: 658850.5
+  reason: Increase in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA71924
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2020-01-10'
+  publish_date: '2020-02-25'
+  start_date: '2020-02-24'
+  end_date: '2021-03-30'
+  value: 38537.0
+  variation_value: null
+  recipient_name: DEPARTMENT OF PRIMARY INDUSTRIES AND REGIONS
+  recipient_abn: '53763159658'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5001'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5110
+  total_value: null
+revisions:
+- ga_version_id: GA71924-V1
+  ga_id: GA71924
+  publish_date: '2020-10-16'
+  value: null
+  reason: Extend end date; part funds to 2122GL
+- ga_version_id: GA71924-V2
+  ga_id: GA71924
+  publish_date: '2021-03-30'
+  value: null
+  reason: Extend end date

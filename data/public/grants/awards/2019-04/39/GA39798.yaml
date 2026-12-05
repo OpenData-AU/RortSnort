@@ -1,0 +1,39 @@
+award:
+  ga_id: GA39798
+  uuid: null
+  agency: Attorney-General's Department
+  program: Grants to Australian Organisations Program
+  sub_program: Website Operation
+  category: Social Justice
+  go_id: GO140
+  selection_process: Open Non-competitive
+  purpose: To assist the AustLII Foundation Limited to maintain a free-access website
+    that allows the community to search legislative material, and court and tribunal
+    decisions.
+  approval_date: '2018-12-07'
+  publish_date: '2019-04-18'
+  start_date: '2019-04-04'
+  end_date: '2022-01-31'
+  value: 82500.0
+  variation_value: 643500.0
+  recipient_name: AUSTLII Foundation Limited
+  recipient_abn: '41134717972'
+  recipient_suburb: Ultimo
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 726000.0
+revisions:
+- ga_version_id: GA39798-V1
+  ga_id: GA39798
+  publish_date: '2020-06-30'
+  value: 616000.0
+  reason: Variation to provide one-off funding grant to assist AustLII to maintain
+    its free to access services.
+- ga_version_id: GA39798-V2
+  ga_id: GA39798
+  publish_date: '2022-07-19'
+  value: 27500.0
+  reason: Variation to end date and payment schedule to align with other grants in
+    the Grants to Australian Organisations Program.

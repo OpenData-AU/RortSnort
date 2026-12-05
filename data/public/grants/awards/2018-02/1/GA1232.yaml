@@ -1,0 +1,52 @@
+award:
+  ga_id: GA1232
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called ?day
+    programmes?.
+  approval_date: '2017-10-20'
+  publish_date: '2018-02-02'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 11520.0
+  variation_value: 11403.82
+  recipient_name: The Flinders University of South Australia
+  recipient_abn: '65542596200'
+  recipient_suburb: BEDFORD PARK
+  recipient_postcode: '5042'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22923.82
+revisions:
+- ga_version_id: GA1232-V1
+  ga_id: GA1232
+  publish_date: '2018-03-06'
+  value: 1152.0
+  reason: GST
+- ga_version_id: GA1232-V2
+  ga_id: GA1232
+  publish_date: '2018-07-13'
+  value: 211.2
+  reason: Increase in funding
+- ga_version_id: GA1232-V3
+  ga_id: GA1232
+  publish_date: '2020-08-26'
+  value: 12315.01
+  reason: Change to End Date
+- ga_version_id: GA1232-V4
+  ga_id: GA1232
+  publish_date: '2020-11-04'
+  value: -2274.39
+  reason: Decrease in funding
+- ga_version_id: GA1232-V5
+  ga_id: GA1232
+  publish_date: '2020-11-30'
+  value: null
+  reason: Change to End Date

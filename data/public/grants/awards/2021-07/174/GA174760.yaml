@@ -1,0 +1,35 @@
+award:
+  ga_id: GA174760
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 90010.91
+  variation_value: -78759.55
+  recipient_name: Life Without Barriers
+  recipient_abn: '15101252171'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11251.36
+revisions:
+- ga_version_id: GA174760-V1
+  ga_id: GA174760
+  publish_date: '2021-08-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174760-V2
+  ga_id: GA174760
+  publish_date: '2021-09-03'
+  value: -78759.55
+  reason: Decrease in funding

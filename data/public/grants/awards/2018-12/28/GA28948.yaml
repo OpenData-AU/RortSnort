@@ -1,0 +1,57 @@
+award:
+  ga_id: GA28948
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Sinusoidal voltage protocols for characterisation of ion channel kinetics
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to implement an innovative approach to modelling ion
+    channel behaviour that employs short, information-rich datasets and parameter
+    inference. Using the hERG potassium channel as a test case, the project will show
+    that this approach is more efficient than current methods and outperforms all
+    published models in independent validations. The project aims to extend on initial
+    implementation to probe the thermodynamics and pharmacology of ion channel gating.
+    The anticipated outcomes are to grow fundamental knowledge of ion channel biophysics
+    and ability to probe ion channel function in silico. The project will build on
+    an emerging collaboration between international leaders in physiology, pharmacology,
+    mathematics and computer modelling.Â The methodology and fundamental knowledge
+    generated will significantly advance our understanding of the physiology and biophysics
+    of ion channels, while the application of the method will have direct impact in
+    the pharmaceutical industry and regulatory science.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 409000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA28948-V1
+  ga_id: GA28948
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28948-V2
+  ga_id: GA28948
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28948-V3
+  ga_id: GA28948
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28948-V4
+  ga_id: GA28948
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant

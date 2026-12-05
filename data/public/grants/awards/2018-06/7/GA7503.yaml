@@ -1,0 +1,41 @@
+award:
+  ga_id: GA7503
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 8822.75
+  variation_value: 14721.029999999999
+  recipient_name: Kyeema Support Services Inc.
+  recipient_abn: '28553192702'
+  recipient_suburb: PORTLAND
+  recipient_postcode: '3305'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23543.78
+revisions:
+- ga_version_id: GA7503-V1
+  ga_id: GA7503
+  publish_date: '2019-02-26'
+  value: 7269.65
+  reason: Increase in funding
+- ga_version_id: GA7503-V2
+  ga_id: GA7503
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA7503-V3
+  ga_id: GA7503
+  publish_date: '2020-08-26'
+  value: 7451.38
+  reason: Change to End Date

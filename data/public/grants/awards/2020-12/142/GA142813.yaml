@@ -1,0 +1,43 @@
+award:
+  ga_id: GA142813
+  uuid: null
+  agency: Department of Education
+  program: National Collaborative Research Infrastructure Strategy
+  sub_program: National Collaborative Research Infrastructure Strategy (NCRIS) - IMOS
+    project.
+  category: Higher Education
+  go_id: GO1337
+  selection_process: Closed Non-Competitive
+  purpose: National Collaborative Research Infrastructure Strategy (NCRIS) - (IMOS)
+    project is a national ocean monitoring capability, which deploys a fully integrated
+    national array of equipment, and delivers data streams (and associated digital
+    research tools for local, state-wide, national and international use. It is used
+    by the marine and climate science communities, state and Commonwealth policy makers,
+    and the marine industries more generally. It also enables us to better understand
+    climate change in Australia, and improve international collaboration.
+  approval_date: '2018-06-07'
+  publish_date: '2020-12-16'
+  start_date: '2018-06-18'
+  end_date: '2023-12-31'
+  value: 123263453.0
+  variation_value: 14603519.0
+  recipient_name: University of Tasmania
+  recipient_abn: '30764374782'
+  recipient_suburb: Hobart
+  recipient_postcode: '7001'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7001
+  total_value: 137866972.0
+revisions:
+- ga_version_id: GA142813-V1
+  ga_id: GA142813
+  publish_date: '2021-11-05'
+  value: 13603519.0
+  reason: National Collaborative Research Infrastructure Strategy (NCRIS) - IMOS project
+    RIIP 2020 additional funding.
+- ga_version_id: GA142813-V2
+  ga_id: GA142813
+  publish_date: '2022-06-14'
+  value: 1000000.0
+  reason: Additional fund through NCRIS contingency reserve

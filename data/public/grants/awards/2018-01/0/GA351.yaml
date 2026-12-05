@@ -1,0 +1,57 @@
+award:
+  ga_id: GA351
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 154887.0
+  variation_value: 291377.64
+  recipient_name: Programmed Health Professionals Pty Ltd
+  recipient_abn: '17007141531'
+  recipient_suburb: BURSWOOD
+  recipient_postcode: '6100'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 446264.64
+revisions:
+- ga_version_id: GA351-V1
+  ga_id: GA351
+  publish_date: '2018-03-02'
+  value: 15488.7
+  reason: GST
+- ga_version_id: GA351-V2
+  ga_id: GA351
+  publish_date: '2018-03-15'
+  value: -105985.0
+  reason: Funding decrease
+- ga_version_id: GA351-V3
+  ga_id: GA351
+  publish_date: '2018-06-04'
+  value: 719.9
+  reason: Value increase
+- ga_version_id: GA351-V4
+  ga_id: GA351
+  publish_date: '2018-07-13'
+  value: 65441.12
+  reason: Increase in funding
+- ga_version_id: GA351-V5
+  ga_id: GA351
+  publish_date: '2020-08-26'
+  value: 366090.73
+  reason: Change to End Date
+- ga_version_id: GA351-V6
+  ga_id: GA351
+  publish_date: '2020-11-12'
+  value: -50377.81
+  reason: Decrease in funding

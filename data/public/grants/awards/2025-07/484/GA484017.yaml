@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484017
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 3006003.07
+  variation_value: 108945.18
+  recipient_name: Community Vision Australia Limited
+  recipient_abn: '75390895907'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3114948.25
+revisions:
+- ga_version_id: GA484017-V1
+  ga_id: GA484017
+  publish_date: '2026-02-04'
+  value: 65899.17
+  reason: Increase in funding
+- ga_version_id: GA484017-V2
+  ga_id: GA484017
+  publish_date: '2026-11-27'
+  value: 43046.01
+  reason: Increase in funding

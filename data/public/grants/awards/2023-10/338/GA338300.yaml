@@ -1,0 +1,43 @@
+award:
+  ga_id: GA338300
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied Health and Therapy Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2023-05-22'
+  publish_date: '2023-10-10'
+  start_date: '2023-10-05'
+  end_date: '2024-07-31'
+  value: 665596.78
+  variation_value: 1390037.7999999998
+  recipient_name: Respect Group Limited
+  recipient_abn: '74121263545'
+  recipient_suburb: DEVONPORT
+  recipient_postcode: '7310'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2055634.5799999998
+revisions:
+- ga_version_id: GA338300-V1
+  ga_id: GA338300
+  publish_date: '2024-04-10'
+  value: 1300982.88
+  reason: Increase in funding
+- ga_version_id: GA338300-V2
+  ga_id: GA338300
+  publish_date: '2024-09-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA338300-V3
+  ga_id: GA338300
+  publish_date: '2024-11-13'
+  value: 89054.92
+  reason: Increase in funding

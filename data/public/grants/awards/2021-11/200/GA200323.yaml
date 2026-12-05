@@ -1,0 +1,45 @@
+award:
+  ga_id: GA200323
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-04'
+  start_date: '2021-11-02'
+  end_date: '2022-12-31'
+  value: 658092.4
+  variation_value: 675221.8
+  recipient_name: Jesse Barragan Liu
+  recipient_abn: '64290134298'
+  recipient_suburb: KINGLAKE
+  recipient_postcode: '3763'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1333314.2000000002
+revisions:
+- ga_version_id: GA200323-V1
+  ga_id: GA200323
+  publish_date: '2022-08-31'
+  value: 7567.53
+  reason: Increase in funding
+- ga_version_id: GA200323-V2
+  ga_id: GA200323
+  publish_date: '2022-12-07'
+  value: 541673.18
+  reason: Increase in funding
+- ga_version_id: GA200323-V3
+  ga_id: GA200323
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA200323-V4
+  ga_id: GA200323
+  publish_date: '2023-07-31'
+  value: 125981.09
+  reason: Increase in funding

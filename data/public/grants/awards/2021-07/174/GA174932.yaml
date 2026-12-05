@@ -1,0 +1,35 @@
+award:
+  ga_id: GA174932
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-13'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 29137.83
+  variation_value: null
+  recipient_name: Brain Injury Network of South Australia Incorporated
+  recipient_abn: '33176035211'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA174932-V1
+  ga_id: GA174932
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174932-V2
+  ga_id: GA174932
+  publish_date: '2022-05-26'
+  value: null
+  reason: Decrease in funding

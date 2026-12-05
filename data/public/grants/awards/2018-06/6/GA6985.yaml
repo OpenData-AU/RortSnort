@@ -1,0 +1,37 @@
+award:
+  ga_id: GA6985
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: Away from Base
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2017-11-13'
+  publish_date: '2018-06-06'
+  start_date: '2018-01-01'
+  end_date: '2019-04-30'
+  value: 3695690.0
+  variation_value: 831307.0
+  recipient_name: Batchelor Institute of Indigenous Tertiary Education
+  recipient_abn: '32039179166'
+  recipient_suburb: BATCHELOR
+  recipient_postcode: 0845
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4526997.0
+revisions:
+- ga_version_id: GA6985-V1
+  ga_id: GA6985
+  publish_date: '2018-09-05'
+  value: null
+  reason: Reduction to the grant term.
+- ga_version_id: GA6985-V2
+  ga_id: GA6985
+  publish_date: '2018-09-24'
+  value: 831307.0
+  reason: Increase of the grant value.

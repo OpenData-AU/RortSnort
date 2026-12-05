@@ -1,0 +1,45 @@
+award:
+  ga_id: GA219538
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5231
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-10-21'
+  publish_date: '2022-03-04'
+  start_date: '2022-03-01'
+  end_date: '2024-06-30'
+  value: 3007786.32
+  variation_value: 3151468.12
+  recipient_name: WA Primary Health Alliance Limited
+  recipient_abn: '11602416697'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6159254.4399999995
+revisions:
+- ga_version_id: GA219538-V1
+  ga_id: GA219538
+  publish_date: '2022-04-28'
+  value: 343376.34
+  reason: Increase in funding
+- ga_version_id: GA219538-V2
+  ga_id: GA219538
+  publish_date: '2022-05-02'
+  value: 686752.68
+  reason: Increase in funding
+- ga_version_id: GA219538-V3
+  ga_id: GA219538
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA219538-V4
+  ga_id: GA219538
+  publish_date: '2025-07-08'
+  value: 2121339.1
+  reason: Change to End Date

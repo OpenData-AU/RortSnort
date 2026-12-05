@@ -1,0 +1,44 @@
+award:
+  ga_id: GA215407
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: An investigation into CD1a, a versatile antigen-presenting molecule
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to investigate how T lymphocytes are activated by lipids
+    presented by the skin-associated antigen-presenting molecule, CD1a.  Using X-ray
+    crystallography and cellular immunology, we will provide fundamental insight into
+    this poorly understood immunological axis. We will determine the molecular basis
+    for how CD1a presents diverse self and foreign lipids, and how such CD1a-lipid
+    complexes are recognised by the responding T cells. This basic science discovery
+    project will provide substantial new knowledge in the burgeoning field of lipid-mediated
+    immunity, which should ultimately lead to new therapies targeting the CD1a lipid
+    display molecule to either prevent immune mediated damage or promote protective
+    immunity as required.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 574386.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA215407-V1
+  ga_id: GA215407
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215407-V2
+  ga_id: GA215407
+  publish_date: '2025-06-24'
+  value: null
+  reason: Variation to Grant

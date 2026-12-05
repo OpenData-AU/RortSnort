@@ -1,0 +1,40 @@
+award:
+  ga_id: GA77977
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Rural Generalist Pathway
+  sub_program: National Rural Generalist Pathway
+  category: Public Health Services
+  go_id: GO2747
+  selection_process: Targeted or Restricted Competitive
+  purpose: National Rural Generalist Pathway
+  approval_date: '2020-02-18'
+  publish_date: '2020-05-13'
+  start_date: '2020-05-11'
+  end_date: '2020-08-31'
+  value: 690000.0
+  variation_value: 3450000.0
+  recipient_name: Northern Territory of Australia
+  recipient_abn: '84085734992'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4140000.0
+revisions:
+- ga_version_id: GA77977-V1
+  ga_id: GA77977
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA77977-V2
+  ga_id: GA77977
+  publish_date: '2020-11-25'
+  value: 3450000.0
+  reason: Increase in funding
+- ga_version_id: GA77977-V3
+  ga_id: GA77977
+  publish_date: '2020-12-22'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA122245
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: JV Day Club
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO2385
+  selection_process: Open Non-competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2020-06-19'
+  publish_date: '2020-09-14'
+  start_date: '2020-09-11'
+  end_date: '2021-06-18'
+  value: 4471.0
+  variation_value: null
+  recipient_name: Warrnambool RSL Sub-Branch Inc.
+  recipient_abn: '18116186133'
+  recipient_suburb: WARRNAMBOOL
+  recipient_postcode: '3280'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA122245-V1
+  ga_id: GA122245
+  publish_date: '2021-09-21'
+  value: null
+  reason: Change to End Date

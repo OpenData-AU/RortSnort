@@ -1,0 +1,58 @@
+award:
+  ga_id: GA256747
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: One-off/Ad hoc
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-03-01'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-07-31'
+  value: 472220.89
+  variation_value: 2449238.13
+  recipient_name: Meals on Wheels North West Inc.
+  recipient_abn: '25273174662'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2921459.02
+revisions:
+- ga_version_id: GA256747-V1
+  ga_id: GA256747
+  publish_date: '2022-11-09'
+  value: 274995.72
+  reason: Increase in funding
+- ga_version_id: GA256747-V2
+  ga_id: GA256747
+  publish_date: '2023-02-10'
+  value: 809889.3
+  reason: Increase in funding
+- ga_version_id: GA256747-V3
+  ga_id: GA256747
+  publish_date: '2023-06-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256747-V4
+  ga_id: GA256747
+  publish_date: '2024-02-09'
+  value: 136125.0
+  reason: Increase in funding
+- ga_version_id: GA256747-V5
+  ga_id: GA256747
+  publish_date: '2024-06-03'
+  value: 1120014.18
+  reason: Change to End Date
+- ga_version_id: GA256747-V6
+  ga_id: GA256747
+  publish_date: '2025-01-08'
+  value: 108213.93
+  reason: Increase in funding

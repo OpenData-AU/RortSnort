@@ -1,0 +1,38 @@
+award:
+  ga_id: GA32018
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-11-22'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 311639.47
+  variation_value: 638473.0800000001
+  recipient_name: Equity Works Assoc. Inc
+  recipient_abn: '58867365549'
+  recipient_suburb: MAROOCHYDORE
+  recipient_postcode: '4558'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 950112.55
+revisions:
+- ga_version_id: GA32018-V1
+  ga_id: GA32018
+  publish_date: '2019-09-06'
+  value: 209271.07
+  reason: Increase in funding
+- ga_version_id: GA32018-V2
+  ga_id: GA32018
+  publish_date: '2020-08-26'
+  value: 429202.01
+  reason: Change to End Date

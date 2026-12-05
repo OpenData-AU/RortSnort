@@ -1,0 +1,44 @@
+award:
+  ga_id: GA217015
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Postgraduate Scholarships
+  sub_program: An integration of multi-omics and machine learning to stratify patients
+    with lupus nephritis for precision medicine
+  category: Medical Research
+  go_id: GO4761
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project will investigate genetic and metabolic changes associated
+    with Lupus Nephritis (LN).  I will undertake transitional, genomic and metabolic
+    profiling of patients to assess alterations associated with disease activity in
+    LN. I will then analyse this data using machine learning to stratify patient disease
+    class and generate non- invasive disease markers to predict LN activity and uncover
+    new drug targets. This approach will provide personalised medicine for patients
+    with LN.
+  approval_date: '2021-10-16'
+  publish_date: '2022-02-07'
+  start_date: '2022-01-01'
+  end_date: '2028-12-31'
+  value: 132383.75
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: St Lucia
+  recipient_postcode: '4072'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA217015-V1
+  ga_id: GA217015
+  publish_date: '2025-02-10'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy
+- ga_version_id: GA217015-V2
+  ga_id: GA217015
+  publish_date: '2026-01-19'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

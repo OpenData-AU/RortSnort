@@ -1,0 +1,45 @@
+award:
+  ga_id: GA14466
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Psychosocial Support
+  sub_program: Partners in Recovery and Day
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Partners in Recovery and Day to Day Living
+  approval_date: '2018-05-14'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2021-10-31'
+  value: 5242792.5
+  variation_value: 7199272.59
+  recipient_name: HNECC Limited
+  recipient_abn: '51604341362'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12442065.09
+revisions:
+- ga_version_id: GA14466-V1
+  ga_id: GA14466
+  publish_date: '2019-03-29'
+  value: 5132200.25
+  reason: Change to End Date
+- ga_version_id: GA14466-V2
+  ga_id: GA14466
+  publish_date: '2020-08-26'
+  value: 1779268.94
+  reason: Increase in funding
+- ga_version_id: GA14466-V3
+  ga_id: GA14466
+  publish_date: '2020-11-11'
+  value: 287803.4
+  reason: Increase in funding
+- ga_version_id: GA14466-V4
+  ga_id: GA14466
+  publish_date: '2020-12-24'
+  value: null
+  reason: Change to End Date

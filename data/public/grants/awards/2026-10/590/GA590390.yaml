@@ -1,0 +1,33 @@
+award:
+  ga_id: GA590390
+  uuid: null
+  agency: Department of Social Services
+  program: DPFO ILC Readiness Grant Round 2018-19
+  sub_program: NDIS Disabled Peoples and Families Organisations - ILC Readiness Grant
+    Round 2018-19
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Funds projects to build the efficacy of Disabled Peoples and Families Organisations
+    (DPFOs) to deliver ILC activities and to sustainably operate within the NDIS environment.
+  approval_date: '2019-03-26'
+  publish_date: '2026-10-22'
+  start_date: '2020-11-18'
+  end_date: '2020-12-30'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Aus Docc Inc.
+  recipient_abn: '54754767674'
+  recipient_suburb: SEAHOLME
+  recipient_postcode: '3018'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590390-V1
+  ga_id: GA590390
+  publish_date: '2026-10-22'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA44944.

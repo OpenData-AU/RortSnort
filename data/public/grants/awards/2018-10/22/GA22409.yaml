@@ -1,0 +1,30 @@
+award:
+  ga_id: GA22409
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Northern Territory Jobs Package
+  sub_program: Northern Territory Jobs Package
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Northern Territory Jobs Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-10-02'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 1254240.94
+  variation_value: 1271800.31
+  recipient_name: East Arnhem Regional Council
+  recipient_abn: '92334301078'
+  recipient_suburb: NHULUNBUY
+  recipient_postcode: 0880
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2526041.25
+revisions:
+- ga_version_id: GA22409-V1
+  ga_id: GA22409
+  publish_date: '2020-08-26'
+  value: 1271800.31
+  reason: Change to End Date

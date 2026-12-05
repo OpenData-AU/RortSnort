@@ -1,0 +1,31 @@
+award:
+  ga_id: GA475625
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-30'
+  publish_date: '2025-06-06'
+  start_date: '2025-06-04'
+  end_date: '2026-11-30'
+  value: 1417195.74
+  variation_value: 258000.0
+  recipient_name: Capalaba Kids Early Learning Centre
+  recipient_abn: '66195877388'
+  recipient_suburb: Stretton
+  recipient_postcode: '4116'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1675195.74
+revisions:
+- ga_version_id: GA475625-V1
+  ga_id: GA475625
+  publish_date: '2025-09-08'
+  value: 258000.0
+  reason: Additional services resulting in increase to funding

@@ -1,0 +1,39 @@
+award:
+  ga_id: GA151391
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Sanctuary Point Shared Use Path project will construct a path from
+    Nulla Place through reserve along Wool Lane, Kerry Street, Anson Street and ending
+    in Loralyn Avenue.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To link existing pathways in the area by providing safe access for cyclists
+    and pedestrians.
+  approval_date: '2020-11-12'
+  publish_date: '2021-02-17'
+  start_date: '2021-02-05'
+  end_date: '2021-10-29'
+  value: 400000.0
+  variation_value: 400000.0
+  recipient_name: Shoalhaven City Council
+  recipient_abn: '59855182344'
+  recipient_suburb: Nowra
+  recipient_postcode: '2541'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2540
+  total_value: 800000.0
+revisions:
+- ga_version_id: GA151391-V1
+  ga_id: GA151391
+  publish_date: '2026-07-02'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA151391-V2
+  ga_id: GA151391
+  publish_date: '2026-07-02'
+  value: 400000.0
+  reason: Project Terminated

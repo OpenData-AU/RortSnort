@@ -1,0 +1,30 @@
+award:
+  ga_id: GA475438
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - NSW Undergraduate
+  category: Education Support
+  go_id: GO7331
+  selection_process: Demand Driven
+  purpose: Commonwealth Teaching Scholarships - Round 2 (2025)
+  approval_date: '2025-05-29'
+  publish_date: '2025-06-05'
+  start_date: '2025-05-29'
+  end_date: '2038-12-31'
+  value: 360000.0
+  variation_value: -40000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2000
+  total_value: 320000.0
+revisions:
+- ga_version_id: GA475438-V1
+  ga_id: GA475438
+  publish_date: '2026-06-24'
+  value: -40000.0
+  reason: Participant Withdrawal

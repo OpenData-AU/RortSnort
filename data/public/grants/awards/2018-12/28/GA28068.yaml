@@ -1,0 +1,47 @@
+award:
+  ga_id: GA28068
+  uuid: null
+  agency: Department of Social Services
+  program: ADE wage supplementation
+  sub_program: Wage supplementation for Australian Disability Enterprises
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Wage supplementation to help the supported employment sector work towards
+    new wage arrangements for supported employees currently working in Australian
+    Disability Enterprises.
+  approval_date: '2018-08-24'
+  publish_date: '2018-12-17'
+  start_date: '2018-11-01'
+  end_date: '2019-06-30'
+  value: 16642.62
+  variation_value: null
+  recipient_name: Woodbine Inc.
+  recipient_abn: '54139944572'
+  recipient_suburb: WARRACKNABEAL
+  recipient_postcode: '3393'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA28068-V1
+  ga_id: GA28068
+  publish_date: '2019-01-18'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA28068-V2
+  ga_id: GA28068
+  publish_date: '2019-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA28068-V3
+  ga_id: GA28068
+  publish_date: '2019-10-18'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA28068-V4
+  ga_id: GA28068
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date

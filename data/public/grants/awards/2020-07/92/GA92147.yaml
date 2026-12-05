@@ -1,0 +1,33 @@
+award:
+  ga_id: GA92147
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2020-06-19'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-06'
+  end_date: '2021-06-30'
+  value: 16179.9
+  variation_value: 16827.1
+  recipient_name: Annecto Inc.
+  recipient_abn: '69045491808'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33007.0
+revisions:
+- ga_version_id: GA92147-V1
+  ga_id: GA92147
+  publish_date: '2020-08-26'
+  value: 16827.1
+  reason: Increase in funding

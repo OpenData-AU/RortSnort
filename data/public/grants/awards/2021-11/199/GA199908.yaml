@@ -1,0 +1,55 @@
+award:
+  ga_id: GA199908
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-01'
+  start_date: '2021-10-27'
+  end_date: '2022-12-31'
+  value: 281656.23
+  variation_value: 77737.16
+  recipient_name: Eyre and Far North Local Health Network Incorporated
+  recipient_abn: '34412710120'
+  recipient_suburb: PORT LINCOLN
+  recipient_postcode: '5606'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 359393.39
+revisions:
+- ga_version_id: GA199908-V1
+  ga_id: GA199908
+  publish_date: '2022-08-04'
+  value: 1295.78
+  reason: Increase in funding
+- ga_version_id: GA199908-V2
+  ga_id: GA199908
+  publish_date: '2022-08-17'
+  value: 6792.14
+  reason: Increase in funding
+- ga_version_id: GA199908-V3
+  ga_id: GA199908
+  publish_date: '2022-10-28'
+  value: 77434.44
+  reason: Increase in funding
+- ga_version_id: GA199908-V4
+  ga_id: GA199908
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA199908-V5
+  ga_id: GA199908
+  publish_date: '2022-12-21'
+  value: -9831.42
+  reason: Decrease in funding
+- ga_version_id: GA199908-V6
+  ga_id: GA199908
+  publish_date: '2023-07-31'
+  value: 2046.22
+  reason: Increase in funding

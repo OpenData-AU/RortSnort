@@ -1,0 +1,37 @@
+award:
+  ga_id: GA482374
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Community cottage respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1608745.07
+  variation_value: 58305.009999999995
+  recipient_name: Brotherhood of St. Laurence
+  recipient_abn: '24603467024'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1667050.08
+revisions:
+- ga_version_id: GA482374-V1
+  ga_id: GA482374
+  publish_date: '2026-01-28'
+  value: 35267.75
+  reason: Increase in funding
+- ga_version_id: GA482374-V2
+  ga_id: GA482374
+  publish_date: '2026-11-26'
+  value: 23037.26
+  reason: Increase in funding

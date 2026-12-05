@@ -1,0 +1,35 @@
+award:
+  ga_id: GA106910
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 36480.0
+  variation_value: 18240.0
+  recipient_name: The Chung Wah Association
+  recipient_abn: '31621821100'
+  recipient_suburb: NORTHBRIDGE
+  recipient_postcode: '6003'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 54720.0
+revisions:
+- ga_version_id: GA106910-V1
+  ga_id: GA106910
+  publish_date: '2021-02-11'
+  value: 18240.0
+  reason: Increase in funding
+- ga_version_id: GA106910-V2
+  ga_id: GA106910
+  publish_date: '2021-03-02'
+  value: null
+  reason: Change to End Date

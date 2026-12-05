@@ -1,0 +1,71 @@
+award:
+  ga_id: GA405908
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Operational - AOD Treatment
+  sub_program: Non Government Organisation Treatment Grants Program
+  category: Addiction and Substance Abuse
+  go_id: GO5364
+  selection_process: Closed Non-Competitive
+  purpose: PHN AOD Operational - AOD Treatment
+  approval_date: '2016-04-22'
+  publish_date: '2024-11-22'
+  start_date: '2016-07-01'
+  end_date: '2020-06-30'
+  value: 1179553.53
+  variation_value: 12477022.49
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13656576.02
+revisions:
+- ga_version_id: GA405908-V1
+  ga_id: GA405908
+  publish_date: '2024-11-22'
+  value: 2436079.8
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA405908-V2
+  ga_id: GA405908
+  publish_date: '2024-11-22'
+  value: 13624.2
+  reason: Variation to add funding
+- ga_version_id: GA405908-V3
+  ga_id: GA405908
+  publish_date: '2024-11-22'
+  value: 2518232.81
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA405908-V4
+  ga_id: GA405908
+  publish_date: '2024-11-22'
+  value: 2596886.26
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA405908-V5
+  ga_id: GA405908
+  publish_date: '2024-11-22'
+  value: 9640.55
+  reason: Variation to add funding
+- ga_version_id: GA405908-V6
+  ga_id: GA405908
+  publish_date: '2025-07-01'
+  value: 51984.13
+  reason: Variation to add funding
+- ga_version_id: GA405908-V7
+  ga_id: GA405908
+  publish_date: '2025-08-05'
+  value: 3486676.46
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA405908-V8
+  ga_id: GA405908
+  publish_date: '2025-11-26'
+  value: -5610.76
+  reason: Decrease in funding
+- ga_version_id: GA405908-V9
+  ga_id: GA405908
+  publish_date: '2026-07-02'
+  value: 1369509.04
+  reason: Change to End Date

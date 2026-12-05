@@ -1,0 +1,74 @@
+award:
+  ga_id: GA12572
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 702506.9
+  variation_value: 2008072.0999999999
+  recipient_name: The Mary Potter Nursing Home and The Ethel Forrest Day Care Centre
+    Pty Limited
+  recipient_abn: '75002556872'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2710579.0
+revisions:
+- ga_version_id: GA12572-V1
+  ga_id: GA12572
+  publish_date: '2018-12-06'
+  value: 47613.92
+  reason: Increase in funding
+- ga_version_id: GA12572-V2
+  ga_id: GA12572
+  publish_date: '2019-05-13'
+  value: 11251.81
+  reason: Increase in funding
+- ga_version_id: GA12572-V3
+  ga_id: GA12572
+  publish_date: '2020-08-26'
+  value: 796762.7
+  reason: Change to End Date
+- ga_version_id: GA12572-V4
+  ga_id: GA12572
+  publish_date: '2020-10-26'
+  value: 3774.33
+  reason: Increase in funding
+- ga_version_id: GA12572-V5
+  ga_id: GA12572
+  publish_date: '2022-04-12'
+  value: 408673.68
+  reason: Increase in funding
+- ga_version_id: GA12572-V6
+  ga_id: GA12572
+  publish_date: '2022-06-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12572-V7
+  ga_id: GA12572
+  publish_date: '2023-04-05'
+  value: 429107.37
+  reason: Increase in funding
+- ga_version_id: GA12572-V8
+  ga_id: GA12572
+  publish_date: '2023-06-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12572-V9
+  ga_id: GA12572
+  publish_date: '2024-09-13'
+  value: 310888.29
+  reason: Change to End Date

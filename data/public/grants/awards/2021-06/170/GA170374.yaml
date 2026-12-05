@@ -1,0 +1,57 @@
+award:
+  ga_id: GA170374
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 MH-Further Supp VIC-Beyond Blue
+  sub_program: COVID-19 Mental Health -Further Mental Health Support for Victorians
+    - Beyond Blue
+  category: Mental Health
+  go_id: GO5012
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Mental Health -Further Mental Health Support for Victorians -
+    Beyond Blue
+  approval_date: '2021-05-04'
+  publish_date: '2021-06-09'
+  start_date: '2021-06-07'
+  end_date: '2021-12-31'
+  value: 7052000.0
+  variation_value: 4361055.31
+  recipient_name: Beyond Blue Limited
+  recipient_abn: '87093865840'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11413055.309999999
+revisions:
+- ga_version_id: GA170374-V1
+  ga_id: GA170374
+  publish_date: '2021-12-02'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA170374-V2
+  ga_id: GA170374
+  publish_date: '2022-01-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA170374-V3
+  ga_id: GA170374
+  publish_date: '2022-08-04'
+  value: 4200000.0
+  reason: Increase in funding
+- ga_version_id: GA170374-V4
+  ga_id: GA170374
+  publish_date: '2022-08-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA170374-V5
+  ga_id: GA170374
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA170374-V6
+  ga_id: GA170374
+  publish_date: '2023-07-31'
+  value: 161055.31
+  reason: Increase in funding

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA35943
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-11-15'
+  publish_date: '2019-03-18'
+  start_date: '2019-03-02'
+  end_date: '2020-06-30'
+  value: 38615.06
+  variation_value: -25954.39
+  recipient_name: Multicap Tasmania Inc.
+  recipient_abn: '87395581892'
+  recipient_suburb: BURNIE
+  recipient_postcode: '7320'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12660.669999999998
+revisions:
+- ga_version_id: GA35943-V1
+  ga_id: GA35943
+  publish_date: '2019-06-25'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA35943-V2
+  ga_id: GA35943
+  publish_date: '2019-07-05'
+  value: -25954.39
+  reason: Decrease in funding

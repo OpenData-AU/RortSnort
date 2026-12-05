@@ -1,0 +1,32 @@
+award:
+  ga_id: GA474699
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - QLD Undergraduate
+  category: Education Support
+  go_id: GO7331
+  selection_process: Demand Driven
+  purpose: 'Commonwealth Teaching Scholarships - Round 2 (2025)Note: There is ONE
+    person receiving this grant now. Original grant record was published as an aggregate
+    and cannot be changed now.'
+  approval_date: '2025-05-22'
+  publish_date: '2025-05-28'
+  start_date: '2025-05-22'
+  end_date: '2038-06-30'
+  value: 70000.0
+  variation_value: -35000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 35000.0
+revisions:
+- ga_version_id: GA474699-V1
+  ga_id: GA474699
+  publish_date: '2025-07-01'
+  value: -35000.0
+  reason: Withdrawal from the 2025 CTS program.

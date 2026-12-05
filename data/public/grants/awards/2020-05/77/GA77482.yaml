@@ -1,0 +1,32 @@
+award:
+  ga_id: GA77482
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Ellenbrook Mobile closed circuit television (CCTV) project will
+    purchase three mobile pole-mounted CCTV units for the Ellenbrook area.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The purpose is to improve community safety in the Ellenbrook area.
+  approval_date: '2020-02-28'
+  publish_date: '2020-05-11'
+  start_date: '2020-05-06'
+  end_date: '2020-09-30'
+  value: 100000.0
+  variation_value: null
+  recipient_name: City of Swan
+  recipient_abn: '21086180442'
+  recipient_suburb: Midland
+  recipient_postcode: '6056'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6069
+  total_value: null
+revisions:
+- ga_version_id: GA77482-V1
+  ga_id: GA77482
+  publish_date: '2020-11-26'
+  value: null
+  reason: Extension to end date, change to grant recipient post code

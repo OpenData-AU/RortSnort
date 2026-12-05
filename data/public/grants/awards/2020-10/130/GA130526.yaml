@@ -1,0 +1,35 @@
+award:
+  ga_id: GA130526
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-10-06'
+  publish_date: '2020-10-22'
+  start_date: '2020-10-15'
+  end_date: '2021-02-28'
+  value: 26880.0
+  variation_value: 15520.0
+  recipient_name: Pulse Staffing Australia Pty Ltd
+  recipient_abn: '35088197237'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 42400.0
+revisions:
+- ga_version_id: GA130526-V1
+  ga_id: GA130526
+  publish_date: '2021-02-26'
+  value: 15520.0
+  reason: Increase in funding
+- ga_version_id: GA130526-V2
+  ga_id: GA130526
+  publish_date: '2021-04-07'
+  value: null
+  reason: Change to End Date

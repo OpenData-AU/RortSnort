@@ -1,0 +1,49 @@
+award:
+  ga_id: GA2081
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Quantitative three-dimensional imaging of membrane proteins
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to address the challenge of in-situ quantification of
+    membrane proteins through the emerging field of antibody-imaging mass spectrometry.
+    The project will develop new protocols for quantitative three-dimensional imaging
+    that aim to negate histological artifacts created by freeze-thaw and cryo-sectioning.  Membrane
+    proteins are involved in numerous cellular functions and this project expects
+    to increase our knowledge of these fundamental biological processes by providing
+    new insights into the study of these essential biomolecules. Tracking protein
+    heterogeneity in three-dimensions will provide significant benefits to our understanding
+    of systems biology and will benefit numerous area, including the pharmaceutical
+    industry.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 374200.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA2081-V1
+  ga_id: GA2081
+  publish_date: '2021-04-12'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2081-V2
+  ga_id: GA2081
+  publish_date: '2021-07-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2081-V3
+  ga_id: GA2081
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

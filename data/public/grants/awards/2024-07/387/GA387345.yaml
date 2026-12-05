@@ -1,0 +1,30 @@
+award:
+  ga_id: GA387345
+  uuid: null
+  agency: Attorney-General's Department
+  program: Payments for Grants to Australian Orgs
+  sub_program: Payments for grants to Australian organisations
+  category: Social Justice
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Payments for grants to Australian organisations
+  approval_date: '2022-06-24'
+  publish_date: '2024-07-19'
+  start_date: '2023-11-24'
+  end_date: '2025-06-30'
+  value: 257146.31
+  variation_value: 253535.0
+  recipient_name: The Australasian Institute of Judicial Administration Inc
+  recipient_abn: '13063150739'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 510681.31
+revisions:
+- ga_version_id: GA387345-V1
+  ga_id: GA387345
+  publish_date: '2025-06-04'
+  value: 253535.0
+  reason: Change to End Date

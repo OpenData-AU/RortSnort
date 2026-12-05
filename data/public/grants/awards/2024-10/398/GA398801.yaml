@@ -1,0 +1,41 @@
+award:
+  ga_id: GA398801
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Powering the Reg Fund - Critical Inputs to Clean Energy Ind
+  sub_program: Alternative Fuels Project
+  category: Energy Resources
+  go_id: GO6380
+  selection_process: Open Competitive
+  purpose: Grant funding will support increased domestic production of lower-carbon
+    cement at Adbri Limiteds Birkenhead Cement Plant. Involving the installation of
+    a Front-End Kiln Firing system and associated material handling infrastructure
+    to increase the use of Refuse Derived Fuel (RDF) as an alternative to natural
+    gas, the project will reduce CO2 emissions intensity, strengthen domestic cement
+    manufacturing, improve RDF supply chain resilience, and support diversion of waste
+    from landfill.
+  approval_date: '2024-04-04'
+  publish_date: '2024-10-10'
+  start_date: '2024-10-07'
+  end_date: '2026-09-07'
+  value: 55000000.0
+  variation_value: 13750000.0
+  recipient_name: ADBRI LIMITED
+  recipient_abn: '15007596018'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5015
+  total_value: 68750000.0
+revisions:
+- ga_version_id: GA398801-V1
+  ga_id: GA398801
+  publish_date: '2026-09-14'
+  value: null
+  reason: extension of grant term
+- ga_version_id: GA398801-V2
+  ga_id: GA398801
+  publish_date: '2026-10-19'
+  value: 13750000.0
+  reason: Updating value

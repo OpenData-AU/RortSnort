@@ -1,0 +1,48 @@
+award:
+  ga_id: GA15780
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1199253.02
+  variation_value: 1939051.28
+  recipient_name: Gladstone Community Linking Agency Inc
+  recipient_abn: '49376131348'
+  recipient_suburb: GLADSTONE
+  recipient_postcode: '4680'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3138304.3
+revisions:
+- ga_version_id: GA15780-V1
+  ga_id: GA15780
+  publish_date: '2019-03-29'
+  value: 17988.81
+  reason: Increase in funding
+- ga_version_id: GA15780-V2
+  ga_id: GA15780
+  publish_date: '2020-08-26'
+  value: 1273821.57
+  reason: Change to End Date
+- ga_version_id: GA15780-V3
+  ga_id: GA15780
+  publish_date: '2022-04-13'
+  value: 647240.9
+  reason: Increase in funding
+- ga_version_id: GA15780-V4
+  ga_id: GA15780
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA58201
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Dehydrating Coal Seam Gas Using Membranes
+  category: Industry Innovation
+  go_id: GO2311
+  selection_process: Open Competitive
+  purpose: This project aims to improve the productivity of coal seam gas wells by
+    partially dehydrating the gas as it is produced at the well site using specially
+    developed carbon membranes.
+  approval_date: '2019-06-24'
+  publish_date: '2019-09-16'
+  start_date: '2019-09-13'
+  end_date: '2021-06-30'
+  value: 526666.8
+  variation_value: 105144.4
+  recipient_name: THE TRUSTEE FOR E M & H PEIHOPA FAMILY TRUST
+  recipient_abn: '26905191121'
+  recipient_suburb: CAPALABA
+  recipient_postcode: '4157'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4178
+  total_value: 631811.2000000001
+revisions:
+- ga_version_id: GA58201-V1
+  ga_id: GA58201
+  publish_date: '2019-10-25'
+  value: null
+  reason: Company not registered for GST
+- ga_version_id: GA58201-V2
+  ga_id: GA58201
+  publish_date: '2021-07-28'
+  value: null
+  reason: Extension of Time
+- ga_version_id: GA58201-V3
+  ga_id: GA58201
+  publish_date: '2023-04-13'
+  value: 105144.4
+  reason: Terminating contract (services commenced and are now being terminated)

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA34536
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPTP - Stakeholder
+  sub_program: Australian General Practice Training Program (AGPTP) - Stakeholder
+  category: Public Health Services
+  go_id: GO1595
+  selection_process: Closed Non-Competitive
+  purpose: This program aims to provide support for general practice training stakeholders.
+  approval_date: '2018-11-30'
+  publish_date: '2019-02-26'
+  start_date: '2019-02-13'
+  end_date: '2021-12-31'
+  value: 2154899.99
+  variation_value: 725600.0
+  recipient_name: General Practice Registrars Australia Limited
+  recipient_abn: '60108076704'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3001'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2880499.99
+revisions:
+- ga_version_id: GA34536-V1
+  ga_id: GA34536
+  publish_date: '2021-07-22'
+  value: 725600.0
+  reason: Increase in funding
+- ga_version_id: GA34536-V2
+  ga_id: GA34536
+  publish_date: '2021-08-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA34536-V3
+  ga_id: GA34536
+  publish_date: '2022-11-10'
+  value: null
+  reason: Change to End Date

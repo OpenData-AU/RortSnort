@@ -1,0 +1,42 @@
+award:
+  ga_id: GA829
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: Engaging Parents and Community - Darwin and Palmerston
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2017-11-17'
+  publish_date: '2018-01-19'
+  start_date: '2018-01-01'
+  end_date: '2019-12-31'
+  value: 413679.2
+  variation_value: 307780.0
+  recipient_name: Smith Family
+  recipient_abn: '28000030179'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 721459.2
+revisions:
+- ga_version_id: GA829-V1
+  ga_id: GA829
+  publish_date: '2020-02-04'
+  value: 413679.2
+  reason: Increase of the grant value.
+- ga_version_id: GA829-V2
+  ga_id: GA829
+  publish_date: '2020-02-20'
+  value: null
+  reason: Extension to the grant term.
+- ga_version_id: GA829-V3
+  ga_id: GA829
+  publish_date: '2021-03-04'
+  value: -105899.2
+  reason: Decrease of the grant value.

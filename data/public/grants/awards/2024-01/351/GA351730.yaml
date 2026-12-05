@@ -1,0 +1,40 @@
+award:
+  ga_id: GA351730
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 9418948.26
+  variation_value: -670718.4500000001
+  recipient_name: Care To Change Pty Ltd
+  recipient_abn: '34616235342'
+  recipient_suburb: MOUNT GRAVATT
+  recipient_postcode: '4122'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8748229.81
+revisions:
+- ga_version_id: GA351730-V1
+  ga_id: GA351730
+  publish_date: '2024-08-20'
+  value: 224320.78
+  reason: Increase in funding
+- ga_version_id: GA351730-V2
+  ga_id: GA351730
+  publish_date: '2025-01-21'
+  value: -1003431.8
+  reason: Decrease in funding
+- ga_version_id: GA351730-V3
+  ga_id: GA351730
+  publish_date: '2025-09-26'
+  value: 108392.57
+  reason: Increase in funding

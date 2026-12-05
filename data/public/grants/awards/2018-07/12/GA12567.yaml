@@ -1,0 +1,53 @@
+award:
+  ga_id: GA12567
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 773260.47
+  variation_value: 292400.09
+  recipient_name: Ravenshoe Community Centre Inc
+  recipient_abn: '77179722636'
+  recipient_suburb: RAVENSHOE
+  recipient_postcode: '4888'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1065660.56
+revisions:
+- ga_version_id: GA12567-V1
+  ga_id: GA12567
+  publish_date: '2018-12-06'
+  value: 56672.5
+  reason: Increase in funding
+- ga_version_id: GA12567-V2
+  ga_id: GA12567
+  publish_date: '2019-05-13'
+  value: 12448.99
+  reason: Increase in funding
+- ga_version_id: GA12567-V3
+  ga_id: GA12567
+  publish_date: '2020-08-26'
+  value: 881537.48
+  reason: Change to End Date
+- ga_version_id: GA12567-V4
+  ga_id: GA12567
+  publish_date: '2020-11-24'
+  value: 2.2
+  reason: Increase in funding
+- ga_version_id: GA12567-V5
+  ga_id: GA12567
+  publish_date: '2020-11-25'
+  value: -658261.08
+  reason: Decrease in funding

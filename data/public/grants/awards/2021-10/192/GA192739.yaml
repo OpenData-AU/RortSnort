@@ -1,0 +1,33 @@
+award:
+  ga_id: GA192739
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO4193
+  selection_process: Open Non-competitive
+  purpose: Funding to a liquidator of an assetless company to investigate and prepare
+    a report under section 533(2) of the Corporations Act 2001, where possible offences
+    or misconduct had occurred that may warrant ASIC commencing its own investigation
+    or taking enforcement action.
+  approval_date: '2021-08-17'
+  publish_date: '2021-10-11'
+  start_date: '2021-10-08'
+  end_date: '2022-03-31'
+  value: 230505.0
+  variation_value: 4950.0
+  recipient_name: Timothy Clifton
+  recipient_abn: '14156320044'
+  recipient_suburb: Adelaide
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: 235455.0
+revisions:
+- ga_version_id: GA192739-V1
+  ga_id: GA192739
+  publish_date: '2022-10-27'
+  value: 4950.0
+  reason: Funding increase

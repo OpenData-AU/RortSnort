@@ -1,0 +1,41 @@
+award:
+  ga_id: GA90769
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: National - Forestry Industries Plan
+  sub_program: National - Forestry Industries Plan
+  category: Rural Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Supports research and innovation, identification of infrastructure needs
+    and potential forest resources.
+  approval_date: '2020-03-31'
+  publish_date: '2020-07-04'
+  start_date: '2020-06-22'
+  end_date: '2022-06-30'
+  value: 1100000.0
+  variation_value: null
+  recipient_name: Central West NSW Forestry Hub Incorporated
+  recipient_abn: '80341087582'
+  recipient_suburb: OBERON
+  recipient_postcode: '2787'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90769-V1
+  ga_id: GA90769
+  publish_date: '2022-05-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90769-V2
+  ga_id: GA90769
+  publish_date: '2025-02-18'
+  value: null
+  reason: Extend grant term
+- ga_version_id: GA90769-V3
+  ga_id: GA90769
+  publish_date: '2025-10-03'
+  value: null
+  reason: Change to End Date

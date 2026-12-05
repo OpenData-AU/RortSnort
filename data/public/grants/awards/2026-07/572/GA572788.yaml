@@ -1,0 +1,40 @@
+award:
+  ga_id: GA572788
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-04-29'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 12934789.25
+  variation_value: 1748594.7
+  recipient_name: Multicap Tasmania Inc.
+  recipient_abn: '87395581892'
+  recipient_suburb: BURNIE
+  recipient_postcode: '7320'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14683383.95
+revisions:
+- ga_version_id: GA572788-V1
+  ga_id: GA572788
+  publish_date: '2026-08-19'
+  value: 928000.7
+  reason: Increase in funding
+- ga_version_id: GA572788-V2
+  ga_id: GA572788
+  publish_date: '2026-10-12'
+  value: 312604.94
+  reason: Increase in funding
+- ga_version_id: GA572788-V3
+  ga_id: GA572788
+  publish_date: '2026-10-28'
+  value: 507989.06
+  reason: Increase in funding

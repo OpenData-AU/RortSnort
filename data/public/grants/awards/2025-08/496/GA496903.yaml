@@ -1,0 +1,40 @@
+award:
+  ga_id: GA496903
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Future Drought Fund - Long-term Trials of Drought Resilient Farming Practices
+    - Round 2
+  sub_program: Future Drought Fund - Long-term Trials of Drought Resilient Farming
+    Practices - Round 2
+  category: Drought
+  go_id: GO7165
+  selection_process: Open Competitive
+  purpose: The program aims to investigate innovative farming practices and technologies
+    through evidence based trials to inform farmers and foster transformational change
+    to build economic, environmental and social resilience to drought and climate
+    variability
+  approval_date: '2025-03-07'
+  publish_date: '2025-08-12'
+  start_date: '2025-08-07'
+  end_date: '2030-06-30'
+  value: 8663675.9
+  variation_value: -7172895.949999999
+  recipient_name: University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1490779.9500000011
+revisions:
+- ga_version_id: GA496903-V1
+  ga_id: GA496903
+  publish_date: '2025-12-23'
+  value: 54932.9
+  reason: Change to Start Date
+- ga_version_id: GA496903-V2
+  ga_id: GA496903
+  publish_date: '2026-04-14'
+  value: -7227828.85
+  reason: Decrease in funding

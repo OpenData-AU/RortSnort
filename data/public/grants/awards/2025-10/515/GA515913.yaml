@@ -1,0 +1,36 @@
+award:
+  ga_id: GA515913
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-10-23'
+  publish_date: '2025-10-31'
+  start_date: '2025-10-29'
+  end_date: '2026-11-30'
+  value: 72000.0
+  variation_value: -44452.26
+  recipient_name: Learning Kids Montessori Lithgow Child Care Centre
+  recipient_abn: '36165127337'
+  recipient_suburb: Londonderry
+  recipient_postcode: '2753'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27547.739999999998
+revisions:
+- ga_version_id: GA515913-V1
+  ga_id: GA515913
+  publish_date: '2026-10-09'
+  value: -44452.26
+  reason: Grant Agreement Cancellation - CCS Cancelled Provider
+- ga_version_id: GA515913-V2
+  ga_id: GA515913
+  publish_date: '2026-10-09'
+  value: null
+  reason: Cancellation end date updated

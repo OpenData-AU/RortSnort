@@ -1,0 +1,37 @@
+award:
+  ga_id: GA9742
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-07-17'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 35200.0
+  variation_value: -26400.0
+  recipient_name: Belgrave South Community House Occasional Care
+  recipient_abn: '16070575440'
+  recipient_suburb: BELGRAVE SOUTH
+  recipient_postcode: '3160'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8800.0
+revisions:
+- ga_version_id: GA9742-V1
+  ga_id: GA9742
+  publish_date: '2019-04-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA9742-V2
+  ga_id: GA9742
+  publish_date: '2019-06-03'
+  value: -26400.0
+  reason: Decrease in funding

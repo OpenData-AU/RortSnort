@@ -1,0 +1,42 @@
+award:
+  ga_id: GA494085
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 635987.15
+  variation_value: -33490.19
+  recipient_name: MannaCare Inc.
+  recipient_abn: '15698364348'
+  recipient_suburb: DONCASTER
+  recipient_postcode: '3108'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 602496.96
+revisions:
+- ga_version_id: GA494085-V1
+  ga_id: GA494085
+  publish_date: '2026-02-04'
+  value: 13942.46
+  reason: Increase in funding
+- ga_version_id: GA494085-V2
+  ga_id: GA494085
+  publish_date: '2026-07-30'
+  value: -55000.0
+  reason: Decrease in funding
+- ga_version_id: GA494085-V3
+  ga_id: GA494085
+  publish_date: '2026-11-27'
+  value: 7567.35
+  reason: Increase in funding

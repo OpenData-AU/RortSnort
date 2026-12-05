@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90442
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-06-17'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-30'
+  end_date: '2021-06-30'
+  value: 237869.1
+  variation_value: 91345.75
+  recipient_name: Eacham Community Help Organization Inc.
+  recipient_abn: '18743735011'
+  recipient_suburb: MALANDA
+  recipient_postcode: '4885'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 329214.85
+revisions:
+- ga_version_id: GA90442-V1
+  ga_id: GA90442
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90442-V2
+  ga_id: GA90442
+  publish_date: '2022-06-09'
+  value: 91345.75
+  reason: Increase in funding

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA11868
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 8228.95
+  variation_value: -6171.71
+  recipient_name: ARC Disability Services Inc
+  recipient_abn: '59187522904'
+  recipient_suburb: MANUNDA
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2057.2400000000007
+revisions:
+- ga_version_id: GA11868-V1
+  ga_id: GA11868
+  publish_date: '2018-09-18'
+  value: -6171.71
+  reason: Decrease in funding
+- ga_version_id: GA11868-V2
+  ga_id: GA11868
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date

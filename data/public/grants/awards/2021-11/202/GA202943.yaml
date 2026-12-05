@@ -1,0 +1,45 @@
+award:
+  ga_id: GA202943
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-24'
+  start_date: '2021-11-22'
+  end_date: '2022-12-31'
+  value: 848989.44
+  variation_value: 736033.2999999999
+  recipient_name: Mai-Wel Limited
+  recipient_abn: '88060661476'
+  recipient_suburb: TELARAH
+  recipient_postcode: '2320'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1585022.7399999998
+revisions:
+- ga_version_id: GA202943-V1
+  ga_id: GA202943
+  publish_date: '2022-08-11'
+  value: 12792.14
+  reason: Increase in funding
+- ga_version_id: GA202943-V2
+  ga_id: GA202943
+  publish_date: '2022-10-19'
+  value: 707762.2
+  reason: Increase in funding
+- ga_version_id: GA202943-V3
+  ga_id: GA202943
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202943-V4
+  ga_id: GA202943
+  publish_date: '2023-07-31'
+  value: 15478.96
+  reason: Increase in funding

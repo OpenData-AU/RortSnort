@@ -1,0 +1,37 @@
+award:
+  ga_id: GA12839
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Digital Mental Health Services
+  sub_program: e-Mental Health Teleweb
+  category: Mental Health
+  go_id: GO4583
+  selection_process: Closed Non-Competitive
+  purpose: Increase evidence-based phone and web-based counselling and online tools
+    for those with anxiety and depression or in psychosocial crisis.  These services
+    can either supplement or substitute for existing face to face services.
+  approval_date: '2018-05-03'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 4461679.2
+  variation_value: 376640.0
+  recipient_name: On the Line Australia Limited
+  recipient_abn: '33185295654'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4838319.2
+revisions:
+- ga_version_id: GA12839-V1
+  ga_id: GA12839
+  publish_date: '2021-08-02'
+  value: 376640.0
+  reason: Increase in funding
+- ga_version_id: GA12839-V2
+  ga_id: GA12839
+  publish_date: '2021-08-11'
+  value: null
+  reason: Change to End Date

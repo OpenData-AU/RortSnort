@@ -1,0 +1,49 @@
+award:
+  ga_id: GA69069
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Single-sample unmixing with machine learning: a rock magnetic frontier'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Magnetic rock-forming minerals can record important information about Earth’s
+    magnetic field and climatic changes. In rock magnetism, we seek to quantify magnetic
+    property variations in geological materials. Existing quantification methods are
+    limited and provide bulk characterisation of all magnetic particles in a material
+    rather than diagnostic information concerning individual mineral components. This
+    Project aims to develop a machine-learning framework to "unmix"� and quantify
+    each magnetic mineral component in single natural samples, and will unlock a new
+    quantitative era in rock magnetism. It is expected to have impact beyond Earth
+    science by enabling magnetic characterisation in physics, materials science, and
+    industry.
+  approval_date: '2020-01-06'
+  publish_date: '2020-01-10'
+  start_date: '2020-01-06'
+  end_date: '2022-12-31'
+  value: 424000.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA69069-V1
+  ga_id: GA69069
+  publish_date: '2021-05-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA69069-V2
+  ga_id: GA69069
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA69069-V3
+  ga_id: GA69069
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

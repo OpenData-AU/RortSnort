@@ -1,0 +1,36 @@
+award:
+  ga_id: GA460810
+  uuid: null
+  agency: Department of Education
+  program: ECEC Worker Retention Payment
+  sub_program: Early Childhood Worker Retention Payment (WRP)
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-28'
+  publish_date: '2025-04-10'
+  start_date: '2025-04-09'
+  end_date: '2026-11-30'
+  value: 1163545.6
+  variation_value: 1149000.0
+  recipient_name: ADA MARY A'BECKETT CHILDRENS CENTRE Inc
+  recipient_abn: '20553522692'
+  recipient_suburb: Port Melbourne
+  recipient_postcode: '3207'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3207
+  total_value: 2312545.6
+revisions:
+- ga_version_id: GA460810-V1
+  ga_id: GA460810
+  publish_date: '2025-07-29'
+  value: 287150.45
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA460810-V2
+  ga_id: GA460810
+  publish_date: '2026-12-01'
+  value: 861849.55
+  reason: WRP Extension

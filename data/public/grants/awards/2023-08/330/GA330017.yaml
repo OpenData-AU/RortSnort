@@ -1,0 +1,42 @@
+award:
+  ga_id: GA330017
+  uuid: null
+  agency: Department of Social Services
+  program: Commonwealth Financial Counselling and Financial Capability
+  sub_program: Commonwealth Financial Counselling and Financial Capability
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To provide assistance to people in financial difficulty by helping them
+    to address their financial problems, make informed choices and build longer-term
+    capability to budget and manage their money.
+  approval_date: '2023-05-30'
+  publish_date: '2023-08-02'
+  start_date: '2023-08-01'
+  end_date: '2025-06-30'
+  value: 214500.0
+  variation_value: 36775.5
+  recipient_name: Metro Assist Limited
+  recipient_abn: '97196216086'
+  recipient_suburb: CAMPSIE
+  recipient_postcode: '2194'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 251275.5
+revisions:
+- ga_version_id: GA330017-V1
+  ga_id: GA330017
+  publish_date: '2024-11-20'
+  value: 5512.65
+  reason: Increase in funding
+- ga_version_id: GA330017-V2
+  ga_id: GA330017
+  publish_date: '2025-07-17'
+  value: 27698.0
+  reason: Change to End Date
+- ga_version_id: GA330017-V3
+  ga_id: GA330017
+  publish_date: '2025-08-27'
+  value: 3564.85
+  reason: Increase in funding

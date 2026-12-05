@@ -1,0 +1,31 @@
+award:
+  ga_id: GA442885
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-12'
+  publish_date: '2025-03-24'
+  start_date: '2025-03-13'
+  end_date: '2026-11-30'
+  value: 171102.35
+  variation_value: 260566.45
+  recipient_name: Penrith Montessori Academy Trust
+  recipient_abn: '71345359336'
+  recipient_suburb: Summer Hill
+  recipient_postcode: '2130'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 431668.80000000005
+revisions:
+- ga_version_id: GA442885-V1
+  ga_id: GA442885
+  publish_date: '2025-03-27'
+  value: 260566.45
+  reason: Correcting funding amount

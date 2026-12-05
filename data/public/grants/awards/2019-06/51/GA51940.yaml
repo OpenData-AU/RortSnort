@@ -1,0 +1,55 @@
+award:
+  ga_id: GA51940
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5363
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2019-03-25'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-20'
+  end_date: '2022-06-30'
+  value: 544340.35
+  variation_value: 1036671.75
+  recipient_name: Glebe House Incorporated
+  recipient_abn: '70001327626'
+  recipient_suburb: GLEBE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1581012.1
+revisions:
+- ga_version_id: GA51940-V1
+  ga_id: GA51940
+  publish_date: '2022-02-01'
+  value: 188006.8
+  reason: Increase in funding
+- ga_version_id: GA51940-V2
+  ga_id: GA51940
+  publish_date: '2022-03-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51940-V3
+  ga_id: GA51940
+  publish_date: '2023-06-30'
+  value: 592505.93
+  reason: Change to End Date
+- ga_version_id: GA51940-V4
+  ga_id: GA51940
+  publish_date: '2024-08-20'
+  value: 23875.87
+  reason: Increase in funding
+- ga_version_id: GA51940-V5
+  ga_id: GA51940
+  publish_date: '2025-02-28'
+  value: 8185.54
+  reason: Increase in funding
+- ga_version_id: GA51940-V6
+  ga_id: GA51940
+  publish_date: '2026-05-14'
+  value: 224097.61
+  reason: Change to End Date

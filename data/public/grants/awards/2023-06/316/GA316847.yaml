@@ -1,0 +1,36 @@
+award:
+  ga_id: GA316847
+  uuid: null
+  agency: Organ and Tissue Authority
+  program: National Program
+  sub_program: Funding Agreement
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Funding to support the agreed national program to improve the opportunities
+    for transplantation through increased organ and tissue donation.
+  approval_date: '2023-05-24'
+  publish_date: '2023-06-28'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 24744026.0
+  variation_value: 38203.0
+  recipient_name: State of NSW as represented by NSW Ministry of Health
+  recipient_abn: '92697899630'
+  recipient_suburb: St Leonard's
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2065
+  total_value: 24782229.0
+revisions:
+- ga_version_id: GA316847-V1
+  ga_id: GA316847
+  publish_date: '2025-04-14'
+  value: 32385.0
+  reason: Funding variation
+- ga_version_id: GA316847-V2
+  ga_id: GA316847
+  publish_date: '2026-06-23'
+  value: 5818.0
+  reason: increase value

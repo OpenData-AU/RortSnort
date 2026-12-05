@@ -1,0 +1,30 @@
+award:
+  ga_id: GA56223
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Continuity of Support
+  sub_program: Continuity of Support
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Continuity of Support
+  approval_date: '2019-03-20'
+  publish_date: '2019-07-18'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 2332254.54
+  variation_value: 51867.21
+  recipient_name: Primary Care Gold Coast Limited
+  recipient_abn: '47152953092'
+  recipient_suburb: ROBINA
+  recipient_postcode: '4226'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2384121.75
+revisions:
+- ga_version_id: GA56223-V1
+  ga_id: GA56223
+  publish_date: '2020-11-09'
+  value: 51867.21
+  reason: Increase in funding

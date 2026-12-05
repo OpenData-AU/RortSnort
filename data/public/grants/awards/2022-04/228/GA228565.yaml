@@ -1,0 +1,32 @@
+award:
+  ga_id: GA228565
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC CSA Care Finder
+  sub_program: Royal Commission Connecting Senior Australians to Aged Care Services
+    - Care Finder
+  category: Aged Care
+  go_id: GO7205
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Connecting Senior Australians to Aged Care Services -
+    Care Finder
+  approval_date: '2021-11-01'
+  publish_date: '2022-04-11'
+  start_date: '2022-04-08'
+  end_date: '2025-06-30'
+  value: 8734937.29
+  variation_value: 13386637.33
+  recipient_name: Murray PHN Limited
+  recipient_abn: '92156423755'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22121574.619999997
+revisions:
+- ga_version_id: GA228565-V1
+  ga_id: GA228565
+  publish_date: '2025-02-28'
+  value: 13386637.33
+  reason: Change to End Date

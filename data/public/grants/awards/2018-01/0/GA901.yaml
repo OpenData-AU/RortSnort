@@ -1,0 +1,42 @@
+award:
+  ga_id: GA901
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2017-09-18'
+  publish_date: '2018-01-24'
+  start_date: '2018-01-18'
+  end_date: '2019-01-22'
+  value: 55000.0
+  variation_value: null
+  recipient_name: AUSTRALIAN ORTHOPAEDIC FIXATIONS PTY LTD
+  recipient_abn: '17061949031'
+  recipient_suburb: THEBARTON
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5031
+  total_value: null
+revisions:
+- ga_version_id: GA901-V1
+  ga_id: GA901
+  publish_date: '2018-03-22'
+  value: null
+  reason: update end date
+- ga_version_id: GA901-V2
+  ga_id: GA901
+  publish_date: '2018-06-06'
+  value: null
+  reason: Extend end date, split funds over FY's
+- ga_version_id: GA901-V3
+  ga_id: GA901
+  publish_date: '2019-09-26'
+  value: null
+  reason: Extend end date

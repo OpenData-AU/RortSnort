@@ -1,0 +1,63 @@
+award:
+  ga_id: GA28409
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Defense against adversarial attacks on deep learning in computer vision
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: Computer vision applications rely heavily on deep learning, which is highly
+    vulnerable to being fooled by adding subtle perturbations to object/image textures
+    that are imperceptible to humans. This project aims to develop defense mechanisms
+    to detect and remove adversarial patterns from the input images. The project expects
+    to advance knowledge in understanding the vulnerabilities of deep learning, and
+    to design deep learning architectures that are inherently robust. The outcomes
+    of this project will increase the security and reliability of computer vision
+    by detecting, reporting and nullifying such attacks and will benefit the general
+    public and industry on many fronts.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 426000.0
+  variation_value: null
+  recipient_name: The University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: NEDLANDS
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6009
+  total_value: null
+revisions:
+- ga_version_id: GA28409-V1
+  ga_id: GA28409
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28409-V2
+  ga_id: GA28409
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28409-V3
+  ga_id: GA28409
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28409-V4
+  ga_id: GA28409
+  publish_date: '2023-03-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28409-V5
+  ga_id: GA28409
+  publish_date: '2023-03-29'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28409-V6
+  ga_id: GA28409
+  publish_date: '2024-06-24'
+  value: null
+  reason: Variation to Grant

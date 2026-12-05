@@ -1,0 +1,38 @@
+award:
+  ga_id: GA189741
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Clinical Trials and Cohort Studies
+  sub_program: Low OxyGen Intervention for Cardiac Arrest injury Limitation trial
+    (LOGICAL)
+  category: Health and Medical Research
+  go_id: GO3714
+  selection_process: Targeted or Restricted Competitive
+  purpose: Life support with mechanical ventilation (MV) is required for most patients
+    after cardiac arrest. Delivery of liberal oxygen therapy to patients receiving
+    MV is standard care and exposes them to a high oxygen dose and higher blood oxygen
+    levels. A higher amount of oxygen might be harmful after cardiac arrest, but the
+    optimal oxygen therapy in these patients is uncertain. This study tests standard
+    care versus a protective conservative dose of oxygen on neurological recovery
+    after cardiac arrest.
+  approval_date: '2021-05-25'
+  publish_date: '2021-09-21'
+  start_date: '2021-07-01'
+  end_date: '2026-06-30'
+  value: 2314402.6
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: Clayton
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA189741-V1
+  ga_id: GA189741
+  publish_date: '2026-03-23'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

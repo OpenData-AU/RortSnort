@@ -1,0 +1,39 @@
+award:
+  ga_id: GA302999
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The project is the construction of a shared unsealed bike path of at
+    least 5.4 km from Mount Torrens to Birdwood, South Australia, along a disused
+    railway corridor.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The project will be used to increase tourism and social amenity in the
+    Adelaide Hills area and increase employment, local spending and use of local services.
+  approval_date: '2023-04-28'
+  publish_date: '2023-06-30'
+  start_date: '2023-04-28'
+  end_date: '2024-09-02'
+  value: 2600000.0
+  variation_value: null
+  recipient_name: Adelaide Hills Council
+  recipient_abn: '23955071393'
+  recipient_suburb: Woodside
+  recipient_postcode: '5244'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5244
+  total_value: null
+revisions:
+- ga_version_id: GA302999-V1
+  ga_id: GA302999
+  publish_date: '2024-03-18'
+  value: null
+  reason: Extend Project end date
+- ga_version_id: GA302999-V2
+  ga_id: GA302999
+  publish_date: '2024-12-24'
+  value: null
+  reason: Change to End Date

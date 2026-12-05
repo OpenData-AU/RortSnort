@@ -1,0 +1,50 @@
+award:
+  ga_id: GA60095
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-25'
+  end_date: '2020-06-30'
+  value: 206537.0
+  variation_value: 104817.53999999998
+  recipient_name: Gunnedah Shire Council
+  recipient_abn: '80183655793'
+  recipient_suburb: GUNNEDAH
+  recipient_postcode: '2380'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 311354.54
+revisions:
+- ga_version_id: GA60095-V1
+  ga_id: GA60095
+  publish_date: '2020-04-20'
+  value: 422833.92
+  reason: Increase in funding
+- ga_version_id: GA60095-V2
+  ga_id: GA60095
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60095-V3
+  ga_id: GA60095
+  publish_date: '2020-11-09'
+  value: 1.0
+  reason: Increase in funding
+- ga_version_id: GA60095-V4
+  ga_id: GA60095
+  publish_date: '2020-11-11'
+  value: -318017.38
+  reason: Decrease in funding
+- ga_version_id: GA60095-V5
+  ga_id: GA60095
+  publish_date: '2020-12-09'
+  value: null
+  reason: Change to End Date

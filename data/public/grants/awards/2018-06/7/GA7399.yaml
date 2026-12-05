@@ -1,0 +1,37 @@
+award:
+  ga_id: GA7399
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Small Residential Institutions
+  sub_program: Small Residential Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Small residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate or cluster setting
+    of 7 to 20 beds.
+  approval_date: '2018-04-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 800221.62
+  variation_value: 836017.17
+  recipient_name: SAC (SA) Pty Ltd ATF The Marshall Care Providers Trust
+  recipient_abn: '94504257933'
+  recipient_suburb: BROADVIEW
+  recipient_postcode: '5083'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1636238.79
+revisions:
+- ga_version_id: GA7399-V1
+  ga_id: GA7399
+  publish_date: '2018-09-18'
+  value: -132518.76
+  reason: Decrease in funding
+- ga_version_id: GA7399-V2
+  ga_id: GA7399
+  publish_date: '2020-08-26'
+  value: 968535.93
+  reason: Change to End Date

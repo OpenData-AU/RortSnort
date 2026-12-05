@@ -1,0 +1,50 @@
+award:
+  ga_id: GA5274
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual�s own home.
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-13'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 4927.13
+  variation_value: 1040.1499999999999
+  recipient_name: Mambourin Enterprises Ltd
+  recipient_abn: '41725993025'
+  recipient_suburb: DERRIMUT
+  recipient_postcode: '3030'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5967.28
+revisions:
+- ga_version_id: GA5274-V1
+  ga_id: GA5274
+  publish_date: '2018-12-18'
+  value: -660.28
+  reason: Decrease in funding
+- ga_version_id: GA5274-V2
+  ga_id: GA5274
+  publish_date: '2019-02-26'
+  value: 3301.43
+  reason: Increase in funding
+- ga_version_id: GA5274-V3
+  ga_id: GA5274
+  publish_date: '2019-03-29'
+  value: -594.27
+  reason: Decrease in funding
+- ga_version_id: GA5274-V4
+  ga_id: GA5274
+  publish_date: '2020-08-26'
+  value: 33.84
+  reason: Change to End Date
+- ga_version_id: GA5274-V5
+  ga_id: GA5274
+  publish_date: '2020-09-16'
+  value: -1040.57
+  reason: Decrease in funding

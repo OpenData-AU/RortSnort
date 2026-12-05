@@ -1,0 +1,36 @@
+award:
+  ga_id: GA7427
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Support
+  sub_program: Other Community Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community support services other than those outlined in other community
+    support service types.
+  approval_date: '2018-03-09'
+  publish_date: '2018-06-22'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 11857.63
+  variation_value: -7649.41
+  recipient_name: The Uniting Church in Australia Property Trust (N.S.W.)
+  recipient_abn: '77005284605'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4208.219999999999
+revisions:
+- ga_version_id: GA7427-V1
+  ga_id: GA7427
+  publish_date: '2018-09-18'
+  value: -7649.4
+  reason: Decrease in funding
+- ga_version_id: GA7427-V2
+  ga_id: GA7427
+  publish_date: '2019-04-18'
+  value: -0.01
+  reason: Decrease in funding

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA482887
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Home Care Support for Informal Carers
+  sub_program: Royal Commission Home Care Support for Informal Carers
+  category: Aged Care
+  go_id: GO7420
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Home Care Support for Informal Carers
+  approval_date: '2025-02-28'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-30'
+  value: 5500000.0
+  variation_value: 2750000.0
+  recipient_name: HammondCare
+  recipient_abn: '48000026219'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8250000.0
+revisions:
+- ga_version_id: GA482887-V1
+  ga_id: GA482887
+  publish_date: '2026-03-03'
+  value: 2750000.0
+  reason: Change to End Date

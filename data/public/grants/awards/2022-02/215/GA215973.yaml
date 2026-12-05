@@ -1,0 +1,37 @@
+award:
+  ga_id: GA215973
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Support Informal Carers - NDSP
+  sub_program: Royal Commission - Home Care Support for Informal Carers - NDSP Expansion
+    & Evaluation
+  category: Aged Care
+  go_id: GO5144
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission - Home Care Support for Informal Carers - NDSP Expansion
+    & Evaluation
+  approval_date: '2021-12-10'
+  publish_date: '2022-02-01'
+  start_date: '2022-01-15'
+  end_date: '2025-06-30'
+  value: 101299000.0
+  variation_value: 43661359.04
+  recipient_name: Dementia & Alzheimer's Australia Ltd
+  recipient_abn: '79625582771'
+  recipient_suburb: GRIFFITH
+  recipient_postcode: '2603'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 144960359.04
+revisions:
+- ga_version_id: GA215973-V1
+  ga_id: GA215973
+  publish_date: '2024-11-06'
+  value: 5224247.14
+  reason: Increase in funding
+- ga_version_id: GA215973-V2
+  ga_id: GA215973
+  publish_date: '2025-05-07'
+  value: 38437111.9
+  reason: Change to End Date

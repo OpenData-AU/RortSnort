@@ -1,0 +1,36 @@
+award:
+  ga_id: GA41023
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Community Care
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO1006
+  selection_process: Open Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2019-02-13'
+  publish_date: '2019-05-02'
+  start_date: '2019-04-12'
+  end_date: '2020-02-13'
+  value: 6674.29
+  variation_value: null
+  recipient_name: Legacy Northern Suburbs Widows Guild
+  recipient_abn: null
+  recipient_suburb: GLENORCHY
+  recipient_postcode: '7010'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA41023-V1
+  ga_id: GA41023
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA41023-V2
+  ga_id: GA41023
+  publish_date: '2021-04-20'
+  value: null
+  reason: Change to End Date

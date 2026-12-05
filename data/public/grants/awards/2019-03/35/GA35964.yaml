@@ -1,0 +1,38 @@
+award:
+  ga_id: GA35964
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2018-12-01'
+  publish_date: '2019-03-18'
+  start_date: '2018-12-28'
+  end_date: '2020-06-30'
+  value: 8665.45
+  variation_value: 4245.450000000001
+  recipient_name: Golden Glow Corporation (NT) Pty. Ltd.
+  recipient_abn: '41097382600'
+  recipient_suburb: WANGURI
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12910.900000000001
+revisions:
+- ga_version_id: GA35964-V1
+  ga_id: GA35964
+  publish_date: '2020-08-26'
+  value: 5660.6
+  reason: Change to End Date
+- ga_version_id: GA35964-V2
+  ga_id: GA35964
+  publish_date: '2021-03-24'
+  value: -1415.15
+  reason: Decrease in funding

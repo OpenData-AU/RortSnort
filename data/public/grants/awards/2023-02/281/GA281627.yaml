@@ -1,0 +1,44 @@
+award:
+  ga_id: GA281627
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Synthetic biology tools for just-in-time control of biosynthetic pathways
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: Synthetic biology enables sustainable synthesis of precious chemicals,
+    ranging from drugs to biomaterials. Using microbes, high production levels are
+    usually attained by overexpressing the genes that make the desired product, but
+    this simple approach often fails for antibiotics and other compounds that are
+    toxic to microbes. Using synthetic biology this project builds genetic circuits
+    enabling smart, just-in-time activation of target genes, which is pervasive in
+    natural pathways. Using these circuits we will boost 1) the production of a valuable
+    antibiotic and 2) calcite precipitation in self-healing concrete. This approach
+    enables the biosynthesis of many other chemicals, leading to cleaner and greener
+    bio-factories.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 458799.0
+  variation_value: null
+  recipient_name: The University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: NEDLANDS
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6009
+  total_value: null
+revisions:
+- ga_version_id: GA281627-V1
+  ga_id: GA281627
+  publish_date: '2024-06-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281627-V2
+  ga_id: GA281627
+  publish_date: '2026-04-28'
+  value: null
+  reason: Variation to Grant

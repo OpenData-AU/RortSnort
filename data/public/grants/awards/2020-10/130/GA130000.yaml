@@ -1,0 +1,40 @@
+award:
+  ga_id: GA130000
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 MH - Add Gaps Serv for Vul Pop
+  sub_program: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  category: Mental Health
+  go_id: GO4199
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  approval_date: '2020-08-11'
+  publish_date: '2020-10-21'
+  start_date: '2020-10-06'
+  end_date: '2021-12-31'
+  value: 390637.91
+  variation_value: 2560038.9
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2950676.81
+revisions:
+- ga_version_id: GA130000-V1
+  ga_id: GA130000
+  publish_date: '2021-09-06'
+  value: 2450038.9
+  reason: Increase in funding
+- ga_version_id: GA130000-V2
+  ga_id: GA130000
+  publish_date: '2021-10-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA130000-V3
+  ga_id: GA130000
+  publish_date: '2022-02-28'
+  value: 110000.0
+  reason: Increase in funding

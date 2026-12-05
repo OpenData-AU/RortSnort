@@ -1,0 +1,53 @@
+award:
+  ga_id: GA100781
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 2498.94
+  variation_value: 1443.83
+  recipient_name: Casey City Church Inc
+  recipient_abn: '30868896130'
+  recipient_suburb: Narre Warren
+  recipient_postcode: '3805'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3765
+  total_value: 3942.77
+revisions:
+- ga_version_id: GA100781-V1
+  ga_id: GA100781
+  publish_date: '2020-09-01'
+  value: 333.19
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA100781-V2
+  ga_id: GA100781
+  publish_date: '2020-09-07'
+  value: 1332.77
+  reason: Additional support payment eligibility
+- ga_version_id: GA100781-V3
+  ga_id: GA100781
+  publish_date: '2020-09-29'
+  value: 111.07
+  reason: Two Week Extension Victoria
+- ga_version_id: GA100781-V4
+  ga_id: GA100781
+  publish_date: '2020-10-16'
+  value: 1499.36
+  reason: OSHC Extension
+- ga_version_id: GA100781-V5
+  ga_id: GA100781
+  publish_date: '2021-10-07'
+  value: -1832.56
+  reason: Change in Service Eligibility

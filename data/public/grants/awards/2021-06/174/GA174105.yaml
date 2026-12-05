@@ -1,0 +1,47 @@
+award:
+  ga_id: GA174105
+  uuid: null
+  agency: Department of Education
+  program: Inclusion Support Programme - Innovative Solutions
+  sub_program: Inclusion Support Programme - Innovative Solutions
+  category: Education Support
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Innovative Solutions assists eligible early childhood and child care services
+    to fund innovative and flexible solutions to inclusion, where a barrier has been
+    identified and it cannot be addressed by support provided by Inclusion Agency.
+  approval_date: '2021-06-23'
+  publish_date: '2021-06-28'
+  start_date: '2021-06-25'
+  end_date: '2022-08-31'
+  value: 611050.0
+  variation_value: 0.0
+  recipient_name: KU Children's Services
+  recipient_abn: '89000006137'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 611050.0
+revisions:
+- ga_version_id: GA174105-V1
+  ga_id: GA174105
+  publish_date: '2022-02-07'
+  value: -611049.99
+  reason: DUPLICATE - DO NOT USE - Refer to GA177528
+- ga_version_id: GA174105-V2
+  ga_id: GA174105
+  publish_date: '2022-02-08'
+  value: 611049.99
+  reason: Increase in funding
+- ga_version_id: GA174105-V3
+  ga_id: GA174105
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174105-V4
+  ga_id: GA174105
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date

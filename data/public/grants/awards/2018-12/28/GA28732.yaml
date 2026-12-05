@@ -1,0 +1,48 @@
+award:
+  ga_id: GA28732
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Automated assessment of data quality in biological knowledge resources
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop methods for identifying poor quality data
+    in biological databases. Research in biomedicine is underpinned by massive databases
+    of biological data. Data quality is largely managed through manual curation, but
+    automated methods to assess quality are critically needed. This project expects
+    to develop a suite of computational tools for assessing biological data quality,
+    utilising an innovative approach based on network analysis of database record
+    connectivity. These tools will enable quantifying data quality at scale. Researchers,
+    evidence-based decision-makers in biomedicine, and the analytical or predictive
+    tools that use this data will make more reliable inferences and decisions.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 339000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA28732-V1
+  ga_id: GA28732
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28732-V2
+  ga_id: GA28732
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28732-V3
+  ga_id: GA28732
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant

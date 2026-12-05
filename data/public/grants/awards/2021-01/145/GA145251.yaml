@@ -1,0 +1,38 @@
+award:
+  ga_id: GA145251
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-09-22'
+  publish_date: '2021-01-04'
+  start_date: '2021-01-01'
+  end_date: '2022-06-30'
+  value: 171851.92
+  variation_value: 116938.04
+  recipient_name: District Council of Mount Remarkable
+  recipient_abn: '34847303998'
+  recipient_suburb: MELROSE
+  recipient_postcode: '5483'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 288789.96
+revisions:
+- ga_version_id: GA145251-V1
+  ga_id: GA145251
+  publish_date: '2022-04-11'
+  value: 116938.04
+  reason: Increase in funding
+- ga_version_id: GA145251-V2
+  ga_id: GA145251
+  publish_date: '2022-05-24'
+  value: null
+  reason: Change to End Date

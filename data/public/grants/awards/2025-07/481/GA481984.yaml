@@ -1,0 +1,30 @@
+award:
+  ga_id: GA481984
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Mental Health Phone Service
+  sub_program: Medicare Mental Health Phone Service
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: Head to Health Assessment and Referral Phone Service
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2028-06-30'
+  value: 915959.13
+  variation_value: 937942.15
+  recipient_name: Gippsland Health Network Limited
+  recipient_abn: '52155514702'
+  recipient_suburb: TRARALGON
+  recipient_postcode: '3844'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1853901.28
+revisions:
+- ga_version_id: GA481984-V1
+  ga_id: GA481984
+  publish_date: '2026-05-14'
+  value: 937942.15
+  reason: Change to End Date

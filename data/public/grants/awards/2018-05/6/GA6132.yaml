@@ -1,0 +1,42 @@
+award:
+  ga_id: GA6132
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called ?day
+    programmes?.
+  approval_date: '2018-03-21'
+  publish_date: '2018-05-07'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 113435.33
+  variation_value: 228409.24
+  recipient_name: Lifestyle Solutions (Aust) Ltd
+  recipient_abn: '85097999347'
+  recipient_suburb: ISLINGTON
+  recipient_postcode: '2296'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 341844.57
+revisions:
+- ga_version_id: GA6132-V1
+  ga_id: GA6132
+  publish_date: '2018-12-18'
+  value: 134009.62
+  reason: Increase in funding
+- ga_version_id: GA6132-V2
+  ga_id: GA6132
+  publish_date: '2020-08-26'
+  value: 176748.3
+  reason: Change to End Date
+- ga_version_id: GA6132-V3
+  ga_id: GA6132
+  publish_date: '2020-10-21'
+  value: -82348.68
+  reason: Decrease in funding

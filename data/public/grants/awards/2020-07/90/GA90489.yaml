@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90489
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Youth Service Delivery
+  sub_program: PHN Youth Service Delivery
+  category: Public Health Services
+  go_id: GO3462
+  selection_process: Targeted or Restricted Competitive
+  purpose: PHN Youth Service Delivery
+  approval_date: '2020-06-11'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-24'
+  end_date: '2023-06-30'
+  value: 1898901.53
+  variation_value: 2244326.68
+  recipient_name: Coordinare Limited
+  recipient_abn: '27603799088'
+  recipient_suburb: NORTH WOLLONGONG
+  recipient_postcode: '2519'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4143228.21
+revisions:
+- ga_version_id: GA90489-V1
+  ga_id: GA90489
+  publish_date: '2022-12-11'
+  value: 2244326.68
+  reason: Increase in funding
+- ga_version_id: GA90489-V2
+  ga_id: GA90489
+  publish_date: '2023-01-15'
+  value: null
+  reason: Change to End Date

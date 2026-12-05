@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486910
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 869696.7
+  variation_value: 64035.689999999995
+  recipient_name: Family Based Care Association North West Inc.
+  recipient_abn: '91428242665'
+  recipient_suburb: BURNIE
+  recipient_postcode: '7320'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 933732.3899999999
+revisions:
+- ga_version_id: GA486910-V1
+  ga_id: GA486910
+  publish_date: '2026-01-29'
+  value: 19065.96
+  reason: Increase in funding
+- ga_version_id: GA486910-V2
+  ga_id: GA486910
+  publish_date: '2026-07-30'
+  value: 31630.01
+  reason: Increase in funding
+- ga_version_id: GA486910-V3
+  ga_id: GA486910
+  publish_date: '2026-11-27'
+  value: 13339.72
+  reason: Increase in funding

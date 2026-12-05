@@ -1,0 +1,48 @@
+award:
+  ga_id: GA12241
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 180516.6
+  variation_value: 51272.539999999986
+  recipient_name: The Ascent Group Australia Limited
+  recipient_abn: '54059901512'
+  recipient_suburb: ARMIDALE
+  recipient_postcode: '2350'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 231789.13999999998
+revisions:
+- ga_version_id: GA12241-V1
+  ga_id: GA12241
+  publish_date: '2019-05-13'
+  value: 2707.76
+  reason: Increase in funding
+- ga_version_id: GA12241-V2
+  ga_id: GA12241
+  publish_date: '2020-08-26'
+  value: 191741.0
+  reason: Change to End Date
+- ga_version_id: GA12241-V3
+  ga_id: GA12241
+  publish_date: '2020-11-24'
+  value: 2.2
+  reason: Increase in funding
+- ga_version_id: GA12241-V4
+  ga_id: GA12241
+  publish_date: '2020-11-25'
+  value: -143178.42
+  reason: Decrease in funding

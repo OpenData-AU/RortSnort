@@ -1,0 +1,38 @@
+award:
+  ga_id: GA334022
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Health Promotion
+  sub_program: Indigenous Health Promotion
+  category: Indigenous Health
+  go_id: GO6222
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2023-06-07'
+  publish_date: '2023-09-05'
+  start_date: '2023-08-31'
+  end_date: '2026-06-30'
+  value: 1854877.2
+  variation_value: 685842.34
+  recipient_name: Waminda South Coast Women's Health and Wellbeing Aboriginal Corporation
+  recipient_abn: '97639372729'
+  recipient_suburb: NOWRA
+  recipient_postcode: '2541'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2540719.54
+revisions:
+- ga_version_id: GA334022-V1
+  ga_id: GA334022
+  publish_date: '2025-02-03'
+  value: 36365.49
+  reason: Increase in funding
+- ga_version_id: GA334022-V2
+  ga_id: GA334022
+  publish_date: '2026-04-14'
+  value: 649476.85
+  reason: Change to End Date

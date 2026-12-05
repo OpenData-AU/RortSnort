@@ -1,0 +1,30 @@
+award:
+  ga_id: GA190425
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Stream 1 Aust National CJD Registry
+  sub_program: Stream 1 - Australian National Creutzfeldt-Jakob Disease Registry
+  category: Health Promotion and Prevention Programs
+  go_id: GO4602
+  selection_process: Closed Non-Competitive
+  purpose: Stream 1 - Australian National Creutzfeldt-Jakob Disease Registry
+  approval_date: '2021-07-01'
+  publish_date: '2021-09-30'
+  start_date: '2021-09-28'
+  end_date: '2024-06-30'
+  value: 1155000.0
+  variation_value: 393794.5
+  recipient_name: The Florey Institute of Neuroscience and Mental Health
+  recipient_abn: '92124762027'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1548794.5
+revisions:
+- ga_version_id: GA190425-V1
+  ga_id: GA190425
+  publish_date: '2022-05-17'
+  value: 393794.5
+  reason: Increase in funding

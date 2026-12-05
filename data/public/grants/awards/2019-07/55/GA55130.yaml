@@ -1,0 +1,50 @@
+award:
+  ga_id: GA55130
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Digital MH Services Noncompetitive
+  sub_program: Digital Mental Health Services Noncompetitive
+  category: Mental Health
+  go_id: GO5876
+  selection_process: One-off/Ad hoc
+  purpose: Digital Mental Health Services Noncompetitive
+  approval_date: '2019-03-19'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 51060721.8
+  variation_value: 97116103.5
+  recipient_name: Lifeline Australia
+  recipient_abn: '84081031263'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 148176825.3
+revisions:
+- ga_version_id: GA55130-V1
+  ga_id: GA55130
+  publish_date: '2022-04-08'
+  value: 51150000.0
+  reason: Increase in funding
+- ga_version_id: GA55130-V2
+  ga_id: GA55130
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55130-V3
+  ga_id: GA55130
+  publish_date: '2023-01-15'
+  value: 41580000.0
+  reason: Increase in funding
+- ga_version_id: GA55130-V4
+  ga_id: GA55130
+  publish_date: '2023-08-01'
+  value: 3555871.26
+  reason: Increase in funding
+- ga_version_id: GA55130-V5
+  ga_id: GA55130
+  publish_date: '2024-05-23'
+  value: 830232.24
+  reason: Increase in funding

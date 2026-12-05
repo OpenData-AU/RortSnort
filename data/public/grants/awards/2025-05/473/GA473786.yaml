@@ -1,0 +1,50 @@
+award:
+  ga_id: GA473786
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - NSW Undergraduate
+  category: Education Support
+  go_id: GO7331
+  selection_process: Demand Driven
+  purpose: Commonwealth Teaching Scholarships - Round 2
+  approval_date: '2025-05-15'
+  publish_date: '2025-05-20'
+  start_date: '2025-05-15'
+  end_date: '2038-12-31'
+  value: 5600000.0
+  variation_value: -90000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2000
+  total_value: 5510000.0
+revisions:
+- ga_version_id: GA473786-V1
+  ga_id: GA473786
+  publish_date: '2025-12-03'
+  value: -40000.0
+  reason: Participant Withdrawal
+- ga_version_id: GA473786-V2
+  ga_id: GA473786
+  publish_date: '2026-01-08'
+  value: 40000.0
+  reason: Grantee withdrawal and grant award value reduced.
+- ga_version_id: GA473786-V3
+  ga_id: GA473786
+  publish_date: '2026-03-11'
+  value: -40000.0
+  reason: Participant Withdrawal
+- ga_version_id: GA473786-V4
+  ga_id: GA473786
+  publish_date: '2026-06-17'
+  value: -10000.0
+  reason: Early Completion
+- ga_version_id: GA473786-V6
+  ga_id: GA473786
+  publish_date: '2026-07-21'
+  value: -40000.0
+  reason: Participant Withdrawal

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA335123
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Residential AC - AN-ACC Transition Fund
+  sub_program: Residential AC Services and Sustainability Final Agreement for AN ACC
+    Transition Fund
+  category: Aged Care
+  go_id: GO5670
+  selection_process: Demand Driven
+  purpose: Residential AC Services and Sustainability Final Agreement for AN ACC Transition
+    Fund
+  approval_date: '2023-07-13'
+  publish_date: '2023-09-14'
+  start_date: '2023-09-11'
+  end_date: '2024-09-30'
+  value: 52000.0
+  variation_value: -23128.21
+  recipient_name: Berrigan and District Aged Care Association Limited
+  recipient_abn: '19050693706'
+  recipient_suburb: BERRIGAN
+  recipient_postcode: '2712'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 28871.79
+revisions:
+- ga_version_id: GA335123-V1
+  ga_id: GA335123
+  publish_date: '2025-01-23'
+  value: -23128.21
+  reason: Decrease in funding

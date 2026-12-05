@@ -1,0 +1,47 @@
+award:
+  ga_id: GA274015
+  uuid: null
+  agency: Department of Defence
+  program: ADF Awards Future Innovators
+  sub_program: ADF Awards Future Innovators
+  category: Defence
+  go_id: null
+  selection_process: Demand Driven
+  purpose: As a winner of the ADF Future Innovators Award, year 10 students will be
+    rewarded with a $250 cash prize and a certificate of achievement, and year 12
+    students with a $550 cash prize and a certificate of achievement.
+  approval_date: '2022-07-01'
+  publish_date: '2022-11-21'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 5850.0
+  variation_value: 1626500.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: NATIONAL
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1632350.0
+revisions:
+- ga_version_id: GA274015-V1
+  ga_id: GA274015
+  publish_date: '2023-05-16'
+  value: 1291450.0
+  reason: Update value, contact details
+- ga_version_id: GA274015-V2
+  ga_id: GA274015
+  publish_date: '2023-07-12'
+  value: 120600.0
+  reason: Close off financial year 2022-23
+- ga_version_id: GA274015-V3
+  ga_id: GA274015
+  publish_date: '2025-12-15'
+  value: -1100.0
+  reason: Correction to Count
+- ga_version_id: GA274015-V4
+  ga_id: GA274015
+  publish_date: '2026-01-05'
+  value: 215550.0
+  reason: Correction to Value

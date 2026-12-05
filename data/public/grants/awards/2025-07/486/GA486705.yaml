@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486705
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised support services CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-07-31'
+  value: 38654.98
+  variation_value: 811.25
+  recipient_name: Sydney Community Services
+  recipient_abn: '22000597697'
+  recipient_suburb: LANE COVE
+  recipient_postcode: '2066'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 39466.23
+revisions:
+- ga_version_id: GA486705-V1
+  ga_id: GA486705
+  publish_date: '2026-01-29'
+  value: 811.25
+  reason: Increase in funding

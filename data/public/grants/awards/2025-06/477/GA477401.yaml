@@ -1,0 +1,31 @@
+award:
+  ga_id: GA477401
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-04'
+  publish_date: '2025-06-16'
+  start_date: '2025-06-14'
+  end_date: '2026-11-30'
+  value: 221421.41
+  variation_value: 33030.16
+  recipient_name: Moreton Downs Early Education Centre
+  recipient_abn: '67071276885'
+  recipient_suburb: Deception Bay
+  recipient_postcode: '4508'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 254451.57
+revisions:
+- ga_version_id: GA477401-V1
+  ga_id: GA477401
+  publish_date: '2026-01-22'
+  value: 33030.16
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA572860
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-04-29'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 28559107.54
+  variation_value: -1482090.2400000002
+  recipient_name: Able Australia Services
+  recipient_abn: '83024339234'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27077017.299999997
+revisions:
+- ga_version_id: GA572860-V1
+  ga_id: GA572860
+  publish_date: '2026-09-10'
+  value: 994935.62
+  reason: Increase in funding
+- ga_version_id: GA572860-V2
+  ga_id: GA572860
+  publish_date: '2026-09-17'
+  value: -2103456.64
+  reason: Decrease in funding
+- ga_version_id: GA572860-V3
+  ga_id: GA572860
+  publish_date: '2026-09-23'
+  value: -373569.22
+  reason: Decrease in funding

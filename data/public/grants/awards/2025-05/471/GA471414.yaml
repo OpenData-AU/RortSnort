@@ -1,0 +1,31 @@
+award:
+  ga_id: GA471414
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-04-08'
+  publish_date: '2025-05-02'
+  start_date: '2025-04-30'
+  end_date: '2026-11-30'
+  value: 333302.65
+  variation_value: 178000.0
+  recipient_name: Children First Early Education Fairfield
+  recipient_abn: '47660202120'
+  recipient_suburb: Idalia
+  recipient_postcode: '4811'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 511302.65
+revisions:
+- ga_version_id: GA471414-V1
+  ga_id: GA471414
+  publish_date: '2026-04-09'
+  value: 178000.0
+  reason: Updates to Maximum Cap values

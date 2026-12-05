@@ -1,0 +1,42 @@
+award:
+  ga_id: GA243204
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO5509
+  selection_process: Closed Non-Competitive
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2022-03-25'
+  publish_date: '2022-06-02'
+  start_date: '2022-06-01'
+  end_date: '2024-06-30'
+  value: 660000.0
+  variation_value: null
+  recipient_name: Victoria University
+  recipient_abn: '83776954731'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA243204-V1
+  ga_id: GA243204
+  publish_date: '2024-03-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA243204-V2
+  ga_id: GA243204
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA243204-V3
+  ga_id: GA243204
+  publish_date: '2024-12-05'
+  value: null
+  reason: Change to End Date

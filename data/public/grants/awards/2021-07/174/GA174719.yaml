@@ -1,0 +1,35 @@
+award:
+  ga_id: GA174719
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-06-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2021-09-30'
+  value: 2087484.12
+  variation_value: 11726.2
+  recipient_name: The Northcott Society
+  recipient_abn: '87302064152'
+  recipient_suburb: NORTH PARRAMATTA
+  recipient_postcode: '2151'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2099210.3200000003
+revisions:
+- ga_version_id: GA174719-V1
+  ga_id: GA174719
+  publish_date: '2021-08-16'
+  value: 11726.2
+  reason: Increase in funding
+- ga_version_id: GA174719-V2
+  ga_id: GA174719
+  publish_date: '2022-03-18'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,51 @@
+award:
+  ga_id: GA406146
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Integrated Team Care PRG (prev CCSS)
+  sub_program: Integrated Team Care
+  category: Indigenous Health
+  go_id: GO6837
+  selection_process: Closed Non-Competitive
+  purpose: Integrated Team Care Program
+  approval_date: '2016-04-15'
+  publish_date: '2024-11-22'
+  start_date: '2016-07-01'
+  end_date: '2021-10-30'
+  value: 18087487.13
+  variation_value: 51573143.75
+  recipient_name: HNECC Limited
+  recipient_abn: '51604341362'
+  recipient_suburb: BROADMEADOW
+  recipient_postcode: '2292'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 69660630.88
+revisions:
+- ga_version_id: GA406146-V1
+  ga_id: GA406146
+  publish_date: '2024-11-22'
+  value: 19183685.4
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406146-V2
+  ga_id: GA406146
+  publish_date: '2024-11-22'
+  value: 6727075.44
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406146-V3
+  ga_id: GA406146
+  publish_date: '2025-07-21'
+  value: 6888525.26
+  reason: Variation to add funding
+- ga_version_id: GA406146-V4
+  ga_id: GA406146
+  publish_date: '2025-08-05'
+  value: 11726896.31
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA406146-V5
+  ga_id: GA406146
+  publish_date: '2025-12-18'
+  value: 7046961.34
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA387053
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Disease Programs
+  sub_program: Chronic Disease Programs
+  category: Indigenous Health
+  go_id: GO6747
+  selection_process: Closed Non-Competitive
+  purpose: Chronic Disease Programs
+  approval_date: '2024-03-19'
+  publish_date: '2024-07-16'
+  start_date: '2024-07-01'
+  end_date: '2025-06-30'
+  value: 1086458.89
+  variation_value: 2258396.0300000003
+  recipient_name: GP Down South Limited
+  recipient_abn: '62063901306'
+  recipient_suburb: MANDURAH
+  recipient_postcode: '6210'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3344854.92
+revisions:
+- ga_version_id: GA387053-V1
+  ga_id: GA387053
+  publish_date: '2025-07-08'
+  value: 1114706.82
+  reason: Change to End Date
+- ga_version_id: GA387053-V2
+  ga_id: GA387053
+  publish_date: '2026-08-05'
+  value: 1143689.21
+  reason: Change to End Date

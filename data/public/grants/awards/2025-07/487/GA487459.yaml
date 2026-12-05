@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487459
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1457008.65
+  variation_value: 52805.71
+  recipient_name: Volunteer Home Support
+  recipient_abn: '41619350266'
+  recipient_suburb: O'CONNOR
+  recipient_postcode: '6163'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1509814.3599999999
+revisions:
+- ga_version_id: GA487459-V1
+  ga_id: GA487459
+  publish_date: '2026-02-04'
+  value: 31941.32
+  reason: Increase in funding
+- ga_version_id: GA487459-V2
+  ga_id: GA487459
+  publish_date: '2026-11-27'
+  value: 20864.39
+  reason: Increase in funding

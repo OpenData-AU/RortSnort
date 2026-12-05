@@ -1,0 +1,38 @@
+award:
+  ga_id: GA215977
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialist Training Program
+  sub_program: Specialist Training Program
+  category: Medical Research
+  go_id: GO5149
+  selection_process: Closed Non-Competitive
+  purpose: The Specialist Training Program provides funding to support training in
+    settings beyond traditional public teaching hospitals via partnerships between
+    States and Territories, training organizations and colleges, the private sector
+    and Commonwealth.
+  approval_date: '2021-11-10'
+  publish_date: '2022-02-01'
+  start_date: '2022-01-17'
+  end_date: '2026-02-28'
+  value: 2567857.38
+  variation_value: -497569.15
+  recipient_name: The Royal Australian and New Zealand College of Ophthalmologists
+  recipient_abn: '80000644404'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2070288.23
+revisions:
+- ga_version_id: GA215977-V1
+  ga_id: GA215977
+  publish_date: '2023-04-20'
+  value: -1027142.97
+  reason: Decrease in funding
+- ga_version_id: GA215977-V2
+  ga_id: GA215977
+  publish_date: '2026-01-14'
+  value: 529573.82
+  reason: Change to End Date

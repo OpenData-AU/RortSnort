@@ -1,0 +1,35 @@
+award:
+  ga_id: GA237301
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-17'
+  start_date: '2022-05-11'
+  end_date: '2022-06-30'
+  value: 124800.0
+  variation_value: 11000.0
+  recipient_name: Majestic Services Group Pty Ltd
+  recipient_abn: null
+  recipient_suburb: MITCHAM
+  recipient_postcode: '3132'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 135800.0
+revisions:
+- ga_version_id: GA237301-V1
+  ga_id: GA237301
+  publish_date: '2022-08-11'
+  value: 11000.0
+  reason: Increase in funding
+- ga_version_id: GA237301-V2
+  ga_id: GA237301
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

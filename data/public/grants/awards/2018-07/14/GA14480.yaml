@@ -1,0 +1,45 @@
+award:
+  ga_id: GA14480
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Psychosocial Support
+  sub_program: Partners in Recovery and Day
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Partners in Recovery and Day to Day Living
+  approval_date: '2018-05-14'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2021-10-31'
+  value: 2749330.1
+  variation_value: 1477107.71
+  recipient_name: Western Victoria Primary Health Network Limited
+  recipient_abn: '87061300918'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4226437.8100000005
+revisions:
+- ga_version_id: GA14480-V1
+  ga_id: GA14480
+  publish_date: '2019-03-29'
+  value: 1219840.96
+  reason: Change to End Date
+- ga_version_id: GA14480-V2
+  ga_id: GA14480
+  publish_date: '2020-08-26'
+  value: 106348.58
+  reason: Increase in funding
+- ga_version_id: GA14480-V3
+  ga_id: GA14480
+  publish_date: '2020-11-11'
+  value: 150918.17
+  reason: Increase in funding
+- ga_version_id: GA14480-V4
+  ga_id: GA14480
+  publish_date: '2021-01-04'
+  value: null
+  reason: Change to End Date

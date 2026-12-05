@@ -1,0 +1,49 @@
+award:
+  ga_id: GA68991
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Privacy-preserving Biometrics based Authentication and Security
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Password based authentication systems cannot verify genuine users. Biometric
+    authentication can address this issue. However, the booming IoT applications and
+    cloud computing require that the biometric authentication must be conducted in
+    the privacy-protected setting in order to comply with privacy protection legal
+    regulations. Latest reports show that current biometric authentication  systems,
+    under protected setting,  exhibit poor authentication performance, which is not
+    commercially applicable. This project aims to investigate innovative solutions
+    to this issue. The intended deliverables will  include deep learning based biometric
+    feature extractor, cancellable biometrics and cloud oriented biometrics security
+    protocols.
+  approval_date: '2020-01-06'
+  publish_date: '2020-01-10'
+  start_date: '2020-01-06'
+  end_date: '2022-12-31'
+  value: 390000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA68991-V1
+  ga_id: GA68991
+  publish_date: '2021-06-08'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68991-V2
+  ga_id: GA68991
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68991-V3
+  ga_id: GA68991
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

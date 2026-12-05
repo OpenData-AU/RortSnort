@@ -1,0 +1,40 @@
+award:
+  ga_id: GA319514
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: First Nations Hlth Wfce Traineeship Prog
+  sub_program: First Nations Health Worker Traineeship Program
+  category: Public Health Services
+  go_id: GO6129
+  selection_process: Closed Non-Competitive
+  purpose: First Nations Health Worker Traineeship Program
+  approval_date: '2023-04-05'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2027-06-30'
+  value: 57445300.0
+  variation_value: 5518298.5
+  recipient_name: National Aboriginal Community Controlled Health Organisation
+  recipient_abn: '89078949710'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 62963598.5
+revisions:
+- ga_version_id: GA319514-V1
+  ga_id: GA319514
+  publish_date: '2024-03-28'
+  value: 440000.0
+  reason: Increase in funding
+- ga_version_id: GA319514-V2
+  ga_id: GA319514
+  publish_date: '2025-04-28'
+  value: 2200000.0
+  reason: Increase in funding
+- ga_version_id: GA319514-V3
+  ga_id: GA319514
+  publish_date: '2026-04-14'
+  value: 2878298.5
+  reason: Change to End Date

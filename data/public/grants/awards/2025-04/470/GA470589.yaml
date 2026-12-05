@@ -1,0 +1,31 @@
+award:
+  ga_id: GA470589
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-26'
+  publish_date: '2025-04-24'
+  start_date: '2025-04-24'
+  end_date: '2026-11-30'
+  value: 1867549.0
+  variation_value: 266000.0
+  recipient_name: Kindikids Eaarly Learning Centres
+  recipient_abn: '43080637958'
+  recipient_suburb: Edensor Park
+  recipient_postcode: '2176'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2133549.0
+revisions:
+- ga_version_id: GA470589-V1
+  ga_id: GA470589
+  publish_date: '2026-02-02'
+  value: 266000.0
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA25459
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual�s own home.
+  approval_date: '2018-10-01'
+  publish_date: '2018-11-21'
+  start_date: '2018-10-01'
+  end_date: '2019-06-30'
+  value: 8964.03
+  variation_value: 18605.97
+  recipient_name: Goulburn Options Inc.
+  recipient_abn: '21170525763'
+  recipient_suburb: SEYMOUR
+  recipient_postcode: '3660'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27570.0
+revisions:
+- ga_version_id: GA25459-V1
+  ga_id: GA25459
+  publish_date: '2019-02-26'
+  value: 9188.14
+  reason: Increase in funding
+- ga_version_id: GA25459-V2
+  ga_id: GA25459
+  publish_date: '2019-05-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA25459-V3
+  ga_id: GA25459
+  publish_date: '2020-08-26'
+  value: 9417.83
+  reason: Change to End Date

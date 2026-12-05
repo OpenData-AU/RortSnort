@@ -1,0 +1,58 @@
+award:
+  ga_id: GA142817
+  uuid: null
+  agency: Department of Education
+  program: National Collaborative Research Infrastructure Strategy
+  sub_program: National Collaborative Research Infrastructure Strategy (NCRIS) - AAL
+    project.
+  category: Higher Education
+  go_id: GO1337
+  selection_process: Closed Non-Competitive
+  purpose: National Collaborative Research Infrastructure Strategy (NCRIS) - AAL project
+    provides Australian-based astronomers with access to the best astronomical research
+    infrastructure, including domestic and international telescopes, detector instrumentation
+    for telescopes, high performance computing and data tools.
+  approval_date: '2018-06-07'
+  publish_date: '2020-12-16'
+  start_date: '2018-06-18'
+  end_date: '2023-12-31'
+  value: 44821596.6
+  variation_value: 7507308.6
+  recipient_name: Astronomy Australia Limited
+  recipient_abn: '19124973584'
+  recipient_suburb: Hawthorn
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3122
+  total_value: 52328905.2
+revisions:
+- ga_version_id: GA142817-V1
+  ga_id: GA142817
+  publish_date: '2020-12-21'
+  value: 2200000.0
+  reason: National Collaborative Research Infrastructure Strategy (NCRIS) additional
+    funding through Contingency Reserve for AAL.
+- ga_version_id: GA142817-V2
+  ga_id: GA142817
+  publish_date: '2021-02-22'
+  value: 1089000.0
+  reason: National Collaborative Research Infrastructure Strategy (NCRIS) - AAL Project
+    - contingency reserve additional funding.
+- ga_version_id: GA142817-V3
+  ga_id: GA142817
+  publish_date: '2021-03-02'
+  value: 2387000.0
+  reason: National Collaborative Research Infrastructure Strategy (NCRIS) - AAL project
+    additional contingency reserve funding
+- ga_version_id: GA142817-V4
+  ga_id: GA142817
+  publish_date: '2021-11-02'
+  value: 291308.6
+  reason: National Collaborative Research Infrastructure Strategy (NCRIS) - AAL Project
+    additional funding through 2020 RIIP
+- ga_version_id: GA142817-V5
+  ga_id: GA142817
+  publish_date: '2022-06-14'
+  value: 1540000.0
+  reason: Additional fund through NCRIS contingency reserve

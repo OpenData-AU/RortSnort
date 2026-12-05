@@ -1,0 +1,50 @@
+award:
+  ga_id: GA193649
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-09-27'
+  publish_date: '2021-10-14'
+  start_date: '2021-10-13'
+  end_date: '2022-12-31'
+  value: 655997.28
+  variation_value: 406667.11
+  recipient_name: Independent Health Care Service Pty Ltd
+  recipient_abn: '75057369669'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1062664.3900000001
+revisions:
+- ga_version_id: GA193649-V1
+  ga_id: GA193649
+  publish_date: '2021-12-22'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA193649-V2
+  ga_id: GA193649
+  publish_date: '2022-08-04'
+  value: 11826.38
+  reason: Increase in funding
+- ga_version_id: GA193649-V3
+  ga_id: GA193649
+  publish_date: '2022-10-19'
+  value: 384654.62
+  reason: Increase in funding
+- ga_version_id: GA193649-V4
+  ga_id: GA193649
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA193649-V5
+  ga_id: GA193649
+  publish_date: '2023-07-31'
+  value: 10186.11
+  reason: Increase in funding

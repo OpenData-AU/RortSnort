@@ -1,0 +1,49 @@
+award:
+  ga_id: GA138581
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Efficient and Scalable Similarity Query Processing on Big Streaming
+    Graphs
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop novel approaches for efficient and scalable
+    similarity queries on big streaming graphs which are large-scale graphs where
+    graph nodes and edges may arrive or expire at high speed. Three key challenges
+    are expected to be addressed including high speed, large variety, and big volume
+    of streaming graphs.  Expected outcomes include new theories, novel indexing and
+    query processing techniques, and advanced distributed algorithms as well as a
+    system prototype for evaluation and to demonstrate the practical value. Success
+    in this project should see significant benefits for many important applications,
+    such as e-commerce, cybersecurity, health, social networks, and bio-informatics.
+  approval_date: '2020-11-24'
+  publish_date: '2020-11-25'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 510000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA138581-V1
+  ga_id: GA138581
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138581-V2
+  ga_id: GA138581
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138581-V3
+  ga_id: GA138581
+  publish_date: '2024-04-17'
+  value: null
+  reason: Variation to Grant

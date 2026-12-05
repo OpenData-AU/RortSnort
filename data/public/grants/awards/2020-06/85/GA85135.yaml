@@ -1,0 +1,44 @@
+award:
+  ga_id: GA85135
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Counter Current Separation (CCS)Bio-Polymer Plastics Recycling Project
+  category: Industry Innovation
+  go_id: GO2882
+  selection_process: Open Competitive
+  purpose: The Project will scale-up patented bio-polymer technology to enable the
+    recycling of comingled and contaminated waste plastics, without the need to sort
+    the waste stream. The process overcomes the problem of how to achieve a circular
+    economy in waste plastics, by using a series of organic polymers in its process
+    to separate atomic bonds in the plastic so it can be reconstituted to the desired
+    formulation, without any loss in strength or other properties. The process converts
+    contaminants into inert non-toxic molecules. The process will maximise opportunities
+    for waste plastic to be recycled into valuable new products throughout the domestic
+    and international supply chain, without the need to retrofit existing manufacturing
+    equipment.
+  approval_date: '2019-12-13'
+  publish_date: '2020-06-19'
+  start_date: '2020-06-19'
+  end_date: '2023-05-31'
+  value: 1075339.0
+  variation_value: 107533.9
+  recipient_name: SEPARTIS PTY LTD
+  recipient_abn: '48636364353'
+  recipient_suburb: FITZROY NORTH
+  recipient_postcode: '3068'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2798
+  total_value: 1182872.9
+revisions:
+- ga_version_id: GA85135-V1
+  ga_id: GA85135
+  publish_date: '2020-08-18'
+  value: 107533.9
+  reason: Company registered for GST
+- ga_version_id: GA85135-V2
+  ga_id: GA85135
+  publish_date: '2023-05-24'
+  value: null
+  reason: Extending end date

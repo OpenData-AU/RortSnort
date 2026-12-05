@@ -1,0 +1,35 @@
+award:
+  ga_id: GA481958
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Medicare Mental Health Centres
+  sub_program: PHN Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: PHN activities for Head to Health Adult Mental Health Centres & Satellites
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2028-06-30'
+  value: 18377049.21
+  variation_value: 16189928.02
+  recipient_name: WA Primary Health Alliance Limited
+  recipient_abn: '11602416697'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 34566977.230000004
+revisions:
+- ga_version_id: GA481958-V1
+  ga_id: GA481958
+  publish_date: '2026-05-20'
+  value: -1259187.48
+  reason: Decrease in funding
+- ga_version_id: GA481958-V2
+  ga_id: GA481958
+  publish_date: '2026-07-09'
+  value: 17449115.5
+  reason: Change to End Date

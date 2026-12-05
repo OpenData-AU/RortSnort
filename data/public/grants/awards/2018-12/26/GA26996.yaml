@@ -1,0 +1,30 @@
+award:
+  ga_id: GA26996
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health National Jobs Creation Package
+  sub_program: National Jobs Creation Package
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Open Competitive
+  purpose: National Jobs Creation Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-12-06'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 58463.18
+  variation_value: 59281.66
+  recipient_name: Country Health SA Local Health Network Incorporated
+  recipient_abn: '96157660816'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 117744.84
+revisions:
+- ga_version_id: GA26996-V1
+  ga_id: GA26996
+  publish_date: '2020-08-26'
+  value: 59281.66
+  reason: Change to End Date

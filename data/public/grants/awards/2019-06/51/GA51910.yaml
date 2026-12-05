@@ -1,0 +1,35 @@
+award:
+  ga_id: GA51910
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Interface
+  sub_program: Psychosocial Program Support
+  category: Mental Health
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Psychosocial Support Interface
+  approval_date: '2019-03-20'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-21'
+  end_date: '2020-06-30'
+  value: 473665.3
+  variation_value: 125302.76
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: ASHFIELD
+  recipient_postcode: '2131'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 598968.0599999999
+revisions:
+- ga_version_id: GA51910-V1
+  ga_id: GA51910
+  publish_date: '2020-11-10'
+  value: 125302.76
+  reason: Increase in funding
+- ga_version_id: GA51910-V2
+  ga_id: GA51910
+  publish_date: '2021-01-08'
+  value: null
+  reason: Change to End Date

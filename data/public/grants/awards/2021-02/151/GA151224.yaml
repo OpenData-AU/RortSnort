@@ -1,0 +1,49 @@
+award:
+  ga_id: GA151224
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Robust Coherent Control Engineering for Quantum Systems and Networks
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop new methods for the design of robust coherent
+    controllers for emerging applications to quantum systems and networks. Using robust
+    controllers which are themselves quantum systems, tools from the theory of optimal
+    risk sensitive control aim to enable technological systems to be designed with
+    high levels of performance in the face of unavoidable uncertainties due to imperfect
+    fabrication and interactions with the environment. The research aims to yield
+    systematic control engineering methods to combat the effects of quantum decoherence
+    which is critical in order to make quantum technologies such as quantum computing
+    truly practical. Applications include computing, secure communications, sensing
+    and simulations
+  approval_date: '2021-02-10'
+  publish_date: '2021-02-16'
+  start_date: '2021-02-10'
+  end_date: '2023-12-31'
+  value: 500097.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA151224-V1
+  ga_id: GA151224
+  publish_date: '2021-05-11'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA151224-V2
+  ga_id: GA151224
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA151224-V3
+  ga_id: GA151224
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

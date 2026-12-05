@@ -1,0 +1,45 @@
+award:
+  ga_id: GA351661
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-13'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 833448.32
+  variation_value: -145222.15
+  recipient_name: Jewish Care
+  recipient_abn: '29000041529'
+  recipient_suburb: WOOLLAHRA
+  recipient_postcode: '2025'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 688226.1699999999
+revisions:
+- ga_version_id: GA351661-V1
+  ga_id: GA351661
+  publish_date: '2024-08-20'
+  value: 20064.62
+  reason: Increase in funding
+- ga_version_id: GA351661-V2
+  ga_id: GA351661
+  publish_date: '2024-12-19'
+  value: -2.77
+  reason: Decrease in funding
+- ga_version_id: GA351661-V3
+  ga_id: GA351661
+  publish_date: '2025-10-10'
+  value: 12414.04
+  reason: Increase in funding
+- ga_version_id: GA351661-V4
+  ga_id: GA351661
+  publish_date: '2026-07-02'
+  value: -177698.04
+  reason: Decrease in funding

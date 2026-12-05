@@ -1,0 +1,37 @@
+award:
+  ga_id: GA317674
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Aftercare Services
+  sub_program: National Agreement and Bilateral Schedules - Aftercare Services
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for Aftercare services. Excludes Aftercare Trial and Way Back Support
+    Services under the Primary Mental Health Care schedule.
+  approval_date: '2023-03-29'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-28'
+  end_date: '2026-06-30'
+  value: 5877210.79
+  variation_value: 3898052.79
+  recipient_name: Partners 4 Health Limited
+  recipient_abn: '55150102257'
+  recipient_suburb: LUTWYCHE
+  recipient_postcode: '4030'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9775263.58
+revisions:
+- ga_version_id: GA317674-V1
+  ga_id: GA317674
+  publish_date: '2024-09-15'
+  value: 2223777.35
+  reason: Increase in funding
+- ga_version_id: GA317674-V2
+  ga_id: GA317674
+  publish_date: '2026-07-02'
+  value: 1674275.44
+  reason: Change to End Date

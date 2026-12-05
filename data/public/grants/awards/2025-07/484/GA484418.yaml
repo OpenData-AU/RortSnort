@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484418
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 55822.62
+  variation_value: 2023.1799999999998
+  recipient_name: Linc Church Services Network (Northern Region) Inc.
+  recipient_abn: '30826949836'
+  recipient_suburb: THORNBURY
+  recipient_postcode: '3071'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 57845.8
+revisions:
+- ga_version_id: GA484418-V1
+  ga_id: GA484418
+  publish_date: '2026-02-04'
+  value: 1223.79
+  reason: Increase in funding
+- ga_version_id: GA484418-V2
+  ga_id: GA484418
+  publish_date: '2026-11-27'
+  value: 799.39
+  reason: Increase in funding

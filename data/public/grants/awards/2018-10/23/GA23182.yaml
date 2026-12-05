@@ -1,0 +1,32 @@
+award:
+  ga_id: GA23182
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Northern Territory Training Program
+  sub_program: Northern Territory Training Project
+  category: Public Health Services
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Provides funding to registered training organisations to deliver accredited
+    and non-accredited aged care training to Aboriginal and Torres Strait Islander
+    aged care workers in rural and remote areas of the Northern Territory.
+  approval_date: '2018-06-07'
+  publish_date: '2018-10-17'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 1296804.6
+  variation_value: 1314959.86
+  recipient_name: Charles Darwin University
+  recipient_abn: '54093513649'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2611764.46
+revisions:
+- ga_version_id: GA23182-V1
+  ga_id: GA23182
+  publish_date: '2020-08-26'
+  value: 1314959.86
+  reason: Change to End Date

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA386218
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - ACT Undergraduate
+  category: Education Support
+  go_id: GO6611
+  selection_process: Demand Driven
+  purpose: Round 1 Commonwealth Teaching Scholarships
+  approval_date: '2024-06-30'
+  publish_date: '2024-07-02'
+  start_date: '2024-06-30'
+  end_date: '2037-12-31'
+  value: 40000.0
+  variation_value: -39999.99
+  recipient_name: Commonwealth Teaching Scholarship Recipient
+  recipient_abn: null
+  recipient_suburb: N/A
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.010000000002037268
+revisions:
+- ga_version_id: GA386218-V1
+  ga_id: GA386218
+  publish_date: '2025-10-16'
+  value: -39999.99
+  reason: Recipient Withdrawal

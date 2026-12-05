@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319618
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: ACVVS Aged Care Volunteer Visitor Scheme
+  sub_program: ACVVS Aged Care Volunteer Visitor Scheme
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 61442.59
+  variation_value: 1064.55
+  recipient_name: Ageing With Grace Ltd
+  recipient_abn: '43661502227'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 62507.14
+revisions:
+- ga_version_id: GA319618-V1
+  ga_id: GA319618
+  publish_date: '2024-10-31'
+  value: 362.46
+  reason: Increase in funding
+- ga_version_id: GA319618-V2
+  ga_id: GA319618
+  publish_date: '2025-10-02'
+  value: 702.09
+  reason: Increase in funding

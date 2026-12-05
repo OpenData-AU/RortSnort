@@ -1,0 +1,47 @@
+award:
+  ga_id: GA225225
+  uuid: null
+  agency: Attorney-General's Department
+  program: Expensive Commonwealth Criminal Cases Fund Payments
+  sub_program: Expensive Commonwealth Criminal Cases Fund
+  category: Legal Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Expensive Commonwealth Criminal Cases Fund provides funding to support
+    legal aid commissions for costs incurred defending clients in serious, high cost,
+    Commonwealth criminal matters.
+  approval_date: '2022-03-02'
+  publish_date: '2022-04-04'
+  start_date: '2022-04-01'
+  end_date: '2022-06-30'
+  value: 1867228.5
+  variation_value: 245000.0
+  recipient_name: Victoria Legal Aid
+  recipient_abn: '42335622126'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2112228.5
+revisions:
+- ga_version_id: GA225225-V1
+  ga_id: GA225225
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA225225-V2
+  ga_id: GA225225
+  publish_date: '2023-08-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA225225-V3
+  ga_id: GA225225
+  publish_date: '2025-07-08'
+  value: null
+  reason: Extend grant project duration
+- ga_version_id: GA225225-V4
+  ga_id: GA225225
+  publish_date: '2026-01-28'
+  value: 245000.0
+  reason: Increase in funding

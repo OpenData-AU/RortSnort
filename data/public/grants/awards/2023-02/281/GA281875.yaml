@@ -1,0 +1,44 @@
+award:
+  ga_id: GA281875
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Transformative simulation techniques for complex polymer networks
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: The study of long chain polymers like DNA using computer simulations has
+    uncovered exciting insights over many years. Generally these have been limited
+    to simple topologies, interactions, and environments. This project aims to develop
+    the next generation of simulation techniques to tackle a new frontier of polymer
+    models, including those with complex topologies like stars, knots, and links,
+    which have hitherto been inaccessible. Expected outcomes include new simulation
+    methods which harness modern computational clusters, leading to greater understanding
+    of polymers with complex topologies and in complicated environments. Important
+    elements of biological processes may be discovered, such as how polymer structure
+    affects DNA transcription.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 412000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA281875-V1
+  ga_id: GA281875
+  publish_date: '2024-03-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281875-V2
+  ga_id: GA281875
+  publish_date: '2026-05-06'
+  value: null
+  reason: Variation to Grant

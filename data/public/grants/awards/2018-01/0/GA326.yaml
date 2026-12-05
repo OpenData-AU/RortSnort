@@ -1,0 +1,47 @@
+award:
+  ga_id: GA326
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-01-01'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 1080818.0
+  variation_value: 2678200.02
+  recipient_name: Calvary Home Care Services Limited
+  recipient_abn: '44118225559'
+  recipient_suburb: MOUNT WAVERLEY
+  recipient_postcode: '3149'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3759018.02
+revisions:
+- ga_version_id: GA326-V1
+  ga_id: GA326
+  publish_date: '2018-03-02'
+  value: 578145.22
+  reason: GST
+- ga_version_id: GA326-V2
+  ga_id: GA326
+  publish_date: '2018-07-13'
+  value: -170432.87
+  reason: Decrease in funding
+- ga_version_id: GA326-V3
+  ga_id: GA326
+  publish_date: '2020-08-26'
+  value: 2162345.02
+  reason: Change to End Date
+- ga_version_id: GA326-V4
+  ga_id: GA326
+  publish_date: '2020-10-21'
+  value: 108142.65
+  reason: Increase in funding

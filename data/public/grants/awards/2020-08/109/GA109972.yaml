@@ -1,0 +1,45 @@
+award:
+  ga_id: GA109972
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 219520.0
+  variation_value: 71200.0
+  recipient_name: Jesmond Aged Care Pty Limited
+  recipient_abn: '48002787180'
+  recipient_suburb: STRATHFIELD
+  recipient_postcode: '2135'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 290720.0
+revisions:
+- ga_version_id: GA109972-V1
+  ga_id: GA109972
+  publish_date: '2021-02-11'
+  value: 109760.0
+  reason: Increase in funding
+- ga_version_id: GA109972-V2
+  ga_id: GA109972
+  publish_date: '2021-04-13'
+  value: -109760.0
+  reason: Decrease in funding
+- ga_version_id: GA109972-V3
+  ga_id: GA109972
+  publish_date: '2021-04-21'
+  value: 71200.0
+  reason: Increase in funding
+- ga_version_id: GA109972-V4
+  ga_id: GA109972
+  publish_date: '2021-04-28'
+  value: null
+  reason: Change to End Date

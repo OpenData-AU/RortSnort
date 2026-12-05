@@ -1,0 +1,35 @@
+award:
+  ga_id: GA31687
+  uuid: null
+  agency: Department of Social Services
+  program: Emergency Relief - Service Continuity
+  sub_program: Emergency Relief - Service Continuation
+  category: Community Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2018-12-07'
+  publish_date: '2019-01-08'
+  start_date: '2019-01-01'
+  end_date: '2019-12-31'
+  value: 240669.32
+  variation_value: null
+  recipient_name: St. Vincent De Paul Society (Tasmania) Inc.
+  recipient_abn: '41003138898'
+  recipient_suburb: INVERMAY
+  recipient_postcode: '7248'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA31687-V1
+  ga_id: GA31687
+  publish_date: '2019-11-29'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA31687-V2
+  ga_id: GA31687
+  publish_date: '2019-12-19'
+  value: null
+  reason: Decrease in funding

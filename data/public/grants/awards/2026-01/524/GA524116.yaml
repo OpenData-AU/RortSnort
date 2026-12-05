@@ -1,0 +1,30 @@
+award:
+  ga_id: GA524116
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: GP Training Support Activities
+  sub_program: General Practice Training Support Activities
+  category: Public Health Services
+  go_id: GO7771
+  selection_process: Closed Non-Competitive
+  purpose: General Practice Training Support Activities
+  approval_date: '2025-09-19'
+  publish_date: '2026-01-07'
+  start_date: '2026-01-01'
+  end_date: '2030-12-31'
+  value: 5124617.3
+  variation_value: 209000.0
+  recipient_name: General Practice Registrars Australia Limited
+  recipient_abn: '60108076704'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5333617.3
+revisions:
+- ga_version_id: GA524116-V1
+  ga_id: GA524116
+  publish_date: '2026-06-03'
+  value: 209000.0
+  reason: Increase in funding

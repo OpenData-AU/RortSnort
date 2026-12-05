@@ -1,0 +1,53 @@
+award:
+  ga_id: GA13569
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Ear Health
+  sub_program: Indigenous Ear Health
+  category: Indigenous Health
+  go_id: GO6867
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2018-03-27'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 9119880.0
+  variation_value: 9589467.89
+  recipient_name: General Practice Queensland Limited
+  recipient_abn: '56123426111'
+  recipient_suburb: SOUTH BRISBANE
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18709347.89
+revisions:
+- ga_version_id: GA13569-V1
+  ga_id: GA13569
+  publish_date: '2022-04-19'
+  value: 4686000.0
+  reason: Increase in funding
+- ga_version_id: GA13569-V2
+  ga_id: GA13569
+  publish_date: '2022-08-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13569-V3
+  ga_id: GA13569
+  publish_date: '2024-05-02'
+  value: 4686000.0
+  reason: Increase in funding
+- ga_version_id: GA13569-V4
+  ga_id: GA13569
+  publish_date: '2024-10-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13569-V5
+  ga_id: GA13569
+  publish_date: '2024-12-05'
+  value: 217467.89
+  reason: Increase in funding

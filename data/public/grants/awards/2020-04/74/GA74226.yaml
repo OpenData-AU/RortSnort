@@ -1,0 +1,53 @@
+award:
+  ga_id: GA74226
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-04-20'
+  start_date: '2020-04-17'
+  end_date: '2022-06-30'
+  value: 70847.46
+  variation_value: 47314.34
+  recipient_name: Jewish Care (Victoria) Inc.
+  recipient_abn: '78345431247'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 118161.8
+revisions:
+- ga_version_id: GA74226-V1
+  ga_id: GA74226
+  publish_date: '2020-11-12'
+  value: 2250.66
+  reason: Increase in funding
+- ga_version_id: GA74226-V2
+  ga_id: GA74226
+  publish_date: '2022-03-11'
+  value: 26643.94
+  reason: Increase in funding
+- ga_version_id: GA74226-V3
+  ga_id: GA74226
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA74226-V4
+  ga_id: GA74226
+  publish_date: '2023-05-16'
+  value: 18419.74
+  reason: Increase in funding
+- ga_version_id: GA74226-V5
+  ga_id: GA74226
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date

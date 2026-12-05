@@ -1,0 +1,65 @@
+award:
+  ga_id: GA174788
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-13'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 286205.06
+  variation_value: 165502.8
+  recipient_name: Multicultural Services Centre of Western Australia Incorporated
+  recipient_abn: '18563729871'
+  recipient_suburb: NORTH PERTH
+  recipient_postcode: '6006'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 451707.86
+revisions:
+- ga_version_id: GA174788-V1
+  ga_id: GA174788
+  publish_date: '2022-03-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174788-V2
+  ga_id: GA174788
+  publish_date: '2022-03-02'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174788-V3
+  ga_id: GA174788
+  publish_date: '2022-08-05'
+  value: 2663.53
+  reason: Increase in funding
+- ga_version_id: GA174788-V4
+  ga_id: GA174788
+  publish_date: '2022-10-10'
+  value: 1829.93
+  reason: Increase in funding
+- ga_version_id: GA174788-V5
+  ga_id: GA174788
+  publish_date: '2022-11-01'
+  value: 146568.46
+  reason: Increase in funding
+- ga_version_id: GA174788-V6
+  ga_id: GA174788
+  publish_date: '2022-11-14'
+  value: 11604.01
+  reason: Increase in funding
+- ga_version_id: GA174788-V7
+  ga_id: GA174788
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174788-V8
+  ga_id: GA174788
+  publish_date: '2023-07-31'
+  value: 2836.87
+  reason: Increase in funding

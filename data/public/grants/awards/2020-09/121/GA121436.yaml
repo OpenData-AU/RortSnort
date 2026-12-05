@@ -1,0 +1,45 @@
+award:
+  ga_id: GA121436
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 60960.0
+  variation_value: 34560.0
+  recipient_name: Guardian Network Pty. Ltd.
+  recipient_abn: '32082447827'
+  recipient_suburb: KEW EAST
+  recipient_postcode: '3102'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 95520.0
+revisions:
+- ga_version_id: GA121436-V1
+  ga_id: GA121436
+  publish_date: '2021-02-11'
+  value: 30480.0
+  reason: Increase in funding
+- ga_version_id: GA121436-V2
+  ga_id: GA121436
+  publish_date: '2021-04-13'
+  value: -30480.0
+  reason: Decrease in funding
+- ga_version_id: GA121436-V3
+  ga_id: GA121436
+  publish_date: '2021-04-21'
+  value: 34560.0
+  reason: Increase in funding
+- ga_version_id: GA121436-V4
+  ga_id: GA121436
+  publish_date: '2021-04-29'
+  value: null
+  reason: Change to End Date

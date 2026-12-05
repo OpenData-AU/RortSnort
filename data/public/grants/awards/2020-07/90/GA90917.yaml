@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90917
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Planning & Preparedness Rmt Com
+  sub_program: COVID-19 Planning & Preparedness Rmt Com
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Planning & Preparedness Rmt Com
+  approval_date: '2020-06-24'
+  publish_date: '2020-07-04'
+  start_date: '2020-06-26'
+  end_date: '2021-06-30'
+  value: 60500.0
+  variation_value: 550000.0
+  recipient_name: National Aboriginal Community Controlled Health Organisation
+  recipient_abn: '89078949710'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 610500.0
+revisions:
+- ga_version_id: GA90917-V1
+  ga_id: GA90917
+  publish_date: '2021-07-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90917-V2
+  ga_id: GA90917
+  publish_date: '2021-12-20'
+  value: 550000.0
+  reason: Increase in funding

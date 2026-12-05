@@ -1,0 +1,31 @@
+award:
+  ga_id: GA4975
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 136190.44
+  variation_value: 274277.02
+  recipient_name: Annecto Inc.
+  recipient_abn: '69045491808'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 410467.46
+revisions:
+- ga_version_id: GA4975-V1
+  ga_id: GA4975
+  publish_date: '2020-08-26'
+  value: 274277.02
+  reason: Change to End Date

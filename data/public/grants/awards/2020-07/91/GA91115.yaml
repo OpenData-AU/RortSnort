@@ -1,0 +1,31 @@
+award:
+  ga_id: GA91115
+  uuid: null
+  agency: Department of Social Services
+  program: Temporary Viability Support
+  sub_program: Disability Employment Assistance - Temporary Viability Support (Crisis
+    Intervention)
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Temporary Viability Support
+  approval_date: '2020-04-24'
+  publish_date: '2020-07-04'
+  start_date: '2020-06-25'
+  end_date: '2021-03-31'
+  value: 88000.0
+  variation_value: null
+  recipient_name: Alinea Inc.
+  recipient_abn: '63279515027'
+  recipient_suburb: SHENTON PARK
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA91115-V1
+  ga_id: GA91115
+  publish_date: '2021-03-11'
+  value: null
+  reason: Change to End Date

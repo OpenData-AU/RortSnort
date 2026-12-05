@@ -1,0 +1,50 @@
+award:
+  ga_id: GA82850
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Family Violence Training and Pilot
+  sub_program: Family Violence Training and Pilot
+  category: Public Health Services
+  go_id: GO3420
+  selection_process: Targeted or Restricted Competitive
+  purpose: Health Information Access & Counsel
+  approval_date: '2020-03-13'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-05'
+  end_date: '2022-06-30'
+  value: 1179427.7
+  variation_value: 1435186.58
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2614614.2800000003
+revisions:
+- ga_version_id: GA82850-V1
+  ga_id: GA82850
+  publish_date: '2022-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA82850-V2
+  ga_id: GA82850
+  publish_date: '2022-11-09'
+  value: 1364000.0
+  reason: Increase in funding
+- ga_version_id: GA82850-V3
+  ga_id: GA82850
+  publish_date: '2023-01-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA82850-V4
+  ga_id: GA82850
+  publish_date: '2024-09-15'
+  value: 71186.58
+  reason: Increase in funding
+- ga_version_id: GA82850-V5
+  ga_id: GA82850
+  publish_date: '2025-06-26'
+  value: null
+  reason: Change to End Date

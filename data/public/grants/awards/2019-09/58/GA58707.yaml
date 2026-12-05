@@ -1,0 +1,37 @@
+award:
+  ga_id: GA58707
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Support Activity
+  sub_program: National Service Delivery - National Suicide Prevention
+  category: Mental Health
+  go_id: GO5367
+  selection_process: Closed Non-Competitive
+  purpose: National Suicide Prevention activities funded under the National Suicide
+    Prevention Program (NSPP) for at-risk groups such as men, Indigenous people, people
+    in rural and remote Australia and those bereaved by suicide.
+  approval_date: '2019-06-17'
+  publish_date: '2019-09-27'
+  start_date: '2019-09-20'
+  end_date: '2022-06-30'
+  value: 1059300.0
+  variation_value: 1188000.0
+  recipient_name: Black Dog Institute
+  recipient_abn: '12115954197'
+  recipient_suburb: RANDWICK
+  recipient_postcode: '2031'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2247300.0
+revisions:
+- ga_version_id: GA58707-V1
+  ga_id: GA58707
+  publish_date: '2022-05-10'
+  value: 1188000.0
+  reason: Increase in funding
+- ga_version_id: GA58707-V2
+  ga_id: GA58707
+  publish_date: '2022-06-16'
+  value: null
+  reason: Decrease in funding

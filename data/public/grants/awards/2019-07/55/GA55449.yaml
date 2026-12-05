@@ -1,0 +1,33 @@
+award:
+  ga_id: GA55449
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2019-04-01'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-10'
+  end_date: '2020-06-30'
+  value: 141777.92
+  variation_value: 116257.89
+  recipient_name: Araluen Centre
+  recipient_abn: '45056676558'
+  recipient_suburb: LOWER PLENTY
+  recipient_postcode: '3093'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 258035.81
+revisions:
+- ga_version_id: GA55449-V1
+  ga_id: GA55449
+  publish_date: '2020-08-26'
+  value: 116257.89
+  reason: Change to End Date

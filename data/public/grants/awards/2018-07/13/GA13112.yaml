@@ -1,0 +1,68 @@
+award:
+  ga_id: GA13112
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 191313.12
+  variation_value: 401719.23
+  recipient_name: Gold Coast Community Transport
+  recipient_abn: '67021814473'
+  recipient_suburb: SOUTHPORT
+  recipient_postcode: '4215'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 593032.35
+revisions:
+- ga_version_id: GA13112-V1
+  ga_id: GA13112
+  publish_date: '2018-11-21'
+  value: 12966.67
+  reason: Increase in funding
+- ga_version_id: GA13112-V2
+  ga_id: GA13112
+  publish_date: '2019-03-29'
+  value: 3064.2
+  reason: Increase in funding
+- ga_version_id: GA13112-V3
+  ga_id: GA13112
+  publish_date: '2020-08-26'
+  value: 216981.74
+  reason: Change to End Date
+- ga_version_id: GA13112-V4
+  ga_id: GA13112
+  publish_date: '2022-03-18'
+  value: 110250.49
+  reason: Increase in funding
+- ga_version_id: GA13112-V5
+  ga_id: GA13112
+  publish_date: '2022-05-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13112-V6
+  ga_id: GA13112
+  publish_date: '2023-03-23'
+  value: 116865.53
+  reason: Increase in funding
+- ga_version_id: GA13112-V7
+  ga_id: GA13112
+  publish_date: '2023-05-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13112-V8
+  ga_id: GA13112
+  publish_date: '2023-12-05'
+  value: -58409.4
+  reason: Decrease in funding

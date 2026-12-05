@@ -1,0 +1,36 @@
+award:
+  ga_id: GA4597
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Business Management
+  sub_program: Business Growth Grant
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: A Business Growth Grant has been awarded to undertake marketing, branding
+    and communication activities.
+  approval_date: '2018-02-20'
+  publish_date: '2018-03-20'
+  start_date: '2018-03-07'
+  end_date: '2018-08-31'
+  value: 14960.0
+  variation_value: 990.0
+  recipient_name: GTS CONSTRUCTIONS (NSW)PTY LTD
+  recipient_abn: '13003537013'
+  recipient_suburb: BROADMEADOW
+  recipient_postcode: '2292'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3051
+  total_value: 15950.0
+revisions:
+- ga_version_id: GA4597-V1
+  ga_id: GA4597
+  publish_date: '2018-08-01'
+  value: 990.0
+  reason: Increase Grant value
+- ga_version_id: GA4597-V2
+  ga_id: GA4597
+  publish_date: '2019-03-04'
+  value: null
+  reason: Part De-commit, bring funds forward

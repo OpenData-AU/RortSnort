@@ -1,0 +1,60 @@
+award:
+  ga_id: GA33407
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: GO663
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-02-08'
+  start_date: '2019-01-29'
+  end_date: '2021-06-30'
+  value: 134750.0
+  variation_value: 95391.15
+  recipient_name: The Uniting Church In Australia Property Trust (NSW)
+  recipient_abn: '77005284605'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 230141.15
+revisions:
+- ga_version_id: GA33407-V1
+  ga_id: GA33407
+  publish_date: '2019-03-29'
+  value: 888.46
+  reason: Increase in funding
+- ga_version_id: GA33407-V2
+  ga_id: GA33407
+  publish_date: '2020-08-26'
+  value: 27127.69
+  reason: Increase in funding
+- ga_version_id: GA33407-V3
+  ga_id: GA33407
+  publish_date: '2021-04-12'
+  value: 56913.13
+  reason: Increase in funding
+- ga_version_id: GA33407-V4
+  ga_id: GA33407
+  publish_date: '2021-06-01'
+  value: -56913.13
+  reason: Decrease in funding
+- ga_version_id: GA33407-V5
+  ga_id: GA33407
+  publish_date: '2022-05-04'
+  value: 67375.0
+  reason: Increase in funding
+- ga_version_id: GA33407-V6
+  ga_id: GA33407
+  publish_date: '2022-06-29'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA33407-V7
+  ga_id: GA33407
+  publish_date: '2022-07-08'
+  value: null
+  reason: Decrease in funding

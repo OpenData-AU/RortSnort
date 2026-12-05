@@ -1,0 +1,38 @@
+award:
+  ga_id: GA104563
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-27'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 22405.95
+  variation_value: -5974.919999999999
+  recipient_name: CAMP AUSTRALIA PROPRIETARY LIMITED
+  recipient_abn: '96060703120'
+  recipient_suburb: Glen Iris
+  recipient_postcode: '3146'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3151
+  total_value: 16431.030000000002
+revisions:
+- ga_version_id: GA104563-V1
+  ga_id: GA104563
+  publish_date: '2020-09-01'
+  value: 2987.46
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA104563-V2
+  ga_id: GA104563
+  publish_date: '2021-10-06'
+  value: -8962.38
+  reason: Change in Service Eligibility

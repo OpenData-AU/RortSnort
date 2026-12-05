@@ -1,0 +1,35 @@
+award:
+  ga_id: GA82831
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Operational - AOD Treatment
+  sub_program: Non Government Organisation Treatment Grants Program
+  category: Addiction and Substance Abuse
+  go_id: GO3535
+  selection_process: Closed Non-Competitive
+  purpose: PHN AOD Operational - AOD Treatment
+  approval_date: '2020-01-20'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-03'
+  end_date: '2021-06-30'
+  value: 210105.19
+  variation_value: null
+  recipient_name: Western Queensland Primary Care Collaborative Limited
+  recipient_abn: '86604686660'
+  recipient_suburb: MOUNT ISA
+  recipient_postcode: '4825'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA82831-V1
+  ga_id: GA82831
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA82831-V2
+  ga_id: GA82831
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date

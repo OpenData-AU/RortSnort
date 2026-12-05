@@ -1,0 +1,45 @@
+award:
+  ga_id: GA203765
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-26'
+  end_date: '2022-12-31'
+  value: 221235.51
+  variation_value: 188804.74000000002
+  recipient_name: Victorian Deaf Society
+  recipient_abn: '56004058084'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 410040.25
+revisions:
+- ga_version_id: GA203765-V1
+  ga_id: GA203765
+  publish_date: '2022-08-31'
+  value: 2647.52
+  reason: Increase in funding
+- ga_version_id: GA203765-V2
+  ga_id: GA203765
+  publish_date: '2022-10-19'
+  value: 182472.67
+  reason: Increase in funding
+- ga_version_id: GA203765-V3
+  ga_id: GA203765
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203765-V4
+  ga_id: GA203765
+  publish_date: '2023-07-31'
+  value: 3684.55
+  reason: Increase in funding

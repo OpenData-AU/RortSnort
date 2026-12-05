@@ -1,0 +1,30 @@
+award:
+  ga_id: GA91855
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial Assistance towards legal costs and related expenses
+  sub_program: financial assistance
+  category: Legal Services
+  go_id: GO247
+  selection_process: Demand Driven
+  purpose: financial assistance
+  approval_date: '2020-07-01'
+  publish_date: '2020-07-10'
+  start_date: '2020-07-02'
+  end_date: '2020-12-22'
+  value: 1512.0
+  variation_value: null
+  recipient_name: NA
+  recipient_abn: null
+  recipient_suburb: NA
+  recipient_postcode: '2600'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA91855-V1
+  ga_id: GA91855
+  publish_date: '2020-12-23'
+  value: null
+  reason: Extending the end date

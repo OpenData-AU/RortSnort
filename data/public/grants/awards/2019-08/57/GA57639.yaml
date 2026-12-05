@@ -1,0 +1,50 @@
+award:
+  ga_id: GA57639
+  uuid: null
+  agency: Department of Social Services
+  program: 4AP1 The Line
+  sub_program: 4AP1 The Line
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Line
+  approval_date: '2019-03-20'
+  publish_date: '2019-08-22'
+  start_date: '2019-08-19'
+  end_date: '2022-06-30'
+  value: 3784000.0
+  variation_value: 814000.0
+  recipient_name: Our Watch Limited
+  recipient_abn: '60164123844'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4598000.0
+revisions:
+- ga_version_id: GA57639-V1
+  ga_id: GA57639
+  publish_date: '2020-11-09'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA57639-V2
+  ga_id: GA57639
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA57639-V3
+  ga_id: GA57639
+  publish_date: '2021-12-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA57639-V4
+  ga_id: GA57639
+  publish_date: '2022-06-09'
+  value: 814000.0
+  reason: Increase in funding
+- ga_version_id: GA57639-V5
+  ga_id: GA57639
+  publish_date: '2023-02-23'
+  value: null
+  reason: Change to End Date

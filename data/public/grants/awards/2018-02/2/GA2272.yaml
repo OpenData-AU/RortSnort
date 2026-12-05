@@ -1,0 +1,47 @@
+award:
+  ga_id: GA2272
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Deep visual understanding: learning to see in an unruly world'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Deep Learning has achieved incredible success at an astonishing variety
+    of Computer Vision tasks recently. This project aims to convey this success into
+    the challenging domain of high-level image-based reasoning. It will extend deep
+    learning to achieve flexible semantic reasoning about the content of images based
+    on information gleaned from the huge volumes of data available on the Internet.
+    The project expects to overcome one of the primary limitations of deep learning
+    and will greatly increase its practical application to a range of industrial,
+    cultural or health settings.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 423102.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA2272-V1
+  ga_id: GA2272
+  publish_date: '2019-08-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2272-V2
+  ga_id: GA2272
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2272-V3
+  ga_id: GA2272
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

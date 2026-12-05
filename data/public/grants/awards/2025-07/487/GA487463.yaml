@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487463
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 4504669.27
+  variation_value: 163260.66999999998
+  recipient_name: Volunteering Gold Coast Limited
+  recipient_abn: '47631886431'
+  recipient_suburb: MIAMI
+  recipient_postcode: '4220'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4667929.9399999995
+revisions:
+- ga_version_id: GA487463-V1
+  ga_id: GA487463
+  publish_date: '2026-01-29'
+  value: 98753.72
+  reason: Increase in funding
+- ga_version_id: GA487463-V2
+  ga_id: GA487463
+  publish_date: '2026-11-27'
+  value: 64506.95
+  reason: Increase in funding

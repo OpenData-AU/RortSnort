@@ -1,0 +1,43 @@
+award:
+  ga_id: GA281514
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Enabling wide area mm-wave mobile broadband networks
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project will define a new architecture and algorithms based around
+    a network of access points with overlapping coverage that will support broadband,
+    wide-area services to mobile users in mm-wave bands. The project will develop
+    tools to characterise the information carrying capacity of this network, and tradeoffs
+    between key parameters. The outcomes will be used by Mobile Network Operators
+    in planning their deployments and developing their operations software to deliver
+    diverse and flexible data services. The benefit will be an unlocking of radio
+    spectrum beyond isolated hot spots, supporting vastly greater traffic densities
+    and data rates worth billions of dollars to the economy.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 493000.0
+  variation_value: null
+  recipient_name: Macquarie University
+  recipient_abn: '90952801237'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2113
+  total_value: null
+revisions:
+- ga_version_id: GA281514-V1
+  ga_id: GA281514
+  publish_date: '2026-01-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281514-V2
+  ga_id: GA281514
+  publish_date: '2026-11-17'
+  value: null
+  reason: Variation to Grant

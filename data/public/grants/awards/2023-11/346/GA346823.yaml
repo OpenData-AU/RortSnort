@@ -1,0 +1,38 @@
+award:
+  ga_id: GA346823
+  uuid: null
+  agency: Department of Education
+  program: National Collaborative Research Infrastructure Strategy (NCRIS) - National
+    Computational Infrastructure (NCI) project.
+  sub_program: National Computational Infrastructure (NCI) project.
+  category: Higher Education
+  go_id: GO6102
+  selection_process: Closed Non-Competitive
+  purpose: National Collaborative Research Infrastructure Strategy (NCRIS) - continue
+    to support operations to 30 June 2028 for the National Computational Infrastructure
+    (NCI) project.
+  approval_date: '2023-05-09'
+  publish_date: '2023-11-29'
+  start_date: '2023-07-01'
+  end_date: '2028-12-31'
+  value: 33301137.0
+  variation_value: 89159441.0
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: Canberra
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: 122460578.0
+revisions:
+- ga_version_id: GA346823-V1
+  ga_id: GA346823
+  publish_date: '2025-06-13'
+  value: 55000000.0
+  reason: Funding for the National Computational Infrastructure (NCI) project.
+- ga_version_id: GA346823-V2
+  ga_id: GA346823
+  publish_date: '2026-06-15'
+  value: 34159441.0
+  reason: Funding Increase

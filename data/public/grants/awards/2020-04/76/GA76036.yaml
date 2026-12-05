@@ -1,0 +1,50 @@
+award:
+  ga_id: GA76036
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health Early Intervention
+  sub_program: COVID-19 Mental Health Early Intervention
+  category: Mental Health
+  go_id: GO5071
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Mental Health Early Intervention
+  approval_date: '2020-04-09'
+  publish_date: '2020-04-29'
+  start_date: '2020-04-27'
+  end_date: '2021-06-30'
+  value: 1724800.0
+  variation_value: 2237696.79
+  recipient_name: Blue Knot Foundation
+  recipient_abn: '49072260005'
+  recipient_suburb: NORTH SYDNEY
+  recipient_postcode: '2060'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3962496.79
+revisions:
+- ga_version_id: GA76036-V1
+  ga_id: GA76036
+  publish_date: '2021-11-08'
+  value: 1097800.0
+  reason: Increase in funding
+- ga_version_id: GA76036-V2
+  ga_id: GA76036
+  publish_date: '2021-12-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76036-V3
+  ga_id: GA76036
+  publish_date: '2022-08-04'
+  value: 548900.0
+  reason: Change to End Date
+- ga_version_id: GA76036-V4
+  ga_id: GA76036
+  publish_date: '2023-02-10'
+  value: 548900.0
+  reason: Change to End Date
+- ga_version_id: GA76036-V5
+  ga_id: GA76036
+  publish_date: '2023-07-04'
+  value: 42096.79
+  reason: Increase in funding

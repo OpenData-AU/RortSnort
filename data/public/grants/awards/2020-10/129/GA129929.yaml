@@ -1,0 +1,32 @@
+award:
+  ga_id: GA129929
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care SACWIC Viability Fund
+  sub_program: Aged Care Support Program Support for Aged Care Workers in COVID-19
+    - Viability Fund
+  category: Aged Care
+  go_id: GO4215
+  selection_process: Demand Driven
+  purpose: Aged Care Support Program Support for Aged Care Workers in COVID-19 - Viability
+    Fund
+  approval_date: '2020-09-21'
+  publish_date: '2020-10-20'
+  start_date: '2020-09-30'
+  end_date: '2021-05-20'
+  value: 184700.3
+  variation_value: 71434.84
+  recipient_name: Seventh-day Adventist Aged Care (Victoria) Ltd
+  recipient_abn: '17108486835'
+  recipient_suburb: NUNAWADING
+  recipient_postcode: '3131'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 256135.13999999998
+revisions:
+- ga_version_id: GA129929-V1
+  ga_id: GA129929
+  publish_date: '2020-11-30'
+  value: 71434.84
+  reason: Increase in funding

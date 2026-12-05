@@ -1,0 +1,30 @@
+award:
+  ga_id: GA293237
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Disease Programs
+  sub_program: Chronic Disease Programs
+  category: Indigenous Health
+  go_id: GO5894
+  selection_process: One-off/Ad hoc
+  purpose: Chronic Disease Programs
+  approval_date: '2023-02-01'
+  publish_date: '2023-04-04'
+  start_date: '2023-03-31'
+  end_date: '2024-06-30'
+  value: 242000.0
+  variation_value: null
+  recipient_name: Aboriginal Medical Service Co-Operative Limited
+  recipient_abn: '44263743151'
+  recipient_suburb: REDFERN
+  recipient_postcode: '2016'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA293237-V1
+  ga_id: GA293237
+  publish_date: '2024-09-20'
+  value: null
+  reason: Change to End Date

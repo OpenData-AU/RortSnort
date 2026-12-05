@@ -1,0 +1,65 @@
+award:
+  ga_id: GA68568
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Enabling the Internet of Things (IoT): structured networked control
+    systems'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Networked control systems are an emerging technology that combines control,
+    communication and computation to deliver solutions for a range of manufacturing,
+    safety-critical infrastructure, such as transport, defence and other Industrial
+    Interent of Things (IIoT) applications. The current analysis and design approaches
+    often take a ``monolithic" view of the system, which render them inadequate for
+    addressing many important IIoT applications. This proposal will exploit specific
+    features and structure of the plant, the communication network and the distributed
+    computation to provide an analysis and design methodology which will deliver significant
+    advances in control and optimised performance of IIoT with benefits to the economy
+    and society.
+  approval_date: '2019-12-20'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 360000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA68568-V1
+  ga_id: GA68568
+  publish_date: '2020-04-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68568-V2
+  ga_id: GA68568
+  publish_date: '2020-08-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68568-V3
+  ga_id: GA68568
+  publish_date: '2021-04-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68568-V4
+  ga_id: GA68568
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68568-V5
+  ga_id: GA68568
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68568-V6
+  ga_id: GA68568
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant

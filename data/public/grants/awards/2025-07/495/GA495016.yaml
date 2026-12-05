@@ -1,0 +1,31 @@
+award:
+  ga_id: GA495016
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-03'
+  publish_date: '2025-07-24'
+  start_date: '2025-07-22'
+  end_date: '2026-11-30'
+  value: 647930.35
+  variation_value: 136000.0
+  recipient_name: Moombaki Early Learning
+  recipient_abn: '11662854006'
+  recipient_suburb: Harrisdale
+  recipient_postcode: '6112'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 783930.35
+revisions:
+- ga_version_id: GA495016-V1
+  ga_id: GA495016
+  publish_date: '2026-05-07'
+  value: 136000.0
+  reason: Updates to Maximum Cap values

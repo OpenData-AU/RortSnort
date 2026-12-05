@@ -1,0 +1,43 @@
+award:
+  ga_id: GA28555
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Building a mechanical quantum memory from superfluid helium
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to implement a quantum computer memory module which can
+    be integrated in a future hybrid quantum computer, where the advantages of different
+    quantum platforms are combined. The memory module will be achieved by coupling
+    a superconducting qubit to the surface vibrations of superfluid helium and exchanging
+    quantum information between the qubit and helium. By simulating chemical reactions,
+    the project expects to find cleaner alternatives of current industrial processes,
+    reducing environmental impact. The outcomes should provide significant benefits
+    for testing the validity of quantum mechanics, and by contributing to the realisation
+    of a quantum computer, contribute to broad socio-economic benefits.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 395000.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA28555-V1
+  ga_id: GA28555
+  publish_date: '2019-03-12'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28555-V2
+  ga_id: GA28555
+  publish_date: '2020-05-19'
+  value: null
+  reason: Variation to Grant

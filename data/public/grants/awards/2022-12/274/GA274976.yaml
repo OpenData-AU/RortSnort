@@ -1,0 +1,55 @@
+award:
+  ga_id: GA274976
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5743
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2022-09-08'
+  publish_date: '2022-12-07'
+  start_date: '2022-11-18'
+  end_date: '2024-06-30'
+  value: 3325300.0
+  variation_value: 5671442.11
+  recipient_name: Lives Lived Well Limited
+  recipient_abn: '96154079633'
+  recipient_suburb: BOWEN HILLS
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8996742.11
+revisions:
+- ga_version_id: GA274976-V1
+  ga_id: GA274976
+  publish_date: '2023-07-04'
+  value: 127513.62
+  reason: Increase in funding
+- ga_version_id: GA274976-V2
+  ga_id: GA274976
+  publish_date: '2024-08-20'
+  value: 3405259.88
+  reason: Increase in funding
+- ga_version_id: GA274976-V3
+  ga_id: GA274976
+  publish_date: '2024-09-20'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA274976-V4
+  ga_id: GA274976
+  publish_date: '2024-11-07'
+  value: 129933.81
+  reason: Increase in funding
+- ga_version_id: GA274976-V5
+  ga_id: GA274976
+  publish_date: '2025-02-28'
+  value: 70553.71
+  reason: Increase in funding
+- ga_version_id: GA274976-V6
+  ga_id: GA274976
+  publish_date: '2026-05-20'
+  value: 1938181.09
+  reason: Change to End Date

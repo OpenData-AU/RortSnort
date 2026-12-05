@@ -1,0 +1,33 @@
+award:
+  ga_id: GA359678
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-01-09'
+  publish_date: '2024-03-17'
+  start_date: '2024-03-07'
+  end_date: '2024-07-31'
+  value: 27489.0
+  variation_value: 56902.23
+  recipient_name: MWP Care Limited
+  recipient_abn: '31406870567'
+  recipient_suburb: NORTH NARRABEEN
+  recipient_postcode: '2101'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 84391.23000000001
+revisions:
+- ga_version_id: GA359678-V1
+  ga_id: GA359678
+  publish_date: '2024-05-31'
+  value: 56902.23
+  reason: Change to End Date

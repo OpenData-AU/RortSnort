@@ -1,0 +1,53 @@
+award:
+  ga_id: GA54830
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 72744.46
+  variation_value: 168123.01
+  recipient_name: Indo-Chinese Elderly in Eastern Suburbs Inc.
+  recipient_abn: '19575642508'
+  recipient_suburb: BLACKBURN SOUTH
+  recipient_postcode: '3130'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 240867.47000000003
+revisions:
+- ga_version_id: GA54830-V1
+  ga_id: GA54830
+  publish_date: '2019-11-01'
+  value: 1091.17
+  reason: Increase in funding
+- ga_version_id: GA54830-V2
+  ga_id: GA54830
+  publish_date: '2020-04-20'
+  value: 74943.17
+  reason: Increase in funding
+- ga_version_id: GA54830-V3
+  ga_id: GA54830
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54830-V4
+  ga_id: GA54830
+  publish_date: '2021-01-28'
+  value: 92088.67
+  reason: Increase in funding
+- ga_version_id: GA54830-V5
+  ga_id: GA54830
+  publish_date: '2021-03-12'
+  value: null
+  reason: Change to End Date

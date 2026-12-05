@@ -1,0 +1,40 @@
+award:
+  ga_id: GA79958
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Accelerating Commercialisation
+  sub_program: Universal Cancer Diagnostic for Whole Genome Analysis
+  category: Business Development
+  go_id: GO110
+  selection_process: Open Competitive
+  purpose: genomiQa has developed a globally benchmarked diagnostic platform to analyse
+    whole genomes to support physicians in the management of their oncology patients.
+    This software analysis and reporting service will lead to better options for 30%
+    more cancer patients compared to available services. Accelerating Commercialisation
+    support will be used to help genomiQa commercialise this service and achieve sales
+    locally and internationally which will benefit cancer patients globally.
+  approval_date: '2020-04-09'
+  publish_date: '2020-05-28'
+  start_date: '2020-05-26'
+  end_date: '2026-04-28'
+  value: 527345.5
+  variation_value: null
+  recipient_name: GENOMIQA PTY LTD
+  recipient_abn: '88619028518'
+  recipient_suburb: HERSTON
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4006
+  total_value: null
+revisions:
+- ga_version_id: GA79958-V1
+  ga_id: GA79958
+  publish_date: '2021-01-13'
+  value: null
+  reason: Extension of time
+- ga_version_id: GA79958-V2
+  ga_id: GA79958
+  publish_date: '2021-08-19'
+  value: null
+  reason: Extend end date, split funds

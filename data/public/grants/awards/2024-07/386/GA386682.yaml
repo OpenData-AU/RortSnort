@@ -1,0 +1,38 @@
+award:
+  ga_id: GA386682
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-05-15'
+  publish_date: '2024-07-09'
+  start_date: '2024-07-01'
+  end_date: '2025-07-31'
+  value: 82622.05
+  variation_value: -55059.35
+  recipient_name: West Arnhem Regional Council
+  recipient_abn: '45065336873'
+  recipient_suburb: JABIRU
+  recipient_postcode: 0886
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27562.700000000004
+revisions:
+- ga_version_id: GA386682-V1
+  ga_id: GA386682
+  publish_date: '2024-11-20'
+  value: -55059.35
+  reason: Decrease in funding
+- ga_version_id: GA386682-V2
+  ga_id: GA386682
+  publish_date: '2024-12-19'
+  value: null
+  reason: Change to End Date

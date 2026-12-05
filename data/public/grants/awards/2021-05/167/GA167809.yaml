@@ -1,0 +1,38 @@
+award:
+  ga_id: GA167809
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO3632
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-20'
+  publish_date: '2021-05-28'
+  start_date: '2021-05-27'
+  end_date: '2022-06-30'
+  value: 239435.68
+  variation_value: -174975.68
+  recipient_name: On Call Staffing Solutions Pty Ltd
+  recipient_abn: '99143579622'
+  recipient_suburb: STRATHFIELD
+  recipient_postcode: '2135'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 64460.0
+revisions:
+- ga_version_id: GA167809-V1
+  ga_id: GA167809
+  publish_date: '2021-06-10'
+  value: -174975.68
+  reason: Decrease in funding
+- ga_version_id: GA167809-V2
+  ga_id: GA167809
+  publish_date: '2021-06-11'
+  value: null
+  reason: Change to End Date

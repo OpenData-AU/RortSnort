@@ -1,0 +1,37 @@
+award:
+  ga_id: GA14629
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Support
+  sub_program: Other Community Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community support services other than those outlined in other community
+    support service types.
+  approval_date: '2018-04-01'
+  publish_date: '2018-07-24'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 102581.4
+  variation_value: 58947.8
+  recipient_name: Minister for Human Services as represented by the Department of
+    Human Services
+  recipient_abn: '11525031744'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 161529.2
+revisions:
+- ga_version_id: GA14629-V1
+  ga_id: GA14629
+  publish_date: '2018-11-21'
+  value: -2197.09
+  reason: Decrease in funding
+- ga_version_id: GA14629-V2
+  ga_id: GA14629
+  publish_date: '2020-08-26'
+  value: 61144.89
+  reason: Change to End Date

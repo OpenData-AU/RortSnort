@@ -1,0 +1,45 @@
+award:
+  ga_id: GA186580
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Murray-Darling Basin Economic Development Program Round 3
+  sub_program: Murray-Darling Basin Economic Development Program Round 3
+  category: Regional Development
+  go_id: GO4688
+  selection_process: Open Competitive
+  purpose: Murray-Darling Basin Economic Development Program
+  approval_date: '2021-06-21'
+  publish_date: '2021-08-20'
+  start_date: '2021-08-03'
+  end_date: '2022-05-31'
+  value: 1350000.0
+  variation_value: 810000.0
+  recipient_name: Hay Shire Council
+  recipient_abn: '84075604155'
+  recipient_suburb: HAY
+  recipient_postcode: '2711'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2160000.0
+revisions:
+- ga_version_id: GA186580-V1
+  ga_id: GA186580
+  publish_date: '2022-05-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA186580-V2
+  ga_id: GA186580
+  publish_date: '2022-06-24'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA186580-V3
+  ga_id: GA186580
+  publish_date: '2022-06-27'
+  value: 810000.0
+  reason: Increase in funding
+- ga_version_id: GA186580-V4
+  ga_id: GA186580
+  publish_date: '2023-07-07'
+  value: null
+  reason: Change to End Date

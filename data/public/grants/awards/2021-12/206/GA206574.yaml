@@ -1,0 +1,35 @@
+award:
+  ga_id: GA206574
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5258
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-11-01'
+  publish_date: '2021-12-17'
+  start_date: '2021-12-14'
+  end_date: '2025-06-30'
+  value: 417748.1
+  variation_value: 437703.89
+  recipient_name: WentWest Limited
+  recipient_abn: '80099255106'
+  recipient_suburb: BLACKTOWN
+  recipient_postcode: '2148'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 855451.99
+revisions:
+- ga_version_id: GA206574-V1
+  ga_id: GA206574
+  publish_date: '2023-08-28'
+  value: 143073.47
+  reason: Increase in funding
+- ga_version_id: GA206574-V2
+  ga_id: GA206574
+  publish_date: '2025-06-26'
+  value: 294630.42
+  reason: Change to End Date

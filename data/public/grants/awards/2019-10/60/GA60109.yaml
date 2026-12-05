@@ -1,0 +1,50 @@
+award:
+  ga_id: GA60109
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-18'
+  end_date: '2020-06-30'
+  value: 336846.4
+  variation_value: 170949.54999999996
+  recipient_name: Lutheran Church of Australia Queensland District
+  recipient_abn: '47291464804'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 507795.94999999995
+revisions:
+- ga_version_id: GA60109-V1
+  ga_id: GA60109
+  publish_date: '2020-03-19'
+  value: 689610.48
+  reason: Increase in funding
+- ga_version_id: GA60109-V2
+  ga_id: GA60109
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60109-V3
+  ga_id: GA60109
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA60109-V4
+  ga_id: GA60109
+  publish_date: '2020-11-11'
+  value: -518662.03
+  reason: Decrease in funding
+- ga_version_id: GA60109-V5
+  ga_id: GA60109
+  publish_date: '2020-12-22'
+  value: null
+  reason: Change to End Date

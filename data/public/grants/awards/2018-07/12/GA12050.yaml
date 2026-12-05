@@ -1,0 +1,48 @@
+award:
+  ga_id: GA12050
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied Health and Therapy Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO2731
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 315376.12
+  variation_value: 213945.97
+  recipient_name: Maurice Zeffert Home (Inc)
+  recipient_abn: '43422387456'
+  recipient_suburb: DIANELLA
+  recipient_postcode: '6059'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 529322.09
+revisions:
+- ga_version_id: GA12050-V1
+  ga_id: GA12050
+  publish_date: '2019-03-29'
+  value: 4730.63
+  reason: Increase in funding
+- ga_version_id: GA12050-V2
+  ga_id: GA12050
+  publish_date: '2020-08-26'
+  value: 334985.94
+  reason: Change to End Date
+- ga_version_id: GA12050-V3
+  ga_id: GA12050
+  publish_date: '2021-09-17'
+  value: -125770.6
+  reason: Decrease in funding
+- ga_version_id: GA12050-V4
+  ga_id: GA12050
+  publish_date: '2021-09-30'
+  value: null
+  reason: Change to End Date

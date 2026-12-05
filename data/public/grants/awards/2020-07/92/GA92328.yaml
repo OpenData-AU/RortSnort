@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92328
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 230400.0
+  variation_value: 124160.0
+  recipient_name: Meath Care (Inc)
+  recipient_abn: '93950059152'
+  recipient_suburb: KINGSLEY
+  recipient_postcode: '6026'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 354560.0
+revisions:
+- ga_version_id: GA92328-V1
+  ga_id: GA92328
+  publish_date: '2021-02-26'
+  value: 124160.0
+  reason: Increase in funding
+- ga_version_id: GA92328-V2
+  ga_id: GA92328
+  publish_date: '2021-04-08'
+  value: null
+  reason: Change to End Date

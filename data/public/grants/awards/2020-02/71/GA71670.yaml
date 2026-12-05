@@ -1,0 +1,30 @@
+award:
+  ga_id: GA71670
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Day Therapy Centres
+  approval_date: '2019-10-14'
+  publish_date: '2020-02-25'
+  start_date: '2019-12-20'
+  end_date: '2021-06-30'
+  value: 109377.03
+  variation_value: -10976.24
+  recipient_name: Senses Australia
+  recipient_abn: '93169195127'
+  recipient_suburb: BURSWOOD
+  recipient_postcode: '6100'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 98400.79
+revisions:
+- ga_version_id: GA71670-V1
+  ga_id: GA71670
+  publish_date: '2020-09-29'
+  value: -10976.24
+  reason: Decrease in funding

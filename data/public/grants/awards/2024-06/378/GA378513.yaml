@@ -1,0 +1,30 @@
+award:
+  ga_id: GA378513
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: National Dust Disease Taskforce
+  sub_program: National Dust Disease Taskforce
+  category: Health Promotion and Prevention Programs
+  go_id: GO6373
+  selection_process: Open Competitive
+  purpose: National Dust Disease Taskforce
+  approval_date: '2023-11-17'
+  publish_date: '2024-06-03'
+  start_date: '2024-05-29'
+  end_date: '2026-06-30'
+  value: 649144.38
+  variation_value: -275170.23
+  recipient_name: The Thoracic Society of Australia and New Zealand Limited
+  recipient_abn: '17057925836'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 373974.15
+revisions:
+- ga_version_id: GA378513-V1
+  ga_id: GA378513
+  publish_date: '2024-09-20'
+  value: -275170.23
+  reason: Decrease in funding

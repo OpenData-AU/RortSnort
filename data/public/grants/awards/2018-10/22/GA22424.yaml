@@ -1,0 +1,40 @@
+award:
+  ga_id: GA22424
+  uuid: null
+  agency: Department of Social Services
+  program: National Disability Advocacy Program
+  sub_program: National Disability Advocacy Program
+  category: Services for People with Disabilities
+  go_id: GO1152
+  selection_process: Targeted or Restricted Competitive
+  purpose: National Disability Advocacy Program
+  approval_date: '2018-07-19'
+  publish_date: '2018-10-02'
+  start_date: '2018-09-14'
+  end_date: '2020-06-30'
+  value: 400063.4
+  variation_value: null
+  recipient_name: Self Advocacy (Sydney) Inc
+  recipient_abn: '77288359636'
+  recipient_suburb: BLACKTOWN
+  recipient_postcode: '2148'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA22424-V1
+  ga_id: GA22424
+  publish_date: '2020-06-29'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA22424-V2
+  ga_id: GA22424
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA22424-V3
+  ga_id: GA22424
+  publish_date: '2021-12-14'
+  value: null
+  reason: Increase in funding

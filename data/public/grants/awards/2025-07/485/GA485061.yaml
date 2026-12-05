@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485061
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home or community general respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 500372.95
+  variation_value: 18134.79
+  recipient_name: Helping Hand Aged Care Incorporated
+  recipient_abn: '19636743675'
+  recipient_suburb: SALISBURY SOUTH
+  recipient_postcode: '5106'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 518507.74
+revisions:
+- ga_version_id: GA485061-V1
+  ga_id: GA485061
+  publish_date: '2026-02-04'
+  value: 10969.43
+  reason: Increase in funding
+- ga_version_id: GA485061-V2
+  ga_id: GA485061
+  publish_date: '2026-11-27'
+  value: 7165.36
+  reason: Increase in funding

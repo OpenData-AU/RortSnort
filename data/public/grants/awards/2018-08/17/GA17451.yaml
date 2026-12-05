@@ -1,0 +1,37 @@
+award:
+  ga_id: GA17451
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-08-01'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 178443.1
+  variation_value: -54706.3
+  recipient_name: Holbrook Children's Centre Inc
+  recipient_abn: '82498574876'
+  recipient_suburb: HOLBROOK
+  recipient_postcode: '2644'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 123736.8
+revisions:
+- ga_version_id: GA17451-V1
+  ga_id: GA17451
+  publish_date: '2018-11-02'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA17451-V2
+  ga_id: GA17451
+  publish_date: '2020-08-31'
+  value: -54706.3
+  reason: Decrease in funding

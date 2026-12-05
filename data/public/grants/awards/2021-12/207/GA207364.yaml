@@ -1,0 +1,41 @@
+award:
+  ga_id: GA207364
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: 13YARN Indigenous Crisis Line
+  sub_program: 13YARN Indigenous Crisis Line
+  category: Mental Health
+  go_id: GO5071
+  selection_process: One-off/Ad hoc
+  purpose: Establish and evaluate a culturally-appropriate indigenous 24/7 crisis
+    line
+  approval_date: '2021-08-11'
+  publish_date: '2021-12-24'
+  start_date: '2021-12-22'
+  end_date: '2024-06-30'
+  value: 17095100.0
+  variation_value: 1039503.51
+  recipient_name: Lifeline Australia
+  recipient_abn: '84081031263'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18134603.51
+revisions:
+- ga_version_id: GA207364-V1
+  ga_id: GA207364
+  publish_date: '2023-07-04'
+  value: 456864.08
+  reason: Increase in funding
+- ga_version_id: GA207364-V2
+  ga_id: GA207364
+  publish_date: '2023-10-10'
+  value: 561000.0
+  reason: Increase in funding
+- ga_version_id: GA207364-V3
+  ga_id: GA207364
+  publish_date: '2024-05-02'
+  value: 21639.43
+  reason: Increase in funding

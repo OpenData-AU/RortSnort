@@ -1,0 +1,35 @@
+award:
+  ga_id: GA572848
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-04-17'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 8062385.41
+  variation_value: 669829.29
+  recipient_name: SAC (SA) Pty. Ltd.
+  recipient_abn: '68126257190'
+  recipient_suburb: BROADVIEW
+  recipient_postcode: '5083'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8732214.7
+revisions:
+- ga_version_id: GA572848-V1
+  ga_id: GA572848
+  publish_date: '2026-08-19'
+  value: 365141.3
+  reason: Increase in funding
+- ga_version_id: GA572848-V2
+  ga_id: GA572848
+  publish_date: '2026-10-28'
+  value: 304687.99
+  reason: Increase in funding

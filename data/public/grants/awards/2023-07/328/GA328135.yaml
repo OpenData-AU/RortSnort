@@ -1,0 +1,37 @@
+award:
+  ga_id: GA328135
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: National Performing Arts Training Organisations
+  sub_program: 2023-29 ATO Operational Funding - AYO
+  category: Performing Arts
+  go_id: GO6366
+  selection_process: Closed Non-Competitive
+  purpose: Operational funding for the National Performing Arts Training Organisations
+    to deliver training in the performing arts industries from 2023-24 to 2028-29.
+  approval_date: '2023-06-27'
+  publish_date: '2023-07-28'
+  start_date: '2023-07-24'
+  end_date: '2029-11-30'
+  value: 20021100.0
+  variation_value: 4598737.0
+  recipient_name: AUSTRALIAN YOUTH ORCHESTRA
+  recipient_abn: '42004355739'
+  recipient_suburb: Sydney
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 24619837.0
+revisions:
+- ga_version_id: GA328135-V1
+  ga_id: GA328135
+  publish_date: '2024-08-15'
+  value: 2360570.0
+  reason: 2024-25 budget uplift.
+- ga_version_id: GA328135-V2
+  ga_id: GA328135
+  publish_date: '2024-08-15'
+  value: 2238167.0
+  reason: Update to include GST.

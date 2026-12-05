@@ -1,0 +1,36 @@
+award:
+  ga_id: GA216764
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO4791
+  selection_process: Open Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia.
+  approval_date: '2021-11-05'
+  publish_date: '2022-02-03'
+  start_date: '2022-01-25'
+  end_date: '2025-12-31'
+  value: 396000.0
+  variation_value: 990000.0
+  recipient_name: University of Tasmania
+  recipient_abn: '30764374782'
+  recipient_suburb: SANDY BAY
+  recipient_postcode: '7005'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1386000.0
+revisions:
+- ga_version_id: GA216764-V1
+  ga_id: GA216764
+  publish_date: '2022-04-08'
+  value: 990000.0
+  reason: Increase in funding
+- ga_version_id: GA216764-V2
+  ga_id: GA216764
+  publish_date: '2023-02-16'
+  value: null
+  reason: Change to End Date

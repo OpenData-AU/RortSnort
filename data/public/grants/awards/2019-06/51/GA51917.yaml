@@ -1,0 +1,35 @@
+award:
+  ga_id: GA51917
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Interface
+  sub_program: Psychosocial Program Support
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Psychosocial Support Interface
+  approval_date: '2019-03-20'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-21'
+  end_date: '2020-06-30'
+  value: 393743.03
+  variation_value: 125302.76
+  recipient_name: Adelaide Primary Health Network Limited
+  recipient_abn: '18155472067'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 519045.79000000004
+revisions:
+- ga_version_id: GA51917-V1
+  ga_id: GA51917
+  publish_date: '2020-11-10'
+  value: 125302.76
+  reason: Increase in funding
+- ga_version_id: GA51917-V2
+  ga_id: GA51917
+  publish_date: '2021-01-19'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA279359
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS - Economic and Community Participation - Building Employer Confidence
+  sub_program: Economic and Community Participation - Building Employer Confidence
+  category: Services for People with Disabilities
+  go_id: GO5407
+  selection_process: Open Competitive
+  purpose: To increase economic participation for people with disability.
+  approval_date: '2022-08-12'
+  publish_date: '2023-01-20'
+  start_date: '2023-01-17'
+  end_date: '2024-06-30'
+  value: 891280.5
+  variation_value: -222820.12
+  recipient_name: Community Services Industry Alliance Limited
+  recipient_abn: '74168349326'
+  recipient_suburb: WOOLLOONGABBA
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 668460.38
+revisions:
+- ga_version_id: GA279359-V1
+  ga_id: GA279359
+  publish_date: '2023-10-20'
+  value: 18494.07
+  reason: Increase in funding
+- ga_version_id: GA279359-V2
+  ga_id: GA279359
+  publish_date: '2024-03-26'
+  value: -241314.19
+  reason: Decrease in funding
+- ga_version_id: GA279359-V3
+  ga_id: GA279359
+  publish_date: '2024-04-30'
+  value: null
+  reason: Change to End Date

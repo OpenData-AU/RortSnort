@@ -1,0 +1,47 @@
+award:
+  ga_id: GA73520
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-12-11'
+  publish_date: '2020-04-06'
+  start_date: '2020-03-31'
+  end_date: '2020-06-30'
+  value: 775074.89
+  variation_value: 1353629.25
+  recipient_name: Aruma Services
+  recipient_abn: '31001813403'
+  recipient_suburb: BELROSE
+  recipient_postcode: '2085'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2128704.14
+revisions:
+- ga_version_id: GA73520-V1
+  ga_id: GA73520
+  publish_date: '2020-05-07'
+  value: 1588903.54
+  reason: Increase in funding
+- ga_version_id: GA73520-V2
+  ga_id: GA73520
+  publish_date: '2020-10-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA73520-V3
+  ga_id: GA73520
+  publish_date: '2021-02-05'
+  value: -30941.38
+  reason: Decrease in funding
+- ga_version_id: GA73520-V4
+  ga_id: GA73520
+  publish_date: '2021-03-29'
+  value: -204332.91
+  reason: Decrease in funding

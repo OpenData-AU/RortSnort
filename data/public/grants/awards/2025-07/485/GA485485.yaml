@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485485
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 57722.21
+  variation_value: 2092.01
+  recipient_name: Gippsland and East Gippsland Aboriginal Co-operative Limited
+  recipient_abn: '56690276207'
+  recipient_suburb: BAIRNSDALE
+  recipient_postcode: '3875'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 59814.22
+revisions:
+- ga_version_id: GA485485-V1
+  ga_id: GA485485
+  publish_date: '2026-02-04'
+  value: 1265.42
+  reason: Increase in funding
+- ga_version_id: GA485485-V2
+  ga_id: GA485485
+  publish_date: '2026-11-27'
+  value: 826.59
+  reason: Increase in funding

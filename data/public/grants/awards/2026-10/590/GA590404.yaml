@@ -1,0 +1,32 @@
+award:
+  ga_id: GA590404
+  uuid: null
+  agency: Department of Social Services
+  program: Economic and Community Participation ECP - Information Linkages and Capacity
+    Building ILC Grant Round 2019-20
+  sub_program: NDIS Economic and Community Participation Grant Round 2019-20
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To increase social and community participation for people with disability.
+  approval_date: '2019-07-12'
+  publish_date: '2026-10-22'
+  start_date: '2020-11-02'
+  end_date: '2020-12-31'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Blind Citizens Australia
+  recipient_abn: '90006985226'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590404-V1
+  ga_id: GA590404
+  publish_date: '2026-10-22'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA58364.

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA201024
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Capital Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: GO4595
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2021-07-01'
+  publish_date: '2021-11-08'
+  start_date: '2021-11-04'
+  end_date: '2024-06-30'
+  value: 327000.0
+  variation_value: -162000.0
+  recipient_name: King Valley Children's Services Group Inc.
+  recipient_abn: '78130379459'
+  recipient_suburb: WHITFIELD
+  recipient_postcode: '3733'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 165000.0
+revisions:
+- ga_version_id: GA201024-V1
+  ga_id: GA201024
+  publish_date: '2023-11-29'
+  value: -162000.0
+  reason: Decrease in funding

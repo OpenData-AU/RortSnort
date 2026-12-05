@@ -1,0 +1,47 @@
+award:
+  ga_id: GA358351
+  uuid: null
+  agency: Organ and Tissue Authority
+  program: Organ Donation National Program
+  sub_program: Kidney Allocation Workplan
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Evolve the deceased donor kidney allocation algorithm in Australia, to
+    ensure a national approach to provide a balance between the utility and equity
+    of organ allocation and kidney transplant outcomes.
+  approval_date: '2024-02-21'
+  publish_date: '2024-02-29'
+  start_date: '2024-02-26'
+  end_date: '2024-09-26'
+  value: 111151.0
+  variation_value: null
+  recipient_name: Transplantation Society of Australia and New Zealand
+  recipient_abn: '90796930798'
+  recipient_suburb: Sydney
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA358351-V1
+  ga_id: GA358351
+  publish_date: '2024-03-20'
+  value: null
+  reason: Correction to end date.
+- ga_version_id: GA358351-V2
+  ga_id: GA358351
+  publish_date: '2024-04-03'
+  value: null
+  reason: Correction of end date.
+- ga_version_id: GA358351-V3
+  ga_id: GA358351
+  publish_date: '2024-04-03'
+  value: null
+  reason: Correction of end date.
+- ga_version_id: GA358351-V4
+  ga_id: GA358351
+  publish_date: '2024-10-08'
+  value: null
+  reason: extension

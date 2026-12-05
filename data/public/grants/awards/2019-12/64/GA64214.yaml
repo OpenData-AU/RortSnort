@@ -1,0 +1,48 @@
+award:
+  ga_id: GA64214
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Valla Employment Lands project will plan and develop 7.74 hectares
+    of industrial zoned land adjoining the new Pacific Highway at Valla.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To develop Industrial Zoned Land for future sale to private enterprise
+    for local business expansion
+  approval_date: '2019-09-23'
+  publish_date: '2019-12-02'
+  start_date: '2019-11-19'
+  end_date: '2021-09-30'
+  value: 3200000.0
+  variation_value: null
+  recipient_name: Nambucca Shire Council
+  recipient_abn: '71323535981'
+  recipient_suburb: Macksville
+  recipient_postcode: '2447'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2448
+  total_value: null
+revisions:
+- ga_version_id: GA64214-V1
+  ga_id: GA64214
+  publish_date: '2021-11-26'
+  value: null
+  reason: Extend end date, add GO reference
+- ga_version_id: GA64214-V2
+  ga_id: GA64214
+  publish_date: '2025-01-03'
+  value: null
+  reason: Purpose changed from 'provide to 'develop' and extend end date
+- ga_version_id: GA64214-V3
+  ga_id: GA64214
+  publish_date: '2025-01-03'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA64214-V4
+  ga_id: GA64214
+  publish_date: '2025-11-04'
+  value: null
+  reason: Extended grant end date.

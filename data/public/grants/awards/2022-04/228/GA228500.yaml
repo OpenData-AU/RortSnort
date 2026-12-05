@@ -1,0 +1,35 @@
+award:
+  ga_id: GA228500
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-30'
+  publish_date: '2022-04-11'
+  start_date: '2022-04-08'
+  end_date: '2022-06-30'
+  value: 151560.0
+  variation_value: 2040.0
+  recipient_name: Marco Polo Aged Care Services Limited
+  recipient_abn: '54124559815'
+  recipient_suburb: UNANDERRA
+  recipient_postcode: '2526'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 153600.0
+revisions:
+- ga_version_id: GA228500-V1
+  ga_id: GA228500
+  publish_date: '2022-08-05'
+  value: 2040.0
+  reason: Increase in funding
+- ga_version_id: GA228500-V2
+  ga_id: GA228500
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

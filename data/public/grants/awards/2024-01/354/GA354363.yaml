@@ -1,0 +1,60 @@
+award:
+  ga_id: GA354363
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2024-01-01'
+  publish_date: '2024-01-23'
+  start_date: '2024-01-18'
+  end_date: '2026-06-30'
+  value: 2729990.8
+  variation_value: 1376805.0599999998
+  recipient_name: Melba Support Services Inc.
+  recipient_abn: '39848842276'
+  recipient_suburb: LILYDALE
+  recipient_postcode: '3140'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4106795.8599999994
+revisions:
+- ga_version_id: GA354363-V1
+  ga_id: GA354363
+  publish_date: '2024-08-20'
+  value: 16231.83
+  reason: Increase in funding
+- ga_version_id: GA354363-V2
+  ga_id: GA354363
+  publish_date: '2024-12-19'
+  value: -35001.26
+  reason: Decrease in funding
+- ga_version_id: GA354363-V3
+  ga_id: GA354363
+  publish_date: '2025-04-04'
+  value: -114.29
+  reason: Decrease in funding
+- ga_version_id: GA354363-V4
+  ga_id: GA354363
+  publish_date: '2025-07-17'
+  value: 556731.44
+  reason: Increase in funding
+- ga_version_id: GA354363-V5
+  ga_id: GA354363
+  publish_date: '2025-12-04'
+  value: 855050.57
+  reason: Increase in funding
+- ga_version_id: GA354363-V6
+  ga_id: GA354363
+  publish_date: '2025-12-18'
+  value: -12469.31
+  reason: Decrease in funding
+- ga_version_id: GA354363-V7
+  ga_id: GA354363
+  publish_date: '2026-02-19'
+  value: -3623.92
+  reason: Decrease in funding

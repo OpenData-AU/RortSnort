@@ -1,0 +1,45 @@
+award:
+  ga_id: GA76828
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: CDC BBVs & STIs Surveillance
+  sub_program: Blood Borne Viruses and Sexually Transmissible Infections - Surveillance
+  category: Public Health and Safety
+  go_id: GO2867
+  selection_process: Closed Non-Competitive
+  purpose: Blood Borne Viruses & Sexually Transmissible Infections - Surveillance
+  approval_date: '2020-02-14'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-30'
+  end_date: '2023-06-30'
+  value: 1456000.0
+  variation_value: 1328270.0
+  recipient_name: La Trobe University
+  recipient_abn: '64804735113'
+  recipient_suburb: BUNDOORA
+  recipient_postcode: '3086'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2784270.0
+revisions:
+- ga_version_id: GA76828-V1
+  ga_id: GA76828
+  publish_date: '2023-03-28'
+  value: 1124760.0
+  reason: Increase in funding
+- ga_version_id: GA76828-V2
+  ga_id: GA76828
+  publish_date: '2023-04-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76828-V3
+  ga_id: GA76828
+  publish_date: '2024-11-07'
+  value: 16050.0
+  reason: Increase in funding
+- ga_version_id: GA76828-V4
+  ga_id: GA76828
+  publish_date: '2026-05-27'
+  value: 187460.0
+  reason: Change to End Date

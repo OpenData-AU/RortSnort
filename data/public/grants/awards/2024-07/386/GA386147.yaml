@@ -1,0 +1,30 @@
+award:
+  ga_id: GA386147
+  uuid: null
+  agency: Department of Social Services
+  program: Changing Childrens Chances
+  sub_program: Changing Children's Chances
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To provide funding for the Changing Children's Chances research project
+  approval_date: '2024-05-08'
+  publish_date: '2024-07-02'
+  start_date: '2024-06-30'
+  end_date: '2029-06-30'
+  value: 99000.0
+  variation_value: null
+  recipient_name: University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA386147-V1
+  ga_id: GA386147
+  publish_date: '2026-06-03'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,58 @@
+award:
+  ga_id: GA53794
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 52577.0
+  variation_value: 266416.05
+  recipient_name: Wimmera Health Care Group
+  recipient_abn: '21203855611'
+  recipient_suburb: HORSHAM
+  recipient_postcode: '3400'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 318993.05
+revisions:
+- ga_version_id: GA53794-V1
+  ga_id: GA53794
+  publish_date: '2019-11-18'
+  value: 788.66
+  reason: Increase in funding
+- ga_version_id: GA53794-V2
+  ga_id: GA53794
+  publish_date: '2019-12-02'
+  value: 25801.8
+  reason: Increase in funding
+- ga_version_id: GA53794-V3
+  ga_id: GA53794
+  publish_date: '2020-04-20'
+  value: 214898.82
+  reason: Increase in funding
+- ga_version_id: GA53794-V4
+  ga_id: GA53794
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53794-V5
+  ga_id: GA53794
+  publish_date: '2020-11-09'
+  value: 2.0
+  reason: Increase in funding
+- ga_version_id: GA53794-V6
+  ga_id: GA53794
+  publish_date: '2020-11-11'
+  value: 24924.77
+  reason: Increase in funding

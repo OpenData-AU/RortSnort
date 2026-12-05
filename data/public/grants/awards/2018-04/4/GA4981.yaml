@@ -1,0 +1,52 @@
+award:
+  ga_id: GA4981
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 264763.6
+  variation_value: 305540.41000000003
+  recipient_name: Carinya Society
+  recipient_abn: '59093747454'
+  recipient_suburb: COBURG
+  recipient_postcode: '3058'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 570304.01
+revisions:
+- ga_version_id: GA4981-V1
+  ga_id: GA4981
+  publish_date: '2018-09-18'
+  value: -18504.71
+  reason: Decrease in funding
+- ga_version_id: GA4981-V2
+  ga_id: GA4981
+  publish_date: '2019-03-19'
+  value: 192880.4
+  reason: Increase in funding
+- ga_version_id: GA4981-V3
+  ga_id: GA4981
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA4981-V4
+  ga_id: GA4981
+  publish_date: '2020-08-26'
+  value: 159753.98
+  reason: Change to End Date
+- ga_version_id: GA4981-V5
+  ga_id: GA4981
+  publish_date: '2020-09-23'
+  value: -28589.26
+  reason: Decrease in funding

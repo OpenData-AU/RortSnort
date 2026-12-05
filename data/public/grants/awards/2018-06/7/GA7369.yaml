@@ -1,0 +1,37 @@
+award:
+  ga_id: GA7369
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-04-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 262663.59
+  variation_value: -157786.73
+  recipient_name: Assist Services Pty Ltd
+  recipient_abn: null
+  recipient_suburb: TOORAK GARDENS
+  recipient_postcode: '5065'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 104876.86000000002
+revisions:
+- ga_version_id: GA7369-V1
+  ga_id: GA7369
+  publish_date: '2018-10-23'
+  value: -157786.73
+  reason: Funding decrease
+- ga_version_id: GA7369-V2
+  ga_id: GA7369
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

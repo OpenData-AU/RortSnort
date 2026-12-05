@@ -1,0 +1,41 @@
+award:
+  ga_id: GA13282
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 53552.25
+  variation_value: 111154.37
+  recipient_name: Mercy Community Services SEQ Limited
+  recipient_abn: '51166477318'
+  recipient_suburb: NUDGEE
+  recipient_postcode: '4014'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 164706.62
+revisions:
+- ga_version_id: GA13282-V1
+  ga_id: GA13282
+  publish_date: '2019-03-19'
+  value: 54891.04
+  reason: Increase in funding
+- ga_version_id: GA13282-V2
+  ga_id: GA13282
+  publish_date: '2019-05-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13282-V3
+  ga_id: GA13282
+  publish_date: '2020-08-26'
+  value: 56263.33
+  reason: Change to End Date

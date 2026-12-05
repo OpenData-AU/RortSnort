@@ -1,0 +1,45 @@
+award:
+  ga_id: GA351605
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 273804.93
+  variation_value: 9267.83
+  recipient_name: Shire Of Esperance
+  recipient_abn: '60034434085'
+  recipient_suburb: ESPERANCE
+  recipient_postcode: '6450'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 283072.76
+revisions:
+- ga_version_id: GA351605-V1
+  ga_id: GA351605
+  publish_date: '2024-08-20'
+  value: 6371.74
+  reason: Increase in funding
+- ga_version_id: GA351605-V2
+  ga_id: GA351605
+  publish_date: '2025-06-05'
+  value: -48.38
+  reason: Decrease in funding
+- ga_version_id: GA351605-V3
+  ga_id: GA351605
+  publish_date: '2025-10-16'
+  value: 3885.19
+  reason: Increase in funding
+- ga_version_id: GA351605-V4
+  ga_id: GA351605
+  publish_date: '2026-01-07'
+  value: -940.72
+  reason: Decrease in funding

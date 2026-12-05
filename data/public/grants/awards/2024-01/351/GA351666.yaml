@@ -1,0 +1,45 @@
+award:
+  ga_id: GA351666
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-08'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 423207.68
+  variation_value: -774.1599999999992
+  recipient_name: Your Home Care Pty Ltd
+  recipient_abn: '11145378258'
+  recipient_suburb: BIRTINYA
+  recipient_postcode: '4575'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 422433.52
+revisions:
+- ga_version_id: GA351666-V1
+  ga_id: GA351666
+  publish_date: '2024-08-20'
+  value: 3473.42
+  reason: Increase in funding
+- ga_version_id: GA351666-V2
+  ga_id: GA351666
+  publish_date: '2024-12-19'
+  value: -1713.86
+  reason: Decrease in funding
+- ga_version_id: GA351666-V3
+  ga_id: GA351666
+  publish_date: '2025-10-02'
+  value: 6894.09
+  reason: Increase in funding
+- ga_version_id: GA351666-V4
+  ga_id: GA351666
+  publish_date: '2025-12-23'
+  value: -9427.81
+  reason: Decrease in funding

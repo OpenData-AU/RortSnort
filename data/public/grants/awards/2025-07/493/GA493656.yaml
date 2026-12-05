@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493656
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 11895355.52
+  variation_value: -10407246.56
+  recipient_name: The Uniting Church in Australia Property Trust (Q.)
+  recipient_abn: '25548385225'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4001'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1488108.959999999
+revisions:
+- ga_version_id: GA493656-V1
+  ga_id: GA493656
+  publish_date: '2025-11-03'
+  value: -10407246.56
+  reason: Decrease in funding

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA297364
+  uuid: null
+  agency: Attorney-General's Department
+  program: Community Legal Services Program
+  sub_program: Community Legal Services Program
+  category: Legal Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Community Legal Services Programme contributes to achieving a national
+    legal assistance sector that is integrated, efficient and effective, and is focused
+    on improving access to justice for disadvantaged people and maximising service
+    delivery.
+  approval_date: '2022-04-06'
+  publish_date: '2023-04-24'
+  start_date: '2023-04-17'
+  end_date: '2025-06-30'
+  value: 1000000.0
+  variation_value: 17000.0
+  recipient_name: Legal Aid Commission of New South Wales
+  recipient_abn: '81173463438'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1017000.0
+revisions:
+- ga_version_id: GA297364-V1
+  ga_id: GA297364
+  publish_date: '2025-05-20'
+  value: 17000.0
+  reason: Change to End Date

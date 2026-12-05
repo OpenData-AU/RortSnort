@@ -1,0 +1,40 @@
+award:
+  ga_id: GA267316
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPTP - Communication
+  sub_program: Australian General Practice Training Program (AGPTP) - Communication
+  category: Public Health Services
+  go_id: GO5310
+  selection_process: Open Competitive
+  purpose: Australian General Practice Training Program - Communication
+  approval_date: '2022-07-25'
+  publish_date: '2022-09-09'
+  start_date: '2022-09-02'
+  end_date: '2025-12-31'
+  value: 3265083.92
+  variation_value: 68254.9
+  recipient_name: GPEx Limited
+  recipient_abn: '90608491621'
+  recipient_suburb: PARKSIDE
+  recipient_postcode: '5063'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3333338.82
+revisions:
+- ga_version_id: GA267316-V1
+  ga_id: GA267316
+  publish_date: '2024-03-28'
+  value: 32433.96
+  reason: Increase in funding
+- ga_version_id: GA267316-V2
+  ga_id: GA267316
+  publish_date: '2024-09-16'
+  value: 35820.94
+  reason: Increase in funding
+- ga_version_id: GA267316-V3
+  ga_id: GA267316
+  publish_date: '2025-12-18'
+  value: null
+  reason: Change to End Date

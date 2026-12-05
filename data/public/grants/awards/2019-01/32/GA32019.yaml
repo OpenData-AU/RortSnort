@@ -1,0 +1,42 @@
+award:
+  ga_id: GA32019
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite - CoS
+  sub_program: Flexible Respite - CoS
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Flexible respite is services that offer any combination of own home, community
+    based, recreation activities and overnight centre-based respite. Flexible respite
+    may include sub-contracting only when the funding dollars come from respite resources.
+  approval_date: '2018-11-22'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 36455.94
+  variation_value: -14293.93
+  recipient_name: Equity Works Assoc. Inc
+  recipient_abn: '58867365549'
+  recipient_suburb: MAROOCHYDORE
+  recipient_postcode: '4558'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22162.010000000002
+revisions:
+- ga_version_id: GA32019-V1
+  ga_id: GA32019
+  publish_date: '2019-10-03'
+  value: -6125.79
+  reason: Decrease in funding
+- ga_version_id: GA32019-V2
+  ga_id: GA32019
+  publish_date: '2019-12-02'
+  value: -4083.86
+  reason: Decrease in funding
+- ga_version_id: GA32019-V3
+  ga_id: GA32019
+  publish_date: '2020-08-26'
+  value: -4084.28
+  reason: Decrease in funding

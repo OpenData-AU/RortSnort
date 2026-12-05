@@ -1,0 +1,43 @@
+award:
+  ga_id: GA40000
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Health Multidisciplinary Training Programme
+  sub_program: Rural Health Multidisciplinary Training Programme
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Rural Health Multidisciplinary Training Programme  aims to increase
+    the rural health workforce by supporting universities to deliver quality medical,
+    multidisciplinary and dental training in rural communities and promote/encourage
+    rural careers
+  approval_date: '2018-05-31'
+  publish_date: '2019-04-16'
+  start_date: '2019-03-02'
+  end_date: '2020-12-31'
+  value: 8704161.0
+  variation_value: 4456853.0
+  recipient_name: Griffith University
+  recipient_abn: '78106094461'
+  recipient_suburb: NATHAN
+  recipient_postcode: '4111'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13161014.0
+revisions:
+- ga_version_id: GA40000-V1
+  ga_id: GA40000
+  publish_date: '2020-08-26'
+  value: 4456853.0
+  reason: Increase in funding
+- ga_version_id: GA40000-V2
+  ga_id: GA40000
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA40000-V3
+  ga_id: GA40000
+  publish_date: '2022-03-21'
+  value: null
+  reason: Change to End Date

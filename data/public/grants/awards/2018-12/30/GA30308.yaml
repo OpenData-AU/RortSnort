@@ -1,0 +1,78 @@
+award:
+  ga_id: GA30308
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Modifications
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-12-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 4451.76
+  variation_value: 8269.17
+  recipient_name: WA Country Health Service
+  recipient_abn: '28680145816'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12720.93
+revisions:
+- ga_version_id: GA30308-V1
+  ga_id: GA30308
+  publish_date: '2019-03-29'
+  value: 66.78
+  reason: Increase in funding
+- ga_version_id: GA30308-V10
+  ga_id: GA30308
+  publish_date: '2025-06-18'
+  value: 792.78
+  reason: Increase in funding
+- ga_version_id: GA30308-V2
+  ga_id: GA30308
+  publish_date: '2020-08-26'
+  value: 4728.58
+  reason: Change to End Date
+- ga_version_id: GA30308-V3
+  ga_id: GA30308
+  publish_date: '2022-06-15'
+  value: 2084.28
+  reason: Increase in funding
+- ga_version_id: GA30308-V4
+  ga_id: GA30308
+  publish_date: '2022-07-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA30308-V5
+  ga_id: GA30308
+  publish_date: '2023-06-13'
+  value: 217.0
+  reason: Increase in funding
+- ga_version_id: GA30308-V6
+  ga_id: GA30308
+  publish_date: '2023-08-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA30308-V7
+  ga_id: GA30308
+  publish_date: '2024-06-03'
+  value: 1172.53
+  reason: Increase in funding
+- ga_version_id: GA30308-V8
+  ga_id: GA30308
+  publish_date: '2024-09-13'
+  value: -792.78
+  reason: Decrease in funding
+- ga_version_id: GA30308-V9
+  ga_id: GA30308
+  publish_date: '2025-01-08'
+  value: null
+  reason: Change to End Date

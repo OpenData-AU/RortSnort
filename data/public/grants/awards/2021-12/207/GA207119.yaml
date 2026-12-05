@@ -1,0 +1,50 @@
+award:
+  ga_id: GA207119
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-22'
+  start_date: '2021-12-20'
+  end_date: '2022-12-31'
+  value: 666563.49
+  variation_value: 711356.44
+  recipient_name: Australian Home Care Services Pty Ltd
+  recipient_abn: '19082554630'
+  recipient_suburb: BELMONT
+  recipient_postcode: '6104'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1377919.93
+revisions:
+- ga_version_id: GA207119-V1
+  ga_id: GA207119
+  publish_date: '2022-02-01'
+  value: 3115.16
+  reason: Increase in funding
+- ga_version_id: GA207119-V2
+  ga_id: GA207119
+  publish_date: '2022-08-04'
+  value: 52329.44
+  reason: Increase in funding
+- ga_version_id: GA207119-V3
+  ga_id: GA207119
+  publish_date: '2022-10-19'
+  value: 639607.69
+  reason: Increase in funding
+- ga_version_id: GA207119-V4
+  ga_id: GA207119
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA207119-V5
+  ga_id: GA207119
+  publish_date: '2023-07-31'
+  value: 16304.15
+  reason: Increase in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494082
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-10'
+  end_date: '2027-07-31'
+  value: 130702.07
+  variation_value: -52829.82
+  recipient_name: Mungabareena Aboriginal Corporation
+  recipient_abn: '76570654514'
+  recipient_suburb: WODONGA
+  recipient_postcode: '3690'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 77872.25
+revisions:
+- ga_version_id: GA494082-V1
+  ga_id: GA494082
+  publish_date: '2026-01-29'
+  value: 2865.31
+  reason: Increase in funding
+- ga_version_id: GA494082-V2
+  ga_id: GA494082
+  publish_date: '2026-08-19'
+  value: -55695.13
+  reason: Decrease in funding

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493945
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home or community general respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 208822.5
+  variation_value: 4577.93
+  recipient_name: Auscare Staffing Agency Pty Ltd
+  recipient_abn: '16135506357'
+  recipient_suburb: WELSHPOOL
+  recipient_postcode: '6106'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 213400.43
+revisions:
+- ga_version_id: GA493945-V1
+  ga_id: GA493945
+  publish_date: '2026-01-29'
+  value: 4577.93
+  reason: Increase in funding

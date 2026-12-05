@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493519
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied health and therapy services CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 518656.53
+  variation_value: -259328.26
+  recipient_name: Bluebird Homecare Pty Ltd
+  recipient_abn: '55625827974'
+  recipient_suburb: ELLENBROOK
+  recipient_postcode: '6069'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 259328.27000000002
+revisions:
+- ga_version_id: GA493519-V1
+  ga_id: GA493519
+  publish_date: '2026-07-23'
+  value: -259328.26
+  reason: Decrease in funding

@@ -1,0 +1,46 @@
+award:
+  ga_id: GA256801
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: CDC BBVSTI Peak Body Funding
+  sub_program: BBVSTI Peak Body Funding
+  category: Public Health Services
+  go_id: GO5517
+  selection_process: Closed Non-Competitive
+  purpose: BBVSTI Peak Body Funding - under Budget Measure 2024-25 Standard Costing
+    Agreement AA24/0125/ERC
+  approval_date: '2022-03-23'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2026-06-30'
+  value: 1320000.0
+  variation_value: 5291220.0
+  recipient_name: Scarlet Alliance - Australian Sex Workers Association
+  recipient_abn: '86612112065'
+  recipient_suburb: NEWTOWN
+  recipient_postcode: '2042'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6611220.0
+revisions:
+- ga_version_id: GA256801-V1
+  ga_id: GA256801
+  publish_date: '2022-11-21'
+  value: 330000.0
+  reason: Increase in funding
+- ga_version_id: GA256801-V2
+  ga_id: GA256801
+  publish_date: '2023-12-04'
+  value: 396000.0
+  reason: Increase in funding
+- ga_version_id: GA256801-V3
+  ga_id: GA256801
+  publish_date: '2024-09-15'
+  value: 1445620.0
+  reason: Increase in funding
+- ga_version_id: GA256801-V4
+  ga_id: GA256801
+  publish_date: '2026-06-03'
+  value: 3119600.0
+  reason: Change to End Date

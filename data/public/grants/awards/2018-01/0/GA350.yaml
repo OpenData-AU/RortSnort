@@ -1,0 +1,37 @@
+award:
+  ga_id: GA350
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural & Remote Procedural Grants Program
+  sub_program: Rural Procedural Grants Program
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Supports procedural GPs in rural and remote areas to attend relevant training.
+    Support is provided in the form of grant payments designed to assist with the
+    cost of attending training, including course costs, locum relief and travel expenses.
+  approval_date: '2017-07-19'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2018-12-31'
+  value: 281000.0
+  variation_value: 347100.0
+  recipient_name: Australian College of Rural and Remote Medicine
+  recipient_abn: '12078081848'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 628100.0
+revisions:
+- ga_version_id: GA350-V1
+  ga_id: GA350
+  publish_date: '2018-03-02'
+  value: 28100.0
+  reason: GST
+- ga_version_id: GA350-V2
+  ga_id: GA350
+  publish_date: '2020-08-26'
+  value: 319000.0
+  reason: Change to End Date

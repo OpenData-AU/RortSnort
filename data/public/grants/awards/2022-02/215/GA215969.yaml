@@ -1,0 +1,48 @@
+award:
+  ga_id: GA215969
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialist Training Program
+  sub_program: Specialist Training Program
+  category: Medical Research
+  go_id: GO5149
+  selection_process: Closed Non-Competitive
+  purpose: The Specialist Training Program provides funding to support training in
+    settings beyond traditional public teaching hospitals via partnerships between
+    States and Territories, training organizations and colleges, the private sector
+    and Commonwealth.
+  approval_date: '2021-11-10'
+  publish_date: '2022-02-01'
+  start_date: '2022-01-14'
+  end_date: '2026-02-28'
+  value: 23110700.24
+  variation_value: 6137356.42
+  recipient_name: The Royal Australian and New Zealand College of Psychiatrists
+  recipient_abn: '68000439047'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 29248056.659999996
+revisions:
+- ga_version_id: GA215969-V1
+  ga_id: GA215969
+  publish_date: '2023-10-03'
+  value: 690014.47
+  reason: Increase in funding
+- ga_version_id: GA215969-V2
+  ga_id: GA215969
+  publish_date: '2023-12-15'
+  value: -690014.47
+  reason: Decrease in funding
+- ga_version_id: GA215969-V3
+  ga_id: GA215969
+  publish_date: '2024-02-09'
+  value: 690014.47
+  reason: Increase in funding
+- ga_version_id: GA215969-V4
+  ga_id: GA215969
+  publish_date: '2026-02-25'
+  value: 5447341.95
+  reason: Change to End Date

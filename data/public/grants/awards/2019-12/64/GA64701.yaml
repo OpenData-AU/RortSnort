@@ -1,0 +1,69 @@
+award:
+  ga_id: GA64701
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'TSuNAMi:  Time Series Network Animal Modelling'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Our proposal is motivated by and based upon the successful representation
+    of time series as a network (or graph). We construct an abstract representation
+    of a system from measurements of its changing behaviour over time. Properties
+    of that structure (the network) then allow us to infer diagnostic information
+    of the system. Specifically, we propose to apply this to livestock welfare during
+    transport. By measuring the biological and environment condition of the animal
+    we construct a network representation of that system. Geometric features of that
+    network can then be used to infer health or duress of the subject. This proposal
+    will develop the generic mathematical machinery to connect geometric features
+    of the network with system behaviour.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 360000.0
+  variation_value: null
+  recipient_name: The University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: NEDLANDS
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6009
+  total_value: null
+revisions:
+- ga_version_id: GA64701-V1
+  ga_id: GA64701
+  publish_date: '2021-05-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64701-V2
+  ga_id: GA64701
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64701-V3
+  ga_id: GA64701
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64701-V4
+  ga_id: GA64701
+  publish_date: '2023-07-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64701-V5
+  ga_id: GA64701
+  publish_date: '2024-04-03'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64701-V6
+  ga_id: GA64701
+  publish_date: '2025-05-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64701-V7
+  ga_id: GA64701
+  publish_date: '2026-03-10'
+  value: null
+  reason: Variation to Grant

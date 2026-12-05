@@ -1,0 +1,37 @@
+award:
+  ga_id: GA503929
+  uuid: null
+  agency: Department of Social Services
+  program: Community-led Support Services - Job Support Hubs
+  sub_program: Community-led Support Services CLSS - Job Support Hubs JSH
+  category: Transition to Work
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To support Social Security recipient/s with their self-development, health
+    and well-being, career readiness and ultimately their transition to meaningful
+    social and economic participation.
+  approval_date: '2019-04-03'
+  publish_date: '2025-08-27'
+  start_date: '2025-07-02'
+  end_date: '2026-06-30'
+  value: 172844.1
+  variation_value: 173180.7
+  recipient_name: Ngnowar-Aerwah Aboriginal Corporation
+  recipient_abn: '71851326047'
+  recipient_suburb: WYNDHAM
+  recipient_postcode: '6740'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 346024.80000000005
+revisions:
+- ga_version_id: GA503929-V1
+  ga_id: GA503929
+  publish_date: '2026-09-10'
+  value: 168300.0
+  reason: Change to End Date
+- ga_version_id: GA503929-V2
+  ga_id: GA503929
+  publish_date: '2026-09-24'
+  value: 4880.7
+  reason: Increase in funding

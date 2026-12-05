@@ -1,0 +1,35 @@
+award:
+  ga_id: GA234564
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-03'
+  start_date: '2022-04-29'
+  end_date: '2022-06-30'
+  value: 44480.0
+  variation_value: 1720.0
+  recipient_name: TriCare Labrador Aged Care Pty. Ltd.
+  recipient_abn: '46605597368'
+  recipient_suburb: MOUNT GRAVATT
+  recipient_postcode: '4122'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 46200.0
+revisions:
+- ga_version_id: GA234564-V1
+  ga_id: GA234564
+  publish_date: '2022-08-05'
+  value: 1720.0
+  reason: Increase in funding
+- ga_version_id: GA234564-V2
+  ga_id: GA234564
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA295509
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: General Practice Grants Program
+  sub_program: Strengthening Medicare General Practice Grants Program
+  category: Public Health Services
+  go_id: GO5960
+  selection_process: Closed Non-Competitive
+  purpose: Funding to commission Primary Health Networks to administer and manage
+    the GP Grants Program,including making grant payments to general practices. PHN
+    administration of $4.590m and grants to general practices of $220 million. 2022-23
+    October Budget.
+  approval_date: '2023-02-10'
+  publish_date: '2023-04-17'
+  start_date: '2023-04-13'
+  end_date: '2024-12-31'
+  value: 5017543.05
+  variation_value: -484268.34
+  recipient_name: Darling Downs and West Moreton Primary Health Network Limited
+  recipient_abn: '51605975602'
+  recipient_suburb: EAST TOOWOOMBA
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4533274.71
+revisions:
+- ga_version_id: GA295509-V1
+  ga_id: GA295509
+  publish_date: '2024-05-23'
+  value: -484268.34
+  reason: Decrease in funding
+- ga_version_id: GA295509-V2
+  ga_id: GA295509
+  publish_date: '2024-09-16'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA194626
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-09-27'
+  publish_date: '2021-10-15'
+  start_date: '2021-10-14'
+  end_date: '2022-12-31'
+  value: 28155.15
+  variation_value: 22524.13
+  recipient_name: Macarthur Disability Services Ltd
+  recipient_abn: '98003008928'
+  recipient_suburb: CAMPELLTOWN
+  recipient_postcode: '2560'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 50679.28
+revisions:
+- ga_version_id: GA194626-V1
+  ga_id: GA194626
+  publish_date: '2022-11-14'
+  value: 22524.13
+  reason: Increase in funding
+- ga_version_id: GA194626-V2
+  ga_id: GA194626
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date

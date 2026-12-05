@@ -1,0 +1,50 @@
+award:
+  ga_id: GA60111
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-21'
+  end_date: '2020-06-30'
+  value: 102173.5
+  variation_value: 51853.05000000001
+  recipient_name: Gymea Community Aid and Information Service Inc
+  recipient_abn: '88163479302'
+  recipient_suburb: GYMEA
+  recipient_postcode: '2227'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 154026.55000000002
+revisions:
+- ga_version_id: GA60111-V1
+  ga_id: GA60111
+  publish_date: '2020-04-20'
+  value: 209175.22
+  reason: Increase in funding
+- ga_version_id: GA60111-V2
+  ga_id: GA60111
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60111-V3
+  ga_id: GA60111
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA60111-V4
+  ga_id: GA60111
+  publish_date: '2020-11-11'
+  value: -157323.27
+  reason: Decrease in funding
+- ga_version_id: GA60111-V5
+  ga_id: GA60111
+  publish_date: '2020-11-26'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA60100
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-18'
+  end_date: '2020-06-30'
+  value: 110000.0
+  variation_value: 55824.99999999999
+  recipient_name: Polish Association in Hobart Inc.
+  recipient_abn: '53311885843'
+  recipient_suburb: NEW TOWN
+  recipient_postcode: '7008'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 165825.0
+revisions:
+- ga_version_id: GA60100-V1
+  ga_id: GA60100
+  publish_date: '2020-04-20'
+  value: 225198.05
+  reason: Increase in funding
+- ga_version_id: GA60100-V2
+  ga_id: GA60100
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60100-V3
+  ga_id: GA60100
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA60100-V4
+  ga_id: GA60100
+  publish_date: '2020-11-11'
+  value: -169374.15
+  reason: Decrease in funding
+- ga_version_id: GA60100-V5
+  ga_id: GA60100
+  publish_date: '2020-12-09'
+  value: null
+  reason: Change to End Date

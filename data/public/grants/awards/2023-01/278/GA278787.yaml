@@ -1,0 +1,43 @@
+award:
+  ga_id: GA278787
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-02-23'
+  publish_date: '2023-01-15'
+  start_date: '2023-01-03'
+  end_date: '2023-07-31'
+  value: 233376.0
+  variation_value: 820848.1399999999
+  recipient_name: Boroondara Aged Services Society
+  recipient_abn: '66004574547'
+  recipient_suburb: CANTERBURY
+  recipient_postcode: '3126'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1054224.14
+revisions:
+- ga_version_id: GA278787-V1
+  ga_id: GA278787
+  publish_date: '2023-06-13'
+  value: 245044.8
+  reason: Change to End Date
+- ga_version_id: GA278787-V2
+  ga_id: GA278787
+  publish_date: '2024-05-29'
+  value: 262610.1
+  reason: Increase in funding
+- ga_version_id: GA278787-V3
+  ga_id: GA278787
+  publish_date: '2024-09-16'
+  value: 313193.24
+  reason: Change to End Date

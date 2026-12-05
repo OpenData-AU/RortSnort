@@ -1,0 +1,58 @@
+award:
+  ga_id: GA35950
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Ear Health
+  sub_program: Indigenous Ear Health
+  category: Indigenous Health
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2019-02-01'
+  publish_date: '2019-03-18'
+  start_date: '2019-03-05'
+  end_date: '2019-09-02'
+  value: 207341.31
+  variation_value: 275000.0
+  recipient_name: The Trustee for the Benchmarque Group Trust
+  recipient_abn: '87427706988'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 482341.31
+revisions:
+- ga_version_id: GA35950-V1
+  ga_id: GA35950
+  publish_date: '2019-05-13'
+  value: 330000.0
+  reason: Change to End Date
+- ga_version_id: GA35950-V2
+  ga_id: GA35950
+  publish_date: '2019-05-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA35950-V3
+  ga_id: GA35950
+  publish_date: '2019-06-18'
+  value: -330000.0
+  reason: Decrease in funding
+- ga_version_id: GA35950-V4
+  ga_id: GA35950
+  publish_date: '2019-09-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA35950-V5
+  ga_id: GA35950
+  publish_date: '2020-01-21'
+  value: 275000.0
+  reason: Increase in funding
+- ga_version_id: GA35950-V6
+  ga_id: GA35950
+  publish_date: '2020-02-06'
+  value: null
+  reason: Change to End Date

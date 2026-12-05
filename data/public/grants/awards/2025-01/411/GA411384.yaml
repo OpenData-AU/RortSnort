@@ -1,0 +1,39 @@
+award:
+  ga_id: GA411384
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Securing Privacy-Preserving Cloud Computation Against Active Attacks
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to devise practical cryptographic tools for securing
+    privacy-preserving cloud computation applications from active attack threats that
+    go beyond eavesdropping. It expects to remove a fundamental barrier to secure
+    deployment of privacy-preserving cloud computation technology. The project is
+    expected to generate novel methods to significantly reduce the risk of cloud data
+    privacy breaches which have plagued enterprise and personal data in recent years.
+    Expected outcomes of the project include a practical active security toolkit for
+    deployment in cloud applications such as privacy-preserving Artificial Intelligence
+    services. This should benefit cloud services by bolstering privacy and reducing
+    the frequency of data breaches.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 464003.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA411384-V1
+  ga_id: GA411384
+  publish_date: '2026-04-08'
+  value: null
+  reason: Variation to Grant

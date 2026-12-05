@@ -1,0 +1,38 @@
+award:
+  ga_id: GA361012
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-01-05'
+  publish_date: '2024-03-25'
+  start_date: '2024-03-22'
+  end_date: '2024-07-31'
+  value: 6710.0
+  variation_value: 13889.7
+  recipient_name: Tailem Bend Community Centre Incorporated
+  recipient_abn: '13750980152'
+  recipient_suburb: TAILEM BEND
+  recipient_postcode: '5260'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20599.7
+revisions:
+- ga_version_id: GA361012-V1
+  ga_id: GA361012
+  publish_date: '2024-05-31'
+  value: 13889.7
+  reason: Increase in funding
+- ga_version_id: GA361012-V2
+  ga_id: GA361012
+  publish_date: '2024-09-09'
+  value: null
+  reason: Change to End Date

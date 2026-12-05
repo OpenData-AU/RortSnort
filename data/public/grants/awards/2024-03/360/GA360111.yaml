@@ -1,0 +1,40 @@
+award:
+  ga_id: GA360111
+  uuid: null
+  agency: Department of Social Services
+  program: Promoting Consent
+  sub_program: Promoting Consent - Teach Us Consent
+  category: Women
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Consent resources - Teach Us Consent
+  approval_date: '2024-01-11'
+  publish_date: '2024-03-18'
+  start_date: '2024-03-06'
+  end_date: '2025-06-30'
+  value: 3397000.0
+  variation_value: 162578.2
+  recipient_name: Teach Us Consent Global Limited
+  recipient_abn: '44653142664'
+  recipient_suburb: VAUCLUSE
+  recipient_postcode: '2030'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3559578.2
+revisions:
+- ga_version_id: GA360111-V1
+  ga_id: GA360111
+  publish_date: '2024-11-14'
+  value: 162578.2
+  reason: Increase in funding
+- ga_version_id: GA360111-V2
+  ga_id: GA360111
+  publish_date: '2024-12-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA360111-V3
+  ga_id: GA360111
+  publish_date: '2025-09-26'
+  value: null
+  reason: Change to End Date

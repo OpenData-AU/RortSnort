@@ -1,0 +1,58 @@
+award:
+  ga_id: GA95928
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 29900.25
+  variation_value: 43189.25
+  recipient_name: Eltham East Primary School Council
+  recipient_abn: '12397693026'
+  recipient_suburb: Eltham
+  recipient_postcode: '3095'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3095
+  total_value: 73089.5
+revisions:
+- ga_version_id: GA95928-V1
+  ga_id: GA95928
+  publish_date: '2020-08-20'
+  value: 15946.8
+  reason: Additional Viability Support Payment
+- ga_version_id: GA95928-V2
+  ga_id: GA95928
+  publish_date: '2020-09-01'
+  value: 3986.7
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA95928-V3
+  ga_id: GA95928
+  publish_date: '2020-09-07'
+  value: 7973.4
+  reason: Additional support payment eligibility
+- ga_version_id: GA95928-V4
+  ga_id: GA95928
+  publish_date: '2020-09-29'
+  value: 5315.6
+  reason: Two Week Extension Victoria
+- ga_version_id: GA95928-V5
+  ga_id: GA95928
+  publish_date: '2020-10-16'
+  value: 17940.15
+  reason: OSHC Extension
+- ga_version_id: GA95928-V6
+  ga_id: GA95928
+  publish_date: '2021-10-06'
+  value: -7973.4
+  reason: Change in Service Eligibility

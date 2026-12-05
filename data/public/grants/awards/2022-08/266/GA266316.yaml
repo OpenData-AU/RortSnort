@@ -1,0 +1,45 @@
+award:
+  ga_id: GA266316
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPTP - Communication
+  sub_program: Australian General Practice Training Program (AGPTP) - Communication
+  category: Public Health Services
+  go_id: GO5310
+  selection_process: Open Competitive
+  purpose: Australian General Practice Training Program - Communication
+  approval_date: '2022-07-25'
+  publish_date: '2022-08-31'
+  start_date: '2022-08-22'
+  end_date: '2025-12-31'
+  value: 9937929.39
+  variation_value: 126388.23
+  recipient_name: Partners 4 Health Limited
+  recipient_abn: '55150102257'
+  recipient_suburb: LUTWYCHE
+  recipient_postcode: '4030'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10064317.620000001
+revisions:
+- ga_version_id: GA266316-V1
+  ga_id: GA266316
+  publish_date: '2024-03-28'
+  value: 102666.84
+  reason: Increase in funding
+- ga_version_id: GA266316-V2
+  ga_id: GA266316
+  publish_date: '2024-09-16'
+  value: 111721.39
+  reason: Increase in funding
+- ga_version_id: GA266316-V3
+  ga_id: GA266316
+  publish_date: '2025-07-08'
+  value: -88000.0
+  reason: Decrease in funding
+- ga_version_id: GA266316-V4
+  ga_id: GA266316
+  publish_date: '2025-12-18'
+  value: null
+  reason: Change to End Date

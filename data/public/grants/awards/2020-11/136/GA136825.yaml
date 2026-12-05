@@ -1,0 +1,37 @@
+award:
+  ga_id: GA136825
+  uuid: null
+  agency: Department of Social Services
+  program: Home Interaction Program for Parents and Youngsters
+  sub_program: Home Interaction Program for Parents and Youngsters
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Home Interaction Programe for Parents and Youngsters (HIPPY) is a two
+    year, home-based parenting and early childhood learning programme that empowers
+    parents and carer's to be their child's first teacher.
+  approval_date: '2015-06-22'
+  publish_date: '2020-11-13'
+  start_date: '2020-11-12'
+  end_date: '2023-06-30'
+  value: 55725387.3
+  variation_value: null
+  recipient_name: Brotherhood of St Laurence
+  recipient_abn: '24603467024'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA136825-V1
+  ga_id: GA136825
+  publish_date: '2021-10-21'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA136825-V2
+  ga_id: GA136825
+  publish_date: '2022-05-24'
+  value: null
+  reason: Decrease in funding

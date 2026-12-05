@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485840
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 254929.66
+  variation_value: 9239.3
+  recipient_name: Eurobodalla Shire Council
+  recipient_abn: '47504455945'
+  recipient_suburb: MORUYA
+  recipient_postcode: '2537'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 264168.96
+revisions:
+- ga_version_id: GA485840-V1
+  ga_id: GA485840
+  publish_date: '2026-01-29'
+  value: 5588.7
+  reason: Increase in funding
+- ga_version_id: GA485840-V2
+  ga_id: GA485840
+  publish_date: '2026-11-27'
+  value: 3650.6
+  reason: Increase in funding

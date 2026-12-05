@@ -1,0 +1,34 @@
+award:
+  ga_id: GA411129
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: HyperGraph Classes, Robust Fitting and Clustering
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: Much of AI, particularly within computer vision, relies on robust fitting.
+    More generally, clustering data (i.e., this part of the image relates to a table
+    top, that part relates to the legs of the table) in a manner that is robust to
+    outliers (data that arises from measurement errors, irrelevant data for the task,
+    or interfering components). A scientific approach tries to understand what makes
+    such tasks hard or easy (to carry out reliably). What characteristics of the data
+    mean that a more simple approach will be successful, or what characteristics mean
+    a more sophisticated approach is required? Indeed, when is the data too noisy
+    to expect any approach to work reliably? This project aims to increase our understanding
+    of these issues.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 513848.0
+  variation_value: null
+  recipient_name: Edith Cowan University
+  recipient_abn: '54361485361'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6027
+  total_value: 513848.0
+revisions: []

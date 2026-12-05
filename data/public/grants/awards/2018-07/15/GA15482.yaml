@@ -1,0 +1,68 @@
+award:
+  ga_id: GA15482
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 129448.51
+  variation_value: 113284.37999999999
+  recipient_name: Stroke and Disability Information Hunter Incorporated
+  recipient_abn: '42276534705'
+  recipient_suburb: CHARLESTOWN
+  recipient_postcode: '2290'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 242732.88999999998
+revisions:
+- ga_version_id: GA15482-V1
+  ga_id: GA15482
+  publish_date: '2019-02-26'
+  value: 1941.72
+  reason: Increase in funding
+- ga_version_id: GA15482-V2
+  ga_id: GA15482
+  publish_date: '2019-04-18'
+  value: -1941.72
+  reason: Decrease in funding
+- ga_version_id: GA15482-V3
+  ga_id: GA15482
+  publish_date: '2019-05-13'
+  value: 1941.72
+  reason: Increase in funding
+- ga_version_id: GA15482-V4
+  ga_id: GA15482
+  publish_date: '2020-08-26'
+  value: 137497.49
+  reason: Change to End Date
+- ga_version_id: GA15482-V5
+  ga_id: GA15482
+  publish_date: '2020-10-26'
+  value: 15886.26
+  reason: Increase in funding
+- ga_version_id: GA15482-V6
+  ga_id: GA15482
+  publish_date: '2021-07-23'
+  value: -63538.18
+  reason: Decrease in funding
+- ga_version_id: GA15482-V7
+  ga_id: GA15482
+  publish_date: '2022-03-11'
+  value: 21497.09
+  reason: Increase in funding
+- ga_version_id: GA15482-V8
+  ga_id: GA15482
+  publish_date: '2022-05-19'
+  value: null
+  reason: Change to End Date

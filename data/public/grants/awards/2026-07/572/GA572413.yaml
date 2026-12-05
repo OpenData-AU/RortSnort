@@ -1,0 +1,37 @@
+award:
+  ga_id: GA572413
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO1430
+  selection_process: One-off/Ad hoc
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2026-02-05'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-09-30'
+  value: 261841.8
+  variation_value: 16834.510000000002
+  recipient_name: Graham House Community Centre Inc
+  recipient_abn: '76381907374'
+  recipient_suburb: MURGON
+  recipient_postcode: '4605'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 278676.31
+revisions:
+- ga_version_id: GA572413-V1
+  ga_id: GA572413
+  publish_date: '2026-09-24'
+  value: 7593.41
+  reason: Increase in funding
+- ga_version_id: GA572413-V2
+  ga_id: GA572413
+  publish_date: '2026-11-20'
+  value: 9241.1
+  reason: Increase in funding

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA369433
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CALD PASTT Program
+  sub_program: CALD - Program of Assistance for Survivors of Torture and Trauma
+  category: Mental Health
+  go_id: GO6711
+  selection_process: One-off/Ad hoc
+  purpose: CALD - Program of Assistance for Survivors of Torture and Trauma
+  approval_date: '2024-03-08'
+  publish_date: '2024-05-16'
+  start_date: '2024-05-14'
+  end_date: '2025-06-30'
+  value: 22207.96
+  variation_value: 48584.29
+  recipient_name: STTARS Survivors of Torture and Trauma Assistance and Rehabilitation
+    Service Inc
+  recipient_abn: '66791296287'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 70792.25
+revisions:
+- ga_version_id: GA369433-V1
+  ga_id: GA369433
+  publish_date: '2024-09-15'
+  value: 864.09
+  reason: Increase in funding
+- ga_version_id: GA369433-V2
+  ga_id: GA369433
+  publish_date: '2025-07-08'
+  value: 23577.4
+  reason: Change to End Date
+- ga_version_id: GA369433-V3
+  ga_id: GA369433
+  publish_date: '2026-07-02'
+  value: 24142.8
+  reason: Change to End Date

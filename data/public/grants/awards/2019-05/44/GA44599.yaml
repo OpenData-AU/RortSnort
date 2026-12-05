@@ -1,0 +1,42 @@
+award:
+  ga_id: GA44599
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2019-04-05'
+  publish_date: '2019-05-31'
+  start_date: '2019-05-30'
+  end_date: '2020-01-04'
+  value: 55000.0
+  variation_value: null
+  recipient_name: BLACKMORE WAGYU BEEF PTY LTD
+  recipient_abn: '73087060508'
+  recipient_suburb: ALEXANDRA
+  recipient_postcode: '3714'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3714
+  total_value: null
+revisions:
+- ga_version_id: GA44599-V1
+  ga_id: GA44599
+  publish_date: '2019-11-28'
+  value: null
+  reason: Extend end date, split funds
+- ga_version_id: GA44599-V2
+  ga_id: GA44599
+  publish_date: '2020-05-28'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA44599-V3
+  ga_id: GA44599
+  publish_date: '2021-06-09'
+  value: null
+  reason: Extend end date, split funds

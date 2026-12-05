@@ -1,0 +1,51 @@
+award:
+  ga_id: GA405910
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Integrated Team Care PRG (prev CCSS)
+  sub_program: Integrated Team Care
+  category: Indigenous Health
+  go_id: GO6837
+  selection_process: Closed Non-Competitive
+  purpose: Integrated Team Care Program
+  approval_date: '2016-04-15'
+  publish_date: '2024-11-22'
+  start_date: '2016-07-01'
+  end_date: '2021-10-30'
+  value: 10494881.41
+  variation_value: 29923640.28
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 40418521.69
+revisions:
+- ga_version_id: GA405910-V1
+  ga_id: GA405910
+  publish_date: '2024-11-22'
+  value: 11130673.4
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA405910-V2
+  ga_id: GA405910
+  publish_date: '2024-11-22'
+  value: 3903135.49
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA405910-V3
+  ga_id: GA405910
+  publish_date: '2025-07-21'
+  value: 3996810.74
+  reason: Variation to add funding
+- ga_version_id: GA405910-V4
+  ga_id: GA405910
+  publish_date: '2025-08-05'
+  value: 6804283.26
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA405910-V5
+  ga_id: GA405910
+  publish_date: '2025-12-23'
+  value: 4088737.39
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA176933
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-07'
+  publish_date: '2021-07-14'
+  start_date: '2021-07-13'
+  end_date: '2023-06-30'
+  value: 60252.83
+  variation_value: -7531.6
+  recipient_name: ACES Incorporated
+  recipient_abn: '42795590401'
+  recipient_suburb: PORT MACQUARIE
+  recipient_postcode: '2444'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 52721.23
+revisions:
+- ga_version_id: GA176933-V1
+  ga_id: GA176933
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA176933-V2
+  ga_id: GA176933
+  publish_date: '2022-11-01'
+  value: -7531.6
+  reason: Decrease in funding
+- ga_version_id: GA176933-V3
+  ga_id: GA176933
+  publish_date: '2023-03-02'
+  value: null
+  reason: Change to End Date

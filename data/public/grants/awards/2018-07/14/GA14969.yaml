@@ -1,0 +1,53 @@
+award:
+  ga_id: GA14969
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO2731
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 162469.01
+  variation_value: 37610.14
+  recipient_name: Deniliquin Meals on Wheels Inc
+  recipient_abn: '21372972773'
+  recipient_suburb: DENILIQUIN
+  recipient_postcode: '2710'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 200079.15000000002
+revisions:
+- ga_version_id: GA14969-V1
+  ga_id: GA14969
+  publish_date: '2018-12-06'
+  value: 11011.68
+  reason: Increase in funding
+- ga_version_id: GA14969-V2
+  ga_id: GA14969
+  publish_date: '2019-05-13'
+  value: 2602.21
+  reason: Increase in funding
+- ga_version_id: GA14969-V3
+  ga_id: GA14969
+  publish_date: '2020-08-26'
+  value: 184267.57
+  reason: Change to End Date
+- ga_version_id: GA14969-V4
+  ga_id: GA14969
+  publish_date: '2020-09-09'
+  value: -160271.32
+  reason: Decrease in funding
+- ga_version_id: GA14969-V5
+  ga_id: GA14969
+  publish_date: '2021-09-10'
+  value: null
+  reason: Change to End Date

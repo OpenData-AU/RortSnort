@@ -1,0 +1,41 @@
+award:
+  ga_id: GA256519
+  uuid: null
+  agency: Department of Social Services
+  program: 3AP1 CALD Prevention
+  sub_program: 3AP CALD Prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: CALD Community leaders are engaged to take a role in changing attitudes
+    in their community to prevent violence.
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 39600.0
+  variation_value: 48683.49
+  recipient_name: Boronia Multicultural Services Incorporated
+  recipient_abn: '30161954001'
+  recipient_suburb: TOONGABBIE
+  recipient_postcode: '2146'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 88283.48999999999
+revisions:
+- ga_version_id: GA256519-V1
+  ga_id: GA256519
+  publish_date: '2023-02-10'
+  value: 3898.03
+  reason: Increase in funding
+- ga_version_id: GA256519-V2
+  ga_id: GA256519
+  publish_date: '2023-06-09'
+  value: 39600.0
+  reason: Change to End Date
+- ga_version_id: GA256519-V3
+  ga_id: GA256519
+  publish_date: '2023-10-06'
+  value: 5185.46
+  reason: Increase in funding

@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32128
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 115500.0
+  variation_value: 131564.79
+  recipient_name: Centre for Participation Inc.
+  recipient_abn: '17857841823'
+  recipient_suburb: HORSHAM
+  recipient_postcode: '3400'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 247064.79
+revisions:
+- ga_version_id: GA32128-V1
+  ga_id: GA32128
+  publish_date: '2020-08-26'
+  value: 23100.0
+  reason: Increase in funding
+- ga_version_id: GA32128-V2
+  ga_id: GA32128
+  publish_date: '2021-04-12'
+  value: 48500.28
+  reason: Increase in funding
+- ga_version_id: GA32128-V3
+  ga_id: GA32128
+  publish_date: '2021-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32128-V4
+  ga_id: GA32128
+  publish_date: '2022-05-04'
+  value: 57750.0
+  reason: Increase in funding
+- ga_version_id: GA32128-V5
+  ga_id: GA32128
+  publish_date: '2022-06-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32128-V6
+  ga_id: GA32128
+  publish_date: '2023-06-30'
+  value: 2214.51
+  reason: Increase in funding

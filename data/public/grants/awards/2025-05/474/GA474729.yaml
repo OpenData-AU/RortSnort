@@ -1,0 +1,31 @@
+award:
+  ga_id: GA474729
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-07'
+  publish_date: '2025-05-29'
+  start_date: '2025-05-22'
+  end_date: '2026-11-30'
+  value: 236474.56
+  variation_value: 37576.96
+  recipient_name: East Gosford Early Learning
+  recipient_abn: '32716629492'
+  recipient_suburb: Saratoga
+  recipient_postcode: '2251'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 274051.52
+revisions:
+- ga_version_id: GA474729-V1
+  ga_id: GA474729
+  publish_date: '2026-01-19'
+  value: 37576.96
+  reason: Updates to Maximum Cap values

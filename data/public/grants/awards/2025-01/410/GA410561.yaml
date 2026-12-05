@@ -1,0 +1,36 @@
+award:
+  ga_id: GA410561
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2024-12-04'
+  publish_date: '2025-01-03'
+  start_date: '2024-12-05'
+  end_date: '2026-11-30'
+  value: 1202605.16
+  variation_value: 712394.91
+  recipient_name: Hawthorn Early Years Incorporated
+  recipient_abn: '77121473386'
+  recipient_suburb: Hawthorn
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1915000.0699999998
+revisions:
+- ga_version_id: GA410561-V2
+  ga_id: GA410561
+  publish_date: '2025-01-15'
+  value: null
+  reason: Update to start dates of grant due to workplace instrument re-signing
+- ga_version_id: GA410561-V3
+  ga_id: GA410561
+  publish_date: '2025-05-14'
+  value: 712394.91
+  reason: New services added, increase in funding value

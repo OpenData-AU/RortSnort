@@ -1,0 +1,40 @@
+award:
+  ga_id: GA234103
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-02'
+  start_date: '2022-04-28'
+  end_date: '2022-06-30'
+  value: 3863580.0
+  variation_value: 118000.0
+  recipient_name: The Uniting Church in Australia Property Trust (Q.)
+  recipient_abn: '25548385225'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3981580.0
+revisions:
+- ga_version_id: GA234103-V1
+  ga_id: GA234103
+  publish_date: '2022-08-31'
+  value: 53750.0
+  reason: Increase in funding
+- ga_version_id: GA234103-V2
+  ga_id: GA234103
+  publish_date: '2023-02-13'
+  value: 83570.0
+  reason: Increase in funding
+- ga_version_id: GA234103-V3
+  ga_id: GA234103
+  publish_date: '2023-06-30'
+  value: -19320.0
+  reason: Decrease in funding

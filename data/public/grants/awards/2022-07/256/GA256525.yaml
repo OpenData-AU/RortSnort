@@ -1,0 +1,40 @@
+award:
+  ga_id: GA256525
+  uuid: null
+  agency: Department of Social Services
+  program: 4AP1 Community led prevention
+  sub_program: 4AP1 Community led prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community led prevention
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 182872.65
+  variation_value: 224820.33
+  recipient_name: Prosper (Project Australia) Incorporated
+  recipient_abn: '49112732885'
+  recipient_suburb: STRATHFIELD SOUTH
+  recipient_postcode: '2136'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 407692.98
+revisions:
+- ga_version_id: GA256525-V1
+  ga_id: GA256525
+  publish_date: '2023-02-10'
+  value: 18001.07
+  reason: Increase in funding
+- ga_version_id: GA256525-V2
+  ga_id: GA256525
+  publish_date: '2023-06-09'
+  value: 182872.8
+  reason: Change to End Date
+- ga_version_id: GA256525-V3
+  ga_id: GA256525
+  publish_date: '2023-10-12'
+  value: 23946.46
+  reason: Increase in funding

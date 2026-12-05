@@ -1,0 +1,39 @@
+award:
+  ga_id: GA523231
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: A Reliable Knowledge Discovery System on Dynamic Academic Graphs
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7423
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project develops a reliable knowledge discovery system that analyses
+    dynamic academic data to reveal novel knowledge insights, for example, predicting
+    emerging research topics, novel gene-disease associations, and impactful scientific
+    collaborations. By advancing these techniques, the system focuses on underrepresented
+    knowledge of less frequent but emerging data patterns and instantly detects anomalies
+    that indicate novel or noisy data. Expected outcomes are a hierarchical graph
+    representation model, a robust anomaly detection framework, and a dynamic knowledge
+    discovery system to provide reliable predictive results. Benefits include early
+    access to reliable predictions, supporting informed policymaking and strategic
+    management.
+  approval_date: '2025-12-11'
+  publish_date: '2025-12-23'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 522258.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA523231-V1
+  ga_id: GA523231
+  publish_date: '2026-01-20'
+  value: null
+  reason: Variation to Grant

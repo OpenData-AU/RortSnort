@@ -1,0 +1,30 @@
+award:
+  ga_id: GA255307
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Aged Care Struct Adjustment Strategy
+  sub_program: Royal Commission - Aged Care Structural Adjustment Strategy
+  category: Aged Care
+  go_id: GO5420
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission Response
+  approval_date: '2022-06-24'
+  publish_date: '2022-06-28'
+  start_date: '2022-06-27'
+  end_date: '2022-12-01'
+  value: 2363911.0
+  variation_value: 4400000.0
+  recipient_name: Warrina Innisfail
+  recipient_abn: '21290070553'
+  recipient_suburb: INNISFAIL
+  recipient_postcode: '4860'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6763911.0
+revisions:
+- ga_version_id: GA255307-V1
+  ga_id: GA255307
+  publish_date: '2022-09-21'
+  value: 4400000.0
+  reason: Increase in funding

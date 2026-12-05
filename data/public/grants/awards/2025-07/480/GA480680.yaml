@@ -1,0 +1,37 @@
+award:
+  ga_id: GA480680
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Indigenous - AOD Treatment
+  sub_program: Non Government Organisation Treatment Grants Program
+  category: Addiction and Substance Abuse
+  go_id: GO5364
+  selection_process: Closed Non-Competitive
+  purpose: Supporting Primary Health Networks to commission a range of drug and alcohol
+    treatment services for Aboriginal and Torres Strait Islander people across Australia.
+  approval_date: '2016-04-22'
+  publish_date: '2025-07-01'
+  start_date: '2016-07-01'
+  end_date: '2026-06-30'
+  value: 4178794.36
+  variation_value: 395565.45
+  recipient_name: WA Primary Health Alliance Limited
+  recipient_abn: '11602416697'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4574359.81
+revisions:
+- ga_version_id: GA480680-V1
+  ga_id: GA480680
+  publish_date: '2025-08-05'
+  value: -2804.3
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA480680-V2
+  ga_id: GA480680
+  publish_date: '2026-07-09'
+  value: 398369.75
+  reason: Change to End Date

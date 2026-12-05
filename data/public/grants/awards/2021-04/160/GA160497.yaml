@@ -1,0 +1,40 @@
+award:
+  ga_id: GA160497
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Care - Expansion Round
+  sub_program: Primary Health Care - Expansion Round
+  category: Indigenous Health
+  go_id: GO4166
+  selection_process: Targeted or Restricted Competitive
+  purpose: Primary Health Care - Expansion Round
+  approval_date: '2021-01-29'
+  publish_date: '2021-04-15'
+  start_date: '2021-04-14'
+  end_date: '2023-06-30'
+  value: 549999.65
+  variation_value: 11291.5
+  recipient_name: Mawarnkarra Health Service
+  recipient_abn: '68139453348'
+  recipient_suburb: ROEBOURNE
+  recipient_postcode: '6718'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 561291.15
+revisions:
+- ga_version_id: GA160497-V1
+  ga_id: GA160497
+  publish_date: '2021-11-09'
+  value: 5720.0
+  reason: Increase in funding
+- ga_version_id: GA160497-V2
+  ga_id: GA160497
+  publish_date: '2023-01-06'
+  value: 5571.5
+  reason: Increase in funding
+- ga_version_id: GA160497-V3
+  ga_id: GA160497
+  publish_date: '2023-07-04'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA139895
+  uuid: null
+  agency: Attorney-General's Department
+  program: Native Title Respondents Scheme
+  sub_program: Financial Assistance
+  category: Legal Services
+  go_id: GO358
+  selection_process: Demand Driven
+  purpose: Financial Assistance
+  approval_date: '2020-11-26'
+  publish_date: '2020-12-03'
+  start_date: '2020-12-01'
+  end_date: '2021-04-30'
+  value: 5000.0
+  variation_value: null
+  recipient_name: N/A
+  recipient_abn: null
+  recipient_suburb: N/A
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA139895-V1
+  ga_id: GA139895
+  publish_date: '2021-03-03'
+  value: null
+  reason: Corrected grant value to GST inclusive amount.

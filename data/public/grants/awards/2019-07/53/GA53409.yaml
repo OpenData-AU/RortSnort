@@ -1,0 +1,60 @@
+award:
+  ga_id: GA53409
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5363
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2019-03-25'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-26'
+  end_date: '2022-06-30'
+  value: 1402528.41
+  variation_value: 2671052.4899999998
+  recipient_name: Mission Australia
+  recipient_abn: '15000002522'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4073580.8999999994
+revisions:
+- ga_version_id: GA53409-V1
+  ga_id: GA53409
+  publish_date: '2022-02-01'
+  value: 484411.81
+  reason: Increase in funding
+- ga_version_id: GA53409-V2
+  ga_id: GA53409
+  publish_date: '2022-03-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53409-V3
+  ga_id: GA53409
+  publish_date: '2023-04-20'
+  value: 1508251.89
+  reason: Increase in funding
+- ga_version_id: GA53409-V4
+  ga_id: GA53409
+  publish_date: '2023-06-30'
+  value: 18378.29
+  reason: Change to End Date
+- ga_version_id: GA53409-V5
+  ga_id: GA53409
+  publish_date: '2024-08-20'
+  value: 61517.77
+  reason: Increase in funding
+- ga_version_id: GA53409-V6
+  ga_id: GA53409
+  publish_date: '2025-02-28'
+  value: 21090.58
+  reason: Increase in funding
+- ga_version_id: GA53409-V7
+  ga_id: GA53409
+  publish_date: '2026-05-27'
+  value: 577402.15
+  reason: Change to End Date

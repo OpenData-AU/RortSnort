@@ -1,0 +1,30 @@
+award:
+  ga_id: GA351243
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drugs Research and Data
+  sub_program: Drug and Alcohol - Research and Data
+  category: Addiction and Substance Abuse
+  go_id: GO6320
+  selection_process: One-off/Ad hoc
+  purpose: Alcohol and Other Drugs Research and Data
+  approval_date: '2023-10-18'
+  publish_date: '2023-12-24'
+  start_date: '2023-12-14'
+  end_date: '2026-06-30'
+  value: 1236000.0
+  variation_value: 421888.0
+  recipient_name: Edith Cowan University
+  recipient_abn: '54361485361'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1657888.0
+revisions:
+- ga_version_id: GA351243-V1
+  ga_id: GA351243
+  publish_date: '2026-06-10'
+  value: 421888.0
+  reason: Change to End Date

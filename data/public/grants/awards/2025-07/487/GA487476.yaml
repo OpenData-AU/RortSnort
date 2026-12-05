@@ -1,0 +1,32 @@
+award:
+  ga_id: GA487476
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 6387550.73
+  variation_value: 140031.25
+  recipient_name: Activus Transport Ltd
+  recipient_abn: '23055084734'
+  recipient_suburb: SUTHERLAND
+  recipient_postcode: '2232'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6527581.98
+revisions:
+- ga_version_id: GA487476-V1
+  ga_id: GA487476
+  publish_date: '2026-01-21'
+  value: 140031.25
+  reason: Increase in funding

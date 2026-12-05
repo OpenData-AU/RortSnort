@@ -1,0 +1,35 @@
+award:
+  ga_id: GA154536
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Add Allied Health for Aged Care COVID-19
+  sub_program: Access to Allied Health for Aged Care COVID-19
+  category: Aged Care
+  go_id: GO4598
+  selection_process: Closed Non-Competitive
+  purpose: Access to Allied Health for Aged Care COVID-19
+  approval_date: '2020-12-21'
+  publish_date: '2021-03-04'
+  start_date: '2021-03-03'
+  end_date: '2021-12-31'
+  value: 3022063.0
+  variation_value: null
+  recipient_name: South Eastern Melbourne Primary Health Network Ltd.
+  recipient_abn: '65603858751'
+  recipient_suburb: HEATHERTON
+  recipient_postcode: '3202'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA154536-V1
+  ga_id: GA154536
+  publish_date: '2022-02-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA154536-V2
+  ga_id: GA154536
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date

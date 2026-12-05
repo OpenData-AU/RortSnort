@@ -1,0 +1,32 @@
+award:
+  ga_id: GA483528
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 2100250.53
+  variation_value: 46042.78
+  recipient_name: IPC Health Ltd
+  recipient_abn: '68846923225'
+  recipient_suburb: DEER PARK
+  recipient_postcode: '3023'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2146293.3099999996
+revisions:
+- ga_version_id: GA483528-V1
+  ga_id: GA483528
+  publish_date: '2026-02-04'
+  value: 46042.78
+  reason: Increase in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA21842
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2018-07-01'
+  publish_date: '2018-09-18'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 26108.53
+  variation_value: 54191.54
+  recipient_name: Flintwood Disability Services Limited
+  recipient_abn: '93916072362'
+  recipient_suburb: CASTLE HILL
+  recipient_postcode: '2154'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 80300.07
+revisions:
+- ga_version_id: GA21842-V1
+  ga_id: GA21842
+  publish_date: '2019-05-24'
+  value: 26761.25
+  reason: Increase in funding
+- ga_version_id: GA21842-V2
+  ga_id: GA21842
+  publish_date: '2020-08-26'
+  value: 27430.29
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA7189
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2017-12-21'
+  publish_date: '2018-06-18'
+  start_date: '2018-06-12'
+  end_date: '2019-07-31'
+  value: 55000.0
+  variation_value: 5000.0
+  recipient_name: MACQUARIE UNIVERSITY
+  recipient_abn: '90952801237'
+  recipient_suburb: NORTH RYDE
+  recipient_postcode: '2109'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7018
+  total_value: 60000.0
+revisions:
+- ga_version_id: GA7189-V1
+  ga_id: GA7189
+  publish_date: '2019-01-15'
+  value: 5000.0
+  reason: Amend value to exclude GST

@@ -1,0 +1,44 @@
+award:
+  ga_id: GA350621
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Towards knowledge discovery from imperfect and evolving data
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: Information extraction from data is critical, both to analyse and protect
+    consumer data. However, many learning techniques are developed using perfect,
+    static datasets, quite different to messy, ever-changing real-world data. This
+    project aims to develop data analytics techniques that can extract accurate information
+    in complex structures from imperfect/incomplete data that changes over time. Expected
+    outcomes are a prototype tool, tested on real datasets, that combines new techniques
+    in data modelling, algorithm development, and system design. Likely benefits are
+    enhanced Australia's competence in data science through student training and new,
+    robust data tools relevant to critical sectors such as cybersecurity, healthcare,
+    and defence.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 292330.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA350621-V1
+  ga_id: GA350621
+  publish_date: '2025-05-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA350621-V2
+  ga_id: GA350621
+  publish_date: '2026-09-15'
+  value: null
+  reason: Variation to Grant

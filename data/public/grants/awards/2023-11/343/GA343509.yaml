@@ -1,0 +1,35 @@
+award:
+  ga_id: GA343509
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-10-16'
+  publish_date: '2023-11-10'
+  start_date: '2023-11-07'
+  end_date: '2024-01-31'
+  value: 4441.8
+  variation_value: 17597.33
+  recipient_name: Western Residential Aged Care Pty Ltd
+  recipient_abn: null
+  recipient_suburb: BELMONT
+  recipient_postcode: '3216'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22039.13
+revisions:
+- ga_version_id: GA343509-V1
+  ga_id: GA343509
+  publish_date: '2023-12-05'
+  value: 17597.33
+  reason: Increase in funding
+- ga_version_id: GA343509-V2
+  ga_id: GA343509
+  publish_date: '2023-12-15'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,39 @@
+award:
+  ga_id: GA72204
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Cooperative Research Centres
+  category: Industry Innovation
+  go_id: GO2882
+  selection_process: Open Competitive
+  purpose: The Project will assess and optimise Cobalt Blue's (COB) innovative metallurgical
+    process for efficiently treating previously uneconomic pyrite-cobalt ore to produce
+    battery precursor cobalt sulfate and elemental sulfur. A demonstration plant will
+    operate continuously on up to 1000t of concentrate over 12 months to simulate
+    full scale production.  Operational parameters, material properties, process controls
+    and mass/energy fluxes will be measured, modelled and optimised, and product analysis
+    will be undertaken on the calcine and sulfur to ensure product specifications
+    are met.  If proven, it is expected that the new metallurgical process will enable
+    a doubling of Australia's cobalt production from previously uneconomic pyritic
+    feedstocks.
+  approval_date: '2019-12-13'
+  publish_date: '2020-03-04'
+  start_date: '2020-03-03'
+  end_date: '2022-06-30'
+  value: 2640000.0
+  variation_value: null
+  recipient_name: COBALT BLUE HOLDINGS LIMITED
+  recipient_abn: '90614466607'
+  recipient_suburb: NORTH SYDNEY
+  recipient_postcode: '2060'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2060
+  total_value: null
+revisions:
+- ga_version_id: GA72204-V1
+  ga_id: GA72204
+  publish_date: '2022-05-17'
+  value: null
+  reason: Extending end date

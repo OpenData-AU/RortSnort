@@ -1,0 +1,35 @@
+award:
+  ga_id: GA345169
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-10-23'
+  publish_date: '2023-11-20'
+  start_date: '2023-11-14'
+  end_date: '2024-01-31'
+  value: 30986.59
+  variation_value: 1230.78
+  recipient_name: Anglican Community Services
+  recipient_abn: '39922848563'
+  recipient_suburb: BAULKHAM HILLS
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 32217.37
+revisions:
+- ga_version_id: GA345169-V1
+  ga_id: GA345169
+  publish_date: '2024-02-09'
+  value: 1230.78
+  reason: Increase in funding
+- ga_version_id: GA345169-V2
+  ga_id: GA345169
+  publish_date: '2024-05-13'
+  value: null
+  reason: Change to End Date

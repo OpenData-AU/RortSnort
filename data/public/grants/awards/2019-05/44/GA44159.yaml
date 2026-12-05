@@ -1,0 +1,35 @@
+award:
+  ga_id: GA44159
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Workforce Development
+  sub_program: Health Workforce Development
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Health Workforce Development
+  approval_date: '2019-03-26'
+  publish_date: '2019-05-24'
+  start_date: '2019-05-21'
+  end_date: '2020-06-30'
+  value: 825000.0
+  variation_value: null
+  recipient_name: Royal Flying Doctor Service of Australia (Queensland Section) Limited
+  recipient_abn: '80009663478'
+  recipient_suburb: BRISBANE AIRPORT
+  recipient_postcode: '4008'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA44159-V1
+  ga_id: GA44159
+  publish_date: '2019-09-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA44159-V2
+  ga_id: GA44159
+  publish_date: '2020-09-07'
+  value: null
+  reason: Change to End Date

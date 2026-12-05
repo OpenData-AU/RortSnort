@@ -1,0 +1,55 @@
+award:
+  ga_id: GA202237
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-18'
+  start_date: '2021-11-15'
+  end_date: '2022-12-31'
+  value: 585868.38
+  variation_value: 284788.99
+  recipient_name: Jewish Care (Victoria) Inc.
+  recipient_abn: '78345431247'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 870657.37
+revisions:
+- ga_version_id: GA202237-V1
+  ga_id: GA202237
+  publish_date: '2022-08-31'
+  value: 9204.59
+  reason: Increase in funding
+- ga_version_id: GA202237-V2
+  ga_id: GA202237
+  publish_date: '2022-10-19'
+  value: 487701.42
+  reason: Increase in funding
+- ga_version_id: GA202237-V3
+  ga_id: GA202237
+  publish_date: '2022-10-28'
+  value: -55.93
+  reason: Decrease in funding
+- ga_version_id: GA202237-V4
+  ga_id: GA202237
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202237-V5
+  ga_id: GA202237
+  publish_date: '2023-03-02'
+  value: -217177.93
+  reason: Decrease in funding
+- ga_version_id: GA202237-V6
+  ga_id: GA202237
+  publish_date: '2023-07-31'
+  value: 5116.84
+  reason: Increase in funding

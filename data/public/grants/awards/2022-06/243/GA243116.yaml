@@ -1,0 +1,35 @@
+award:
+  ga_id: GA243116
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-06-02'
+  start_date: '2022-05-23'
+  end_date: '2022-06-30'
+  value: 3360.0
+  variation_value: 2760.0
+  recipient_name: West Arnhem Regional Council
+  recipient_abn: '45065336873'
+  recipient_suburb: JABIRU
+  recipient_postcode: 0886
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6120.0
+revisions:
+- ga_version_id: GA243116-V1
+  ga_id: GA243116
+  publish_date: '2022-08-11'
+  value: 2760.0
+  reason: Increase in funding
+- ga_version_id: GA243116-V2
+  ga_id: GA243116
+  publish_date: '2022-09-14'
+  value: null
+  reason: Change to End Date

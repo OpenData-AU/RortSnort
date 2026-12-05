@@ -1,0 +1,48 @@
+award:
+  ga_id: GA214450
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Robust meta learning for risk-aware recommender systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: Recommender systems are the core of many online services but they are highly
+    vulnerable to risks like shilling attacks, privacy leaks, and unexpected change.
+    This project aims to develop new adversarial Bayesian-based, privacy-preserved
+    and self-adaptive fuzzy meta learning methods and meta recommender systems that
+    are robust to these risky, uncertain and dynamic environments. The anticipated
+    outcomes should significantly improve the reliability of recommender systems with
+    particular benefits for online personalised service systems, e.g., e-government,
+    e-business and e-Learning. The outcomes will also advance machine learning knowledge
+    with a new robust meta learning schema for general data analytics and applications.
+  approval_date: '2022-01-14'
+  publish_date: '2022-01-20'
+  start_date: '2022-01-14'
+  end_date: '2024-12-31'
+  value: 494500.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA214450-V1
+  ga_id: GA214450
+  publish_date: '2022-04-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214450-V2
+  ga_id: GA214450
+  publish_date: '2025-05-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214450-V3
+  ga_id: GA214450
+  publish_date: '2026-11-03'
+  value: null
+  reason: Variation to Grant

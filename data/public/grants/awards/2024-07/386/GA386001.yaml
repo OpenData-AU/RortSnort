@@ -1,0 +1,35 @@
+award:
+  ga_id: GA386001
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Visiting Optometrists Scheme - VOS
+  sub_program: Visiting Optometrists Scheme
+  category: Public Health Services
+  go_id: GO6860
+  selection_process: Closed Non-Competitive
+  purpose: Visiting Optometrist Scheme
+  approval_date: '2024-04-23'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2026-06-30'
+  value: 887677.0
+  variation_value: 1901413.3
+  recipient_name: State of Tasmania acting through the DoHAC
+  recipient_abn: '11255872006'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2789090.3
+revisions:
+- ga_version_id: GA386001-V1
+  ga_id: GA386001
+  publish_date: '2026-06-10'
+  value: 1901413.3
+  reason: Change to End Date
+- ga_version_id: GA386001-V2
+  ga_id: GA386001
+  publish_date: '2026-10-28'
+  value: null
+  reason: Change to End Date

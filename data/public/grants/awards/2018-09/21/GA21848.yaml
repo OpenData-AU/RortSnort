@@ -1,0 +1,35 @@
+award:
+  ga_id: GA21848
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing in Primary Health Care
+  sub_program: Nursing in Primary Health Care
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Nursing in Primary Health Care
+  approval_date: '2018-07-01'
+  publish_date: '2018-09-18'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 8800000.0
+  variation_value: 2384800.0
+  recipient_name: Australian Primary Health Care Nurses Association Limited
+  recipient_abn: '30390041210'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11184800.0
+revisions:
+- ga_version_id: GA21848-V1
+  ga_id: GA21848
+  publish_date: '2022-03-21'
+  value: 2384800.0
+  reason: Increase in funding
+- ga_version_id: GA21848-V2
+  ga_id: GA21848
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA590397
+  uuid: null
+  agency: Department of Social Services
+  program: ILC Remote Grant Round
+  sub_program: NDIS ILC NR Remote Grant Round
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To support the implementation of ILC in targeted remote areas of QLD, NT
+    and SA
+  approval_date: '2019-07-12'
+  publish_date: '2026-10-22'
+  start_date: '2020-11-10'
+  end_date: '2020-11-30'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Moorundi Aboriginal Community Controlled Health Service Limited
+  recipient_abn: '51885775376'
+  recipient_suburb: MURRAY BRIDGE
+  recipient_postcode: '5253'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590397-V1
+  ga_id: GA590397
+  publish_date: '2026-10-22'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA23701.

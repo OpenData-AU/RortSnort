@@ -1,0 +1,37 @@
+award:
+  ga_id: GA387453
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: GO6796
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2024-06-18'
+  publish_date: '2024-07-23'
+  start_date: '2024-07-01'
+  end_date: '2026-06-30'
+  value: 388903.9
+  variation_value: -191642.0
+  recipient_name: Family Day Care South Cairns Association Incorporated
+  recipient_abn: '50223114792'
+  recipient_suburb: WOREE
+  recipient_postcode: '4868'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 197261.90000000002
+revisions:
+- ga_version_id: GA387453-V1
+  ga_id: GA387453
+  publish_date: '2024-08-27'
+  value: null
+  reason: Incorrect start date provided by program area
+- ga_version_id: GA387453-V2
+  ga_id: GA387453
+  publish_date: '2026-02-04'
+  value: -191642.0
+  reason: Decrease in funding

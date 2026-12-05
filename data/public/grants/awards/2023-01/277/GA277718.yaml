@@ -1,0 +1,45 @@
+award:
+  ga_id: GA277718
+  uuid: null
+  agency: Department of Social Services
+  program: National Autism Strategy
+  sub_program: National Autism Strategy
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: National Autism Strategy
+  approval_date: '2022-11-22'
+  publish_date: '2023-01-06'
+  start_date: '2023-01-03'
+  end_date: '2023-06-30'
+  value: 2200000.0
+  variation_value: 1531777.5
+  recipient_name: Autism CRC Ltd
+  recipient_abn: '55162632180'
+  recipient_suburb: INDOOROOPILLY
+  recipient_postcode: '4068'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3731777.5
+revisions:
+- ga_version_id: GA277718-V1
+  ga_id: GA277718
+  publish_date: '2023-06-30'
+  value: 1485000.0
+  reason: Increase in funding
+- ga_version_id: GA277718-V2
+  ga_id: GA277718
+  publish_date: '2023-08-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA277718-V3
+  ga_id: GA277718
+  publish_date: '2023-09-29'
+  value: 46792.35
+  reason: Increase in funding
+- ga_version_id: GA277718-V4
+  ga_id: GA277718
+  publish_date: '2023-10-17'
+  value: -14.85
+  reason: Decrease in funding

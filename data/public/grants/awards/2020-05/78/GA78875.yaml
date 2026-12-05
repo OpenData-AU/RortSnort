@@ -1,0 +1,30 @@
+award:
+  ga_id: GA78875
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Emergency Food Services
+  approval_date: '2020-04-08'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-18'
+  end_date: '2021-06-30'
+  value: 6366.36
+  variation_value: null
+  recipient_name: Matthew Flinders Home Incorporated
+  recipient_abn: '65803896330'
+  recipient_suburb: PORT LINCOLN
+  recipient_postcode: '5606'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA78875-V1
+  ga_id: GA78875
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

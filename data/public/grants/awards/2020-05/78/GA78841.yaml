@@ -1,0 +1,35 @@
+award:
+  ga_id: GA78841
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-04-28'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-15'
+  end_date: '2021-06-30'
+  value: 535478.35
+  variation_value: 130790.66
+  recipient_name: Footprints in Brisbane Inc.
+  recipient_abn: '15100277492'
+  recipient_suburb: FORTITUDE VALLEY
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 666269.01
+revisions:
+- ga_version_id: GA78841-V1
+  ga_id: GA78841
+  publish_date: '2021-05-11'
+  value: 130790.66
+  reason: Increase in funding
+- ga_version_id: GA78841-V2
+  ga_id: GA78841
+  publish_date: '2021-06-02'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,60 @@
+award:
+  ga_id: GA214452
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Learning Robotic Navigation and Interaction from Object-based Semantic
+    Maps
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: Our project aims to develop new learning algorithms that enable robots
+    to perform high-complexity tasks that are currently impossible. Compared to existing
+    methods that rely on low-level sensor data, we aim to achieve this by learning
+    from a high-level graph representation of the environment that captures semantics,
+    affordances, and geometry. The outcome would be robots capable of using human
+    instructions to efficiently learn complex interaction and navigation behaviours
+    that transfer to unseen environments. Our research should benefit new applications
+    in domains of economic and societal importance that are currently too complex,
+    unsafe, and uncertain for robot assistants, such as aged care, advanced manufacturing
+    and domestic robotics.
+  approval_date: '2022-01-14'
+  publish_date: '2022-01-20'
+  start_date: '2022-01-14'
+  end_date: '2024-12-31'
+  value: 515000.0
+  variation_value: null
+  recipient_name: Queensland University of Technology
+  recipient_abn: '83791724622'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: null
+revisions:
+- ga_version_id: GA214452-V1
+  ga_id: GA214452
+  publish_date: '2022-07-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214452-V2
+  ga_id: GA214452
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214452-V3
+  ga_id: GA214452
+  publish_date: '2025-03-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214452-V4
+  ga_id: GA214452
+  publish_date: '2025-11-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA214452-V5
+  ga_id: GA214452
+  publish_date: '2026-05-12'
+  value: null
+  reason: Variation to Grant

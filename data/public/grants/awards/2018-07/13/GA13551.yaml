@@ -1,0 +1,42 @@
+award:
+  ga_id: GA13551
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 40424.07
+  variation_value: 83905.20000000001
+  recipient_name: Connect2Group Inc.
+  recipient_abn: '91913183682'
+  recipient_suburb: CLEVELAND
+  recipient_postcode: '4163'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 124329.27000000002
+revisions:
+- ga_version_id: GA13551-V1
+  ga_id: GA13551
+  publish_date: '2019-03-19'
+  value: 41434.66
+  reason: Increase in funding
+- ga_version_id: GA13551-V2
+  ga_id: GA13551
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13551-V3
+  ga_id: GA13551
+  publish_date: '2020-08-26'
+  value: 42470.54
+  reason: Change to End Date

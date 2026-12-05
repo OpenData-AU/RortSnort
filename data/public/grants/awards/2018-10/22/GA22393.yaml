@@ -1,0 +1,47 @@
+award:
+  ga_id: GA22393
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Large Residential/Institutions
+  sub_program: Large Residential/Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Large residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate setting of more than
+    20 beds.
+  approval_date: '2018-05-31'
+  publish_date: '2018-10-02'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 6853828.8
+  variation_value: 12605046.030000001
+  recipient_name: Achieve Australia Limited
+  recipient_abn: '49133306902'
+  recipient_suburb: NORTH RYDE
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 19458874.830000002
+revisions:
+- ga_version_id: GA22393-V1
+  ga_id: GA22393
+  publish_date: '2019-06-11'
+  value: 6290838.33
+  reason: Increase in funding
+- ga_version_id: GA22393-V2
+  ga_id: GA22393
+  publish_date: '2019-06-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA22393-V3
+  ga_id: GA22393
+  publish_date: '2020-08-26'
+  value: 6480289.82
+  reason: Change to End Date
+- ga_version_id: GA22393-V4
+  ga_id: GA22393
+  publish_date: '2020-12-11'
+  value: -166082.12
+  reason: Decrease in funding

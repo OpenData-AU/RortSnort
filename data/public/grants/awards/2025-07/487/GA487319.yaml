@@ -1,0 +1,32 @@
+award:
+  ga_id: GA487319
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 68845.24
+  variation_value: 1509.25
+  recipient_name: Australian Migrant Resource Centre Incorporated
+  recipient_abn: '42131904410'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 70354.49
+revisions:
+- ga_version_id: GA487319-V1
+  ga_id: GA487319
+  publish_date: '2026-01-29'
+  value: 1509.25
+  reason: Increase in funding

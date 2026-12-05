@@ -1,0 +1,48 @@
+award:
+  ga_id: GA95208
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 17749.71
+  variation_value: 25638.47
+  recipient_name: Watsonia North Primary School Council
+  recipient_abn: '72561663172'
+  recipient_suburb: Watsonia
+  recipient_postcode: '3087'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3087
+  total_value: 43388.18
+revisions:
+- ga_version_id: GA95208-V1
+  ga_id: GA95208
+  publish_date: '2020-08-20'
+  value: 9466.51
+  reason: Additional Viability Support Payment
+- ga_version_id: GA95208-V2
+  ga_id: GA95208
+  publish_date: '2020-09-01'
+  value: 2366.63
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA95208-V3
+  ga_id: GA95208
+  publish_date: '2020-09-29'
+  value: 3155.5
+  reason: Two Week Extension Victoria
+- ga_version_id: GA95208-V4
+  ga_id: GA95208
+  publish_date: '2020-10-16'
+  value: 10649.83
+  reason: OSHC Extension

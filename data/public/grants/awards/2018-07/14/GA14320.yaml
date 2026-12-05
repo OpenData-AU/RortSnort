@@ -1,0 +1,68 @@
+award:
+  ga_id: GA14320
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 27362.62
+  variation_value: 44242.15
+  recipient_name: Campbelltown City Council
+  recipient_abn: '31459914087'
+  recipient_suburb: CAMPBELLTOWN
+  recipient_postcode: '2560'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 71604.77
+revisions:
+- ga_version_id: GA14320-V1
+  ga_id: GA14320
+  publish_date: '2019-03-29'
+  value: 410.44
+  reason: Increase in funding
+- ga_version_id: GA14320-V2
+  ga_id: GA14320
+  publish_date: '2020-08-26'
+  value: 14514.55
+  reason: Change to End Date
+- ga_version_id: GA14320-V3
+  ga_id: GA14320
+  publish_date: '2021-01-28'
+  value: 14549.46
+  reason: Increase in funding
+- ga_version_id: GA14320-V4
+  ga_id: GA14320
+  publish_date: '2021-02-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14320-V5
+  ga_id: GA14320
+  publish_date: '2022-04-13'
+  value: 14767.7
+  reason: Increase in funding
+- ga_version_id: GA14320-V6
+  ga_id: GA14320
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14320-V7
+  ga_id: GA14320
+  publish_date: '2023-04-20'
+  value: 15506.09
+  reason: Increase in funding
+- ga_version_id: GA14320-V8
+  ga_id: GA14320
+  publish_date: '2023-06-13'
+  value: -15506.09
+  reason: Decrease in funding

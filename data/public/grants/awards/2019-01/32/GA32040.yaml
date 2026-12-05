@@ -1,0 +1,70 @@
+award:
+  ga_id: GA32040
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: GO663
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 77000.0
+  variation_value: 89914.5
+  recipient_name: Wesley Mission Queensland
+  recipient_abn: '28746881862'
+  recipient_suburb: CHERMSIDE
+  recipient_postcode: '4032'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 166914.5
+revisions:
+- ga_version_id: GA32040-V1
+  ga_id: GA32040
+  publish_date: '2020-08-26'
+  value: 15400.0
+  reason: Increase in funding
+- ga_version_id: GA32040-V2
+  ga_id: GA32040
+  publish_date: '2021-04-12'
+  value: 94795.92
+  reason: Increase in funding
+- ga_version_id: GA32040-V3
+  ga_id: GA32040
+  publish_date: '2021-05-21'
+  value: -60257.77
+  reason: Decrease in funding
+- ga_version_id: GA32040-V4
+  ga_id: GA32040
+  publish_date: '2021-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32040-V5
+  ga_id: GA32040
+  publish_date: '2022-05-03'
+  value: 119350.0
+  reason: Increase in funding
+- ga_version_id: GA32040-V6
+  ga_id: GA32040
+  publish_date: '2022-09-05'
+  value: -119350.0
+  reason: Decrease in funding
+- ga_version_id: GA32040-V7
+  ga_id: GA32040
+  publish_date: '2022-09-09'
+  value: 38500.0
+  reason: Increase in funding
+- ga_version_id: GA32040-V8
+  ga_id: GA32040
+  publish_date: '2022-09-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32040-V9
+  ga_id: GA32040
+  publish_date: '2023-07-07'
+  value: 1476.35
+  reason: Increase in funding

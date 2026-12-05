@@ -1,0 +1,32 @@
+award:
+  ga_id: GA7370
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Respite
+  sub_program: Other Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This describes all other respite not included in other service types, including
+    crisis respite and holidays for the person with disability where the primary aim
+    is to provide respite.
+  approval_date: '2018-04-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 12944.51
+  variation_value: 21599.74
+  recipient_name: The Paraplegic and Quadriplegic Association of South Australia Incorporated
+  recipient_abn: '92713327348'
+  recipient_suburb: DULWICH
+  recipient_postcode: '5056'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 34544.25
+revisions:
+- ga_version_id: GA7370-V1
+  ga_id: GA7370
+  publish_date: '2020-08-26'
+  value: 21599.74
+  reason: Change to End Date

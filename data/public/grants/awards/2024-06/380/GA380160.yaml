@@ -1,0 +1,35 @@
+award:
+  ga_id: GA380160
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: NAB Head to Health Adult Mental Health Centres & Satellites
+  approval_date: '2023-12-22'
+  publish_date: '2024-06-11'
+  start_date: '2024-06-07'
+  end_date: '2026-06-30'
+  value: 3622529.05
+  variation_value: 1347444.54
+  recipient_name: Coordinare Limited
+  recipient_abn: '27603799088'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4969973.59
+revisions:
+- ga_version_id: GA380160-V1
+  ga_id: GA380160
+  publish_date: '2025-01-14'
+  value: 57948.28
+  reason: Increase in funding
+- ga_version_id: GA380160-V2
+  ga_id: GA380160
+  publish_date: '2026-06-25'
+  value: 1289496.26
+  reason: Change to End Date

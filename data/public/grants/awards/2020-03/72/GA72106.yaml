@@ -1,0 +1,61 @@
+award:
+  ga_id: GA72106
+  uuid: null
+  agency: Department of the Treasury
+  program: Departmental Programs
+  sub_program: Small Business Bushfire Financial Support Line
+  category: Disaster Relief
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Establishment and operation of the Small Business Bushfire Financial Support
+    Line to assist and support small businesses impacted by the 2019-20 bushfires.
+  approval_date: '2020-02-18'
+  publish_date: '2020-03-02'
+  start_date: '2020-02-20'
+  end_date: '2022-09-06'
+  value: 3630000.0
+  variation_value: 23914986.7
+  recipient_name: FINANCIAL COUNSELLING AUSTRALIA LTD
+  recipient_abn: '67073167361'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: 27544986.7
+revisions:
+- ga_version_id: GA72106-V1
+  ga_id: GA72106
+  publish_date: '2022-04-12'
+  value: null
+  reason: Extension of grant term and increase in grant value
+- ga_version_id: GA72106-V2
+  ga_id: GA72106
+  publish_date: '2022-05-02'
+  value: 1693657.9
+  reason: Increase in grant value
+- ga_version_id: GA72106-V3
+  ga_id: GA72106
+  publish_date: '2023-03-21'
+  value: 4351944.3
+  reason: Extension of grant term and increase in grant value
+- ga_version_id: GA72106-V4
+  ga_id: GA72106
+  publish_date: '2025-03-03'
+  value: null
+  reason: Movement of funds
+- ga_version_id: GA72106-V5
+  ga_id: GA72106
+  publish_date: '2025-05-02'
+  value: 2922568.0
+  reason: Extension of grant term and reprofiling of funds
+- ga_version_id: GA72106-V6
+  ga_id: GA72106
+  publish_date: '2026-06-30'
+  value: null
+  reason: Extension of grant term
+- ga_version_id: GA72106-V7
+  ga_id: GA72106
+  publish_date: '2026-07-13'
+  value: 14946816.5
+  reason: Amend contract value

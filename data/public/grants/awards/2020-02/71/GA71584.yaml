@@ -1,0 +1,55 @@
+award:
+  ga_id: GA71584
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Prescribing Service
+  sub_program: National Prescribing Service
+  category: Medical Research
+  go_id: GO2991
+  selection_process: Closed Non-Competitive
+  purpose: Quality Use of Medicines Education
+  approval_date: '2019-12-24'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-16'
+  end_date: '2022-06-30'
+  value: 16691450.6
+  variation_value: 6482943.98
+  recipient_name: National Prescribing Service Limited
+  recipient_abn: '61082034393'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23174394.58
+revisions:
+- ga_version_id: GA71584-V1
+  ga_id: GA71584
+  publish_date: '2020-08-26'
+  value: 5638143.98
+  reason: Increase in funding
+- ga_version_id: GA71584-V2
+  ga_id: GA71584
+  publish_date: '2022-07-12'
+  value: 844800.0
+  reason: Increase in funding
+- ga_version_id: GA71584-V3
+  ga_id: GA71584
+  publish_date: '2022-08-05'
+  value: -844800.0
+  reason: Decrease in funding
+- ga_version_id: GA71584-V4
+  ga_id: GA71584
+  publish_date: '2022-08-11'
+  value: 844800.0
+  reason: Increase in funding
+- ga_version_id: GA71584-V5
+  ga_id: GA71584
+  publish_date: '2022-08-31'
+  value: -844800.0
+  reason: Decrease in funding
+- ga_version_id: GA71584-V6
+  ga_id: GA71584
+  publish_date: '2022-09-05'
+  value: 844800.0
+  reason: Change to End Date

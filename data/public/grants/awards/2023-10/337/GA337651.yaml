@@ -1,0 +1,39 @@
+award:
+  ga_id: GA337651
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Universal Model Selection Criteria for Scientific Machine Learning
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5768
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop provably reliable universal model selection
+    criteria to facilitate trustworthy scientific machine learning. Combining stochastic
+    methods with an innovative geometric approach to basic statistical principles,
+    this project expects to characterise, combine, and refine the most successful
+    heuristics for designing and training huge models, such as deep neural networks,
+    into a cohesive theoretical framework. The expected outcomes include a general
+    toolkit for assisting neural network design at the forefront of scientific applications.
+    This should significantly improve the quality of scientific predictions by facilitating
+    confident adoption of deep learning methods into the pantheon of trustworthy modeling
+    techniques.
+  approval_date: '2023-09-28'
+  publish_date: '2023-10-04'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 444447.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA337651-V1
+  ga_id: GA337651
+  publish_date: '2025-06-24'
+  value: null
+  reason: Variation to Grant

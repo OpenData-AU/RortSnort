@@ -1,0 +1,32 @@
+award:
+  ga_id: GA213353
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Community Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: GO6229
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2021-11-27'
+  publish_date: '2022-01-10'
+  start_date: '2022-01-10'
+  end_date: '2024-06-30'
+  value: 16500.0
+  variation_value: -5500.0
+  recipient_name: Grassroots Childcare Operations Pty Ltd
+  recipient_abn: '74601518610'
+  recipient_suburb: CHRISTIES BEACH
+  recipient_postcode: '5165'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11000.0
+revisions:
+- ga_version_id: GA213353-V1
+  ga_id: GA213353
+  publish_date: '2023-11-06'
+  value: -5500.0
+  reason: Decrease in funding

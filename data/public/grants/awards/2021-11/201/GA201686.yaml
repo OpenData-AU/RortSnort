@@ -1,0 +1,30 @@
+award:
+  ga_id: GA201686
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Network Palliative Care
+  sub_program: Primary Health Network Palliative Care
+  category: Palliative Care
+  go_id: GO5059
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Network Palliative Care
+  approval_date: '2021-10-04'
+  publish_date: '2021-11-11'
+  start_date: '2021-11-05'
+  end_date: '2025-10-31'
+  value: 1155000.0
+  variation_value: 1422227.4
+  recipient_name: SA Rural Health Network Limited
+  recipient_abn: '27152430914'
+  recipient_suburb: NURIOOTPA
+  recipient_postcode: '5355'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2577227.4
+revisions:
+- ga_version_id: GA201686-V1
+  ga_id: GA201686
+  publish_date: '2025-06-18'
+  value: 1422227.4
+  reason: Change to End Date

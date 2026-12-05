@@ -1,0 +1,62 @@
+award:
+  ga_id: GA68363
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Encrypted, Distributed, and Queryable Data Store: Framework and Realisation'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to design an encrypted, distributed, and queryable data
+    store. Distributed data stores are used for a broad spectrum of applications.
+    While creating unprecedented opportunities, long-standing data security and privacy
+    concerns are yet to be tackled. This project expects to propose a new architecture
+    for encrypted data stores, and devise practical query processing functions over
+    encrypted and distributed data records. The intended outcome should bring users
+    confidence for the secure adoption of cloud data storage services and significantly
+    benefit enterprises that demand guaranteed protection on their proprietary data.
+  approval_date: '2019-12-20'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 360000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA68363-V1
+  ga_id: GA68363
+  publish_date: '2021-04-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68363-V2
+  ga_id: GA68363
+  publish_date: '2021-06-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68363-V3
+  ga_id: GA68363
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68363-V4
+  ga_id: GA68363
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68363-V5
+  ga_id: GA68363
+  publish_date: '2023-07-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68363-V6
+  ga_id: GA68363
+  publish_date: '2024-04-17'
+  value: null
+  reason: Variation to Grant

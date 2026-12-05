@@ -1,0 +1,36 @@
+award:
+  ga_id: GA480053
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-16'
+  publish_date: '2025-06-26'
+  start_date: '2025-06-25'
+  end_date: '2026-11-30'
+  value: 399403.82
+  variation_value: 840000.0
+  recipient_name: Nurture Early Learning at Murdoch
+  recipient_abn: '98668964734'
+  recipient_suburb: Victoria Park
+  recipient_postcode: '6101'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1239403.82
+revisions:
+- ga_version_id: GA480053-V1
+  ga_id: GA480053
+  publish_date: '2026-01-15'
+  value: 308000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA480053-V2
+  ga_id: GA480053
+  publish_date: '2026-08-17'
+  value: 532000.0
+  reason: Max Cap Increase

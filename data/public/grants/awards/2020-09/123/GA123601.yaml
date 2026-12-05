@@ -1,0 +1,32 @@
+award:
+  ga_id: GA123601
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2020-09-14'
+  publish_date: '2020-09-28'
+  start_date: '2020-09-25'
+  end_date: '2021-08-08'
+  value: 53639.3
+  variation_value: null
+  recipient_name: GEOEXCHANGE AUSTRALIA PTY LTD
+  recipient_abn: '90124945526'
+  recipient_suburb: NORTH SYDNEY
+  recipient_postcode: '2060'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2060
+  total_value: null
+revisions:
+- ga_version_id: GA123601-V1
+  ga_id: GA123601
+  publish_date: '2021-07-28'
+  value: null
+  reason: Extend end date

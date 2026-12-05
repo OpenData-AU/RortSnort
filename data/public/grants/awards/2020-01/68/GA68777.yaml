@@ -1,0 +1,42 @@
+award:
+  ga_id: GA68777
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: '3D micro-bioprinting: acoustic actuation to shape single-cell organization'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1742
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop an innovative cell-printing technology to
+    replicate the microscale cell structure found in native human and animal tissues.
+    This is based on an interdisciplinary concept that combines ultra-high frequency
+    acoustic cell manipulation with 3D stereolithography printing, and will examine
+    acoustic waveguide element design and their topological optimisation. In contrast
+    to current 3D printing methods that are not suitable for precisely integrating
+    microscale elements in the printing process, this work will open up the range
+    of materials, including functional human tissues, that can be printed.
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 425523.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA68777-V1
+  ga_id: GA68777
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68777-V2
+  ga_id: GA68777
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

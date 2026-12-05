@@ -1,0 +1,48 @@
+award:
+  ga_id: GA6121
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-03-01'
+  publish_date: '2018-05-07'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 4008438.73
+  variation_value: 5652907.94
+  recipient_name: St John of God Outreach Services
+  recipient_abn: '36064831965'
+  recipient_suburb: GREENSBOROUGH
+  recipient_postcode: '3088'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9661346.67
+revisions:
+- ga_version_id: GA6121-V1
+  ga_id: GA6121
+  publish_date: '2019-03-19'
+  value: 3303030.18
+  reason: Increase in funding
+- ga_version_id: GA6121-V2
+  ga_id: GA6121
+  publish_date: '2019-03-29'
+  value: -443396.42
+  reason: Decrease in funding
+- ga_version_id: GA6121-V3
+  ga_id: GA6121
+  publish_date: '2020-08-26'
+  value: 2825925.21
+  reason: Change to End Date
+- ga_version_id: GA6121-V4
+  ga_id: GA6121
+  publish_date: '2021-02-22'
+  value: -32651.03
+  reason: Decrease in funding

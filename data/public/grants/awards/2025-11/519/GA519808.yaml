@@ -1,0 +1,38 @@
+award:
+  ga_id: GA519808
+  uuid: null
+  agency: Attorney-General's Department
+  program: Community Legal Services Program
+  sub_program: Community Legal Services Program
+  category: Legal Services
+  go_id: GO7587
+  selection_process: Closed Non-Competitive
+  purpose: The Community Legal Services Programme contributes to achieving a national
+    legal assistance sector that is integrated, efficient and effective, and is focused
+    on improving access to justice for disadvantaged people and maximising service
+    delivery.
+  approval_date: '2025-06-17'
+  publish_date: '2025-11-26'
+  start_date: '2025-11-21'
+  end_date: '2030-06-30'
+  value: 5863000.0
+  variation_value: -3658677.0
+  recipient_name: Aboriginal Legal Service (NSW/ACT) Limited
+  recipient_abn: '93118431066'
+  recipient_suburb: REDFERN
+  recipient_postcode: '2016'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2204323.0
+revisions:
+- ga_version_id: GA519808-V1
+  ga_id: GA519808
+  publish_date: '2026-07-03'
+  value: 1100000.0
+  reason: ADDITIONAL FUNDING
+- ga_version_id: GA519808-V2
+  ga_id: GA519808
+  publish_date: '2026-10-28'
+  value: -4758677.0
+  reason: Decrease in funding

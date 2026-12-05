@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32608
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-07'
+  end_date: '2021-06-30'
+  value: 38500.0
+  variation_value: 36154.92
+  recipient_name: Doncaster Community Care and Counselling Centre Inc.
+  recipient_abn: '61321463378'
+  recipient_suburb: DONCASTER
+  recipient_postcode: '3108'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 74654.92
+revisions:
+- ga_version_id: GA32608-V1
+  ga_id: GA32608
+  publish_date: '2021-04-12'
+  value: 16166.76
+  reason: Increase in funding
+- ga_version_id: GA32608-V2
+  ga_id: GA32608
+  publish_date: '2021-05-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32608-V3
+  ga_id: GA32608
+  publish_date: '2022-05-03'
+  value: 19250.0
+  reason: Increase in funding
+- ga_version_id: GA32608-V4
+  ga_id: GA32608
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32608-V5
+  ga_id: GA32608
+  publish_date: '2023-07-07'
+  value: 738.16
+  reason: Increase in funding

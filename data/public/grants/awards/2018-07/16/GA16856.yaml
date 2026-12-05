@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16856
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO2869
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-26'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 3255752.5
+  variation_value: 829647.5
+  recipient_name: Sunrise Health Service Aboriginal Corporation
+  recipient_abn: '26778213582'
+  recipient_suburb: KATHERINE
+  recipient_postcode: 0850
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4085400.0
+revisions:
+- ga_version_id: GA16856-V1
+  ga_id: GA16856
+  publish_date: '2022-04-28'
+  value: 829647.5
+  reason: Increase in funding
+- ga_version_id: GA16856-V2
+  ga_id: GA16856
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,52 @@
+award:
+  ga_id: GA15260
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called ?day
+    programmes?.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 79976.56
+  variation_value: 300550.32999999996
+  recipient_name: Multicap Limited
+  recipient_abn: '40120240686'
+  recipient_suburb: EIGHT MILE PLAINS
+  recipient_postcode: '4113'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 380526.88999999996
+revisions:
+- ga_version_id: GA15260-V1
+  ga_id: GA15260
+  publish_date: '2019-01-18'
+  value: 112861.0
+  reason: Increase in funding
+- ga_version_id: GA15260-V2
+  ga_id: GA15260
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15260-V3
+  ga_id: GA15260
+  publish_date: '2020-08-26'
+  value: 216598.61
+  reason: Change to End Date
+- ga_version_id: GA15260-V4
+  ga_id: GA15260
+  publish_date: '2020-09-14'
+  value: -18584.53
+  reason: Decrease in funding
+- ga_version_id: GA15260-V5
+  ga_id: GA15260
+  publish_date: '2021-03-31'
+  value: -10324.75
+  reason: Decrease in funding

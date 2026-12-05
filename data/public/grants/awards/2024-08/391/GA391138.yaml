@@ -1,0 +1,36 @@
+award:
+  ga_id: GA391138
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CALD PASTT Program
+  sub_program: CALD - Program of Assistance for Survivors of Torture and Trauma
+  category: Mental Health
+  go_id: GO6889
+  selection_process: Closed Non-Competitive
+  purpose: CALD - Program of Assistance for Survivors of Torture and Trauma
+  approval_date: '2024-06-18'
+  publish_date: '2024-08-22'
+  start_date: '2024-08-15'
+  end_date: '2027-06-30'
+  value: 70102507.16
+  variation_value: -1247093.83
+  recipient_name: NSW Service for the Treatment and Rehabilitation of Torture and
+    Trauma Survivors
+  recipient_abn: '15136372248'
+  recipient_suburb: CARRAMAR
+  recipient_postcode: '2163'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 68855413.33
+revisions:
+- ga_version_id: GA391138-V1
+  ga_id: GA391138
+  publish_date: '2025-06-26'
+  value: 808401.79
+  reason: Increase in funding
+- ga_version_id: GA391138-V2
+  ga_id: GA391138
+  publish_date: '2026-07-02'
+  value: -2055495.62
+  reason: Decrease in funding

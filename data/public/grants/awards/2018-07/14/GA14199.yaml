@@ -1,0 +1,38 @@
+award:
+  ga_id: GA14199
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite - CoS
+  sub_program: Flexible Respite - CoS
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Flexible respite is services that offer any combination of own home, community
+    based, recreation activities and overnight centre-based respite. Flexible respite
+    may include sub-contracting only when the funding dollars come from respite resources.
+  approval_date: '2018-04-01'
+  publish_date: '2018-07-24'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 7838.7
+  variation_value: 1860.06
+  recipient_name: Minister for Human Services as represented by the Department of
+    Human Services
+  recipient_abn: '11525031744'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9698.76
+revisions:
+- ga_version_id: GA14199-V1
+  ga_id: GA14199
+  publish_date: '2019-03-29'
+  value: -732.36
+  reason: Decrease in funding
+- ga_version_id: GA14199-V2
+  ga_id: GA14199
+  publish_date: '2020-08-26'
+  value: 2592.42
+  reason: Change to End Date

@@ -1,0 +1,56 @@
+award:
+  ga_id: GA77466
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program
+  sub_program: Strategic Policy Grant
+  category: Defence
+  go_id: GO2412
+  selection_process: Open Competitive
+  purpose: See DOV with Macquarie University GA336393
+  approval_date: '2018-12-14'
+  publish_date: '2020-05-09'
+  start_date: '2019-09-18'
+  end_date: '2021-05-31'
+  value: 304839.0
+  variation_value: 36347.6
+  recipient_name: Australian National University (ANU) - National Security College
+    - Hunt
+  recipient_abn: '52234063906'
+  recipient_suburb: Acton
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 341186.6
+revisions:
+- ga_version_id: GA77466-V1
+  ga_id: GA77466
+  publish_date: '2020-05-11'
+  value: null
+  reason: Correction amount
+- ga_version_id: GA77466-V2
+  ga_id: GA77466
+  publish_date: '2020-05-26'
+  value: null
+  reason: Correction dates
+- ga_version_id: GA77466-V3
+  ga_id: GA77466
+  publish_date: '2020-10-30'
+  value: null
+  reason: Correction - value
+- ga_version_id: GA77466-V4
+  ga_id: GA77466
+  publish_date: '2023-06-07'
+  value: null
+  reason: Cassie Variation Bulk - June 2023
+- ga_version_id: GA77466-V5
+  ga_id: GA77466
+  publish_date: '2023-09-28'
+  value: 36347.6
+  reason: To reflect deed of variation
+- ga_version_id: GA77466-V6
+  ga_id: GA77466
+  publish_date: '2024-11-20'
+  value: null
+  reason: Correction to end date

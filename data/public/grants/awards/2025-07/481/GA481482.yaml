@@ -1,0 +1,30 @@
+award:
+  ga_id: GA481482
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: DHDA Postal concessions for the Blind
+  sub_program: Postal Concessions for the Blind
+  category: Services for People with Disabilities
+  go_id: GO7533
+  selection_process: Closed Non-Competitive
+  purpose: Postal Concessions for the Blind
+  approval_date: '2024-12-18'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2029-06-30'
+  value: 3080000.0
+  variation_value: 53130.0
+  recipient_name: Australian Postal Corporation
+  recipient_abn: '28864970579'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3133130.0
+revisions:
+- ga_version_id: GA481482-V1
+  ga_id: GA481482
+  publish_date: '2026-10-19'
+  value: 53130.0
+  reason: Increase in funding

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA271888
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-01-06'
+  publish_date: '2022-11-01'
+  start_date: '2022-10-28'
+  end_date: '2023-07-31'
+  value: 98459.54
+  variation_value: 217964.31
+  recipient_name: Eddison and Clare Family Trust
+  recipient_abn: '43843859886'
+  recipient_suburb: SUNNYBANK
+  recipient_postcode: '4109'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 316423.85
+revisions:
+- ga_version_id: GA271888-V1
+  ga_id: GA271888
+  publish_date: '2023-06-13'
+  value: 125840.0
+  reason: Change to End Date
+- ga_version_id: GA271888-V2
+  ga_id: GA271888
+  publish_date: '2024-09-13'
+  value: 130244.4
+  reason: Change to End Date
+- ga_version_id: GA271888-V3
+  ga_id: GA271888
+  publish_date: '2024-09-26'
+  value: -39073.32
+  reason: Decrease in funding
+- ga_version_id: GA271888-V4
+  ga_id: GA271888
+  publish_date: '2025-04-28'
+  value: 953.23
+  reason: Increase in funding

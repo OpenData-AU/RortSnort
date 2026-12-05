@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487551
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 296085.83
+  variation_value: 10730.91
+  recipient_name: Bungala Aboriginal Corporation
+  recipient_abn: '16823220410'
+  recipient_suburb: PORT AUGUSTA
+  recipient_postcode: '5700'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 306816.74
+revisions:
+- ga_version_id: GA487551-V1
+  ga_id: GA487551
+  publish_date: '2026-01-29'
+  value: 6490.95
+  reason: Increase in funding
+- ga_version_id: GA487551-V2
+  ga_id: GA487551
+  publish_date: '2026-11-27'
+  value: 4239.96
+  reason: Increase in funding

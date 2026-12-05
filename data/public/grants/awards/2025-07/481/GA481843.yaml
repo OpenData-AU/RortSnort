@@ -1,0 +1,31 @@
+award:
+  ga_id: GA481843
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN MH Residential Aged Care
+  sub_program: PHN MH Residential Aged Care
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: Improved access to psychological services for people in Residential Aged
+    Care Facilities
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-06-30'
+  value: 562295.2
+  variation_value: 579284.2
+  recipient_name: Health Network Northern Territory Ltd
+  recipient_abn: '17158970480'
+  recipient_suburb: EATON
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1141579.4
+revisions:
+- ga_version_id: GA481843-V1
+  ga_id: GA481843
+  publish_date: '2026-11-11'
+  value: 579284.2
+  reason: Change to End Date

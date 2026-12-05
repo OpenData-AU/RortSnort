@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485064
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home or community general respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 21383.62
+  variation_value: 774.99
+  recipient_name: Townsville Hospital and Health Service
+  recipient_abn: '86747187217'
+  recipient_suburb: DOUGLAS
+  recipient_postcode: '4814'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22158.61
+revisions:
+- ga_version_id: GA485064-V1
+  ga_id: GA485064
+  publish_date: '2026-02-04'
+  value: 468.77
+  reason: Increase in funding
+- ga_version_id: GA485064-V2
+  ga_id: GA485064
+  publish_date: '2026-11-27'
+  value: 306.22
+  reason: Increase in funding

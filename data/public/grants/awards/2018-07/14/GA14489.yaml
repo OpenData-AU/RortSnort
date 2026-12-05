@@ -1,0 +1,45 @@
+award:
+  ga_id: GA14489
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Psychosocial Support
+  sub_program: Partners in Recovery and Day
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Partners in Recovery and Day to Day Living
+  approval_date: '2018-05-14'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2021-10-31'
+  value: 1544741.0
+  variation_value: 2637254.22
+  recipient_name: Primary Care Gold Coast Limited
+  recipient_abn: '47152953092'
+  recipient_suburb: ROBINA
+  recipient_postcode: '4226'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4181995.22
+revisions:
+- ga_version_id: GA14489-V1
+  ga_id: GA14489
+  publish_date: '2019-03-29'
+  value: 2375563.85
+  reason: Change to End Date
+- ga_version_id: GA14489-V2
+  ga_id: GA14489
+  publish_date: '2020-08-26'
+  value: 176901.27
+  reason: Increase in funding
+- ga_version_id: GA14489-V3
+  ga_id: GA14489
+  publish_date: '2020-11-11'
+  value: 84789.1
+  reason: Increase in funding
+- ga_version_id: GA14489-V4
+  ga_id: GA14489
+  publish_date: '2021-01-20'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA110020
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-07-20'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-14'
+  end_date: '2021-06-30'
+  value: 9240.0
+  variation_value: 14729.0
+  recipient_name: Waratah Respite Centre (Mid North Coast) Incorporated
+  recipient_abn: '68181413460'
+  recipient_suburb: COFFS HARBOUR
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23969.0
+revisions:
+- ga_version_id: GA110020-V1
+  ga_id: GA110020
+  publish_date: '2020-10-27'
+  value: 9020.0
+  reason: Increase in funding
+- ga_version_id: GA110020-V2
+  ga_id: GA110020
+  publish_date: '2021-04-07'
+  value: 5709.0
+  reason: Increase in funding
+- ga_version_id: GA110020-V3
+  ga_id: GA110020
+  publish_date: '2021-04-14'
+  value: null
+  reason: Change to End Date

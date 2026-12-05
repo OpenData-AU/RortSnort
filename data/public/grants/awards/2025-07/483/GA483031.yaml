@@ -1,0 +1,32 @@
+award:
+  ga_id: GA483031
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Equipment and products
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 5598.3
+  variation_value: 78.38
+  recipient_name: Intereach Limited
+  recipient_abn: '33143880219'
+  recipient_suburb: DENILIQUIN
+  recipient_postcode: '2710'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5676.68
+revisions:
+- ga_version_id: GA483031-V1
+  ga_id: GA483031
+  publish_date: '2026-11-27'
+  value: 78.38
+  reason: Increase in funding

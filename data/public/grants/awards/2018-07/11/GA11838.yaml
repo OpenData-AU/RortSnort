@@ -1,0 +1,38 @@
+award:
+  ga_id: GA11838
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre Based Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 51768.0
+  variation_value: 55763.409999999996
+  recipient_name: Blackall - Tambo Regional Council
+  recipient_abn: '42062968922'
+  recipient_suburb: TAMBO
+  recipient_postcode: '4478'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 107531.41
+revisions:
+- ga_version_id: GA11838-V1
+  ga_id: GA11838
+  publish_date: '2019-03-29'
+  value: 776.52
+  reason: Increase in funding
+- ga_version_id: GA11838-V2
+  ga_id: GA11838
+  publish_date: '2020-08-26'
+  value: 54986.89
+  reason: Change to End Date

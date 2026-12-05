@@ -1,0 +1,32 @@
+award:
+  ga_id: GA483325
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 611648.27
+  variation_value: 13408.87
+  recipient_name: 2Realit Pty Ltd
+  recipient_abn: '25167275872'
+  recipient_suburb: NERANG
+  recipient_postcode: '4211'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 625057.14
+revisions:
+- ga_version_id: GA483325-V1
+  ga_id: GA483325
+  publish_date: '2026-01-21'
+  value: 13408.87
+  reason: Increase in funding

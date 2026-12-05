@@ -1,0 +1,31 @@
+award:
+  ga_id: GA520076
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-11-06'
+  publish_date: '2025-12-01'
+  start_date: '2025-11-27'
+  end_date: '2026-11-30'
+  value: 2462737.38
+  variation_value: 23000.0
+  recipient_name: YMCA of the NT
+  recipient_abn: '49616111463'
+  recipient_suburb: Larrakeyah
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2485737.38
+revisions:
+- ga_version_id: GA520076-V1
+  ga_id: GA520076
+  publish_date: '2026-07-29'
+  value: 23000.0
+  reason: Updates to Maximum Cap values

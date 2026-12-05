@@ -1,0 +1,36 @@
+award:
+  ga_id: GA141481
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care SACWIC
+  sub_program: Aged Care Support Program Support for Aged Care Workers in COVID-19
+    - Viability Fund
+  category: Aged Care
+  go_id: GO4215
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care SACWIC
+  approval_date: '2020-11-24'
+  publish_date: '2020-12-10'
+  start_date: '2020-12-09'
+  end_date: '2021-05-20'
+  value: 100105.36
+  variation_value: 109175.0
+  recipient_name: Homestyle Point Cook Pty Ltd
+  recipient_abn: null
+  recipient_suburb: BENTLEIGH
+  recipient_postcode: '3204'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 209280.36
+revisions:
+- ga_version_id: GA141481-V1
+  ga_id: GA141481
+  publish_date: '2022-01-11'
+  value: 109175.0
+  reason: Increase in funding
+- ga_version_id: GA141481-V2
+  ga_id: GA141481
+  publish_date: '2022-02-03'
+  value: null
+  reason: Change to End Date

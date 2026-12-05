@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109995
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 6720.0
+  variation_value: 3360.0
+  recipient_name: Bucketts Way Neighbourhood Group Inc
+  recipient_abn: '80152696399'
+  recipient_suburb: GLOUCESTER
+  recipient_postcode: '2422'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10080.0
+revisions:
+- ga_version_id: GA109995-V1
+  ga_id: GA109995
+  publish_date: '2021-02-11'
+  value: 3360.0
+  reason: Increase in funding
+- ga_version_id: GA109995-V2
+  ga_id: GA109995
+  publish_date: '2021-06-15'
+  value: null
+  reason: Change to End Date

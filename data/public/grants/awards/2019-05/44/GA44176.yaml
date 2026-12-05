@@ -1,0 +1,33 @@
+award:
+  ga_id: GA44176
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2019-02-21'
+  publish_date: '2019-05-24'
+  start_date: '2019-05-17'
+  end_date: '2020-06-30'
+  value: 79831.69
+  variation_value: -32089.2
+  recipient_name: ERMHA Limited
+  recipient_abn: '38834458211'
+  recipient_suburb: DANDENONG SOUTH
+  recipient_postcode: '3175'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47742.490000000005
+revisions:
+- ga_version_id: GA44176-V1
+  ga_id: GA44176
+  publish_date: '2019-10-10'
+  value: -32089.2
+  reason: Decrease in funding

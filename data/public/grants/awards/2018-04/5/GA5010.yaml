@@ -1,0 +1,30 @@
+award:
+  ga_id: GA5010
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Work Force
+  sub_program: Indigenous Work Force
+  category: Indigenous Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Indigenous Work Force
+  approval_date: '2018-01-30'
+  publish_date: '2018-04-04'
+  start_date: '2018-03-15'
+  end_date: '2018-06-30'
+  value: 287088.0
+  variation_value: null
+  recipient_name: Australian Human Rights Commission
+  recipient_abn: '47996232602'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA5010-V1
+  ga_id: GA5010
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to End Date

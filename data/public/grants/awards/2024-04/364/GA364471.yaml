@@ -1,0 +1,43 @@
+award:
+  ga_id: GA364471
+  uuid: null
+  agency: Attorney-General's Department
+  program: Education & Training for the Justice Sector on Family, Domestic & Sexual
+    Violence
+  sub_program: Education & Training for the Justice Sector on Family, Domestic & Sexual
+    Violence
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Maintain and improve Australia?s law and justice framework through supporting
+    the provision of educational resources and training to justice sector officials.
+  approval_date: '2023-04-28'
+  publish_date: '2024-04-29'
+  start_date: '2024-04-16'
+  end_date: '2027-06-30'
+  value: 129000.0
+  variation_value: 0.0
+  recipient_name: National Judicial College of Australia
+  recipient_abn: '20100577544'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 129000.0
+revisions:
+- ga_version_id: GA364471-V1
+  ga_id: GA364471
+  publish_date: '2024-07-17'
+  value: 43000.0
+  reason: Updating total value to the correct amount
+- ga_version_id: GA364471-V2
+  ga_id: GA364471
+  publish_date: '2024-07-17'
+  value: null
+  reason: Updating grant start date
+- ga_version_id: GA364471-V3
+  ga_id: GA364471
+  publish_date: '2024-08-19'
+  value: -43000.0
+  reason: Decrease in funding

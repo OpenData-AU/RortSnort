@@ -1,0 +1,43 @@
+award:
+  ga_id: GA37728
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2018-12-01'
+  publish_date: '2019-03-29'
+  start_date: '2018-12-19'
+  end_date: '2020-06-30'
+  value: 17330.9
+  variation_value: 1518.6900000000005
+  recipient_name: HPA Incorporated
+  recipient_abn: '13506264631'
+  recipient_suburb: WINNELLIE
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18849.590000000004
+revisions:
+- ga_version_id: GA37728-V1
+  ga_id: GA37728
+  publish_date: '2019-06-25'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA37728-V2
+  ga_id: GA37728
+  publish_date: '2019-09-20'
+  value: -4141.91
+  reason: Decrease in funding
+- ga_version_id: GA37728-V3
+  ga_id: GA37728
+  publish_date: '2020-08-26'
+  value: 5660.6
+  reason: Change to End Date

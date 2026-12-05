@@ -1,0 +1,40 @@
+award:
+  ga_id: GA174855
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-06-02'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2021-09-30'
+  value: 285162.08
+  variation_value: 16854.53
+  recipient_name: A.Q.A. Victoria Limited
+  recipient_abn: '90006691185'
+  recipient_suburb: FAIRFIELD
+  recipient_postcode: '3078'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 302016.61
+revisions:
+- ga_version_id: GA174855-V1
+  ga_id: GA174855
+  publish_date: '2021-08-24'
+  value: 2640.51
+  reason: Increase in funding
+- ga_version_id: GA174855-V2
+  ga_id: GA174855
+  publish_date: '2022-03-22'
+  value: 14214.02
+  reason: Increase in funding
+- ga_version_id: GA174855-V3
+  ga_id: GA174855
+  publish_date: '2022-03-31'
+  value: null
+  reason: Change to End Date

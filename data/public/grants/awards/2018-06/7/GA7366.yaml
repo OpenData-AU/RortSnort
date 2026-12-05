@@ -1,0 +1,43 @@
+award:
+  ga_id: GA7366
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-05-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 2193814.07
+  variation_value: 2634900.8
+  recipient_name: Royal Rehab
+  recipient_abn: '34000025794'
+  recipient_suburb: RYDE
+  recipient_postcode: '2112'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4828714.869999999
+revisions:
+- ga_version_id: GA7366-V1
+  ga_id: GA7366
+  publish_date: '2018-07-13'
+  value: -221607.69
+  reason: Decrease in funding
+- ga_version_id: GA7366-V2
+  ga_id: GA7366
+  publish_date: '2020-08-26'
+  value: 2914715.13
+  reason: Change to End Date
+- ga_version_id: GA7366-V3
+  ga_id: GA7366
+  publish_date: '2021-03-18'
+  value: -58206.64
+  reason: Decrease in funding

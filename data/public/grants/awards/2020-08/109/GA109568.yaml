@@ -1,0 +1,51 @@
+award:
+  ga_id: GA109568
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 110080.0
+  variation_value: 61920.0
+  recipient_name: Catholic Parish of Mary Help of Christians Sawtell - Catholic Care
+    of the Aged
+  recipient_abn: '73440041250'
+  recipient_suburb: TOORMINA
+  recipient_postcode: '2452'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 172000.0
+revisions:
+- ga_version_id: GA109568-V1
+  ga_id: GA109568
+  publish_date: '2020-09-16'
+  value: 3200.0
+  reason: Increase in funding
+- ga_version_id: GA109568-V2
+  ga_id: GA109568
+  publish_date: '2020-11-17'
+  value: 4160.0
+  reason: Increase in funding
+- ga_version_id: GA109568-V3
+  ga_id: GA109568
+  publish_date: '2020-11-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA109568-V4
+  ga_id: GA109568
+  publish_date: '2021-02-26'
+  value: 54560.0
+  reason: Increase in funding
+- ga_version_id: GA109568-V5
+  ga_id: GA109568
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

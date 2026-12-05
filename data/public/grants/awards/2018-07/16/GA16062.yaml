@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16062
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO2869
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2022-11-30'
+  value: 3859172.9
+  variation_value: 981951.3
+  recipient_name: Gippsland Lakes Community Health
+  recipient_abn: '39041514660'
+  recipient_suburb: LAKES ENTRANCE
+  recipient_postcode: '3909'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4841124.2
+revisions:
+- ga_version_id: GA16062-V1
+  ga_id: GA16062
+  publish_date: '2022-04-28'
+  value: 981951.3
+  reason: Increase in funding
+- ga_version_id: GA16062-V2
+  ga_id: GA16062
+  publish_date: '2022-06-30'
+  value: null
+  reason: Change to End Date

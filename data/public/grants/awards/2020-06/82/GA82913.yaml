@@ -1,0 +1,40 @@
+award:
+  ga_id: GA82913
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-05-14'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-05'
+  end_date: '2021-06-30'
+  value: 26136.0
+  variation_value: 42108.0
+  recipient_name: Kurranulla Aboriginal Corporation
+  recipient_abn: '77304594595'
+  recipient_suburb: JANNALI
+  recipient_postcode: '2226'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 68244.0
+revisions:
+- ga_version_id: GA82913-V1
+  ga_id: GA82913
+  publish_date: '2020-10-21'
+  value: 13068.0
+  reason: Increase in funding
+- ga_version_id: GA82913-V2
+  ga_id: GA82913
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA82913-V3
+  ga_id: GA82913
+  publish_date: '2022-02-22'
+  value: 29040.0
+  reason: Increase in funding

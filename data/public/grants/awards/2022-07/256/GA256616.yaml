@@ -1,0 +1,41 @@
+award:
+  ga_id: GA256616
+  uuid: null
+  agency: Department of Social Services
+  program: Inclusive Communities Grants
+  sub_program: Strong and Resilient Communities - Inclusive Communities Grants
+  category: Community Development
+  go_id: GO5106
+  selection_process: Open Competitive
+  purpose: Inclusive Communities grants aim to improve the social and economic participation
+    of vulnerable and disadvantaged individuals.
+  approval_date: '2022-03-07'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2024-06-30'
+  value: 395856.32
+  variation_value: 228358.41
+  recipient_name: Connect Child & Family Services Limited
+  recipient_abn: '54617948231'
+  recipient_suburb: HAZELBROOK
+  recipient_postcode: '2779'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 624214.73
+revisions:
+- ga_version_id: GA256616-V1
+  ga_id: GA256616
+  publish_date: '2023-02-10'
+  value: 14930.71
+  reason: Increase in funding
+- ga_version_id: GA256616-V2
+  ga_id: GA256616
+  publish_date: '2023-12-04'
+  value: 15427.7
+  reason: Increase in funding
+- ga_version_id: GA256616-V3
+  ga_id: GA256616
+  publish_date: '2024-08-19'
+  value: 198000.0
+  reason: Change to End Date

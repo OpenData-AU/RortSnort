@@ -1,0 +1,68 @@
+award:
+  ga_id: GA68570
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Computational methods for population-size-dependent branching processes
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Branching processes are the primary mathematical tool used to model populations
+    that evolve randomly in time. Most key results in the theory are derived under
+    the simplifying assumption that individuals reproduce and die independently of
+    each other. However, this assumption fails in most real-life situations, in particular
+    when the environment has limited resources or when the habitat has a restricted
+    capacity. This project aims to develop novel and effective algorithmic techniques
+    and statistical methods for a class of branching processes with dependences. We
+    will use these results to study significant problems in the conservation of endangered
+    island bird populations in Oceania, and to help inform their conservation management.
+  approval_date: '2019-12-20'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 380000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA68570-V1
+  ga_id: GA68570
+  publish_date: '2020-08-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68570-V2
+  ga_id: GA68570
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68570-V3
+  ga_id: GA68570
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68570-V4
+  ga_id: GA68570
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68570-V5
+  ga_id: GA68570
+  publish_date: '2024-03-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68570-V6
+  ga_id: GA68570
+  publish_date: '2025-03-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68570-V7
+  ga_id: GA68570
+  publish_date: '2026-10-01'
+  value: null
+  reason: Variation to Grant

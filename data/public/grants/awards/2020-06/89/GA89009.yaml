@@ -1,0 +1,36 @@
+award:
+  ga_id: GA89009
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program (SPGP)
+  sub_program: Strategic Policy Grants Program (SPGP) 2019-20
+  category: Defence
+  go_id: GO2981
+  selection_process: Open Competitive
+  purpose: Assessing Australia’s Strategic Personality and its Impact on National
+    Power.
+  approval_date: '2020-03-22'
+  publish_date: '2020-06-25'
+  start_date: '2020-06-04'
+  end_date: '2021-11-30'
+  value: 137093.0
+  variation_value: null
+  recipient_name: Griffith University, Griffith Asia Institute - Prof Ian Hall
+  recipient_abn: '78106094461'
+  recipient_suburb: Nathan
+  recipient_postcode: '4111'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA89009-V1
+  ga_id: GA89009
+  publish_date: '2023-06-02'
+  value: null
+  reason: Bulk upload given from SPGP
+- ga_version_id: GA89009-V2
+  ga_id: GA89009
+  publish_date: '2024-06-02'
+  value: null
+  reason: End date changed

@@ -1,0 +1,43 @@
+award:
+  ga_id: GA5641
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-03-21'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 180981.96
+  variation_value: 334331.70999999996
+  recipient_name: St. Michaels Association Incorporated
+  recipient_abn: '17850072308'
+  recipient_suburb: NEWSTEAD
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 515313.6699999999
+revisions:
+- ga_version_id: GA5641-V1
+  ga_id: GA5641
+  publish_date: '2019-01-14'
+  value: 149132.22
+  reason: Increase in funding
+- ga_version_id: GA5641-V2
+  ga_id: GA5641
+  publish_date: '2019-01-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA5641-V3
+  ga_id: GA5641
+  publish_date: '2020-08-26'
+  value: 185199.49
+  reason: Change to End Date

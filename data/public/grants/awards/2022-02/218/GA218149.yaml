@@ -1,0 +1,37 @@
+award:
+  ga_id: GA218149
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Support Informal Carers - NDSP
+  sub_program: Royal Commission - Home Care Support for Informal Carers - NDSP Expansion
+    & Evaluation
+  category: Aged Care
+  go_id: GO4954
+  selection_process: Closed Non-Competitive
+  purpose: Royal Commission - Home Care Support for Informal Carers - NDSP Expansion
+    & Evaluation
+  approval_date: '2021-10-21'
+  publish_date: '2022-02-17'
+  start_date: '2022-02-16'
+  end_date: '2024-06-30'
+  value: 77425.8
+  variation_value: 5535.49
+  recipient_name: South Western Sydney Primary Health Network Ltd.
+  recipient_abn: '74605441067'
+  recipient_suburb: CAMPBELLTOWN
+  recipient_postcode: '2560'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 82961.29000000001
+revisions:
+- ga_version_id: GA218149-V1
+  ga_id: GA218149
+  publish_date: '2022-04-28'
+  value: 5535.49
+  reason: Increase in funding
+- ga_version_id: GA218149-V2
+  ga_id: GA218149
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date

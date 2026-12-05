@@ -1,0 +1,42 @@
+award:
+  ga_id: GA389254
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Investigator Grants
+  sub_program: Transcriptomics at exquisite resolution
+  category: Medical Research
+  go_id: GO6477
+  selection_process: Targeted or Restricted Competitive
+  purpose: We now have the technologies to sequence millions of RNA molecules across
+    millions of individual cells. From this we can learn about a variety of diseases
+    including mechanisms that drive cancer and the cells that kill cancer. However
+    these data set are huge and we need robust computational and statistical analysis
+    methods to make sense of this data. This proposal aims to develop computational
+    approaches to analysis that enable deeper understanding of diseases.
+  approval_date: '2024-04-29'
+  publish_date: '2024-08-19'
+  start_date: '2026-01-01'
+  end_date: '2030-12-31'
+  value: 2924080.0
+  variation_value: null
+  recipient_name: University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: Parkville
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA389254-V1
+  ga_id: GA389254
+  publish_date: '2025-01-03'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy
+- ga_version_id: GA389254-V2
+  ga_id: GA389254
+  publish_date: '2025-01-28'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

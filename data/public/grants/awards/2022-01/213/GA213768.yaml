@@ -1,0 +1,35 @@
+award:
+  ga_id: GA213768
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5258
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-11-01'
+  publish_date: '2022-01-13'
+  start_date: '2022-01-07'
+  end_date: '2025-06-30'
+  value: 1044748.1
+  variation_value: 437703.88
+  recipient_name: Primary Care Gold Coast Limited
+  recipient_abn: '47152953092'
+  recipient_suburb: ROBINA
+  recipient_postcode: '4226'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1482451.98
+revisions:
+- ga_version_id: GA213768-V1
+  ga_id: GA213768
+  publish_date: '2023-08-28'
+  value: 143073.47
+  reason: Increase in funding
+- ga_version_id: GA213768-V2
+  ga_id: GA213768
+  publish_date: '2025-06-26'
+  value: 294630.41
+  reason: Change to End Date

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA386655
+  uuid: null
+  agency: Department of Home Affairs
+  program: Settlement Engagement and Transition Support
+  sub_program: Settlement Engagement and Transition Support
+  category: Settlement Services
+  go_id: GO6534
+  selection_process: Open Competitive
+  purpose: Deliver services which assist eligible clients to become self reliant and
+    participate equitably in Australian society as soon as possible after arrival.
+  approval_date: '2024-04-08'
+  publish_date: '2024-07-09'
+  start_date: '2024-07-01'
+  end_date: '2027-06-30'
+  value: 707116.07
+  variation_value: -336448.64999999997
+  recipient_name: Edmund Rice Community Services Limited
+  recipient_abn: '20067072726'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3051'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 370667.42
+revisions:
+- ga_version_id: GA386655-V1
+  ga_id: GA386655
+  publish_date: '2024-10-15'
+  value: 24789.37
+  reason: Increase in funding
+- ga_version_id: GA386655-V2
+  ga_id: GA386655
+  publish_date: '2025-06-26'
+  value: 10694.9
+  reason: Increase in funding
+- ga_version_id: GA386655-V3
+  ga_id: GA386655
+  publish_date: '2025-12-04'
+  value: -371932.92
+  reason: Decrease in funding

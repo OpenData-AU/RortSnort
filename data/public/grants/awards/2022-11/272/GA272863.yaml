@@ -1,0 +1,42 @@
+award:
+  ga_id: GA272863
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Residential AC - AN-ACC Transition Fund
+  sub_program: Residential AC Services and Sustainability Final Agreement for AN ACC
+    Transition Fund
+  category: Aged Care
+  go_id: GO5670
+  selection_process: Demand Driven
+  purpose: Residential AC Services and Sustainability Final Agreement for AN ACC Transition
+    Fund
+  approval_date: '2022-09-16'
+  publish_date: '2022-11-10'
+  start_date: '2022-11-07'
+  end_date: '2024-09-30'
+  value: 459694.0
+  variation_value: -422216.59
+  recipient_name: Resthaven Incorporated
+  recipient_abn: '79976580833'
+  recipient_suburb: MARION
+  recipient_postcode: '5043'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 37477.409999999974
+revisions:
+- ga_version_id: GA272863-V1
+  ga_id: GA272863
+  publish_date: '2023-06-13'
+  value: -401694.0
+  reason: Decrease in funding
+- ga_version_id: GA272863-V2
+  ga_id: GA272863
+  publish_date: '2023-10-10'
+  value: 6014.05
+  reason: Increase in funding
+- ga_version_id: GA272863-V3
+  ga_id: GA272863
+  publish_date: '2025-01-28'
+  value: -26536.64
+  reason: Decrease in funding

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319764
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: ACVVS Aged Care Volunteer Visitor Scheme
+  sub_program: ACVVS Aged Care Volunteer Visitor Scheme
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 167260.63
+  variation_value: 2897.83
+  recipient_name: Helping Hand Aged Care Incorporated
+  recipient_abn: '19636743675'
+  recipient_suburb: NORTH ADELAIDE
+  recipient_postcode: '5006'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 170158.46
+revisions:
+- ga_version_id: GA319764-V1
+  ga_id: GA319764
+  publish_date: '2024-10-31'
+  value: 986.69
+  reason: Increase in funding
+- ga_version_id: GA319764-V2
+  ga_id: GA319764
+  publish_date: '2025-10-02'
+  value: 1911.14
+  reason: Increase in funding

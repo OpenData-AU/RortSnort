@@ -1,0 +1,47 @@
+award:
+  ga_id: GA279812
+  uuid: null
+  agency: Department of Foreign Affairs and Trade
+  program: 2023 New Colombo Plan Mobility Program
+  sub_program: The New Colombo Plan (NCP) Mobility Program funds Australian universities
+    to deliver projects for Australian university undergraduate students to participate
+    in study, internships, mentorships, practicums and research in up to 40 Indo-Pacific
+    locations.
+  category: Higher Education
+  go_id: GO5563
+  selection_process: Open Competitive
+  purpose: "The purpose of New Colombo Plan Program is: \r\n\r\nincreased number and
+    diversity of Australian university undergraduates with Indo-Pacific capability;
+    \r\ndeeper people-to-people and institutional relationships between Australia
+    and the Indo-Pacific region, and\r\nstudents and alumni connected with leaders
+    in government, business and civil society in the Indo-Pacific."
+  approval_date: '2023-01-23'
+  publish_date: '2023-01-30'
+  start_date: '2023-01-23'
+  end_date: '2024-09-30'
+  value: 84700.0
+  variation_value: -7700.0
+  recipient_name: University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: Sydney
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2000
+  total_value: 77000.0
+revisions:
+- ga_version_id: GA279812-V1
+  ga_id: GA279812
+  publish_date: '2024-03-25'
+  value: -7700.0
+  reason: Removing GST - not applicable
+- ga_version_id: GA279812-V2
+  ga_id: GA279812
+  publish_date: '2025-07-03'
+  value: null
+  reason: Administrative Correction
+- ga_version_id: GA279812-V3
+  ga_id: GA279812
+  publish_date: '2025-07-03'
+  value: null
+  reason: Record correction

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA572764
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-04-17'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 2655503.44
+  variation_value: 463041.78
+  recipient_name: Disability Services Australia Limited
+  recipient_abn: '35002507655'
+  recipient_suburb: KINGSGROVE
+  recipient_postcode: '2208'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3118545.2199999997
+revisions:
+- ga_version_id: GA572764-V1
+  ga_id: GA572764
+  publish_date: '2026-07-30'
+  value: 336644.21
+  reason: Increase in funding
+- ga_version_id: GA572764-V2
+  ga_id: GA572764
+  publish_date: '2026-08-19'
+  value: 126397.57
+  reason: Increase in funding

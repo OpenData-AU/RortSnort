@@ -1,0 +1,36 @@
+award:
+  ga_id: GA260251
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Agriculture Stewardship Package
+  sub_program: Carbon + Biodiversity Pilot (Round 1)
+  category: Farming
+  go_id: GO4757
+  selection_process: Targeted or Restricted Competitive
+  purpose: To undertake plantings for carbon sequestration and biodiversity outcomes
+    and other actions in accordance with the funding agreement
+  approval_date: '2021-07-13'
+  publish_date: '2022-08-16'
+  start_date: '2022-04-04'
+  end_date: '2047-04-04'
+  value: 6614.0
+  variation_value: 285.2
+  recipient_name: Mette Schepers and Mike Van De Graaf
+  recipient_abn: '47540467055'
+  recipient_suburb: Tylden
+  recipient_postcode: '3444'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3444
+  total_value: 6899.2
+revisions:
+- ga_version_id: GA260251-V1
+  ga_id: GA260251
+  publish_date: '2023-03-16'
+  value: 661.4
+  reason: Updating the grant value to reflect the GST inclusive amount.
+- ga_version_id: GA260251-V2
+  ga_id: GA260251
+  publish_date: '2024-12-17'
+  value: -376.2
+  reason: Project area variation - reduced funding amount.

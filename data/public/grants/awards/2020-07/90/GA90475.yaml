@@ -1,0 +1,80 @@
+award:
+  ga_id: GA90475
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Fetal Alcohol Spectrum Disorder
+  sub_program: Fetal Alcohol Spectrum Disorder
+  category: Addiction and Substance Abuse
+  go_id: GO3727
+  selection_process: Closed Non-Competitive
+  purpose: Fetal Alcohol Spectrum Disorder
+  approval_date: '2020-06-04'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-24'
+  end_date: '2023-09-30'
+  value: 27500000.0
+  variation_value: 24466904.0
+  recipient_name: Foundation for Alcohol Research and Education Limited
+  recipient_abn: '91096854385'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 51966904.0
+revisions:
+- ga_version_id: GA90475-V1
+  ga_id: GA90475
+  publish_date: '2021-05-17'
+  value: 5962000.0
+  reason: Increase in funding
+- ga_version_id: GA90475-V10
+  ga_id: GA90475
+  publish_date: '2026-03-12'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90475-V11
+  ga_id: GA90475
+  publish_date: '2026-07-02'
+  value: 5755904.0
+  reason: Change to End Date
+- ga_version_id: GA90475-V2
+  ga_id: GA90475
+  publish_date: '2021-05-19'
+  value: -5962000.0
+  reason: Decrease in funding
+- ga_version_id: GA90475-V3
+  ga_id: GA90475
+  publish_date: '2021-05-20'
+  value: 2640000.0
+  reason: Increase in funding
+- ga_version_id: GA90475-V4
+  ga_id: GA90475
+  publish_date: '2021-06-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90475-V5
+  ga_id: GA90475
+  publish_date: '2022-03-10'
+  value: 4950000.0
+  reason: Increase in funding
+- ga_version_id: GA90475-V6
+  ga_id: GA90475
+  publish_date: '2022-03-11'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA90475-V7
+  ga_id: GA90475
+  publish_date: '2024-09-20'
+  value: 5500000.0
+  reason: Increase in funding
+- ga_version_id: GA90475-V8
+  ga_id: GA90475
+  publish_date: '2024-11-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90475-V9
+  ga_id: GA90475
+  publish_date: '2025-07-17'
+  value: 5621000.0
+  reason: Change to End Date

@@ -1,0 +1,47 @@
+award:
+  ga_id: GA2500
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Regulation of DNA synthesis and host evasion by Lentivirus Capsids
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to investigate how a type of virus, exemplified by HIV,
+    can synthesise DNA in the cytoplasm of a host cell, without triggering the cell’s
+    innate immunity when DNA is detected outside the nucleus. It expects to advance
+    understanding of the role of the virus’ protein shell in regulating DNA synthesis
+    during infection.  The project outcomes should include enhanced capacity for fundamental
+    virus and cell biology research in Australia. The project anticipates contributing
+    to new tools for delivering genes to cells, benefiting therapeutic and biotechnology
+    applications.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 335981.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA2500-V1
+  ga_id: GA2500
+  publish_date: '2019-07-16'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2500-V2
+  ga_id: GA2500
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2500-V3
+  ga_id: GA2500
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

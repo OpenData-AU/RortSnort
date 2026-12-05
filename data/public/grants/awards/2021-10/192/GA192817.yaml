@@ -1,0 +1,40 @@
+award:
+  ga_id: GA192817
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-09-27'
+  publish_date: '2021-10-12'
+  start_date: '2021-10-08'
+  end_date: '2022-12-31'
+  value: 98601.09
+  variation_value: 59160.65
+  recipient_name: BDS Support Services
+  recipient_abn: '56089812402'
+  recipient_suburb: BROADMEADOWS
+  recipient_postcode: '3047'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 157761.74
+revisions:
+- ga_version_id: GA192817-V1
+  ga_id: GA192817
+  publish_date: '2022-10-19'
+  value: 78880.86
+  reason: Increase in funding
+- ga_version_id: GA192817-V2
+  ga_id: GA192817
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA192817-V3
+  ga_id: GA192817
+  publish_date: '2023-10-03'
+  value: -19720.21
+  reason: Decrease in funding

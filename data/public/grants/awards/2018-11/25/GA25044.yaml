@@ -1,0 +1,30 @@
+award:
+  ga_id: GA25044
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Improving Hip Fracture Care
+  sub_program: Improving Hip Fracture Care
+  category: Healthy Ageing
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Improving Hip Fracture Care
+  approval_date: '2018-09-18'
+  publish_date: '2018-11-09'
+  start_date: '2018-11-01'
+  end_date: '2020-06-30'
+  value: 349261.0
+  variation_value: 366300.0
+  recipient_name: Neuroscience Research Australia
+  recipient_abn: '94050110346'
+  recipient_suburb: RANDWICK
+  recipient_postcode: '2031'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 715561.0
+revisions:
+- ga_version_id: GA25044-V1
+  ga_id: GA25044
+  publish_date: '2020-08-26'
+  value: 366300.0
+  reason: Change to End Date

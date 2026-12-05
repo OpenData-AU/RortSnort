@@ -1,0 +1,32 @@
+award:
+  ga_id: GA487334
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 669503.98
+  variation_value: 14677.23
+  recipient_name: Jewish Care (Victoria) Inc.
+  recipient_abn: '78345431247'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 684181.21
+revisions:
+- ga_version_id: GA487334-V1
+  ga_id: GA487334
+  publish_date: '2026-02-04'
+  value: 14677.23
+  reason: Increase in funding

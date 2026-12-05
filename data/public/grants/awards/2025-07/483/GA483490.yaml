@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483490
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 143898.44
+  variation_value: 5215.25
+  recipient_name: Italian Australian Welfare Association (Granite Belt) Incorporated
+  recipient_abn: '30913308861'
+  recipient_suburb: STANTHORPE
+  recipient_postcode: '4380'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 149113.69
+revisions:
+- ga_version_id: GA483490-V1
+  ga_id: GA483490
+  publish_date: '2026-02-04'
+  value: 3154.62
+  reason: Increase in funding
+- ga_version_id: GA483490-V2
+  ga_id: GA483490
+  publish_date: '2026-11-27'
+  value: 2060.63
+  reason: Increase in funding

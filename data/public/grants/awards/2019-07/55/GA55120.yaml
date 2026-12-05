@@ -1,0 +1,50 @@
+award:
+  ga_id: GA55120
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 58335.78
+  variation_value: 184414.68
+  recipient_name: City of Whittlesea
+  recipient_abn: '72431091058'
+  recipient_suburb: MILL PARK
+  recipient_postcode: '3082'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 242750.46
+revisions:
+- ga_version_id: GA55120-V1
+  ga_id: GA55120
+  publish_date: '2019-11-18'
+  value: 875.04
+  reason: Increase in funding
+- ga_version_id: GA55120-V2
+  ga_id: GA55120
+  publish_date: '2020-04-20'
+  value: 121219.64
+  reason: Increase in funding
+- ga_version_id: GA55120-V3
+  ga_id: GA55120
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55120-V4
+  ga_id: GA55120
+  publish_date: '2022-04-11'
+  value: 62320.0
+  reason: Increase in funding
+- ga_version_id: GA55120-V5
+  ga_id: GA55120
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date

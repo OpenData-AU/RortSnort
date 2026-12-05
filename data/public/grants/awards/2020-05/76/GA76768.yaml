@@ -1,0 +1,30 @@
+award:
+  ga_id: GA76768
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Emergency Food Services
+  approval_date: '2020-04-08'
+  publish_date: '2020-05-06'
+  start_date: '2020-05-01'
+  end_date: '2021-06-30'
+  value: 66206.09
+  variation_value: null
+  recipient_name: Cootamundra Meals on Wheels Service Inc
+  recipient_abn: '22170198614'
+  recipient_suburb: COOTAMUNDRA
+  recipient_postcode: '2590'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA76768-V1
+  ga_id: GA76768
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

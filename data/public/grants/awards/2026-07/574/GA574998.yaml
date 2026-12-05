@@ -1,0 +1,42 @@
+award:
+  ga_id: GA574998
+  uuid: null
+  agency: Office of National Intelligence
+  program: National Intelligence Discovery Grants (NIDG)
+  sub_program: Interactional data models for next generation topic and sentiment analytics
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7888
+  selection_process: Targeted or Restricted Competitive
+  purpose: Text analytics can be used to assess and evaluate what people are talking
+    about (topic) and how they feel about it (sentiment, stance). However, current
+    computational approaches for analysing topic and sentiment are limited by under-specification
+    and ad hoc incorporation of interactional context. The aim of this project is
+    to develop formal interactional data models that address the dialogic properties
+    of communication, which can then be used as a blueprint for re-engineering topic
+    and sentiment analytics. Grounded in an approach to data modelling as research
+    practice, this project expects to develop novel data models for analysing topic
+    and sentiment in common modes of communication across different interactional
+    contexts. These formal interactional models can then provide the basis for engineering
+    next-generation interactional topic and sentiment analytics that fully leverage
+    the affordances of data-driven, real-time analytics for addressing human behaviour
+    and influence challenges.
+  approval_date: '2026-07-14'
+  publish_date: '2026-07-14'
+  start_date: '2026-07-14'
+  end_date: '2029-06-30'
+  value: 799979.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA574998-V1
+  ga_id: GA574998
+  publish_date: '2026-07-30'
+  value: null
+  reason: Variation to Grant

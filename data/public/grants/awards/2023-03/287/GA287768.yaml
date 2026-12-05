@@ -1,0 +1,35 @@
+award:
+  ga_id: GA287768
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flood Response Oct 2022 to Mar 2023
+  sub_program: Flood Response October 2022 to March 2023
+  category: Mental Health
+  go_id: GO5951
+  selection_process: One-off/Ad hoc
+  purpose: Mental Health Supports for Communities Impacted by the October 2022 Floods
+  approval_date: '2023-01-23'
+  publish_date: '2023-03-10'
+  start_date: '2023-03-09'
+  end_date: '2024-06-30'
+  value: 4400000.0
+  variation_value: 168724.61
+  recipient_name: National Aboriginal Community Controlled Health Organisation
+  recipient_abn: '89078949710'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4568724.61
+revisions:
+- ga_version_id: GA287768-V1
+  ga_id: GA287768
+  publish_date: '2023-08-01'
+  value: 168724.61
+  reason: Increase in funding
+- ga_version_id: GA287768-V2
+  ga_id: GA287768
+  publish_date: '2024-11-20'
+  value: null
+  reason: Change to End Date

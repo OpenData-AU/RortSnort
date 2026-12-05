@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486980
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 3569382.5
+  variation_value: 291934.19
+  recipient_name: Uniting (NSW.ACT)
+  recipient_abn: '78722539923'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3861316.69
+revisions:
+- ga_version_id: GA486980-V1
+  ga_id: GA486980
+  publish_date: '2025-07-30'
+  value: 209100.3
+  reason: Increase in funding
+- ga_version_id: GA486980-V2
+  ga_id: GA486980
+  publish_date: '2026-02-04'
+  value: 82833.89
+  reason: Increase in funding

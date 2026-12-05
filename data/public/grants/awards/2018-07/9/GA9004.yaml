@@ -1,0 +1,30 @@
+award:
+  ga_id: GA9004
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial assistance towards legal costs and related expenses
+  sub_program: Financial Assistance
+  category: Legal Services
+  go_id: GO247
+  selection_process: Demand Driven
+  purpose: Financial Assistance
+  approval_date: '2018-06-28'
+  publish_date: '2018-07-11'
+  start_date: '2018-06-29'
+  end_date: '2018-12-07'
+  value: 10700.0
+  variation_value: null
+  recipient_name: N/A
+  recipient_abn: null
+  recipient_suburb: N/A
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: null
+revisions:
+- ga_version_id: GA9004-V1
+  ga_id: GA9004
+  publish_date: '2019-02-12'
+  value: null
+  reason: Grant end date extended

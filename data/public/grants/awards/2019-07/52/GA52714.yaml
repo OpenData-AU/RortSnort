@@ -1,0 +1,41 @@
+award:
+  ga_id: GA52714
+  uuid: null
+  agency: Department of Home Affairs
+  program: Settlement Engagement and Transition Support - Community Capacity Building
+  sub_program: Grants for Community Settlement
+  category: Settlement Services
+  go_id: GO1240
+  selection_process: Open Competitive
+  purpose: To deliver services which assist eligible clients to become self reliant
+    and participate equitably in Australian society as soon as possible after arrival.
+  approval_date: '2018-10-02'
+  publish_date: '2019-07-04'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 552541.0
+  variation_value: 351722.71
+  recipient_name: City of Stirling
+  recipient_abn: '26744398382'
+  recipient_suburb: STIRLING
+  recipient_postcode: '6021'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 904263.71
+revisions:
+- ga_version_id: GA52714-V1
+  ga_id: GA52714
+  publish_date: '2022-04-08'
+  value: 343080.21
+  reason: Increase in funding
+- ga_version_id: GA52714-V2
+  ga_id: GA52714
+  publish_date: '2022-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA52714-V3
+  ga_id: GA52714
+  publish_date: '2023-10-10'
+  value: 8642.5
+  reason: Increase in funding

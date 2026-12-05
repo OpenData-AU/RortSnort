@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493852
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-03'
+  end_date: '2027-07-31'
+  value: 73375.18
+  variation_value: 2659.3
+  recipient_name: Shire of Dowerin
+  recipient_abn: '35939977194'
+  recipient_suburb: DOWERIN
+  recipient_postcode: '6461'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 76034.48
+revisions:
+- ga_version_id: GA493852-V1
+  ga_id: GA493852
+  publish_date: '2026-02-04'
+  value: 1608.56
+  reason: Increase in funding
+- ga_version_id: GA493852-V2
+  ga_id: GA493852
+  publish_date: '2026-11-27'
+  value: 1050.74
+  reason: Increase in funding

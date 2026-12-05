@@ -1,0 +1,46 @@
+award:
+  ga_id: GA317668
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: Non-establishment costs such as communications, branding and evaluation
+    to support implementation of the AMHCs and satellites.
+  approval_date: '2023-03-29'
+  publish_date: '2023-06-30'
+  start_date: '2023-06-28'
+  end_date: '2026-06-30'
+  value: 1998264.53
+  variation_value: 15615411.05
+  recipient_name: HNECC Limited
+  recipient_abn: '51604341362'
+  recipient_suburb: BROADMEADOW
+  recipient_postcode: '2292'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17613675.580000002
+revisions:
+- ga_version_id: GA317668-V1
+  ga_id: GA317668
+  publish_date: '2024-03-18'
+  value: 3622529.06
+  reason: Increase in funding
+- ga_version_id: GA317668-V2
+  ga_id: GA317668
+  publish_date: '2025-01-14'
+  value: 86922.4
+  reason: Increase in funding
+- ga_version_id: GA317668-V3
+  ga_id: GA317668
+  publish_date: '2025-06-26'
+  value: 1979928.68
+  reason: Increase in funding
+- ga_version_id: GA317668-V4
+  ga_id: GA317668
+  publish_date: '2026-07-02'
+  value: 9926030.91
+  reason: Change to End Date

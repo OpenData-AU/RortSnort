@@ -1,0 +1,40 @@
+award:
+  ga_id: GA352487
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-14'
+  publish_date: '2024-01-09'
+  start_date: '2024-01-02'
+  end_date: '2026-06-30'
+  value: 16430.92
+  variation_value: 6070.67
+  recipient_name: Gippsland Southern Health Service
+  recipient_abn: '55344811591'
+  recipient_suburb: LEONGATHA
+  recipient_postcode: '3953'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22501.589999999997
+revisions:
+- ga_version_id: GA352487-V1
+  ga_id: GA352487
+  publish_date: '2024-08-20'
+  value: -2401.77
+  reason: Decrease in funding
+- ga_version_id: GA352487-V2
+  ga_id: GA352487
+  publish_date: '2024-12-05'
+  value: 8472.44
+  reason: Increase in funding
+- ga_version_id: GA352487-V3
+  ga_id: GA352487
+  publish_date: '2025-07-17'
+  value: null
+  reason: Change to End Date

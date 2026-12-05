@@ -1,0 +1,38 @@
+award:
+  ga_id: GA411380
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Formal Explainability for Neuro-Symbolic Artificial Intelligence
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: Artificial Intelligence (AI) is widely used in decision making procedures
+    in many real-world applications, but weaknesses in the reasoning capability of
+    black-box AI has led to the development of neuro-symbolic AI combining the strength
+    of black-box learning with reasoning. This project aims to develop methods to
+    formally reason about and explain decisions of neuro-symbolic AI systems. Expected
+    outcomes of this project are effective methods to explain to humans why a neuro-symbolic
+    AI system makes a certain decision, using formal methods so that explanations
+    are guaranteed to be correct. This should provide significant benefit since widespread
+    use of neuro-symbolic AI will require the trust engendered through explainabilty.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 515966.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA411380-V1
+  ga_id: GA411380
+  publish_date: '2026-03-10'
+  value: null
+  reason: Variation to Grant

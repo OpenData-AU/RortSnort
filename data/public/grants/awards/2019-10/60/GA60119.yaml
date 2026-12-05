@@ -1,0 +1,42 @@
+award:
+  ga_id: GA60119
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2019-09-26'
+  publish_date: '2019-10-31'
+  start_date: '2019-10-17'
+  end_date: '2020-06-30'
+  value: 22537.22
+  variation_value: 12787.650000000001
+  recipient_name: 121 Care Inc
+  recipient_abn: '88788489515'
+  recipient_suburb: MAROOCHYDORE
+  recipient_postcode: '4558'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 35324.87
+revisions:
+- ga_version_id: GA60119-V1
+  ga_id: GA60119
+  publish_date: '2020-01-31'
+  value: -3100.04
+  reason: Decrease in funding
+- ga_version_id: GA60119-V2
+  ga_id: GA60119
+  publish_date: '2020-04-09'
+  value: 15887.69
+  reason: Increase in funding
+- ga_version_id: GA60119-V3
+  ga_id: GA60119
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date

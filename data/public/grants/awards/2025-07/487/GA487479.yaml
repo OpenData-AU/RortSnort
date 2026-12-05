@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487479
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 65073.84
+  variation_value: 2358.46
+  recipient_name: Kal'ang Community Care Aboriginal Corporation
+  recipient_abn: '27013354600'
+  recipient_suburb: KAWUNGAN
+  recipient_postcode: '4655'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 67432.3
+revisions:
+- ga_version_id: GA487479-V1
+  ga_id: GA487479
+  publish_date: '2026-02-04'
+  value: 1426.59
+  reason: Increase in funding
+- ga_version_id: GA487479-V2
+  ga_id: GA487479
+  publish_date: '2026-11-27'
+  value: 931.87
+  reason: Increase in funding

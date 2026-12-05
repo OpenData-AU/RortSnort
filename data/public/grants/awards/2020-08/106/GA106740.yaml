@@ -1,0 +1,40 @@
+award:
+  ga_id: GA106740
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-06-30'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2021-06-30'
+  value: 102300.0
+  variation_value: 268738.79000000004
+  recipient_name: Whitehorse City Council
+  recipient_abn: '39549568822'
+  recipient_suburb: NUNAWADING
+  recipient_postcode: '3131'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 371038.79000000004
+revisions:
+- ga_version_id: GA106740-V1
+  ga_id: GA106740
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA106740-V2
+  ga_id: GA106740
+  publish_date: '2021-08-12'
+  value: 178393.95
+  reason: Increase in funding
+- ga_version_id: GA106740-V3
+  ga_id: GA106740
+  publish_date: '2022-06-09'
+  value: 90344.84
+  reason: Increase in funding

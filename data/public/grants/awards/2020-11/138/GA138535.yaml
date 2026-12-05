@@ -1,0 +1,44 @@
+award:
+  ga_id: GA138535
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Advancing programmable genetic computation to control plant gene activity
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: Plants can sense diverse internal and external conditions and integrate
+    them to appropriately tune their response and maximize fitness. Plant biotechnology
+    relies heavily on manipulating gene activity to change cell functions and confer
+    advantageous agronomic traits. However, our ability to control plant gene activity
+    remains rudimentary, limiting our biotechnology capabilities. This project aims
+    to develop synthetic gene logic gates in plants, to enable the construction of
+    programmable genetically-encoded computational functions that can sense and process
+    customizable inputs to drive desired changes in plant function. This advance will
+    underpin useful applications in plant biotechnology such as improved crop stress
+    tolerance and yield.
+  approval_date: '2020-11-24'
+  publish_date: '2020-11-25'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 550000.0
+  variation_value: null
+  recipient_name: The University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: NEDLANDS
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6009
+  total_value: null
+revisions:
+- ga_version_id: GA138535-V1
+  ga_id: GA138535
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138535-V2
+  ga_id: GA138535
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

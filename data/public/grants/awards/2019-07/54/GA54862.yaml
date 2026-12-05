@@ -1,0 +1,55 @@
+award:
+  ga_id: GA54862
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 104590.0
+  variation_value: 342313.66
+  recipient_name: Banyule Community Health
+  recipient_abn: '87776964889'
+  recipient_suburb: HEIDELBERG WEST
+  recipient_postcode: '3081'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 446903.66
+revisions:
+- ga_version_id: GA54862-V1
+  ga_id: GA54862
+  publish_date: '2019-11-18'
+  value: 1568.86
+  reason: Increase in funding
+- ga_version_id: GA54862-V2
+  ga_id: GA54862
+  publish_date: '2020-02-10'
+  value: 217334.24
+  reason: Increase in funding
+- ga_version_id: GA54862-V3
+  ga_id: GA54862
+  publish_date: '2020-04-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54862-V4
+  ga_id: GA54862
+  publish_date: '2020-10-23'
+  value: 6046.55
+  reason: Increase in funding
+- ga_version_id: GA54862-V5
+  ga_id: GA54862
+  publish_date: '2022-03-15'
+  value: 117364.01
+  reason: Increase in funding
+- ga_version_id: GA54862-V6
+  ga_id: GA54862
+  publish_date: '2022-04-21'
+  value: null
+  reason: Change to End Date

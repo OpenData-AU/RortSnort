@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486204
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 693255.26
+  variation_value: 32407.87
+  recipient_name: Mallee Track Health and Community Service
+  recipient_abn: '43518931864'
+  recipient_suburb: OUYEN
+  recipient_postcode: '3490'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 725663.13
+revisions:
+- ga_version_id: GA486204-V1
+  ga_id: GA486204
+  publish_date: '2025-11-21'
+  value: 14653.74
+  reason: Increase in funding
+- ga_version_id: GA486204-V2
+  ga_id: GA486204
+  publish_date: '2026-09-02'
+  value: 7601.23
+  reason: Increase in funding
+- ga_version_id: GA486204-V3
+  ga_id: GA486204
+  publish_date: '2026-11-27'
+  value: 10152.9
+  reason: Increase in funding

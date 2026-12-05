@@ -1,0 +1,35 @@
+award:
+  ga_id: GA228498
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-30'
+  publish_date: '2022-04-11'
+  start_date: '2022-04-08'
+  end_date: '2022-06-30'
+  value: 26100.0
+  variation_value: 990.0
+  recipient_name: Village Glen Flexicare Pty Ltd
+  recipient_abn: null
+  recipient_suburb: CAPEL SOUND
+  recipient_postcode: '3940'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27090.0
+revisions:
+- ga_version_id: GA228498-V1
+  ga_id: GA228498
+  publish_date: '2022-08-05'
+  value: 990.0
+  reason: Increase in funding
+- ga_version_id: GA228498-V2
+  ga_id: GA228498
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

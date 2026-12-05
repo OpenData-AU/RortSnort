@@ -1,0 +1,40 @@
+award:
+  ga_id: GA7413
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Network Palliative Care
+  sub_program: Primary Health Network Palliative Care
+  category: Palliative Care
+  go_id: GO3342
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Network Palliative Care
+  approval_date: '2017-11-16'
+  publish_date: '2018-06-22'
+  start_date: '2018-06-01'
+  end_date: '2020-06-30'
+  value: 825000.0
+  variation_value: 330000.0
+  recipient_name: South Western Sydney Primary Health Network Ltd.
+  recipient_abn: '74605441067'
+  recipient_suburb: CAMPBELLTOWN
+  recipient_postcode: '2560'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1155000.0
+revisions:
+- ga_version_id: GA7413-V1
+  ga_id: GA7413
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA7413-V2
+  ga_id: GA7413
+  publish_date: '2020-09-17'
+  value: 330000.0
+  reason: Increase in funding
+- ga_version_id: GA7413-V3
+  ga_id: GA7413
+  publish_date: '2020-10-21'
+  value: null
+  reason: Change to End Date

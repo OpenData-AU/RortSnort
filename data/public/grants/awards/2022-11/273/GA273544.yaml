@@ -1,0 +1,42 @@
+award:
+  ga_id: GA273544
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Investigator Grants
+  sub_program: A Metagenomics Platform to Prevent Future Pandemics
+  category: Medical Research
+  go_id: GO5390
+  selection_process: Targeted or Restricted Competitive
+  purpose: Genome sequence data has transformed the study of emerging diseases. However,
+    large-scale metagenomic data are cumbersome to analyse and have not been widely
+    used for virus surveillance. This research programme will transform our understanding
+    of the disease threat to Australian and global populations by developing a new
+    bioinformatics pipeline to rapidly and identify viruses of potential public health
+    impact and by performing a metagenomic survey of viruses at the animal-human interface.
+  approval_date: '2022-09-01'
+  publish_date: '2022-11-21'
+  start_date: '2023-01-01'
+  end_date: '2027-12-31'
+  value: 3937110.0
+  variation_value: null
+  recipient_name: University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: Camperdown
+  recipient_postcode: '2050'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA273544-V1
+  ga_id: GA273544
+  publish_date: '2025-01-03'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy
+- ga_version_id: GA273544-V2
+  ga_id: GA273544
+  publish_date: '2025-01-28'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

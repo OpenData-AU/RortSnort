@@ -1,0 +1,35 @@
+award:
+  ga_id: GA409353
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Employment Initiative Program
+  sub_program: Indigenous Employment Initiative Program
+  category: Aged Care
+  go_id: GO7066
+  selection_process: Closed Non-Competitive
+  purpose: Indigenous Employment Initiative Program
+  approval_date: '2024-09-02'
+  publish_date: '2024-12-19'
+  start_date: '2024-12-11'
+  end_date: '2026-06-30'
+  value: 1165218.88
+  variation_value: -565134.24
+  recipient_name: The Aboriginal Elders and Community Care Services Incorporated
+  recipient_abn: '88772426022'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 600084.6399999999
+revisions:
+- ga_version_id: GA409353-V1
+  ga_id: GA409353
+  publish_date: '2025-05-07'
+  value: 53373.73
+  reason: Increase in funding
+- ga_version_id: GA409353-V2
+  ga_id: GA409353
+  publish_date: '2025-10-10'
+  value: -618507.97
+  reason: Decrease in funding

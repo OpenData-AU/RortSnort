@@ -1,0 +1,45 @@
+award:
+  ga_id: GA269352
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Prevention and Early Intervention
+  sub_program: Drug and Alcohol - Prevention and Early Intervention
+  category: Addiction and Substance Abuse
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Prevention and Early Intervention
+  approval_date: '2022-07-01'
+  publish_date: '2022-10-13'
+  start_date: '2022-10-10'
+  end_date: '2026-06-30'
+  value: 30800000.0
+  variation_value: 10250541.68
+  recipient_name: Alcohol and Drug Foundation Incorporated
+  recipient_abn: '66057731192'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 41050541.68
+revisions:
+- ga_version_id: GA269352-V1
+  ga_id: GA269352
+  publish_date: '2023-07-31'
+  value: 1181072.27
+  reason: Increase in funding
+- ga_version_id: GA269352-V2
+  ga_id: GA269352
+  publish_date: '2024-10-01'
+  value: 58520.0
+  reason: Increase in funding
+- ga_version_id: GA269352-V3
+  ga_id: GA269352
+  publish_date: '2025-02-28'
+  value: 319810.72
+  reason: Increase in funding
+- ga_version_id: GA269352-V4
+  ga_id: GA269352
+  publish_date: '2026-05-01'
+  value: 8691138.69
+  reason: Change to End Date

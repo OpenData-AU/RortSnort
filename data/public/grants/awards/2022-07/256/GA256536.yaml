@@ -1,0 +1,40 @@
+award:
+  ga_id: GA256536
+  uuid: null
+  agency: Department of Social Services
+  program: 4AP1 Community led prevention
+  sub_program: 4AP1 Community led prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community led prevention
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 266181.94
+  variation_value: 327239.53
+  recipient_name: Mens Outreach Service Aboriginal Corporation
+  recipient_abn: '24744105088'
+  recipient_suburb: BROOME
+  recipient_postcode: '6725'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 593421.47
+revisions:
+- ga_version_id: GA256536-V1
+  ga_id: GA256536
+  publish_date: '2023-02-10'
+  value: 26201.61
+  reason: Increase in funding
+- ga_version_id: GA256536-V2
+  ga_id: GA256536
+  publish_date: '2023-06-09'
+  value: 266182.4
+  reason: Change to End Date
+- ga_version_id: GA256536-V3
+  ga_id: GA256536
+  publish_date: '2023-10-12'
+  value: 34855.52
+  reason: Increase in funding

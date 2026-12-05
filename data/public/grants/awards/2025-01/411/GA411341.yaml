@@ -1,0 +1,43 @@
+award:
+  ga_id: GA411341
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Learning to Value Constraints
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: Optimisation subject to constraints is key to improving efficiency in transport,
+    energy and many other areas. This project will develop better optimisation algorithms
+    by leveraging the power of machine learning to boost the handling of constraints.
+    By developing more advanced constraint handling, the optimisation methods created
+    in this project will enable larger and more complex optimisation models to be
+    solved. A particular focus is optimisation in applications involving networks.
+    The development of such machine-learning enhanced optimisation approaches is expected
+    to lead to benefits in industries where optimisation plays an important role,
+    including transport, logistics, and energy grid planning.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 563680.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA411341-V1
+  ga_id: GA411341
+  publish_date: '2025-08-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA411341-V2
+  ga_id: GA411341
+  publish_date: '2026-04-02'
+  value: null
+  reason: Variation to Grant

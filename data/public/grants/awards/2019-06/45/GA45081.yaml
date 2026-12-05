@@ -1,0 +1,51 @@
+award:
+  ga_id: GA45081
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cancer Controls
+  sub_program: Cancer Support, Prevention and Management
+  category: Cancer
+  go_id: GO5663
+  selection_process: Closed Non-Competitive
+  purpose: Funding of activities to support cancer patients through prevention and
+    management
+  approval_date: '2019-03-25'
+  publish_date: '2019-06-11'
+  start_date: '2019-06-01'
+  end_date: '2022-06-30'
+  value: 937200.0
+  variation_value: 624069.18
+  recipient_name: Bloomhill Cancer Care Ltd
+  recipient_abn: '20178311981'
+  recipient_suburb: BUDERIM
+  recipient_postcode: '4556'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1561269.1800000002
+revisions:
+- ga_version_id: GA45081-V1
+  ga_id: GA45081
+  publish_date: '2022-08-15'
+  value: 468600.0
+  reason: Increase in funding
+- ga_version_id: GA45081-V2
+  ga_id: GA45081
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA45081-V3
+  ga_id: GA45081
+  publish_date: '2023-07-31'
+  value: 17969.18
+  reason: Increase in funding
+- ga_version_id: GA45081-V4
+  ga_id: GA45081
+  publish_date: '2024-05-23'
+  value: 137500.0
+  reason: Increase in funding
+- ga_version_id: GA45081-V5
+  ga_id: GA45081
+  publish_date: '2024-09-20'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,63 @@
+award:
+  ga_id: GA2242
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Deep reinforcement learning for discovering and visualising biomarkers
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop novel methods for discovering and visualising
+    optimal bio-markers from chest computed tomography images based on extensions
+    of recently developed deep reinforcement learning techniques. The extensions proposed
+    in this project will advance medical image analysis by allowing an efficient analysis
+    of large dimensionality inputs in their original high resolution. In addition,
+    this project will be the first approach capable of discovering previously unknown
+    biomarkers associated with important clinical outcomes. The project will validate
+    the approach on a real-world case study data set concerning the prediction of
+    five-year survival of chronic disease.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 387884.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA2242-V1
+  ga_id: GA2242
+  publish_date: '2019-07-16'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2242-V2
+  ga_id: GA2242
+  publish_date: '2020-09-15'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2242-V3
+  ga_id: GA2242
+  publish_date: '2021-06-29'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2242-V4
+  ga_id: GA2242
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2242-V5
+  ga_id: GA2242
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2242-V6
+  ga_id: GA2242
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant

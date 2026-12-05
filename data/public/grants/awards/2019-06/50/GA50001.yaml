@@ -1,0 +1,35 @@
+award:
+  ga_id: GA50001
+  uuid: null
+  agency: Department of Social Services
+  program: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  sub_program: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  approval_date: '2019-04-01'
+  publish_date: '2019-06-17'
+  start_date: '2019-06-14'
+  end_date: '2020-06-30'
+  value: 44000.0
+  variation_value: null
+  recipient_name: Hope Foundation Limited
+  recipient_abn: '11117886432'
+  recipient_suburb: MT GRAVATT
+  recipient_postcode: '4122'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA50001-V1
+  ga_id: GA50001
+  publish_date: '2020-10-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA50001-V2
+  ga_id: GA50001
+  publish_date: '2021-04-15'
+  value: null
+  reason: Change to End Date

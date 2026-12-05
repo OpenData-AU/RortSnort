@@ -1,0 +1,52 @@
+award:
+  ga_id: GA28685
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Graph symmetry and simple groups
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to use knowledge of finite simple groups to tackle problems
+    in graph symmetry. The symmetry of an object is encoded by a group, and this allows
+    tools from algebra to be used to study graphs. The main impact will be in areas
+    of pure mathematics such as graph theory and group theory by obtaining new classifications
+    and constructions. Expected outcomes include providing new constructions and classifications
+    of highly symmetric graphs, and an improved knowledge and understanding of local
+    symmetries for graphs of higher valencies so that they become as well understood
+    as the valency three case.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 240000.0
+  variation_value: null
+  recipient_name: The University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: NEDLANDS
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6009
+  total_value: null
+revisions:
+- ga_version_id: GA28685-V1
+  ga_id: GA28685
+  publish_date: '2020-04-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28685-V2
+  ga_id: GA28685
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28685-V3
+  ga_id: GA28685
+  publish_date: '2021-09-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28685-V4
+  ga_id: GA28685
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

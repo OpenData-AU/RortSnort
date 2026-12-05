@@ -1,0 +1,30 @@
+award:
+  ga_id: GA130539
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Family Violence Training and Pilot
+  sub_program: Family Violence Training and Pilot
+  category: Public Health Services
+  go_id: GO3910
+  selection_process: One-off/Ad hoc
+  purpose: Health Information Access & Counsel
+  approval_date: '2020-08-06'
+  publish_date: '2020-10-22'
+  start_date: '2020-10-16'
+  end_date: '2024-06-30'
+  value: 1958000.0
+  variation_value: 275000.0
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2233000.0
+revisions:
+- ga_version_id: GA130539-V1
+  ga_id: GA130539
+  publish_date: '2025-02-13'
+  value: 275000.0
+  reason: Change to End Date

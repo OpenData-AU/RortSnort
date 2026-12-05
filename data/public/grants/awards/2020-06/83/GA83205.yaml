@@ -1,0 +1,35 @@
+award:
+  ga_id: GA83205
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: IGA State & Territory Contributions
+  sub_program: IGA State & Territory Contributions
+  category: Rural Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Safeguard Australia's Animal and Plant Health Status
+  approval_date: '2020-04-17'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-05'
+  end_date: '2022-06-30'
+  value: 2100000.0
+  variation_value: null
+  recipient_name: Department of Agriculture and Fisheries
+  recipient_abn: '66934348189'
+  recipient_suburb: DUTTON PARK
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA83205-V1
+  ga_id: GA83205
+  publish_date: '2020-11-13'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA83205-V2
+  ga_id: GA83205
+  publish_date: '2022-01-06'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA76411
+  uuid: null
+  agency: Department of Defence
+  program: Centre for Defence Industry Capability Program
+  sub_program: Capability Improvement Grant
+  category: Defence
+  go_id: GO224
+  selection_process: Open Non-competitive
+  purpose: A Capability Improvement Grant was awarded to improve internal systems
+    and undertake skills and training.
+  approval_date: '2020-04-14'
+  publish_date: '2020-05-05'
+  start_date: '2020-04-16'
+  end_date: '2021-03-29'
+  value: 43341.0
+  variation_value: null
+  recipient_name: Silentium Defence Pty Ltd
+  recipient_abn: '24616397383'
+  recipient_suburb: Parafield
+  recipient_postcode: '5106'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA76411-V1
+  ga_id: GA76411
+  publish_date: '2020-05-12'
+  value: null
+  reason: Correction amount
+- ga_version_id: GA76411-V2
+  ga_id: GA76411
+  publish_date: '2020-05-29'
+  value: null
+  reason: Correction dates
+- ga_version_id: GA76411-V3
+  ga_id: GA76411
+  publish_date: '2020-05-29'
+  value: null
+  reason: Correction end date

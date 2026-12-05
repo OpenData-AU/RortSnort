@@ -1,0 +1,35 @@
+award:
+  ga_id: GA233384
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: MPS Minor Capital Grants
+  sub_program: Multi-Purpose Services (MPS) Minor Capital Grants
+  category: Aged Care
+  go_id: GO4856
+  selection_process: Targeted or Restricted Competitive
+  purpose: Multi-Purpose Services (MPS) Minor Capital Grants
+  approval_date: '2022-01-07'
+  publish_date: '2022-04-28'
+  start_date: '2022-04-27'
+  end_date: '2022-06-30'
+  value: 86400.0
+  variation_value: null
+  recipient_name: Western NSW Local Health District
+  recipient_abn: '50629556404'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA233384-V1
+  ga_id: GA233384
+  publish_date: '2022-06-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA233384-V2
+  ga_id: GA233384
+  publish_date: '2023-10-17'
+  value: null
+  reason: Change to End Date

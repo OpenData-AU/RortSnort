@@ -1,0 +1,35 @@
+award:
+  ga_id: GA336122
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-08-22'
+  publish_date: '2023-09-22'
+  start_date: '2023-09-14'
+  end_date: '2023-12-30'
+  value: 123445.49
+  variation_value: 16554.51
+  recipient_name: The Noel Family Trust and Rachel Noel Family Trust
+  recipient_abn: '91518923099'
+  recipient_suburb: NOBLE PARK
+  recipient_postcode: '3174'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 140000.0
+revisions:
+- ga_version_id: GA336122-V1
+  ga_id: GA336122
+  publish_date: '2024-02-09'
+  value: 16554.51
+  reason: Increase in funding
+- ga_version_id: GA336122-V2
+  ga_id: GA336122
+  publish_date: '2024-05-13'
+  value: null
+  reason: Change to End Date

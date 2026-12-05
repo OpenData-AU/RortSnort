@@ -1,0 +1,31 @@
+award:
+  ga_id: GA247109
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Murray-Darling Basin Healthy Rivers Program
+  sub_program: Murray-Darling Basin Healthy Rivers Program
+  category: Water Resources
+  go_id: GO5028
+  selection_process: Open Competitive
+  purpose: Fund community driven projects to improve the ecological health and condition
+    of rivers and wetlands in the Murray-Darling Basin.
+  approval_date: '2022-03-10'
+  publish_date: '2022-06-14'
+  start_date: '2022-06-10'
+  end_date: '2023-05-17'
+  value: 99250.0
+  variation_value: null
+  recipient_name: Goulburn Broken Catchment Management Authority
+  recipient_abn: '89184039725'
+  recipient_suburb: SHEPPARTON
+  recipient_postcode: '3630'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA247109-V1
+  ga_id: GA247109
+  publish_date: '2023-10-16'
+  value: null
+  reason: Change to End Date

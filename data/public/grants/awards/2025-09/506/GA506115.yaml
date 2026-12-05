@@ -1,0 +1,37 @@
+award:
+  ga_id: GA506115
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2025-26 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO7108
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2025-09-09'
+  publish_date: '2025-09-16'
+  start_date: '2025-09-09'
+  end_date: '2027-06-30'
+  value: 50000.0
+  variation_value: 100000.0
+  recipient_name: THE TRUSTEE FOR THE BUZZA FAMILY TRUST
+  recipient_abn: '85759687354'
+  recipient_suburb: City Beach
+  recipient_postcode: '6015'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6015
+  total_value: 150000.0
+revisions:
+- ga_version_id: GA506115-V1
+  ga_id: GA506115
+  publish_date: '2026-02-27'
+  value: 50000.0
+  reason: Extension of grant agreement term
+- ga_version_id: GA506115-V2
+  ga_id: GA506115
+  publish_date: '2026-05-01'
+  value: 50000.0
+  reason: Would exceed Tier 2 grant limit

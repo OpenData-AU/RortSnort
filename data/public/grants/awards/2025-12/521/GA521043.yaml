@@ -1,0 +1,39 @@
+award:
+  ga_id: GA521043
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Boosting Algorithm Performance with Imperfect Advice
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7575
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a suite of new methods to design algorithms
+    that perform best with AI-derived advice, even when imperfect. Recent advances
+    in AI show its power and compel its application. This project is a significant
+    and timely contribution to knowledge, with principled methods of integrating AI
+    into algorithms, without sacrificing safety or robustness. Expected outcomes include
+    practical algorithms with provable guarantees that leverage advice to achieve
+    better solution quality and memory utilisation, especially when data is streamed.
+    These new algorithms will provide significant benefits in effectiveness and efficiency
+    gains, and robustness guarantees, for real-world problems arising in transport,
+    energy, and cybersecurity.
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-09'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 646671.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA521043-V1
+  ga_id: GA521043
+  publish_date: '2026-09-07'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA233302
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-28'
+  start_date: '2022-04-21'
+  end_date: '2022-06-30'
+  value: 32720.0
+  variation_value: 960.0
+  recipient_name: Mercy Community Services North Queensland Limited
+  recipient_abn: '80154512026'
+  recipient_suburb: AITKENVALE
+  recipient_postcode: '4814'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33680.0
+revisions:
+- ga_version_id: GA233302-V1
+  ga_id: GA233302
+  publish_date: '2022-08-05'
+  value: 960.0
+  reason: Increase in funding
+- ga_version_id: GA233302-V2
+  ga_id: GA233302
+  publish_date: '2023-01-20'
+  value: null
+  reason: Change to End Date

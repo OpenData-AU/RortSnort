@@ -1,0 +1,31 @@
+award:
+  ga_id: GA478415
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-17'
+  publish_date: '2025-06-20'
+  start_date: '2025-06-20'
+  end_date: '2026-11-30'
+  value: 2527049.85
+  variation_value: 416000.0
+  recipient_name: Kelly Club Australia Proprietary Limited
+  recipient_abn: '64178571816'
+  recipient_suburb: Brunswick West
+  recipient_postcode: '3055'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2943049.85
+revisions:
+- ga_version_id: GA478415-V1
+  ga_id: GA478415
+  publish_date: '2026-05-19'
+  value: 416000.0
+  reason: Updates to Maximum Cap values

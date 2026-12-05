@@ -1,0 +1,37 @@
+award:
+  ga_id: GA272866
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Residential AC - AN-ACC Transition Fund
+  sub_program: Residential AC Services and Sustainability Final Agreement for AN ACC
+    Transition Fund
+  category: Aged Care
+  go_id: GO5670
+  selection_process: Demand Driven
+  purpose: Residential AC Services and Sustainability Final Agreement for AN ACC Transition
+    Fund
+  approval_date: '2022-09-16'
+  publish_date: '2022-11-10'
+  start_date: '2022-11-08'
+  end_date: '2024-09-30'
+  value: 167654.0
+  variation_value: -31072.62
+  recipient_name: Shire of Wanneroo Aged Persons' Homes Trust (Inc.)
+  recipient_abn: '85599875887'
+  recipient_suburb: KINGSLEY
+  recipient_postcode: '6062'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 136581.38
+revisions:
+- ga_version_id: GA272866-V1
+  ga_id: GA272866
+  publish_date: '2023-06-30'
+  value: 6428.95
+  reason: Increase in funding
+- ga_version_id: GA272866-V2
+  ga_id: GA272866
+  publish_date: '2025-01-23'
+  value: -37501.57
+  reason: Decrease in funding

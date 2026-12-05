@@ -1,0 +1,36 @@
+award:
+  ga_id: GA521966
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-12'
+  start_date: '2025-12-09'
+  end_date: '2026-11-30'
+  value: 10399878.72
+  variation_value: 106000.0
+  recipient_name: Queensland Police-Citizens Youth Welfare Association
+  recipient_abn: '58009666193'
+  recipient_suburb: Milton
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10505878.72
+revisions:
+- ga_version_id: GA521966-V1
+  ga_id: GA521966
+  publish_date: '2026-07-29'
+  value: 44000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA521966-V2
+  ga_id: GA521966
+  publish_date: '2026-08-17'
+  value: 62000.0
+  reason: Variation to add service

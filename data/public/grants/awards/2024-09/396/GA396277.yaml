@@ -1,0 +1,31 @@
+award:
+  ga_id: GA396277
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Ntnl Cancer Patient Support Prog
+  sub_program: National Cancer Patient Support Program
+  category: Cancer
+  go_id: GO6736
+  selection_process: Open Competitive
+  purpose: Administered funding to support grant agreements to deliver the National
+    Cancer Patient Support Program.
+  approval_date: '2024-07-05'
+  publish_date: '2024-09-16'
+  start_date: '2024-09-03'
+  end_date: '2026-06-30'
+  value: 544500.0
+  variation_value: null
+  recipient_name: Deakin University
+  recipient_abn: '56721584203'
+  recipient_suburb: GEELONG
+  recipient_postcode: '3220'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA396277-V1
+  ga_id: GA396277
+  publish_date: '2026-03-03'
+  value: null
+  reason: Change to End Date

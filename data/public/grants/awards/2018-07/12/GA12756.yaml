@@ -1,0 +1,63 @@
+award:
+  ga_id: GA12756
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 84085.98
+  variation_value: 232926.14
+  recipient_name: Central Queensland Hospital and Health Service
+  recipient_abn: '76874184685'
+  recipient_suburb: ROCKHAMPTON
+  recipient_postcode: '4700'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 317012.12
+revisions:
+- ga_version_id: GA12756-V1
+  ga_id: GA12756
+  publish_date: '2019-03-29'
+  value: 1261.3
+  reason: Increase in funding
+- ga_version_id: GA12756-V2
+  ga_id: GA12756
+  publish_date: '2020-08-26'
+  value: 89314.41
+  reason: Change to End Date
+- ga_version_id: GA12756-V3
+  ga_id: GA12756
+  publish_date: '2022-04-13'
+  value: 45381.5
+  reason: Increase in funding
+- ga_version_id: GA12756-V4
+  ga_id: GA12756
+  publish_date: '2022-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12756-V5
+  ga_id: GA12756
+  publish_date: '2023-03-23'
+  value: 47650.58
+  reason: Increase in funding
+- ga_version_id: GA12756-V6
+  ga_id: GA12756
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12756-V7
+  ga_id: GA12756
+  publish_date: '2024-09-11'
+  value: 49318.35
+  reason: Change to End Date

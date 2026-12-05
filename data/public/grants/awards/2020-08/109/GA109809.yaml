@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109809
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 192640.0
+  variation_value: 96320.0
+  recipient_name: NCN Health
+  recipient_abn: '24620742736'
+  recipient_suburb: NUMURKAH
+  recipient_postcode: '3636'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 288960.0
+revisions:
+- ga_version_id: GA109809-V1
+  ga_id: GA109809
+  publish_date: '2021-02-11'
+  value: 96320.0
+  reason: Increase in funding
+- ga_version_id: GA109809-V2
+  ga_id: GA109809
+  publish_date: '2021-03-09'
+  value: null
+  reason: Change to End Date

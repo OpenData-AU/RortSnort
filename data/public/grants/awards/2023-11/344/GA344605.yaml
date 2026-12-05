@@ -1,0 +1,35 @@
+award:
+  ga_id: GA344605
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Eating Disorders
+  sub_program: Eating Disorders
+  category: Mental Health
+  go_id: GO6486
+  selection_process: Closed Non-Competitive
+  purpose: Eating Disorders
+  approval_date: '2023-10-30'
+  publish_date: '2023-11-16'
+  start_date: '2023-11-13'
+  end_date: '2024-12-31'
+  value: 6820000.0
+  variation_value: null
+  recipient_name: The Embrace Collective Ltd
+  recipient_abn: '65640902843'
+  recipient_suburb: GLENSIDE
+  recipient_postcode: '5065'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA344605-V1
+  ga_id: GA344605
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA344605-V2
+  ga_id: GA344605
+  publish_date: '2025-01-21'
+  value: null
+  reason: Change to End Date

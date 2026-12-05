@@ -1,0 +1,37 @@
+award:
+  ga_id: GA287558
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Enhancing Remnant Vegetation Pilot Round 1
+  sub_program: Enhancing Remnant Vegetation Pilot
+  category: Farming
+  go_id: GO5111
+  selection_process: Targeted or Restricted Competitive
+  purpose: The objective of the ERV Pilot is to increase the levels of information,
+    knowledge and experience on the use of market mechanisms to increase on-farm biodiversity
+    stewardship.
+  approval_date: '2022-08-16'
+  publish_date: '2023-03-07'
+  start_date: '2022-11-15'
+  end_date: '2031-07-31'
+  value: 148892.7
+  variation_value: 0.0
+  recipient_name: J.M Milbank & J Milbank
+  recipient_abn: '74629162538'
+  recipient_suburb: CALAVOS
+  recipient_postcode: '4670'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 148892.7
+revisions:
+- ga_version_id: GA287558-V1
+  ga_id: GA287558
+  publish_date: '2024-03-26'
+  value: -58773.0
+  reason: Decrease in funding
+- ga_version_id: GA287558-V2
+  ga_id: GA287558
+  publish_date: '2024-08-19'
+  value: 58773.0
+  reason: Change to End Date

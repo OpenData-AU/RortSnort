@@ -1,0 +1,32 @@
+award:
+  ga_id: GA487035
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 85923.3
+  variation_value: 1883.66
+  recipient_name: Care Norfolk Inc.
+  recipient_abn: '17286499466'
+  recipient_suburb: NORFOLK ISLAND
+  recipient_postcode: '2899'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 87806.96
+revisions:
+- ga_version_id: GA487035-V1
+  ga_id: GA487035
+  publish_date: '2026-01-29'
+  value: 1883.66
+  reason: Increase in funding

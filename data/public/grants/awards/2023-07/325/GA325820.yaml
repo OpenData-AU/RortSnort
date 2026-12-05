@@ -1,0 +1,55 @@
+award:
+  ga_id: GA325820
+  uuid: null
+  agency: Department of Social Services
+  program: Financial Crisis and Material Aid - Emergency Relief
+  sub_program: Financial Crisis and Material Aid - Emergency Relief
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2022-09-14'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 207974.8
+  variation_value: 97555.72
+  recipient_name: Banyule Community Health Limited
+  recipient_abn: '87776964889'
+  recipient_suburb: HEIDELBERG WEST
+  recipient_postcode: '3081'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 305530.52
+revisions:
+- ga_version_id: GA325820-V1
+  ga_id: GA325820
+  publish_date: '2023-09-29'
+  value: 4575.45
+  reason: Increase in funding
+- ga_version_id: GA325820-V2
+  ga_id: GA325820
+  publish_date: '2023-11-17'
+  value: 15510.44
+  reason: Increase in funding
+- ga_version_id: GA325820-V3
+  ga_id: GA325820
+  publish_date: '2024-02-09'
+  value: 26569.4
+  reason: Increase in funding
+- ga_version_id: GA325820-V4
+  ga_id: GA325820
+  publish_date: '2024-06-27'
+  value: 8856.1
+  reason: Increase in funding
+- ga_version_id: GA325820-V5
+  ga_id: GA325820
+  publish_date: '2024-11-08'
+  value: 42044.33
+  reason: Increase in funding
+- ga_version_id: GA325820-V6
+  ga_id: GA325820
+  publish_date: '2025-07-08'
+  value: null
+  reason: Change to End Date

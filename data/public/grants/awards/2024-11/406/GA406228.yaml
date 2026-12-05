@@ -1,0 +1,73 @@
+award:
+  ga_id: GA406228
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Networks Operational and Flexible Funding
+  sub_program: Primary Health Networks Operational & Flexible Funding
+  category: Public Health Services
+  go_id: GO6901
+  selection_process: Closed Non-Competitive
+  purpose: Operational funding is for administration, governance, core functions,
+    stakeholder management, practice support, conducting needs assessments and population
+    health planning. Flexible funding addresses identified national and local priorities.
+  approval_date: '2015-07-01'
+  publish_date: '2024-11-22'
+  start_date: '2015-07-01'
+  end_date: '2021-10-31'
+  value: 42235736.24
+  variation_value: 133803104.22
+  recipient_name: Murray PHN Limited
+  recipient_abn: '92156423755'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 176038840.46
+revisions:
+- ga_version_id: GA406228-V1
+  ga_id: GA406228
+  publish_date: '2024-11-22'
+  value: 29510299.75
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406228-V2
+  ga_id: GA406228
+  publish_date: '2024-11-22'
+  value: 14773747.07
+  reason: Variation to add funding
+- ga_version_id: GA406228-V3
+  ga_id: GA406228
+  publish_date: '2024-11-22'
+  value: 14553747.07
+  reason: Variation to add funding
+- ga_version_id: GA406228-V4
+  ga_id: GA406228
+  publish_date: '2024-11-22'
+  value: -256203.2
+  reason: Variation to reduce
+- ga_version_id: GA406228-V5
+  ga_id: GA406228
+  publish_date: '2024-11-22'
+  value: 16077139.35
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406228-V6
+  ga_id: GA406228
+  publish_date: '2025-07-11'
+  value: 15348049.96
+  reason: Variation to add funding
+- ga_version_id: GA406228-V7
+  ga_id: GA406228
+  publish_date: '2025-08-05'
+  value: 43217417.22
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA406228-V8
+  ga_id: GA406228
+  publish_date: '2026-01-14'
+  value: 320406.97
+  reason: Increase in funding
+- ga_version_id: GA406228-V9
+  ga_id: GA406228
+  publish_date: '2026-06-18'
+  value: 258500.03
+  reason: Increase in funding

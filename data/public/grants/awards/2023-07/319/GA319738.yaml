@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319738
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: ACVVS Aged Care Volunteer Visitor Scheme
+  sub_program: ACVVS Aged Care Volunteer Visitor Scheme
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 1015510.98
+  variation_value: 17593.99
+  recipient_name: People Who Care (Inc.)
+  recipient_abn: '49795985744'
+  recipient_suburb: GUILDFORD
+  recipient_postcode: '6055'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1033104.97
+revisions:
+- ga_version_id: GA319738-V1
+  ga_id: GA319738
+  publish_date: '2024-10-31'
+  value: 5990.64
+  reason: Increase in funding
+- ga_version_id: GA319738-V2
+  ga_id: GA319738
+  publish_date: '2025-10-02'
+  value: 11603.35
+  reason: Increase in funding

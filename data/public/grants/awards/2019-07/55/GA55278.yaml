@@ -1,0 +1,50 @@
+award:
+  ga_id: GA55278
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 72307.93
+  variation_value: 228234.11
+  recipient_name: Alfred Health
+  recipient_abn: '27318956319'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 300542.04
+revisions:
+- ga_version_id: GA55278-V1
+  ga_id: GA55278
+  publish_date: '2019-11-18'
+  value: 1084.62
+  reason: Increase in funding
+- ga_version_id: GA55278-V2
+  ga_id: GA55278
+  publish_date: '2020-04-20'
+  value: 150253.27
+  reason: Increase in funding
+- ga_version_id: GA55278-V3
+  ga_id: GA55278
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55278-V4
+  ga_id: GA55278
+  publish_date: '2022-04-11'
+  value: 76896.22
+  reason: Increase in funding
+- ga_version_id: GA55278-V5
+  ga_id: GA55278
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date

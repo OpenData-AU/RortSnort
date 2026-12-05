@@ -1,0 +1,44 @@
+award:
+  ga_id: GA138638
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Scalable and Deep Anomaly Detection from Big Data with Similarity Hashing
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3074
+  selection_process: Targeted or Restricted Competitive
+  purpose: Anomaly detection, aiming to identify anomalous but insightful patterns
+    in data mining, is an important big data analytics technique. The nature of big
+    data requires a detection method that can handle fast-evolving data of diverse
+    types. However, existing methods suffer from either high computational cost or
+    low detection performance. This project aims to develop a detection framework
+    to advance detection performance and efficiency, based on a novel deep learning
+    model called deep isolation forest which is different from the traditional artificial
+    neural network based models. The outcome will bring huge benefits to various applications
+    such as real-time predictive maintenance in smart manufacturing, and intrusion
+    detection in cybersecurity.
+  approval_date: '2020-11-24'
+  publish_date: '2020-11-25'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 387141.0
+  variation_value: null
+  recipient_name: Macquarie University
+  recipient_abn: '90952801237'
+  recipient_suburb: MACQUARIE UNIVERSITY
+  recipient_postcode: '2109'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2109
+  total_value: null
+revisions:
+- ga_version_id: GA138638-V1
+  ga_id: GA138638
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138638-V2
+  ga_id: GA138638
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

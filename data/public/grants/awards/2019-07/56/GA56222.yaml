@@ -1,0 +1,30 @@
+award:
+  ga_id: GA56222
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Continuity of Support
+  sub_program: Continuity of Support
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Continuity of Support
+  approval_date: '2019-03-20'
+  publish_date: '2019-07-18'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 6402291.42
+  variation_value: 602266.0
+  recipient_name: HNECC Limited
+  recipient_abn: '51604341362'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7004557.42
+revisions:
+- ga_version_id: GA56222-V1
+  ga_id: GA56222
+  publish_date: '2020-11-09'
+  value: 602266.0
+  reason: Increase in funding

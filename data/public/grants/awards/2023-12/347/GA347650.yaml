@@ -1,0 +1,38 @@
+award:
+  ga_id: GA347650
+  uuid: null
+  agency: Department of Foreign Affairs and Trade
+  program: Feasibility Study on Australia-Germany Trade and Investment in Hydrogen
+    produced from Renewables
+  sub_program: Australia-Germany Hydrogen from Renewable Energy Supply Chain Feasibility
+    Study
+  category: Climate Change
+  go_id: GO3907
+  selection_process: Open Competitive
+  purpose: To undertake the feasibility study with Germany’s Acatech and BDI, including
+    industry and researchers from both countries.
+  approval_date: '2020-11-16'
+  publish_date: '2023-12-06'
+  start_date: '2020-11-16'
+  end_date: '2023-06-30'
+  value: 363000.0
+  variation_value: 234300.0
+  recipient_name: University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: Kensington
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2052
+  total_value: 597300.0
+revisions:
+- ga_version_id: GA347650-V1
+  ga_id: GA347650
+  publish_date: '2023-12-12'
+  value: 234300.0
+  reason: Increase in grant funding
+- ga_version_id: GA347650-V2
+  ga_id: GA347650
+  publish_date: '2023-12-12'
+  value: null
+  reason: No cost extension

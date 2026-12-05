@@ -1,0 +1,37 @@
+award:
+  ga_id: GA508223
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO7242
+  selection_process: Open Competitive
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2030-09-30'
+  value: 278520.0
+  variation_value: 15221.12
+  recipient_name: Georges River Life Care Limited
+  recipient_abn: '41293074701'
+  recipient_suburb: PEAKHURST
+  recipient_postcode: '2210'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 293741.12
+revisions:
+- ga_version_id: GA508223-V1
+  ga_id: GA508223
+  publish_date: '2026-05-01'
+  value: 8355.6
+  reason: Increase in funding
+- ga_version_id: GA508223-V2
+  ga_id: GA508223
+  publish_date: '2026-09-25'
+  value: 6865.52
+  reason: Increase in funding

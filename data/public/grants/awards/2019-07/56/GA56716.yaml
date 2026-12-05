@@ -1,0 +1,38 @@
+award:
+  ga_id: GA56716
+  uuid: null
+  agency: Department of Foreign Affairs and Trade
+  program: Australia now Program
+  sub_program: Young Entrepreneurs and Leaders Speaker Series
+  category: Public Diplomacy
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: This grant will support the delivery of the Young Entrepreneurs and Leaders
+    Speaker Series proposed and curated by the Grante, the Social Good Outpost. The
+    Speaker Series will explore the themes of entrepreneurship, start-ups, leadership,
+    youth empowerment and gender equality.
+  approval_date: '2019-06-17'
+  publish_date: '2019-07-30'
+  start_date: '2019-06-18'
+  end_date: '2020-12-30'
+  value: 123200.0
+  variation_value: 22001.0
+  recipient_name: Social Good Outpost
+  recipient_abn: '88633779450'
+  recipient_suburb: Anstead
+  recipient_postcode: '4070'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 145201.0
+revisions:
+- ga_version_id: GA56716-V1
+  ga_id: GA56716
+  publish_date: '2020-05-12'
+  value: 22000.0
+  reason: Increase grant value and extend end date
+- ga_version_id: GA56716-V2
+  ga_id: GA56716
+  publish_date: '2021-12-20'
+  value: 1.0
+  reason: Performance interrupted due to COVID

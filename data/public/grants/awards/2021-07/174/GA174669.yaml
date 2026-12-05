@@ -1,0 +1,40 @@
+award:
+  ga_id: GA174669
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-06-02'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2021-09-30'
+  value: 1304370.06
+  variation_value: 28442.85
+  recipient_name: The Multiple Sclerosis Society of Western Australia (Incorporated)
+  recipient_abn: '75638080972'
+  recipient_suburb: WILSON
+  recipient_postcode: '6107'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1332812.9100000001
+revisions:
+- ga_version_id: GA174669-V1
+  ga_id: GA174669
+  publish_date: '2021-08-11'
+  value: 13942.39
+  reason: Increase in funding
+- ga_version_id: GA174669-V2
+  ga_id: GA174669
+  publish_date: '2022-03-24'
+  value: 14500.46
+  reason: Increase in funding
+- ga_version_id: GA174669-V3
+  ga_id: GA174669
+  publish_date: '2022-04-04'
+  value: null
+  reason: Change to End Date

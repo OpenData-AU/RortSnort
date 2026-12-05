@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109400
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 62080.0
+  variation_value: 33280.0
+  recipient_name: The Juliana Village Association Ltd
+  recipient_abn: '90001036915'
+  recipient_suburb: MIRANDA
+  recipient_postcode: '2228'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 95360.0
+revisions:
+- ga_version_id: GA109400-V1
+  ga_id: GA109400
+  publish_date: '2021-02-26'
+  value: 33280.0
+  reason: Increase in funding
+- ga_version_id: GA109400-V2
+  ga_id: GA109400
+  publish_date: '2021-03-15'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA11688
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre-based Respite / Respite Homes
+  sub_program: Centre-based Respite / Respite Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Respite care provided in a home-like environment in the community. This
+    service type is for overnight respite stays.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 11640.37
+  variation_value: -8730.28
+  recipient_name: Fraser Coast Family Networks Inc
+  recipient_abn: '55359296001'
+  recipient_suburb: MARYBOROUGH
+  recipient_postcode: '4650'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2910.09
+revisions:
+- ga_version_id: GA11688-V1
+  ga_id: GA11688
+  publish_date: '2018-09-18'
+  value: -8730.28
+  reason: Decrease in funding
+- ga_version_id: GA11688-V2
+  ga_id: GA11688
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to End Date

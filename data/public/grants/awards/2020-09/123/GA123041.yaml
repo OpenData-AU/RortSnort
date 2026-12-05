@@ -1,0 +1,31 @@
+award:
+  ga_id: GA123041
+  uuid: null
+  agency: Organ and Tissue Authority
+  program: National Program
+  sub_program: Funding Agreement
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Funding to support the agreed national program to improve the opportunities
+    for transplantation through increased organ and tissue donation
+  approval_date: '2020-05-08'
+  publish_date: '2020-09-21'
+  start_date: '2020-09-21'
+  end_date: '2023-06-30'
+  value: 3373063.0
+  variation_value: 5000.0
+  recipient_name: Canberra Health Services
+  recipient_abn: '82049056234'
+  recipient_suburb: Weston Creek
+  recipient_postcode: '2611'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2611
+  total_value: 3378063.0
+revisions:
+- ga_version_id: GA123041-V1
+  ga_id: GA123041
+  publish_date: '2023-03-30'
+  value: 5000.0
+  reason: Additional funding  - conference travel

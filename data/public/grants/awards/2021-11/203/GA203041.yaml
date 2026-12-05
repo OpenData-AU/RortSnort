@@ -1,0 +1,37 @@
+award:
+  ga_id: GA203041
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The project will construct to lockup stage an upper-level multi-use
+    community hub
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To offer a space for people to meet and participate in community life.
+  approval_date: '2021-10-20'
+  publish_date: '2021-11-24'
+  start_date: '2021-11-09'
+  end_date: '2023-07-03'
+  value: 660000.0
+  variation_value: null
+  recipient_name: Houghton Inglewood and Hermitage Soldiers Memorial Park Incorporated
+  recipient_abn: '82417033148'
+  recipient_suburb: Houghton
+  recipient_postcode: '5131'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5131
+  total_value: null
+revisions:
+- ga_version_id: GA203041-V1
+  ga_id: GA203041
+  publish_date: '2023-08-30'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA203041-V2
+  ga_id: GA203041
+  publish_date: '2025-11-13'
+  value: null
+  reason: Extent grant end date and update activity.

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA476069
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-04'
+  publish_date: '2025-06-10'
+  start_date: '2025-06-10'
+  end_date: '2026-11-30'
+  value: 490000.0
+  variation_value: 51071.92
+  recipient_name: Chipmunks in the Forest
+  recipient_abn: '51619414738'
+  recipient_suburb: Ambarvale
+  recipient_postcode: '2560'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 541071.92
+revisions:
+- ga_version_id: GA476069-V1
+  ga_id: GA476069
+  publish_date: '2026-02-03'
+  value: 51071.92
+  reason: Updates to Maximum Cap values

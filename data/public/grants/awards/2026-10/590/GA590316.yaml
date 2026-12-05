@@ -1,0 +1,31 @@
+award:
+  ga_id: GA590316
+  uuid: null
+  agency: Department of Education
+  program: Sponsorship of the Young Australian of the Year
+  sub_program: Sponsorship of Young Australian of the Year
+  category: Primary and Secondary Schools
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Co-sponsorship of the Young Australian of the Year award.
+  approval_date: '2022-02-16'
+  publish_date: '2026-10-21'
+  start_date: '2025-01-22'
+  end_date: '2028-01-31'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: National Australia Day Council Limited
+  recipient_abn: '76050300626'
+  recipient_suburb: PARKES
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590316-V1
+  ga_id: GA590316
+  publish_date: '2026-10-21'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Variation with zero dollars. Superseded
+    GA ID GA256815.

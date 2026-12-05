@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319582
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO6775
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2023-03-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 2227740.9
+  variation_value: -349015.7
+  recipient_name: Wellington Aboriginal Corporation Health Service
+  recipient_abn: '21471474869'
+  recipient_suburb: WELLINGTON
+  recipient_postcode: '2820'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1878725.2
+revisions:
+- ga_version_id: GA319582-V1
+  ga_id: GA319582
+  publish_date: '2024-03-28'
+  value: -349015.7
+  reason: Decrease in funding
+- ga_version_id: GA319582-V2
+  ga_id: GA319582
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date

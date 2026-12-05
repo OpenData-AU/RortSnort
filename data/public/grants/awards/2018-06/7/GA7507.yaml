@@ -1,0 +1,33 @@
+award:
+  ga_id: GA7507
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 2559.23
+  variation_value: 527.22
+  recipient_name: Goulburn Valley Health
+  recipient_abn: '69541423898'
+  recipient_suburb: SHEPPARTON
+  recipient_postcode: '3630'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3086.45
+revisions:
+- ga_version_id: GA7507-V1
+  ga_id: GA7507
+  publish_date: '2020-08-26'
+  value: 527.22
+  reason: Change to End Date

@@ -1,0 +1,53 @@
+award:
+  ga_id: GA256809
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-04-29'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-07-31'
+  value: 37541.7
+  variation_value: 447307.19
+  recipient_name: Access Health and Community
+  recipient_abn: '82136672681'
+  recipient_suburb: DONCASTER
+  recipient_postcode: '3109'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 484848.89
+revisions:
+- ga_version_id: GA256809-V1
+  ga_id: GA256809
+  publish_date: '2023-01-06'
+  value: 3840.19
+  reason: Increase in funding
+- ga_version_id: GA256809-V2
+  ga_id: GA256809
+  publish_date: '2023-06-13'
+  value: 47483.21
+  reason: Increase in funding
+- ga_version_id: GA256809-V3
+  ga_id: GA256809
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256809-V4
+  ga_id: GA256809
+  publish_date: '2023-10-03'
+  value: 165591.96
+  reason: Increase in funding
+- ga_version_id: GA256809-V5
+  ga_id: GA256809
+  publish_date: '2024-05-16'
+  value: 230391.83
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483569
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 3132289.07
+  variation_value: 113522.13
+  recipient_name: Melville Cares (Inc)
+  recipient_abn: '35141024152'
+  recipient_suburb: PALMYRA
+  recipient_postcode: '6157'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3245811.1999999997
+revisions:
+- ga_version_id: GA483569-V1
+  ga_id: GA483569
+  publish_date: '2026-02-04'
+  value: 68667.69
+  reason: Increase in funding
+- ga_version_id: GA483569-V2
+  ga_id: GA483569
+  publish_date: '2026-11-27'
+  value: 44854.44
+  reason: Increase in funding

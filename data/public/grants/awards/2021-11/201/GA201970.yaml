@@ -1,0 +1,40 @@
+award:
+  ga_id: GA201970
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-15'
+  start_date: '2021-11-12'
+  end_date: '2022-12-31'
+  value: 156696.78
+  variation_value: 2859.88
+  recipient_name: Coffs Harbour Support Services Ltd
+  recipient_abn: '29128340033'
+  recipient_suburb: COFFS HARBOUR
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 159556.66
+revisions:
+- ga_version_id: GA201970-V1
+  ga_id: GA201970
+  publish_date: '2022-08-11'
+  value: 2859.88
+  reason: Increase in funding
+- ga_version_id: GA201970-V2
+  ga_id: GA201970
+  publish_date: '2022-10-28'
+  value: 131275.63
+  reason: Increase in funding
+- ga_version_id: GA201970-V3
+  ga_id: GA201970
+  publish_date: '2022-12-21'
+  value: -131275.63
+  reason: Decrease in funding

@@ -1,0 +1,44 @@
+award:
+  ga_id: GA351005
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Efficient and effective methods for classifying massive time series
+    data
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to transform the theory and practice of time series classification.
+    The current state of the art cannot handle the massive numbers of time series
+    that describe many critical problems facing humanity, such as disease transmission
+    and climate change. This project seeks to develop methods that can analyse dynamic
+    processes at global scale, delivering the most accurate classifiers feasible within
+    a given computational budget. Expected outcomes of this project include efficient,
+    effective and broadly applicable time series classification technologies. This
+    should provide significant benefits to myriad sectors, transforming data science
+    for time series problems and supporting innovation in industry, commerce and government.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 519930.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA351005-V1
+  ga_id: GA351005
+  publish_date: '2025-03-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA351005-V2
+  ga_id: GA351005
+  publish_date: '2025-05-06'
+  value: null
+  reason: Variation to Grant

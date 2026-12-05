@@ -1,0 +1,50 @@
+award:
+  ga_id: GA202513
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-19'
+  start_date: '2021-11-18'
+  end_date: '2022-12-31'
+  value: 281186.59
+  variation_value: 244699.82
+  recipient_name: SBcare Incorporated
+  recipient_abn: '15447329196'
+  recipient_suburb: KINGAROY
+  recipient_postcode: '4610'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 525886.41
+revisions:
+- ga_version_id: GA202513-V1
+  ga_id: GA202513
+  publish_date: '2022-08-15'
+  value: 4618.61
+  reason: Increase in funding
+- ga_version_id: GA202513-V2
+  ga_id: GA202513
+  publish_date: '2022-10-19'
+  value: 234373.57
+  reason: Increase in funding
+- ga_version_id: GA202513-V3
+  ga_id: GA202513
+  publish_date: '2022-10-28'
+  value: -46.53
+  reason: Decrease in funding
+- ga_version_id: GA202513-V4
+  ga_id: GA202513
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202513-V5
+  ga_id: GA202513
+  publish_date: '2023-07-31'
+  value: 5754.17
+  reason: Increase in funding

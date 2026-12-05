@@ -1,0 +1,68 @@
+award:
+  ga_id: GA15540
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 89878.64
+  variation_value: 110140.25
+  recipient_name: Community Centre Serbia and Montenegro SA Incorporated
+  recipient_abn: '46737052933'
+  recipient_suburb: CROYDON PARK
+  recipient_postcode: '5008'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 200018.89
+revisions:
+- ga_version_id: GA15540-V1
+  ga_id: GA15540
+  publish_date: '2019-02-26'
+  value: 1348.18
+  reason: Increase in funding
+- ga_version_id: GA15540-V2
+  ga_id: GA15540
+  publish_date: '2019-04-18'
+  value: -1348.18
+  reason: Decrease in funding
+- ga_version_id: GA15540-V3
+  ga_id: GA15540
+  publish_date: '2019-05-13'
+  value: 1348.18
+  reason: Increase in funding
+- ga_version_id: GA15540-V4
+  ga_id: GA15540
+  publish_date: '2020-08-26'
+  value: 95467.21
+  reason: Change to End Date
+- ga_version_id: GA15540-V5
+  ga_id: GA15540
+  publish_date: '2020-10-23'
+  value: 947.58
+  reason: Increase in funding
+- ga_version_id: GA15540-V6
+  ga_id: GA15540
+  publish_date: '2022-03-18'
+  value: 49469.6
+  reason: Increase in funding
+- ga_version_id: GA15540-V7
+  ga_id: GA15540
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15540-V8
+  ga_id: GA15540
+  publish_date: '2022-10-28'
+  value: -37092.32
+  reason: Decrease in funding

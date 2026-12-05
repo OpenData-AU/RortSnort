@@ -1,0 +1,38 @@
+award:
+  ga_id: GA356341
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Automated infection diagnostics for safe and healthy communities
+  category: Industry Innovation
+  go_id: GO6252
+  selection_process: Open Competitive
+  purpose: Grant funding will support the swift and precise detection of infection
+    in symptomatic and asymptomatic individuals, which is critical in higher-risk
+    settings such as aged and health care, maritime industries, and defence scenarios.
+    This initiative aims to amplify Avicenas automated diagnostic/biosecurity platform.
+    Driven by novel biochemistry from UNSW/Biopoint, the new platform will be faster
+    than conventional gene-based tests, offering a highly (>99%) accurate and scalable
+    substitute for lab-based (PCR) diagnostics, with low running costs. Following
+    validation in a commercial aged care setting, the results will accelerate market
+    adoption and unlock fresh opportunities in a global $10 billion per annum market.
+  approval_date: '2024-01-10'
+  publish_date: '2024-02-14'
+  start_date: '2024-02-13'
+  end_date: '2026-08-07'
+  value: 3300000.0
+  variation_value: null
+  recipient_name: AVICENA SYSTEMS LTD
+  recipient_abn: '70643590078'
+  recipient_suburb: WEST PERTH
+  recipient_postcode: '6005'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6005
+  total_value: null
+revisions:
+- ga_version_id: GA356341-V1
+  ga_id: GA356341
+  publish_date: '2026-05-01'
+  value: null
+  reason: Extending end date

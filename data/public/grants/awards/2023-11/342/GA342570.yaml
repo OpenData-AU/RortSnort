@@ -1,0 +1,41 @@
+award:
+  ga_id: GA342570
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO5514
+  selection_process: Closed Non-Competitive
+  purpose: Non-establishment costs such as communications, branding and evaluation
+    to support implementation of the AMHCs and satellites.
+  approval_date: '2023-03-29'
+  publish_date: '2023-11-01'
+  start_date: '2023-06-30'
+  end_date: '2026-06-30'
+  value: 799168.99
+  variation_value: 1215780.07
+  recipient_name: Western Queensland Primary Care Collaborative Limited
+  recipient_abn: '86604686660'
+  recipient_suburb: WINTON
+  recipient_postcode: '4735'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2014949.06
+revisions:
+- ga_version_id: GA342570-V1
+  ga_id: GA342570
+  publish_date: '2024-05-20'
+  value: 21031.93
+  reason: Increase in funding
+- ga_version_id: GA342570-V2
+  ga_id: GA342570
+  publish_date: '2026-02-19'
+  value: 550000.0
+  reason: Increase in funding
+- ga_version_id: GA342570-V3
+  ga_id: GA342570
+  publish_date: '2026-07-02'
+  value: 644748.14
+  reason: Change to End Date

@@ -1,0 +1,39 @@
+award:
+  ga_id: GA411330
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Exploiting duality in quantum relative entropy optimisation
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop improved algorithmic and modelling approaches
+    for quantum relative entropy optimisation problems, which naturally arise in the
+    design and analysis of quantum systems.  This project expects to achieve this
+    by developing a deeper mathematical understanding of duality for these problems.
+    Expected outcomes include new algorithms for the design of quantum key distribution
+    protocols, as well as theory to characterise the modelling power and limitations
+    of quantum relative entropy optimisation. Possible benefits include the ability
+    to design and reliably characterise properties of larger quantum information processing
+    systems, as well as developing new application areas for this family of optimisation
+    problems.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 435000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA411330-V1
+  ga_id: GA411330
+  publish_date: '2026-04-28'
+  value: null
+  reason: Variation to Grant

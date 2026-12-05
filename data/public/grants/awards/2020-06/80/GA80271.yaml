@@ -1,0 +1,35 @@
+award:
+  ga_id: GA80271
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Service Improvement
+  sub_program: Alcohol and Other Drugs - Indigenous Service Improvement
+  category: Indigenous Health
+  go_id: GO3259
+  selection_process: Closed Non-Competitive
+  purpose: Indigenous Service Improvement
+  approval_date: '2020-03-25'
+  publish_date: '2020-06-02'
+  start_date: '2020-06-01'
+  end_date: '2021-06-30'
+  value: 412000.0
+  variation_value: 824000.0
+  recipient_name: Edith Cowan University
+  recipient_abn: '54361485361'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1236000.0
+revisions:
+- ga_version_id: GA80271-V1
+  ga_id: GA80271
+  publish_date: '2021-01-20'
+  value: 824000.0
+  reason: Increase in funding
+- ga_version_id: GA80271-V2
+  ga_id: GA80271
+  publish_date: '2021-02-11'
+  value: null
+  reason: Change to End Date

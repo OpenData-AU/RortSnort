@@ -1,0 +1,46 @@
+award:
+  ga_id: GA2144
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Understanding how RNA editing regulates RNA fate
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to address how RNA editing mediated by ADAR1 alters the
+    interactions of targeted RNA with the innate immune sensing system. ADAR1 editing
+    converts adenosine to inosine within double stranded RNA. It is known that this
+    is key to prevent activation of the innate immune sensor MDA5 by endogenous RNA.
+    However, we do not understand why edited RNA is tolerated and unedited RNA is
+    not. This project will generate new knowledge regarding the effect of editing
+    on how endogenous RNA is perceived by the innate immune system.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 467883.9
+  variation_value: null
+  recipient_name: Australian Catholic University
+  recipient_abn: '15050192660'
+  recipient_suburb: NORTH SYDNEY
+  recipient_postcode: '2060'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2060
+  total_value: null
+revisions:
+- ga_version_id: GA2144-V1
+  ga_id: GA2144
+  publish_date: '2021-07-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2144-V2
+  ga_id: GA2144
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2144-V3
+  ga_id: GA2144
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

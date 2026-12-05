@@ -1,0 +1,73 @@
+award:
+  ga_id: GA74223
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Modifications
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-04-20'
+  start_date: '2020-04-17'
+  end_date: '2022-06-30'
+  value: 670396.1
+  variation_value: 964703.48
+  recipient_name: Catholic Healthcare Limited
+  recipient_abn: '69064946318'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1635099.58
+revisions:
+- ga_version_id: GA74223-V1
+  ga_id: GA74223
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA74223-V2
+  ga_id: GA74223
+  publish_date: '2020-11-12'
+  value: 2147.87
+  reason: Increase in funding
+- ga_version_id: GA74223-V3
+  ga_id: GA74223
+  publish_date: '2022-05-04'
+  value: 232683.75
+  reason: Increase in funding
+- ga_version_id: GA74223-V4
+  ga_id: GA74223
+  publish_date: '2022-05-10'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA74223-V5
+  ga_id: GA74223
+  publish_date: '2022-05-17'
+  value: 232683.75
+  reason: Increase in funding
+- ga_version_id: GA74223-V6
+  ga_id: GA74223
+  publish_date: '2022-06-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA74223-V7
+  ga_id: GA74223
+  publish_date: '2023-04-05'
+  value: 244317.94
+  reason: Increase in funding
+- ga_version_id: GA74223-V8
+  ga_id: GA74223
+  publish_date: '2023-06-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA74223-V9
+  ga_id: GA74223
+  publish_date: '2024-05-17'
+  value: 252869.07
+  reason: Change to End Date

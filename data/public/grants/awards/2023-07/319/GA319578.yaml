@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319578
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO6775
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2023-03-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 3304164.6
+  variation_value: -796314.2
+  recipient_name: Yadu Health Aboriginal Corporation
+  recipient_abn: '92498922417'
+  recipient_suburb: CEDUNA
+  recipient_postcode: '5690'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2507850.4000000004
+revisions:
+- ga_version_id: GA319578-V1
+  ga_id: GA319578
+  publish_date: '2024-03-28'
+  value: -796314.2
+  reason: Decrease in funding
+- ga_version_id: GA319578-V2
+  ga_id: GA319578
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date

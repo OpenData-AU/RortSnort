@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486623
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 29262.84
+  variation_value: 1060.56
+  recipient_name: Italian Cultural Centre Incorporated
+  recipient_abn: '78656134908'
+  recipient_suburb: PARALOWIE
+  recipient_postcode: '5108'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 30323.4
+revisions:
+- ga_version_id: GA486623-V1
+  ga_id: GA486623
+  publish_date: '2026-02-04'
+  value: 641.51
+  reason: Increase in funding
+- ga_version_id: GA486623-V2
+  ga_id: GA486623
+  publish_date: '2026-11-27'
+  value: 419.05
+  reason: Increase in funding

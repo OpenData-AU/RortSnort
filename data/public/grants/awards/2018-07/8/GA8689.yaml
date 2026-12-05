@@ -1,0 +1,30 @@
+award:
+  ga_id: GA8689
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: SmartWard Study
+  sub_program: Dementia and Aged Care Services Fund (DACS)
+  category: Dementia
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Dementia and Aged Care Services Fund (DACS)
+  approval_date: '2018-06-15'
+  publish_date: '2018-07-04'
+  start_date: '2018-06-22'
+  end_date: '2020-06-30'
+  value: 7171180.5
+  variation_value: null
+  recipient_name: SmartWard Pty Ltd
+  recipient_abn: '58147390056'
+  recipient_suburb: BRUCE
+  recipient_postcode: '2617'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA8689-V1
+  ga_id: GA8689
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

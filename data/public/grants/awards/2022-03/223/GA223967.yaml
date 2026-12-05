@@ -1,0 +1,40 @@
+award:
+  ga_id: GA223967
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Aged Care Funding
+  sub_program: Primary Health Networks - Aged Care Funding
+  category: Health Promotion and Prevention Programs
+  go_id: GO5231
+  selection_process: Closed Non-Competitive
+  purpose: Primary Health Networks - Aged Care Funding
+  approval_date: '2021-10-21'
+  publish_date: '2022-03-28'
+  start_date: '2022-03-23'
+  end_date: '2024-06-30'
+  value: 1637572.55
+  variation_value: 1715799.3
+  recipient_name: North Queensland Primary Healthcare Network Limited
+  recipient_abn: '35605757640'
+  recipient_suburb: CAIRNS
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3353371.85
+revisions:
+- ga_version_id: GA223967-V1
+  ga_id: GA223967
+  publish_date: '2022-05-02'
+  value: 560848.03
+  reason: Increase in funding
+- ga_version_id: GA223967-V2
+  ga_id: GA223967
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA223967-V3
+  ga_id: GA223967
+  publish_date: '2025-06-26'
+  value: 1154951.27
+  reason: Change to End Date

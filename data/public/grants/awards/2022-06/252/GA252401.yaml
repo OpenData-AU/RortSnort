@@ -1,0 +1,50 @@
+award:
+  ga_id: GA252401
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Mainstream - AOD Treatment
+  sub_program: PHN AOD Transition Funding
+  category: Addiction and Substance Abuse
+  go_id: GO5364
+  selection_process: Closed Non-Competitive
+  purpose: PHN AOD Mainstream - AOD Treatment
+  approval_date: '2022-03-08'
+  publish_date: '2022-06-23'
+  start_date: '2022-06-20'
+  end_date: '2023-06-30'
+  value: 272102.73
+  variation_value: 642163.52
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: MASCOT
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 914266.25
+revisions:
+- ga_version_id: GA252401-V1
+  ga_id: GA252401
+  publish_date: '2023-12-13'
+  value: 155187.83
+  reason: Change to End Date
+- ga_version_id: GA252401-V2
+  ga_id: GA252401
+  publish_date: '2024-03-28'
+  value: 155187.82
+  reason: Increase in funding
+- ga_version_id: GA252401-V3
+  ga_id: GA252401
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA252401-V4
+  ga_id: GA252401
+  publish_date: '2025-06-18'
+  value: 163926.82
+  reason: Change to End Date
+- ga_version_id: GA252401-V5
+  ga_id: GA252401
+  publish_date: '2026-07-09'
+  value: 167861.05
+  reason: Change to End Date

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA31799
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parent Support Services
+  sub_program: Children and Parent Support Services
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides funding to early intervention and prevention services and resources
+    that are aimed at improving children?s development and wellbeing and supporting
+    the capacity of those in a parenting role.
+  approval_date: '2017-08-18'
+  publish_date: '2019-01-08'
+  start_date: '2019-01-02'
+  end_date: '2020-06-30'
+  value: 183814.73
+  variation_value: null
+  recipient_name: St Agnes' Care & Lifestyle
+  recipient_abn: '98002683703'
+  recipient_suburb: PORT MACQUARIE
+  recipient_postcode: '2444'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA31799-V1
+  ga_id: GA31799
+  publish_date: '2019-01-18'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA31799-V2
+  ga_id: GA31799
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA31799-V3
+  ga_id: GA31799
+  publish_date: '2020-11-10'
+  value: null
+  reason: Increase in funding

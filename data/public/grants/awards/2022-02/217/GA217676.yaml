@@ -1,0 +1,55 @@
+award:
+  ga_id: GA217676
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2022-02-14'
+  start_date: '2022-02-11'
+  end_date: '2022-12-31'
+  value: 327635.98
+  variation_value: 374275.62
+  recipient_name: Victorian Person Centred Services Limited
+  recipient_abn: '64762103425'
+  recipient_suburb: CARNEGIE
+  recipient_postcode: '3163'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 701911.6
+revisions:
+- ga_version_id: GA217676-V1
+  ga_id: GA217676
+  publish_date: '2022-03-31'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA217676-V2
+  ga_id: GA217676
+  publish_date: '2022-06-24'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA217676-V3
+  ga_id: GA217676
+  publish_date: '2022-08-31'
+  value: 6095.11
+  reason: Increase in funding
+- ga_version_id: GA217676-V4
+  ga_id: GA217676
+  publish_date: '2022-10-19'
+  value: 358699.15
+  reason: Increase in funding
+- ga_version_id: GA217676-V5
+  ga_id: GA217676
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA217676-V6
+  ga_id: GA217676
+  publish_date: '2023-07-31'
+  value: 9481.36
+  reason: Increase in funding

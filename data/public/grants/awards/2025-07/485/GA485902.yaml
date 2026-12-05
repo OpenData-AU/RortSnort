@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485902
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 177363.78
+  variation_value: 6428.13
+  recipient_name: Wee Waa Community Care Service Incorporated
+  recipient_abn: '50057876083'
+  recipient_suburb: WEE WAA
+  recipient_postcode: '2388'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 183791.91
+revisions:
+- ga_version_id: GA485902-V1
+  ga_id: GA485902
+  publish_date: '2026-02-04'
+  value: 3888.27
+  reason: Increase in funding
+- ga_version_id: GA485902-V2
+  ga_id: GA485902
+  publish_date: '2026-11-27'
+  value: 2539.86
+  reason: Increase in funding

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA494833
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-08'
+  publish_date: '2025-07-24'
+  start_date: '2025-07-15'
+  end_date: '2026-11-30'
+  value: 884645.56
+  variation_value: 288000.0
+  recipient_name: Children First Learning Centres Proprietary Limited
+  recipient_abn: '22813516776'
+  recipient_suburb: Ipswich
+  recipient_postcode: '4305'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1172645.56
+revisions:
+- ga_version_id: GA494833-V1
+  ga_id: GA494833
+  publish_date: '2026-08-25'
+  value: 288000.0
+  reason: Updates to Maximum Cap values

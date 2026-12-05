@@ -1,0 +1,47 @@
+award:
+  ga_id: GA117299
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Accelerating Commercialisation
+  sub_program: XBert CONNECT – AI Auditor and Process Automation
+  category: Business Development
+  go_id: GO110
+  selection_process: Open Competitive
+  purpose: XBert Pty Ltd has developed XBert, an innovative software product for SMEs,
+    bookkeepers and accountants. This product provides up–to–date visibility over
+    financial status, automation of manual process checks, AI auditing of cloud accounting
+    data and hourly business alerts to financial risks that can cause business collapse.
+    Accelerating Commercialisation support will be used to help XBert Pty Ltd commercialise
+    the XBert Beta into XBert CONNECT, achieving expansion of the unique AI process
+    flow model and XBert alert additions into specialist and enterprise lucrative
+    markets and industries.
+  approval_date: '2020-07-08'
+  publish_date: '2020-08-27'
+  start_date: '2020-08-25'
+  end_date: '2026-01-31'
+  value: 385000.0
+  variation_value: 275000.0
+  recipient_name: XBERT PTY LTD
+  recipient_abn: '26632237293'
+  recipient_suburb: COFFS HARBOUR
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2450
+  total_value: 660000.0
+revisions:
+- ga_version_id: GA117299-V1
+  ga_id: GA117299
+  publish_date: '2021-05-07'
+  value: null
+  reason: Increase in funding & EOT
+- ga_version_id: GA117299-V2
+  ga_id: GA117299
+  publish_date: '2021-07-29'
+  value: null
+  reason: EOT
+- ga_version_id: GA117299-V3
+  ga_id: GA117299
+  publish_date: '2021-08-03'
+  value: 275000.0
+  reason: Correct grant funding

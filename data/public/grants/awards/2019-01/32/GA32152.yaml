@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32152
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Network Members
+  sub_program: CVS Network Member
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Network Members
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 13750.0
+  variation_value: 75587.14
+  recipient_name: Melville Cares (Inc)
+  recipient_abn: '35141024152'
+  recipient_suburb: PALMYRA
+  recipient_postcode: '6157'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 89337.14
+revisions:
+- ga_version_id: GA32152-V1
+  ga_id: GA32152
+  publish_date: '2020-08-26'
+  value: 22000.0
+  reason: Increase in funding
+- ga_version_id: GA32152-V2
+  ga_id: GA32152
+  publish_date: '2021-04-12'
+  value: 27773.85
+  reason: Increase in funding
+- ga_version_id: GA32152-V3
+  ga_id: GA32152
+  publish_date: '2021-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32152-V4
+  ga_id: GA32152
+  publish_date: '2022-05-03'
+  value: 24860.0
+  reason: Increase in funding
+- ga_version_id: GA32152-V5
+  ga_id: GA32152
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32152-V6
+  ga_id: GA32152
+  publish_date: '2023-06-30'
+  value: 953.29
+  reason: Increase in funding

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA245391
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Mainstream - AOD Treatment
+  sub_program: PHN AOD Transition Funding
+  category: Addiction and Substance Abuse
+  go_id: GO5364
+  selection_process: Closed Non-Competitive
+  purpose: PHN AOD Mainstream - AOD Treatment
+  approval_date: '2022-03-08'
+  publish_date: '2022-06-09'
+  start_date: '2022-06-06'
+  end_date: '2023-06-30'
+  value: 1023283.1
+  variation_value: 2117160.55
+  recipient_name: Adelaide Primary Health Network Limited
+  recipient_abn: '18155472067'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3140443.65
+revisions:
+- ga_version_id: GA245391-V1
+  ga_id: GA245391
+  publish_date: '2023-12-13'
+  value: 511641.54
+  reason: Change to End Date
+- ga_version_id: GA245391-V2
+  ga_id: GA245391
+  publish_date: '2024-03-28'
+  value: 511641.55
+  reason: Increase in funding
+- ga_version_id: GA245391-V3
+  ga_id: GA245391
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA245391-V4
+  ga_id: GA245391
+  publish_date: '2025-06-18'
+  value: 540453.29
+  reason: Change to End Date
+- ga_version_id: GA245391-V5
+  ga_id: GA245391
+  publish_date: '2026-06-25'
+  value: 553424.17
+  reason: Change to End Date

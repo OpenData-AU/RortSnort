@@ -1,0 +1,44 @@
+award:
+  ga_id: GA281495
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Small Scalable Natural Language Models using Explicit Memory
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: Deep neural networks have had spectacular success in natural language processing,
+    seeing wide-spread deployment as part of automatic assistant devices in homes
+    and cars, and across many valuable industries including finance, medicine and
+    law. Fueling this success is the use of ever larger models, with exponentially
+    increasing training resources, accompanying hardware and energy demands. This
+    project aims to develop more compact models, based on the incorporation of an
+    explicit searchable memory, which will dramatically reduce model size, hardware
+    requirements and energy usage. This will make modern natural language processing
+    more accessible, while also providing greater flexibility, allowing for more adaptable
+    and portable technologies.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 480000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA281495-V1
+  ga_id: GA281495
+  publish_date: '2024-06-12'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281495-V2
+  ga_id: GA281495
+  publish_date: '2026-05-26'
+  value: null
+  reason: Variation to Grant

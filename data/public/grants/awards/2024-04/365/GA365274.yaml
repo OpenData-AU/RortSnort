@@ -1,0 +1,30 @@
+award:
+  ga_id: GA365274
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Women's Health Projects
+  sub_program: Women's Health Projects
+  category: Public Health Services
+  go_id: GO6370
+  selection_process: Open Competitive
+  purpose: Women's Health Projects
+  approval_date: '2023-12-20'
+  publish_date: '2024-04-29'
+  start_date: '2024-04-23'
+  end_date: '2026-06-30'
+  value: 280500.0
+  variation_value: 38940.0
+  recipient_name: Australian Coalition for Endometriosis Limited
+  recipient_abn: '94666988316'
+  recipient_suburb: EASTWOOD
+  recipient_postcode: '5063'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 319440.0
+revisions:
+- ga_version_id: GA365274-V1
+  ga_id: GA365274
+  publish_date: '2026-05-14'
+  value: 38940.0
+  reason: Change to End Date

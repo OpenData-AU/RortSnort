@@ -1,0 +1,42 @@
+award:
+  ga_id: GA318
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2017-12-01'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 965095.0
+  variation_value: 1542782.11
+  recipient_name: Minda Incorporated
+  recipient_abn: '37020000711'
+  recipient_suburb: NORTH BRIGHTON
+  recipient_postcode: '5048'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2507877.1100000003
+revisions:
+- ga_version_id: GA318-V1
+  ga_id: GA318
+  publish_date: '2018-03-02'
+  value: 114202.84
+  reason: GST
+- ga_version_id: GA318-V2
+  ga_id: GA318
+  publish_date: '2020-08-26'
+  value: 1368790.75
+  reason: Change to End Date
+- ga_version_id: GA318-V3
+  ga_id: GA318
+  publish_date: '2020-09-24'
+  value: 59788.52
+  reason: Increase in funding

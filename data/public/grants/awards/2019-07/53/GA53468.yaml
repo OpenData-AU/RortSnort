@@ -1,0 +1,73 @@
+award:
+  ga_id: GA53468
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 2351781.07
+  variation_value: 10044855.209999999
+  recipient_name: City of Greater Dandenong
+  recipient_abn: '41205538060'
+  recipient_suburb: DANDENONG
+  recipient_postcode: '3175'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12396636.28
+revisions:
+- ga_version_id: GA53468-V1
+  ga_id: GA53468
+  publish_date: '2019-11-18'
+  value: 35276.72
+  reason: Increase in funding
+- ga_version_id: GA53468-V2
+  ga_id: GA53468
+  publish_date: '2020-05-13'
+  value: 4296446.72
+  reason: Increase in funding
+- ga_version_id: GA53468-V3
+  ga_id: GA53468
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53468-V4
+  ga_id: GA53468
+  publish_date: '2022-04-11'
+  value: 2198824.3
+  reason: Increase in funding
+- ga_version_id: GA53468-V5
+  ga_id: GA53468
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53468-V6
+  ga_id: GA53468
+  publish_date: '2023-03-27'
+  value: 1191767.47
+  reason: Increase in funding
+- ga_version_id: GA53468-V7
+  ga_id: GA53468
+  publish_date: '2023-05-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53468-V8
+  ga_id: GA53468
+  publish_date: '2024-06-21'
+  value: 2497311.14
+  reason: Increase in funding
+- ga_version_id: GA53468-V9
+  ga_id: GA53468
+  publish_date: '2024-09-13'
+  value: -174771.14
+  reason: Decrease in funding

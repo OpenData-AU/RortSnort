@@ -1,0 +1,50 @@
+award:
+  ga_id: GA109587
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 190720.0
+  variation_value: 60160.0
+  recipient_name: St. Vincent's Hospital (Melbourne) Limited
+  recipient_abn: '22052110755'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 250880.0
+revisions:
+- ga_version_id: GA109587-V1
+  ga_id: GA109587
+  publish_date: '2020-09-21'
+  value: -18560.0
+  reason: Decrease in funding
+- ga_version_id: GA109587-V2
+  ga_id: GA109587
+  publish_date: '2021-02-11'
+  value: 76800.0
+  reason: Increase in funding
+- ga_version_id: GA109587-V3
+  ga_id: GA109587
+  publish_date: '2021-03-04'
+  value: -76800.0
+  reason: Decrease in funding
+- ga_version_id: GA109587-V4
+  ga_id: GA109587
+  publish_date: '2021-03-26'
+  value: 78720.0
+  reason: Increase in funding
+- ga_version_id: GA109587-V5
+  ga_id: GA109587
+  publish_date: '2021-04-13'
+  value: null
+  reason: Change to End Date

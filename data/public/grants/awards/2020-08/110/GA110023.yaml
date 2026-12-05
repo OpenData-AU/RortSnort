@@ -1,0 +1,35 @@
+award:
+  ga_id: GA110023
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-06-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-14'
+  end_date: '2021-06-30'
+  value: 168949.16
+  variation_value: 29487.35
+  recipient_name: Gannawarra Shire Council
+  recipient_abn: '98993182937'
+  recipient_suburb: KERANG
+  recipient_postcode: '3579'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 198436.51
+revisions:
+- ga_version_id: GA110023-V1
+  ga_id: GA110023
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA110023-V2
+  ga_id: GA110023
+  publish_date: '2021-10-06'
+  value: 29487.35
+  reason: Increase in funding

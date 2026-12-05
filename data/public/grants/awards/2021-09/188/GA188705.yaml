@@ -1,0 +1,49 @@
+award:
+  ga_id: GA188705
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Statistical approaches for spatial genomics at single cell resolution
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4383
+  selection_process: Targeted or Restricted Competitive
+  purpose: Cells cooperate to form complex, dynamic and varied tissue structures.
+    This project aims to develop statistical and computational approaches to analyse
+    spatial genomics data, a novel technology that retains vital spatial information
+    at single cell resolution while detecting RNA molecules for hundreds of genes.
+    Observing the molecular activity of cells in their spatial context is critical
+    for tackling key biological questions, such as how tumour cells behave during
+    malignancy or how stem cells determine their fate. Expected outcomes also include
+    techniques to fully harmonise spatial and non-spatial genomics datasets, and methods
+    toward understanding the complex relationships among cells in their environment,
+    revealing novel cell biology.
+  approval_date: '2021-09-09'
+  publish_date: '2021-09-14'
+  start_date: '2022-01-01'
+  end_date: '2024-12-31'
+  value: 488255.9
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA188705-V1
+  ga_id: GA188705
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA188705-V2
+  ga_id: GA188705
+  publish_date: '2021-11-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA188705-V3
+  ga_id: GA188705
+  publish_date: '2025-01-07'
+  value: null
+  reason: Variation to Grant

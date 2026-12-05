@@ -1,0 +1,43 @@
+award:
+  ga_id: GA93179
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 25190.46
+  variation_value: 22391.52
+  recipient_name: Dalas Family Day Care Pty Ltd
+  recipient_abn: '44147191991'
+  recipient_suburb: Bundoora
+  recipient_postcode: '3083'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3083
+  total_value: 47581.979999999996
+revisions:
+- ga_version_id: GA93179-V1
+  ga_id: GA93179
+  publish_date: '2020-09-01'
+  value: 3358.73
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA93179-V2
+  ga_id: GA93179
+  publish_date: '2020-09-29'
+  value: 1119.57
+  reason: Two Week Extension Victoria
+- ga_version_id: GA93179-V3
+  ga_id: GA93179
+  publish_date: '2020-11-06'
+  value: 17913.22
+  reason: Change in Service Eligibility

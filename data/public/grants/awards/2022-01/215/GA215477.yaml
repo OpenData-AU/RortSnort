@@ -1,0 +1,43 @@
+award:
+  ga_id: GA215477
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: The neural dynamics of real-time processing in the brain
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: The aim of this project is to investigate a new model for predictive coding
+    of sensory processing in the brain in which the brain compensates for the time
+    delays in neural transmission by maintaining a real-time temporal alignment of
+    the neural activity. This results in a representation of sensory information that
+    is aligned in time across the cortex, offering a new fundamental principle for
+    how the brain functions in a highly dynamic world whose outcomes would provide
+    a deeper understanding of brain function. It could also have profound significance
+    for artificial intelligence and brain-inspired technologies, as well as benefit
+    neural sensory prostheses and brain-machine interfaces.
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 480000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA215477-V1
+  ga_id: GA215477
+  publish_date: '2024-03-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215477-V2
+  ga_id: GA215477
+  publish_date: '2026-05-12'
+  value: null
+  reason: Variation to Grant

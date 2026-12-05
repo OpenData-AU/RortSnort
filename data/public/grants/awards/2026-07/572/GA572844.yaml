@@ -1,0 +1,35 @@
+award:
+  ga_id: GA572844
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-23'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 20741983.68
+  variation_value: -823900.3300000001
+  recipient_name: Department of Families, Seniors, Disability Services and Child Safety
+  recipient_abn: '75563721098'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 19918083.35
+revisions:
+- ga_version_id: GA572844-V1
+  ga_id: GA572844
+  publish_date: '2026-09-02'
+  value: 363944.04
+  reason: Increase in funding
+- ga_version_id: GA572844-V2
+  ga_id: GA572844
+  publish_date: '2026-11-04'
+  value: -1187844.37
+  reason: Decrease in funding

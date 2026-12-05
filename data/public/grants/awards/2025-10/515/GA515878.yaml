@@ -1,0 +1,30 @@
+award:
+  ga_id: GA515878
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial assistance towards legal costs and related expenses
+  sub_program: Financial assistance
+  category: Legal Services
+  go_id: GO247
+  selection_process: Demand Driven
+  purpose: Financial assistance
+  approval_date: '2025-10-26'
+  publish_date: '2025-10-31'
+  start_date: '2025-10-31'
+  end_date: '2026-02-20'
+  value: 38870.0
+  variation_value: null
+  recipient_name: n/a
+  recipient_abn: null
+  recipient_suburb: n/a
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: null
+revisions:
+- ga_version_id: GA515878-V1
+  ga_id: GA515878
+  publish_date: '2026-01-28'
+  value: null
+  reason: Applicant requested an extension for delayed legal proceedings

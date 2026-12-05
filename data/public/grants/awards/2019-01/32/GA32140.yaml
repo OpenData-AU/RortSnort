@@ -1,0 +1,60 @@
+award:
+  ga_id: GA32140
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 38500.0
+  variation_value: 34229.92
+  recipient_name: Bathurst Seymour Centre Incorporated
+  recipient_abn: '92343432991'
+  recipient_suburb: BATHURST
+  recipient_postcode: '2795'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 72729.92
+revisions:
+- ga_version_id: GA32140-V1
+  ga_id: GA32140
+  publish_date: '2020-08-26'
+  value: 7700.0
+  reason: Increase in funding
+- ga_version_id: GA32140-V2
+  ga_id: GA32140
+  publish_date: '2021-04-12'
+  value: 16166.76
+  reason: Increase in funding
+- ga_version_id: GA32140-V3
+  ga_id: GA32140
+  publish_date: '2021-05-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32140-V4
+  ga_id: GA32140
+  publish_date: '2022-05-02'
+  value: 19250.0
+  reason: Increase in funding
+- ga_version_id: GA32140-V5
+  ga_id: GA32140
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32140-V6
+  ga_id: GA32140
+  publish_date: '2023-06-30'
+  value: -8886.84
+  reason: Decrease in funding
+- ga_version_id: GA32140-V7
+  ga_id: GA32140
+  publish_date: '2023-07-31'
+  value: null
+  reason: Change to End Date

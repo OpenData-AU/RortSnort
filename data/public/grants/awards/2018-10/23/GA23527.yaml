@@ -1,0 +1,51 @@
+award:
+  ga_id: GA23527
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre-based Respite/Respite Homes
+  sub_program: Centre-based Respite/Respite Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in a home-like environment in the community. This
+    service type is for overnight respite stays.
+  approval_date: '2018-09-21'
+  publish_date: '2018-10-24'
+  start_date: '2018-10-01'
+  end_date: '2019-06-30'
+  value: 37137.1
+  variation_value: 118047.75
+  recipient_name: Cerebral Palsy League of Queensland
+  recipient_abn: '27009942269'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 155184.85
+revisions:
+- ga_version_id: GA23527-V1
+  ga_id: GA23527
+  publish_date: '2019-01-18'
+  value: 50754.02
+  reason: Increase in funding
+- ga_version_id: GA23527-V2
+  ga_id: GA23527
+  publish_date: '2019-02-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA23527-V3
+  ga_id: GA23527
+  publish_date: '2019-09-27'
+  value: 16192.34
+  reason: Increase in funding
+- ga_version_id: GA23527-V4
+  ga_id: GA23527
+  publish_date: '2020-08-26'
+  value: 63178.32
+  reason: Change to End Date
+- ga_version_id: GA23527-V5
+  ga_id: GA23527
+  publish_date: '2020-09-07'
+  value: -12076.93
+  reason: Decrease in funding

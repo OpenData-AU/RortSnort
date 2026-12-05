@@ -1,0 +1,36 @@
+award:
+  ga_id: GA352722
+  uuid: null
+  agency: Department of Foreign Affairs and Trade
+  program: 2024 New Colombo Plan Mobility Program
+  sub_program: 2024 New Colombo Plan Mobility Program
+  category: Public Diplomacy
+  go_id: GO6315
+  selection_process: Open Competitive
+  purpose: Increased number and diversity of Australian university undergraduates
+    with Indo-Pacific capability.
+  approval_date: '2024-01-03'
+  publish_date: '2024-01-11'
+  start_date: '2024-01-03'
+  end_date: '2025-12-31'
+  value: 50420.7
+  variation_value: 4583.7
+  recipient_name: Southern Cross University
+  recipient_abn: '41995651524'
+  recipient_suburb: East Lismore
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2480
+  total_value: 55004.399999999994
+revisions:
+- ga_version_id: GA352722-V1
+  ga_id: GA352722
+  publish_date: '2024-01-22'
+  value: -4583.7
+  reason: Removing GST - not applicable
+- ga_version_id: GA352722-V2
+  ga_id: GA352722
+  publish_date: '2024-06-20'
+  value: 9167.4
+  reason: Revised funding offer

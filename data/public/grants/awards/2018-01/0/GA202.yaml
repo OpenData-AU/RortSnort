@@ -1,0 +1,32 @@
+award:
+  ga_id: GA202
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2017-12-21'
+  publish_date: '2018-01-15'
+  start_date: '2018-01-12'
+  end_date: '2019-01-16'
+  value: 33000.0
+  variation_value: null
+  recipient_name: SEIPEL GROUP PTY LTD
+  recipient_abn: '72152681028'
+  recipient_suburb: NEWMARKET
+  recipient_postcode: '4051'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4059
+  total_value: null
+revisions:
+- ga_version_id: GA202-V1
+  ga_id: GA202
+  publish_date: '2018-05-17'
+  value: null
+  reason: Update finish date

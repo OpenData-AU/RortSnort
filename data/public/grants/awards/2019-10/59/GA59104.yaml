@@ -1,0 +1,47 @@
+award:
+  ga_id: GA59104
+  uuid: null
+  agency: Attorney-General's Department
+  program: Legal advisory service for persons engaging with the Disability Royal Commission
+  sub_program: Legal advice service supporting the Royal Commission into Violence,
+    Abuse, Neglect and Exploitation of People with Disability.
+  category: Legal Services
+  go_id: GO2857
+  selection_process: Targeted or Restricted Competitive
+  purpose: The legal advisory service seeks to assist persons with disability, their
+    families, carers and supporters to access and engage with the Royal Commission.
+  approval_date: '2019-09-02'
+  publish_date: '2019-10-10'
+  start_date: '2019-09-30'
+  end_date: '2022-06-30'
+  value: 5265817.43
+  variation_value: 0.0
+  recipient_name: South East Australian Aboriginal Justice Services Limited
+  recipient_abn: '45926675900'
+  recipient_suburb: PRESTON
+  recipient_postcode: '3072'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5265817.43
+revisions:
+- ga_version_id: GA59104-V1
+  ga_id: GA59104
+  publish_date: '2022-02-11'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA59104-V2
+  ga_id: GA59104
+  publish_date: '2022-02-14'
+  value: 1965997.0
+  reason: Increase in funding
+- ga_version_id: GA59104-V3
+  ga_id: GA59104
+  publish_date: '2022-02-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA59104-V4
+  ga_id: GA59104
+  publish_date: '2022-08-31'
+  value: -1965997.0
+  reason: Decrease in funding

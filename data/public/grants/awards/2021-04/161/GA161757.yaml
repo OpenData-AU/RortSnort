@@ -1,0 +1,38 @@
+award:
+  ga_id: GA161757
+  uuid: null
+  agency: Department of Social Services
+  program: DES - Employment Assistance and Other Services
+  sub_program: Employment Assistance and Other Services
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Improved employment, participation and skills development through financial
+    support to working age people and students that encourages workforce participation
+    and training and the funding of disability employment services for people with
+    disability.
+  approval_date: '2021-02-05'
+  publish_date: '2021-04-27'
+  start_date: '2021-04-23'
+  end_date: '2023-06-30'
+  value: 2138070.0
+  variation_value: 550000.0
+  recipient_name: Randstad Pty Limited
+  recipient_abn: '28080275378'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2688070.0
+revisions:
+- ga_version_id: GA161757-V1
+  ga_id: GA161757
+  publish_date: '2023-02-10'
+  value: 550000.0
+  reason: Increase in funding
+- ga_version_id: GA161757-V2
+  ga_id: GA161757
+  publish_date: '2023-03-10'
+  value: null
+  reason: Change to End Date

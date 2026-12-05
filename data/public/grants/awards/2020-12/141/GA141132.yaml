@@ -1,0 +1,54 @@
+award:
+  ga_id: GA141132
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Causal Discovery from Unstructured Data
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3074
+  selection_process: Targeted or Restricted Competitive
+  purpose: This Project aims to enable machines to discover causal relations from
+    various kinds of unstructured data, such as images, text files, and sensor data.
+    The project expects to promote causal revolution of data-centric intelligence
+    and science "“ construct machines that can communicate in the language of cause
+    and effect and answer 'why’ questions by inferring from unstructured data. Expected
+    outcomes of this project include theoretical foundations for causal discovery
+    from unstructured data and practical algorithms that drive intelligent machines
+    to make rational decisions in real-world scenarios. This should benefit society
+    and the economy nationally and internationally through the applications of artificial
+    intelligence and data science.
+  approval_date: '2020-12-01'
+  publish_date: '2020-12-08'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 410775.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA141132-V1
+  ga_id: GA141132
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141132-V2
+  ga_id: GA141132
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141132-V3
+  ga_id: GA141132
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141132-V4
+  ga_id: GA141132
+  publish_date: '2022-09-06'
+  value: null
+  reason: Variation to Grant

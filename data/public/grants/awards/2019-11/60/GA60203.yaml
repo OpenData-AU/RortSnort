@@ -1,0 +1,50 @@
+award:
+  ga_id: GA60203
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-11-01'
+  start_date: '2019-10-28'
+  end_date: '2020-06-30'
+  value: 207000.0
+  variation_value: 105052.5
+  recipient_name: Mid-Coast Council
+  recipient_abn: '44961208161'
+  recipient_suburb: FORSTER
+  recipient_postcode: '2428'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 312052.5
+revisions:
+- ga_version_id: GA60203-V1
+  ga_id: GA60203
+  publish_date: '2020-05-07'
+  value: 423781.79
+  reason: Increase in funding
+- ga_version_id: GA60203-V2
+  ga_id: GA60203
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60203-V3
+  ga_id: GA60203
+  publish_date: '2020-11-09'
+  value: 1.0
+  reason: Increase in funding
+- ga_version_id: GA60203-V4
+  ga_id: GA60203
+  publish_date: '2020-11-12'
+  value: -318730.29
+  reason: Decrease in funding
+- ga_version_id: GA60203-V5
+  ga_id: GA60203
+  publish_date: '2020-12-09'
+  value: null
+  reason: Change to End Date

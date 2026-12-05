@@ -1,0 +1,35 @@
+award:
+  ga_id: GA106783
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 71360.0
+  variation_value: 35680.0
+  recipient_name: Ararat Retirement Village Inc.
+  recipient_abn: '54116818613'
+  recipient_suburb: ARARAT
+  recipient_postcode: '3377'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 107040.0
+revisions:
+- ga_version_id: GA106783-V1
+  ga_id: GA106783
+  publish_date: '2021-02-11'
+  value: 35680.0
+  reason: Increase in funding
+- ga_version_id: GA106783-V2
+  ga_id: GA106783
+  publish_date: '2021-05-26'
+  value: null
+  reason: Change to End Date

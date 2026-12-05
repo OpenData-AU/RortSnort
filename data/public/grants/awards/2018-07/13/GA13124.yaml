@@ -1,0 +1,48 @@
+award:
+  ga_id: GA13124
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 176526.46
+  variation_value: 231266.03999999998
+  recipient_name: Baptist Care (SA) Incorporated
+  recipient_abn: '81257754846'
+  recipient_suburb: WAYVILLE
+  recipient_postcode: '5034'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 407792.5
+revisions:
+- ga_version_id: GA13124-V1
+  ga_id: GA13124
+  publish_date: '2018-12-06'
+  value: 12616.05
+  reason: Increase in funding
+- ga_version_id: GA13124-V2
+  ga_id: GA13124
+  publish_date: '2019-05-13'
+  value: 2837.15
+  reason: Increase in funding
+- ga_version_id: GA13124-V3
+  ga_id: GA13124
+  publish_date: '2020-08-26'
+  value: 200903.24
+  reason: Change to End Date
+- ga_version_id: GA13124-V4
+  ga_id: GA13124
+  publish_date: '2020-10-22'
+  value: 14909.6
+  reason: Increase in funding

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA34130
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: National Cultural Heritage Account
+  sub_program: George Adams (Teltscher) collection
+  category: Humanities
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Funding of $30,000 to support the Australian War Memorial acquisition of
+    the George Adams (Teltscher) collection for preservation and public display.
+  approval_date: '2019-01-17'
+  publish_date: '2019-02-21'
+  start_date: '2019-02-18'
+  end_date: '2019-06-30'
+  value: 30000.0
+  variation_value: -30000.0
+  recipient_name: Australian War Memorial
+  recipient_abn: '64909221257'
+  recipient_suburb: Campbell
+  recipient_postcode: '2612'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA34130-V2
+  ga_id: GA34130
+  publish_date: '2019-04-02'
+  value: -30000.0
+  reason: The Australian War Memorial was unable to finalise the purchase of the George
+    Adams collection and have formally withdrawn their Agreement
+- ga_version_id: GA34130-V3
+  ga_id: GA34130
+  publish_date: '2020-07-15'
+  value: null
+  reason: Variation to end date.

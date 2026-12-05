@@ -1,0 +1,43 @@
+award:
+  ga_id: GA270090
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: 'Listening to Nature: Transforming Bioacoustics through Spatial Audio'
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to research new 3D spatial audio processing techniques
+    to analyse natural sounds for environmental conservation, while meeting the tasks,
+    demands and data characteristics inherent to bioacoustics. Expected outcomes include
+    new, accurate and efficient bioacoustics computation technologies, generalisable
+    across different terrestrial regions, species types and environment changes. These
+    could dramatically enhance the efficacy of current bioacoustic monitoring systems
+    while opening up new research directions. Resulting technology could be adopted
+    for immediate tasks like the monitoring of bushfire recovery efforts, and more
+    generally, for the management and conservation of Australian natural resources.
+  approval_date: '2022-10-14'
+  publish_date: '2022-10-19'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 453054.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA270090-V1
+  ga_id: GA270090
+  publish_date: '2023-05-03'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA270090-V2
+  ga_id: GA270090
+  publish_date: '2023-08-15'
+  value: null
+  reason: Variation to Grant

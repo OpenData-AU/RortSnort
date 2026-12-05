@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90471
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-06-02'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-18'
+  end_date: '2021-06-30'
+  value: 241608.4
+  variation_value: 424836.5
+  recipient_name: Blackall Range Care Group Limited
+  recipient_abn: '79727336591'
+  recipient_suburb: FLAXTON
+  recipient_postcode: '4560'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 666444.9
+revisions:
+- ga_version_id: GA90471-V1
+  ga_id: GA90471
+  publish_date: '2021-02-11'
+  value: 424836.5
+  reason: Increase in funding
+- ga_version_id: GA90471-V2
+  ga_id: GA90471
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

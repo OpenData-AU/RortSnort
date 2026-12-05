@@ -1,0 +1,31 @@
+award:
+  ga_id: GA69172
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia
+  approval_date: '2019-10-30'
+  publish_date: '2020-01-13'
+  start_date: '2020-01-08'
+  end_date: '2023-12-31'
+  value: 1897500.0
+  variation_value: null
+  recipient_name: Curtin University
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA69172-V1
+  ga_id: GA69172
+  publish_date: '2022-02-24'
+  value: null
+  reason: Change to end date

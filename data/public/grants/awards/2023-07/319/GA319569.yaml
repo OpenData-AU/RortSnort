@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319569
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NPCP Grants
+  sub_program: National Palliative Care Project Grants
+  category: Palliative Care
+  go_id: GO5952
+  selection_process: Closed Non-Competitive
+  purpose: National Palliative Care Project Grants
+  approval_date: '2023-03-16'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 3000000.0
+  variation_value: null
+  recipient_name: Metro South Hospital and Health Service
+  recipient_abn: '86834068616'
+  recipient_suburb: WOOLLOONGABBA
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA319569-V1
+  ga_id: GA319569
+  publish_date: '2026-03-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA319569-V2
+  ga_id: GA319569
+  publish_date: '2026-09-17'
+  value: null
+  reason: Change to End Date

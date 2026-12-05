@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109236
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 303360.0
+  variation_value: 176040.0
+  recipient_name: Lyndoch Living Limited
+  recipient_abn: '26066985408'
+  recipient_suburb: WARRNAMBOOL
+  recipient_postcode: '3280'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 479400.0
+revisions:
+- ga_version_id: GA109236-V1
+  ga_id: GA109236
+  publish_date: '2020-09-16'
+  value: 6440.0
+  reason: Increase in funding
+- ga_version_id: GA109236-V2
+  ga_id: GA109236
+  publish_date: '2021-02-26'
+  value: 169600.0
+  reason: Increase in funding
+- ga_version_id: GA109236-V3
+  ga_id: GA109236
+  publish_date: '2021-03-02'
+  value: null
+  reason: Change to End Date

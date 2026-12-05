@@ -1,0 +1,35 @@
+award:
+  ga_id: GA537414
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5363
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2025-12-03'
+  publish_date: '2026-02-19'
+  start_date: '2026-02-11'
+  end_date: '2026-06-30'
+  value: 66322.43
+  variation_value: 144001.68
+  recipient_name: Sunbury Community Health Centre Limited
+  recipient_abn: '32084682579'
+  recipient_suburb: SUNBURY
+  recipient_postcode: '3429'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 210324.11
+revisions:
+- ga_version_id: GA537414-V1
+  ga_id: GA537414
+  publish_date: '2026-05-01'
+  value: 141030.58
+  reason: Change to End Date
+- ga_version_id: GA537414-V2
+  ga_id: GA537414
+  publish_date: '2026-07-02'
+  value: 2971.1
+  reason: Increase in funding

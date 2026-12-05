@@ -1,0 +1,40 @@
+award:
+  ga_id: GA51221
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Fetal Alcohol Spectrum Disorder
+  sub_program: Fetal Alcohol Spectrum Disorder
+  category: Addiction and Substance Abuse
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Fetal Alcohol Spectrum Disorder
+  approval_date: '2019-03-25'
+  publish_date: '2019-06-20'
+  start_date: '2019-06-04'
+  end_date: '2020-06-30'
+  value: 75000.0
+  variation_value: null
+  recipient_name: Russell Family Fetal Alcohol Disorders Association Inc.
+  recipient_abn: '67530963285'
+  recipient_suburb: DEVONPORT
+  recipient_postcode: '7310'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA51221-V1
+  ga_id: GA51221
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51221-V2
+  ga_id: GA51221
+  publish_date: '2020-12-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51221-V3
+  ga_id: GA51221
+  publish_date: '2021-07-05'
+  value: null
+  reason: Change to End Date

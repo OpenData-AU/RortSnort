@@ -1,0 +1,40 @@
+award:
+  ga_id: GA32266
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian General Practice Training Program - Salary Support
+  sub_program: Australian General Practice Training Program (AGPTP) - IHT Salary Support
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Australian General Practice Training Program Indigenous
+  approval_date: '2018-06-19'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 20473971.13
+  variation_value: 61140.77999999997
+  recipient_name: GP Synergy Limited
+  recipient_abn: '62099141689'
+  recipient_suburb: CHIPPENDALE
+  recipient_postcode: '2008'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20535111.91
+revisions:
+- ga_version_id: GA32266-V1
+  ga_id: GA32266
+  publish_date: '2019-08-29'
+  value: 921790.1
+  reason: Increase in funding
+- ga_version_id: GA32266-V2
+  ga_id: GA32266
+  publish_date: '2020-08-26'
+  value: -562069.98
+  reason: Decrease in funding
+- ga_version_id: GA32266-V3
+  ga_id: GA32266
+  publish_date: '2020-12-09'
+  value: -298579.34
+  reason: Decrease in funding

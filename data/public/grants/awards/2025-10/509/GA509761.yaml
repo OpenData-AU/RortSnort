@@ -1,0 +1,36 @@
+award:
+  ga_id: GA509761
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO7846
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2025-08-25'
+  publish_date: '2025-10-10'
+  start_date: '2025-10-01'
+  end_date: '2028-06-30'
+  value: 12594375.1
+  variation_value: 640392.23
+  recipient_name: Capital Health Network Ltd
+  recipient_abn: '82098499471'
+  recipient_suburb: BELCONNEN
+  recipient_postcode: '2617'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13234767.33
+revisions:
+- ga_version_id: GA509761-V1
+  ga_id: GA509761
+  publish_date: '2026-06-18'
+  value: 594000.0
+  reason: Increase in funding
+- ga_version_id: GA509761-V2
+  ga_id: GA509761
+  publish_date: '2026-08-19'
+  value: 46392.23
+  reason: Increase in funding

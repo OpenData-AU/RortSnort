@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109572
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 3590720.0
+  variation_value: 1993120.0
+  recipient_name: Allity Pty Ltd
+  recipient_abn: '32143413638'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5583840.0
+revisions:
+- ga_version_id: GA109572-V1
+  ga_id: GA109572
+  publish_date: '2020-09-16'
+  value: 332160.0
+  reason: Increase in funding
+- ga_version_id: GA109572-V2
+  ga_id: GA109572
+  publish_date: '2021-02-26'
+  value: 1660960.0
+  reason: Increase in funding
+- ga_version_id: GA109572-V3
+  ga_id: GA109572
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

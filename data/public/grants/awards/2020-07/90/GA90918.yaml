@@ -1,0 +1,45 @@
+award:
+  ga_id: GA90918
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aust Hlth Pract Regu Agency
+  sub_program: COVID-19 Australian Health Practitioner Regulation Agency (AHPRA)
+  category: Health Promotion and Prevention Programs
+  go_id: GO4119
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Australian Health Practitioner Regulation Agency (AHPRA)
+  approval_date: '2020-06-24'
+  publish_date: '2020-07-04'
+  start_date: '2020-06-27'
+  end_date: '2021-04-07'
+  value: 6260000.0
+  variation_value: 3521000.0
+  recipient_name: Australian Health Practitioner Regulation Agency
+  recipient_abn: '78685433429'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9781000.0
+revisions:
+- ga_version_id: GA90918-V1
+  ga_id: GA90918
+  publish_date: '2021-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90918-V2
+  ga_id: GA90918
+  publish_date: '2021-08-13'
+  value: 1780000.0
+  reason: Increase in funding
+- ga_version_id: GA90918-V3
+  ga_id: GA90918
+  publish_date: '2022-03-18'
+  value: 1741000.0
+  reason: Increase in funding
+- ga_version_id: GA90918-V4
+  ga_id: GA90918
+  publish_date: '2022-05-17'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA357177
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: International CCUS Research Partnerships
+  sub_program: Storage Optimisation R&D Project
+  category: Climate Change
+  go_id: GO6351
+  selection_process: Closed Non-Competitive
+  purpose: Grant Funding will support the Storage Optimisation Project that will acquire
+    crucial subsurface samples/data and integrate other newly acquired data to develop
+    predictive software for modelling CO2 microbubble and surfactant storage injection.
+    It will also integrate the novel monitoring data (seismic saturation and strain
+    data) into predictive models and address challenges in coupled CO2 storage processes.
+    The actionable insights and validated methods will provide commercially applicable
+    modelling approaches and solutions for CO2 storage in optimal and sub-optimal
+    reservoirs and result in enhanced pore-space utilisation across a wider geographical
+    area than is currently possible, facilitating the roll-out CCS projects more widely.
+  approval_date: '2023-12-12'
+  publish_date: '2024-02-21'
+  start_date: '2024-02-02'
+  end_date: '2027-07-22'
+  value: 3630000.0
+  variation_value: null
+  recipient_name: CO2CRC LIMITED
+  recipient_abn: '56117183516'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3002
+  total_value: null
+revisions:
+- ga_version_id: GA357177-V1
+  ga_id: GA357177
+  publish_date: '2026-09-08'
+  value: null
+  reason: Extending end date

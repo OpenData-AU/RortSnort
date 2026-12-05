@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92259
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 48000.0
+  variation_value: 24000.0
+  recipient_name: Cadorna Pty Ltd
+  recipient_abn: '34625969646'
+  recipient_suburb: RIVERSIDE
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 72000.0
+revisions:
+- ga_version_id: GA92259-V1
+  ga_id: GA92259
+  publish_date: '2021-02-11'
+  value: 24000.0
+  reason: Increase in funding
+- ga_version_id: GA92259-V2
+  ga_id: GA92259
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date

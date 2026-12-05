@@ -1,0 +1,35 @@
+award:
+  ga_id: GA32192
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 57750.0
+  variation_value: -45311.54
+  recipient_name: Southcare (Incorporated)
+  recipient_abn: '33028429736'
+  recipient_suburb: MANNING
+  recipient_postcode: '6152'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12438.46
+revisions:
+- ga_version_id: GA32192-V1
+  ga_id: GA32192
+  publish_date: '2019-02-26'
+  value: 888.46
+  reason: Increase in funding
+- ga_version_id: GA32192-V2
+  ga_id: GA32192
+  publish_date: '2019-07-18'
+  value: -46200.0
+  reason: Decrease in funding

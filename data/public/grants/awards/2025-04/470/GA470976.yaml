@@ -1,0 +1,32 @@
+award:
+  ga_id: GA470976
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alfred Health Quadra PET CT Scanner
+  sub_program: Alfred Health Quadra PET CT Scanner
+  category: Cancer
+  go_id: GO7413
+  selection_process: Closed Non-Competitive
+  purpose: The Alfred Health Quadra PET/CT Scanner grant program will provide funding
+    to improve access and reduce wait times for positron emission tomography (PET)
+    scanning in Victoria
+  approval_date: '2025-02-11'
+  publish_date: '2025-04-28'
+  start_date: '2025-04-17'
+  end_date: '2025-12-30'
+  value: 12000000.0
+  variation_value: null
+  recipient_name: Alfred Health
+  recipient_abn: '27318956319'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA470976-V1
+  ga_id: GA470976
+  publish_date: '2026-05-14'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572960
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-23'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 11720764.44
+  variation_value: -849165.62
+  recipient_name: Multitask Human Resource Foundation Limited
+  recipient_abn: '48738917341'
+  recipient_suburb: EAST LISMORE
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10871598.82
+revisions:
+- ga_version_id: GA572960-V1
+  ga_id: GA572960
+  publish_date: '2026-11-04'
+  value: -849165.62
+  reason: Decrease in funding

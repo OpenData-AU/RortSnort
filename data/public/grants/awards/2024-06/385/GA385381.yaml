@@ -1,0 +1,40 @@
+award:
+  ga_id: GA385381
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nat Mental Health Workforce Strategy
+  sub_program: Nat Mental Health Workforce Strategy
+  category: Mental Health
+  go_id: GO6626
+  selection_process: Open Competitive
+  purpose: Nat Mental Health Workforce Strategy
+  approval_date: '2024-03-14'
+  publish_date: '2024-06-27'
+  start_date: '2024-06-24'
+  end_date: '2028-04-01'
+  value: 957116.6
+  variation_value: 222569.6
+  recipient_name: James Cook University
+  recipient_abn: '46253211955'
+  recipient_suburb: DOUGLAS
+  recipient_postcode: '4811'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1179686.2
+revisions:
+- ga_version_id: GA385381-V1
+  ga_id: GA385381
+  publish_date: '2025-11-12'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA385381-V2
+  ga_id: GA385381
+  publish_date: '2026-04-21'
+  value: 222569.6
+  reason: Increase in funding
+- ga_version_id: GA385381-V3
+  ga_id: GA385381
+  publish_date: '2026-08-11'
+  value: null
+  reason: Change to End Date

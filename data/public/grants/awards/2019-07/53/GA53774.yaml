@@ -1,0 +1,58 @@
+award:
+  ga_id: GA53774
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 1101639.23
+  variation_value: 583992.7299999999
+  recipient_name: Maribyrnong City Council
+  recipient_abn: '86517839961'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1685631.96
+revisions:
+- ga_version_id: GA53774-V1
+  ga_id: GA53774
+  publish_date: '2019-11-18'
+  value: 16524.59
+  reason: Increase in funding
+- ga_version_id: GA53774-V2
+  ga_id: GA53774
+  publish_date: '2020-05-07'
+  value: 2289166.48
+  reason: Increase in funding
+- ga_version_id: GA53774-V3
+  ga_id: GA53774
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53774-V4
+  ga_id: GA53774
+  publish_date: '2020-11-24'
+  value: 2.0
+  reason: Increase in funding
+- ga_version_id: GA53774-V5
+  ga_id: GA53774
+  publish_date: '2020-11-25'
+  value: -1721700.34
+  reason: Decrease in funding
+- ga_version_id: GA53774-V6
+  ga_id: GA53774
+  publish_date: '2020-11-26'
+  value: null
+  reason: Change to End Date

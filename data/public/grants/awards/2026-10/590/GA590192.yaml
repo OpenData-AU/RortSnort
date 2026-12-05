@@ -1,0 +1,33 @@
+award:
+  ga_id: GA590192
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Smart Farms Small Grants
+  sub_program: Smart Farms Small Grants
+  category: Farming
+  go_id: GO1908
+  selection_process: One-off/Ad hoc
+  purpose: Smart Farms Small Grants is an open, competitive grants to fund short-term
+    projects to support farming communities to increase awareness, knowledge, skills
+    and capacity to adopt best management practices.
+  approval_date: '2020-11-24'
+  publish_date: '2026-10-20'
+  start_date: '2020-11-24'
+  end_date: '2021-09-30'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Agricultural Innovation & Research Eyre Peninsula Incorporated
+  recipient_abn: '30709219010'
+  recipient_suburb: WUDINNA
+  recipient_postcode: '5652'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590192-V1
+  ga_id: GA590192
+  publish_date: '2026-10-20'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA45736.

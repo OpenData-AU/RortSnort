@@ -1,0 +1,32 @@
+award:
+  ga_id: GA33808
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-11-22'
+  publish_date: '2019-02-13'
+  start_date: '2019-02-05'
+  end_date: '2020-06-30'
+  value: 25086.27
+  variation_value: 17282.79
+  recipient_name: Sandgate and Brackenridge Action Group Inc
+  recipient_abn: '53905821076'
+  recipient_suburb: BRACKEN RIDGE
+  recipient_postcode: '4017'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 42369.06
+revisions:
+- ga_version_id: GA33808-V1
+  ga_id: GA33808
+  publish_date: '2020-08-26'
+  value: 17282.79
+  reason: Change to End Date

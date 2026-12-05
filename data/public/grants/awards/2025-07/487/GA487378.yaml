@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487378
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1112960.56
+  variation_value: 40336.520000000004
+  recipient_name: City of Playford
+  recipient_abn: '99397793662'
+  recipient_suburb: DAVOREN PARK
+  recipient_postcode: '5113'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1153297.08
+revisions:
+- ga_version_id: GA487378-V1
+  ga_id: GA487378
+  publish_date: '2026-01-29'
+  value: 24398.9
+  reason: Increase in funding
+- ga_version_id: GA487378-V2
+  ga_id: GA487378
+  publish_date: '2026-11-27'
+  value: 15937.62
+  reason: Increase in funding

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA297517
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-02-08'
+  publish_date: '2023-04-24'
+  start_date: '2023-04-21'
+  end_date: '2023-06-30'
+  value: 57342.86
+  variation_value: 12342.86
+  recipient_name: Northern Coalfields Community Care Association Limited
+  recipient_abn: '78434105112'
+  recipient_suburb: CESSNOCK
+  recipient_postcode: '2325'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 69685.72
+revisions:
+- ga_version_id: GA297517-V1
+  ga_id: GA297517
+  publish_date: '2023-10-03'
+  value: 12342.86
+  reason: Increase in funding
+- ga_version_id: GA297517-V2
+  ga_id: GA297517
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

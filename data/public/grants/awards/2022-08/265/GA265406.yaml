@@ -1,0 +1,40 @@
+award:
+  ga_id: GA265406
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPTP - Communication
+  sub_program: Australian General Practice Training Program (AGPTP) - Communication
+  category: Public Health Services
+  go_id: GO5310
+  selection_process: Open Competitive
+  purpose: Australian General Practice Training Program - Communication
+  approval_date: '2022-07-25'
+  publish_date: '2022-08-15'
+  start_date: '2022-08-12'
+  end_date: '2025-12-31'
+  value: 2750000.0
+  variation_value: 51458.72
+  recipient_name: General Practice Workforce Inc
+  recipient_abn: '33922612254'
+  recipient_suburb: LAUNCESTON
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2801458.72
+revisions:
+- ga_version_id: GA265406-V1
+  ga_id: GA265406
+  publish_date: '2024-03-28'
+  value: 24721.95
+  reason: Increase in funding
+- ga_version_id: GA265406-V2
+  ga_id: GA265406
+  publish_date: '2024-09-16'
+  value: 26736.77
+  reason: Increase in funding
+- ga_version_id: GA265406-V3
+  ga_id: GA265406
+  publish_date: '2025-12-18'
+  value: null
+  reason: Change to End Date

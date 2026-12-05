@@ -1,0 +1,56 @@
+award:
+  ga_id: GA400421
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Reform of AH Review and PHN Program
+  sub_program: After Hours Activities from 2023 Reform of After Hours Measure
+  category: Public Health Services
+  go_id: GO6337
+  selection_process: Closed Non-Competitive
+  purpose: After Hours policy review and reform of PHN After Hours Program
+  approval_date: '2015-06-25'
+  publish_date: '2024-10-30'
+  start_date: '2015-06-25'
+  end_date: '2022-06-30'
+  value: 7089418.6
+  variation_value: 22692703.06
+  recipient_name: SA Rural Health Network Limited
+  recipient_abn: '27152430914'
+  recipient_suburb: NURIOOTPA
+  recipient_postcode: '5355'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 29782121.659999996
+revisions:
+- ga_version_id: GA400421-V1
+  ga_id: GA400421
+  publish_date: '2024-10-30'
+  value: 3544709.3
+  reason: Variation to add funding and extend end dates.
+- ga_version_id: GA400421-V2
+  ga_id: GA400421
+  publish_date: '2024-10-30'
+  value: 3544709.3
+  reason: Variation to add funding and extend end dates.
+- ga_version_id: GA400421-V3
+  ga_id: GA400421
+  publish_date: '2024-10-30'
+  value: 3391429.8
+  reason: Variation to add funding and extend end dates.
+- ga_version_id: GA400421-V4
+  ga_id: GA400421
+  publish_date: '2025-07-01'
+  value: 1006500.0
+  reason: Variation to add funding
+- ga_version_id: GA400421-V5
+  ga_id: GA400421
+  publish_date: '2025-08-05'
+  value: 11205354.66
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA400421-V6
+  ga_id: GA400421
+  publish_date: '2026-07-23'
+  value: null
+  reason: Change to End Date

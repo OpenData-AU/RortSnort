@@ -1,0 +1,39 @@
+award:
+  ga_id: GA521383
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Generative Graph Modelling for Anomaly Detection
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7575
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop cutting-edge generative graph modelling techniques
+    to address critical challenges in anomaly detection, including data imbalance,
+    lack of interpretability, and limited generalisability, for unforeseen anomalies.
+    By leveraging diffusion dynamics to integrate local and global graph patterns,
+    this project will discover hidden anomalies and provide human-understandable explanations.
+    Anticipated outcomes include advanced generative graph algorithms, theories and
+    models for next-generation anomaly detection. The research will benefit Australia’s
+    economy and society, including advancements in fraud detection, smart devices,
+    and urban transportation, while strengthening its global leadership in data science
+    and AI.
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-09'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 566045.0
+  variation_value: null
+  recipient_name: Macquarie University
+  recipient_abn: '90952801237'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2113
+  total_value: null
+revisions:
+- ga_version_id: GA521383-V1
+  ga_id: GA521383
+  publish_date: '2026-06-23'
+  value: null
+  reason: Variation to Grant

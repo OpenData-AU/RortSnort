@@ -1,0 +1,30 @@
+award:
+  ga_id: GA76069
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Emergency Food Services
+  approval_date: '2020-04-08'
+  publish_date: '2020-04-29'
+  start_date: '2020-04-28'
+  end_date: '2021-06-30'
+  value: 159251.43
+  variation_value: null
+  recipient_name: Sutherland Food Services Incorporated
+  recipient_abn: '51252956482'
+  recipient_suburb: CARINGBAH
+  recipient_postcode: '2229'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA76069-V1
+  ga_id: GA76069
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

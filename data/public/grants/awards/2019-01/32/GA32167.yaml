@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32167
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 346500.0
+  variation_value: 412019.36
+  recipient_name: Australian Multicultural Community Services Inc.
+  recipient_abn: '69022519263'
+  recipient_suburb: MAIDSTONE
+  recipient_postcode: '3012'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 758519.36
+revisions:
+- ga_version_id: GA32167-V1
+  ga_id: GA32167
+  publish_date: '2020-08-26'
+  value: 69300.0
+  reason: Increase in funding
+- ga_version_id: GA32167-V2
+  ga_id: GA32167
+  publish_date: '2021-04-12'
+  value: 162825.83
+  reason: Increase in funding
+- ga_version_id: GA32167-V3
+  ga_id: GA32167
+  publish_date: '2021-05-12'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32167-V4
+  ga_id: GA32167
+  publish_date: '2022-05-03'
+  value: 173250.0
+  reason: Increase in funding
+- ga_version_id: GA32167-V5
+  ga_id: GA32167
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32167-V6
+  ga_id: GA32167
+  publish_date: '2023-07-07'
+  value: 6643.53
+  reason: Increase in funding

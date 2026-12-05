@@ -1,0 +1,37 @@
+award:
+  ga_id: GA379939
+  uuid: null
+  agency: Department of Home Affairs
+  program: Community Language Schools Grants
+  sub_program: Community Language Schools Grants
+  category: Multiculturalism
+  go_id: GO6432
+  selection_process: Demand Driven
+  purpose: CLS aims to strengthen the cohesion and prosperity of Australia?s successful
+    multicultural society by supporting more young Australians to acquire a second
+    language.
+  approval_date: '2024-03-19'
+  publish_date: '2024-06-11'
+  start_date: '2024-06-11'
+  end_date: '2025-12-19'
+  value: 36960.0
+  variation_value: 20286.2
+  recipient_name: Hellenic Community of Western Australia
+  recipient_abn: '43348779338'
+  recipient_suburb: NORTHBRIDGE
+  recipient_postcode: '6003'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 57246.2
+revisions:
+- ga_version_id: GA379939-V1
+  ga_id: GA379939
+  publish_date: '2024-07-16'
+  value: -10890.0
+  reason: Decrease in funding
+- ga_version_id: GA379939-V2
+  ga_id: GA379939
+  publish_date: '2025-12-11'
+  value: 31176.2
+  reason: Change to End Date

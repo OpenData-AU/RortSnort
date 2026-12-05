@@ -1,0 +1,32 @@
+award:
+  ga_id: GA56778
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Family Planning Pgm
+  sub_program: Family Planning Activity
+  category: Reproductive Health
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Family Planning Activity aims to address family planning and reproductive
+    health issues.
+  approval_date: '2019-06-13'
+  publish_date: '2019-07-31'
+  start_date: '2019-07-25'
+  end_date: '2023-06-30'
+  value: 906400.0
+  variation_value: 8731.5
+  recipient_name: The Ovulation Method Research and Reference Centre of Australia
+    Limited
+  recipient_abn: '57067377959'
+  recipient_suburb: BURWOOD EAST
+  recipient_postcode: '3151'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 915131.5
+revisions:
+- ga_version_id: GA56778-V1
+  ga_id: GA56778
+  publish_date: '2023-07-31'
+  value: 8731.5
+  reason: Increase in funding

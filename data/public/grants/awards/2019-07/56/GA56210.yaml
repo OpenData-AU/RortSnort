@@ -1,0 +1,30 @@
+award:
+  ga_id: GA56210
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Continuity of Support
+  sub_program: Continuity of Support
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Continuity of Support
+  approval_date: '2019-03-20'
+  publish_date: '2019-07-18'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 5489426.05
+  variation_value: 240071.11
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: ASHFIELD
+  recipient_postcode: '2131'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5729497.16
+revisions:
+- ga_version_id: GA56210-V1
+  ga_id: GA56210
+  publish_date: '2020-11-09'
+  value: 240071.11
+  reason: Increase in funding

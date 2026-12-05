@@ -1,0 +1,55 @@
+award:
+  ga_id: GA158649
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health-Acc Clinical Care
+  sub_program: COVID-19 Mental Health-Acc Clinical Care
+  category: Mental Health
+  go_id: GO5071
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 Mental Health-Acc Clinical Care
+  approval_date: '2021-02-25'
+  publish_date: '2021-04-06'
+  start_date: '2021-04-01'
+  end_date: '2021-06-30'
+  value: 260000.0
+  variation_value: 520000.0
+  recipient_name: Queensland University of Technology
+  recipient_abn: '83791724622'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 780000.0
+revisions:
+- ga_version_id: GA158649-V1
+  ga_id: GA158649
+  publish_date: '2021-11-08'
+  value: 260000.0
+  reason: Increase in funding
+- ga_version_id: GA158649-V2
+  ga_id: GA158649
+  publish_date: '2022-02-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA158649-V3
+  ga_id: GA158649
+  publish_date: '2022-08-04'
+  value: 130000.0
+  reason: Increase in funding
+- ga_version_id: GA158649-V4
+  ga_id: GA158649
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA158649-V5
+  ga_id: GA158649
+  publish_date: '2023-02-10'
+  value: 130000.0
+  reason: Increase in funding
+- ga_version_id: GA158649-V6
+  ga_id: GA158649
+  publish_date: '2023-03-02'
+  value: null
+  reason: Change to End Date

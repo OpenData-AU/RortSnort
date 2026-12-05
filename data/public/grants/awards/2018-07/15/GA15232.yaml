@@ -1,0 +1,63 @@
+award:
+  ga_id: GA15232
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 7450.41
+  variation_value: 16383.98
+  recipient_name: Community Gateway Incorporated
+  recipient_abn: '44835163526'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23834.39
+revisions:
+- ga_version_id: GA15232-V1
+  ga_id: GA15232
+  publish_date: '2019-05-13'
+  value: 111.76
+  reason: Increase in funding
+- ga_version_id: GA15232-V2
+  ga_id: GA15232
+  publish_date: '2020-08-26'
+  value: 7913.66
+  reason: Change to End Date
+- ga_version_id: GA15232-V3
+  ga_id: GA15232
+  publish_date: '2020-10-23'
+  value: 37.49
+  reason: Increase in funding
+- ga_version_id: GA15232-V4
+  ga_id: GA15232
+  publish_date: '2022-03-11'
+  value: 4059.06
+  reason: Increase in funding
+- ga_version_id: GA15232-V5
+  ga_id: GA15232
+  publish_date: '2022-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15232-V6
+  ga_id: GA15232
+  publish_date: '2023-03-28'
+  value: 4262.01
+  reason: Increase in funding
+- ga_version_id: GA15232-V7
+  ga_id: GA15232
+  publish_date: '2023-05-16'
+  value: null
+  reason: Change to End Date

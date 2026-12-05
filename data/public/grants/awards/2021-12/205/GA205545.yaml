@@ -1,0 +1,70 @@
+award:
+  ga_id: GA205545
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-14'
+  start_date: '2021-12-10'
+  end_date: '2022-12-31'
+  value: 5432605.42
+  variation_value: 3680773.1500000004
+  recipient_name: LiveBetter Services Limited
+  recipient_abn: '13160259512'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9113378.57
+revisions:
+- ga_version_id: GA205545-V1
+  ga_id: GA205545
+  publish_date: '2022-05-24'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA205545-V2
+  ga_id: GA205545
+  publish_date: '2022-06-09'
+  value: 124229.04
+  reason: Increase in funding
+- ga_version_id: GA205545-V3
+  ga_id: GA205545
+  publish_date: '2022-08-31'
+  value: 76483.64
+  reason: Increase in funding
+- ga_version_id: GA205545-V4
+  ga_id: GA205545
+  publish_date: '2022-10-19'
+  value: 4340027.98
+  reason: Increase in funding
+- ga_version_id: GA205545-V5
+  ga_id: GA205545
+  publish_date: '2022-10-28'
+  value: -171905.67
+  reason: Decrease in funding
+- ga_version_id: GA205545-V6
+  ga_id: GA205545
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA205545-V7
+  ga_id: GA205545
+  publish_date: '2023-02-10'
+  value: -642262.73
+  reason: Decrease in funding
+- ga_version_id: GA205545-V8
+  ga_id: GA205545
+  publish_date: '2023-07-31'
+  value: 51274.19
+  reason: Increase in funding
+- ga_version_id: GA205545-V9
+  ga_id: GA205545
+  publish_date: '2023-08-22'
+  value: -97073.3
+  reason: Decrease in funding

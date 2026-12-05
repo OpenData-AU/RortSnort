@@ -1,0 +1,31 @@
+award:
+  ga_id: GA475651
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-30'
+  publish_date: '2025-06-06'
+  start_date: '2025-06-05'
+  end_date: '2026-11-30'
+  value: 378526.62
+  variation_value: 39000.0
+  recipient_name: Smarties Early Learning Centre
+  recipient_abn: '28604410924'
+  recipient_suburb: Peakhurst
+  recipient_postcode: '2210'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 417526.62
+revisions:
+- ga_version_id: GA475651-V1
+  ga_id: GA475651
+  publish_date: '2026-09-01'
+  value: 39000.0
+  reason: Updates to Maximum Cap values

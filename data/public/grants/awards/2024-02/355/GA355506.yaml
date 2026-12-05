@@ -1,0 +1,35 @@
+award:
+  ga_id: GA355506
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-02-09'
+  start_date: '2024-02-01'
+  end_date: '2026-06-30'
+  value: 22756.16
+  variation_value: -5673.49
+  recipient_name: Catholic Church Endowment Society Incorporated
+  recipient_abn: '29608297012'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17082.67
+revisions:
+- ga_version_id: GA355506-V1
+  ga_id: GA355506
+  publish_date: '2024-08-20'
+  value: 290.83
+  reason: Increase in funding
+- ga_version_id: GA355506-V2
+  ga_id: GA355506
+  publish_date: '2024-09-15'
+  value: -5964.32
+  reason: Decrease in funding

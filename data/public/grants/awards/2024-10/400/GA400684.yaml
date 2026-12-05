@@ -1,0 +1,36 @@
+award:
+  ga_id: GA400684
+  uuid: null
+  agency: Department of Social Services
+  program: Inclusive Communities Grants
+  sub_program: Strong and Resilient Communities - Inclusive Communities Grants
+  category: Community Development
+  go_id: GO6638
+  selection_process: Open Competitive
+  purpose: Inclusive Communities grants aim to improve the social and economic participation
+    of vulnerable and disadvantaged individuals.
+  approval_date: '2024-07-25'
+  publish_date: '2024-10-31'
+  start_date: '2024-10-23'
+  end_date: '2026-06-30'
+  value: 394900.0
+  variation_value: 8929.49
+  recipient_name: Autism Queensland Limited
+  recipient_abn: '79253351418'
+  recipient_suburb: SUNNYBANK HILLS
+  recipient_postcode: '4109'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 403829.49
+revisions:
+- ga_version_id: GA400684-V1
+  ga_id: GA400684
+  publish_date: '2025-05-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA400684-V2
+  ga_id: GA400684
+  publish_date: '2025-08-15'
+  value: 8929.49
+  reason: Increase in funding

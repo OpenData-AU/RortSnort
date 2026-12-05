@@ -1,0 +1,42 @@
+award:
+  ga_id: GA72729
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Sexually Transmissible Infections - Payments to Community Based Organisations
+  sub_program: Sexually Transmissible Infections - Payments to Community Based Organisations
+  category: Public Health and Safety
+  go_id: GO2868
+  selection_process: Closed Non-Competitive
+  purpose: Providing leadership and empowering communities for the coordination of
+    the national response to blood borne viruses and sexually transmissible infections
+    (STI?s) through a number of national strategies and initiatives to combat STI?s.
+  approval_date: '2019-12-23'
+  publish_date: '2020-03-19'
+  start_date: '2020-02-28'
+  end_date: '2022-02-28'
+  value: 785713.5
+  variation_value: 396000.0
+  recipient_name: National Aboriginal Community Controlled Health Organisation
+  recipient_abn: '89078949710'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1181713.5
+revisions:
+- ga_version_id: GA72729-V1
+  ga_id: GA72729
+  publish_date: '2021-10-13'
+  value: 396000.0
+  reason: Increase in funding
+- ga_version_id: GA72729-V2
+  ga_id: GA72729
+  publish_date: '2021-11-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72729-V3
+  ga_id: GA72729
+  publish_date: '2023-12-24'
+  value: null
+  reason: Change to End Date

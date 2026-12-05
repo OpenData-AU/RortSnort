@@ -1,0 +1,32 @@
+award:
+  ga_id: GA286934
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO5843
+  selection_process: One-off/Ad hoc
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2022-11-23'
+  publish_date: '2023-02-26'
+  start_date: '2023-02-15'
+  end_date: '2026-06-30'
+  value: 18276500.0
+  variation_value: 8625100.0
+  recipient_name: National Allergy Council Limited
+  recipient_abn: '42659207584'
+  recipient_suburb: BROOKSVALE
+  recipient_postcode: '2100'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 26901600.0
+revisions:
+- ga_version_id: GA286934-V1
+  ga_id: GA286934
+  publish_date: '2026-06-18'
+  value: 8625100.0
+  reason: Change to End Date

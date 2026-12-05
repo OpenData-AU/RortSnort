@@ -1,0 +1,31 @@
+award:
+  ga_id: GA64197
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Male Health Projects
+  sub_program: Male Health Initiative
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Male Health Initiative aims to provide advice to Government on improving
+    men?s health across the life course.
+  approval_date: '2019-08-27'
+  publish_date: '2019-11-29'
+  start_date: '2019-11-19'
+  end_date: '2021-06-30'
+  value: 1650000.0
+  variation_value: null
+  recipient_name: Healthy Male Limited
+  recipient_abn: '14633307249'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA64197-V1
+  ga_id: GA64197
+  publish_date: '2021-07-07'
+  value: null
+  reason: Change to End Date

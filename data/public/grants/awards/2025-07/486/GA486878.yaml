@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486878
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Sector Support and Development
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-06-30'
+  value: 141050.43
+  variation_value: 141050.42
+  recipient_name: Rights Information and Advocacy Centre Inc.
+  recipient_abn: '42401261070'
+  recipient_suburb: SHEPPARTON
+  recipient_postcode: '3630'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 282100.85
+revisions:
+- ga_version_id: GA486878-V1
+  ga_id: GA486878
+  publish_date: '2026-08-05'
+  value: 141050.42
+  reason: Change to End Date

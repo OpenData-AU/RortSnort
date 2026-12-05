@@ -1,0 +1,54 @@
+award:
+  ga_id: GA59742
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Data sharing with strong privacy against inference attacks
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1740
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop theories and techniques for strong protection
+    of personal information in sharing large datasets such as national health data
+    or census records. It intends to achieve this through developing new information
+    theoretic methods for synthesising datasets with proven high fidelity and protection
+    against re-identification and inference attacks, where attackers try to learn
+    probability of sensitive data. The expected outcomes are algorithms for public
+    and private sector data curators to dial up or down their data access arrangements
+    based on privacy risks and fidelity demands linked with different data types and
+    uses. This project intends to enable Australians to securely benefit from valuable
+    data in decision making.
+  approval_date: '2019-10-17'
+  publish_date: '2019-10-22'
+  start_date: '2019-10-17'
+  end_date: '2023-06-30'
+  value: 996000.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA59742-V1
+  ga_id: GA59742
+  publish_date: '2020-05-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59742-V2
+  ga_id: GA59742
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59742-V3
+  ga_id: GA59742
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59742-V4
+  ga_id: GA59742
+  publish_date: '2025-07-02'
+  value: null
+  reason: Variation to Grant

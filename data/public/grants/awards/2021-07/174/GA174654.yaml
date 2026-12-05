@@ -1,0 +1,75 @@
+award:
+  ga_id: GA174654
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 619254.22
+  variation_value: -18734.080000000016
+  recipient_name: Calvary Home Care Services Limited
+  recipient_abn: '44118225559'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 600520.1399999999
+revisions:
+- ga_version_id: GA174654-V1
+  ga_id: GA174654
+  publish_date: '2021-08-05'
+  value: -23430.03
+  reason: Decrease in funding
+- ga_version_id: GA174654-V10
+  ga_id: GA174654
+  publish_date: '2023-07-31'
+  value: 3719.54
+  reason: Increase in funding
+- ga_version_id: GA174654-V2
+  ga_id: GA174654
+  publish_date: '2021-10-27'
+  value: -210949.01
+  reason: Decrease in funding
+- ga_version_id: GA174654-V3
+  ga_id: GA174654
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174654-V4
+  ga_id: GA174654
+  publish_date: '2022-05-10'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174654-V5
+  ga_id: GA174654
+  publish_date: '2022-08-31'
+  value: 4413.15
+  reason: Increase in funding
+- ga_version_id: GA174654-V6
+  ga_id: GA174654
+  publish_date: '2022-10-19'
+  value: 62857.87
+  reason: Increase in funding
+- ga_version_id: GA174654-V7
+  ga_id: GA174654
+  publish_date: '2022-10-28'
+  value: 10835.13
+  reason: Increase in funding
+- ga_version_id: GA174654-V8
+  ga_id: GA174654
+  publish_date: '2022-11-14'
+  value: 133819.27
+  reason: Increase in funding
+- ga_version_id: GA174654-V9
+  ga_id: GA174654
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date

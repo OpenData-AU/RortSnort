@@ -1,0 +1,44 @@
+award:
+  ga_id: GA281954
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Mitigating bias in statistical analyses of data collected over time
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop innovative nonparametric distribution and
+    regression curve estimation techniques from data collected over time. These curves
+    are key statistical tools for describing populations, but often, their estimators
+    are inefficient when the data are massive, growing and change over time, or too
+    restrictive when the data exhibit measurement errors and a fraction of them are
+    equal to zero. The project expects to develop novel, less restrictive and more
+    realistic nonparametric curve estimation methods in these complex settings. Outcomes
+    include new practical statistical methods and software to benefit experts in diverse
+    fields from nutrition and epidemiology, to environmental science and digital platforms,
+    amongst others.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 425000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA281954-V1
+  ga_id: GA281954
+  publish_date: '2024-05-15'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281954-V2
+  ga_id: GA281954
+  publish_date: '2026-05-26'
+  value: null
+  reason: Variation to Grant

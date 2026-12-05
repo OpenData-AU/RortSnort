@@ -1,0 +1,37 @@
+award:
+  ga_id: GA56267
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO4288
+  selection_process: Closed Non-Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2019-03-05'
+  publish_date: '2019-07-18'
+  start_date: '2019-07-17'
+  end_date: '2021-06-30'
+  value: 1065440.2
+  variation_value: 532721.2
+  recipient_name: National LGBTI Health Alliance
+  recipient_abn: '45138151569'
+  recipient_suburb: PYRMONT
+  recipient_postcode: '2009'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1598161.4
+revisions:
+- ga_version_id: GA56267-V1
+  ga_id: GA56267
+  publish_date: '2021-03-01'
+  value: 532721.2
+  reason: Increase in funding
+- ga_version_id: GA56267-V2
+  ga_id: GA56267
+  publish_date: '2021-04-21'
+  value: null
+  reason: Change to End Date

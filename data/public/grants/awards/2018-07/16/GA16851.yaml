@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16851
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-26'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 2674612.6
+  variation_value: 681353.2
+  recipient_name: Dandenong & District Aborigines Co-Operative Limited
+  recipient_abn: '34256073685'
+  recipient_suburb: DANDENONG
+  recipient_postcode: '3175'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3355965.8
+revisions:
+- ga_version_id: GA16851-V1
+  ga_id: GA16851
+  publish_date: '2022-04-27'
+  value: 681353.2
+  reason: Increase in funding
+- ga_version_id: GA16851-V2
+  ga_id: GA16851
+  publish_date: '2022-06-29'
+  value: null
+  reason: Change to End Date

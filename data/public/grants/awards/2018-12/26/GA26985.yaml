@@ -1,0 +1,38 @@
+award:
+  ga_id: GA26985
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-11-14'
+  publish_date: '2018-12-06'
+  start_date: '2018-12-01'
+  end_date: '2019-10-31'
+  value: 24282.57
+  variation_value: 364.24
+  recipient_name: Grampians Community Health
+  recipient_abn: '41831668189'
+  recipient_suburb: STAWELL
+  recipient_postcode: '3380'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 24646.81
+revisions:
+- ga_version_id: GA26985-V1
+  ga_id: GA26985
+  publish_date: '2019-03-29'
+  value: 364.24
+  reason: Increase in funding
+- ga_version_id: GA26985-V2
+  ga_id: GA26985
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

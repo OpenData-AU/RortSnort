@@ -1,0 +1,42 @@
+award:
+  ga_id: GA270157
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Drag Prediction over Rough Surfaces using Hardware-Accelerated Simulations
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to uncover the relationship between roughness topography
+    and drag by utilising high-performance and efficient hardware acceleration. This
+    project expects to generate new knowledge in the area of rough-wall turbulent
+    boundary layer by using state-of-the-art hardware accelerated high fidelity simulations
+    and machine learning techniques to identify important roughness parameters. Expected
+    outcomes of this project include the development of a novel, more accurate, and
+    robust model to predict drag. This would lead to improved data-driven policies
+    for more sustainable and profitable airline and maritime industries.
+  approval_date: '2022-10-18'
+  publish_date: '2022-10-19'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 426154.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3052
+  total_value: null
+revisions:
+- ga_version_id: GA270157-V1
+  ga_id: GA270157
+  publish_date: '2023-09-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA270157-V2
+  ga_id: GA270157
+  publish_date: '2024-02-28'
+  value: null
+  reason: Variation to Grant

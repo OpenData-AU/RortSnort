@@ -1,0 +1,40 @@
+award:
+  ga_id: GA141709
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-11-20'
+  publish_date: '2020-12-11'
+  start_date: '2020-12-11'
+  end_date: '2021-06-30'
+  value: 59208.6
+  variation_value: 48436.3
+  recipient_name: Bathurst Seymour Centre Incorporated
+  recipient_abn: '92343432991'
+  recipient_suburb: BATHURST
+  recipient_postcode: '2795'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 107644.9
+revisions:
+- ga_version_id: GA141709-V1
+  ga_id: GA141709
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA141709-V2
+  ga_id: GA141709
+  publish_date: '2021-07-21'
+  value: 33000.0
+  reason: Increase in funding
+- ga_version_id: GA141709-V3
+  ga_id: GA141709
+  publish_date: '2022-01-10'
+  value: 15436.3
+  reason: Increase in funding

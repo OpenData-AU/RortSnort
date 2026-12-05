@@ -1,0 +1,39 @@
+award:
+  ga_id: GA218687
+  uuid: null
+  agency: Cancer Australia
+  program: 2021 Priority-driven Collaborative Cancer Research Scheme
+  sub_program: Identifying synthetic lethal and microenvironmental targets to improve
+    outcome of therapy-related myeloid neoplasms
+  category: Cancer
+  go_id: GO4813
+  selection_process: Targeted or Restricted Competitive
+  purpose: Treatment-related blood cancers can develop in Australians who survived
+    cancer long term after receiving chemotherapy or radiotherapy. These cancers are
+    poorly understood and associated with an extremely poor survival. We have discovered
+    a previously undescribed cohort of patients with inherited molecular changes who
+    developed treatment-related cancer. By pinpointing involved genes in a particular
+    patient, we can prevent a second cancer, offer alternative stem cell therapy,
+    recommend targeted therapy and understand the changes in the bone marrow that
+    encourage the growth of these cancers. This new knowledge will translate to specific
+    therapeutic targets that will ultimately improve survival.
+  approval_date: '2022-02-22'
+  publish_date: '2022-02-22'
+  start_date: '2022-03-01'
+  end_date: '2025-02-28'
+  value: 563770.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: Adelaide
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA218687-V1
+  ga_id: GA218687
+  publish_date: '2026-01-13'
+  value: null
+  reason: 16-month no-cost extension

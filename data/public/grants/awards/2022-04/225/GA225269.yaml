@@ -1,0 +1,35 @@
+award:
+  ga_id: GA225269
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-24'
+  publish_date: '2022-04-04'
+  start_date: '2022-04-01'
+  end_date: '2022-06-30'
+  value: 16000.0
+  variation_value: 320.0
+  recipient_name: Winnam Aboriginal and Torres Strait Islanders Corporation
+  recipient_abn: '83593023581'
+  recipient_suburb: WYNNUM
+  recipient_postcode: '4178'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 16320.0
+revisions:
+- ga_version_id: GA225269-V1
+  ga_id: GA225269
+  publish_date: '2022-08-05'
+  value: 320.0
+  reason: Increase in funding
+- ga_version_id: GA225269-V2
+  ga_id: GA225269
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

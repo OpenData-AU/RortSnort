@@ -1,0 +1,35 @@
+award:
+  ga_id: GA106861
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 60160.0
+  variation_value: 30080.0
+  recipient_name: Inglewood and Districts Health Service
+  recipient_abn: '59289296574'
+  recipient_suburb: INGLEWOOD
+  recipient_postcode: '3517'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 90240.0
+revisions:
+- ga_version_id: GA106861-V1
+  ga_id: GA106861
+  publish_date: '2021-02-11'
+  value: 30080.0
+  reason: Increase in funding
+- ga_version_id: GA106861-V2
+  ga_id: GA106861
+  publish_date: '2021-02-22'
+  value: null
+  reason: Change to End Date

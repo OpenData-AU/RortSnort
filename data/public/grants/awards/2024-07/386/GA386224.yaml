@@ -1,0 +1,30 @@
+award:
+  ga_id: GA386224
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - VIC Postgraduate
+  category: Education Support
+  go_id: GO6611
+  selection_process: Demand Driven
+  purpose: Round 1 Commonwealth Teaching Scholarships
+  approval_date: '2024-06-30'
+  publish_date: '2024-07-02'
+  start_date: '2024-06-30'
+  end_date: '2035-06-30'
+  value: 15000.0
+  variation_value: -14999.99
+  recipient_name: Commonwealth Teaching Scholarship Recipient
+  recipient_abn: null
+  recipient_suburb: N/A
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.010000000000218279
+revisions:
+- ga_version_id: GA386224-V1
+  ga_id: GA386224
+  publish_date: '2025-10-16'
+  value: -14999.99
+  reason: Participant Withdrawal

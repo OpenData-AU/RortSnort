@@ -1,0 +1,31 @@
+award:
+  ga_id: GA494963
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-17'
+  publish_date: '2025-07-24'
+  start_date: '2025-07-22'
+  end_date: '2026-11-30'
+  value: 287421.6
+  variation_value: 105501.46
+  recipient_name: South Melbourne Child Care Co-Operative
+  recipient_abn: '23782363274'
+  recipient_suburb: Albert Park
+  recipient_postcode: '3206'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 392923.06
+revisions:
+- ga_version_id: GA494963-V1
+  ga_id: GA494963
+  publish_date: '2026-02-03'
+  value: 105501.46
+  reason: Updates to Maximum Cap values

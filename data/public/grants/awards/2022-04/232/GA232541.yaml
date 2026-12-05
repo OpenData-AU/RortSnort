@@ -1,0 +1,35 @@
+award:
+  ga_id: GA232541
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-26'
+  start_date: '2022-04-19'
+  end_date: '2022-06-30'
+  value: 111000.0
+  variation_value: 2180.0
+  recipient_name: Northern Coalfields Community Care Association Limited
+  recipient_abn: '78434105112'
+  recipient_suburb: CESSNOCK
+  recipient_postcode: '2325'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 113180.0
+revisions:
+- ga_version_id: GA232541-V1
+  ga_id: GA232541
+  publish_date: '2022-08-05'
+  value: 2180.0
+  reason: Increase in funding
+- ga_version_id: GA232541-V2
+  ga_id: GA232541
+  publish_date: '2022-10-19'
+  value: null
+  reason: Change to End Date

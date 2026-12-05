@@ -1,0 +1,33 @@
+award:
+  ga_id: GA78064
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2020-03-23'
+  publish_date: '2020-05-13'
+  start_date: '2020-05-07'
+  end_date: '2020-06-30'
+  value: 32362.0
+  variation_value: 3317.11
+  recipient_name: The Disability Trust
+  recipient_abn: '29001260153'
+  recipient_suburb: SPRING HILL
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 35679.11
+revisions:
+- ga_version_id: GA78064-V1
+  ga_id: GA78064
+  publish_date: '2020-12-11'
+  value: 3317.11
+  reason: Change to End Date

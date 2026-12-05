@@ -1,0 +1,53 @@
+award:
+  ga_id: GA164301
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Modifications
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-08'
+  publish_date: '2021-05-17'
+  start_date: '2021-05-13'
+  end_date: '2022-06-30'
+  value: 430147.31
+  variation_value: 914216.48
+  recipient_name: Motor Neurone Disease Association of Victoria Inc.
+  recipient_abn: '44113484160'
+  recipient_suburb: CANTERBURY
+  recipient_postcode: '3126'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1344363.79
+revisions:
+- ga_version_id: GA164301-V1
+  ga_id: GA164301
+  publish_date: '2022-03-15'
+  value: 291453.41
+  reason: Increase in funding
+- ga_version_id: GA164301-V2
+  ga_id: GA164301
+  publish_date: '2022-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA164301-V3
+  ga_id: GA164301
+  publish_date: '2023-02-10'
+  value: 306026.08
+  reason: Increase in funding
+- ga_version_id: GA164301-V4
+  ga_id: GA164301
+  publish_date: '2023-03-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA164301-V5
+  ga_id: GA164301
+  publish_date: '2024-09-13'
+  value: 316736.99
+  reason: Change to End Date

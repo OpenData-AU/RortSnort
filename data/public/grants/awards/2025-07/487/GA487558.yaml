@@ -1,0 +1,42 @@
+award:
+  ga_id: GA487558
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 53911.92
+  variation_value: 5209.889999999999
+  recipient_name: Wyndarra Centre Incorporated
+  recipient_abn: '38938615312'
+  recipient_suburb: SMITHTON
+  recipient_postcode: '7330'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 59121.81
+revisions:
+- ga_version_id: GA487558-V1
+  ga_id: GA487558
+  publish_date: '2026-02-04'
+  value: 1181.9
+  reason: Increase in funding
+- ga_version_id: GA487558-V2
+  ga_id: GA487558
+  publish_date: '2026-06-10'
+  value: 3188.99
+  reason: Increase in funding
+- ga_version_id: GA487558-V3
+  ga_id: GA487558
+  publish_date: '2026-11-27'
+  value: 839.0
+  reason: Increase in funding

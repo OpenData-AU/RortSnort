@@ -1,0 +1,35 @@
+award:
+  ga_id: GA80742
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Accelerating Commercialisation
+  sub_program: Automated fault detection in water pipeinfrastructure
+  category: Business Development
+  go_id: GO110
+  selection_process: Open Competitive
+  purpose: VAPAR has developed a web platform that uses artificial intelligence to
+    automate fault detection directly from the inspection footage of underground water
+    pipes. This solution speeds up the remediation process for damaged pipes, while
+    reducing errors and subjectivity from the current manual process. Accelerating
+    Commercialisation support will be used to help VAPAR to complete the development
+    of their prototype, strengthen their service offering and scale to global markets.
+  approval_date: '2020-04-09'
+  publish_date: '2020-06-02'
+  start_date: '2020-05-28'
+  end_date: '2026-09-30'
+  value: 539000.0
+  variation_value: 220000.0
+  recipient_name: VAPAR INNOVATION PTY LTD
+  recipient_abn: '31632779670'
+  recipient_suburb: Greystanes
+  recipient_postcode: '2145'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2000
+  total_value: 759000.0
+revisions:
+- ga_version_id: GA80742-V1
+  ga_id: GA80742
+  publish_date: '2021-07-22'
+  value: 220000.0
+  reason: Extend end date, increase funds

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA1217
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Health Multidisciplinary Training Programme
+  sub_program: Rural Health Multidisciplinary Training Programme
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Rural Health Multidisciplinary Training Programme aims to increase
+    the rural health workforce by supporting universities to deliver quality medical,
+    multidisciplinary and dental training in rural communities and promote/encourage
+    rural careers
+  approval_date: '2017-12-20'
+  publish_date: '2018-02-02'
+  start_date: '2018-01-01'
+  end_date: '2018-12-31'
+  value: 12000.0
+  variation_value: 1200.0
+  recipient_name: Bond University Limited
+  recipient_abn: '88010694121'
+  recipient_suburb: ROBINA
+  recipient_postcode: '4226'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13200.0
+revisions:
+- ga_version_id: GA1217-V1
+  ga_id: GA1217
+  publish_date: '2018-03-06'
+  value: 1200.0
+  reason: GST

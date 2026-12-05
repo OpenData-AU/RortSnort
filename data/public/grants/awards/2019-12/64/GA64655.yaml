@@ -1,0 +1,49 @@
+award:
+  ga_id: GA64655
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'The right to be forgotten: GDPR modelling in cross-domain social networks'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project aims to develop a theoretical model and practical mechanisms
+    to address the critical challenge "“ 'right to be forgotten’ - raised from the
+    General Data Protection Regulation (GDPR) with minimal compromising of the utility
+    of the data. To achieve the aim, we will design a 'right to be forgotten’ framework
+    and associated erasure mechanisms that are effective even information is derived
+    from multiple related social networks. The framework will be created by identifying
+    heterogeneous information, modelling individual behaviour patterns and designing
+    erasure policies. The outcomes of the project can be used by the government to
+    provide privacy guarantees to Australian cyberspace and by industry to protect
+    their clients’ privacy.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 450000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA64655-V1
+  ga_id: GA64655
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64655-V2
+  ga_id: GA64655
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64655-V3
+  ga_id: GA64655
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant

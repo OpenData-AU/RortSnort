@@ -1,0 +1,30 @@
+award:
+  ga_id: GA1228
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: MedsASSIST
+  sub_program: MedsASSIST
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Pharmaceutical Benefits
+  approval_date: '2017-12-19'
+  publish_date: '2018-02-02'
+  start_date: '2018-01-25'
+  end_date: '2018-02-01'
+  value: 150000.0
+  variation_value: 15000.0
+  recipient_name: The Pharmacy Guild of Australia
+  recipient_abn: '84519669143'
+  recipient_suburb: BARTON
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 165000.0
+revisions:
+- ga_version_id: GA1228-V1
+  ga_id: GA1228
+  publish_date: '2018-03-06'
+  value: 15000.0
+  reason: GST

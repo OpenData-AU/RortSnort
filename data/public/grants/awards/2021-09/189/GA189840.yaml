@@ -1,0 +1,44 @@
+award:
+  ga_id: GA189840
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Making Anomaly Detection Interpretable & Actionable in Hostile Environments
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4383
+  selection_process: Targeted or Restricted Competitive
+  purpose: Anomaly detection plays a vital role in cyber security to identify threat
+    patterns hidden within large volumes of data. However, current approaches experience
+    high false alarm rates in noisy, heterogeneous and adversarial environments. This
+    project aims to identify and interpret anomalies that can disrupt system performance
+    by introducing the concept of actionable anomalies. It will significantly advance
+    the effectiveness of anomaly detection by developing algorithms that distil local
+    and global structures of data to characterise actionable anomalies and explain
+    their outlying aspects. Project outcomes will enhance the security, trustworthiness
+    and fault-tolerance of critical systems, contributing to international efforts
+    in cyber security.
+  approval_date: '2021-09-15'
+  publish_date: '2021-09-21'
+  start_date: '2022-01-01'
+  end_date: '2024-12-31'
+  value: 443830.2
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA189840-V1
+  ga_id: GA189840
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA189840-V2
+  ga_id: GA189840
+  publish_date: '2025-05-20'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA22411
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Northern Territory Jobs Package
+  sub_program: Northern Territory Jobs Package
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Northern Territory Jobs Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-10-02'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 69680.05
+  variation_value: 70655.57
+  recipient_name: Belyuen Shire
+  recipient_abn: '88194280330'
+  recipient_suburb: COX PENINSULA
+  recipient_postcode: 0822
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 140335.62
+revisions:
+- ga_version_id: GA22411-V1
+  ga_id: GA22411
+  publish_date: '2020-08-26'
+  value: 70655.57
+  reason: Change to End Date

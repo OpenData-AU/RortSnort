@@ -1,0 +1,49 @@
+award:
+  ga_id: GA28636
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Robust learning of dynamic systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: Robots and other autonomous machines use models of the real world to predict
+    the result of their actions and make decisions, but existing methods used for
+    machine-learning are unreliable in many cases and can be easily fooled. This project
+    aims to make machine-learning of dynamic system models reliable, accurate, and
+    secure. The outcomes of this project will be new models and algorithms that ensure
+    safety and increase accuracy of models learned from data. This project will benefit
+    robotics, control engineering, infrastructure automation, and other fields that
+    demand the capability to model physical systems from limited data. It will also
+    improve cybersecurity by making learning algorithms resilient to deliberate attacks
+    with false data.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 505000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA28636-V1
+  ga_id: GA28636
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28636-V2
+  ga_id: GA28636
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28636-V3
+  ga_id: GA28636
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant

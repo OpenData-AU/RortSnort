@@ -1,0 +1,33 @@
+award:
+  ga_id: GA220110
+  uuid: null
+  agency: Department of Employment and Workplace Relations
+  program: Industry Training Hubs
+  sub_program: Skill Up for Tomorrow's Jobs and Industry
+  category: Vocational Education
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The purpose of the grant is to deliver a multi-skilled pre-employment program
+    to Year 11 and 12 students to gain skills in VET pathways aligned with skill shortage
+    occupations in the Shepparton region.
+  approval_date: '2022-02-08'
+  publish_date: '2022-03-09'
+  start_date: '2022-04-01'
+  end_date: '2023-01-15'
+  value: 120274.0
+  variation_value: -22205.7
+  recipient_name: Goulburn Ovens Institute of TAFE (GOTAFE)
+  recipient_abn: '33549081413'
+  recipient_suburb: Shepparton
+  recipient_postcode: '3630'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3630
+  total_value: 98068.3
+revisions:
+- ga_version_id: GA220110-V1
+  ga_id: GA220110
+  publish_date: '2023-09-15'
+  value: -22205.7
+  reason: Reduced costs to project identified by recipient in the project final report's
+    financial statement.

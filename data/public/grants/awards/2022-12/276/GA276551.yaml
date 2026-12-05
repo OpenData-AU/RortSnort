@@ -1,0 +1,38 @@
+award:
+  ga_id: GA276551
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Ideas Grants
+  sub_program: Spatial analysis to investigate cancer evolution as a complex ecosystem
+    of interacting tumour populations
+  category: Medical Research
+  go_id: GO5477
+  selection_process: Targeted or Restricted Competitive
+  purpose: Cancer is a disease where cells grow rapidly, creating tumours. However,
+    all tumour cells are not the same. There can be multiple cell types within a single
+    tumour. These are likely interacting, helping each other grow. We aim to understand
+    which tumour cells are cooperating with each other in prostate cancer that has
+    spread using computational methods. With this, we hope to develop a new type of
+    treatment that works by disrupting how tumour cells talk with each other and thus
+    kill tumours.
+  approval_date: '2022-10-26'
+  publish_date: '2022-12-19'
+  start_date: '2023-01-01'
+  end_date: '2026-12-31'
+  value: 978228.0
+  variation_value: null
+  recipient_name: University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: Parkville
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA276551-V1
+  ga_id: GA276551
+  publish_date: '2026-11-09'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

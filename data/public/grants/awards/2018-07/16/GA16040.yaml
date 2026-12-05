@@ -1,0 +1,63 @@
+award:
+  ga_id: GA16040
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are specialised, therapeutic care services including occupational
+    therapy, physiotherapy and speech therapy that are intended to improve, maintain
+    or slow deterioration of a person?s functional abilities.
+  approval_date: '2018-04-01'
+  publish_date: '2018-07-24'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 1532335.8
+  variation_value: -330344.03
+  recipient_name: Minister for Human Services as represented by the Department of
+    Human Services
+  recipient_abn: '11525031744'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1201991.77
+revisions:
+- ga_version_id: GA16040-V1
+  ga_id: GA16040
+  publish_date: '2018-11-21'
+  value: -10138.27
+  reason: Decrease in funding
+- ga_version_id: GA16040-V2
+  ga_id: GA16040
+  publish_date: '2018-12-06'
+  value: -65978.72
+  reason: Decrease in funding
+- ga_version_id: GA16040-V3
+  ga_id: GA16040
+  publish_date: '2018-12-24'
+  value: -489568.74
+  reason: Decrease in funding
+- ga_version_id: GA16040-V4
+  ga_id: GA16040
+  publish_date: '2019-03-29'
+  value: -570.41
+  reason: Decrease in funding
+- ga_version_id: GA16040-V5
+  ga_id: GA16040
+  publish_date: '2020-08-26'
+  value: 212334.68
+  reason: Change to End Date
+- ga_version_id: GA16040-V6
+  ga_id: GA16040
+  publish_date: '2020-10-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA16040-V7
+  ga_id: GA16040
+  publish_date: '2020-12-11'
+  value: 23577.43
+  reason: Increase in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA481921
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Flexible Mental Health
+  sub_program: PHN Flexible Mental Health
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: PHNs plan and commission regionally appropriate primary mental health services
+    to address the prioritised primary mental health care needs in their community,
+    and improve the efficiency effectiveness and coordination of care.
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-06-30'
+  value: 7366302.39
+  variation_value: 7422359.649999999
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14788662.04
+revisions:
+- ga_version_id: GA481921-V1
+  ga_id: GA481921
+  publish_date: '2026-02-04'
+  value: 279408.8
+  reason: Increase in funding
+- ga_version_id: GA481921-V2
+  ga_id: GA481921
+  publish_date: '2026-07-02'
+  value: 7142950.85
+  reason: Change to End Date

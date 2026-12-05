@@ -1,0 +1,38 @@
+award:
+  ga_id: GA365277
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-03-06'
+  publish_date: '2024-04-29'
+  start_date: '2024-04-26'
+  end_date: '2024-07-31'
+  value: 13860.0
+  variation_value: 28690.2
+  recipient_name: Warren Meals on Wheels Incorporated
+  recipient_abn: '70750626556'
+  recipient_suburb: WARREN
+  recipient_postcode: '2824'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 42550.2
+revisions:
+- ga_version_id: GA365277-V1
+  ga_id: GA365277
+  publish_date: '2024-06-03'
+  value: 28690.2
+  reason: Increase in funding
+- ga_version_id: GA365277-V2
+  ga_id: GA365277
+  publish_date: '2024-09-10'
+  value: null
+  reason: Change to End Date

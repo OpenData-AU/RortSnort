@@ -1,0 +1,45 @@
+award:
+  ga_id: GA207659
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2022-01-04'
+  start_date: '2022-01-01'
+  end_date: '2022-12-31'
+  value: 37783.59
+  variation_value: 43625.63
+  recipient_name: Integrated Disability Support Services Ltd
+  recipient_abn: '50618340668'
+  recipient_suburb: BUNDABERG
+  recipient_postcode: '4670'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 81409.22
+revisions:
+- ga_version_id: GA207659-V1
+  ga_id: GA207659
+  publish_date: '2022-08-17'
+  value: 1611.27
+  reason: Increase in funding
+- ga_version_id: GA207659-V2
+  ga_id: GA207659
+  publish_date: '2022-10-19'
+  value: 41006.13
+  reason: Increase in funding
+- ga_version_id: GA207659-V3
+  ga_id: GA207659
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA207659-V4
+  ga_id: GA207659
+  publish_date: '2023-07-31'
+  value: 1008.23
+  reason: Increase in funding

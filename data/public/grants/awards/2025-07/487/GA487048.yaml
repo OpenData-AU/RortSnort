@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487048
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 87953.34
+  variation_value: 3187.6400000000003
+  recipient_name: Mt Gravatt Community Centre Inc.
+  recipient_abn: '64764139090'
+  recipient_suburb: UPPER MT GRAVATT
+  recipient_postcode: '4122'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 91140.98
+revisions:
+- ga_version_id: GA487048-V1
+  ga_id: GA487048
+  publish_date: '2026-02-04'
+  value: 1928.14
+  reason: Increase in funding
+- ga_version_id: GA487048-V2
+  ga_id: GA487048
+  publish_date: '2026-11-27'
+  value: 1259.5
+  reason: Increase in funding

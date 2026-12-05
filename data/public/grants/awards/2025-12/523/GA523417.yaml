@@ -1,0 +1,38 @@
+award:
+  ga_id: GA523417
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Universal uncertainty quantification using deep learning
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7423
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a new and universal approach to uncertainty
+    quantification using deep learning. This project expects to use innovative deep
+    learning tools to develop the first simultaneously tractable and expressive models
+    that can be used directly to quantify uncertainty, a significant unsolved problem.
+    Expected outcomes of this project include a general framework for directly quantifying
+    uncertainty, surpassing current methods which are unable to use big data or are
+    indirect, slow, inexact or inexpressive. This should provide significant benefits
+    for trusted uncertainty quantification using deep learning, with demonstrated
+    downstream applications in manufacturing and coastal bathymetry.
+  approval_date: '2025-12-19'
+  publish_date: '2025-12-23'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 520058.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA523417-V1
+  ga_id: GA523417
+  publish_date: '2026-03-24'
+  value: null
+  reason: Variation to Grant

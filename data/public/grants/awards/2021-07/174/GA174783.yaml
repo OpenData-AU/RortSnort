@@ -1,0 +1,45 @@
+award:
+  ga_id: GA174783
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 243407.03
+  variation_value: 2797.03
+  recipient_name: CareChoice (Aust) Pty Ltd ATF Carechoice Business Trust
+  recipient_abn: '32730624537'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 246204.06
+revisions:
+- ga_version_id: GA174783-V1
+  ga_id: GA174783
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174783-V2
+  ga_id: GA174783
+  publish_date: '2022-08-22'
+  value: 2797.03
+  reason: Increase in funding
+- ga_version_id: GA174783-V3
+  ga_id: GA174783
+  publish_date: '2022-10-19'
+  value: 130877.01
+  reason: Increase in funding
+- ga_version_id: GA174783-V4
+  ga_id: GA174783
+  publish_date: '2022-12-11'
+  value: -130877.01
+  reason: Decrease in funding

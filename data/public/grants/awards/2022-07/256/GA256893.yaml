@@ -1,0 +1,48 @@
+award:
+  ga_id: GA256893
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Peak & Advisory Bodies
+  sub_program: Health Peak & Advisory Bodies
+  category: Public Health Services
+  go_id: GO4487
+  selection_process: Open Competitive
+  purpose: This Programme aims to provide the Australian Government with access to
+    high quality health sector information to improve the capacity, quality and safety
+    of Australia's health care system.
+  approval_date: '2022-02-28'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2025-06-30'
+  value: 1026300.0
+  variation_value: 732915.04
+  recipient_name: Australasian Society for HIV, Viral Hepatitis and Sexual Health
+    Medicine
+  recipient_abn: '48264545457'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1759215.04
+revisions:
+- ga_version_id: GA256893-V1
+  ga_id: GA256893
+  publish_date: '2025-02-26'
+  value: 11289.3
+  reason: Increase in funding
+- ga_version_id: GA256893-V2
+  ga_id: GA256893
+  publish_date: '2025-03-24'
+  value: 342100.0
+  reason: Change to End Date
+- ga_version_id: GA256893-V3
+  ga_id: GA256893
+  publish_date: '2025-12-11'
+  value: 18712.87
+  reason: Increase in funding
+- ga_version_id: GA256893-V4
+  ga_id: GA256893
+  publish_date: '2026-06-03'
+  value: 360812.87
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA9877
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-07-17'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 132000.0
+  variation_value: -66000.0
+  recipient_name: Roxby Downs Area School OSHC
+  recipient_abn: '85533582776'
+  recipient_suburb: ROXBY DOWNS
+  recipient_postcode: '5725'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 66000.0
+revisions:
+- ga_version_id: GA9877-V1
+  ga_id: GA9877
+  publish_date: '2018-11-02'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA9877-V2
+  ga_id: GA9877
+  publish_date: '2020-08-31'
+  value: -66000.0
+  reason: Decrease in funding

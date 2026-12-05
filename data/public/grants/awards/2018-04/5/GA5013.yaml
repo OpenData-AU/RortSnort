@@ -1,0 +1,38 @@
+award:
+  ga_id: GA5013
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 157902.18
+  variation_value: 0.0
+  recipient_name: Murray Human Services Inc.
+  recipient_abn: '92518972854'
+  recipient_suburb: ECHUCA
+  recipient_postcode: '3564'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 157902.18
+revisions:
+- ga_version_id: GA5013-V1
+  ga_id: GA5013
+  publish_date: '2019-03-19'
+  value: 130114.97
+  reason: Increase in funding
+- ga_version_id: GA5013-V2
+  ga_id: GA5013
+  publish_date: '2020-08-26'
+  value: -130114.97
+  reason: Decrease in funding

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA590314
+  uuid: null
+  agency: Department of Education
+  program: Community Child Care Fund Program - Open Competitive
+  sub_program: CCCF Open Competitive Sustainability Support
+  category: Child Care
+  go_id: GO4595
+  selection_process: One-off/Ad hoc
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2021-07-01'
+  publish_date: '2026-10-21'
+  start_date: '2024-01-22'
+  end_date: '2025-03-31'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Helping Hands Burnside
+  recipient_abn: '49134154162'
+  recipient_suburb: NAMBOUR
+  recipient_postcode: '4560'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590314-V1
+  ga_id: GA590314
+  publish_date: '2026-10-21'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA188287.

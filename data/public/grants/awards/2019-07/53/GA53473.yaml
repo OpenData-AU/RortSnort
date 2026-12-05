@@ -1,0 +1,33 @@
+award:
+  ga_id: GA53473
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Personal Care
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 694365.01
+  variation_value: 10415.48
+  recipient_name: Hobsons Bay City Council
+  recipient_abn: '24936107898'
+  recipient_suburb: ALTONA
+  recipient_postcode: '3018'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 704780.49
+revisions:
+- ga_version_id: GA53473-V1
+  ga_id: GA53473
+  publish_date: '2019-11-18'
+  value: 10415.48
+  reason: Increase in funding

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA481989
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AC Viability Sppt Prog Mkt Adj Program
+  sub_program: AC Viability Sppt Prog Mkt Adj Program
+  category: Aged Care
+  go_id: GO6241
+  selection_process: Closed Non-Competitive
+  purpose: Aged Care Viability Support Programs - Market Adjustment Program
+  approval_date: '2025-06-25'
+  publish_date: '2025-07-08'
+  start_date: '2025-06-27'
+  end_date: '2026-01-30'
+  value: 2200000.0
+  variation_value: null
+  recipient_name: Cootamundra Health Care Co-operative Limited
+  recipient_abn: '66028168206'
+  recipient_suburb: COOTAMUNDRA
+  recipient_postcode: '2590'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA481989-V1
+  ga_id: GA481989
+  publish_date: '2025-07-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA481989-V2
+  ga_id: GA481989
+  publish_date: '2026-07-23'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,50 @@
+award:
+  ga_id: GA106807
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 39040.0
+  variation_value: 24640.0
+  recipient_name: Trinity Care Pty. Ltd.
+  recipient_abn: '57091374944'
+  recipient_suburb: GREENSBOROUGH
+  recipient_postcode: '3088'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 63680.0
+revisions:
+- ga_version_id: GA106807-V1
+  ga_id: GA106807
+  publish_date: '2020-09-16'
+  value: 1600.0
+  reason: Increase in funding
+- ga_version_id: GA106807-V2
+  ga_id: GA106807
+  publish_date: '2020-11-17'
+  value: 2400.0
+  reason: Increase in funding
+- ga_version_id: GA106807-V3
+  ga_id: GA106807
+  publish_date: '2020-11-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA106807-V4
+  ga_id: GA106807
+  publish_date: '2021-02-26'
+  value: 20640.0
+  reason: Increase in funding
+- ga_version_id: GA106807-V5
+  ga_id: GA106807
+  publish_date: '2021-03-12'
+  value: null
+  reason: Change to End Date

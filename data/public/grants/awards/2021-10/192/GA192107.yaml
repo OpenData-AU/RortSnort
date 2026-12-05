@@ -1,0 +1,39 @@
+award:
+  ga_id: GA192107
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Vertiia Powertrain development, for highspeed eVTOL Transport
+  category: Industry Innovation
+  go_id: GO4636
+  selection_process: Open Competitive
+  purpose: Vertiia is an Australian developed electric Vertical Take-off and Landing
+    (eVTOL) Aircraft, that will provide rapid response air ambulance and low cost
+    passenger transport for regional and remote Australia. This project will enable
+    the optimisation and development of a quiet, efficient and lightweight propulsion
+    system tailored for Vertiia. Off the shelf motors, prop-rotors and power electronics
+    have significant room for improvement in eVTOL applications, with several emerging
+    technologies that will greatly increase range, and reduce noise and cost.  Optimising
+    these components will increase Vertiia's potential to operate in noise sensitive
+    areas and enable the delivery of the lowest cost transport as an air ambulance
+    or air taxi.
+  approval_date: '2021-08-25'
+  publish_date: '2021-10-07'
+  start_date: '2021-09-28'
+  end_date: '2023-12-29'
+  value: 3300000.0
+  variation_value: null
+  recipient_name: AMSL AERO PTY LTD
+  recipient_abn: '57619882530'
+  recipient_suburb: STANMORE
+  recipient_postcode: '2048'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2200
+  total_value: null
+revisions:
+- ga_version_id: GA192107-V1
+  ga_id: GA192107
+  publish_date: '2024-03-21'
+  value: null
+  reason: Extending end date

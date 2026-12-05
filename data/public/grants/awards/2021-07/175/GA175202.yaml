@@ -1,0 +1,52 @@
+award:
+  ga_id: GA175202
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parent Support Services
+  sub_program: Children and Parent Support Services
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides funding to early intervention and prevention services and resources
+    that are aimed at improving children?s development and wellbeing and supporting
+    the capacity of those in a parenting role.
+  approval_date: '2021-04-12'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 4767257.02
+  variation_value: 1484938.4799999995
+  recipient_name: Save the Children Australia
+  recipient_abn: '99008610035'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6252195.499999999
+revisions:
+- ga_version_id: GA175202-V1
+  ga_id: GA175202
+  publish_date: '2021-12-16'
+  value: 52439.84
+  reason: Increase in funding
+- ga_version_id: GA175202-V2
+  ga_id: GA175202
+  publish_date: '2023-02-23'
+  value: 227574.04
+  reason: Increase in funding
+- ga_version_id: GA175202-V3
+  ga_id: GA175202
+  publish_date: '2023-03-30'
+  value: 7229547.6
+  reason: Increase in funding
+- ga_version_id: GA175202-V4
+  ga_id: GA175202
+  publish_date: '2023-06-09'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA175202-V5
+  ga_id: GA175202
+  publish_date: '2023-09-29'
+  value: -6024623.0
+  reason: Decrease in funding

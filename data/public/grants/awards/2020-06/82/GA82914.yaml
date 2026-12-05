@@ -1,0 +1,30 @@
+award:
+  ga_id: GA82914
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-05-13'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-03'
+  end_date: '2021-06-30'
+  value: 42768.0
+  variation_value: null
+  recipient_name: Central Bayside Community Health Services Limited
+  recipient_abn: '50362120798'
+  recipient_suburb: PARKDALE
+  recipient_postcode: '3195'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA82914-V1
+  ga_id: GA82914
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,52 @@
+award:
+  ga_id: GA7494
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 596872.0
+  variation_value: 978272.98
+  recipient_name: Bayley House
+  recipient_abn: '79262349071'
+  recipient_suburb: BRIGHTON
+  recipient_postcode: '3186'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1575144.98
+revisions:
+- ga_version_id: GA7494-V1
+  ga_id: GA7494
+  publish_date: '2019-02-26'
+  value: 491584.62
+  reason: Increase in funding
+- ga_version_id: GA7494-V2
+  ga_id: GA7494
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA7494-V3
+  ga_id: GA7494
+  publish_date: '2020-08-26'
+  value: 503874.23
+  reason: Change to End Date
+- ga_version_id: GA7494-V4
+  ga_id: GA7494
+  publish_date: '2020-10-21'
+  value: -10575.88
+  reason: Decrease in funding
+- ga_version_id: GA7494-V5
+  ga_id: GA7494
+  publish_date: '2021-01-11'
+  value: -6609.99
+  reason: Decrease in funding

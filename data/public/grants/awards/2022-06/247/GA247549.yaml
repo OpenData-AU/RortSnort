@@ -1,0 +1,35 @@
+award:
+  ga_id: GA247549
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-24'
+  publish_date: '2022-06-15'
+  start_date: '2022-06-14'
+  end_date: '2022-06-30'
+  value: 26960.0
+  variation_value: 520.0
+  recipient_name: Nazareth Lutheran Senior Citizens Home
+  recipient_abn: '84969731247'
+  recipient_suburb: WOOLLOONGABBA
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27480.0
+revisions:
+- ga_version_id: GA247549-V1
+  ga_id: GA247549
+  publish_date: '2022-08-05'
+  value: 520.0
+  reason: Increase in funding
+- ga_version_id: GA247549-V2
+  ga_id: GA247549
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA225563
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-03-01'
+  publish_date: '2022-04-04'
+  start_date: '2022-03-01'
+  end_date: '2024-08-29'
+  value: 30250.0
+  variation_value: -2750.0
+  recipient_name: EAST FORGED PTY LTD
+  recipient_abn: '29632440110'
+  recipient_suburb: Wilston
+  recipient_postcode: '4051'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4051
+  total_value: 27500.0
+revisions:
+- ga_version_id: GA225563-V1
+  ga_id: GA225563
+  publish_date: '2022-08-08'
+  value: -2750.0
+  reason: Remove GST from Grant Amount

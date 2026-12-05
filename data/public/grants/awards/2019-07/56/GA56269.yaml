@@ -1,0 +1,37 @@
+award:
+  ga_id: GA56269
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Media and Communications Strategies
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO4288
+  selection_process: Closed Non-Competitive
+  purpose: Reduce the stigma around suicide and raise awareness of suicide prevention
+    through population based campaigns and web-based resources as well as reduce inappropriate
+    media coverage of suicide.
+  approval_date: '2019-03-05'
+  publish_date: '2019-07-18'
+  start_date: '2019-07-12'
+  end_date: '2021-06-30'
+  value: 549749.2
+  variation_value: 274874.6
+  recipient_name: ReachOut Australia
+  recipient_abn: '27075428787'
+  recipient_suburb: PYRMONT
+  recipient_postcode: '2009'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 824623.7999999999
+revisions:
+- ga_version_id: GA56269-V1
+  ga_id: GA56269
+  publish_date: '2021-02-26'
+  value: 274874.6
+  reason: Increase in funding
+- ga_version_id: GA56269-V2
+  ga_id: GA56269
+  publish_date: '2021-03-26'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,59 @@
+award:
+  ga_id: GA64823
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Unlocking Mass Mobile Video Analytics with Advanced Neural Memory Networks
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project will develop neural memory architectures and dense spatial-temporal
+    bundle adjustment to predict movement, behaviour, and perform multi-sensor fusion
+    across large asynchronous video feeds. This capability will allow us to better
+    interrogate and analyse mass video information recorded from the vast number of
+    smartphones, action cameras, and surveillance cameras which exist at public events
+    of interest. Outcomes include the ability to ingest multiple video feeds into
+    a dense and dynamic 3D reconstruction for knowledge representation and discovery,
+    and analysis of events and behaviour through new spatio-temporal analytic approaches.
+    This will offer significant benefits for video forensic analysis, policing, and
+    emergency response.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 440000.0
+  variation_value: null
+  recipient_name: Queensland University of Technology
+  recipient_abn: '83791724622'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: null
+revisions:
+- ga_version_id: GA64823-V1
+  ga_id: GA64823
+  publish_date: '2020-05-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64823-V2
+  ga_id: GA64823
+  publish_date: '2021-04-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64823-V3
+  ga_id: GA64823
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64823-V4
+  ga_id: GA64823
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64823-V5
+  ga_id: GA64823
+  publish_date: '2023-12-12'
+  value: null
+  reason: Variation to Grant

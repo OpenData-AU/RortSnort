@@ -1,0 +1,35 @@
+award:
+  ga_id: GA234847
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-04'
+  start_date: '2022-05-02'
+  end_date: '2022-06-30'
+  value: 444160.0
+  variation_value: 27000.0
+  recipient_name: Murrumbidgee Local Health District
+  recipient_abn: '71172428618'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 471160.0
+revisions:
+- ga_version_id: GA234847-V1
+  ga_id: GA234847
+  publish_date: '2022-08-05'
+  value: 27000.0
+  reason: Increase in funding
+- ga_version_id: GA234847-V2
+  ga_id: GA234847
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

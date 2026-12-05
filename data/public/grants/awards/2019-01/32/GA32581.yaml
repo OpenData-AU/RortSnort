@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32581
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-10'
+  end_date: '2021-06-30'
+  value: 38500.0
+  variation_value: 43854.92
+  recipient_name: Ku-Ring-Gai Neighbourhood Centre Ltd
+  recipient_abn: '22874067312'
+  recipient_suburb: ST IVES
+  recipient_postcode: '2075'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 82354.92
+revisions:
+- ga_version_id: GA32581-V1
+  ga_id: GA32581
+  publish_date: '2020-08-26'
+  value: 7700.0
+  reason: Increase in funding
+- ga_version_id: GA32581-V2
+  ga_id: GA32581
+  publish_date: '2021-04-12'
+  value: 16166.76
+  reason: Increase in funding
+- ga_version_id: GA32581-V3
+  ga_id: GA32581
+  publish_date: '2021-05-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32581-V4
+  ga_id: GA32581
+  publish_date: '2022-05-03'
+  value: 19250.0
+  reason: Increase in funding
+- ga_version_id: GA32581-V5
+  ga_id: GA32581
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32581-V6
+  ga_id: GA32581
+  publish_date: '2023-07-07'
+  value: 738.16
+  reason: Increase in funding

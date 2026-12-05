@@ -1,0 +1,63 @@
+award:
+  ga_id: GA103318
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-24'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 22430.52
+  variation_value: 54331.7
+  recipient_name: TEAM HOLIDAY PTY LTD
+  recipient_abn: '48064502344'
+  recipient_suburb: MOORABBIN
+  recipient_postcode: '3189'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3204
+  total_value: 76762.22
+revisions:
+- ga_version_id: GA103318-V1
+  ga_id: GA103318
+  publish_date: '2020-08-20'
+  value: 11962.92
+  reason: Additional Viability Support Payment
+- ga_version_id: GA103318-V2
+  ga_id: GA103318
+  publish_date: '2020-09-01'
+  value: 2990.74
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA103318-V3
+  ga_id: GA103318
+  publish_date: '2020-09-07'
+  value: 5981.49
+  reason: Additional support payment eligibility
+- ga_version_id: GA103318-V4
+  ga_id: GA103318
+  publish_date: '2020-09-29'
+  value: 3987.64
+  reason: Two Week Extension Victoria
+- ga_version_id: GA103318-V5
+  ga_id: GA103318
+  publish_date: '2020-10-16'
+  value: 21932.07
+  reason: Low Charged Hours
+- ga_version_id: GA103318-V6
+  ga_id: GA103318
+  publish_date: '2020-10-16'
+  value: 13458.3
+  reason: OSHC Extension
+- ga_version_id: GA103318-V7
+  ga_id: GA103318
+  publish_date: '2021-10-07'
+  value: -5981.46
+  reason: Change in Service Eligibility

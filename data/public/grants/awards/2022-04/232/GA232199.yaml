@@ -1,0 +1,35 @@
+award:
+  ga_id: GA232199
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-21'
+  start_date: '2022-04-19'
+  end_date: '2022-06-30'
+  value: 44800.0
+  variation_value: 2720.0
+  recipient_name: Guildford Management Pty. Limited
+  recipient_abn: '57080995679'
+  recipient_suburb: GUILDFORD
+  recipient_postcode: '2161'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47520.0
+revisions:
+- ga_version_id: GA232199-V1
+  ga_id: GA232199
+  publish_date: '2022-08-05'
+  value: 2720.0
+  reason: Increase in funding
+- ga_version_id: GA232199-V2
+  ga_id: GA232199
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

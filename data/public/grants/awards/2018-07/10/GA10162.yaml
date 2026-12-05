@@ -1,0 +1,32 @@
+award:
+  ga_id: GA10162
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Government International Exhibitions Insurance program
+  sub_program: International Exhibition
+  category: Museums and Galleries
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: For the purpose of purchasing insurance for a significant international
+    exhibition.
+  approval_date: '2018-05-18'
+  publish_date: '2018-07-19'
+  start_date: '2018-07-09'
+  end_date: '2018-12-12'
+  value: 4000.0
+  variation_value: -388.55
+  recipient_name: National Museum Of Australia
+  recipient_abn: '70592297967'
+  recipient_suburb: Acton
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3611.45
+revisions:
+- ga_version_id: GA10162-V1
+  ga_id: GA10162
+  publish_date: '2018-09-04'
+  value: -388.55
+  reason: Cost changes

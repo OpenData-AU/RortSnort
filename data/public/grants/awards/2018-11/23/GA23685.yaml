@@ -1,0 +1,31 @@
+award:
+  ga_id: GA23685
+  uuid: null
+  agency: National Disability Insurance Agency (NDIA)
+  program: Local Area Coordination Transition Services TAS
+  sub_program: Local Area Coordination Transition Services TAS
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: To assist people with disabilities and their carers to access the benefits
+    of the NDIS.
+  approval_date: '2016-05-06'
+  publish_date: '2018-11-01'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 5646064.6
+  variation_value: null
+  recipient_name: Mission Australia
+  recipient_abn: '15000002522'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA23685-V1
+  ga_id: GA23685
+  publish_date: '2019-01-18'
+  value: null
+  reason: Decrease in funding

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA188856
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Deciphering molecular genetic mechanisms underlying chromatin interactions
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4383
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'This project aims to generate the high confidence map of enhancer-promoter
+    links in 61 tissues and cells through robust integration of novel machine learning
+    tools with genomic and epigenomic datasets. Understanding which key elements in
+    the genome may be important to fine-tune gene expression is essential for understanding
+    biological pathways. The expected outcomes include i) New tools to robustly identify
+    true chromatin pairs; ii) Comperehensive maps of regulatory interactomes in 61
+    tissues & cells, which will provide a roadmap for interpreting & prioritising
+    noncoding variants.
+
+    This should provide significant benefit to Australia''s capacity for cutting-edge
+    genomics research through fundamental understanding of gene regulation mechanism.'
+  approval_date: '2021-09-09'
+  publish_date: '2021-09-14'
+  start_date: '2022-01-01'
+  end_date: '2024-12-31'
+  value: 496797.4
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA188856-V1
+  ga_id: GA188856
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA188856-V2
+  ga_id: GA188856
+  publish_date: '2021-12-21'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,68 @@
+award:
+  ga_id: GA53871
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 42617.33
+  variation_value: 211053.99
+  recipient_name: Upper Murray Family Care Inc.
+  recipient_abn: '99081624768'
+  recipient_suburb: WODONGA
+  recipient_postcode: '3690'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 253671.32
+revisions:
+- ga_version_id: GA53871-V1
+  ga_id: GA53871
+  publish_date: '2019-11-22'
+  value: 639.27
+  reason: Increase in funding
+- ga_version_id: GA53871-V2
+  ga_id: GA53871
+  publish_date: '2020-04-20'
+  value: 88557.28
+  reason: Increase in funding
+- ga_version_id: GA53871-V3
+  ga_id: GA53871
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53871-V4
+  ga_id: GA53871
+  publish_date: '2020-10-23'
+  value: 9396.45
+  reason: Increase in funding
+- ga_version_id: GA53871-V5
+  ga_id: GA53871
+  publish_date: '2022-03-15'
+  value: 54859.02
+  reason: Increase in funding
+- ga_version_id: GA53871-V6
+  ga_id: GA53871
+  publish_date: '2022-04-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53871-V7
+  ga_id: GA53871
+  publish_date: '2023-03-23'
+  value: 57601.97
+  reason: Increase in funding
+- ga_version_id: GA53871-V8
+  ga_id: GA53871
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date

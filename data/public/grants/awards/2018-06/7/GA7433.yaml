@@ -1,0 +1,38 @@
+award:
+  ga_id: GA7433
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-03-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 328471.39
+  variation_value: 548101.8400000001
+  recipient_name: Villa Maria Catholic Homes Limited
+  recipient_abn: '32004364103'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 876573.2300000001
+revisions:
+- ga_version_id: GA7433-V1
+  ga_id: GA7433
+  publish_date: '2019-03-19'
+  value: 270667.57
+  reason: Increase in funding
+- ga_version_id: GA7433-V2
+  ga_id: GA7433
+  publish_date: '2020-08-26'
+  value: 277434.27
+  reason: Change to End Date

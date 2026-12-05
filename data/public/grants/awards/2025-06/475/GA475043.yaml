@@ -1,0 +1,31 @@
+award:
+  ga_id: GA475043
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-14'
+  publish_date: '2025-06-04'
+  start_date: '2025-05-30'
+  end_date: '2026-11-30'
+  value: 83000.0
+  variation_value: 14000.0
+  recipient_name: Imagine Early Learning & Childcare - Valentine
+  recipient_abn: '18657133812'
+  recipient_suburb: Valentine
+  recipient_postcode: '2280'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 97000.0
+revisions:
+- ga_version_id: GA475043-V1
+  ga_id: GA475043
+  publish_date: '2026-10-20'
+  value: 14000.0
+  reason: Updates to Maximum Cap values

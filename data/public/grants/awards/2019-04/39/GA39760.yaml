@@ -1,0 +1,53 @@
+award:
+  ga_id: GA39760
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Regional Aviation Access
+  sub_program: Palm Island Aerodrome Upgrade
+  category: Infrastructure
+  go_id: GO1755
+  selection_process: Open Competitive
+  purpose: The project will demolish the existing perimeter fencing and construct
+    animal proof security fencing at the Palm Island Aerodrome. The project will enhance
+    pilot and passenger safety and security at the aerodrome.
+  approval_date: '2019-03-28'
+  publish_date: '2019-04-10'
+  start_date: '2019-04-01'
+  end_date: '2020-05-21'
+  value: 775803.0
+  variation_value: -42317.0
+  recipient_name: PALM ISLAND ABORIGINAL COUNCIL
+  recipient_abn: '68799811816'
+  recipient_suburb: GARBUTT
+  recipient_postcode: '4814'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4816
+  total_value: 733486.0
+revisions:
+- ga_version_id: GA39760-V1
+  ga_id: GA39760
+  publish_date: '2019-04-15'
+  value: -0.5
+  reason: Amend incorrect order amt
+- ga_version_id: GA39760-V2
+  ga_id: GA39760
+  publish_date: '2019-05-07'
+  value: -56422.0
+  reason: Change GST code and associated amounts
+- ga_version_id: GA39760-V3
+  ga_id: GA39760
+  publish_date: '2020-03-27'
+  value: null
+  reason: Move funds to 20/21 and extend end date
+- ga_version_id: GA39760-V4
+  ga_id: GA39760
+  publish_date: '2022-01-13'
+  value: 14105.5
+  reason: Correction to grant award details
+- ga_version_id: GA39760-V5
+  ga_id: GA39760
+  publish_date: '2024-01-15'
+  value: null
+  reason: Extension of grant term

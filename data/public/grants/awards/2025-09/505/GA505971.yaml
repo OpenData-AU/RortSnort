@@ -1,0 +1,42 @@
+award:
+  ga_id: GA505971
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parent Support Services
+  sub_program: Children and Parent Support Services
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Provides funding to early intervention and prevention services and resources
+    that are aimed at improving children's development and wellbeing and supporting
+    the capacity of those in a parenting role.
+  approval_date: '2021-04-12'
+  publish_date: '2025-09-16'
+  start_date: '2025-09-03'
+  end_date: '2026-06-30'
+  value: 169745.57
+  variation_value: 170067.24000000002
+  recipient_name: North Australian Aboriginal Family Legal Service - Aboriginal Corporation
+  recipient_abn: '94099016613'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0811
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 339812.81000000006
+revisions:
+- ga_version_id: GA505971-V1
+  ga_id: GA505971
+  publish_date: '2026-02-11'
+  value: 89657.38
+  reason: Change to End Date
+- ga_version_id: GA505971-V2
+  ga_id: GA505971
+  publish_date: '2026-06-18'
+  value: 64040.98
+  reason: Change to End Date
+- ga_version_id: GA505971-V3
+  ga_id: GA505971
+  publish_date: '2026-09-24'
+  value: 16368.88
+  reason: Increase in funding

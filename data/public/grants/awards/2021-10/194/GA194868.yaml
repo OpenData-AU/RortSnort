@@ -1,0 +1,38 @@
+award:
+  ga_id: GA194868
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Regional and Other Special Needs Building Fund
+  sub_program: Rural Regional and Other Special Needs Building Fund
+  category: Public Health Services
+  go_id: GO2790
+  selection_process: Targeted or Restricted Competitive
+  purpose: Competitive grants for the construction/upgrade of residential aged care
+    facilities in regional locations and/or for people from special needs groups,
+    supported, concessional, assisted or low means residents, where other funding
+    is not available.
+  approval_date: '2021-07-30'
+  publish_date: '2021-10-19'
+  start_date: '2021-10-15'
+  end_date: '2023-02-28'
+  value: 1243000.0
+  variation_value: -497200.0
+  recipient_name: Wagin Frail Aged Inc.
+  recipient_abn: '24229482291'
+  recipient_suburb: WAGIN
+  recipient_postcode: '6315'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 745800.0
+revisions:
+- ga_version_id: GA194868-V1
+  ga_id: GA194868
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA194868-V2
+  ga_id: GA194868
+  publish_date: '2024-03-28'
+  value: -497200.0
+  reason: Decrease in funding

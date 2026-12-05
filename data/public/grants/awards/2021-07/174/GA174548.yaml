@@ -1,0 +1,63 @@
+award:
+  ga_id: GA174548
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-20'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2022-06-30'
+  value: 79310.0
+  variation_value: 657084.09
+  recipient_name: Sensible Care Pty Ltd
+  recipient_abn: '72636226750'
+  recipient_suburb: ELTHAM
+  recipient_postcode: '3095'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 736394.09
+revisions:
+- ga_version_id: GA174548-V1
+  ga_id: GA174548
+  publish_date: '2022-03-11'
+  value: 80499.65
+  reason: Increase in funding
+- ga_version_id: GA174548-V2
+  ga_id: GA174548
+  publish_date: '2022-05-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174548-V3
+  ga_id: GA174548
+  publish_date: '2023-01-30'
+  value: 84524.64
+  reason: Increase in funding
+- ga_version_id: GA174548-V4
+  ga_id: GA174548
+  publish_date: '2023-03-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174548-V5
+  ga_id: GA174548
+  publish_date: '2023-04-05'
+  value: 84399.8
+  reason: Increase in funding
+- ga_version_id: GA174548-V6
+  ga_id: GA174548
+  publish_date: '2023-04-20'
+  value: 177310.52
+  reason: Increase in funding
+- ga_version_id: GA174548-V7
+  ga_id: GA174548
+  publish_date: '2024-09-11'
+  value: 230349.48
+  reason: Change to End Date

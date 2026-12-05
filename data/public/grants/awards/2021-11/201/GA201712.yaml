@@ -1,0 +1,60 @@
+award:
+  ga_id: GA201712
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-11'
+  start_date: '2021-11-10'
+  end_date: '2022-12-31'
+  value: 90397.76
+  variation_value: 85978.9
+  recipient_name: C and J Trust
+  recipient_abn: '54933445326'
+  recipient_suburb: MIDLAND
+  recipient_postcode: '6056'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 176376.65999999997
+revisions:
+- ga_version_id: GA201712-V1
+  ga_id: GA201712
+  publish_date: '2022-06-09'
+  value: 3201.2
+  reason: Increase in funding
+- ga_version_id: GA201712-V2
+  ga_id: GA201712
+  publish_date: '2022-08-04'
+  value: 1888.63
+  reason: Increase in funding
+- ga_version_id: GA201712-V3
+  ga_id: GA201712
+  publish_date: '2022-10-19'
+  value: 560235.65
+  reason: Increase in funding
+- ga_version_id: GA201712-V4
+  ga_id: GA201712
+  publish_date: '2022-11-01'
+  value: 484447.13
+  reason: Increase in funding
+- ga_version_id: GA201712-V5
+  ga_id: GA201712
+  publish_date: '2022-11-14'
+  value: -965853.28
+  reason: Decrease in funding
+- ga_version_id: GA201712-V6
+  ga_id: GA201712
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA201712-V7
+  ga_id: GA201712
+  publish_date: '2023-07-31'
+  value: 2059.57
+  reason: Increase in funding

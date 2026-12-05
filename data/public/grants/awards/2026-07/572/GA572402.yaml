@@ -1,0 +1,37 @@
+award:
+  ga_id: GA572402
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO1430
+  selection_process: One-off/Ad hoc
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2026-02-05'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-09-30'
+  value: 284955.0
+  variation_value: 18321.01
+  recipient_name: Womens Safety Services of Central Australia Incorporated
+  recipient_abn: '16925301707'
+  recipient_suburb: CONFIDENTIAL
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 303276.01
+revisions:
+- ga_version_id: GA572402-V1
+  ga_id: GA572402
+  publish_date: '2026-09-24'
+  value: 8263.71
+  reason: Increase in funding
+- ga_version_id: GA572402-V2
+  ga_id: GA572402
+  publish_date: '2026-11-26'
+  value: 10057.3
+  reason: Increase in funding

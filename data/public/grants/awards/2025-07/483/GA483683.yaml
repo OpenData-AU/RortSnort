@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483683
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 621585.25
+  variation_value: 22527.84
+  recipient_name: Sandy Beach Community Co-operative Society Limited
+  recipient_abn: '39853867516'
+  recipient_suburb: SANDRINGHAM
+  recipient_postcode: '3191'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 644113.09
+revisions:
+- ga_version_id: GA483683-V1
+  ga_id: GA483683
+  publish_date: '2026-01-29'
+  value: 13626.72
+  reason: Increase in funding
+- ga_version_id: GA483683-V2
+  ga_id: GA483683
+  publish_date: '2026-11-27'
+  value: 8901.12
+  reason: Increase in funding

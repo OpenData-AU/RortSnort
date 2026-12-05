@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493970
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-06-19'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-01'
+  end_date: '2025-08-31'
+  value: 94905.69
+  variation_value: -67648.97
+  recipient_name: Annecto Inc.
+  recipient_abn: '69045491808'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27256.72
+revisions:
+- ga_version_id: GA493970-V1
+  ga_id: GA493970
+  publish_date: '2026-06-10'
+  value: -67648.97
+  reason: Decrease in funding

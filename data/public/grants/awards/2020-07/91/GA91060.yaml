@@ -1,0 +1,31 @@
+award:
+  ga_id: GA91060
+  uuid: null
+  agency: Department of Social Services
+  program: Employment Assistance - NSW
+  sub_program: Disability Employment Assistance
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Funds Australian Disability Enterprises, which are commercial businesses,
+    to provide employment for people with a disability.
+  approval_date: '2020-05-14'
+  publish_date: '2020-07-04'
+  start_date: '2020-07-01'
+  end_date: '2021-03-31'
+  value: 1.1
+  variation_value: null
+  recipient_name: Cooma Challenge Limited
+  recipient_abn: '16060284460'
+  recipient_suburb: COOMA
+  recipient_postcode: '2630'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA91060-V1
+  ga_id: GA91060
+  publish_date: '2020-08-26'
+  value: null
+  reason: Increase in funding

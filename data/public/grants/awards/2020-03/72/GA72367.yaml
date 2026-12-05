@@ -1,0 +1,34 @@
+award:
+  ga_id: GA72367
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Road Safety Awareness and Enablers Fund Open Round 2019
+  sub_program: Courtesy Speed Signs
+  category: Transport
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Deliver courtesy speed signs throughout the south west of Western Australia
+    to provide immediate feedback to drivers, allowing them to adjust their speed
+    in real time and improving long-term adherence to speed limits.
+  approval_date: '2020-02-18'
+  publish_date: '2020-03-11'
+  start_date: '2020-03-18'
+  end_date: '2021-06-30'
+  value: 26403.0
+  variation_value: -2400.0
+  recipient_name: Shire of Boddington
+  recipient_abn: '22502664685'
+  recipient_suburb: Boddington
+  recipient_postcode: '6390'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 24003.0
+revisions:
+- ga_version_id: GA72367-V1
+  ga_id: GA72367
+  publish_date: '2020-07-01'
+  value: -2400.0
+  reason: GST was incorrectly applied to this grant agreement. GST is not applicable
+    as the grantee is a local government entity

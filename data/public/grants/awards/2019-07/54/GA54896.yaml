@@ -1,0 +1,68 @@
+award:
+  ga_id: GA54896
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 60334.4
+  variation_value: 225740.01
+  recipient_name: Gannawarra Shire Council
+  recipient_abn: '98993182937'
+  recipient_suburb: KERANG
+  recipient_postcode: '3579'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 286074.41000000003
+revisions:
+- ga_version_id: GA54896-V1
+  ga_id: GA54896
+  publish_date: '2019-11-18'
+  value: 905.02
+  reason: Increase in funding
+- ga_version_id: GA54896-V2
+  ga_id: GA54896
+  publish_date: '2020-04-20'
+  value: 125372.71
+  reason: Increase in funding
+- ga_version_id: GA54896-V3
+  ga_id: GA54896
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54896-V4
+  ga_id: GA54896
+  publish_date: '2022-05-04'
+  value: 64162.92
+  reason: Increase in funding
+- ga_version_id: GA54896-V5
+  ga_id: GA54896
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54896-V6
+  ga_id: GA54896
+  publish_date: '2023-03-20'
+  value: 70570.5
+  reason: Increase in funding
+- ga_version_id: GA54896-V7
+  ga_id: GA54896
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54896-V8
+  ga_id: GA54896
+  publish_date: '2023-10-03'
+  value: -35271.14
+  reason: Decrease in funding

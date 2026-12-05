@@ -1,0 +1,48 @@
+award:
+  ga_id: GA64642
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Next generation causal inference methods for biological data
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1742
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop next generation causal inference methods for
+    analysing biological data especially the single cell sequencing data and their
+    applications in cell biology. Although Artificial Intelligence and Statistical
+    Machine Learning have been applied successfully in many fields, including biological
+    research, there is still a serious lack of methods for interpreting and reasoning
+    about the mechanism of biological systems, the ultimate goal of research in many
+    areas. Efficient data-driven causality discovery approaches developed by the project
+    will be a timely and significant contribution to the knowledge of biology and
+    statistics as well as the battle against health threats.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 418398.0
+  variation_value: null
+  recipient_name: University of South Australia
+  recipient_abn: '37191313308'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: null
+revisions:
+- ga_version_id: GA64642-V1
+  ga_id: GA64642
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64642-V2
+  ga_id: GA64642
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64642-V3
+  ga_id: GA64642
+  publish_date: '2023-04-19'
+  value: null
+  reason: Variation to Grant

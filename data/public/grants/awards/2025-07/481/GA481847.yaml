@@ -1,0 +1,31 @@
+award:
+  ga_id: GA481847
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN MH Residential Aged Care
+  sub_program: PHN MH Residential Aged Care
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: Improved access to psychological services for people in Residential Aged
+    Care Facilities
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-06-30'
+  value: 2970614.28
+  variation_value: 3060362.8
+  recipient_name: Murray PHN Limited
+  recipient_abn: '92156423755'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6030977.08
+revisions:
+- ga_version_id: GA481847-V1
+  ga_id: GA481847
+  publish_date: '2026-10-28'
+  value: 3060362.8
+  reason: Change to End Date

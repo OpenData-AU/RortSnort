@@ -1,0 +1,47 @@
+award:
+  ga_id: GA388910
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Natural Heritage Trust Indigenous Protected Areas - Round 1
+  sub_program: Natural Heritage Trust Indigenous Protected Areas - Round 1
+  category: Natural Resources - Conservation and Protection
+  go_id: GO6357
+  selection_process: Closed Non-Competitive
+  purpose: To strengthen the conservation and protection of Australia's environmental
+    and cultural values through establishing and managing Indigenous Protected Areas
+  approval_date: '2024-04-29'
+  publish_date: '2024-08-10'
+  start_date: '2024-08-02'
+  end_date: '2028-06-30'
+  value: 1096073.0
+  variation_value: 625339.55
+  recipient_name: Kimberley Land Council
+  recipient_abn: '96724252047'
+  recipient_suburb: BROOME
+  recipient_postcode: '6725'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1721412.55
+revisions:
+- ga_version_id: GA388910-V1
+  ga_id: GA388910
+  publish_date: '2025-01-29'
+  value: 311111.9
+  reason: Updated schedule to reflect increased funding as IPA moved from consultation
+    to a dedicated IPA.
+- ga_version_id: GA388910-V2
+  ga_id: GA388910
+  publish_date: '2025-06-06'
+  value: 145658.15
+  reason: Increase ha contribution for funding of dedication process
+- ga_version_id: GA388910-V3
+  ga_id: GA388910
+  publish_date: '2025-10-16'
+  value: -4130.5
+  reason: Funding unspent in 23/24 FY - (offset in 25/26 - M3)
+- ga_version_id: GA388910-V4
+  ga_id: GA388910
+  publish_date: '2026-08-26'
+  value: 172700.0
+  reason: Increase in funding

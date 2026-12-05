@@ -1,0 +1,37 @@
+award:
+  ga_id: GA90971
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Improving Workforce Quality
+  sub_program: Improving Workforce Quality
+  category: Public Health Services
+  go_id: GO3423
+  selection_process: Targeted or Restricted Competitive
+  purpose: The objective of the Rural Health Workforce Support Activity is to contribute
+    to addressing health workforce shortages and maldistribution in regional, rural
+    and remote Australia.
+  approval_date: '2020-05-15'
+  publish_date: '2020-07-04'
+  start_date: '2020-07-01'
+  end_date: '2021-06-30'
+  value: 1276413.6
+  variation_value: 323259.75
+  recipient_name: Health Network Northern Territory
+  recipient_abn: '17158970480'
+  recipient_suburb: WINNELLIE
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1599673.35
+revisions:
+- ga_version_id: GA90971-V1
+  ga_id: GA90971
+  publish_date: '2021-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90971-V2
+  ga_id: GA90971
+  publish_date: '2021-07-05'
+  value: 323259.75
+  reason: Increase in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485291
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home or community general respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 282106.59
+  variation_value: 10224.27
+  recipient_name: Wide Bay Respite Services Association Inc.
+  recipient_abn: '89804121849'
+  recipient_suburb: TORQUAY
+  recipient_postcode: '4655'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 292330.86000000004
+revisions:
+- ga_version_id: GA485291-V1
+  ga_id: GA485291
+  publish_date: '2026-01-29'
+  value: 6184.5
+  reason: Increase in funding
+- ga_version_id: GA485291-V2
+  ga_id: GA485291
+  publish_date: '2026-11-27'
+  value: 4039.77
+  reason: Increase in funding

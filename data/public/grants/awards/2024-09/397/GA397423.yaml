@@ -1,0 +1,37 @@
+award:
+  ga_id: GA397423
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO2809
+  selection_process: Closed Non-Competitive
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2024-08-15'
+  publish_date: '2024-09-23'
+  start_date: '2024-09-20'
+  end_date: '2025-09-19'
+  value: 220000.0
+  variation_value: 320870.0
+  recipient_name: PainAustralia Limited
+  recipient_abn: '69147676926'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 540870.0
+revisions:
+- ga_version_id: GA397423-V1
+  ga_id: GA397423
+  publish_date: '2025-11-12'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA397423-V2
+  ga_id: GA397423
+  publish_date: '2026-05-01'
+  value: 320870.0
+  reason: Change to End Date

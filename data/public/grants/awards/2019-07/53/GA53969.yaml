@@ -1,0 +1,63 @@
+award:
+  ga_id: GA53969
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 231851.51
+  variation_value: 773672.8300000001
+  recipient_name: Bentleigh Bayside Community Health Limited
+  recipient_abn: '70136370422'
+  recipient_suburb: BENTLEIGH EAST
+  recipient_postcode: '3165'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1005524.3400000001
+revisions:
+- ga_version_id: GA53969-V1
+  ga_id: GA53969
+  publish_date: '2019-11-18'
+  value: 3477.77
+  reason: Increase in funding
+- ga_version_id: GA53969-V2
+  ga_id: GA53969
+  publish_date: '2020-04-20'
+  value: 481779.06
+  reason: Increase in funding
+- ga_version_id: GA53969-V3
+  ga_id: GA53969
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53969-V4
+  ga_id: GA53969
+  publish_date: '2020-11-24'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA53969-V5
+  ga_id: GA53969
+  publish_date: '2020-11-24'
+  value: 20769.31
+  reason: Increase in funding
+- ga_version_id: GA53969-V6
+  ga_id: GA53969
+  publish_date: '2022-04-11'
+  value: 267645.59
+  reason: Increase in funding
+- ga_version_id: GA53969-V7
+  ga_id: GA53969
+  publish_date: '2022-05-24'
+  value: null
+  reason: Change to End Date

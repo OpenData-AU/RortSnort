@@ -1,0 +1,42 @@
+award:
+  ga_id: GA232576
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: MH Support for Health Workforce
+  sub_program: Mental Health Support for Health Workforce
+  category: Mental Health
+  go_id: GO5382
+  selection_process: Closed Non-Competitive
+  purpose: Support the medical sector to implement a national framework for coordinated
+    action on the mental health of doctors & medical students through Every Doctor,
+    Every Setting.
+  approval_date: '2022-03-24'
+  publish_date: '2022-04-26'
+  start_date: '2022-04-22'
+  end_date: '2025-03-31'
+  value: 1189100.0
+  variation_value: 186312.5
+  recipient_name: Australian Medical Association Limited
+  recipient_abn: '37008426793'
+  recipient_suburb: BARTON
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1375412.5
+revisions:
+- ga_version_id: GA232576-V1
+  ga_id: GA232576
+  publish_date: '2024-11-06'
+  value: 91712.5
+  reason: Increase in funding
+- ga_version_id: GA232576-V2
+  ga_id: GA232576
+  publish_date: '2024-12-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA232576-V3
+  ga_id: GA232576
+  publish_date: '2025-06-18'
+  value: 94600.0
+  reason: Change to End Date

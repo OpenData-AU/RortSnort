@@ -1,0 +1,30 @@
+award:
+  ga_id: GA481956
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Medicare Mental Health Centres
+  sub_program: PHN Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: PHN activities for Head to Health Adult Mental Health Centres & Satellites
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2028-06-30'
+  value: 3848771.08
+  variation_value: 12105175.28
+  recipient_name: Coordinare Limited
+  recipient_abn: '27603799088'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2500'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15953946.36
+revisions:
+- ga_version_id: GA481956-V1
+  ga_id: GA481956
+  publish_date: '2026-07-02'
+  value: 12105175.28
+  reason: Change to End Date

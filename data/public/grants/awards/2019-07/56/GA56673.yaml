@@ -1,0 +1,50 @@
+award:
+  ga_id: GA56673
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre of Excellence in Youth Mental Health
+  sub_program: Centre of Excellence in Youth Mental Health
+  category: Mental Health
+  go_id: GO5542
+  selection_process: Closed Non-Competitive
+  purpose: Centre of Excellence in Youth Mental Health
+  approval_date: '2019-05-17'
+  publish_date: '2019-07-29'
+  start_date: '2019-07-23'
+  end_date: '2021-06-30'
+  value: 4963200.0
+  variation_value: 4996740.1
+  recipient_name: Orygen
+  recipient_abn: '85098918686'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9959940.1
+revisions:
+- ga_version_id: GA56673-V1
+  ga_id: GA56673
+  publish_date: '2021-07-16'
+  value: 2200000.0
+  reason: Increase in funding
+- ga_version_id: GA56673-V2
+  ga_id: GA56673
+  publish_date: '2021-07-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA56673-V3
+  ga_id: GA56673
+  publish_date: '2022-04-26'
+  value: 2788500.0
+  reason: Increase in funding
+- ga_version_id: GA56673-V4
+  ga_id: GA56673
+  publish_date: '2022-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA56673-V5
+  ga_id: GA56673
+  publish_date: '2023-02-10'
+  value: 8240.1
+  reason: Increase in funding

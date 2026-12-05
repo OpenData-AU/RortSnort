@@ -1,0 +1,35 @@
+award:
+  ga_id: GA117481
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-07-31'
+  publish_date: '2020-08-31'
+  start_date: '2020-08-27'
+  end_date: '2021-06-30'
+  value: 798056.6
+  variation_value: 850960.0
+  recipient_name: Feros Care
+  recipient_abn: '50104452271'
+  recipient_suburb: COOLANGATTA
+  recipient_postcode: '4225'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1649016.6
+revisions:
+- ga_version_id: GA117481-V1
+  ga_id: GA117481
+  publish_date: '2021-04-29'
+  value: 850960.0
+  reason: Increase in funding
+- ga_version_id: GA117481-V2
+  ga_id: GA117481
+  publish_date: '2021-05-19'
+  value: null
+  reason: Change to End Date

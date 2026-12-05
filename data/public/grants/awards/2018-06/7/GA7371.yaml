@@ -1,0 +1,30 @@
+award:
+  ga_id: GA7371
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual�s own home.
+  approval_date: '2018-04-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 40359.95
+  variation_value: 67346.19
+  recipient_name: The Paraplegic and Quadriplegic Association of South Australia Incorporated
+  recipient_abn: '92713327348'
+  recipient_suburb: DULWICH
+  recipient_postcode: '5056'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 107706.14
+revisions:
+- ga_version_id: GA7371-V1
+  ga_id: GA7371
+  publish_date: '2020-08-26'
+  value: 67346.19
+  reason: Change to End Date

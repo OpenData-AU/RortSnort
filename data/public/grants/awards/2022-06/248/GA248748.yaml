@@ -1,0 +1,37 @@
+award:
+  ga_id: GA248748
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO5431
+  selection_process: One-off/Ad hoc
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2022-03-17'
+  publish_date: '2022-06-21'
+  start_date: '2022-06-15'
+  end_date: '2025-04-30'
+  value: 440000.0
+  variation_value: 233750.0
+  recipient_name: Haemochromatosis Australia
+  recipient_abn: '79827140617'
+  recipient_suburb: CURRIMUNDI
+  recipient_postcode: '4551'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 673750.0
+revisions:
+- ga_version_id: GA248748-V1
+  ga_id: GA248748
+  publish_date: '2025-05-20'
+  value: 165000.0
+  reason: Change to End Date
+- ga_version_id: GA248748-V2
+  ga_id: GA248748
+  publish_date: '2026-05-01'
+  value: 68750.0
+  reason: Change to End Date

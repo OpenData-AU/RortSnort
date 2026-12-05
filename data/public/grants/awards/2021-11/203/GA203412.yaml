@@ -1,0 +1,37 @@
+award:
+  ga_id: GA203412
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO4195
+  selection_process: Open Non-competitive
+  purpose: Funding to a liquidator of an assetless company to take action to recover
+    certain assets, or for compensation for loss, where misconduct in relation to
+    the company has occurred which caused assets of the company to dissipate.
+  approval_date: '2021-11-10'
+  publish_date: '2021-11-26'
+  start_date: '2021-11-26'
+  end_date: '2022-12-30'
+  value: 285802.0
+  variation_value: 76400.0
+  recipient_name: Andrew Fielding
+  recipient_abn: '90134036507'
+  recipient_suburb: Brisbane
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 362202.0
+revisions:
+- ga_version_id: GA203412-V1
+  ga_id: GA203412
+  publish_date: '2022-04-27'
+  value: 126400.0
+  reason: Funding increased
+- ga_version_id: GA203412-V2
+  ga_id: GA203412
+  publish_date: '2022-06-17'
+  value: -50000.0
+  reason: Revised funding downwards due to change of circumstances

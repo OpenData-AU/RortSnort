@@ -1,0 +1,49 @@
+award:
+  ga_id: GA215181
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: The fluid dynamics of intrusions
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to investigate intrusions, the primarily horizontal flows
+    of well-mixed fluid into density-stratified surroundings.  Such flows are fundamental
+    in the atmosphere and oceans, but they are little understood because they are
+    controlled by strong feedback between the intrusion and internal waves generated
+    in the stratified ambient.  Existing studies rely on computationally intensive
+    simulations, analogue experiments or ad-hoc models of limited applicability.  This
+    project expects to develop and validate a new, broadly applicable and rigorous
+    mathematical model for such flows.  Expected benefits include improved volcanic
+    ash dispersal modelling and improved understanding of climate-critical oceanic
+    and atmospheric flows.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 287000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA215181-V1
+  ga_id: GA215181
+  publish_date: '2023-07-24'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215181-V2
+  ga_id: GA215181
+  publish_date: '2024-10-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215181-V3
+  ga_id: GA215181
+  publish_date: '2026-05-06'
+  value: null
+  reason: Variation to Grant

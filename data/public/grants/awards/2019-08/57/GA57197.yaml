@@ -1,0 +1,39 @@
+award:
+  ga_id: GA57197
+  uuid: null
+  agency: Department of Social Services
+  program: Keeping Women Safe in Homes
+  sub_program: Keeping Women Safe in Homes
+  category: Women
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Keep Women Safer At Home measure is designed to undertake risk assessment,
+    safety planning and security upgrades for women and children experiencing domestic
+    and family violence so that they can stay in their own homes, or a home of their
+    choice.
+  approval_date: '2019-04-01'
+  publish_date: '2019-08-09'
+  start_date: '2019-08-08'
+  end_date: '2022-06-30'
+  value: 868965.0
+  variation_value: 318281.0
+  recipient_name: The Crown in the Right of Tasmania (represented by the Department
+    of Justice)
+  recipient_abn: '29206713203'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1187246.0
+revisions:
+- ga_version_id: GA57197-V1
+  ga_id: GA57197
+  publish_date: '2022-05-17'
+  value: 318281.0
+  reason: Increase in funding
+- ga_version_id: GA57197-V2
+  ga_id: GA57197
+  publish_date: '2022-06-24'
+  value: null
+  reason: Change to End Date

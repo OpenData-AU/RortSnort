@@ -1,0 +1,38 @@
+award:
+  ga_id: GA256772
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-04-29'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-07-31'
+  value: 9652.81
+  variation_value: 0.0
+  recipient_name: Cyprus Community of Melbourne and Victoria
+  recipient_abn: '25004771582'
+  recipient_suburb: EAST BRUNSWICK
+  recipient_postcode: '3057'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9652.81
+revisions:
+- ga_version_id: GA256772-V1
+  ga_id: GA256772
+  publish_date: '2023-04-20'
+  value: 10135.45
+  reason: Increase in funding
+- ga_version_id: GA256772-V2
+  ga_id: GA256772
+  publish_date: '2023-06-13'
+  value: -10135.45
+  reason: Decrease in funding

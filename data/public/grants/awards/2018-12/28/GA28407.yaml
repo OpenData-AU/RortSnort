@@ -1,0 +1,54 @@
+award:
+  ga_id: GA28407
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Integrating biologically-inspired auditory models into deep learning
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to discover how a biologically inspired auditory model
+    can be tightly integrated into a state-of-the-art deep learning speech processing
+    framework, to model, design and verify a deep learning based auditory model. Voice-based
+    technologies, ranging from cochlear implants to smart homes, are growing at a
+    rapid pace and speech interfaces are being integrated with all aspects of our
+    lives. However, there is a growing demand to improve these voice-enabled services,
+    making them more secure and less open to cyber-crime attack by unauthorised users.
+    The project is expected to improve techniques for modelling and automatic processing
+    of speech and audio signals, which should provide significant benefits, including
+    improved voice biometrics and cochlear implants.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 385000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA28407-V1
+  ga_id: GA28407
+  publish_date: '2020-06-23'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28407-V2
+  ga_id: GA28407
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28407-V3
+  ga_id: GA28407
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28407-V4
+  ga_id: GA28407
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant

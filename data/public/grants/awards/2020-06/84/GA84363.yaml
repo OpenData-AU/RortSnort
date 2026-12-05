@@ -1,0 +1,35 @@
+award:
+  ga_id: GA84363
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Operational - AOD Treatment
+  sub_program: Non Government Organisation Treatment Grants Program
+  category: Addiction and Substance Abuse
+  go_id: GO3535
+  selection_process: Closed Non-Competitive
+  purpose: PHN AOD Operational - AOD Treatment
+  approval_date: '2020-01-20'
+  publish_date: '2020-06-16'
+  start_date: '2020-06-15'
+  end_date: '2021-06-30'
+  value: 396010.19
+  variation_value: null
+  recipient_name: Gippsland Health Network Limited
+  recipient_abn: '52155514702'
+  recipient_suburb: MOE
+  recipient_postcode: '3825'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA84363-V1
+  ga_id: GA84363
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA84363-V2
+  ga_id: GA84363
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date

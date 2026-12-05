@@ -1,0 +1,35 @@
+award:
+  ga_id: GA200333
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Women's Health Projects
+  sub_program: Women's Health - Jean Hailes
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Women's Health Projects
+  approval_date: '2021-10-18'
+  publish_date: '2021-11-04'
+  start_date: '2021-11-03'
+  end_date: '2026-06-30'
+  value: 22770000.0
+  variation_value: 795539.84
+  recipient_name: The Jean Hailes Foundation
+  recipient_abn: '69092915618'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23565539.84
+revisions:
+- ga_version_id: GA200333-V1
+  ga_id: GA200333
+  publish_date: '2023-07-31'
+  value: 698519.84
+  reason: Increase in funding
+- ga_version_id: GA200333-V2
+  ga_id: GA200333
+  publish_date: '2026-05-27'
+  value: 97020.0
+  reason: Increase in funding

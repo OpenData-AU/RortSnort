@@ -1,0 +1,35 @@
+award:
+  ga_id: GA50000
+  uuid: null
+  agency: Department of Social Services
+  program: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  sub_program: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Mutual Understanding, Support, Tolerance, Engagement and Respect (MUSTER)
+  approval_date: '2019-04-01'
+  publish_date: '2019-06-17'
+  start_date: '2019-06-14'
+  end_date: '2020-06-30'
+  value: 20000.0
+  variation_value: null
+  recipient_name: Port Phillip Men's Shed Association Inc
+  recipient_abn: '36604576934'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3207'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA50000-V1
+  ga_id: GA50000
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA50000-V2
+  ga_id: GA50000
+  publish_date: '2021-04-09'
+  value: null
+  reason: Change to End Date

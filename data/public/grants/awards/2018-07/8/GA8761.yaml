@@ -1,0 +1,33 @@
+award:
+  ga_id: GA8761
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2018-03-29'
+  publish_date: '2018-07-04'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 34096.33
+  variation_value: 60874.62
+  recipient_name: Tweed Shire Council
+  recipient_abn: '90178732496'
+  recipient_suburb: MURWILLUMBAH
+  recipient_postcode: '2484'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 94970.95000000001
+revisions:
+- ga_version_id: GA8761-V1
+  ga_id: GA8761
+  publish_date: '2020-08-26'
+  value: 60874.62
+  reason: Change to End Date

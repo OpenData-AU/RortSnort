@@ -1,0 +1,50 @@
+award:
+  ga_id: GA205964
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-16'
+  start_date: '2021-12-15'
+  end_date: '2022-12-31'
+  value: 1195040.44
+  variation_value: 854903.61
+  recipient_name: Livable Limited
+  recipient_abn: '16158701912'
+  recipient_suburb: GRAFTON
+  recipient_postcode: '2460'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2049944.0499999998
+revisions:
+- ga_version_id: GA205964-V1
+  ga_id: GA205964
+  publish_date: '2022-08-31'
+  value: 20857.12
+  reason: Increase in funding
+- ga_version_id: GA205964-V2
+  ga_id: GA205964
+  publish_date: '2022-10-19'
+  value: 997723.67
+  reason: Increase in funding
+- ga_version_id: GA205964-V3
+  ga_id: GA205964
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA205964-V4
+  ga_id: GA205964
+  publish_date: '2023-04-05'
+  value: -183388.26
+  reason: Decrease in funding
+- ga_version_id: GA205964-V5
+  ga_id: GA205964
+  publish_date: '2023-07-31'
+  value: 19711.08
+  reason: Increase in funding

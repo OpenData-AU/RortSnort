@@ -1,0 +1,41 @@
+award:
+  ga_id: GA265323
+  uuid: null
+  agency: Department of Social Services
+  program: 3AP1 CALD Prevention
+  sub_program: 3AP CALD Prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: CALD Community leaders are engaged to take a role in changing attitudes
+    in their community to prevent violence.
+  approval_date: '2022-03-25'
+  publish_date: '2022-08-15'
+  start_date: '2022-07-21'
+  end_date: '2023-06-30'
+  value: 35000.0
+  variation_value: 17500.0
+  recipient_name: Western Sydney Local Health District
+  recipient_abn: '48702394764'
+  recipient_suburb: NORTH PARRAMATTA
+  recipient_postcode: '2151'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 52500.0
+revisions:
+- ga_version_id: GA265323-V1
+  ga_id: GA265323
+  publish_date: '2023-06-09'
+  value: 35000.0
+  reason: Change to End Date
+- ga_version_id: GA265323-V2
+  ga_id: GA265323
+  publish_date: '2024-12-04'
+  value: -17500.0
+  reason: Decrease in funding
+- ga_version_id: GA265323-V3
+  ga_id: GA265323
+  publish_date: '2025-01-28'
+  value: null
+  reason: Change to End Date

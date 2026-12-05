@@ -1,0 +1,45 @@
+award:
+  ga_id: GA138461
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The project to be undertaken is obtain planning approval for the Wyena
+    to Lilydale portion of the North East Rail Trail.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To provide future accessible recreational opportunities that encourage
+    physical activity and social interaction for the local community and visitors
+    to the region.
+  approval_date: '2020-09-01'
+  publish_date: '2020-11-26'
+  start_date: '2020-11-18'
+  end_date: '2023-02-28'
+  value: 1470000.0
+  variation_value: 1397478.0
+  recipient_name: Dorset Council
+  recipient_abn: '68027137155'
+  recipient_suburb: Scottsdale
+  recipient_postcode: '7260'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7260
+  total_value: 2867478.0
+revisions:
+- ga_version_id: GA138461-V1
+  ga_id: GA138461
+  publish_date: '2022-06-30'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA138461-V2
+  ga_id: GA138461
+  publish_date: '2024-12-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA138461-V3
+  ga_id: GA138461
+  publish_date: '2026-02-27'
+  value: 1397478.0
+  reason: Change to project scope, reduction of Commonwealth funding and extend project
+    completion date

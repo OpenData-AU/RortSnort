@@ -1,0 +1,38 @@
+award:
+  ga_id: GA175460
+  uuid: null
+  agency: Department of Social Services
+  program: Family and Relationship Services
+  sub_program: Family and Relationship Services
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Family and Relationship Services aim to strengthen family relationships,
+    prevent breakdown and ensure the wellbeing and safety of children through the
+    provision of broad-based counselling and education to families of different forms
+    and sizes.
+  approval_date: '2021-02-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2026-06-30'
+  value: 1989666.69
+  variation_value: -1386200.78
+  recipient_name: Centacare New England North West
+  recipient_abn: '73522479291'
+  recipient_suburb: TAMWORTH
+  recipient_postcode: '2340'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 603465.9099999999
+revisions:
+- ga_version_id: GA175460-V1
+  ga_id: GA175460
+  publish_date: '2021-12-16'
+  value: 21886.32
+  reason: Increase in funding
+- ga_version_id: GA175460-V2
+  ga_id: GA175460
+  publish_date: '2022-11-10'
+  value: -1408087.1
+  reason: Decrease in funding

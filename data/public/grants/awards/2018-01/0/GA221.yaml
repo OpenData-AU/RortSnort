@@ -1,0 +1,62 @@
+award:
+  ga_id: GA221
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parent Support Services
+  sub_program: Children and Parent Support Services
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides funding to early intervention and prevention services and resources
+    that are aimed at improving children?s development and wellbeing and supporting
+    the capacity of those in a parenting role.
+  approval_date: '2015-01-16'
+  publish_date: '2018-01-16'
+  start_date: '2018-01-01'
+  end_date: '2020-06-30'
+  value: 4053916.23
+  variation_value: 492770.68
+  recipient_name: The Trustee for SAVE THE CHILDREN AUSTRALIA TRUST
+  recipient_abn: '79685451696'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4546686.91
+revisions:
+- ga_version_id: GA221-V1
+  ga_id: GA221
+  publish_date: '2018-03-01'
+  value: null
+  reason: Adding GST
+- ga_version_id: GA221-V2
+  ga_id: GA221
+  publish_date: '2018-07-12'
+  value: 492770.68
+  reason: Increase in funding
+- ga_version_id: GA221-V3
+  ga_id: GA221
+  publish_date: '2018-12-17'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA221-V4
+  ga_id: GA221
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA221-V5
+  ga_id: GA221
+  publish_date: '2020-11-10'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA221-V6
+  ga_id: GA221
+  publish_date: '2021-01-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA221-V7
+  ga_id: GA221
+  publish_date: '2021-03-18'
+  value: null
+  reason: Change to End Date

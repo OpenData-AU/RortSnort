@@ -1,0 +1,40 @@
+award:
+  ga_id: GA73435
+  uuid: null
+  agency: NDIS Quality and Safeguards Commission
+  program: Support for NDIS Providers
+  sub_program: Risk, Incident and Complaint Management Systems for Small Providers
+  category: Services for People with Disabilities
+  go_id: GO3346
+  selection_process: Closed Non-Competitive
+  purpose: To assist small to medium NDIS providers reduce the cost of compliance
+    with their NDIS registration requirements through the development of, and access
+    to, risk management, complaints handling and reportable incidents systems, tools
+    and resources, rather than requiring them to develop their own.
+  approval_date: '2020-03-16'
+  publish_date: '2020-04-17'
+  start_date: '2020-06-01'
+  end_date: '2021-08-31'
+  value: 825000.0
+  variation_value: null
+  recipient_name: National Disability Services Limited
+  recipient_abn: '52008445485'
+  recipient_suburb: Deakin
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA73435-V1
+  ga_id: GA73435
+  publish_date: '2020-06-18'
+  value: null
+  reason: '''End Date'' field changed to reflect ''Agreement End Date'' instead of
+    ''Activity End Date''.'
+- ga_version_id: GA73435-V2
+  ga_id: GA73435
+  publish_date: '2022-07-15'
+  value: null
+  reason: Addition of new activities and deliverables with Phase 2 commencement dates,
+    changes to reports and End Date

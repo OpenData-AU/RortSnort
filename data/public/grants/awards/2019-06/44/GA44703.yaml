@@ -1,0 +1,40 @@
+award:
+  ga_id: GA44703
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Rural Research and Development for Profit (Round 4)
+  sub_program: Rural Research and Development for Profit (Round 4)
+  category: Rural Development
+  go_id: GO1526
+  selection_process: Targeted or Restricted Competitive
+  purpose: Competitive Ag - boosting farm profits through R&D
+  approval_date: '2019-03-21'
+  publish_date: '2019-06-03'
+  start_date: '2019-06-01'
+  end_date: '2022-06-30'
+  value: 7844140.7
+  variation_value: null
+  recipient_name: Cotton Research and Development Corporation
+  recipient_abn: '71054238316'
+  recipient_suburb: NARRABRI
+  recipient_postcode: '2390'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA44703-V1
+  ga_id: GA44703
+  publish_date: '2021-09-14'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA44703-V2
+  ga_id: GA44703
+  publish_date: '2021-09-17'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA44703-V3
+  ga_id: GA44703
+  publish_date: '2021-10-13'
+  value: null
+  reason: Change to End Date

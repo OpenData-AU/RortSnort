@@ -1,0 +1,45 @@
+award:
+  ga_id: GA55740
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Wide Projects
+  sub_program: National Wide Projects
+  category: Addiction and Substance Abuse
+  go_id: GO2078
+  selection_process: Closed Non-Competitive
+  purpose: National Wide Projects
+  approval_date: '2019-03-25'
+  publish_date: '2019-07-12'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 720055.68
+  variation_value: 92315.21000000002
+  recipient_name: St. Vincent's Hospital Sydney Limited
+  recipient_abn: '77054038872'
+  recipient_suburb: DARLINGHURST
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 812370.8900000001
+revisions:
+- ga_version_id: GA55740-V1
+  ga_id: GA55740
+  publish_date: '2019-08-14'
+  value: -122059.48
+  reason: Decrease in funding
+- ga_version_id: GA55740-V2
+  ga_id: GA55740
+  publish_date: '2021-09-09'
+  value: 206538.73
+  reason: Increase in funding
+- ga_version_id: GA55740-V3
+  ga_id: GA55740
+  publish_date: '2021-11-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55740-V4
+  ga_id: GA55740
+  publish_date: '2023-07-31'
+  value: 7835.96
+  reason: Increase in funding

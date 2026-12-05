@@ -1,0 +1,53 @@
+award:
+  ga_id: GA59800
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Deep Weak Learning for Morphology Analysis of Micro and Nanoscale Images
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1740
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project will develop novel methods for automated discovery and quantification
+    of image phenotypes from micro and nanoscale images. The outcome will be an advance
+    of the state of the art in biomedical image analysis with a particular focus on
+    generalized weakly-supervised deep learning models for morphological feature representation.
+    The methodologies will transform the deep learning pipeline for real biomedical
+    imaging scenarios with high heterogeneity and limited training data. The frameworks
+    will facilitate high-throughput processing for a wide range of microscopy image
+    modalities and biological applications, and potentially become the next generation
+    computational platform to support fundamental research in human biology.
+  approval_date: '2019-10-17'
+  publish_date: '2019-10-22'
+  start_date: '2019-10-17'
+  end_date: '2023-06-30'
+  value: 735000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA59800-V1
+  ga_id: GA59800
+  publish_date: '2020-05-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59800-V2
+  ga_id: GA59800
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59800-V3
+  ga_id: GA59800
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA59800-V4
+  ga_id: GA59800
+  publish_date: '2024-08-20'
+  value: null
+  reason: Variation to Grant

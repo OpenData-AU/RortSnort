@@ -1,0 +1,42 @@
+award:
+  ga_id: GA508219
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO7242
+  selection_process: Open Competitive
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2030-09-30'
+  value: 694338.7
+  variation_value: 455519.37
+  recipient_name: Rokeby Neighbourhood Centre Inc.
+  recipient_abn: '81638817543'
+  recipient_suburb: ROKEBY
+  recipient_postcode: '7019'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1149858.0699999998
+revisions:
+- ga_version_id: GA508219-V1
+  ga_id: GA508219
+  publish_date: '2026-03-19'
+  value: 400603.5
+  reason: Increase in funding
+- ga_version_id: GA508219-V2
+  ga_id: GA508219
+  publish_date: '2026-05-01'
+  value: 27090.8
+  reason: Increase in funding
+- ga_version_id: GA508219-V3
+  ga_id: GA508219
+  publish_date: '2026-09-25'
+  value: 27825.07
+  reason: Increase in funding

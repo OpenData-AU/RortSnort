@@ -1,0 +1,42 @@
+award:
+  ga_id: GA259741
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO5248
+  selection_process: Open Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2022-03-31'
+  publish_date: '2022-08-05'
+  start_date: '2022-08-02'
+  end_date: '2025-06-30'
+  value: 1485412.5
+  variation_value: 1134874.8699999999
+  recipient_name: Orygen
+  recipient_abn: '85098918686'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2620287.37
+revisions:
+- ga_version_id: GA259741-V1
+  ga_id: GA259741
+  publish_date: '2023-06-30'
+  value: 56960.38
+  reason: Increase in funding
+- ga_version_id: GA259741-V2
+  ga_id: GA259741
+  publish_date: '2024-05-02'
+  value: 12835.09
+  reason: Increase in funding
+- ga_version_id: GA259741-V3
+  ga_id: GA259741
+  publish_date: '2025-05-13'
+  value: 1065079.4
+  reason: Change to End Date

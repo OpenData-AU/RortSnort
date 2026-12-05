@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32050
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: GO663
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 130900.0
+  variation_value: 149106.76
+  recipient_name: Melville Cares (Inc)
+  recipient_abn: '35141024152'
+  recipient_suburb: PALMYRA
+  recipient_postcode: '6157'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 280006.76
+revisions:
+- ga_version_id: GA32050-V1
+  ga_id: GA32050
+  publish_date: '2020-08-26'
+  value: 26180.0
+  reason: Increase in funding
+- ga_version_id: GA32050-V2
+  ga_id: GA32050
+  publish_date: '2021-04-12'
+  value: 54966.98
+  reason: Increase in funding
+- ga_version_id: GA32050-V3
+  ga_id: GA32050
+  publish_date: '2021-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32050-V4
+  ga_id: GA32050
+  publish_date: '2022-05-03'
+  value: 65450.0
+  reason: Increase in funding
+- ga_version_id: GA32050-V5
+  ga_id: GA32050
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32050-V6
+  ga_id: GA32050
+  publish_date: '2023-08-01'
+  value: 2509.78
+  reason: Increase in funding

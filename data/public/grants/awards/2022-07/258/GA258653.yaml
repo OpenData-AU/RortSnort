@@ -1,0 +1,33 @@
+award:
+  ga_id: GA258653
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: COVID-19 Consumer Travel Support Program
+  sub_program: Travel agent continuation of trade, Process refunds and credits to
+    Australian consumers
+  category: Trade and Tourism
+  go_id: GO4562
+  selection_process: Demand Driven
+  purpose: The COVID-19 Consumer Travel Support Program provided a one-off payment
+    in financial year 2020-21 to assist travel agents and tour arrangement service
+    providers who have been disproportionately impacted due to the COVID-19 pandemic.
+  approval_date: '2021-06-25'
+  publish_date: '2022-07-19'
+  start_date: '2021-06-25'
+  end_date: '2021-12-25'
+  value: 2518500.0
+  variation_value: 25500.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: ADMINISTERED TERRITORIES
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2544000.0
+revisions:
+- ga_version_id: GA258653-V1
+  ga_id: GA258653
+  publish_date: '2022-07-26'
+  value: 25500.0
+  reason: Data Correction

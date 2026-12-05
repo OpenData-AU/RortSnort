@@ -1,0 +1,31 @@
+award:
+  ga_id: GA83204
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Diagnostic and Reference Laboratory
+  sub_program: Diagnostic and Reference Laboratory
+  category: Farming
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: This initiative aims to strengthen Australia's ability to prevent, prepare,
+    detect and respond to emergency and emerging priority pests and diseases.
+  approval_date: '2020-04-07'
+  publish_date: '2020-06-11'
+  start_date: '2020-04-09'
+  end_date: '2021-06-30'
+  value: 270030.2
+  variation_value: null
+  recipient_name: Plant Health Australia Limited
+  recipient_abn: '97092607997'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA83204-V1
+  ga_id: GA83204
+  publish_date: '2021-02-12'
+  value: null
+  reason: Change to End Date

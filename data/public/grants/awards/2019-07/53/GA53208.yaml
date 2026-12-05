@@ -1,0 +1,48 @@
+award:
+  ga_id: GA53208
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre Based Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 12199.89
+  variation_value: 27962.67
+  recipient_name: Hepburn Shire Council
+  recipient_abn: '76845763535'
+  recipient_suburb: DAYLESFORD
+  recipient_postcode: '3460'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 40162.56
+revisions:
+- ga_version_id: GA53208-V1
+  ga_id: GA53208
+  publish_date: '2019-11-18'
+  value: 183.0
+  reason: Increase in funding
+- ga_version_id: GA53208-V2
+  ga_id: GA53208
+  publish_date: '2020-04-20'
+  value: 25350.93
+  reason: Increase in funding
+- ga_version_id: GA53208-V3
+  ga_id: GA53208
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53208-V4
+  ga_id: GA53208
+  publish_date: '2021-10-12'
+  value: 2428.74
+  reason: Increase in funding

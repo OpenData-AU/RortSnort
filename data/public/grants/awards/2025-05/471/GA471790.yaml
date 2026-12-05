@@ -1,0 +1,41 @@
+award:
+  ga_id: GA471790
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-04-08'
+  publish_date: '2025-05-06'
+  start_date: '2025-04-29'
+  end_date: '2026-11-30'
+  value: 607975.41
+  variation_value: 674000.0
+  recipient_name: The Grove Academy - Bexley
+  recipient_abn: '13633684732'
+  recipient_suburb: Bexley
+  recipient_postcode: '2207'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1281975.4100000001
+revisions:
+- ga_version_id: GA471790-V1
+  ga_id: GA471790
+  publish_date: '2026-02-10'
+  value: 330024.59
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA471790-V2
+  ga_id: GA471790
+  publish_date: '2026-06-18'
+  value: 254975.41
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA471790-V3
+  ga_id: GA471790
+  publish_date: '2026-07-14'
+  value: 89000.0
+  reason: Updates to Maximum Cap values

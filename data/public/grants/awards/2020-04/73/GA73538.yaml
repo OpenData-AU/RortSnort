@@ -1,0 +1,36 @@
+award:
+  ga_id: GA73538
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Intermediary
+  sub_program: Individual Support Packages - Intermediary
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: 'Intermediary (fund holder): The Intermediary (the Grant Recipient) holds
+    and manages the ISP funds.'
+  approval_date: '2020-03-23'
+  publish_date: '2020-04-06'
+  start_date: '2020-04-01'
+  end_date: '2020-06-30'
+  value: 58906.11
+  variation_value: 241515.07
+  recipient_name: DFM Financial Group Australia Pty Limited
+  recipient_abn: '61624189797'
+  recipient_suburb: COFFS HARBOUR
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 300421.18
+revisions:
+- ga_version_id: GA73538-V1
+  ga_id: GA73538
+  publish_date: '2020-05-07'
+  value: 241515.07
+  reason: Increase in funding
+- ga_version_id: GA73538-V2
+  ga_id: GA73538
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA245358
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Stillbirth Activities
+  sub_program: Stillbirth Activities
+  category: Reproductive Health
+  go_id: GO5351
+  selection_process: Targeted or Restricted Competitive
+  purpose: Stillbirth Activities
+  approval_date: '2022-03-18'
+  publish_date: '2022-06-09'
+  start_date: '2022-06-02'
+  end_date: '2024-06-30'
+  value: 879301.5
+  variation_value: 130950.2
+  recipient_name: Still Aware Limited
+  recipient_abn: '55607214077'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1010251.7
+revisions:
+- ga_version_id: GA245358-V1
+  ga_id: GA245358
+  publish_date: '2024-05-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA245358-V2
+  ga_id: GA245358
+  publish_date: '2025-07-17'
+  value: 130950.2
+  reason: Change to End Date
+- ga_version_id: GA245358-V3
+  ga_id: GA245358
+  publish_date: '2026-07-02'
+  value: null
+  reason: Change to End Date

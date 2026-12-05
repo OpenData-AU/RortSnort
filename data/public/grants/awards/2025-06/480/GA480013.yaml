@@ -1,0 +1,31 @@
+award:
+  ga_id: GA480013
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-25'
+  publish_date: '2025-06-26'
+  start_date: '2025-06-26'
+  end_date: '2026-11-30'
+  value: 5646335.86
+  variation_value: 56000.0
+  recipient_name: Mary MacKillop Childcare North Queensland
+  recipient_abn: '18410990342'
+  recipient_suburb: Townsville
+  recipient_postcode: '4810'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5702335.86
+revisions:
+- ga_version_id: GA480013-V1
+  ga_id: GA480013
+  publish_date: '2026-09-22'
+  value: 56000.0
+  reason: Updates to Maximum Cap values

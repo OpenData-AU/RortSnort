@@ -1,0 +1,37 @@
+award:
+  ga_id: GA268085
+  uuid: null
+  agency: Department of Social Services
+  program: Local Support Coordinators
+  sub_program: Local Support Coordinators
+  category: Women
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Local Support Coordinator position is designed to help women navigate
+    the service system by providing case management and facilitating the integration
+    of the support service network.
+  approval_date: '2022-03-25'
+  publish_date: '2022-09-23'
+  start_date: '2022-09-21'
+  end_date: '2023-06-30'
+  value: 175000.0
+  variation_value: 175000.0
+  recipient_name: Northern Territory of Australia
+  recipient_abn: '84085734992'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 350000.0
+revisions:
+- ga_version_id: GA268085-V1
+  ga_id: GA268085
+  publish_date: '2023-03-10'
+  value: 175000.0
+  reason: Increase in funding
+- ga_version_id: GA268085-V2
+  ga_id: GA268085
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date

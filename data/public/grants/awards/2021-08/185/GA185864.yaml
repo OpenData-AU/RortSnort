@@ -1,0 +1,32 @@
+award:
+  ga_id: GA185864
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Community Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: GO4595
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2021-07-01'
+  publish_date: '2021-08-16'
+  start_date: '2021-08-12'
+  end_date: '2024-06-30'
+  value: 49500.0
+  variation_value: -16500.0
+  recipient_name: Play To Learn Early Learning Centre
+  recipient_abn: '39115248792'
+  recipient_suburb: TOUKLEY
+  recipient_postcode: '2263'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 33000.0
+revisions:
+- ga_version_id: GA185864-V1
+  ga_id: GA185864
+  publish_date: '2023-08-28'
+  value: -16500.0
+  reason: Decrease in funding

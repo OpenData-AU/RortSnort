@@ -1,0 +1,75 @@
+award:
+  ga_id: GA32159
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-04'
+  end_date: '2021-06-30'
+  value: 1116500.0
+  variation_value: -223740.93000000002
+  recipient_name: CatholicCare Sydney Limited ATF CatholicCare Sydney Trust
+  recipient_abn: '38841427747'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 892759.07
+revisions:
+- ga_version_id: GA32159-V1
+  ga_id: GA32159
+  publish_date: '2019-06-25'
+  value: -545160.0
+  reason: Decrease in funding
+- ga_version_id: GA32159-V10
+  ga_id: GA32159
+  publish_date: '2023-07-07'
+  value: 7381.71
+  reason: Increase in funding
+- ga_version_id: GA32159-V2
+  ga_id: GA32159
+  publish_date: '2019-12-02'
+  value: -129360.0
+  reason: Decrease in funding
+- ga_version_id: GA32159-V3
+  ga_id: GA32159
+  publish_date: '2020-08-26'
+  value: 88396.0
+  reason: Increase in funding
+- ga_version_id: GA32159-V4
+  ga_id: GA32159
+  publish_date: '2021-04-12'
+  value: 139077.96
+  reason: Increase in funding
+- ga_version_id: GA32159-V5
+  ga_id: GA32159
+  publish_date: '2021-07-05'
+  value: -139077.96
+  reason: Decrease in funding
+- ga_version_id: GA32159-V6
+  ga_id: GA32159
+  publish_date: '2021-07-07'
+  value: 162501.36
+  reason: Increase in funding
+- ga_version_id: GA32159-V7
+  ga_id: GA32159
+  publish_date: '2021-08-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32159-V8
+  ga_id: GA32159
+  publish_date: '2022-05-04'
+  value: 192500.0
+  reason: Increase in funding
+- ga_version_id: GA32159-V9
+  ga_id: GA32159
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date

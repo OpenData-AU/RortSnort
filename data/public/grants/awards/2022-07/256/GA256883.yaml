@@ -1,0 +1,47 @@
+award:
+  ga_id: GA256883
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Peak & Advisory Bodies
+  sub_program: Health Peak & Advisory Bodies
+  category: Public Health Services
+  go_id: GO4487
+  selection_process: Open Competitive
+  purpose: This Programme aims to provide the Australian Government with access to
+    high quality health sector information to improve the capacity, quality and safety
+    of Australia's health care system.
+  approval_date: '2022-02-28'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2025-12-31'
+  value: 1265000.0
+  variation_value: 904949.76
+  recipient_name: Lung Foundation Australia
+  recipient_abn: '36051131901'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2169949.76
+revisions:
+- ga_version_id: GA256883-V1
+  ga_id: GA256883
+  publish_date: '2025-02-26'
+  value: 13939.2
+  reason: Increase in funding
+- ga_version_id: GA256883-V2
+  ga_id: GA256883
+  publish_date: '2025-04-02'
+  value: 422400.0
+  reason: Change to End Date
+- ga_version_id: GA256883-V3
+  ga_id: GA256883
+  publish_date: '2025-12-11'
+  value: 23105.28
+  reason: Increase in funding
+- ga_version_id: GA256883-V4
+  ga_id: GA256883
+  publish_date: '2026-06-03'
+  value: 445505.28
+  reason: Change to End Date

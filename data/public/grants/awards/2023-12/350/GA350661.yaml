@@ -1,0 +1,38 @@
+award:
+  ga_id: GA350661
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Next-Generation Solvers for Complex Microwave Engineering Problems
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5904
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to design a complementary physics-guided, data-driven
+    method that can accurately solve complex microwave engineering problems in a timely
+    manner. The primary bottleneck so far preventing that approach, which is the disparity
+    between the trained theoretical model and reality, will be overcome using a multi-frequency
+    complex-valued domain adaptation technique. The method will use deep neural networks
+    to reliably learn the physical concepts of microwave engineering problems. This
+    project will have significant economic and societal benefits, such as supporting
+    the efficient design, installation and operation of communication systems, mining,
+    infrastructure inspection, security, remote sensing, and microwave imaging.
+  approval_date: '2023-12-12'
+  publish_date: '2023-12-20'
+  start_date: '2024-01-01'
+  end_date: '2026-12-31'
+  value: 541156.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA350661-V1
+  ga_id: GA350661
+  publish_date: '2024-08-06'
+  value: null
+  reason: Variation to Grant

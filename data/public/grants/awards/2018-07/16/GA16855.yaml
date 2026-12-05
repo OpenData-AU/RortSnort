@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16855
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-26'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 4158830.5
+  variation_value: 1058102.1
+  recipient_name: Bega Garnbirringu Health Services Incorporated
+  recipient_abn: '47976288533'
+  recipient_suburb: KALGOORLIE
+  recipient_postcode: '6430'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5216932.6
+revisions:
+- ga_version_id: GA16855-V1
+  ga_id: GA16855
+  publish_date: '2022-04-27'
+  value: 1058102.1
+  reason: Increase in funding
+- ga_version_id: GA16855-V2
+  ga_id: GA16855
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date

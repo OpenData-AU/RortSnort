@@ -1,0 +1,34 @@
+award:
+  ga_id: GA35479
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Smart Cities and Suburbs
+  sub_program: Western Parkland City Sensor Network
+  category: Regional Development
+  go_id: GO1140
+  selection_process: Open Competitive
+  purpose: The project will deploy a sensing network across the Western Parkland City
+    (WPC), a region made up of eight Western Sydney LGAs. The network will connect
+    to the internet of things, enabling data sharing to enhance place-based planning
+    and communication with citizens.
+  approval_date: '2018-11-07'
+  publish_date: '2019-03-06'
+  start_date: '2019-03-04'
+  end_date: '2020-12-03'
+  value: 700000.0
+  variation_value: null
+  recipient_name: WOLLONDILLY SHIRE COUNCIL
+  recipient_abn: '93723245808'
+  recipient_suburb: PICTON
+  recipient_postcode: '2571'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2571
+  total_value: null
+revisions:
+- ga_version_id: GA35479-V1
+  ga_id: GA35479
+  publish_date: '2020-07-08'
+  value: null
+  reason: Extend end date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA207572
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Ideas Grants
+  sub_program: Hospital trajectories for 15 million Australians
+  category: Medical Research
+  go_id: GO4705
+  selection_process: Targeted or Restricted Competitive
+  purpose: Patient segmentation, which divides a patient population into distinct
+    groups with specific needs and characteristics, underpins a patient-centred approach
+    to health care. We will use hospital records for the population of NSW and deep
+    learning to identify clusters (segments) of patients who share patterns of hospital
+    use, characterise and visualise these, and explore how they change over time.
+    Our novel methods will have application in health service planning and delivery
+    and research.
+  approval_date: '2021-11-02'
+  publish_date: '2022-01-04'
+  start_date: '2022-01-01'
+  end_date: '2025-01-01'
+  value: 655934.6
+  variation_value: null
+  recipient_name: University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: Kensington
+  recipient_postcode: '2052'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA207572-V1
+  ga_id: GA207572
+  publish_date: '2024-12-02'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

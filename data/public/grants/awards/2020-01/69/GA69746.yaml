@@ -1,0 +1,35 @@
+award:
+  ga_id: GA69746
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Starting Farm Co-operatives
+  sub_program: Starting Farm Co-operatives
+  category: Rural Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To help farming groups establish farm co-operatives.
+  approval_date: '2019-11-29'
+  publish_date: '2020-01-28'
+  start_date: '2020-01-09'
+  end_date: '2021-03-31'
+  value: 550000.0
+  variation_value: null
+  recipient_name: Southern Cross University
+  recipient_abn: '41995651524'
+  recipient_suburb: EAST LISMORE
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA69746-V1
+  ga_id: GA69746
+  publish_date: '2020-09-07'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA69746-V2
+  ga_id: GA69746
+  publish_date: '2021-05-28'
+  value: null
+  reason: Change to End Date

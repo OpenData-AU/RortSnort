@@ -1,0 +1,50 @@
+award:
+  ga_id: GA198855
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psychosocial Support Service Delivery
+  sub_program: Psychosocial Support Service Delivery
+  category: Mental Health
+  go_id: GO6372
+  selection_process: Closed Non-Competitive
+  purpose: Psychosocial Program Support
+  approval_date: '2021-08-30'
+  publish_date: '2021-10-21'
+  start_date: '2021-10-15'
+  end_date: '2023-06-30'
+  value: 4478282.23
+  variation_value: 12127265.05
+  recipient_name: SNPHN Ltd
+  recipient_abn: '38605353884'
+  recipient_suburb: CHATSWOOD
+  recipient_postcode: '2067'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 16605547.280000001
+revisions:
+- ga_version_id: GA198855-V1
+  ga_id: GA198855
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA198855-V2
+  ga_id: GA198855
+  publish_date: '2023-08-28'
+  value: 5837520.7
+  reason: Increase in funding
+- ga_version_id: GA198855-V3
+  ga_id: GA198855
+  publish_date: '2023-12-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA198855-V4
+  ga_id: GA198855
+  publish_date: '2024-05-23'
+  value: 73265.68
+  reason: Increase in funding
+- ga_version_id: GA198855-V5
+  ga_id: GA198855
+  publish_date: '2025-03-10'
+  value: 6216478.67
+  reason: Change to End Date

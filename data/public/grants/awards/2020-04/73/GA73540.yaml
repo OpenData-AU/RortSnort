@@ -1,0 +1,38 @@
+award:
+  ga_id: GA73540
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2020-03-02'
+  publish_date: '2020-04-06'
+  start_date: '2020-04-01'
+  end_date: '2020-06-30'
+  value: 2625.43
+  variation_value: 10764.24
+  recipient_name: The Trustee for Lady Kathleen Trust & The Trustee for McGinley Family
+    Trust & Th
+  recipient_abn: '66595951482'
+  recipient_suburb: FULLARTON
+  recipient_postcode: '5063'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13389.67
+revisions:
+- ga_version_id: GA73540-V1
+  ga_id: GA73540
+  publish_date: '2020-04-29'
+  value: 10764.24
+  reason: Increase in funding
+- ga_version_id: GA73540-V2
+  ga_id: GA73540
+  publish_date: '2020-05-07'
+  value: null
+  reason: Change to End Date

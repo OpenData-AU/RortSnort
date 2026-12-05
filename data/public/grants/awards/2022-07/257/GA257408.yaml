@@ -1,0 +1,41 @@
+award:
+  ga_id: GA257408
+  uuid: null
+  agency: Department of Social Services
+  program: 3AP1 CALD Prevention
+  sub_program: 3AP CALD Prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: CALD Community leaders are engaged to take a role in changing attitudes
+    in their community to prevent violence.
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-08'
+  start_date: '2022-07-06'
+  end_date: '2023-06-30'
+  value: 33000.0
+  variation_value: 40569.57
+  recipient_name: Companion House Assisting Survivors of Torture and Trauma
+  recipient_abn: '98349936816'
+  recipient_suburb: COOK
+  recipient_postcode: '2614'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 73569.57
+revisions:
+- ga_version_id: GA257408-V1
+  ga_id: GA257408
+  publish_date: '2023-02-10'
+  value: 3248.36
+  reason: Increase in funding
+- ga_version_id: GA257408-V2
+  ga_id: GA257408
+  publish_date: '2023-06-09'
+  value: 33000.0
+  reason: Change to End Date
+- ga_version_id: GA257408-V3
+  ga_id: GA257408
+  publish_date: '2023-10-06'
+  value: 4321.21
+  reason: Increase in funding

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA475017
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-14'
+  publish_date: '2025-06-04'
+  start_date: '2025-05-30'
+  end_date: '2026-11-30'
+  value: 106340.19
+  variation_value: 52057.32
+  recipient_name: Kings Road Long Day Preschool
+  recipient_abn: '65168921524'
+  recipient_suburb: Castle Hill
+  recipient_postcode: '2154'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 158397.51
+revisions:
+- ga_version_id: GA475017-V1
+  ga_id: GA475017
+  publish_date: '2025-08-06'
+  value: 52057.32
+  reason: Additional services resulting in increase to funding

@@ -1,0 +1,55 @@
+award:
+  ga_id: GA63145
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Network Members
+  sub_program: CVS Network Member
+  category: Aged Care
+  go_id: GO663
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Network Members
+  approval_date: '2019-09-30'
+  publish_date: '2019-11-21'
+  start_date: '2019-11-06'
+  end_date: '2021-06-30'
+  value: 11550.0
+  variation_value: 75555.24
+  recipient_name: Anglicare N.T. Ltd.
+  recipient_abn: '76605552494'
+  recipient_suburb: WINNELLIE
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 87105.24
+revisions:
+- ga_version_id: GA63145-V1
+  ga_id: GA63145
+  publish_date: '2020-05-19'
+  value: 22000.0
+  reason: Increase in funding
+- ga_version_id: GA63145-V2
+  ga_id: GA63145
+  publish_date: '2021-04-12'
+  value: 27741.95
+  reason: Increase in funding
+- ga_version_id: GA63145-V3
+  ga_id: GA63145
+  publish_date: '2021-07-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA63145-V4
+  ga_id: GA63145
+  publish_date: '2022-05-03'
+  value: 24860.0
+  reason: Increase in funding
+- ga_version_id: GA63145-V5
+  ga_id: GA63145
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA63145-V6
+  ga_id: GA63145
+  publish_date: '2023-08-01'
+  value: 953.29
+  reason: Increase in funding

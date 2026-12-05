@@ -1,0 +1,42 @@
+award:
+  ga_id: GA148706
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 MH VIC PHNs Clinics
+  sub_program: COVID -19 Victorian Primary Health Networks to establish 15 dedicated
+    mental health clinics.
+  category: Mental Health
+  go_id: GO5071
+  selection_process: Closed Non-Competitive
+  purpose: COVID -19 Victorian Primary Health Networks to establish 15 dedicated mental
+    health clinics.
+  approval_date: '2020-12-10'
+  publish_date: '2021-02-01'
+  start_date: '2021-02-01'
+  end_date: '2021-06-30'
+  value: 266330.0
+  variation_value: 240000.0
+  recipient_name: Monash Health
+  recipient_abn: '82142080338'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3103'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 506330.0
+revisions:
+- ga_version_id: GA148706-V1
+  ga_id: GA148706
+  publish_date: '2021-10-01'
+  value: 180000.0
+  reason: Increase in funding
+- ga_version_id: GA148706-V2
+  ga_id: GA148706
+  publish_date: '2021-10-06'
+  value: 60000.0
+  reason: Increase in funding
+- ga_version_id: GA148706-V3
+  ga_id: GA148706
+  publish_date: '2021-12-02'
+  value: null
+  reason: Change to End Date

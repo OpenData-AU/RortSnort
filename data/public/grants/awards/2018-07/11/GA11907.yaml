@@ -1,0 +1,58 @@
+award:
+  ga_id: GA11907
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Assistance with Care and Housing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 401628.46
+  variation_value: 548212.81
+  recipient_name: Northside Community Service Limited
+  recipient_abn: '81090394261'
+  recipient_suburb: DICKSON
+  recipient_postcode: '2602'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 949841.27
+revisions:
+- ga_version_id: GA11907-V1
+  ga_id: GA11907
+  publish_date: '2019-03-29'
+  value: 6024.43
+  reason: Increase in funding
+- ga_version_id: GA11907-V2
+  ga_id: GA11907
+  publish_date: '2020-08-26'
+  value: 426601.38
+  reason: Change to End Date
+- ga_version_id: GA11907-V3
+  ga_id: GA11907
+  publish_date: '2020-11-10'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA11907-V4
+  ga_id: GA11907
+  publish_date: '2020-11-12'
+  value: 4779.59
+  reason: Increase in funding
+- ga_version_id: GA11907-V5
+  ga_id: GA11907
+  publish_date: '2022-04-12'
+  value: 110806.31
+  reason: Increase in funding
+- ga_version_id: GA11907-V6
+  ga_id: GA11907
+  publish_date: '2022-06-03'
+  value: null
+  reason: Change to End Date

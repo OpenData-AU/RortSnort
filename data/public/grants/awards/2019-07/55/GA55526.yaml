@@ -1,0 +1,55 @@
+award:
+  ga_id: GA55526
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-04-08'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 123215.57
+  variation_value: -16994.340000000004
+  recipient_name: Grampians Community Health
+  recipient_abn: '41831668189'
+  recipient_suburb: STAWELL
+  recipient_postcode: '3380'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 106221.23000000001
+revisions:
+- ga_version_id: GA55526-V1
+  ga_id: GA55526
+  publish_date: '2019-11-18'
+  value: 1848.23
+  reason: Increase in funding
+- ga_version_id: GA55526-V2
+  ga_id: GA55526
+  publish_date: '2019-12-12'
+  value: -27936.05
+  reason: Decrease in funding
+- ga_version_id: GA55526-V3
+  ga_id: GA55526
+  publish_date: '2020-05-07'
+  value: 73366.17
+  reason: Increase in funding
+- ga_version_id: GA55526-V4
+  ga_id: GA55526
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55526-V5
+  ga_id: GA55526
+  publish_date: '2020-09-07'
+  value: -64272.69
+  reason: Decrease in funding
+- ga_version_id: GA55526-V6
+  ga_id: GA55526
+  publish_date: '2020-09-17'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,58 @@
+award:
+  ga_id: GA64760
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Quantum computation: through the algorithm and complexity theory lens'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'This project aims to advance our knowledge of quantum computation through
+    the lens of algorithm and complexity theory. Three core areas of the theory will
+    be examined: interactive computing models, query complexity, and circuit lower
+    bounds. The expected outcomes include: revealing the quantum advantages of interactive
+    computing models; techniques for verifying quantum devices in the cloud and quantum
+    cloud computing in general; sharpening the separation between algorithm performance
+    in quantum and classical query models; establishing both unconditional and conditional
+    hardness results for quantum circuits. This comprehensive understanding will enhance
+    Australia''s research portfolio in the theory of quantum computing.'
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 390000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA64760-V1
+  ga_id: GA64760
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64760-V2
+  ga_id: GA64760
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64760-V3
+  ga_id: GA64760
+  publish_date: '2022-12-15'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64760-V4
+  ga_id: GA64760
+  publish_date: '2023-12-12'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64760-V5
+  ga_id: GA64760
+  publish_date: '2025-07-29'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,54 @@
+award:
+  ga_id: GA68329
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: A technology platform for multiple body site image-omics
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project aim is to derive a technology platform comprising new image
+    processing and machine learning algorithms to integrate imaging and biological
+    data across multiple body sites. The relationships between image features and
+    biological data across multiple sites has not been discovered before. We propose
+    the use of biological information from one sampled site to investigate other unsampled
+    sites based on imaging-omics correspondences. We will use a data-driven, searchable
+    graph model approach for knowledge discovery within the population data. The project
+    will provide new insights into systems biology and bioinformatics that will then
+    inform and promote benefits in life sciences, with potential future benefits in
+    healthcare.
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 480000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA68329-V1
+  ga_id: GA68329
+  publish_date: '2020-02-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68329-V2
+  ga_id: GA68329
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68329-V3
+  ga_id: GA68329
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68329-V4
+  ga_id: GA68329
+  publish_date: '2023-07-06'
+  value: null
+  reason: Variation to Grant

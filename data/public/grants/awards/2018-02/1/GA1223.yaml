@@ -1,0 +1,35 @@
+award:
+  ga_id: GA1223
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tobacco Harm Minimisation
+  sub_program: Tobacco Harm Minimisation
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Tobacco Harm Minimisation
+  approval_date: '2017-12-14'
+  publish_date: '2018-02-02'
+  start_date: '2018-01-18'
+  end_date: '2018-12-31'
+  value: 450000.0
+  variation_value: null
+  recipient_name: Curtin University
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA1223-V1
+  ga_id: GA1223
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA1223-V2
+  ga_id: GA1223
+  publish_date: '2019-09-27'
+  value: null
+  reason: Change to Start Date

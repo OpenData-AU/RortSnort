@@ -1,0 +1,50 @@
+award:
+  ga_id: GA174767
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 361140.08
+  variation_value: -12877.939999999999
+  recipient_name: EACH
+  recipient_abn: '46197549317'
+  recipient_suburb: RINGWOOD
+  recipient_postcode: '3134'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 348262.14
+revisions:
+- ga_version_id: GA174767-V1
+  ga_id: GA174767
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174767-V2
+  ga_id: GA174767
+  publish_date: '2022-08-31'
+  value: 1143.45
+  reason: Increase in funding
+- ga_version_id: GA174767-V3
+  ga_id: GA174767
+  publish_date: '2022-10-10'
+  value: -14021.39
+  reason: Decrease in funding
+- ga_version_id: GA174767-V4
+  ga_id: GA174767
+  publish_date: '2022-11-01'
+  value: 26180.0
+  reason: Increase in funding
+- ga_version_id: GA174767-V5
+  ga_id: GA174767
+  publish_date: '2023-01-15'
+  value: -26180.0
+  reason: Decrease in funding

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA334540
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Simulating chemical reactions on quantum computers
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5767
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to enable a new capability for simulating practically
+    relevant chemical dynamics and reactivity in regimes where conventional computational
+    chemistry fails. It expects to do so by generating an extensive toolbox of quantum
+    algorithms that would allow quantum computers to carry out otherwise intractable
+    simulations of a wide range of chemical processes using existing quantum devices.
+    As quantum technology matures, these algorithms should enable quantum computers
+    to accelerate computational screening of new chemical processes in a wide range
+    of fields, enabling faster discovery of, for example, improved catalysts, batteries,
+    medicines, fuels, and solar cells.
+  approval_date: '2023-08-30'
+  publish_date: '2023-09-06'
+  start_date: '2023-08-30'
+  end_date: '2027-06-30'
+  value: 1114292.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA334540-V1
+  ga_id: GA334540
+  publish_date: '2023-10-25'
+  value: null
+  reason: Variation to Grant

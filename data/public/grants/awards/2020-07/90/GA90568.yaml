@@ -1,0 +1,52 @@
+award:
+  ga_id: GA90568
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Workforce Scholarship Programme
+  sub_program: Health Workforce Scholarship Programme
+  category: Public Health Services
+  go_id: GO6385
+  selection_process: Closed Non-Competitive
+  purpose: The Health Workforce Scholarship Programme will combine nine scholarship
+    programmes that will create consistency in rules and obligations and provide greater
+    flexibility to respond to health workforce priorities.
+  approval_date: '2020-03-17'
+  publish_date: '2020-07-03'
+  start_date: '2020-07-01'
+  end_date: '2027-12-31'
+  value: 28492000.0
+  variation_value: 14947007.75
+  recipient_name: Health Workforce Queensland Ltd
+  recipient_abn: '81065574996'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 43439007.75
+revisions:
+- ga_version_id: GA90568-V1
+  ga_id: GA90568
+  publish_date: '2021-01-06'
+  value: -4675000.0
+  reason: Decrease in funding
+- ga_version_id: GA90568-V2
+  ga_id: GA90568
+  publish_date: '2021-12-24'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA90568-V3
+  ga_id: GA90568
+  publish_date: '2023-10-03'
+  value: 19303500.0
+  reason: Change to End Date
+- ga_version_id: GA90568-V4
+  ga_id: GA90568
+  publish_date: '2024-11-13'
+  value: 318507.75
+  reason: Increase in funding
+- ga_version_id: GA90568-V5
+  ga_id: GA90568
+  publish_date: '2026-06-25'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,54 @@
+award:
+  ga_id: GA256816
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: CDC Sexually Transmissible Infections - Education and Preventions
+  sub_program: Blood Borne Viruses and Sexually Transmissible Disease Control Program
+    - Hepatitis C Education and Prevention
+  category: Public Health and Safety
+  go_id: GO6161
+  selection_process: Closed Non-Competitive
+  purpose: Reduce the morbidity, mortality and transmission of STIs, reduce the personal
+    and social impact of STIs with particular emphasis on Aboriginal and Torres Strait
+    Islander people in rural and remote areas.
+  approval_date: '2022-03-23'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2026-06-30'
+  value: 1000001.2
+  variation_value: 6109469.3
+  recipient_name: National Association of People Living with HIV Australia (NAPWHA)
+    Inc
+  recipient_abn: '79052437899'
+  recipient_suburb: NEWTOWN
+  recipient_postcode: '2042'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7109470.5
+revisions:
+- ga_version_id: GA256816-V1
+  ga_id: GA256816
+  publish_date: '2022-11-21'
+  value: 330000.0
+  reason: Increase in funding
+- ga_version_id: GA256816-V2
+  ga_id: GA256816
+  publish_date: '2024-05-13'
+  value: 257400.0
+  reason: Increase in funding
+- ga_version_id: GA256816-V3
+  ga_id: GA256816
+  publish_date: '2024-09-20'
+  value: 2758800.0
+  reason: Increase in funding
+- ga_version_id: GA256816-V4
+  ga_id: GA256816
+  publish_date: '2026-06-18'
+  value: 2763269.3
+  reason: Increase in funding
+- ga_version_id: GA256816-V5
+  ga_id: GA256816
+  publish_date: '2026-06-25'
+  value: null
+  reason: Change to End Date

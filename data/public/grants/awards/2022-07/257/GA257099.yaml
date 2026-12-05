@@ -1,0 +1,41 @@
+award:
+  ga_id: GA257099
+  uuid: null
+  agency: Department of Social Services
+  program: 3AP1 CALD Prevention
+  sub_program: 3AP CALD Prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: CALD Community leaders are engaged to take a role in changing attitudes
+    in their community to prevent violence.
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-05'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 64900.0
+  variation_value: 79786.83
+  recipient_name: Centre for Holistic Health Inc.
+  recipient_abn: '46184381061'
+  recipient_suburb: FOREST HILL
+  recipient_postcode: '3131'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 144686.83000000002
+revisions:
+- ga_version_id: GA257099-V1
+  ga_id: GA257099
+  publish_date: '2023-02-10'
+  value: 6388.44
+  reason: Increase in funding
+- ga_version_id: GA257099-V2
+  ga_id: GA257099
+  publish_date: '2023-06-09'
+  value: 64900.0
+  reason: Change to End Date
+- ga_version_id: GA257099-V3
+  ga_id: GA257099
+  publish_date: '2023-10-06'
+  value: 8498.39
+  reason: Increase in funding

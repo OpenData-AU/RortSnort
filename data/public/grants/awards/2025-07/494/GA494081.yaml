@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494081
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 4125486.12
+  variation_value: 149518.11
+  recipient_name: The Hills Shire Council
+  recipient_abn: '25034494656'
+  recipient_suburb: NORWEST
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4275004.23
+revisions:
+- ga_version_id: GA494081-V1
+  ga_id: GA494081
+  publish_date: '2026-02-04'
+  value: 90441.08
+  reason: Increase in funding
+- ga_version_id: GA494081-V2
+  ga_id: GA494081
+  publish_date: '2026-11-27'
+  value: 59077.03
+  reason: Increase in funding

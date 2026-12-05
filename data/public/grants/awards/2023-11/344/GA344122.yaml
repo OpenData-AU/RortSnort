@@ -1,0 +1,35 @@
+award:
+  ga_id: GA344122
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-09-19'
+  publish_date: '2023-11-10'
+  start_date: '2023-11-06'
+  end_date: '2023-12-30'
+  value: 144920.1
+  variation_value: 49688.92
+  recipient_name: RSL Care South Australia Incorporated
+  recipient_abn: '42419627410'
+  recipient_suburb: MYRTLE BANK
+  recipient_postcode: '5064'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 194609.02000000002
+revisions:
+- ga_version_id: GA344122-V1
+  ga_id: GA344122
+  publish_date: '2023-12-05'
+  value: 49688.92
+  reason: Increase in funding
+- ga_version_id: GA344122-V2
+  ga_id: GA344122
+  publish_date: '2023-12-15'
+  value: null
+  reason: Change to End Date

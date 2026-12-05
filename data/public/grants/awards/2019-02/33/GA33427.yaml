@@ -1,0 +1,33 @@
+award:
+  ga_id: GA33427
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Comprehensive Primary Health Care
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2018-08-27'
+  publish_date: '2019-02-08'
+  start_date: '2018-10-26'
+  end_date: '2019-06-30'
+  value: 66000.0
+  variation_value: null
+  recipient_name: Australian Football League
+  recipient_abn: '97489912318'
+  recipient_suburb: DOCKLANDS
+  recipient_postcode: '3001'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA33427-V1
+  ga_id: GA33427
+  publish_date: '2019-02-26'
+  value: null
+  reason: Change to Start Date

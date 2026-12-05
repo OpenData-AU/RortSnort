@@ -1,0 +1,37 @@
+award:
+  ga_id: GA55787
+  uuid: null
+  agency: Attorney-General's Department
+  program: Family Law Counselling
+  sub_program: Family Law Counselling
+  category: Legal Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Family Law Counselling services help people with relationship difficulties
+    to better manage their personal or interpersonal issues to do with children and
+    family during separation.
+  approval_date: '2019-03-20'
+  publish_date: '2019-07-15'
+  start_date: '2019-07-05'
+  end_date: '2024-06-30'
+  value: 1994545.5
+  variation_value: null
+  recipient_name: Uniting (NSW.ACT)
+  recipient_abn: '78722539923'
+  recipient_suburb: NORTH PARRAMATTA
+  recipient_postcode: '2151'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA55787-V1
+  ga_id: GA55787
+  publish_date: '2019-08-09'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA55787-V2
+  ga_id: GA55787
+  publish_date: '2019-08-14'
+  value: null
+  reason: Change to End Date

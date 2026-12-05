@@ -1,0 +1,36 @@
+award:
+  ga_id: GA286148
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Economic and Community Participation Grant Round 2019-20
+  sub_program: Economic and Community Participation ECP - Information Linkages and
+    Capacity Building ILC Grant Round 2019-20
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To increase social and community participation for people with disability.
+  approval_date: '2022-09-20'
+  publish_date: '2023-02-23'
+  start_date: '2023-02-15'
+  end_date: '2024-06-30'
+  value: 555500.0
+  variation_value: -101188.93
+  recipient_name: Star Health Group Limited
+  recipient_abn: '74711038580'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 454311.07
+revisions:
+- ga_version_id: GA286148-V1
+  ga_id: GA286148
+  publish_date: '2023-06-09'
+  value: 39630.32
+  reason: Increase in funding
+- ga_version_id: GA286148-V2
+  ga_id: GA286148
+  publish_date: '2023-08-01'
+  value: -140819.25
+  reason: Decrease in funding

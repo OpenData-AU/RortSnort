@@ -1,0 +1,53 @@
+award:
+  ga_id: GA14131
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 136925.47
+  variation_value: 383961.68
+  recipient_name: ARC Disability Services Inc
+  recipient_abn: '59187522904'
+  recipient_suburb: MANUNDA
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 520887.15
+revisions:
+- ga_version_id: GA14131-V1
+  ga_id: GA14131
+  publish_date: '2018-09-18'
+  value: 11348.7
+  reason: Increase in funding
+- ga_version_id: GA14131-V2
+  ga_id: GA14131
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA14131-V3
+  ga_id: GA14131
+  publish_date: '2019-03-19'
+  value: 151981.03
+  reason: Increase in funding
+- ga_version_id: GA14131-V4
+  ga_id: GA14131
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14131-V5
+  ga_id: GA14131
+  publish_date: '2020-08-26'
+  value: 220631.95
+  reason: Change to End Date

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA60943
+  uuid: null
+  agency: Department of Social Services
+  program: Disability Royal Commission Advocacy Support
+  sub_program: Disability Royal Commission Advocacy Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Disability Royal Commission Advocacy Support
+  approval_date: '2019-08-27'
+  publish_date: '2019-11-15'
+  start_date: '2019-11-13'
+  end_date: '2022-06-30'
+  value: 354862.2
+  variation_value: 179406.84999999998
+  recipient_name: Spinal Cord Injuries Australia
+  recipient_abn: '93001263734'
+  recipient_suburb: LITTLE BAY
+  recipient_postcode: '2036'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 534269.05
+revisions:
+- ga_version_id: GA60943-V1
+  ga_id: GA60943
+  publish_date: '2021-05-03'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA60943-V2
+  ga_id: GA60943
+  publish_date: '2022-03-24'
+  value: 164678.8
+  reason: Increase in funding
+- ga_version_id: GA60943-V3
+  ga_id: GA60943
+  publish_date: '2022-04-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60943-V4
+  ga_id: GA60943
+  publish_date: '2023-02-23'
+  value: 14728.05
+  reason: Increase in funding

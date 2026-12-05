@@ -1,0 +1,42 @@
+award:
+  ga_id: GA71630
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called ?day
+    programmes?.
+  approval_date: '2019-12-10'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-01'
+  end_date: '2020-10-31'
+  value: 11543.14
+  variation_value: 5915.8499999999985
+  recipient_name: McCall Gardens Community Foundation Limited
+  recipient_abn: '73058889679'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '2765'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17458.989999999998
+revisions:
+- ga_version_id: GA71630-V1
+  ga_id: GA71630
+  publish_date: '2020-04-29'
+  value: 23663.43
+  reason: Increase in funding
+- ga_version_id: GA71630-V2
+  ga_id: GA71630
+  publish_date: '2020-05-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71630-V3
+  ga_id: GA71630
+  publish_date: '2020-10-21'
+  value: -17747.58
+  reason: Decrease in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA98718
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: National Taxonomy Research Grants Program
+  sub_program: National Taxonomy Research Grants Program
+  category: Natural Resources - Conservation and Protection
+  go_id: GO3122
+  selection_process: Open Competitive
+  purpose: Grants are awarded for research projects where the primary aim is to undertake
+    taxonomic research on the Australian biota or to develop products that aid in
+    the dissemination of taxonomic information.
+  approval_date: '2020-03-05'
+  publish_date: '2020-07-23'
+  start_date: '2020-07-22'
+  end_date: '2023-06-30'
+  value: 53555.7
+  variation_value: null
+  recipient_name: Commonwealth Scientific and Industrial Research Organisation
+  recipient_abn: '41687119230'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA98718-V1
+  ga_id: GA98718
+  publish_date: '2021-12-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA98718-V2
+  ga_id: GA98718
+  publish_date: '2024-08-19'
+  value: null
+  reason: Change to End Date

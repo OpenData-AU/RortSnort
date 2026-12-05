@@ -1,0 +1,70 @@
+award:
+  ga_id: GA174705
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 654229.03
+  variation_value: 1018738.0
+  recipient_name: CODA Disability Support Assoc. Inc
+  recipient_abn: '87556415276'
+  recipient_suburb: UPPER MOUNT GRAVATT
+  recipient_postcode: '4122'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1672967.03
+revisions:
+- ga_version_id: GA174705-V1
+  ga_id: GA174705
+  publish_date: '2022-01-13'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174705-V2
+  ga_id: GA174705
+  publish_date: '2022-08-15'
+  value: 6790.38
+  reason: Increase in funding
+- ga_version_id: GA174705-V3
+  ga_id: GA174705
+  publish_date: '2022-10-19'
+  value: 349397.22
+  reason: Increase in funding
+- ga_version_id: GA174705-V4
+  ga_id: GA174705
+  publish_date: '2022-11-01'
+  value: -70.2
+  reason: Decrease in funding
+- ga_version_id: GA174705-V5
+  ga_id: GA174705
+  publish_date: '2022-12-11'
+  value: 603905.74
+  reason: Increase in funding
+- ga_version_id: GA174705-V6
+  ga_id: GA174705
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174705-V7
+  ga_id: GA174705
+  publish_date: '2023-04-05'
+  value: 16049.59
+  reason: Increase in funding
+- ga_version_id: GA174705-V8
+  ga_id: GA174705
+  publish_date: '2023-07-31'
+  value: 24091.58
+  reason: Increase in funding
+- ga_version_id: GA174705-V9
+  ga_id: GA174705
+  publish_date: '2023-10-03'
+  value: 18573.69
+  reason: Increase in funding

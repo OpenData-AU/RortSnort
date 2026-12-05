@@ -1,0 +1,47 @@
+award:
+  ga_id: GA68405
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Preventing sensitive data exfiltration from insiders
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Confidential data such as military secrets or intellectual property must
+    never be disclosed outside the organisation; formally protecting data exfiltration
+    from insider attacks is a major challenge. This project aims to develop a pattern
+    matching based systematic methodology for data exfiltration in database systems.
+    We will devise highly accurate detection tools and secure provenance techniques
+    that can effectively protect against insider attacks. The outcomes of the project
+    will incorporate new security constraints and policies raised by emerging technologies
+    to enable better protection of sensitive information.
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 480000.0
+  variation_value: null
+  recipient_name: Victoria University
+  recipient_abn: '83776954731'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3011
+  total_value: null
+revisions:
+- ga_version_id: GA68405-V1
+  ga_id: GA68405
+  publish_date: '2021-06-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68405-V2
+  ga_id: GA68405
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68405-V3
+  ga_id: GA68405
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

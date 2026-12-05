@@ -1,0 +1,42 @@
+award:
+  ga_id: GA265180
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO5248
+  selection_process: Open Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2022-03-31'
+  publish_date: '2022-08-15'
+  start_date: '2022-08-10'
+  end_date: '2025-06-30'
+  value: 1870338.47
+  variation_value: 1428962.48
+  recipient_name: Batyr Australia Limited
+  recipient_abn: '51152952737'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3299300.95
+revisions:
+- ga_version_id: GA265180-V1
+  ga_id: GA265180
+  publish_date: '2023-06-30'
+  value: 71720.95
+  reason: Increase in funding
+- ga_version_id: GA265180-V2
+  ga_id: GA265180
+  publish_date: '2024-05-02'
+  value: 16161.13
+  reason: Increase in funding
+- ga_version_id: GA265180-V3
+  ga_id: GA265180
+  publish_date: '2025-05-20'
+  value: 1341080.4
+  reason: Change to End Date

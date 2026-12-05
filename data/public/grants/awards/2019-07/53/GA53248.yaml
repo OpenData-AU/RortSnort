@@ -1,0 +1,53 @@
+award:
+  ga_id: GA53248
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied Health and Therapy Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 2614130.92
+  variation_value: 3417086.6000000006
+  recipient_name: Djerriwarrh Health Services
+  recipient_abn: '83271740698'
+  recipient_suburb: BACCHUS MARSH
+  recipient_postcode: '3340'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6031217.5200000005
+revisions:
+- ga_version_id: GA53248-V1
+  ga_id: GA53248
+  publish_date: '2019-11-18'
+  value: 39211.96
+  reason: Increase in funding
+- ga_version_id: GA53248-V2
+  ga_id: GA53248
+  publish_date: '2020-04-20'
+  value: 5432069.48
+  reason: Increase in funding
+- ga_version_id: GA53248-V3
+  ga_id: GA53248
+  publish_date: '2020-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53248-V4
+  ga_id: GA53248
+  publish_date: '2021-07-30'
+  value: -2054194.84
+  reason: Decrease in funding
+- ga_version_id: GA53248-V5
+  ga_id: GA53248
+  publish_date: '2021-09-08'
+  value: null
+  reason: Change to End Date

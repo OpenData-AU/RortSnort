@@ -1,0 +1,31 @@
+award:
+  ga_id: GA480029
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-23'
+  publish_date: '2025-06-26'
+  start_date: '2025-06-26'
+  end_date: '2026-11-30'
+  value: 277393.67
+  variation_value: 70000.0
+  recipient_name: Harmony Early Education Griffin
+  recipient_abn: '39648520361'
+  recipient_suburb: Helensvale
+  recipient_postcode: '4212'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 347393.67
+revisions:
+- ga_version_id: GA480029-V1
+  ga_id: GA480029
+  publish_date: '2026-06-24'
+  value: 70000.0
+  reason: Updates to Maximum Cap values

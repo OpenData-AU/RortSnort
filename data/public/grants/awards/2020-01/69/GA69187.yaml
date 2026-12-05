@@ -1,0 +1,37 @@
+award:
+  ga_id: GA69187
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Small Residential Institutions
+  sub_program: Small Residential Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Small residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate or cluster setting
+    of 7 to 20 beds.
+  approval_date: '2019-10-01'
+  publish_date: '2020-01-14'
+  start_date: '2019-12-20'
+  end_date: '2020-06-30'
+  value: 93718.87
+  variation_value: 128082.46
+  recipient_name: Victorian Deaf Society
+  recipient_abn: '56004058084'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 221801.33000000002
+revisions:
+- ga_version_id: GA69187-V1
+  ga_id: GA69187
+  publish_date: '2020-05-07'
+  value: 128082.46
+  reason: Increase in funding
+- ga_version_id: GA69187-V2
+  ga_id: GA69187
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date

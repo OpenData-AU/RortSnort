@@ -1,0 +1,37 @@
+award:
+  ga_id: GA15258
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-03-29'
+  publish_date: '2018-07-24'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 103249.1
+  variation_value: -37017.119999999995
+  recipient_name: Subee Pty Limited
+  recipient_abn: '87100735395'
+  recipient_suburb: COFFS HARBOUR
+  recipient_postcode: '2450'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 66231.98000000001
+revisions:
+- ga_version_id: GA15258-V1
+  ga_id: GA15258
+  publish_date: '2018-09-18'
+  value: -46335.74
+  reason: Decrease in funding
+- ga_version_id: GA15258-V2
+  ga_id: GA15258
+  publish_date: '2018-10-23'
+  value: 9318.62
+  reason: Increase in funding

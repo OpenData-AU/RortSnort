@@ -1,0 +1,39 @@
+award:
+  ga_id: GA293
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2016-05-26'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 29216.88
+  variation_value: 687.9200000000001
+  recipient_name: Dhauwurd-Wurrung Portland & District Aboriginal Elderly Citizens
+    Inc
+  recipient_abn: '98906379843'
+  recipient_suburb: PORTLAND
+  recipient_postcode: '3305'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 29904.800000000003
+revisions:
+- ga_version_id: GA293-V1
+  ga_id: GA293
+  publish_date: '2018-03-02'
+  value: 379.82
+  reason: GST
+- ga_version_id: GA293-V2
+  ga_id: GA293
+  publish_date: '2020-08-26'
+  value: 308.1
+  reason: Increase in funding

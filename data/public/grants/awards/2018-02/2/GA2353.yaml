@@ -1,0 +1,52 @@
+award:
+  ga_id: GA2353
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Vector network system identification
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This machine learning project aims to provide more reliable ways to identify
+    the structure and function of dynamic networks from both continuous and discrete
+    network data. The project will use all the data and create principled new metrics.
+    This could enable early diagnosis of network faults across a range of applications
+    for example in power systems or diseased human brains. It could also enable discovery
+    of critical functional subnetworks affecting reliable operation in large complex
+    human systems (such as financial systems) or natural systems (such as gene regulatory
+    networks).
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 352616.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA2353-V1
+  ga_id: GA2353
+  publish_date: '2021-05-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2353-V2
+  ga_id: GA2353
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2353-V3
+  ga_id: GA2353
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2353-V4
+  ga_id: GA2353
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant

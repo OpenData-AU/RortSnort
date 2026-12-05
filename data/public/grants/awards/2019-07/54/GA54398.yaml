@@ -1,0 +1,37 @@
+award:
+  ga_id: GA54398
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Peak & Advisory Bodies
+  sub_program: Health Peak & Advisory Bodies
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This Programme aims to provide the Australian Government with access to
+    high quality health sector information to improve the capacity, quality and safety
+    of Australia's health care system.
+  approval_date: '2019-03-15'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2022-09-30'
+  value: 1237500.0
+  variation_value: 412500.0
+  recipient_name: Palliative Care Australia Limited
+  recipient_abn: '85363187904'
+  recipient_suburb: GRIFFITH
+  recipient_postcode: '2603'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1650000.0
+revisions:
+- ga_version_id: GA54398-V1
+  ga_id: GA54398
+  publish_date: '2022-02-11'
+  value: 412500.0
+  reason: Increase in funding
+- ga_version_id: GA54398-V2
+  ga_id: GA54398
+  publish_date: '2022-03-09'
+  value: null
+  reason: Change to End Date

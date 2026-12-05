@@ -1,0 +1,37 @@
+award:
+  ga_id: GA84414
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO3113
+  selection_process: Open Competitive
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2020-02-14'
+  publish_date: '2020-06-16'
+  start_date: '2020-06-11'
+  end_date: '2023-06-30'
+  value: 550000.0
+  variation_value: null
+  recipient_name: The Garvan Institute of Medical Research
+  recipient_abn: '62330391937'
+  recipient_suburb: DARLINGHURST
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA84414-V1
+  ga_id: GA84414
+  publish_date: '2023-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA84414-V2
+  ga_id: GA84414
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA34515
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: More Support Regional Rural & Remote
+  sub_program: More Support Regional Rural & Remote
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: More Support Regional Rural & Remote
+  approval_date: '2018-12-11'
+  publish_date: '2019-02-26'
+  start_date: '2019-02-19'
+  end_date: '2020-06-30'
+  value: 490848.41
+  variation_value: -61356.05
+  recipient_name: Eldercare Incorporated
+  recipient_abn: '63758127271'
+  recipient_suburb: EASTWOOD
+  recipient_postcode: '5063'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 429492.36
+revisions:
+- ga_version_id: GA34515-V1
+  ga_id: GA34515
+  publish_date: '2020-08-26'
+  value: -61356.05
+  reason: Decrease in funding
+- ga_version_id: GA34515-V2
+  ga_id: GA34515
+  publish_date: '2020-08-27'
+  value: null
+  reason: Change to End Date

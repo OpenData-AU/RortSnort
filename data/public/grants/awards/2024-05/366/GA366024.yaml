@@ -1,0 +1,70 @@
+award:
+  ga_id: GA366024
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - QLD Undergraduates
+  category: Education Support
+  go_id: GO6611
+  selection_process: Demand Driven
+  purpose: Round 1 Commonwealth Teaching Scholarships
+  approval_date: '2024-04-15'
+  publish_date: '2024-05-01'
+  start_date: '2024-04-15'
+  end_date: '2037-12-31'
+  value: 1200000.0
+  variation_value: -160000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1040000.0
+revisions:
+- ga_version_id: GA366024-V1
+  ga_id: GA366024
+  publish_date: '2024-11-21'
+  value: -40000.0
+  reason: Withdrawal UG24-00493
+- ga_version_id: GA366024-V2
+  ga_id: GA366024
+  publish_date: '2024-12-05'
+  value: 40000.0
+  reason: Correction - Previous variation made in error.
+- ga_version_id: GA366024-V3
+  ga_id: GA366024
+  publish_date: '2025-07-29'
+  value: -40000.0
+  reason: Recipient withdrawal
+- ga_version_id: GA366024-V4
+  ga_id: GA366024
+  publish_date: '2026-02-04'
+  value: -40000.0
+  reason: Recipient Withdrawal
+- ga_version_id: GA366024-V5
+  ga_id: GA366024
+  publish_date: '2026-04-21'
+  value: -5000.0
+  reason: Early Completion - Reduced Funding
+- ga_version_id: GA366024-V6
+  ga_id: GA366024
+  publish_date: '2026-04-24'
+  value: -40000.0
+  reason: Participant Withdrawal
+- ga_version_id: GA366024-V7
+  ga_id: GA366024
+  publish_date: '2026-06-09'
+  value: -15000.0
+  reason: Early completion
+- ga_version_id: GA366024-V8
+  ga_id: GA366024
+  publish_date: '2026-06-24'
+  value: -15000.0
+  reason: Early completion (two recipients)
+- ga_version_id: GA366024-V9
+  ga_id: GA366024
+  publish_date: '2026-06-26'
+  value: -5000.0
+  reason: Early Completion

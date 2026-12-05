@@ -1,0 +1,32 @@
+award:
+  ga_id: GA228134
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-03-18'
+  publish_date: '2022-04-11'
+  start_date: '2022-03-18'
+  end_date: '2024-08-29'
+  value: 31749.3
+  variation_value: -2886.3
+  recipient_name: A.J DOWDLE AND J DOWDLE
+  recipient_abn: '12543900472'
+  recipient_suburb: Redfern
+  recipient_postcode: '2016'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2016
+  total_value: 28863.0
+revisions:
+- ga_version_id: GA228134-V1
+  ga_id: GA228134
+  publish_date: '2022-08-08'
+  value: -2886.3
+  reason: Remove GST from Grant Amount

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA362908
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Aged Care Worker Leave Payment Grant
+  sub_program: Aged Care Worker Leave Payment Grant
+  category: Aged Care
+  go_id: GO6255
+  selection_process: Demand Driven
+  purpose: Aged Care Worker COVID-19 Pandemic Leave Grant
+  approval_date: '2024-03-19'
+  publish_date: '2024-04-10'
+  start_date: '2024-04-02'
+  end_date: '2024-05-31'
+  value: 450.0
+  variation_value: 540.0
+  recipient_name: Coptic Village Hostel Inc.
+  recipient_abn: '66674941618'
+  recipient_suburb: HALLAM
+  recipient_postcode: '3805'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 990.0
+revisions:
+- ga_version_id: GA362908-V1
+  ga_id: GA362908
+  publish_date: '2024-05-23'
+  value: 45.0
+  reason: Increase in funding
+- ga_version_id: GA362908-V2
+  ga_id: GA362908
+  publish_date: '2024-09-20'
+  value: 495.0
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA345242
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Spt Prog Ext Grant
+  sub_program: COVID-19 Aged Care Support Program Extension Grant
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-10-19'
+  publish_date: '2023-11-20'
+  start_date: '2023-11-14'
+  end_date: '2024-01-31'
+  value: 28859.71
+  variation_value: 25005.0
+  recipient_name: Respect Group Limited
+  recipient_abn: '74121263545'
+  recipient_suburb: DEVONPORT
+  recipient_postcode: '7310'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 53864.71
+revisions:
+- ga_version_id: GA345242-V1
+  ga_id: GA345242
+  publish_date: '2024-03-28'
+  value: 25005.0
+  reason: Increase in funding
+- ga_version_id: GA345242-V2
+  ga_id: GA345242
+  publish_date: '2024-09-20'
+  value: null
+  reason: Change to End Date

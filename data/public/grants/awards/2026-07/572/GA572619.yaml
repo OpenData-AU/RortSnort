@@ -1,0 +1,32 @@
+award:
+  ga_id: GA572619
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2026-04-04'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2027-07-31'
+  value: 176000.0
+  variation_value: 4928.0
+  recipient_name: St Vincent de Paul Society (NT) Inc
+  recipient_abn: '11300386527'
+  recipient_suburb: COCONUT GROVE
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 180928.0
+revisions:
+- ga_version_id: GA572619-V1
+  ga_id: GA572619
+  publish_date: '2026-11-27'
+  value: 4928.0
+  reason: Increase in funding

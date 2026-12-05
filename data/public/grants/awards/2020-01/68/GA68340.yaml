@@ -1,0 +1,54 @@
+award:
+  ga_id: GA68340
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: An autonomously controlled ankle exoskeleton for gait rehabilitation
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project addresses a critical problem in gait rehabilitation; predicting
+    unstable locomotion and designing interventions to augment limb-joint function.
+    The project will develop an autonomous ankle-foot assistive device to actively
+    increase ground clearance when high-risk foot trajectory is detected. Using wearable
+    sensor data, machine learning algorithms will predict high-risk gait and compute
+    an actuator-induced ankle torque to maintain safe foot-ground clearance. A wearable
+    autonomous joint-actuation system will contribute significantly to rehabilitation
+    across a range of gait-impaired populations. The project's scientific and technological
+    innovations will provide the opportunity for future developments in assistive
+    technologies.
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 540051.0
+  variation_value: null
+  recipient_name: Victoria University
+  recipient_abn: '83776954731'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3011
+  total_value: null
+revisions:
+- ga_version_id: GA68340-V1
+  ga_id: GA68340
+  publish_date: '2021-06-08'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68340-V2
+  ga_id: GA68340
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68340-V3
+  ga_id: GA68340
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68340-V4
+  ga_id: GA68340
+  publish_date: '2024-04-03'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA15266
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 26700.09
+  variation_value: -5633.82
+  recipient_name: SeQual Association Inc.
+  recipient_abn: '87124797013'
+  recipient_suburb: NEWMARKET
+  recipient_postcode: '4051'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 21066.27
+revisions:
+- ga_version_id: GA15266-V1
+  ga_id: GA15266
+  publish_date: '2018-10-29'
+  value: 1388.26
+  reason: Increase in funding
+- ga_version_id: GA15266-V2
+  ga_id: GA15266
+  publish_date: '2019-05-13'
+  value: -7022.08
+  reason: Decrease in funding
+- ga_version_id: GA15266-V3
+  ga_id: GA15266
+  publish_date: '2019-06-11'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA220166
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Health Multidisciplinary Training Programme
+  sub_program: Rural Health Multidisciplinary Training Programme
+  category: Public Health Services
+  go_id: GO5115
+  selection_process: Closed Non-Competitive
+  purpose: The Rural Health Multidisciplinary Training Programme  aims to increase
+    the rural health workforce by supporting universities to deliver quality medical,
+    multidisciplinary and dental training in rural communities and promote/encourage
+    rural careers
+  approval_date: '2021-12-24'
+  publish_date: '2022-03-10'
+  start_date: '2022-03-09'
+  end_date: '2033-02-05'
+  value: 500000.0
+  variation_value: null
+  recipient_name: Flinders University
+  recipient_abn: '65542596200'
+  recipient_suburb: BEDFORD PARK
+  recipient_postcode: '5042'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA220166-V1
+  ga_id: GA220166
+  publish_date: '2022-03-31'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA220166-V2
+  ga_id: GA220166
+  publish_date: '2023-12-13'
+  value: null
+  reason: Change to End Date

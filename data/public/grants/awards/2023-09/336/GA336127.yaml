@@ -1,0 +1,35 @@
+award:
+  ga_id: GA336127
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-08-22'
+  publish_date: '2023-09-22'
+  start_date: '2023-09-13'
+  end_date: '2023-12-30'
+  value: 57216.0
+  variation_value: 61346.59
+  recipient_name: Cootamundra Health Care Co-operative Limited
+  recipient_abn: '66028168206'
+  recipient_suburb: COOTAMUNDRA
+  recipient_postcode: '2590'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 118562.59
+revisions:
+- ga_version_id: GA336127-V1
+  ga_id: GA336127
+  publish_date: '2024-02-09'
+  value: 61346.59
+  reason: Increase in funding
+- ga_version_id: GA336127-V2
+  ga_id: GA336127
+  publish_date: '2024-05-13'
+  value: null
+  reason: Change to End Date

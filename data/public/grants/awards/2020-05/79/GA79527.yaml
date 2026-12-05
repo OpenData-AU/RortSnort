@@ -1,0 +1,30 @@
+award:
+  ga_id: GA79527
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-05-25'
+  start_date: '2020-05-21'
+  end_date: '2020-10-31'
+  value: 12181.0
+  variation_value: null
+  recipient_name: Stride Mental Health Limited
+  recipient_abn: '58000020146'
+  recipient_suburb: LILYFIELD
+  recipient_postcode: '2040'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA79527-V1
+  ga_id: GA79527
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

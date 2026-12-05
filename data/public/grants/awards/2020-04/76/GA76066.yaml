@@ -1,0 +1,35 @@
+award:
+  ga_id: GA76066
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Meals on Wheels
+  approval_date: '2020-04-08'
+  publish_date: '2020-04-29'
+  start_date: '2020-04-28'
+  end_date: '2021-06-30'
+  value: 2274904.87
+  variation_value: 549994.37
+  recipient_name: Meals on Wheels (S.A.) Incorporated
+  recipient_abn: '76069457196'
+  recipient_suburb: HILTON
+  recipient_postcode: '5033'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2824899.24
+revisions:
+- ga_version_id: GA76066-V1
+  ga_id: GA76066
+  publish_date: '2020-05-19'
+  value: 549994.37
+  reason: Increase in funding
+- ga_version_id: GA76066-V2
+  ga_id: GA76066
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

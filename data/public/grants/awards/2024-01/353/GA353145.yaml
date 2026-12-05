@@ -1,0 +1,30 @@
+award:
+  ga_id: GA353145
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-19'
+  publish_date: '2024-01-15'
+  start_date: '2024-01-11'
+  end_date: '2026-06-30'
+  value: 39643.67
+  variation_value: -35661.94
+  recipient_name: Multiple Sclerosis Society of Queensland
+  recipient_abn: '56731473412'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3981.729999999996
+revisions:
+- ga_version_id: GA353145-V1
+  ga_id: GA353145
+  publish_date: '2024-05-23'
+  value: -35661.94
+  reason: Decrease in funding

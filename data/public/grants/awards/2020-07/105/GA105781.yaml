@@ -1,0 +1,48 @@
+award:
+  ga_id: GA105781
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-27'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 8166.96
+  variation_value: 5444.64
+  recipient_name: CAMP AUSTRALIA PROPRIETARY LIMITED
+  recipient_abn: '96060703120'
+  recipient_suburb: Glen Iris
+  recipient_postcode: '3146'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3556
+  total_value: 13611.6
+revisions:
+- ga_version_id: GA105781-V1
+  ga_id: GA105781
+  publish_date: '2020-09-07'
+  value: 3266.78
+  reason: Additional support payment eligibility
+- ga_version_id: GA105781-V2
+  ga_id: GA105781
+  publish_date: '2020-10-16'
+  value: 3629.76
+  reason: Low Charged Hours
+- ga_version_id: GA105781-V3
+  ga_id: GA105781
+  publish_date: '2020-10-16'
+  value: 2903.81
+  reason: OSHC Extension
+- ga_version_id: GA105781-V4
+  ga_id: GA105781
+  publish_date: '2021-10-08'
+  value: -4355.71
+  reason: Change in Service Eligibility

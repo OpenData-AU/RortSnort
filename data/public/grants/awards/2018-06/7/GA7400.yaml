@@ -1,0 +1,32 @@
+award:
+  ga_id: GA7400
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2018-04-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 6956.4
+  variation_value: 11607.73
+  recipient_name: SAC (SA) Pty Ltd ATF The Marshall Care Providers Trust
+  recipient_abn: '94504257933'
+  recipient_suburb: BROADVIEW
+  recipient_postcode: '5083'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18564.129999999997
+revisions:
+- ga_version_id: GA7400-V1
+  ga_id: GA7400
+  publish_date: '2020-08-26'
+  value: 11607.73
+  reason: Change to End Date

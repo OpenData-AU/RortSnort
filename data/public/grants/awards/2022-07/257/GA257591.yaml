@@ -1,0 +1,32 @@
+award:
+  ga_id: GA257591
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-07-04'
+  publish_date: '2022-07-08'
+  start_date: '2022-07-04'
+  end_date: '2025-08-30'
+  value: 53516.65
+  variation_value: -4865.15
+  recipient_name: YOURS TRULY BAND PTY LTD
+  recipient_abn: '76629918574'
+  recipient_suburb: Middleton Grange
+  recipient_postcode: '2171'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2171
+  total_value: 48651.5
+revisions:
+- ga_version_id: GA257591-V1
+  ga_id: GA257591
+  publish_date: '2022-08-11'
+  value: -4865.15
+  reason: Remove GST from Grant Value

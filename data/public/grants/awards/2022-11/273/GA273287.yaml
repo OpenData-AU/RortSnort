@@ -1,0 +1,49 @@
+award:
+  ga_id: GA273287
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Energy Efficient Communities
+  sub_program: Cooling system efficiency upgrade
+  category: Energy Resources
+  go_id: GO5170
+  selection_process: Demand Driven
+  purpose: "The current system comprises the two chiller units, each with a circulation
+    pump connected to a main reservoir for the brine ? a glycol and water solution
+    typically chilled to -6 degrees Celsius. A main circulation pump sends the brine
+    from this reservoir around a circuit that serves 35 tanks. At each tank, a standalone
+    temperature controller is mounted to the wall behind the tank with a temperature
+    sensor running into the tank to monitor the wine temperature, and an electric
+    valve off the brine circuit to control the flow of brine into the tanks cooling
+    jacket.\nProject Components\n?\treplace a single speed fan, pump, blower, mixer
+    or conveyor with a variable speed unit\nThe current main brine circulation pump
+    is a fixed-speed pump servicing a circuit that serves 35 tanks of significantly
+    different capacities, from 1,200 litres to 22,500 litres. At any one time, a single
+    tank could require cooling or ten tanks. The pump having been sized to service
+    the expected maximum demand, the fewer tanks it is servicing, the lower the pumps
+    efficiency, being the poorest when supplying a single tank. In use, the pump is
+    very rarely operating at maximum capacity (peak efficiency), rather it is more
+    commonly servicing one to five tanks at any one time.\nThis project will replace
+    the fixed-speed pump with a variable speed pump that will deliver far greater
+    efficiency when supplying the smaller tank loads that it is most often servicing.
+    \nThe new pump will have a similar capacity to the unit it will replace.\nFocus
+    area 5: Process automation and controls \nThis project will install new equipment
+    at multiple points in the cooling system to monitor brine flow rate, brine send
+    and return temperatures (i.e. net energy gained) ambient temperature and humidity.
+    This will allow the performance of each chiller unit to be monitored, as well
+    as the performance of the main circulation circuit, and a number of tanks at different
+    locations around the winery. Data will be recorded and displayed for"
+  approval_date: '2022-10-28'
+  publish_date: '2022-11-14'
+  start_date: '2022-11-09'
+  end_date: '2024-05-08'
+  value: 27500.0
+  variation_value: null
+  recipient_name: PINHOOKER PTY LTD
+  recipient_abn: '34123863061'
+  recipient_suburb: COLLECTOR
+  recipient_postcode: '2581'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2582
+  total_value: 27500.0
+revisions: []

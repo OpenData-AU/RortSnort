@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572929
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 1247375.4
+  variation_value: 59680.24
+  recipient_name: Allevia Limited
+  recipient_abn: '78554047325'
+  recipient_suburb: BANKSTOWN
+  recipient_postcode: '2200'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1307055.64
+revisions:
+- ga_version_id: GA572929-V1
+  ga_id: GA572929
+  publish_date: '2026-08-19'
+  value: 59680.24
+  reason: Increase in funding

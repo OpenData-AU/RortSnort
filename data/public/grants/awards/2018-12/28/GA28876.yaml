@@ -1,0 +1,58 @@
+award:
+  ga_id: GA28876
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Improved models to understand the genomic architecture of complex traits
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to improve modelling of the genetics underlying complex
+    traits. The project will develop and test models for using genome-wide genetic
+    data to investigate how much heritability (genetic effect) underlies traits of
+    interest, where it lies in the genome, and how much of it is shared across traits.  The
+    new models will be implemented in statistical algorithms in a freely-available
+    software package. This project expects to increase understanding of biological
+    mechanisms, the efficiency of genetic association analyses and the accuracy of
+    genomic prediction, including the effects of interventions. The project will adapt
+    human models to a wider range of organisms, in particular bacteria.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 410000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA28876-V1
+  ga_id: GA28876
+  publish_date: '2019-06-11'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28876-V2
+  ga_id: GA28876
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28876-V3
+  ga_id: GA28876
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28876-V4
+  ga_id: GA28876
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28876-V5
+  ga_id: GA28876
+  publish_date: '2023-04-26'
+  value: null
+  reason: Variation to Grant

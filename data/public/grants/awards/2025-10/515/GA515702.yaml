@@ -1,0 +1,31 @@
+award:
+  ga_id: GA515702
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-08-04'
+  publish_date: '2025-10-24'
+  start_date: '2025-10-20'
+  end_date: '2026-11-30'
+  value: 243000.0
+  variation_value: 8157.78
+  recipient_name: The Munro Centre
+  recipient_abn: '33069402307'
+  recipient_suburb: St Lucia
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 251157.78
+revisions:
+- ga_version_id: GA515702-V1
+  ga_id: GA515702
+  publish_date: '2026-08-17'
+  value: 8157.78
+  reason: Variation to add HLL

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA303638
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO5504
+  selection_process: Targeted or Restricted Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2022-12-14'
+  publish_date: '2023-05-22'
+  start_date: '2023-05-19'
+  end_date: '2025-06-01'
+  value: 2213082.0
+  variation_value: 1154116.7
+  recipient_name: Katherine West Health Board Aboriginal Corporation
+  recipient_abn: '23351866925'
+  recipient_suburb: KATHERINE
+  recipient_postcode: 0851
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3367198.7
+revisions:
+- ga_version_id: GA303638-V1
+  ga_id: GA303638
+  publish_date: '2025-06-18'
+  value: 1154116.7
+  reason: Change to End Date
+- ga_version_id: GA303638-V2
+  ga_id: GA303638
+  publish_date: '2026-07-02'
+  value: null
+  reason: Change to End Date

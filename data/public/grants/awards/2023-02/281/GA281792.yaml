@@ -1,0 +1,39 @@
+award:
+  ga_id: GA281792
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Understanding bone structure evolution using machine learning
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: Bone remodeling is the ancient process of bone resorption and formation
+    that optimises material properties and has led to evolution of terrestrial vertebrates.
+    To date it is not understood how remodeling achieves tuning of bone material.
+    This proposal aims to develop a machine learning based approach, linking computational
+    modeling and imaging to address this problem. Intended outcomes are development
+    of a multiscale model of remodeling and machine learning algorithms for image
+    analysis. This approach will help establish a structural-functional link between
+    remodeling and bone material optimisation which ultimately provides significant
+    benefits for bone tissue engineering, fracture healing and improved therapies
+    for osteoporosis.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 397000.0
+  variation_value: null
+  recipient_name: Queensland University of Technology
+  recipient_abn: '83791724622'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: null
+revisions:
+- ga_version_id: GA281792-V1
+  ga_id: GA281792
+  publish_date: '2024-05-15'
+  value: null
+  reason: Variation to Grant

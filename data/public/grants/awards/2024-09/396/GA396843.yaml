@@ -1,0 +1,41 @@
+award:
+  ga_id: GA396843
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Veterans' and Families' Hubs
+  sub_program: Veterans' and Families' Hub Northern Adelaide
+  category: Veterans
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: For the establishment of a Veterans' and Families' Hub in the Northern
+    Adelaide region.
+  approval_date: '2024-01-09'
+  publish_date: '2024-09-19'
+  start_date: '2024-09-18'
+  end_date: '2026-09-18'
+  value: 5445000.0
+  variation_value: 7059.38
+  recipient_name: Lives Lived Well Limited
+  recipient_abn: '96154079633'
+  recipient_suburb: Spring Hill
+  recipient_postcode: '4004'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: 5452059.38
+revisions:
+- ga_version_id: GA396843-V1
+  ga_id: GA396843
+  publish_date: '2024-09-19'
+  value: null
+  reason: End date default corrected to actual date
+- ga_version_id: GA396843-V2
+  ga_id: GA396843
+  publish_date: '2025-05-15'
+  value: 7059.38
+  reason: Wage Cost Indexation Supplementation Payment
+- ga_version_id: GA396843-V3
+  ga_id: GA396843
+  publish_date: '2026-06-29'
+  value: null
+  reason: Amendment to end date to align with approved financial acquittal changes

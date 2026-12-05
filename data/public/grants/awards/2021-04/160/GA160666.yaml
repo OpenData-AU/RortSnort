@@ -1,0 +1,36 @@
+award:
+  ga_id: GA160666
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Accelerating Commercialisation
+  sub_program: AI–Enabled Predictive Analytics Platform for Improved Road Safety
+  category: Business Development
+  go_id: GO110
+  selection_process: Open Non-competitive
+  purpose: AMAG has developed an advanced predictive analytics platform for road safety
+    applications using AI, video and LiDAR data. This processes video data from traffic
+    cameras and LiDAR data to provide network–wide analytics relating to near–miss
+    collision events. It allows users to identify areas of the road network that are
+    high risk. Accelerating Commercialisation support will be used to help commercialise
+    this product and achieve commercial licensing revenues and national (as well as
+    global) benefits through reduced road accidents.
+  approval_date: '2021-03-25'
+  publish_date: '2021-04-16'
+  start_date: '2021-04-12'
+  end_date: '2023-06-09'
+  value: 825000.0
+  variation_value: null
+  recipient_name: ADVANCED MOBILITY ANALYTICS GROUP PTY LTD
+  recipient_abn: '17636163712'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: null
+revisions:
+- ga_version_id: GA160666-V1
+  ga_id: GA160666
+  publish_date: '2021-08-04'
+  value: null
+  reason: Correction to end date

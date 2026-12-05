@@ -1,0 +1,33 @@
+award:
+  ga_id: GA4629
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health Care Homes
+  sub_program: Health Care Homes
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: In December 2015, the Primary Health Care Advisory Group presented its
+    findings to Government for better outcomes for people with chronic and complex
+    health conditions.  One of the recommendations made by the Group was the establishment
+    of HCH.
+  approval_date: '2017-05-05'
+  publish_date: '2018-03-21'
+  start_date: '2018-01-25'
+  end_date: '2020-03-30'
+  value: 11000.0
+  variation_value: null
+  recipient_name: RFC Medical Services Pty Ltd
+  recipient_abn: '28156459513'
+  recipient_suburb: OLD REYNELLA
+  recipient_postcode: '5161'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA4629-V1
+  ga_id: GA4629
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

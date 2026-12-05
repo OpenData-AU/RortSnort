@@ -1,0 +1,35 @@
+award:
+  ga_id: GA243170
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-05-12'
+  publish_date: '2022-06-02'
+  start_date: '2022-05-27'
+  end_date: '2022-06-30'
+  value: 147680.0
+  variation_value: 15170.0
+  recipient_name: Nurses Now Pty Limited
+  recipient_abn: '14136571509'
+  recipient_suburb: TUGGERAH
+  recipient_postcode: '2259'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 162850.0
+revisions:
+- ga_version_id: GA243170-V1
+  ga_id: GA243170
+  publish_date: '2022-08-05'
+  value: 15170.0
+  reason: Increase in funding
+- ga_version_id: GA243170-V2
+  ga_id: GA243170
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

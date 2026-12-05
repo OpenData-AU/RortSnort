@@ -1,0 +1,37 @@
+award:
+  ga_id: GA24886
+  uuid: null
+  agency: Department of Social Services
+  program: Personal Helpers and Mentors
+  sub_program: Personal Helpers and Mentors Program
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides increased opportunities for recovery for people whose lives are
+    impacted by severe mental illness by helping them to overcome social isolation
+    and increasing their connections to the community.
+  approval_date: '2016-08-10'
+  publish_date: '2018-11-07'
+  start_date: '2018-08-01'
+  end_date: '2019-06-30'
+  value: 533513.54
+  variation_value: null
+  recipient_name: The Richmond Fellowship of Queensland
+  recipient_abn: '56009931800'
+  recipient_suburb: ANNERLEY
+  recipient_postcode: '4103'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA24886-V1
+  ga_id: GA24886
+  publish_date: '2019-03-18'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA24886-V2
+  ga_id: GA24886
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date

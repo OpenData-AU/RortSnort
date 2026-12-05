@@ -1,0 +1,37 @@
+award:
+  ga_id: GA324
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2018-01-01'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 8361.0
+  variation_value: 49290.89
+  recipient_name: Calvary Home Care Services Limited
+  recipient_abn: '44118225559'
+  recipient_suburb: MOUNT WAVERLEY
+  recipient_postcode: '3149'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 57651.89
+revisions:
+- ga_version_id: GA324-V1
+  ga_id: GA324
+  publish_date: '2018-03-02'
+  value: 14200.94
+  reason: GST
+- ga_version_id: GA324-V2
+  ga_id: GA324
+  publish_date: '2020-08-26'
+  value: 35089.95
+  reason: Change to End Date

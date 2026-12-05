@@ -1,0 +1,43 @@
+award:
+  ga_id: GA91224
+  uuid: null
+  agency: Attorney-General's Department
+  program: Community Legal Services Program
+  sub_program: Community Legal Services Program
+  category: Legal Services
+  go_id: GO3768
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Community Legal Services Programme contributes to achieving a national
+    legal assistance sector that is integrated, efficient and effective, and is focused
+    on improving access to justice for disadvantaged people and maximising service
+    delivery.
+  approval_date: '2020-05-06'
+  publish_date: '2020-07-06'
+  start_date: '2020-07-01'
+  end_date: '2025-06-30'
+  value: 862892.8
+  variation_value: 92851.55
+  recipient_name: Justicenet SA Incorporated
+  recipient_abn: '31135823513'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5001'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 955744.3500000001
+revisions:
+- ga_version_id: GA91224-V1
+  ga_id: GA91224
+  publish_date: '2023-05-31'
+  value: 14996.3
+  reason: Increase in funding
+- ga_version_id: GA91224-V2
+  ga_id: GA91224
+  publish_date: '2024-03-18'
+  value: 69836.8
+  reason: Increase in funding
+- ga_version_id: GA91224-V3
+  ga_id: GA91224
+  publish_date: '2025-06-04'
+  value: 8018.45
+  reason: Change to End Date

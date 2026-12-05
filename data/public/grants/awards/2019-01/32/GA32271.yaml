@@ -1,0 +1,35 @@
+award:
+  ga_id: GA32271
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian General Practice Training Program - Salary Support
+  sub_program: Australian General Practice Training Program (AGPTP) - IHT Salary Support
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Australian General Practice Training Program Indigenous
+  approval_date: '2018-06-19'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 24593453.84
+  variation_value: -3211342.46
+  recipient_name: Northern Territory General Practice Education Limited
+  recipient_abn: '28099735672'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 21382111.38
+revisions:
+- ga_version_id: GA32271-V1
+  ga_id: GA32271
+  publish_date: '2020-08-26'
+  value: -1145542.2
+  reason: Decrease in funding
+- ga_version_id: GA32271-V2
+  ga_id: GA32271
+  publish_date: '2020-12-09'
+  value: -2065800.26
+  reason: Decrease in funding

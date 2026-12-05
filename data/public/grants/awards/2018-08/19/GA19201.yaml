@@ -1,0 +1,30 @@
+award:
+  ga_id: GA19201
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Accelerated Research
+  sub_program: Accelerated Research
+  category: Medical Research
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Accelerated Research
+  approval_date: '2018-02-27'
+  publish_date: '2018-08-29'
+  start_date: '2018-07-23'
+  end_date: '2021-09-30'
+  value: 2750000.0
+  variation_value: null
+  recipient_name: National Stroke Foundation
+  recipient_abn: '42006173379'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA19201-V1
+  ga_id: GA19201
+  publish_date: '2019-05-08'
+  value: null
+  reason: Decrease in funding

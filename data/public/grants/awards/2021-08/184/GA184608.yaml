@@ -1,0 +1,35 @@
+award:
+  ga_id: GA184608
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Economic and Community Participation - AHRC
+  sub_program: Economic and Community Participation - Workable
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To increase economic participation for people with disability.
+  approval_date: '2021-06-11'
+  publish_date: '2021-08-02'
+  start_date: '2021-08-02'
+  end_date: '2024-03-31'
+  value: 870000.0
+  variation_value: 45499.17
+  recipient_name: Australian Human Rights Commission
+  recipient_abn: '47996232602'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 915499.17
+revisions:
+- ga_version_id: GA184608-V1
+  ga_id: GA184608
+  publish_date: '2023-02-23'
+  value: 7042.0
+  reason: Increase in funding
+- ga_version_id: GA184608-V2
+  ga_id: GA184608
+  publish_date: '2023-06-09'
+  value: 38457.17
+  reason: Increase in funding

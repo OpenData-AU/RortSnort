@@ -1,0 +1,33 @@
+award:
+  ga_id: GA375800
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5672
+  selection_process: One-off/Ad hoc
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-04-10'
+  publish_date: '2024-05-23'
+  start_date: '2024-05-21'
+  end_date: '2025-10-25'
+  value: 1551.0
+  variation_value: null
+  recipient_name: Holbrook Meals on Wheels Service Incorporated
+  recipient_abn: '30204202790'
+  recipient_suburb: HOLBROOK
+  recipient_postcode: '2644'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA375800-V1
+  ga_id: GA375800
+  publish_date: '2024-09-20'
+  value: null
+  reason: Change to End Date

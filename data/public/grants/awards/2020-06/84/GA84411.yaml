@@ -1,0 +1,47 @@
+award:
+  ga_id: GA84411
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO2806
+  selection_process: Open Competitive
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2019-12-13'
+  publish_date: '2020-06-16'
+  start_date: '2020-06-12'
+  end_date: '2023-12-29'
+  value: 1650000.0
+  variation_value: 806300.0
+  recipient_name: Macular Disease Foundation Australia
+  recipient_abn: '52096255177'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2456300.0
+revisions:
+- ga_version_id: GA84411-V1
+  ga_id: GA84411
+  publish_date: '2022-11-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA84411-V2
+  ga_id: GA84411
+  publish_date: '2025-01-21'
+  value: 440000.0
+  reason: Increase in funding
+- ga_version_id: GA84411-V3
+  ga_id: GA84411
+  publish_date: '2025-02-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA84411-V4
+  ga_id: GA84411
+  publish_date: '2026-05-14'
+  value: 366300.0
+  reason: Change to End Date

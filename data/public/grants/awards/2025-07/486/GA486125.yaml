@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486125
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 614253.08
+  variation_value: 28714.72
+  recipient_name: Yarram and District Health Service
+  recipient_abn: '23682798533'
+  recipient_suburb: YARRAM
+  recipient_postcode: '3971'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 642967.7999999999
+revisions:
+- ga_version_id: GA486125-V1
+  ga_id: GA486125
+  publish_date: '2025-11-21'
+  value: 12983.83
+  reason: Increase in funding
+- ga_version_id: GA486125-V2
+  ga_id: GA486125
+  publish_date: '2026-09-02'
+  value: 6735.0
+  reason: Increase in funding
+- ga_version_id: GA486125-V3
+  ga_id: GA486125
+  publish_date: '2026-11-27'
+  value: 8995.89
+  reason: Increase in funding

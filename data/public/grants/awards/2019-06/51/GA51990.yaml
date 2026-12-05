@@ -1,0 +1,32 @@
+award:
+  ga_id: GA51990
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-01-01'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-23'
+  end_date: '2020-06-30'
+  value: 164949.51
+  variation_value: 156901.13
+  recipient_name: North West Support Services Inc.
+  recipient_abn: '57559571582'
+  recipient_suburb: WYNYARD
+  recipient_postcode: '7325'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 321850.64
+revisions:
+- ga_version_id: GA51990-V1
+  ga_id: GA51990
+  publish_date: '2020-08-26'
+  value: 156901.13
+  reason: Change to End Date

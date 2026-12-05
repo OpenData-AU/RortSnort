@@ -1,0 +1,40 @@
+award:
+  ga_id: GA37729
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPTP - Indigenous
+  sub_program: Australian General Practice Training Program (AGPTP) - Indigenous
+  category: Public Health Services
+  go_id: GO1596
+  selection_process: Closed Non-Competitive
+  purpose: Australian General Practice Training Program Indigenous
+  approval_date: '2019-01-25'
+  publish_date: '2019-03-29'
+  start_date: '2019-03-18'
+  end_date: '2021-12-31'
+  value: 1305618.6
+  variation_value: 435206.2
+  recipient_name: General Practice Registrars Australia Limited
+  recipient_abn: '60108076704'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3001'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1740824.8
+revisions:
+- ga_version_id: GA37729-V1
+  ga_id: GA37729
+  publish_date: '2021-07-19'
+  value: 435206.2
+  reason: Increase in funding
+- ga_version_id: GA37729-V2
+  ga_id: GA37729
+  publish_date: '2021-08-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA37729-V3
+  ga_id: GA37729
+  publish_date: '2022-11-10'
+  value: null
+  reason: Change to End Date

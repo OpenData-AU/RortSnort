@@ -1,0 +1,36 @@
+award:
+  ga_id: GA474832
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: Clinical Trials and Cohort Studies
+  sub_program: Glioblastoma Immunotherapy Advancement with Nivolumab and Relatlimab
+  category: Medical Research
+  go_id: GO7022
+  selection_process: Targeted or Restricted Competitive
+  purpose: Glioblastoma (GBM) is a brain cancer with poor survival rates and no major
+    treatment advancements in 20 years. Immune checkpoint inhibitors (ICIs) have succeeded
+    in other cancers by boosting the immune response. Nivolumab, targeting PD-1, combined
+    with relatlimab, blocking LAG-3, shows promise. The GIANT trial tests this combination
+    in newly diagnosed GBM patients, aiming to improve outcomes by using these drugs
+    before surgery.
+  approval_date: '2025-03-06'
+  publish_date: '2025-06-03'
+  start_date: '2025-07-01'
+  end_date: '2029-06-30'
+  value: 2739204.6
+  variation_value: null
+  recipient_name: The Walter and Eliza Hall Institute of Medical Research
+  recipient_abn: '12004251423'
+  recipient_suburb: Parkville
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA474832-V1
+  ga_id: GA474832
+  publish_date: '2025-09-29'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

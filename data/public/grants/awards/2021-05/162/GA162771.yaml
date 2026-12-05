@@ -1,0 +1,46 @@
+award:
+  ga_id: GA162771
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Economic Security for Women
+  sub_program: Women's Leadership and Development
+  category: Women
+  go_id: GO4496
+  selection_process: Open Competitive
+  purpose: Women's Leadership and Development. Initiatives to improve womenï&iquest;&frac12;s
+    economic outcomes.
+  approval_date: '2021-03-26'
+  publish_date: '2021-05-03'
+  start_date: '2021-05-01'
+  end_date: '2023-06-30'
+  value: 1650000.0
+  variation_value: 1010680.0
+  recipient_name: Financial Planning Association of Australia Limited
+  recipient_abn: '62054174453'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2660680.0
+revisions:
+- ga_version_id: GA162771-V1
+  ga_id: GA162771
+  publish_date: '2021-05-04'
+  value: 163680.0
+  reason: Correction to value to include dept funding
+- ga_version_id: GA162771-V2
+  ga_id: GA162771
+  publish_date: '2021-05-12'
+  value: -163680.0
+  reason: Decrease in funding
+- ga_version_id: GA162771-V3
+  ga_id: GA162771
+  publish_date: '2021-05-26'
+  value: 163680.0
+  reason: Correction to value to include dept funding
+- ga_version_id: GA162771-V5
+  ga_id: GA162771
+  publish_date: '2022-10-28'
+  value: 847000.0
+  reason: Increase in funding and change to End Date

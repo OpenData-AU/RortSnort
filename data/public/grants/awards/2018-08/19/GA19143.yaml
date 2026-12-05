@@ -1,0 +1,51 @@
+award:
+  ga_id: GA19143
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-05-26'
+  publish_date: '2018-08-29'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 2918.74
+  variation_value: 3758.34
+  recipient_name: Livebetter Services Limited
+  recipient_abn: '13160259512'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6677.08
+revisions:
+- ga_version_id: GA19143-V1
+  ga_id: GA19143
+  publish_date: '2019-06-11'
+  value: 2991.71
+  reason: Increase in funding
+- ga_version_id: GA19143-V2
+  ga_id: GA19143
+  publish_date: '2019-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA19143-V3
+  ga_id: GA19143
+  publish_date: '2020-08-26'
+  value: 3066.51
+  reason: Change to End Date
+- ga_version_id: GA19143-V4
+  ga_id: GA19143
+  publish_date: '2020-09-24'
+  value: -2299.88
+  reason: Decrease in funding
+- ga_version_id: GA19143-V5
+  ga_id: GA19143
+  publish_date: '2020-09-25'
+  value: null
+  reason: Change to End Date

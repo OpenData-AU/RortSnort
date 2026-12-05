@@ -1,0 +1,43 @@
+award:
+  ga_id: GA31982
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Health Multidisciplinary Training Programme
+  sub_program: Rural Health Multidisciplinary Training Programme
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Rural Health Multidisciplinary Training Programme  aims to increase
+    the rural health workforce by supporting universities to deliver quality medical,
+    multidisciplinary and dental training in rural communities and promote/encourage
+    rural careers
+  approval_date: '2018-05-31'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2020-12-31'
+  value: 29958044.0
+  variation_value: 15393234.0
+  recipient_name: The University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: CRAWLEY
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 45351278.0
+revisions:
+- ga_version_id: GA31982-V1
+  ga_id: GA31982
+  publish_date: '2020-08-26'
+  value: 15393234.0
+  reason: Increase in funding
+- ga_version_id: GA31982-V2
+  ga_id: GA31982
+  publish_date: '2020-09-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA31982-V3
+  ga_id: GA31982
+  publish_date: '2022-03-21'
+  value: null
+  reason: Change to End Date

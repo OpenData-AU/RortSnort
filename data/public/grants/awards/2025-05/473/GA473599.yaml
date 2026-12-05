@@ -1,0 +1,31 @@
+award:
+  ga_id: GA473599
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-04-08'
+  publish_date: '2025-05-15'
+  start_date: '2025-05-13'
+  end_date: '2026-11-30'
+  value: 430266.4
+  variation_value: 105000.0
+  recipient_name: ASPIRE EARLY EDUCATION & KINDERGARTEN MANOR LAKES PTY LTD
+  recipient_abn: '41673441640'
+  recipient_suburb: Manor Lakes
+  recipient_postcode: '3024'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 535266.4
+revisions:
+- ga_version_id: GA473599-V1
+  ga_id: GA473599
+  publish_date: '2026-08-17'
+  value: 105000.0
+  reason: Max Cap Increase

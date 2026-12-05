@@ -1,0 +1,37 @@
+award:
+  ga_id: GA172795
+  uuid: null
+  agency: Department of Social Services
+  program: Microfinance
+  sub_program: Financial Resilience
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Microfinance provides financially vulnerable people with access to safe
+    and affordable financial products including no interest loans, low interest loans
+    or other appropriate loans, and matched savings.
+  approval_date: '2021-05-13'
+  publish_date: '2021-06-22'
+  start_date: '2021-06-18'
+  end_date: '2026-06-30'
+  value: 1540000.0
+  variation_value: 9350.0
+  recipient_name: Grameen Foundation (Australia) Limited
+  recipient_abn: '95086046924'
+  recipient_suburb: BULLENGAROOK
+  recipient_postcode: '3437'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1549350.0
+revisions:
+- ga_version_id: GA172795-V1
+  ga_id: GA172795
+  publish_date: '2022-02-01'
+  value: 9350.0
+  reason: Increase in funding
+- ga_version_id: GA172795-V2
+  ga_id: GA172795
+  publish_date: '2023-10-12'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA21241
+  uuid: null
+  agency: Department of Social Services
+  program: Consumer Directed Respite Care (CDRC)
+  sub_program: Consumer Directed Respite Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Consumer (or self) directed respite care enables carers to take a break
+    from their caring role and gives carers a greater say and more control over the
+    design and delivery of respite services provided to them and their care recipients.
+  approval_date: '2018-06-30'
+  publish_date: '2018-09-04'
+  start_date: '2018-07-01'
+  end_date: '2019-11-30'
+  value: 190703.88
+  variation_value: null
+  recipient_name: Cerebral Palsy League of Queensland
+  recipient_abn: '27009942269'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA21241-V1
+  ga_id: GA21241
+  publish_date: '2018-11-07'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA21241-V2
+  ga_id: GA21241
+  publish_date: '2020-06-29'
+  value: null
+  reason: Change to End Date

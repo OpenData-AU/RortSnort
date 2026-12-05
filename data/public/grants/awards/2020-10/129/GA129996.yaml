@@ -1,0 +1,32 @@
+award:
+  ga_id: GA129996
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called ?day
+    programmes?.
+  approval_date: '2020-09-29'
+  publish_date: '2020-10-21'
+  start_date: '2020-10-09'
+  end_date: '2021-06-30'
+  value: 33340.02
+  variation_value: -22226.68
+  recipient_name: CODA Disability Support Assoc. Inc
+  recipient_abn: '87556415276'
+  recipient_suburb: UPPER MOUNT GRAVATT
+  recipient_postcode: '4122'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 11113.339999999997
+revisions:
+- ga_version_id: GA129996-V1
+  ga_id: GA129996
+  publish_date: '2020-12-24'
+  value: -22226.68
+  reason: Decrease in funding

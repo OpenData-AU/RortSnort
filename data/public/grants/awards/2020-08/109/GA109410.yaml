@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109410
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 32960.0
+  variation_value: 18720.0
+  recipient_name: Adria Village Limited
+  recipient_abn: '83008657850'
+  recipient_suburb: STIRLING
+  recipient_postcode: '2611'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 51680.0
+revisions:
+- ga_version_id: GA109410-V1
+  ga_id: GA109410
+  publish_date: '2021-02-26'
+  value: 18720.0
+  reason: Increase in funding
+- ga_version_id: GA109410-V2
+  ga_id: GA109410
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

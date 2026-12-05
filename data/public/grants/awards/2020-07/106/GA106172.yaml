@@ -1,0 +1,38 @@
+award:
+  ga_id: GA106172
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-27'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 17594.82
+  variation_value: 3127.9700000000003
+  recipient_name: Cheder Incorporated
+  recipient_abn: '47485994145'
+  recipient_suburb: East St Kilda
+  recipient_postcode: '3183'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3183
+  total_value: 20722.79
+revisions:
+- ga_version_id: GA106172-V1
+  ga_id: GA106172
+  publish_date: '2020-09-01'
+  value: 2345.98
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA106172-V2
+  ga_id: GA106172
+  publish_date: '2020-09-29'
+  value: 781.99
+  reason: Two Week Extension Victoria

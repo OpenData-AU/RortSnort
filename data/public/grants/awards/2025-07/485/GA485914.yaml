@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485914
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 135036.0
+  variation_value: 4894.04
+  recipient_name: Great Ocean Road Health
+  recipient_abn: '29191876319'
+  recipient_suburb: LORNE
+  recipient_postcode: '3232'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 139930.04
+revisions:
+- ga_version_id: GA485914-V1
+  ga_id: GA485914
+  publish_date: '2026-01-29'
+  value: 2960.32
+  reason: Increase in funding
+- ga_version_id: GA485914-V2
+  ga_id: GA485914
+  publish_date: '2026-11-27'
+  value: 1933.72
+  reason: Increase in funding

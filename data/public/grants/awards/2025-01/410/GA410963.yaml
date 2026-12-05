@@ -1,0 +1,38 @@
+award:
+  ga_id: GA410963
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Enhancing Compiler Techniques for Dynamic-Shape Deep Learning Models
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project will pioneer a compiler approach to optimise dynamic-shape
+    deep earning workloads, crucial for the performance of large language models.
+    It aims to establish a foundation for compiler optimisation and program analysis,
+    equipping deep learning compilers with the ability to match the efficiency of
+    manual implementations. Expected outcomes include a deployable compiler technology
+    integrated within the LLVM compiler infrastructure and a robust open-source compiler
+    framework. The project promises substantial improvements in inference efficiency
+    across various deep learning applications, such as autonomous driving and computer
+    vision, enhancing user experience and safety, and reducing computational costs.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 458417.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA410963-V1
+  ga_id: GA410963
+  publish_date: '2025-03-25'
+  value: null
+  reason: Variation to Grant

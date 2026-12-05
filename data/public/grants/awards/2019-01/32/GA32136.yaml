@@ -1,0 +1,65 @@
+award:
+  ga_id: GA32136
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 154000.0
+  variation_value: 402262.93
+  recipient_name: HammondCare
+  recipient_abn: '48000026219'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2065'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 556262.9299999999
+revisions:
+- ga_version_id: GA32136-V1
+  ga_id: GA32136
+  publish_date: '2020-08-26'
+  value: 30800.0
+  reason: Increase in funding
+- ga_version_id: GA32136-V2
+  ga_id: GA32136
+  publish_date: '2021-04-12'
+  value: 64667.03
+  reason: Increase in funding
+- ga_version_id: GA32136-V3
+  ga_id: GA32136
+  publish_date: '2021-05-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32136-V4
+  ga_id: GA32136
+  publish_date: '2022-05-04'
+  value: 130900.0
+  reason: Increase in funding
+- ga_version_id: GA32136-V5
+  ga_id: GA32136
+  publish_date: '2022-06-29'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA32136-V6
+  ga_id: GA32136
+  publish_date: '2022-08-15'
+  value: 169400.0
+  reason: Increase in funding
+- ga_version_id: GA32136-V7
+  ga_id: GA32136
+  publish_date: '2022-08-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32136-V8
+  ga_id: GA32136
+  publish_date: '2023-06-30'
+  value: 6495.9
+  reason: Increase in funding

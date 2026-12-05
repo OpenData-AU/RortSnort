@@ -1,0 +1,31 @@
+award:
+  ga_id: GA16628
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Preliminary investigations and reports by liquidators into the failure
+    of companies with few or no assets
+  approval_date: '2018-07-17'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-19'
+  end_date: '2018-10-31'
+  value: 44000.0
+  variation_value: 4400.0
+  recipient_name: David Hodgson
+  recipient_abn: '41127556389'
+  recipient_suburb: West Perth
+  recipient_postcode: '6005'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6005
+  total_value: 48400.0
+revisions:
+- ga_version_id: GA16628-V1
+  ga_id: GA16628
+  publish_date: '2018-09-17'
+  value: 4400.0
+  reason: Increase funding

@@ -1,0 +1,63 @@
+award:
+  ga_id: GA16320
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 25646.6
+  variation_value: 76250.03
+  recipient_name: Darling Downs Hospital and Health Service
+  recipient_abn: '64109516141'
+  recipient_suburb: TOOWOOMBA
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 101896.63
+revisions:
+- ga_version_id: GA16320-V1
+  ga_id: GA16320
+  publish_date: '2019-03-29'
+  value: 384.7
+  reason: Increase in funding
+- ga_version_id: GA16320-V2
+  ga_id: GA16320
+  publish_date: '2020-08-26'
+  value: 39554.31
+  reason: Change to End Date
+- ga_version_id: GA16320-V3
+  ga_id: GA16320
+  publish_date: '2022-05-04'
+  value: 11576.0
+  reason: Increase in funding
+- ga_version_id: GA16320-V4
+  ga_id: GA16320
+  publish_date: '2022-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA16320-V5
+  ga_id: GA16320
+  publish_date: '2023-02-10'
+  value: 12154.8
+  reason: Increase in funding
+- ga_version_id: GA16320-V6
+  ga_id: GA16320
+  publish_date: '2023-03-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA16320-V7
+  ga_id: GA16320
+  publish_date: '2024-06-27'
+  value: 12580.22
+  reason: Change to End Date

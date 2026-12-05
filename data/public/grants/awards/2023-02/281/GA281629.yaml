@@ -1,0 +1,43 @@
+award:
+  ga_id: GA281629
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Imaging mammalian organogenesis with adaptive optics
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: Optical and computational barriers to analysing cell movement have limited
+    our understanding of mammalian organogenesis. We have built a super-resolution
+    spinning disk confocal microscope with adaptive optics and developed machine learning-based
+    image processing and cell segmentation workflows to overcome these long-standing
+    barriers. We propose to combine these cutting-edge live imaging and analysis approaches
+    to characterise the role of cell movement in mammalian organ formation and develop
+    advanced cell segmentation and tracking methods for use in the scientific community.
+    We anticipate this project will generate fundamental insights into how cells interact
+    to build complex organs.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 674300.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA281629-V1
+  ga_id: GA281629
+  publish_date: '2024-06-12'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281629-V2
+  ga_id: GA281629
+  publish_date: '2025-08-27'
+  value: null
+  reason: Variation to Grant

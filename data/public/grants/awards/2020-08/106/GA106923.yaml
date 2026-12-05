@@ -1,0 +1,40 @@
+award:
+  ga_id: GA106923
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 76480.0
+  variation_value: 41600.0
+  recipient_name: Clarence Village Limited
+  recipient_abn: '46135598097'
+  recipient_suburb: GRAFTON
+  recipient_postcode: '2460'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 118080.0
+revisions:
+- ga_version_id: GA106923-V1
+  ga_id: GA106923
+  publish_date: '2020-09-16'
+  value: 960.0
+  reason: Increase in funding
+- ga_version_id: GA106923-V2
+  ga_id: GA106923
+  publish_date: '2021-02-26'
+  value: 40640.0
+  reason: Increase in funding
+- ga_version_id: GA106923-V3
+  ga_id: GA106923
+  publish_date: '2021-03-04'
+  value: null
+  reason: Change to End Date

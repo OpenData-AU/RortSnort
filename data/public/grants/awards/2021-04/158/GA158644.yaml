@@ -1,0 +1,36 @@
+award:
+  ga_id: GA158644
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Est Pest Animal and Weed Pipeline
+  sub_program: SFSE - Pest Animal and Weed Management
+  category: Rural Development
+  go_id: GO4210
+  selection_process: Open Competitive
+  purpose: To support development and implementation of new or improved control tools
+    or technologies for established pest animals and weeds.
+  approval_date: '2021-01-27'
+  publish_date: '2021-04-06'
+  start_date: '2021-04-01'
+  end_date: '2023-06-30'
+  value: 648477.5
+  variation_value: 0.0
+  recipient_name: Charles Sturt University
+  recipient_abn: '83878708551'
+  recipient_suburb: BATHURST
+  recipient_postcode: '2795'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 648477.5
+revisions:
+- ga_version_id: GA158644-V1
+  ga_id: GA158644
+  publish_date: '2023-03-16'
+  value: -100103.52
+  reason: Decrease in funding
+- ga_version_id: GA158644-V2
+  ga_id: GA158644
+  publish_date: '2023-05-01'
+  value: 100103.52
+  reason: Change to End Date

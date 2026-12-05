@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319670
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: ACVVS Aged Care Volunteer Visitor Scheme
+  sub_program: ACVVS Aged Care Volunteer Visitor Scheme
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 1821946.17
+  variation_value: 31565.69
+  recipient_name: CatholicCare Sydney Limited
+  recipient_abn: null
+  recipient_suburb: LEWISHAM
+  recipient_postcode: '2049'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1853511.8599999999
+revisions:
+- ga_version_id: GA319670-V1
+  ga_id: GA319670
+  publish_date: '2024-10-31'
+  value: 10747.91
+  reason: Increase in funding
+- ga_version_id: GA319670-V2
+  ga_id: GA319670
+  publish_date: '2025-10-02'
+  value: 20817.78
+  reason: Increase in funding

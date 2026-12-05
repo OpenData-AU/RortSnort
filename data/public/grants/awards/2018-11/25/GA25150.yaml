@@ -1,0 +1,36 @@
+award:
+  ga_id: GA25150
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: Medical Research Future Fund Accelerated Research Program
+  category: Medical Research
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Prostate Cancer Research Alliance (PCRA) - An Australian Government and
+    Movember Foundation Collaboration.
+  approval_date: '2018-10-25'
+  publish_date: '2018-11-12'
+  start_date: '2018-10-25'
+  end_date: '2022-07-29'
+  value: 6600000.0
+  variation_value: null
+  recipient_name: THE MOVEMBER GROUP PTY LTD
+  recipient_abn: '48894537905'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3121
+  total_value: null
+revisions:
+- ga_version_id: GA25150-V1
+  ga_id: GA25150
+  publish_date: '2023-08-07'
+  value: null
+  reason: Extension of grant term
+- ga_version_id: GA25150-V2
+  ga_id: GA25150
+  publish_date: '2025-08-14'
+  value: null
+  reason: Extending end date

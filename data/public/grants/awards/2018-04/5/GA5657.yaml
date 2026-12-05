@@ -1,0 +1,37 @@
+award:
+  ga_id: GA5657
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Learning and Life Skills Development
+  sub_program: Learning and Life Skills Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: These programmes provide ongoing day-to-day support for service users to
+    gain greater access to community-based activities. They are often called �day
+    programmes�.
+  approval_date: '2018-02-09'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 9558.32
+  variation_value: 11062.79
+  recipient_name: Direct Care (Australia) Pty. Ltd.
+  recipient_abn: '25133753563'
+  recipient_suburb: CAMPBELLTOWN
+  recipient_postcode: '5074'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20621.11
+revisions:
+- ga_version_id: GA5657-V1
+  ga_id: GA5657
+  publish_date: '2018-05-17'
+  value: 3186.48
+  reason: Value increase
+- ga_version_id: GA5657-V2
+  ga_id: GA5657
+  publish_date: '2020-08-26'
+  value: 7876.31
+  reason: Change to End Date

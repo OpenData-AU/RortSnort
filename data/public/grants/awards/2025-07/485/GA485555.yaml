@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485555
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 615403.29
+  variation_value: 22303.79
+  recipient_name: Swansea Meals on Wheels Inc
+  recipient_abn: '14500471887'
+  recipient_suburb: SWANSEA
+  recipient_postcode: '2281'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 637707.0800000001
+revisions:
+- ga_version_id: GA485555-V1
+  ga_id: GA485555
+  publish_date: '2026-01-29'
+  value: 13491.2
+  reason: Increase in funding
+- ga_version_id: GA485555-V2
+  ga_id: GA485555
+  publish_date: '2026-11-27'
+  value: 8812.59
+  reason: Increase in funding

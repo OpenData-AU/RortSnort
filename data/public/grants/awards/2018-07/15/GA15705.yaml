@@ -1,0 +1,53 @@
+award:
+  ga_id: GA15705
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 9312298.2
+  variation_value: 11707646.520000001
+  recipient_name: Western Sydney Local Health District
+  recipient_abn: '48702394764'
+  recipient_suburb: WESTMEAD
+  recipient_postcode: '2145'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 21019944.72
+revisions:
+- ga_version_id: GA15705-V1
+  ga_id: GA15705
+  publish_date: '2019-03-19'
+  value: 139684.48
+  reason: Increase in funding
+- ga_version_id: GA15705-V2
+  ga_id: GA15705
+  publish_date: '2020-08-26'
+  value: 9891328.92
+  reason: Change to End Date
+- ga_version_id: GA15705-V3
+  ga_id: GA15705
+  publish_date: '2022-05-26'
+  value: 5025878.69
+  reason: Increase in funding
+- ga_version_id: GA15705-V4
+  ga_id: GA15705
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15705-V5
+  ga_id: GA15705
+  publish_date: '2022-11-09'
+  value: -3349245.57
+  reason: Decrease in funding

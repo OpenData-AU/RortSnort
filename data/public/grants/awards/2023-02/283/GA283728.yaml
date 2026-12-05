@@ -1,0 +1,37 @@
+award:
+  ga_id: GA283728
+  uuid: null
+  agency: Department of Defence
+  program: Other
+  sub_program: Defence research and policy
+  category: Defence
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: "Part of Australia's contribution to the United Nations peacekeeping activities.
+    The value of the grant is expressed in USD $1,300,000. \r\nExpress in A$ not USD
+    (13-Jul-2023) = $1,884,610 AUD"
+  approval_date: '2022-06-20'
+  publish_date: '2023-02-10'
+  start_date: '2022-06-23'
+  end_date: '2023-06-30'
+  value: 1300000.0
+  variation_value: 584610.0
+  recipient_name: United Nations - Department of Peace Operations (DPO)
+  recipient_abn: null
+  recipient_suburb: New York, NY
+  recipient_postcode: null
+  recipient_state: OVERSEAS
+  recipient_country: UNITED STATES
+  activity_location: null
+  total_value: 1884610.0
+revisions:
+- ga_version_id: GA283728-V1
+  ga_id: GA283728
+  publish_date: '2023-02-10'
+  value: null
+  reason: Correction to end date.
+- ga_version_id: GA283728-V2
+  ga_id: GA283728
+  publish_date: '2023-07-13'
+  value: 584610.0
+  reason: The value of the grant is expressed in USD$1,300,000. Should be AUD.

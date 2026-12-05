@@ -1,0 +1,52 @@
+award:
+  ga_id: GA175320
+  uuid: null
+  agency: Department of Social Services
+  program: Children and Parent Support Services
+  sub_program: Children and Parent Support Services
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides funding to early intervention and prevention services and resources
+    that are aimed at improving children?s development and wellbeing and supporting
+    the capacity of those in a parenting role.
+  approval_date: '2021-04-12'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 794555.23
+  variation_value: 46669.72
+  recipient_name: Anglicare NSW South NSW West and ACT
+  recipient_abn: '69198255076'
+  recipient_suburb: CANBERRA CITY
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 841224.95
+revisions:
+- ga_version_id: GA175320-V1
+  ga_id: GA175320
+  publish_date: '2021-12-16'
+  value: 8740.12
+  reason: Increase in funding
+- ga_version_id: GA175320-V2
+  ga_id: GA175320
+  publish_date: '2023-02-23'
+  value: 37929.6
+  reason: Increase in funding
+- ga_version_id: GA175320-V3
+  ga_id: GA175320
+  publish_date: '2023-03-30'
+  value: 1204945.5
+  reason: Increase in funding
+- ga_version_id: GA175320-V4
+  ga_id: GA175320
+  publish_date: '2023-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA175320-V5
+  ga_id: GA175320
+  publish_date: '2023-06-30'
+  value: -1204945.5
+  reason: Decrease in funding

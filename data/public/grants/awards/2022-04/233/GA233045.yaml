@@ -1,0 +1,35 @@
+award:
+  ga_id: GA233045
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-04-27'
+  start_date: '2022-04-20'
+  end_date: '2022-06-30'
+  value: 75920.0
+  variation_value: 3520.0
+  recipient_name: Blakehurst Aged Care Services Pty. Limited
+  recipient_abn: '14001526656'
+  recipient_suburb: SOUTH YARRA
+  recipient_postcode: '3141'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 79440.0
+revisions:
+- ga_version_id: GA233045-V1
+  ga_id: GA233045
+  publish_date: '2022-08-05'
+  value: 3520.0
+  reason: Increase in funding
+- ga_version_id: GA233045-V2
+  ga_id: GA233045
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

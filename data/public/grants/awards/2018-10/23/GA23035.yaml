@@ -1,0 +1,30 @@
+award:
+  ga_id: GA23035
+  uuid: null
+  agency: Department of Social Services
+  program: National Disability Conference Initiative
+  sub_program: National Disability Conference Initiative
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: National Disability Conference Initiative
+  approval_date: '2017-11-23'
+  publish_date: '2018-10-12'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 9090.0
+  variation_value: null
+  recipient_name: Short Statured People of Australia Incorporated
+  recipient_abn: '93846130919'
+  recipient_suburb: MOORABBIN
+  recipient_postcode: '3189'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA23035-V1
+  ga_id: GA23035
+  publish_date: '2019-07-01'
+  value: null
+  reason: Change to Start Date

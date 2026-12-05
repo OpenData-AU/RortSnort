@@ -1,0 +1,48 @@
+award:
+  ga_id: GA96737
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-22'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 48048.57
+  variation_value: 25625.9
+  recipient_name: Forty Eight Investments Pty Ltd
+  recipient_abn: '83150935970'
+  recipient_suburb: North Melbourne
+  recipient_postcode: '3051'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3149
+  total_value: 73674.47
+revisions:
+- ga_version_id: GA96737-V1
+  ga_id: GA96737
+  publish_date: '2020-09-01'
+  value: 6406.48
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA96737-V2
+  ga_id: GA96737
+  publish_date: '2020-09-07'
+  value: 32032.38
+  reason: Additional support payment eligibility
+- ga_version_id: GA96737-V3
+  ga_id: GA96737
+  publish_date: '2020-09-29'
+  value: 6406.47
+  reason: Two Week Extension Victoria
+- ga_version_id: GA96737-V4
+  ga_id: GA96737
+  publish_date: '2021-10-06'
+  value: -19219.43
+  reason: Change in Service Eligibility

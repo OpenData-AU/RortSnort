@@ -1,0 +1,45 @@
+award:
+  ga_id: GA130530
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-10-06'
+  publish_date: '2020-10-22'
+  start_date: '2020-10-15'
+  end_date: '2021-02-28'
+  value: 6720.0
+  variation_value: 1440.0
+  recipient_name: West Arnhem Regional Council
+  recipient_abn: '45065336873'
+  recipient_suburb: JABIRU
+  recipient_postcode: 0886
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8160.0
+revisions:
+- ga_version_id: GA130530-V1
+  ga_id: GA130530
+  publish_date: '2021-02-26'
+  value: 2640.0
+  reason: Increase in funding
+- ga_version_id: GA130530-V2
+  ga_id: GA130530
+  publish_date: '2021-03-24'
+  value: -2640.0
+  reason: Decrease in funding
+- ga_version_id: GA130530-V3
+  ga_id: GA130530
+  publish_date: '2021-03-26'
+  value: 1440.0
+  reason: Increase in funding
+- ga_version_id: GA130530-V4
+  ga_id: GA130530
+  publish_date: '2021-04-13'
+  value: null
+  reason: Change to End Date

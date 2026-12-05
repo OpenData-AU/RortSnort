@@ -1,0 +1,32 @@
+award:
+  ga_id: GA7329
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-05-13'
+  publish_date: '2018-06-20'
+  start_date: '2018-06-19'
+  end_date: '2019-07-31'
+  value: 22465.3
+  variation_value: 2042.3
+  recipient_name: WESTERN SYDNEY UNIVERSITY
+  recipient_abn: '53014069881'
+  recipient_suburb: PENRITH
+  recipient_postcode: '2751'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2594
+  total_value: 24507.6
+revisions:
+- ga_version_id: GA7329-V1
+  ga_id: GA7329
+  publish_date: '2019-01-16'
+  value: 2042.3
+  reason: Amend value to exclude GST

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA396839
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Predicting Suicide Risk within Australian LGAs
+  sub_program: Predicting Suicide Risk within Australian LGAs
+  category: Mental Health
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To develop a model that predicts suicide risk relative to changing economic
+    conditions at a local government area.
+  approval_date: '2024-09-03'
+  publish_date: '2024-09-18'
+  start_date: '2024-09-03'
+  end_date: '2025-06-30'
+  value: 296196.0
+  variation_value: null
+  recipient_name: Macquarie University
+  recipient_abn: '90952801237'
+  recipient_suburb: Macquarie University
+  recipient_postcode: '2109'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 1466
+  total_value: null
+revisions:
+- ga_version_id: GA396839-V1
+  ga_id: GA396839
+  publish_date: '2025-08-26'
+  value: null
+  reason: Extend end date and milestones
+- ga_version_id: GA396839-V2
+  ga_id: GA396839
+  publish_date: '2025-08-26'
+  value: null
+  reason: Extend end date and milestones
+- ga_version_id: GA396839-V3
+  ga_id: GA396839
+  publish_date: '2025-10-31'
+  value: null
+  reason: Extend end date and milestone

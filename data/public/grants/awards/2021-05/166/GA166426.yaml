@@ -1,0 +1,63 @@
+award:
+  ga_id: GA166426
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-20'
+  publish_date: '2021-05-25'
+  start_date: '2021-05-24'
+  end_date: '2022-06-30'
+  value: 695772.0
+  variation_value: 935615.43
+  recipient_name: Vital Home Health Services Pty Ltd
+  recipient_abn: '15137783727'
+  recipient_suburb: GREENACRE
+  recipient_postcode: '2190'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1631387.4300000002
+revisions:
+- ga_version_id: GA166426-V1
+  ga_id: GA166426
+  publish_date: '2022-03-11'
+  value: 354511.08
+  reason: Increase in funding
+- ga_version_id: GA166426-V2
+  ga_id: GA166426
+  publish_date: '2022-05-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA166426-V3
+  ga_id: GA166426
+  publish_date: '2023-04-20'
+  value: 372236.63
+  reason: Increase in funding
+- ga_version_id: GA166426-V4
+  ga_id: GA166426
+  publish_date: '2023-05-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA166426-V5
+  ga_id: GA166426
+  publish_date: '2024-05-29'
+  value: 220776.6
+  reason: Increase in funding
+- ga_version_id: GA166426-V6
+  ga_id: GA166426
+  publish_date: '2024-09-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA166426-V7
+  ga_id: GA166426
+  publish_date: '2024-11-06'
+  value: -11908.88
+  reason: Decrease in funding

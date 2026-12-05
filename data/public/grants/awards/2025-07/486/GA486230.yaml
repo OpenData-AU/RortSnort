@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486230
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 224182.06
+  variation_value: 10479.93
+  recipient_name: Boort District Health
+  recipient_abn: '61440342041'
+  recipient_suburb: BOORT
+  recipient_postcode: '3537'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 234661.99
+revisions:
+- ga_version_id: GA486230-V1
+  ga_id: GA486230
+  publish_date: '2025-11-26'
+  value: 4738.67
+  reason: Increase in funding
+- ga_version_id: GA486230-V2
+  ga_id: GA486230
+  publish_date: '2026-09-02'
+  value: 2458.05
+  reason: Increase in funding
+- ga_version_id: GA486230-V3
+  ga_id: GA486230
+  publish_date: '2026-11-27'
+  value: 3283.21
+  reason: Increase in funding

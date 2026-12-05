@@ -1,0 +1,60 @@
+award:
+  ga_id: GA32054
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: GO663
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-04'
+  end_date: '2021-06-30'
+  value: 57750.0
+  variation_value: 50791.27
+  recipient_name: UCA - Parramatta Mission
+  recipient_abn: '42266391917'
+  recipient_suburb: PARRAMATTA
+  recipient_postcode: '2150'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 108541.26999999999
+revisions:
+- ga_version_id: GA32054-V1
+  ga_id: GA32054
+  publish_date: '2020-08-26'
+  value: 11550.0
+  reason: Increase in funding
+- ga_version_id: GA32054-V2
+  ga_id: GA32054
+  publish_date: '2021-04-12'
+  value: 24250.14
+  reason: Increase in funding
+- ga_version_id: GA32054-V3
+  ga_id: GA32054
+  publish_date: '2021-06-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32054-V4
+  ga_id: GA32054
+  publish_date: '2022-05-04'
+  value: 28875.0
+  reason: Increase in funding
+- ga_version_id: GA32054-V5
+  ga_id: GA32054
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32054-V6
+  ga_id: GA32054
+  publish_date: '2023-03-02'
+  value: -14437.5
+  reason: Decrease in funding
+- ga_version_id: GA32054-V7
+  ga_id: GA32054
+  publish_date: '2023-07-07'
+  value: 553.63
+  reason: Increase in funding

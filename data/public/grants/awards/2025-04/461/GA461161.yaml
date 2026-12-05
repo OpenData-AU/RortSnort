@@ -1,0 +1,31 @@
+award:
+  ga_id: GA461161
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-26'
+  publish_date: '2025-04-14'
+  start_date: '2025-04-11'
+  end_date: '2026-11-30'
+  value: 299125.6
+  variation_value: 55000.0
+  recipient_name: Our Place Preschool
+  recipient_abn: '55603370190'
+  recipient_suburb: Nelson Bay
+  recipient_postcode: '2315'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 354125.6
+revisions:
+- ga_version_id: GA461161-V1
+  ga_id: GA461161
+  publish_date: '2026-10-01'
+  value: 55000.0
+  reason: Updates to Maximum Cap values

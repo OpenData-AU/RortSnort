@@ -1,0 +1,37 @@
+award:
+  ga_id: GA413202
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: NRSAGP - First Nations Road Safety - Stream 5
+  sub_program: NRSAGP - First Nations Road Safety - Stream 5
+  category: Transport
+  go_id: GO6718
+  selection_process: Open Non-competitive
+  purpose: To implement the National Road Safety Strategy 2021-30, through priorities
+    identified in the National Road Safety Action Plan 2023-25.
+  approval_date: '2024-09-30'
+  publish_date: '2025-01-21'
+  start_date: '2025-01-20'
+  end_date: '2026-07-31'
+  value: 70500.11
+  variation_value: -909.17
+  recipient_name: Ngarliyarndu Bindirri Aboriginal Corporation
+  recipient_abn: '67026946941'
+  recipient_suburb: ROEBOURNE
+  recipient_postcode: '6718'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 69590.94
+revisions:
+- ga_version_id: GA413202-V1
+  ga_id: GA413202
+  publish_date: '2026-06-03'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA413202-V2
+  ga_id: GA413202
+  publish_date: '2026-09-17'
+  value: -909.17
+  reason: Decrease in funding

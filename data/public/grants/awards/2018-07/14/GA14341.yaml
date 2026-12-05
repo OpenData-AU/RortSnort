@@ -1,0 +1,37 @@
+award:
+  ga_id: GA14341
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Collaboration and Complex Conditions
+  sub_program: Primary Health Collaboration and Complex Conditions
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Activity aims to help people living with chronic and complex conditions
+    maintain good health and quality of life by supporting primary health care organisations
+    and health care providers to improve care and collaboration.
+  approval_date: '2018-06-19'
+  publish_date: '2018-07-24'
+  start_date: '2018-06-25'
+  end_date: '2019-06-30'
+  value: 82401.0
+  variation_value: 220000.0
+  recipient_name: Dialysis Australia Pty Ltd
+  recipient_abn: '51162412204'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 302401.0
+revisions:
+- ga_version_id: GA14341-V1
+  ga_id: GA14341
+  publish_date: '2019-06-03'
+  value: 220000.0
+  reason: Increase in funding
+- ga_version_id: GA14341-V2
+  ga_id: GA14341
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

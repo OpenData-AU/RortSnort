@@ -1,0 +1,47 @@
+award:
+  ga_id: GA4980
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 169406.91
+  variation_value: 246906.27999999997
+  recipient_name: The Young Men's Christian Association Of Victoria Incorporated
+  recipient_abn: '81174456784'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 416313.18999999994
+revisions:
+- ga_version_id: GA4980-V1
+  ga_id: GA4980
+  publish_date: '2019-03-19'
+  value: 139593.65
+  reason: Increase in funding
+- ga_version_id: GA4980-V2
+  ga_id: GA4980
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA4980-V3
+  ga_id: GA4980
+  publish_date: '2020-08-26'
+  value: 143083.49
+  reason: Change to End Date
+- ga_version_id: GA4980-V4
+  ga_id: GA4980
+  publish_date: '2021-03-26'
+  value: -35770.86
+  reason: Decrease in funding

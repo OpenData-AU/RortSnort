@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319611
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO6775
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2023-03-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 2032034.4
+  variation_value: -249814.4
+  recipient_name: Aboriginal Health Council of Western Australia
+  recipient_abn: '48114220478'
+  recipient_suburb: HIGHGATE
+  recipient_postcode: '6003'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1782220.0
+revisions:
+- ga_version_id: GA319611-V1
+  ga_id: GA319611
+  publish_date: '2024-03-28'
+  value: -249814.4
+  reason: Decrease in funding
+- ga_version_id: GA319611-V2
+  ga_id: GA319611
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date

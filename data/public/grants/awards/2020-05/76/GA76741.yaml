@@ -1,0 +1,35 @@
+award:
+  ga_id: GA76741
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Emergency Food Services
+  approval_date: '2020-04-08'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-30'
+  end_date: '2021-06-30'
+  value: 610863.39
+  variation_value: 907951.0
+  recipient_name: The Meals on Wheels Association of Tasmania Inc.
+  recipient_abn: '38422135443'
+  recipient_suburb: GLENORCHY
+  recipient_postcode: '7010'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1518814.3900000001
+revisions:
+- ga_version_id: GA76741-V1
+  ga_id: GA76741
+  publish_date: '2020-06-11'
+  value: 907951.0
+  reason: Increase in funding
+- ga_version_id: GA76741-V2
+  ga_id: GA76741
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

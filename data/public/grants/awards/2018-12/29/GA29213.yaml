@@ -1,0 +1,48 @@
+award:
+  ga_id: GA29213
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Feature-dependent label noise learning for big data analytics
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO896
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to equip machines with the ability to robustly harness
+    feature-dependent label noise from big data. The project expects to produce the
+    potential to explore and exploit the weakly supervised information to better understand,
+    interpret, and infer big data. Expected outcomes of this project include theoretical
+    foundations for learning with label noise in the real-world scenarios and the
+    next generation of intelligent systems to accommodate noisily annotated big data.
+    This project should benefit science, society, and the economy nationally and internationally
+    through the applications in the areas of artificial intelligence, cybersecurity,
+    and big data analytics.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 387000.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA29213-V1
+  ga_id: GA29213
+  publish_date: '2019-01-30'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29213-V2
+  ga_id: GA29213
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29213-V3
+  ga_id: GA29213
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant

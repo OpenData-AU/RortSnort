@@ -1,0 +1,35 @@
+award:
+  ga_id: GA235547
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Outreach
+  sub_program: Other
+  category: Defence
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To support Ukraine to defend itself against Russia’s invasion.
+  approval_date: '2022-04-07'
+  publish_date: '2022-05-04'
+  start_date: '2022-04-28'
+  end_date: '2023-04-29'
+  value: 18000000.0
+  variation_value: 236440.2
+  recipient_name: United Kingdom Ministry of Defence
+  recipient_abn: null
+  recipient_suburb: Whitehall
+  recipient_postcode: null
+  recipient_state: OVERSEAS
+  recipient_country: UNITED KINGDOM
+  activity_location: null
+  total_value: 18236440.2
+revisions:
+- ga_version_id: GA235547-V1
+  ga_id: GA235547
+  publish_date: '2022-08-08'
+  value: 118220.2
+  reason: Exact A$ Amount
+- ga_version_id: GA235547-V2
+  ga_id: GA235547
+  publish_date: '2023-01-10'
+  value: 118220.0
+  reason: Correction to delivery country

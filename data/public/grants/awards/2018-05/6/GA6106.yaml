@@ -1,0 +1,32 @@
+award:
+  ga_id: GA6106
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite - CoS
+  sub_program: Flexible Respite - CoS
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Flexible respite is services that offer any combination of own home, community
+    based, recreation activities and overnight centre-based respite. Flexible respite
+    may include sub-contracting only when the funding dollars come from respite resources.
+  approval_date: '2018-01-22'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 11725.13
+  variation_value: 10337.38
+  recipient_name: The Ella Community Centre
+  recipient_abn: '77271954328'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22062.51
+revisions:
+- ga_version_id: GA6106-V1
+  ga_id: GA6106
+  publish_date: '2020-08-26'
+  value: 10337.38
+  reason: Change to End Date

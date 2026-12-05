@@ -1,0 +1,53 @@
+award:
+  ga_id: GA53801
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-04-24'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 203176.26
+  variation_value: 433453.22
+  recipient_name: Brotherhood of St Laurence
+  recipient_abn: '24603467024'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 636629.48
+revisions:
+- ga_version_id: GA53801-V1
+  ga_id: GA53801
+  publish_date: '2019-11-18'
+  value: 3047.65
+  reason: Increase in funding
+- ga_version_id: GA53801-V2
+  ga_id: GA53801
+  publish_date: '2020-04-20'
+  value: 422192.91
+  reason: Increase in funding
+- ga_version_id: GA53801-V3
+  ga_id: GA53801
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53801-V4
+  ga_id: GA53801
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA53801-V5
+  ga_id: GA53801
+  publish_date: '2020-11-12'
+  value: 8211.56
+  reason: Increase in funding

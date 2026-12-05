@@ -1,0 +1,40 @@
+award:
+  ga_id: GA39992
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Support - Alcohol & Drug Abuse Treatment
+  sub_program: Support - Alcohol & Drug Abuse Treatment
+  category: Addiction and Substance Abuse
+  go_id: GO1795
+  selection_process: Closed Non-Competitive
+  purpose: Support - Alcohol & Drug Abuse Treatment
+  approval_date: '2018-12-21'
+  publish_date: '2019-04-16'
+  start_date: '2019-04-04'
+  end_date: '2021-06-30'
+  value: 8790320.0
+  variation_value: null
+  recipient_name: The Royal Australian College of General Practitioners
+  recipient_abn: '34000223807'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA39992-V1
+  ga_id: GA39992
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA39992-V2
+  ga_id: GA39992
+  publish_date: '2021-08-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA39992-V3
+  ga_id: GA39992
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date

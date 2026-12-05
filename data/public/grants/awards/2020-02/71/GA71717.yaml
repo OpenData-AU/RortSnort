@@ -1,0 +1,63 @@
+award:
+  ga_id: GA71717
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-02-25'
+  start_date: '2020-02-24'
+  end_date: '2020-06-30'
+  value: 94283.59
+  variation_value: 294347.96
+  recipient_name: Community Support Incorporated
+  recipient_abn: '27298052261'
+  recipient_suburb: WAYVILLE
+  recipient_postcode: '5034'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 388631.55000000005
+revisions:
+- ga_version_id: GA71717-V1
+  ga_id: GA71717
+  publish_date: '2020-03-03'
+  value: -2060.6
+  reason: Decrease in funding
+- ga_version_id: GA71717-V2
+  ga_id: GA71717
+  publish_date: '2020-03-31'
+  value: 11300.32
+  reason: Increase in funding
+- ga_version_id: GA71717-V3
+  ga_id: GA71717
+  publish_date: '2020-06-02'
+  value: 229662.59
+  reason: Increase in funding
+- ga_version_id: GA71717-V4
+  ga_id: GA71717
+  publish_date: '2020-06-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71717-V5
+  ga_id: GA71717
+  publish_date: '2020-08-26'
+  value: 59495.85
+  reason: Increase in funding
+- ga_version_id: GA71717-V6
+  ga_id: GA71717
+  publish_date: '2020-12-07'
+  value: -1635.91
+  reason: Decrease in funding
+- ga_version_id: GA71717-V7
+  ga_id: GA71717
+  publish_date: '2021-02-24'
+  value: -2414.29
+  reason: Decrease in funding

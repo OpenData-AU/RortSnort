@@ -1,0 +1,30 @@
+award:
+  ga_id: GA57835
+  uuid: null
+  agency: Department of Social Services
+  program: National Disability Conference Initiative
+  sub_program: National Disability Conference Initiative
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: National Disability Conference Initiative
+  approval_date: '2018-12-24'
+  publish_date: '2019-08-29'
+  start_date: '2019-08-27'
+  end_date: '2020-06-30'
+  value: 10000.0
+  variation_value: null
+  recipient_name: Aus Docc Inc.
+  recipient_abn: '54754767674'
+  recipient_suburb: SEAHOLME
+  recipient_postcode: '3018'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA57835-V1
+  ga_id: GA57835
+  publish_date: '2020-05-07'
+  value: null
+  reason: Change to End Date

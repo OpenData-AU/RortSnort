@@ -1,0 +1,35 @@
+award:
+  ga_id: GA58055
+  uuid: null
+  agency: Department of Social Services
+  program: National Disability Conference Initiative
+  sub_program: National Disability Conference Initiative
+  category: Services for People with Disabilities
+  go_id: GO2140
+  selection_process: Open Competitive
+  purpose: National Disability Conference Initiative
+  approval_date: '2018-12-24'
+  publish_date: '2019-09-06'
+  start_date: '2019-09-04'
+  end_date: '2020-06-30'
+  value: 10000.0
+  variation_value: null
+  recipient_name: Tourette Syndrome Association of Australia Inc
+  recipient_abn: '76104434459'
+  recipient_suburb: RANDWICK
+  recipient_postcode: '2576'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA58055-V1
+  ga_id: GA58055
+  publish_date: '2020-05-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA58055-V2
+  ga_id: GA58055
+  publish_date: '2021-09-02'
+  value: null
+  reason: Change to End Date

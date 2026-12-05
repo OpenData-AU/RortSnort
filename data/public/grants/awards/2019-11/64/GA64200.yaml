@@ -1,0 +1,40 @@
+award:
+  ga_id: GA64200
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Disease Programs
+  sub_program: Chronic Disease Programs
+  category: Indigenous Health
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Chronic Disease Programs
+  approval_date: '2019-09-27'
+  publish_date: '2019-11-29'
+  start_date: '2019-11-21'
+  end_date: '2021-12-31'
+  value: 6600000.0
+  variation_value: null
+  recipient_name: The University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5005'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA64200-V1
+  ga_id: GA64200
+  publish_date: '2021-05-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA64200-V2
+  ga_id: GA64200
+  publish_date: '2022-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA64200-V3
+  ga_id: GA64200
+  publish_date: '2023-02-10'
+  value: null
+  reason: Change to End Date

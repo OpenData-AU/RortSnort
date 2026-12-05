@@ -1,0 +1,36 @@
+award:
+  ga_id: GA508309
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-09-22'
+  publish_date: '2025-10-03'
+  start_date: '2025-10-01'
+  end_date: '2026-11-30'
+  value: 275674.47
+  variation_value: 58000.0
+  recipient_name: Spring Kids Early Learning Centre
+  recipient_abn: '98636765592'
+  recipient_suburb: Springvale South
+  recipient_postcode: '3172'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 333674.47
+revisions:
+- ga_version_id: GA508309-V1
+  ga_id: GA508309
+  publish_date: '2026-08-20'
+  value: 12000.0
+  reason: Variation to add service
+- ga_version_id: GA508309-V2
+  ga_id: GA508309
+  publish_date: '2026-09-30'
+  value: 46000.0
+  reason: Updates to Maximum Cap values

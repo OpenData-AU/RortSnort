@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494101
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-07'
+  end_date: '2027-07-31'
+  value: 2397478.71
+  variation_value: 86890.73000000001
+  recipient_name: Kindi Capers Pty Ltd
+  recipient_abn: '53389011673'
+  recipient_suburb: MASCOT
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2484369.44
+revisions:
+- ga_version_id: GA494101-V1
+  ga_id: GA494101
+  publish_date: '2026-01-28'
+  value: 52558.79
+  reason: Increase in funding
+- ga_version_id: GA494101-V2
+  ga_id: GA494101
+  publish_date: '2026-11-27'
+  value: 34331.94
+  reason: Increase in funding

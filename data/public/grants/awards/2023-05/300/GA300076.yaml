@@ -1,0 +1,40 @@
+award:
+  ga_id: GA300076
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cancer Controls
+  sub_program: Cancer Support, Prevention and Management
+  category: Cancer
+  go_id: GO6109
+  selection_process: One-off/Ad hoc
+  purpose: Cancer Controls
+  approval_date: '2022-01-27'
+  publish_date: '2023-05-11'
+  start_date: '2023-05-09'
+  end_date: '2024-06-30'
+  value: 5500000.0
+  variation_value: null
+  recipient_name: Epworth Medical Foundation Limited
+  recipient_abn: '59135483055'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA300076-V1
+  ga_id: GA300076
+  publish_date: '2024-09-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA300076-V2
+  ga_id: GA300076
+  publish_date: '2025-06-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA300076-V3
+  ga_id: GA300076
+  publish_date: '2026-02-19'
+  value: null
+  reason: Change to End Date

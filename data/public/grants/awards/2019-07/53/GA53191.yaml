@@ -1,0 +1,48 @@
+award:
+  ga_id: GA53191
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Assistance with Care and Housing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 95959.91
+  variation_value: 50869.54
+  recipient_name: Arbias Limited
+  recipient_abn: '49307923403'
+  recipient_suburb: BRUNSWICK
+  recipient_postcode: '3056'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 146829.45
+revisions:
+- ga_version_id: GA53191-V1
+  ga_id: GA53191
+  publish_date: '2019-11-22'
+  value: 1439.39
+  reason: Increase in funding
+- ga_version_id: GA53191-V2
+  ga_id: GA53191
+  publish_date: '2020-08-26'
+  value: 24715.08
+  reason: Change to End Date
+- ga_version_id: GA53191-V3
+  ga_id: GA53191
+  publish_date: '2020-10-01'
+  value: 24715.07
+  reason: Increase in funding
+- ga_version_id: GA53191-V4
+  ga_id: GA53191
+  publish_date: '2020-10-23'
+  value: null
+  reason: Change to End Date

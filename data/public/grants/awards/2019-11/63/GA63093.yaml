@@ -1,0 +1,41 @@
+award:
+  ga_id: GA63093
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre-based Respite/Respite Homes
+  sub_program: Centre-based Respite/Respite Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in a home-like environment in the community. This
+    service type is for overnight respite stays.
+  approval_date: '2019-08-09'
+  publish_date: '2019-11-21'
+  start_date: '2019-11-01'
+  end_date: '2021-06-30'
+  value: 592417.58
+  variation_value: -76836.83
+  recipient_name: The Multiple Sclerosis Society of Western Australia (Incorporated)
+  recipient_abn: '75638080972'
+  recipient_suburb: WILSON
+  recipient_postcode: '6107'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 515580.74999999994
+revisions:
+- ga_version_id: GA63093-V1
+  ga_id: GA63093
+  publish_date: '2020-03-19'
+  value: -33557.09
+  reason: Decrease in funding
+- ga_version_id: GA63093-V2
+  ga_id: GA63093
+  publish_date: '2020-09-07'
+  value: -38783.51
+  reason: Decrease in funding
+- ga_version_id: GA63093-V3
+  ga_id: GA63093
+  publish_date: '2020-09-09'
+  value: -4496.23
+  reason: Decrease in funding

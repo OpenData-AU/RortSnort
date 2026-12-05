@@ -1,0 +1,31 @@
+award:
+  ga_id: GA177133
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Supporting Younger Veterans
+  sub_program: Supporting Younger Veterans
+  category: Veterans
+  go_id: GO4537
+  selection_process: Targeted or Restricted Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2021-06-16'
+  publish_date: '2021-07-16'
+  start_date: '2021-07-15'
+  end_date: '2022-06-15'
+  value: 44000.0
+  variation_value: null
+  recipient_name: Mounted Missions Limited
+  recipient_abn: '38635720795'
+  recipient_suburb: TAMINICK
+  recipient_postcode: '3675'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA177133-V1
+  ga_id: GA177133
+  publish_date: '2022-10-17'
+  value: null
+  reason: Change to End Date

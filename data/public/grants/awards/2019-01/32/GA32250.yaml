@@ -1,0 +1,65 @@
+award:
+  ga_id: GA32250
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 77000.0
+  variation_value: 253985.35
+  recipient_name: Chinese Australian Services Society Limited
+  recipient_abn: '85087248638'
+  recipient_suburb: CAMPSIE
+  recipient_postcode: '2194'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 330985.35
+revisions:
+- ga_version_id: GA32250-V1
+  ga_id: GA32250
+  publish_date: '2020-08-26'
+  value: 15400.0
+  reason: Increase in funding
+- ga_version_id: GA32250-V2
+  ga_id: GA32250
+  publish_date: '2021-04-12'
+  value: 141642.72
+  reason: Increase in funding
+- ga_version_id: GA32250-V3
+  ga_id: GA32250
+  publish_date: '2021-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32250-V4
+  ga_id: GA32250
+  publish_date: '2022-05-02'
+  value: 186725.0
+  reason: Increase in funding
+- ga_version_id: GA32250-V5
+  ga_id: GA32250
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32250-V6
+  ga_id: GA32250
+  publish_date: '2022-11-14'
+  value: -93362.5
+  reason: Decrease in funding
+- ga_version_id: GA32250-V7
+  ga_id: GA32250
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32250-V8
+  ga_id: GA32250
+  publish_date: '2023-07-07'
+  value: 3580.13
+  reason: Increase in funding

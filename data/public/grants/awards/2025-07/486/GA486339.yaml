@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486339
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal preparation
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 93396.14
+  variation_value: 3384.9
+  recipient_name: Bucketts Way Neighbourhood Group Inc
+  recipient_abn: '80152696399'
+  recipient_suburb: GLOUCESTER
+  recipient_postcode: '2422'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 96781.04
+revisions:
+- ga_version_id: GA486339-V1
+  ga_id: GA486339
+  publish_date: '2026-01-21'
+  value: 2047.46
+  reason: Increase in funding
+- ga_version_id: GA486339-V2
+  ga_id: GA486339
+  publish_date: '2026-11-27'
+  value: 1337.44
+  reason: Increase in funding

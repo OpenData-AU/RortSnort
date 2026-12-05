@@ -1,0 +1,55 @@
+award:
+  ga_id: GA106828
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 640.0
+  variation_value: 5600.0
+  recipient_name: Craigcare Group Pty Limited
+  recipient_abn: '25100122692'
+  recipient_suburb: ARDROSS
+  recipient_postcode: '6153'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6240.0
+revisions:
+- ga_version_id: GA106828-V1
+  ga_id: GA106828
+  publish_date: '2020-11-17'
+  value: 1760.0
+  reason: Increase in funding
+- ga_version_id: GA106828-V2
+  ga_id: GA106828
+  publish_date: '2020-11-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA106828-V3
+  ga_id: GA106828
+  publish_date: '2021-02-26'
+  value: 3840.0
+  reason: Increase in funding
+- ga_version_id: GA106828-V4
+  ga_id: GA106828
+  publish_date: '2021-03-24'
+  value: -3840.0
+  reason: Decrease in funding
+- ga_version_id: GA106828-V5
+  ga_id: GA106828
+  publish_date: '2021-03-26'
+  value: 3840.0
+  reason: Increase in funding
+- ga_version_id: GA106828-V6
+  ga_id: GA106828
+  publish_date: '2021-04-13'
+  value: null
+  reason: Change to End Date

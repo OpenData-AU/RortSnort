@@ -1,0 +1,42 @@
+award:
+  ga_id: GA85745
+  uuid: null
+  agency: Department of Defence
+  program: New Air Combat Capability (NACC) Industry Support Program (ISP)
+  sub_program: NACC-ISP Joint Strike Fighter Program (JSF)
+  category: Defence
+  go_id: GO601
+  selection_process: Open Competitive
+  purpose: Undertake study for F-35 MRO&U Stand-up for component repair in Australia
+    and develop a capability gap analysis. The gap analysis will be part of the draft
+    Depot Maintenance Activation Plan.
+  approval_date: '2020-03-16'
+  publish_date: '2020-06-23'
+  start_date: '2020-03-27'
+  end_date: '2021-02-27'
+  value: 275000.0
+  variation_value: null
+  recipient_name: Moog Australia Pty Ltd
+  recipient_abn: '50005599584'
+  recipient_suburb: Heatherton
+  recipient_postcode: '3202'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA85745-V1
+  ga_id: GA85745
+  publish_date: '2020-06-23'
+  value: null
+  reason: Correction end date
+- ga_version_id: GA85745-V2
+  ga_id: GA85745
+  publish_date: '2020-09-04'
+  value: null
+  reason: End date - variation
+- ga_version_id: GA85745-V3
+  ga_id: GA85745
+  publish_date: '2021-01-25'
+  value: null
+  reason: Schedule 1 was replaced with new end date

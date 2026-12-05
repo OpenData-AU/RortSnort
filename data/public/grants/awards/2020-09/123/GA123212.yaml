@@ -1,0 +1,31 @@
+award:
+  ga_id: GA123212
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Other Exotic Disease Preparedness Programme
+  sub_program: National Biosecurity Response Team Program 2018-2020
+  category: Business Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Support Other exotic Disease Preparedness Programme
+  approval_date: '2018-11-15'
+  publish_date: '2020-09-23'
+  start_date: '2018-12-14'
+  end_date: '2020-11-30'
+  value: 1210000.0
+  variation_value: 1089000.0
+  recipient_name: Australian Animal Health Council Limited
+  recipient_abn: '86071890956'
+  recipient_suburb: TURNER
+  recipient_postcode: '2612'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2612
+  total_value: 2299000.0
+revisions:
+- ga_version_id: GA123212-V1
+  ga_id: GA123212
+  publish_date: '2021-11-15'
+  value: 1089000.0
+  reason: Due to administrative error, the original value was incorrected entered.
+    The actual value of the grant is $121,000.00.

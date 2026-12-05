@@ -1,0 +1,32 @@
+award:
+  ga_id: GA122783
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2020-07-01'
+  publish_date: '2020-09-17'
+  start_date: '2020-09-14'
+  end_date: '2021-06-30'
+  value: 8800.0
+  variation_value: -2200.0
+  recipient_name: Bendigo Health Care Group
+  recipient_abn: '26875445912'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6600.0
+revisions:
+- ga_version_id: GA122783-V1
+  ga_id: GA122783
+  publish_date: '2021-05-27'
+  value: -2200.0
+  reason: Decrease in funding

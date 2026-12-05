@@ -1,0 +1,31 @@
+award:
+  ga_id: GA90386
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Community Care
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO2385
+  selection_process: Open Non-competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2020-05-15'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-17'
+  end_date: '2021-05-14'
+  value: 11000.0
+  variation_value: null
+  recipient_name: RDA Alice Springs Incorporated
+  recipient_abn: '17374070575'
+  recipient_suburb: ALICE SPRINGS
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90386-V1
+  ga_id: GA90386
+  publish_date: '2021-04-28'
+  value: null
+  reason: Change to End Date

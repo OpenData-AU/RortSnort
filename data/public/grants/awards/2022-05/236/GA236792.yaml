@@ -1,0 +1,43 @@
+award:
+  ga_id: GA236792
+  uuid: null
+  agency: Australian Securities and Investments Commission
+  program: Assetless Administration Fund
+  sub_program: Assetless Administration Fund
+  category: Legal Services
+  go_id: GO4193
+  selection_process: Open Non-competitive
+  purpose: Funding to a liquidator of an assetless company to investigate and prepare
+    a report under section 533(2) of the Corporations Act 2001, where possible offences
+    or misconduct had occurred that may warrant ASIC commencing its own investigation
+    or taking enforcement action.
+  approval_date: '2022-05-05'
+  publish_date: '2022-05-13'
+  start_date: '2022-05-12'
+  end_date: '2022-11-28'
+  value: 226354.9
+  variation_value: 199997.83000000002
+  recipient_name: Christopher Cook
+  recipient_abn: '40151214174'
+  recipient_suburb: Brisbane
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 426352.73
+revisions:
+- ga_version_id: GA236792-V1
+  ga_id: GA236792
+  publish_date: '2022-09-05'
+  value: 39215.0
+  reason: Funding increase
+- ga_version_id: GA236792-V2
+  ga_id: GA236792
+  publish_date: '2023-06-30'
+  value: 33863.5
+  reason: Funding increase
+- ga_version_id: GA236792-V3
+  ga_id: GA236792
+  publish_date: '2024-08-20'
+  value: 126919.33
+  reason: Funding increase

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA106678
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-03'
+  start_date: '2020-08-03'
+  end_date: '2021-09-01'
+  value: 28110.0
+  variation_value: 0.5
+  recipient_name: PERIOS PTY LTD
+  recipient_abn: '44151368777'
+  recipient_suburb: LUTWYCHE
+  recipient_postcode: '4030'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4030
+  total_value: 28110.5
+revisions:
+- ga_version_id: GA106678-V1
+  ga_id: GA106678
+  publish_date: '2020-08-17'
+  value: 0.5
+  reason: Correct FY split

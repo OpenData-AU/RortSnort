@@ -1,0 +1,32 @@
+award:
+  ga_id: GA78809
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National MH Program Support
+  sub_program: Multicultural Australia Community Services
+  category: Mental Health
+  go_id: GO3575
+  selection_process: One-off/Ad hoc
+  purpose: Program providing a national focus for advice and support to providers
+    and governments on mental health and suicide prevention for people from culturally
+    and linguistically diverse backgrounds.
+  approval_date: '2020-03-19'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-14'
+  end_date: '2020-10-30'
+  value: 300000.0
+  variation_value: 30000.0
+  recipient_name: Canberra and Queanbeyan Attention Deficit Disorder Support Group
+  recipient_abn: '95350477580'
+  recipient_suburb: PEARCE
+  recipient_postcode: '2607'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 330000.0
+revisions:
+- ga_version_id: GA78809-V1
+  ga_id: GA78809
+  publish_date: '2020-12-24'
+  value: 30000.0
+  reason: Change to End Date

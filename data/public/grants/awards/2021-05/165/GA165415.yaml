@@ -1,0 +1,37 @@
+award:
+  ga_id: GA165415
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO2797
+  selection_process: Open Competitive
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2021-03-26'
+  publish_date: '2021-05-20'
+  start_date: '2021-05-19'
+  end_date: '2023-12-31'
+  value: 385000.0
+  variation_value: null
+  recipient_name: Australian General Practice Accreditation Limited
+  recipient_abn: '60077562406'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA165415-V1
+  ga_id: GA165415
+  publish_date: '2024-01-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA165415-V2
+  ga_id: GA165415
+  publish_date: '2024-05-13'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA159380
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Accelerating Commercialisation
+  sub_program: Automated Road Asset and Safety Star Rating Assessment System (Road.ai)
+  category: Business Development
+  go_id: GO110
+  selection_process: Open Non-competitive
+  purpose: Anditi has developed an innovative automated process for assessing road
+    safety attributes required to generate safety Star Rating for roads and for assessing
+    road assets such as those relied on by Connected and Autonomous Vehicles to use
+    the road system. The process can use off–the–shelf mobile LiDAR and imagery or
+    similar data captured specifically for a project to identify and code assets and
+    safety attributes along roads. Accelerating Commercialisation support will be
+    used by Anditi to commercialise globally and help achieve UN's recently affirmed
+    goal of reducing road deaths by 50% by 2030.
+  approval_date: '2021-03-25'
+  publish_date: '2021-04-09'
+  start_date: '2021-04-09'
+  end_date: '2022-12-07'
+  value: 869657.8
+  variation_value: null
+  recipient_name: ANDITI PTY LTD
+  recipient_abn: '72601858002'
+  recipient_suburb: NEWCASTLE WEST
+  recipient_postcode: '2302'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2302
+  total_value: null
+revisions:
+- ga_version_id: GA159380-V1
+  ga_id: GA159380
+  publish_date: '2021-08-04'
+  value: null
+  reason: Correction to end date

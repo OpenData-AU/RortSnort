@@ -1,0 +1,45 @@
+award:
+  ga_id: GA201710
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-11'
+  start_date: '2021-11-10'
+  end_date: '2022-12-31'
+  value: 49188.25
+  variation_value: 43277.83
+  recipient_name: Roshana Family Trust
+  recipient_abn: '20793685969'
+  recipient_suburb: BURSWOOD
+  recipient_postcode: '6100'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 92466.08
+revisions:
+- ga_version_id: GA201710-V1
+  ga_id: GA201710
+  publish_date: '2022-08-04'
+  value: 860.22
+  reason: Increase in funding
+- ga_version_id: GA201710-V2
+  ga_id: GA201710
+  publish_date: '2022-10-19'
+  value: 41326.36
+  reason: Increase in funding
+- ga_version_id: GA201710-V3
+  ga_id: GA201710
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA201710-V4
+  ga_id: GA201710
+  publish_date: '2023-07-31'
+  value: 1091.25
+  reason: Increase in funding

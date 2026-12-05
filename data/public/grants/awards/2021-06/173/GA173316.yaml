@@ -1,0 +1,43 @@
+award:
+  ga_id: GA173316
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Domestic Airports Security Costs Support
+  sub_program: The objective of the DASCS program is to assist eligible domestic airports
+    receiving Regular Public Transport (RPT) services to maintain regulated security
+    screening obligations that must be met regardless of the reduced volume of aviation
+    activity.
+  category: Transport
+  go_id: GO4747
+  selection_process: Demand Driven
+  purpose: The Domestic Airports Security Costs Support (DASCS) program is part of
+    the Australian Government’s continued economic response to the Novel Coronavirus
+    (COVID-19) pandemic, providing financial assistance to Australia’s eligible domestic
+    airports for eligible costs related to security screening as the aviation sector
+    recovers from the COVID-19 pandemic.
+  approval_date: '2021-05-19'
+  publish_date: '2021-06-24'
+  start_date: '2021-06-16'
+  end_date: '2022-01-31'
+  value: 3300000.0
+  variation_value: 4840000.0
+  recipient_name: Gold Coast Airport Pty Limited
+  recipient_abn: '91077200821'
+  recipient_suburb: Bilinga
+  recipient_postcode: '4225'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4225
+  total_value: 8140000.0
+revisions:
+- ga_version_id: GA173316-V1
+  ga_id: GA173316
+  publish_date: '2021-09-10'
+  value: 1430000.0
+  reason: Increased amount
+- ga_version_id: GA173316-V2
+  ga_id: GA173316
+  publish_date: '2021-10-02'
+  value: 3410000.0
+  reason: Increased amount, extend end date

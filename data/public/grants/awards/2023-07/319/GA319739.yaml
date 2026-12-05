@@ -1,0 +1,30 @@
+award:
+  ga_id: GA319739
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 310626.89
+  variation_value: -208825.19
+  recipient_name: Pathways Community Care Incorporated
+  recipient_abn: '55376702517'
+  recipient_suburb: PENDLE HILL
+  recipient_postcode: '2145'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 101801.70000000001
+revisions:
+- ga_version_id: GA319739-V1
+  ga_id: GA319739
+  publish_date: '2024-08-20'
+  value: -208825.19
+  reason: Decrease in funding

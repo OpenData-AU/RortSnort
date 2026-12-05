@@ -1,0 +1,55 @@
+award:
+  ga_id: GA53447
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5363
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2019-03-25'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-24'
+  end_date: '2022-06-30'
+  value: 3605307.45
+  variation_value: 6866146.43
+  recipient_name: Calvary Health Care Riverina
+  recipient_abn: '45105810688'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10471453.879999999
+revisions:
+- ga_version_id: GA53447-V1
+  ga_id: GA53447
+  publish_date: '2022-02-01'
+  value: 1245217.91
+  reason: Increase in funding
+- ga_version_id: GA53447-V2
+  ga_id: GA53447
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53447-V3
+  ga_id: GA53447
+  publish_date: '2023-06-30'
+  value: 3924320.63
+  reason: Change to End Date
+- ga_version_id: GA53447-V4
+  ga_id: GA53447
+  publish_date: '2024-08-20'
+  value: 158136.17
+  reason: Increase in funding
+- ga_version_id: GA53447-V5
+  ga_id: GA53447
+  publish_date: '2025-02-28'
+  value: 54214.98
+  reason: Increase in funding
+- ga_version_id: GA53447-V6
+  ga_id: GA53447
+  publish_date: '2026-05-14'
+  value: 1484256.74
+  reason: Change to End Date

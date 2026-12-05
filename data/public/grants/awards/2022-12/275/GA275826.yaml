@@ -1,0 +1,31 @@
+award:
+  ga_id: GA275826
+  uuid: null
+  agency: Attorney-General's Department
+  program: Legal financial assistance for people engaging with the Royal Commission
+    into the Robodebt Scheme
+  sub_program: Financial assistance
+  category: Legal Services
+  go_id: GO5775
+  selection_process: Demand Driven
+  purpose: Financial assistance
+  approval_date: '2022-12-06'
+  publish_date: '2022-12-12'
+  start_date: '2022-12-08'
+  end_date: '2023-05-11'
+  value: 3327.5
+  variation_value: 3328.0
+  recipient_name: N/A
+  recipient_abn: null
+  recipient_suburb: N/A
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: 6655.5
+revisions:
+- ga_version_id: GA275826-V1
+  ga_id: GA275826
+  publish_date: '2023-01-19'
+  value: 3328.0
+  reason: Amendment to end date and value, correction due to administrative error

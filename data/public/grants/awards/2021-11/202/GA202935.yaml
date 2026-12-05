@@ -1,0 +1,60 @@
+award:
+  ga_id: GA202935
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-24'
+  start_date: '2021-11-19'
+  end_date: '2022-12-31'
+  value: 369719.78
+  variation_value: 347505.74000000005
+  recipient_name: Eden Lifestyle Supports Pty Ltd
+  recipient_abn: '11645696288'
+  recipient_suburb: KALLANGUR
+  recipient_postcode: '4503'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 717225.52
+revisions:
+- ga_version_id: GA202935-V1
+  ga_id: GA202935
+  publish_date: '2022-03-31'
+  value: 14844.52
+  reason: Increase in funding
+- ga_version_id: GA202935-V2
+  ga_id: GA202935
+  publish_date: '2022-08-15'
+  value: 7163.56
+  reason: Increase in funding
+- ga_version_id: GA202935-V3
+  ga_id: GA202935
+  publish_date: '2022-10-19'
+  value: 331724.03
+  reason: Increase in funding
+- ga_version_id: GA202935-V4
+  ga_id: GA202935
+  publish_date: '2022-11-01'
+  value: 249.0
+  reason: Increase in funding
+- ga_version_id: GA202935-V5
+  ga_id: GA202935
+  publish_date: '2022-12-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202935-V6
+  ga_id: GA202935
+  publish_date: '2023-04-05'
+  value: -14076.61
+  reason: Decrease in funding
+- ga_version_id: GA202935-V7
+  ga_id: GA202935
+  publish_date: '2023-07-31'
+  value: 7601.24
+  reason: Increase in funding

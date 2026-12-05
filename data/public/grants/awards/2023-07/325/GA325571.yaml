@@ -1,0 +1,52 @@
+award:
+  ga_id: GA325571
+  uuid: null
+  agency: Department of Social Services
+  program: Commonwealth Financial Counselling and Financial Capability
+  sub_program: Commonwealth Financial Counselling and Financial Capability
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To provide assistance to people in financial difficulty by helping them
+    to address their financial problems, make informed choices and build longer-term
+    capability to budget and manage their money.
+  approval_date: '2022-09-14'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 1408065.08
+  variation_value: 451778.51999999996
+  recipient_name: Better Place Australia
+  recipient_abn: '54090993810'
+  recipient_suburb: CHELTENHAM
+  recipient_postcode: '3192'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1859843.6
+revisions:
+- ga_version_id: GA325571-V1
+  ga_id: GA325571
+  publish_date: '2023-10-06'
+  value: 23937.1
+  reason: Increase in funding
+- ga_version_id: GA325571-V2
+  ga_id: GA325571
+  publish_date: '2023-11-17'
+  value: 115237.51
+  reason: Increase in funding
+- ga_version_id: GA325571-V3
+  ga_id: GA325571
+  publish_date: '2024-11-20'
+  value: 95231.55
+  reason: Increase in funding
+- ga_version_id: GA325571-V4
+  ga_id: GA325571
+  publish_date: '2025-07-17'
+  value: 192585.8
+  reason: Change to End Date
+- ga_version_id: GA325571-V5
+  ga_id: GA325571
+  publish_date: '2025-08-27'
+  value: 24786.56
+  reason: Increase in funding

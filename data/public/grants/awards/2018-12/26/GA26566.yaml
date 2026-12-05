@@ -1,0 +1,31 @@
+award:
+  ga_id: GA26566
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Community Care
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2018-09-06'
+  publish_date: '2018-12-03'
+  start_date: '2018-09-06'
+  end_date: '2019-09-06'
+  value: 8415.0
+  variation_value: null
+  recipient_name: Mildura TPI/EDA Social Club
+  recipient_abn: null
+  recipient_suburb: MILDURA
+  recipient_postcode: '3500'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA26566-V1
+  ga_id: GA26566
+  publish_date: '2019-04-10'
+  value: null
+  reason: Change to Start Date

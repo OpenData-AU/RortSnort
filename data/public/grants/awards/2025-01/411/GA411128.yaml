@@ -1,0 +1,38 @@
+award:
+  ga_id: GA411128
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Probabilistic methods for complex discrete structures
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: Large discrete structures are ubiquitous in the modern world, and are modelled
+    using random graphs or hypergraphs. However, existing analysis techniques fall
+    short of the generality required to capture real-world applications, due to the
+    size, irregularity and structural constraints of these networks. This project
+    aims to build on recent breakthroughs to develop new theoretical tools to overcome
+    these barriers. Expected outcomes include enumeration formulae and new probabilistic
+    estimates for pattern appearances in complex discrete structures. The explicit
+    formulae and practical algorithms produced by our project will benefit researchers
+    who model real-world discrete systems using graphs or hypergraphs.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 567116.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA411128-V1
+  ga_id: GA411128
+  publish_date: '2025-03-25'
+  value: null
+  reason: Variation to Grant

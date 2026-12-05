@@ -1,0 +1,41 @@
+award:
+  ga_id: GA257312
+  uuid: null
+  agency: National Mental Health Commission
+  program: Value based funding models in mental health
+  sub_program: Value based funding models in mental health
+  category: Mental Health
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To develop a value based funding framework specifically suited to Australia’s
+    mental health care system.
+  approval_date: '2022-06-24'
+  publish_date: '2022-07-06'
+  start_date: '2022-06-30'
+  end_date: '2023-07-15'
+  value: 198815.0
+  variation_value: 7278.0
+  recipient_name: Macquarie University
+  recipient_abn: '90952801237'
+  recipient_suburb: North Ryde
+  recipient_postcode: '2109'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 206093.0
+revisions:
+- ga_version_id: GA257312-V1
+  ga_id: GA257312
+  publish_date: '2023-05-05'
+  value: 7278.0
+  reason: variation to activity and grant amount
+- ga_version_id: GA257312-V2
+  ga_id: GA257312
+  publish_date: '2023-12-18'
+  value: null
+  reason: extension of completion date
+- ga_version_id: GA257312-V3
+  ga_id: GA257312
+  publish_date: '2024-05-02'
+  value: null
+  reason: extend end date

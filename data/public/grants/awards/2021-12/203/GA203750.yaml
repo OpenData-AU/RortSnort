@@ -1,0 +1,75 @@
+award:
+  ga_id: GA203750
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-23'
+  end_date: '2022-12-31'
+  value: 1596789.7
+  variation_value: 1052200.43
+  recipient_name: Kirinari Community Services Ltd.
+  recipient_abn: '34090653946'
+  recipient_suburb: LAVINGTON
+  recipient_postcode: '2641'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2648990.13
+revisions:
+- ga_version_id: GA203750-V1
+  ga_id: GA203750
+  publish_date: '2022-06-09'
+  value: 27088.07
+  reason: Increase in funding
+- ga_version_id: GA203750-V10
+  ga_id: GA203750
+  publish_date: '2023-07-31'
+  value: 24860.81
+  reason: Increase in funding
+- ga_version_id: GA203750-V2
+  ga_id: GA203750
+  publish_date: '2022-06-27'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA203750-V3
+  ga_id: GA203750
+  publish_date: '2022-06-28'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA203750-V4
+  ga_id: GA203750
+  publish_date: '2022-08-11'
+  value: 23772.4
+  reason: Increase in funding
+- ga_version_id: GA203750-V5
+  ga_id: GA203750
+  publish_date: '2022-09-09'
+  value: -1362.17
+  reason: Decrease in funding
+- ga_version_id: GA203750-V6
+  ga_id: GA203750
+  publish_date: '2022-10-28'
+  value: 978602.4
+  reason: Increase in funding
+- ga_version_id: GA203750-V7
+  ga_id: GA203750
+  publish_date: '2022-11-01'
+  value: 11338.58
+  reason: Increase in funding
+- ga_version_id: GA203750-V8
+  ga_id: GA203750
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203750-V9
+  ga_id: GA203750
+  publish_date: '2023-01-06'
+  value: -12099.66
+  reason: Decrease in funding

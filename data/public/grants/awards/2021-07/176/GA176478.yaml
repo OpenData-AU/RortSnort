@@ -1,0 +1,36 @@
+award:
+  ga_id: GA176478
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Community Care
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO4499
+  selection_process: Targeted or Restricted Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2021-06-16'
+  publish_date: '2021-07-09'
+  start_date: '2021-07-05'
+  end_date: '2022-06-15'
+  value: 20000.0
+  variation_value: null
+  recipient_name: Veterans of Australia Association Inc
+  recipient_abn: '97427287600'
+  recipient_suburb: PIALBA
+  recipient_postcode: '4655'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA176478-V1
+  ga_id: GA176478
+  publish_date: '2022-05-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA176478-V2
+  ga_id: GA176478
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date

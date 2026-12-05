@@ -1,0 +1,38 @@
+award:
+  ga_id: GA41263
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Jobs, Land and Economy
+  sub_program: Tailored Assistance Employment Grants
+  category: Indigenous Employment and Business
+  go_id: null
+  selection_process: Open Non-competitive
+  purpose: Strategic activities that focus on getting Indigenous Australians into
+    work, fostering Indigenous business and assisting Indigenous people to generate
+    economic and social benefits from effective use of their land, particularly in
+    remote areas.
+  approval_date: '2019-04-09'
+  publish_date: '2019-05-07'
+  start_date: '2019-04-15'
+  end_date: '2021-06-30'
+  value: 277200.0
+  variation_value: -92400.0
+  recipient_name: Newmont Boddington Gold Pty Ltd
+  recipient_abn: '45101199731'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 184800.0
+revisions:
+- ga_version_id: GA41263-V1
+  ga_id: GA41263
+  publish_date: '2021-06-15'
+  value: null
+  reason: Extension to the grant term.
+- ga_version_id: GA41263-V2
+  ga_id: GA41263
+  publish_date: '2021-08-16'
+  value: -92400.0
+  reason: Decrease of the grant value.

@@ -1,0 +1,47 @@
+award:
+  ga_id: GA199650
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Health Workforce Support Activity
+  sub_program: Rural Health Workforce Support Activity
+  category: Health Promotion and Prevention Programs
+  go_id: GO4795
+  selection_process: Closed Non-Competitive
+  purpose: 'The program delivers a range of activities aimed at addressing the maldistribution
+    of the health workforce through the following program elements: Access; Quality;
+    and Sustainability.'
+  approval_date: '2021-09-03'
+  publish_date: '2021-10-27'
+  start_date: '2021-10-22'
+  end_date: '2023-06-30'
+  value: 3075541.59
+  variation_value: 2205268.1
+  recipient_name: General Practice Workforce Inc
+  recipient_abn: '33922612254'
+  recipient_suburb: LAUNCESTON
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5280809.6899999995
+revisions:
+- ga_version_id: GA199650-V1
+  ga_id: GA199650
+  publish_date: '2022-03-31'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA199650-V2
+  ga_id: GA199650
+  publish_date: '2022-04-11'
+  value: 2205268.1
+  reason: Increase in funding
+- ga_version_id: GA199650-V3
+  ga_id: GA199650
+  publish_date: '2022-05-03'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA199650-V4
+  ga_id: GA199650
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date

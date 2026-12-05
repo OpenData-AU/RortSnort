@@ -1,0 +1,42 @@
+award:
+  ga_id: GA218159
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Living with COVID-19 PHNs
+  sub_program: Primary Health Network activities to support the Primary Care Sector
+    transition to Living with COVID-19
+  category: Health Promotion and Prevention Programs
+  go_id: GO4954
+  selection_process: Closed Non-Competitive
+  purpose: Primary Care measures to support the transition to Living with COVID-19
+    in Australia. Funding will be distributed through grants to Primary Health Networks.
+  approval_date: '2021-11-22'
+  publish_date: '2022-02-17'
+  start_date: '2022-02-16'
+  end_date: '2023-06-30'
+  value: 639419.67
+  variation_value: 207136.6
+  recipient_name: Gippsland Health Network Limited
+  recipient_abn: '52155514702'
+  recipient_suburb: TRARALGON
+  recipient_postcode: '3844'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 846556.27
+revisions:
+- ga_version_id: GA218159-V1
+  ga_id: GA218159
+  publish_date: '2022-05-02'
+  value: 207136.6
+  reason: Increase in funding
+- ga_version_id: GA218159-V2
+  ga_id: GA218159
+  publish_date: '2022-07-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA218159-V3
+  ga_id: GA218159
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date

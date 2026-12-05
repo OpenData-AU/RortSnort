@@ -1,0 +1,30 @@
+award:
+  ga_id: GA71652
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2019-11-15'
+  publish_date: '2020-02-25'
+  start_date: '2020-02-07'
+  end_date: '2024-06-30'
+  value: 5434660.0
+  variation_value: 258149.2
+  recipient_name: Uniting Communities Incorporated
+  recipient_abn: '33174490373'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5692809.2
+revisions:
+- ga_version_id: GA71652-V1
+  ga_id: GA71652
+  publish_date: '2024-05-02'
+  value: 258149.2
+  reason: Increase in funding

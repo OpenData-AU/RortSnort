@@ -1,0 +1,58 @@
+award:
+  ga_id: GA53697
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 400280.36
+  variation_value: 1492507.22
+  recipient_name: Star Health Group Limited
+  recipient_abn: '74711038580'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1892787.58
+revisions:
+- ga_version_id: GA53697-V1
+  ga_id: GA53697
+  publish_date: '2019-11-22'
+  value: 6004.21
+  reason: Increase in funding
+- ga_version_id: GA53697-V2
+  ga_id: GA53697
+  publish_date: '2020-04-20'
+  value: 831768.11
+  reason: Increase in funding
+- ga_version_id: GA53697-V3
+  ga_id: GA53697
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53697-V4
+  ga_id: GA53697
+  publish_date: '2020-10-23'
+  value: 22237.91
+  reason: Increase in funding
+- ga_version_id: GA53697-V5
+  ga_id: GA53697
+  publish_date: '2022-04-11'
+  value: 632496.99
+  reason: Increase in funding
+- ga_version_id: GA53697-V6
+  ga_id: GA53697
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date

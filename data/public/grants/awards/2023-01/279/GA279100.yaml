@@ -1,0 +1,43 @@
+award:
+  ga_id: GA279100
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Infrastructure, Equipment and Facilities
+  sub_program: A Reconfigurable Neuromorphic Compute System for Brain-Scale Simulations
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5577
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project aims to construct a world-first reconfigurable neuromorphic
+    compute system. The hardware is designed to run brain-scale simulations efficiently,
+    providing a platform to develop our understanding of the brain and develop brain-scale
+    computing applications. Expected outcomes are to enable the efficient simulation
+    of biological brains for computational neuroscience research and investigation
+    of novel machine learning approaches for practical applications. The Australian
+    and global research community in neuroscience and machine learning would benefit
+    from the infrastructure, as it can be accessed remotely via the internet, unlocking
+    world-wide collaborative research into brain-scale computing.
+  approval_date: '2023-01-03'
+  publish_date: '2023-01-16'
+  start_date: '2023-01-03'
+  end_date: '2023-12-31'
+  value: 1465519.0
+  variation_value: null
+  recipient_name: Western Sydney University
+  recipient_abn: '53014069881'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '2753'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2753
+  total_value: null
+revisions:
+- ga_version_id: GA279100-V1
+  ga_id: GA279100
+  publish_date: '2024-06-24'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA279100-V2
+  ga_id: GA279100
+  publish_date: '2025-05-20'
+  value: null
+  reason: Variation to Grant

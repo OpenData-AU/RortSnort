@@ -1,0 +1,37 @@
+award:
+  ga_id: GA273133
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Residential AC - AN-ACC Transition Fund
+  sub_program: Residential AC Services and Sustainability Final Agreement for AN ACC
+    Transition Fund
+  category: Aged Care
+  go_id: GO5670
+  selection_process: Demand Driven
+  purpose: Residential AC Services and Sustainability Final Agreement for AN ACC Transition
+    Fund
+  approval_date: '2022-09-16'
+  publish_date: '2022-11-14'
+  start_date: '2022-11-09'
+  end_date: '2024-09-30'
+  value: 257233.0
+  variation_value: -196369.02
+  recipient_name: Amana Living Incorporated
+  recipient_abn: '45582438433'
+  recipient_suburb: BULL CREEK
+  recipient_postcode: '6149'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 60863.98000000001
+revisions:
+- ga_version_id: GA273133-V1
+  ga_id: GA273133
+  publish_date: '2023-06-13'
+  value: -206233.0
+  reason: Decrease in funding
+- ga_version_id: GA273133-V2
+  ga_id: GA273133
+  publish_date: '2023-06-30'
+  value: 9863.98
+  reason: Increase in funding

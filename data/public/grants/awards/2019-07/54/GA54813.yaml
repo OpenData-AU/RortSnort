@@ -1,0 +1,40 @@
+award:
+  ga_id: GA54813
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 74724.55
+  variation_value: 156395.79
+  recipient_name: Gippsland Southern Health Service
+  recipient_abn: '55344811591'
+  recipient_suburb: LEONGATHA
+  recipient_postcode: '3953'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 231120.34000000003
+revisions:
+- ga_version_id: GA54813-V1
+  ga_id: GA54813
+  publish_date: '2019-11-18'
+  value: 1120.87
+  reason: Increase in funding
+- ga_version_id: GA54813-V2
+  ga_id: GA54813
+  publish_date: '2020-02-06'
+  value: 155274.92
+  reason: Increase in funding
+- ga_version_id: GA54813-V3
+  ga_id: GA54813
+  publish_date: '2020-03-31'
+  value: null
+  reason: Change to End Date

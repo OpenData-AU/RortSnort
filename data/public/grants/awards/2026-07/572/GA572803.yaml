@@ -1,0 +1,35 @@
+award:
+  ga_id: GA572803
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 2822339.7
+  variation_value: 2429049.87
+  recipient_name: Community Living Project Incorporated
+  recipient_abn: '30374065892'
+  recipient_suburb: CHRISTIES BEACH
+  recipient_postcode: '5165'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5251389.57
+revisions:
+- ga_version_id: GA572803-V1
+  ga_id: GA572803
+  publish_date: '2026-08-19'
+  value: 130560.71
+  reason: Increase in funding
+- ga_version_id: GA572803-V2
+  ga_id: GA572803
+  publish_date: '2026-10-12'
+  value: 2298489.16
+  reason: Increase in funding

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA53971
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 414505.28
+  variation_value: 546038.25
+  recipient_name: Greater Shepparton City Council
+  recipient_abn: '59835329843'
+  recipient_suburb: SHEPPARTON
+  recipient_postcode: '3630'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 960543.53
+revisions:
+- ga_version_id: GA53971-V1
+  ga_id: GA53971
+  publish_date: '2019-11-18'
+  value: 6217.58
+  reason: Increase in funding
+- ga_version_id: GA53971-V2
+  ga_id: GA53971
+  publish_date: '2019-12-12'
+  value: -63108.39
+  reason: Decrease in funding
+- ga_version_id: GA53971-V3
+  ga_id: GA53971
+  publish_date: '2020-05-07'
+  value: 602929.06
+  reason: Increase in funding
+- ga_version_id: GA53971-V4
+  ga_id: GA53971
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date

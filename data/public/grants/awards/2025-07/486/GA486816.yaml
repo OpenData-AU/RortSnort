@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486816
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Sector Support and Development
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-06-30'
+  value: 213635.06
+  variation_value: 213635.06
+  recipient_name: La Trobe University
+  recipient_abn: '64804735113'
+  recipient_suburb: BUNDOORA
+  recipient_postcode: '3086'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 427270.12
+revisions:
+- ga_version_id: GA486816-V1
+  ga_id: GA486816
+  publish_date: '2026-08-19'
+  value: 213635.06
+  reason: Change to End Date

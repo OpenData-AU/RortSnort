@@ -1,0 +1,35 @@
+award:
+  ga_id: GA199920
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-09-29'
+  publish_date: '2021-11-01'
+  start_date: '2021-10-28'
+  end_date: '2022-12-31'
+  value: 24219.11
+  variation_value: 19375.29
+  recipient_name: Kyeema Support Services Inc.
+  recipient_abn: '28553192702'
+  recipient_suburb: PORTLAND
+  recipient_postcode: '3305'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 43594.4
+revisions:
+- ga_version_id: GA199920-V1
+  ga_id: GA199920
+  publish_date: '2022-11-01'
+  value: 19375.29
+  reason: Increase in funding
+- ga_version_id: GA199920-V2
+  ga_id: GA199920
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date

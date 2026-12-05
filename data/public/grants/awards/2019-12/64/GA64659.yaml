@@ -1,0 +1,48 @@
+award:
+  ga_id: GA64659
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Sequential decision-making in dynamic and uncertain environments
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Current machine learning and optimisation methods cannot well support sequential
+    prediction and decision-making due to the dynamic nature and pervasive presence
+    of big data. This project aims to create a foundation and technology for sequence
+    and uncertainty learning, sequential and dynamic optimisation, and their integration.
+    It is expected to improve robustness and mitigate the vulnerabilities of machine
+    learning algorithms, to increase prediction accuracy and reliability in dynamic
+    sequences, and to support decision-making in complex situations to achieve robust
+    and adaptive results. Anticipated outcomes can help data scientists with state-of-the-art
+    skills to manage sequential data and benefit data-enabled innovation in Australia.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 480000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA64659-V1
+  ga_id: GA64659
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64659-V2
+  ga_id: GA64659
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64659-V3
+  ga_id: GA64659
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant

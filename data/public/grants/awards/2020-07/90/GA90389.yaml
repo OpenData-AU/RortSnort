@@ -1,0 +1,32 @@
+award:
+  ga_id: GA90389
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Community Care
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO2385
+  selection_process: Open Non-competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2020-05-15'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-17'
+  end_date: '2021-05-14'
+  value: 5150.0
+  variation_value: null
+  recipient_name: The Australian Federation of Totally and Permanently Incapacitated
+    Ex Servicemen
+  recipient_abn: '72895586153'
+  recipient_suburb: NORTH HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90389-V1
+  ga_id: GA90389
+  publish_date: '2021-03-01'
+  value: null
+  reason: Change to End Date

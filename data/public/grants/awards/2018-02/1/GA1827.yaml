@@ -1,0 +1,48 @@
+award:
+  ga_id: GA1827
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: A provable privacy-preserving data sharing system for the cloud environment
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO505
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop an innovative data sharing system, with a
+    mathematically provable privacy guarantee, in a cloud environment. This will be
+    adopted by Australian Education Management Group’s (AEMG) cloud campus to exchange
+    data in a restricted privacy manner between partner institutions. It will be commercialised
+    as a middleware that can be plugged into existing cloud environments to maintain
+    required privacy even when the cloud crosses various jurisdictions with different
+    privacy policies. The outcomes will benefit educational organisations, and lay
+    the foundations for data sharing in other communities such as the government,
+    banks, and other industries in Australia.
+  approval_date: '2017-10-03'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 300000.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA1827-V1
+  ga_id: GA1827
+  publish_date: '2021-04-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA1827-V2
+  ga_id: GA1827
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA1827-V3
+  ga_id: GA1827
+  publish_date: '2021-10-19'
+  value: null
+  reason: Variation to Grant

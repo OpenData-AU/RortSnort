@@ -1,0 +1,51 @@
+award:
+  ga_id: GA2140
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Taipan: a block-chain with democratic consensus and validated contracts'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Blockchains keep records by mass collaboration using peer-to-peer and cryptographical
+    algorithms. Programmable blockchain technology can disrupt the finance industry,
+    governance, and legal services by reducing the role for intermediaries such as
+    banks and government authorities. This project aims to propose a new block-chain
+    for "Trust Among Individual ParticipANts"� (TAIPAN).  The main feature of TAIPAN’s
+    programmable block-chain is the integrity and security of individual ownership
+    records that current block-chains lack. This project will aim to overcome two
+    major threats in current programmable block-chains, double-spending among participants,
+    and security vulnerabilities in smart contracts. TAIPAN will provide a democratic
+    and leaderless consensus algorithm that will avoid double-spending, and a new
+    bug-checking framework for smart contracts that finds anomalies before smart contracts
+    are admitted to the block-chain.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 367666.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA2140-V1
+  ga_id: GA2140
+  publish_date: '2019-05-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2140-V2
+  ga_id: GA2140
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2140-V3
+  ga_id: GA2140
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA95490
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 82260.0
+  variation_value: 43872.0
+  recipient_name: Surrey Hills Day Care Centre Pty Ltd
+  recipient_abn: '25154683164'
+  recipient_suburb: Surrey Hills
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3127
+  total_value: 126132.0
+revisions:
+- ga_version_id: GA95490-V1
+  ga_id: GA95490
+  publish_date: '2020-09-01'
+  value: 10968.0
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA95490-V2
+  ga_id: GA95490
+  publish_date: '2020-09-07'
+  value: 54840.0
+  reason: Additional support payment eligibility
+- ga_version_id: GA95490-V3
+  ga_id: GA95490
+  publish_date: '2020-09-29'
+  value: 10968.0
+  reason: Two Week Extension Victoria
+- ga_version_id: GA95490-V4
+  ga_id: GA95490
+  publish_date: '2021-10-06'
+  value: -32904.0
+  reason: Change in Service Eligibility

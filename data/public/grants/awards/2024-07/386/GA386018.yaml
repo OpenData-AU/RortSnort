@@ -1,0 +1,33 @@
+award:
+  ga_id: GA386018
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-05-15'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2025-07-31'
+  value: 292818.38
+  variation_value: 142463.27
+  recipient_name: Community Transport Services Tasmania Ltd
+  recipient_abn: '90508966947'
+  recipient_suburb: GLENORCHY
+  recipient_postcode: '7010'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 435281.65
+revisions:
+- ga_version_id: GA386018-V1
+  ga_id: GA386018
+  publish_date: '2024-12-05'
+  value: 142463.27
+  reason: Increase in funding

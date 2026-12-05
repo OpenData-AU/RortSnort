@@ -1,0 +1,31 @@
+award:
+  ga_id: GA40040
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre-based Respite / Respite Homes
+  sub_program: Centre-based Respite / Respite Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Respite care provided in a home-like environment in the community. This
+    service type is for overnight respite stays.
+  approval_date: '2019-03-14'
+  publish_date: '2019-04-16'
+  start_date: '2019-04-04'
+  end_date: '2020-06-30'
+  value: 9846.57
+  variation_value: null
+  recipient_name: 121 Care Inc
+  recipient_abn: '88788489515'
+  recipient_suburb: MAROOCHYDORE
+  recipient_postcode: '4558'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA40040-V1
+  ga_id: GA40040
+  publish_date: '2019-06-25'
+  value: null
+  reason: Change to Start Date

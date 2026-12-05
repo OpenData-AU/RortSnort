@@ -1,0 +1,30 @@
+award:
+  ga_id: GA391136
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Sexual and Reproductive Health
+  sub_program: Sexual and Reproductive Health
+  category: Reproductive Health
+  go_id: GO6953
+  selection_process: Closed Non-Competitive
+  purpose: Sexual and Reproductive Health
+  approval_date: '2024-06-28'
+  publish_date: '2024-08-22'
+  start_date: '2024-08-14'
+  end_date: '2026-12-31'
+  value: 922000.0
+  variation_value: 561000.0
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1483000.0
+revisions:
+- ga_version_id: GA391136-V1
+  ga_id: GA391136
+  publish_date: '2026-08-11'
+  value: 561000.0
+  reason: Change to End Date

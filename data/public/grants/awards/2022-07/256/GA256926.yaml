@@ -1,0 +1,37 @@
+award:
+  ga_id: GA256926
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: National Taxonomy Research Grants Program
+  sub_program: National Taxonomy Research Grants Program
+  category: Natural Resources - Conservation and Protection
+  go_id: GO5148
+  selection_process: Targeted or Restricted Competitive
+  purpose: Grants are awarded for research projects where the primary aim is to undertake
+    taxonomic research on the Australian biota or to develop products that aid in
+    the dissemination of taxonomic information.
+  approval_date: '2022-03-28'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2024-06-30'
+  value: 22000.0
+  variation_value: null
+  recipient_name: James Cook University
+  recipient_abn: '46253211955'
+  recipient_suburb: DOUGLAS
+  recipient_postcode: '4814'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA256926-V1
+  ga_id: GA256926
+  publish_date: '2023-11-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256926-V2
+  ga_id: GA256926
+  publish_date: '2025-03-21'
+  value: null
+  reason: Change to End Date

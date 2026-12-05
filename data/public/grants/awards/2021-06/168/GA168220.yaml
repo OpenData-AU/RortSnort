@@ -1,0 +1,35 @@
+award:
+  ga_id: GA168220
+  uuid: null
+  agency: Department of Social Services
+  program: Disability Royal Commission Advocacy Support
+  sub_program: Disability Royal Commission Advocacy Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Disability Royal Commission Advocacy Support
+  approval_date: '2021-04-06'
+  publish_date: '2021-06-01'
+  start_date: '2021-06-01'
+  end_date: '2022-06-30'
+  value: 85250.0
+  variation_value: 121000.0
+  recipient_name: LGBTIQPlus Health Australia
+  recipient_abn: '45138151569'
+  recipient_suburb: PYRMONT
+  recipient_postcode: '2009'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 206250.0
+revisions:
+- ga_version_id: GA168220-V1
+  ga_id: GA168220
+  publish_date: '2022-03-10'
+  value: 121000.0
+  reason: Increase in funding
+- ga_version_id: GA168220-V2
+  ga_id: GA168220
+  publish_date: '2022-03-18'
+  value: null
+  reason: Change to End Date

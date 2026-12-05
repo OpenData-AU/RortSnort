@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486700
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised support services CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-07-31'
+  value: 123079.5
+  variation_value: 2583.04
+  recipient_name: Migrant Resource Centre, North West Region Inc.
+  recipient_abn: '94440426277'
+  recipient_suburb: ST ALBANS
+  recipient_postcode: '3021'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 125662.54
+revisions:
+- ga_version_id: GA486700-V1
+  ga_id: GA486700
+  publish_date: '2026-01-29'
+  value: 2583.04
+  reason: Increase in funding

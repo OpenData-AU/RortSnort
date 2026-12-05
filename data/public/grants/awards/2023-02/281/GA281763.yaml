@@ -1,0 +1,44 @@
+award:
+  ga_id: GA281763
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: A Novel Approach to Semi-Supervised Statistical Machine Learning
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: Recent successes in the construction of classifiers for making diagnoses
+    and predictions are due in part to their using much data labelled with respect
+    to their class of origin. But typically there are little labelled data but plentiful
+    unlabelled data. The goal of semi-supervised learning (SSL) is to leverage large
+    amounts of unlabelled data to improve the performance using only small labelled
+    datasets and so SSL is of paramount importance to applications where it is expensive
+    or impractical to obtain much labelled data. The project is to develop a novel
+    SSL approach that adopts a missingness mechanism for the missing labels to build
+    a classifier that not only improves accuracy but it can be greater than if the
+    missing labels were known.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 410000.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA281763-V1
+  ga_id: GA281763
+  publish_date: '2023-03-29'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281763-V2
+  ga_id: GA281763
+  publish_date: '2026-06-23'
+  value: null
+  reason: Variation to Grant

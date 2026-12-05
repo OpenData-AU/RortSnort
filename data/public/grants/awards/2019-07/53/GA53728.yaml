@@ -1,0 +1,49 @@
+award:
+  ga_id: GA53728
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 186015.06
+  variation_value: 389322.8
+  recipient_name: Ballan & District Soldiers' Memorial Bush Nursing Hospital and Hostel
+    Inc.
+  recipient_abn: '99202481137'
+  recipient_suburb: BALLAN
+  recipient_postcode: '3342'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 575337.86
+revisions:
+- ga_version_id: GA53728-V1
+  ga_id: GA53728
+  publish_date: '2019-11-18'
+  value: 2790.23
+  reason: Increase in funding
+- ga_version_id: GA53728-V2
+  ga_id: GA53728
+  publish_date: '2020-05-07'
+  value: 386532.57
+  reason: Increase in funding
+- ga_version_id: GA53728-V3
+  ga_id: GA53728
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53728-V4
+  ga_id: GA53728
+  publish_date: '2021-12-02'
+  value: null
+  reason: Decrease in funding

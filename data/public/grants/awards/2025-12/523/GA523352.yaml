@@ -1,0 +1,39 @@
+award:
+  ga_id: GA523352
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Towards Unified Learning Framework for Graph Anomaly Detection
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7423
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to build a unified framework to detect anomalies in networked
+    data, such as fraud in financial systems or cyberattacks in computer networks.
+    Existing solutions heavily rely on domain-specific data and costly computations
+    to establish scenario-specific models, significantly limiting their applicability
+    and generalisability in data-scarce, privacy-sensitive, or rapidly evolving scenarios.
+    This project expects to design novel techniques to build a unified framework that
+    can generalise across different application domains, data types, and anomaly types.
+    The framework should benefit domains like finance, cybersecurity, and environmental
+    monitoring, enhancing security and efficiency for governments, businesses, and
+    communities.
+  approval_date: '2025-12-19'
+  publish_date: '2025-12-23'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 496368.0
+  variation_value: null
+  recipient_name: Griffith University
+  recipient_abn: '78106094461'
+  recipient_suburb: SOUTHPORT
+  recipient_postcode: '4215'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4215
+  total_value: null
+revisions:
+- ga_version_id: GA523352-V1
+  ga_id: GA523352
+  publish_date: '2026-06-02'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,56 @@
+award:
+  ga_id: GA405911
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Reform of AH Review and PHN Program
+  sub_program: After Hours Activities from 2023 Reform of After Hours Measure
+  category: Public Health Services
+  go_id: GO6337
+  selection_process: Closed Non-Competitive
+  purpose: After Hours policy review and reform of PHN After Hours Program
+  approval_date: '2015-06-25'
+  publish_date: '2024-11-22'
+  start_date: '2015-06-25'
+  end_date: '2022-06-30'
+  value: 5342519.6
+  variation_value: 17991069.0
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23333588.6
+revisions:
+- ga_version_id: GA405911-V1
+  ga_id: GA405911
+  publish_date: '2024-11-22'
+  value: 2671259.8
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA405911-V2
+  ga_id: GA405911
+  publish_date: '2024-11-22'
+  value: null
+  reason: Variation to extend end dates
+- ga_version_id: GA405911-V3
+  ga_id: GA405911
+  publish_date: '2024-11-22'
+  value: 3122803.2
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA405911-V4
+  ga_id: GA405911
+  publish_date: '2025-07-21'
+  value: 746790.0
+  reason: Variation to add funding
+- ga_version_id: GA405911-V5
+  ga_id: GA405911
+  publish_date: '2025-08-05'
+  value: 9074216.0
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA405911-V6
+  ga_id: GA405911
+  publish_date: '2026-07-23'
+  value: 2376000.0
+  reason: Change to End Date

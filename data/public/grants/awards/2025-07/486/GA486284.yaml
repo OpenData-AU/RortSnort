@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486284
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal preparation
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 15506.02
+  variation_value: 339.91
+  recipient_name: Ozcare
+  recipient_abn: '58072422925'
+  recipient_suburb: KANGAROO POINT
+  recipient_postcode: '4169'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15845.93
+revisions:
+- ga_version_id: GA486284-V1
+  ga_id: GA486284
+  publish_date: '2026-07-09'
+  value: 339.91
+  reason: Increase in funding

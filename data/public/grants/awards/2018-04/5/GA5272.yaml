@@ -1,0 +1,40 @@
+award:
+  ga_id: GA5272
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual?s own home.
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-13'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 54425.97
+  variation_value: 40911.719999999994
+  recipient_name: Victorian Person Centred Services Inc
+  recipient_abn: '64762103425'
+  recipient_suburb: CARNEGIE
+  recipient_postcode: '3163'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 95337.69
+revisions:
+- ga_version_id: GA5272-V1
+  ga_id: GA5272
+  publish_date: '2019-03-29'
+  value: 80045.87
+  reason: Increase in funding
+- ga_version_id: GA5272-V2
+  ga_id: GA5272
+  publish_date: '2020-08-26'
+  value: -39134.15
+  reason: Decrease in funding
+- ga_version_id: GA5272-V3
+  ga_id: GA5272
+  publish_date: '2020-10-28'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA257086
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Quality Use of Pathology
+  sub_program: Quality Use of Pathology
+  category: Medical Research
+  go_id: GO5049
+  selection_process: Open Competitive
+  purpose: Pathology Reform Implementation
+  approval_date: '2022-03-19'
+  publish_date: '2022-07-05'
+  start_date: '2022-06-30'
+  end_date: '2023-04-01'
+  value: 30060.8
+  variation_value: null
+  recipient_name: Victorian Cytology Service Limited
+  recipient_abn: '35430554780'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA257086-V1
+  ga_id: GA257086
+  publish_date: '2022-10-10'
+  value: null
+  reason: Change to End Date

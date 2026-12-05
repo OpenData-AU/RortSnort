@@ -1,0 +1,37 @@
+award:
+  ga_id: GA315786
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Perinatal Mental Health and Wellbeing
+  sub_program: Perinatal Mental Health and Wellbeing
+  category: Mental Health
+  go_id: GO6103
+  selection_process: Closed Non-Competitive
+  purpose: The Australian Government supports specialist organisations to provide
+    telephone-based peer support for women experiencing post or antenatal depression,
+    or grief following the loss of a baby.
+  approval_date: '2023-04-26'
+  publish_date: '2023-06-26'
+  start_date: '2023-06-16'
+  end_date: '2026-06-30'
+  value: 17435000.0
+  variation_value: 29950172.46
+  recipient_name: Gidget Foundation Australia
+  recipient_abn: '52160202960'
+  recipient_suburb: NORTH SYDNEY
+  recipient_postcode: '2060'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 47385172.46
+revisions:
+- ga_version_id: GA315786-V1
+  ga_id: GA315786
+  publish_date: '2024-05-23'
+  value: 635172.46
+  reason: Increase in funding
+- ga_version_id: GA315786-V2
+  ga_id: GA315786
+  publish_date: '2026-06-25'
+  value: 29315000.0
+  reason: Change to End Date

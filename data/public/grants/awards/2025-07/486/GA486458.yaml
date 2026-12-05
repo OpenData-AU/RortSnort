@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486458
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1302369.05
+  variation_value: 28551.22
+  recipient_name: Suncare Community Services Ltd.
+  recipient_abn: '36301121574'
+  recipient_suburb: MAROOCHYDORE
+  recipient_postcode: '4558'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1330920.27
+revisions:
+- ga_version_id: GA486458-V1
+  ga_id: GA486458
+  publish_date: '2026-02-04'
+  value: 28551.22
+  reason: Increase in funding

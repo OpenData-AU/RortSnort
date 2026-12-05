@@ -1,0 +1,63 @@
+award:
+  ga_id: GA13864
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 217977.34
+  variation_value: 603817.63
+  recipient_name: Corporation of the City of Norwood, Payneham & St Peters
+  recipient_abn: '11390194824'
+  recipient_suburb: NORWOOD
+  recipient_postcode: '5067'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 821794.97
+revisions:
+- ga_version_id: GA13864-V1
+  ga_id: GA13864
+  publish_date: '2019-03-19'
+  value: 3269.66
+  reason: Increase in funding
+- ga_version_id: GA13864-V2
+  ga_id: GA13864
+  publish_date: '2020-08-26'
+  value: 231530.97
+  reason: Change to End Date
+- ga_version_id: GA13864-V3
+  ga_id: GA13864
+  publish_date: '2022-04-12'
+  value: 117643.1
+  reason: Increase in funding
+- ga_version_id: GA13864-V4
+  ga_id: GA13864
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13864-V5
+  ga_id: GA13864
+  publish_date: '2023-04-05'
+  value: 123525.26
+  reason: Increase in funding
+- ga_version_id: GA13864-V6
+  ga_id: GA13864
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13864-V7
+  ga_id: GA13864
+  publish_date: '2024-05-31'
+  value: 127848.64
+  reason: Change to End Date

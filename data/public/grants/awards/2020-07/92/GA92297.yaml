@@ -1,0 +1,35 @@
+award:
+  ga_id: GA92297
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 33120.0
+  variation_value: 18640.0
+  recipient_name: The Aboriginal Elders and Community Care Services Incorporated
+  recipient_abn: '88772426022'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 51760.0
+revisions:
+- ga_version_id: GA92297-V1
+  ga_id: GA92297
+  publish_date: '2021-02-26'
+  value: 18640.0
+  reason: Increase in funding
+- ga_version_id: GA92297-V2
+  ga_id: GA92297
+  publish_date: '2021-03-11'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA386151
+  uuid: null
+  agency: Department of Social Services
+  program: Community-led Solutions Economic Development
+  sub_program: Community-led Solutions Economic Development
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Community-led Solutions Economic Development
+  approval_date: '2024-05-28'
+  publish_date: '2024-07-02'
+  start_date: '2024-06-28'
+  end_date: '2025-06-30'
+  value: 3597000.0
+  variation_value: 67067.0
+  recipient_name: Wyndham Youth Aboriginal Corporation
+  recipient_abn: '28841615428'
+  recipient_suburb: WYNDHAM
+  recipient_postcode: '6740'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3664067.0
+revisions:
+- ga_version_id: GA386151-V1
+  ga_id: GA386151
+  publish_date: '2024-11-20'
+  value: 67067.0
+  reason: Increase in funding
+- ga_version_id: GA386151-V2
+  ga_id: GA386151
+  publish_date: '2025-04-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA386151-V3
+  ga_id: GA386151
+  publish_date: '2026-07-09'
+  value: null
+  reason: Change to End Date

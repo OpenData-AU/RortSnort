@@ -1,0 +1,35 @@
+award:
+  ga_id: GA205480
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-14'
+  start_date: '2021-12-09'
+  end_date: '2022-12-31'
+  value: 406112.25
+  variation_value: 324775.5
+  recipient_name: LiveBetter Services Limited
+  recipient_abn: '13160259512'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 730887.75
+revisions:
+- ga_version_id: GA205480-V1
+  ga_id: GA205480
+  publish_date: '2022-11-01'
+  value: 324775.5
+  reason: Increase in funding
+- ga_version_id: GA205480-V2
+  ga_id: GA205480
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date

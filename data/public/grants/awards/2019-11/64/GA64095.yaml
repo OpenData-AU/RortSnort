@@ -1,0 +1,51 @@
+award:
+  ga_id: GA64095
+  uuid: null
+  agency: Department of Social Services
+  program: Disability Royal Commission counselling and referral services
+  sub_program: Disability Royal Commission counselling and referral services
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Royal Commission into Violence Abuse Neglect and Exploitation of People
+    with Disability - counselling and referral services
+  approval_date: '2019-10-23'
+  publish_date: '2019-11-29'
+  start_date: '2019-11-15'
+  end_date: '2022-06-30'
+  value: 3075451.5
+  variation_value: 2355391.85
+  recipient_name: Relationships Australia (Victoria) Limited
+  recipient_abn: '51263215677'
+  recipient_suburb: CAMBERWELL
+  recipient_postcode: '3124'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5430843.35
+revisions:
+- ga_version_id: GA64095-V1
+  ga_id: GA64095
+  publish_date: '2022-03-02'
+  value: 2183957.6
+  reason: Increase in funding
+- ga_version_id: GA64095-V2
+  ga_id: GA64095
+  publish_date: '2022-03-21'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA64095-V3
+  ga_id: GA64095
+  publish_date: '2022-04-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA64095-V4
+  ga_id: GA64095
+  publish_date: '2023-02-23'
+  value: 105304.98
+  reason: Increase in funding
+- ga_version_id: GA64095-V5
+  ga_id: GA64095
+  publish_date: '2023-10-17'
+  value: 66129.27
+  reason: Increase in funding

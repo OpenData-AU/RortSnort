@@ -1,0 +1,35 @@
+award:
+  ga_id: GA107565
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Business Improvement Fund
+  sub_program: Business Improvement Fund
+  category: Aged Care
+  go_id: GO3410
+  selection_process: Open Non-competitive
+  purpose: Business Improvement Fund
+  approval_date: '2020-07-08'
+  publish_date: '2020-08-10'
+  start_date: '2020-08-04'
+  end_date: '2020-10-30'
+  value: 168410.53
+  variation_value: 41843.91
+  recipient_name: Quirindi Care Services Limited
+  recipient_abn: '95088480175'
+  recipient_suburb: QUIRINDI
+  recipient_postcode: '2343'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 210254.44
+revisions:
+- ga_version_id: GA107565-V1
+  ga_id: GA107565
+  publish_date: '2020-12-17'
+  value: 41843.91
+  reason: Increase in funding
+- ga_version_id: GA107565-V2
+  ga_id: GA107565
+  publish_date: '2021-02-01'
+  value: null
+  reason: Change to End Date

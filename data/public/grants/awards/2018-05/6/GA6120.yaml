@@ -1,0 +1,57 @@
+award:
+  ga_id: GA6120
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-03-01'
+  publish_date: '2018-05-07'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 1084372.0
+  variation_value: 1380364.0
+  recipient_name: St John of God Outreach Services
+  recipient_abn: '36064831965'
+  recipient_suburb: GREENSBOROUGH
+  recipient_postcode: '3088'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2464736.0
+revisions:
+- ga_version_id: GA6120-V1
+  ga_id: GA6120
+  publish_date: '2019-03-19'
+  value: 893540.29
+  reason: Increase in funding
+- ga_version_id: GA6120-V2
+  ga_id: GA6120
+  publish_date: '2019-03-29'
+  value: -133409.55
+  reason: Decrease in funding
+- ga_version_id: GA6120-V3
+  ga_id: GA6120
+  publish_date: '2020-08-26'
+  value: 654969.41
+  reason: Change to End Date
+- ga_version_id: GA6120-V4
+  ga_id: GA6120
+  publish_date: '2020-12-21'
+  value: -21008.06
+  reason: Decrease in funding
+- ga_version_id: GA6120-V5
+  ga_id: GA6120
+  publish_date: '2021-02-22'
+  value: -5184.34
+  reason: Decrease in funding
+- ga_version_id: GA6120-V6
+  ga_id: GA6120
+  publish_date: '2021-03-19'
+  value: -8543.75
+  reason: Decrease in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA276806
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Residential AC - AN-ACC Transition Fund
+  sub_program: Residential AC Services and Sustainability Final Agreement for AN ACC
+    Transition Fund
+  category: Aged Care
+  go_id: GO5670
+  selection_process: Demand Driven
+  purpose: Residential AC Services and Sustainability Final Agreement for AN ACC Transition
+    Fund
+  approval_date: '2022-11-02'
+  publish_date: '2022-12-21'
+  start_date: '2022-12-12'
+  end_date: '2024-09-30'
+  value: 100185.0
+  variation_value: -82834.18999999999
+  recipient_name: The Trustees of the Roman Catholic Church for the Diocese of Lismore
+  recipient_abn: '72863788198'
+  recipient_suburb: BALLINA
+  recipient_postcode: '2478'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17350.810000000012
+revisions:
+- ga_version_id: GA276806-V1
+  ga_id: GA276806
+  publish_date: '2023-06-30'
+  value: 3841.74
+  reason: Increase in funding
+- ga_version_id: GA276806-V2
+  ga_id: GA276806
+  publish_date: '2025-01-28'
+  value: -86675.93
+  reason: Decrease in funding

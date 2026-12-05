@@ -1,0 +1,32 @@
+award:
+  ga_id: GA11022
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2023-06-30'
+  value: 519750.0
+  variation_value: 92400.0
+  recipient_name: Gayndah Early Learning Centre
+  recipient_abn: '27286729427'
+  recipient_suburb: GAYNDAH
+  recipient_postcode: '4625'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 612150.0
+revisions:
+- ga_version_id: GA11022-V1
+  ga_id: GA11022
+  publish_date: '2023-08-28'
+  value: 92400.0
+  reason: Change to End Date

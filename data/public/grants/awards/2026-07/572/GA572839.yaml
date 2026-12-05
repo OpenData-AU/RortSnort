@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572839
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 329977.43
+  variation_value: -309353.84
+  recipient_name: Providing All Living Supports (PALS) Inc.
+  recipient_abn: '38788328554'
+  recipient_suburb: YARRAWONGA
+  recipient_postcode: '3730'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 20623.589999999967
+revisions:
+- ga_version_id: GA572839-V1
+  ga_id: GA572839
+  publish_date: '2026-09-17'
+  value: -309353.84
+  reason: Decrease in funding

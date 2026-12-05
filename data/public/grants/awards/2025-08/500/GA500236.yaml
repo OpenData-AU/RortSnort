@@ -1,0 +1,35 @@
+award:
+  ga_id: GA500236
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Emerging Child and Maternal Priorities
+  sub_program: Emerging Child and Maternal Priorities
+  category: Indigenous Health
+  go_id: GO6747
+  selection_process: Closed Non-Competitive
+  purpose: Emerging Child and Maternal Priorities
+  approval_date: '2025-06-12'
+  publish_date: '2025-08-26'
+  start_date: '2025-08-11'
+  end_date: '2026-06-30'
+  value: 551770.21
+  variation_value: 188705.41000000003
+  recipient_name: The Family Planning Association of Western Australia (Inc.)
+  recipient_abn: '15275099026'
+  recipient_suburb: NORTHBRIDGE
+  recipient_postcode: '6003'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 740475.62
+revisions:
+- ga_version_id: GA500236-V1
+  ga_id: GA500236
+  publish_date: '2026-08-11'
+  value: 754821.64
+  reason: Change to End Date
+- ga_version_id: GA500236-V2
+  ga_id: GA500236
+  publish_date: '2026-09-17'
+  value: -566116.23
+  reason: Decrease in funding

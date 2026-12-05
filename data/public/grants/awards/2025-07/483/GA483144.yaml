@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483144
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 963814.28
+  variation_value: 34931.09
+  recipient_name: City of Salisbury
+  recipient_abn: '82615416895'
+  recipient_suburb: SALISBURY
+  recipient_postcode: '5108'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 998745.37
+revisions:
+- ga_version_id: GA483144-V1
+  ga_id: GA483144
+  publish_date: '2026-01-28'
+  value: 21129.25
+  reason: Increase in funding
+- ga_version_id: GA483144-V2
+  ga_id: GA483144
+  publish_date: '2026-11-27'
+  value: 13801.84
+  reason: Increase in funding

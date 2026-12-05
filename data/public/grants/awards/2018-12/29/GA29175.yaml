@@ -1,0 +1,59 @@
+award:
+  ga_id: GA29175
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Approximate structures for efficient processing of data streams
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to increase the volume of streamed data that can be handled
+    on a low-powered device with limited memory. In finance, health, and transport,
+    data arrives at enormous rates, and data-driven decisions must be made quickly.
+    Likewise, to keep Australia secure, national agencies monitor and gather vast
+    data sets. Increasingly, devices and monitors that have limited resources are
+    making these decisions and they require computational techniques that run extremely
+    efficiently. The project expects to develop and improve approximate data structures
+    that operate in tight resource bounds. Anticipated outcomes are improved event
+    recognition and dramatic speedup in analysis of streams in areas such as finance,
+    health, transport, and urban data.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 395000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA29175-V1
+  ga_id: GA29175
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29175-V2
+  ga_id: GA29175
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29175-V3
+  ga_id: GA29175
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29175-V4
+  ga_id: GA29175
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29175-V5
+  ga_id: GA29175
+  publish_date: '2024-05-22'
+  value: null
+  reason: Variation to Grant

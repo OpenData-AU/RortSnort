@@ -1,0 +1,35 @@
+award:
+  ga_id: GA142736
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-11-27'
+  publish_date: '2020-12-16'
+  start_date: '2020-12-15'
+  end_date: '2021-02-26'
+  value: 1600.0
+  variation_value: 800.0
+  recipient_name: Bharti Sakarlal Hunt
+  recipient_abn: '71680577598'
+  recipient_suburb: REEDY CREEK
+  recipient_postcode: '4227'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2400.0
+revisions:
+- ga_version_id: GA142736-V1
+  ga_id: GA142736
+  publish_date: '2021-02-11'
+  value: 800.0
+  reason: Increase in funding
+- ga_version_id: GA142736-V2
+  ga_id: GA142736
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date

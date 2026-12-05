@@ -1,0 +1,50 @@
+award:
+  ga_id: GA60205
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-09-09'
+  publish_date: '2019-11-01'
+  start_date: '2019-10-29'
+  end_date: '2020-06-30'
+  value: 565400.0
+  variation_value: 286940.5
+  recipient_name: Anglican Community Services
+  recipient_abn: '39922848563'
+  recipient_suburb: BAULKHAM HILLS
+  recipient_postcode: '2153'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 852340.5
+revisions:
+- ga_version_id: GA60205-V1
+  ga_id: GA60205
+  publish_date: '2020-03-19'
+  value: 1157517.98
+  reason: Increase in funding
+- ga_version_id: GA60205-V2
+  ga_id: GA60205
+  publish_date: '2020-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA60205-V3
+  ga_id: GA60205
+  publish_date: '2020-11-09'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA60205-V4
+  ga_id: GA60205
+  publish_date: '2020-11-12'
+  value: -870578.58
+  reason: Decrease in funding
+- ga_version_id: GA60205-V5
+  ga_id: GA60205
+  publish_date: '2020-12-09'
+  value: null
+  reason: Change to End Date

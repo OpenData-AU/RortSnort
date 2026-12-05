@@ -1,0 +1,45 @@
+award:
+  ga_id: GA79491
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Family Violence Training and Pilot
+  sub_program: Family Violence Training and Pilot
+  category: Public Health Services
+  go_id: GO3420
+  selection_process: Targeted or Restricted Competitive
+  purpose: Health Information Access & Counsel
+  approval_date: '2020-03-13'
+  publish_date: '2020-05-25'
+  start_date: '2020-05-20'
+  end_date: '2022-06-30'
+  value: 1602040.0
+  variation_value: 1848000.0
+  recipient_name: HNECC Limited
+  recipient_abn: '51604341362'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3450040.0
+revisions:
+- ga_version_id: GA79491-V1
+  ga_id: GA79491
+  publish_date: '2022-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA79491-V2
+  ga_id: GA79491
+  publish_date: '2022-11-09'
+  value: 1848000.0
+  reason: Increase in funding
+- ga_version_id: GA79491-V3
+  ga_id: GA79491
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA79491-V4
+  ga_id: GA79491
+  publish_date: '2025-07-08'
+  value: null
+  reason: Change to End Date

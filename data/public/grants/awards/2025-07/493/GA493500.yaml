@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493500
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied health and therapy services CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 126413.2
+  variation_value: 1769.79
+  recipient_name: Rural Northwest Health
+  recipient_abn: '23976871636'
+  recipient_suburb: WARRACKNABEAL
+  recipient_postcode: '3393'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 128182.98999999999
+revisions:
+- ga_version_id: GA493500-V1
+  ga_id: GA493500
+  publish_date: '2026-11-26'
+  value: 1769.79
+  reason: Increase in funding

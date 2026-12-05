@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109670
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 317840.0
+  variation_value: 183960.0
+  recipient_name: Swancare Group Inc.
+  recipient_abn: '20680689922'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 501800.0
+revisions:
+- ga_version_id: GA109670-V1
+  ga_id: GA109670
+  publish_date: '2020-09-16'
+  value: 2480.0
+  reason: Increase in funding
+- ga_version_id: GA109670-V2
+  ga_id: GA109670
+  publish_date: '2021-02-26'
+  value: 181480.0
+  reason: Increase in funding
+- ga_version_id: GA109670-V3
+  ga_id: GA109670
+  publish_date: '2021-04-01'
+  value: null
+  reason: Change to End Date

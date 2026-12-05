@@ -1,0 +1,33 @@
+award:
+  ga_id: GA386074
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Comprehensive Primary Health Care
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: GO6742
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2024-05-10'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2028-06-30'
+  value: 1792317.16
+  variation_value: 3665781.71
+  recipient_name: Oak Valley (Maralinga) Aboriginal Corporation
+  recipient_abn: '19598209330'
+  recipient_suburb: CEDUNA
+  recipient_postcode: '5690'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5458098.87
+revisions:
+- ga_version_id: GA386074-V1
+  ga_id: GA386074
+  publish_date: '2026-07-16'
+  value: 3665781.71
+  reason: Change to End Date

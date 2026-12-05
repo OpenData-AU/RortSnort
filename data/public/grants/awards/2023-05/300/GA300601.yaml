@@ -1,0 +1,30 @@
+award:
+  ga_id: GA300601
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Home Care Support for Informal Carers
+  sub_program: Royal Commission Home Care Support for Informal Carers
+  category: Aged Care
+  go_id: GO5835
+  selection_process: Open Competitive
+  purpose: Royal Commission Home Care Support for Informal Carers
+  approval_date: '2023-03-21'
+  publish_date: '2023-05-15'
+  start_date: '2023-05-15'
+  end_date: '2026-06-30'
+  value: 1577811.4
+  variation_value: 13805.85
+  recipient_name: Carers ACT Ltd
+  recipient_abn: '99732929957'
+  recipient_suburb: HOLT
+  recipient_postcode: '2615'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1591617.25
+revisions:
+- ga_version_id: GA300601-V1
+  ga_id: GA300601
+  publish_date: '2024-03-28'
+  value: 13805.85
+  reason: Increase in funding

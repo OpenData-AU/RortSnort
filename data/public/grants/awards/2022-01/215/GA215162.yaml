@@ -1,0 +1,49 @@
+award:
+  ga_id: GA215162
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Ferroelectric bilayer composites with giant electromechanical properties.
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to create a novel bilayer ferroelectric material structure
+    that provides giant electromechanical response at the nano-scale.  Traditional
+    electromechanical devices based on ferroelectric materials including position
+    sensors, mechanical actuators, and ultrasonic transducers rely on bulk form. As
+    technology moves toward integrated functionalities, future electro-mechanical
+    materials need to be scaled down to thin film form. Currently, doing this induces
+    mechanical constraints that dramatically suppress the electromechanical response.
+    Using this approach one layer relieves this mechanical constraint while the other
+    gives a giant electromechanical response,  providing a pathway  for future functional
+    devices.
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 465000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA215162-V1
+  ga_id: GA215162
+  publish_date: '2022-05-24'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215162-V2
+  ga_id: GA215162
+  publish_date: '2025-06-24'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215162-V3
+  ga_id: GA215162
+  publish_date: '2025-11-04'
+  value: null
+  reason: Variation to Grant

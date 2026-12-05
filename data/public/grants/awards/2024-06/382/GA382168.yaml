@@ -1,0 +1,40 @@
+award:
+  ga_id: GA382168
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Medicare Mental Health Centres
+  sub_program: NAB Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: NAB Head to Health Adult Mental Health Centres & Satellites
+  approval_date: '2023-12-22'
+  publish_date: '2024-06-20'
+  start_date: '2024-06-17'
+  end_date: '2026-06-30'
+  value: 3622529.05
+  variation_value: 6830164.91
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: MASCOT
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10452693.96
+revisions:
+- ga_version_id: GA382168-V1
+  ga_id: GA382168
+  publish_date: '2025-01-14'
+  value: 57948.28
+  reason: Increase in funding
+- ga_version_id: GA382168-V2
+  ga_id: GA382168
+  publish_date: '2025-06-18'
+  value: 4338431.92
+  reason: Increase in funding
+- ga_version_id: GA382168-V3
+  ga_id: GA382168
+  publish_date: '2026-07-02'
+  value: 2433784.71
+  reason: Change to End Date

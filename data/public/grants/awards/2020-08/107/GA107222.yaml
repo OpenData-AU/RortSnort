@@ -1,0 +1,31 @@
+award:
+  ga_id: GA107222
+  uuid: null
+  agency: Department of Defence
+  program: Other
+  sub_program: NATO-Ukraine Trust Fund
+  category: Defence
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Through the Global Peace and Security Fund, to support practical cooperation
+    with Ukraine in relation to medical rehabilitation.
+  approval_date: '2015-06-09'
+  publish_date: '2020-08-05'
+  start_date: '2019-12-31'
+  end_date: '2020-06-30'
+  value: 250000.0
+  variation_value: null
+  recipient_name: NATO Ukraine Trust Fund
+  recipient_abn: null
+  recipient_suburb: Brussels
+  recipient_postcode: null
+  recipient_state: OVERSEAS
+  recipient_country: BELGIUM
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA107222-V1
+  ga_id: GA107222
+  publish_date: '2024-09-06'
+  value: null
+  reason: Correct start & end dates

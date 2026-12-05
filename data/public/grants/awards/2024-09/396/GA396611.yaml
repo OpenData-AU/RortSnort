@@ -1,0 +1,39 @@
+award:
+  ga_id: GA396611
+  uuid: null
+  agency: Australian Research Council
+  program: ARC Future Fellowships
+  sub_program: Automating Target-Oriented Data Orchestration at Scale
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6492
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project involves developing an automated, scalable data orchestration
+    system, i.e., a system that discovers, enriches, and filters high-quality data
+    to meet diverse targets in designing data-driven solutions. The system drastically
+    reduces the amount of data required to adequately train a model. Functionality,
+    efficiency, effectiveness, and scalability are the project’s priorities. New knowledge
+    will be generated to automate the entire process of preparing training data, including
+    generating a data pool, assembling datasets, and selecting specific data points
+    to meet performance goals. Eliminating the costs of manually preparing training
+    data will have significant benefits "“ most of all by fostering a modern and resilient
+    data economy.
+  approval_date: '2024-09-06'
+  publish_date: '2024-09-17'
+  start_date: '2024-09-06'
+  end_date: '2028-06-30'
+  value: 1142532.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA396611-V1
+  ga_id: GA396611
+  publish_date: '2024-10-08'
+  value: null
+  reason: Variation to Grant

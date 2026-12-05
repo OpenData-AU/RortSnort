@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572959
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 1898695.66
+  variation_value: 88996.33
+  recipient_name: Hartley Lifecare Inc
+  recipient_abn: '94939893932'
+  recipient_suburb: PEARCE
+  recipient_postcode: '2607'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1987691.99
+revisions:
+- ga_version_id: GA572959-V1
+  ga_id: GA572959
+  publish_date: '2026-09-02'
+  value: 88996.33
+  reason: Increase in funding

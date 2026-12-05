@@ -1,0 +1,42 @@
+award:
+  ga_id: GA255758
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Conditions Prevention and Management
+  sub_program: Chronic Conditions Prevention and Management
+  category: Public Health Services
+  go_id: GO5354
+  selection_process: Closed Non-Competitive
+  purpose: The Public Health and Chronic Disease Grant Program (the Program) provides
+    a flexible funding pool to support activities that address the rising burden of
+    chronic disease and improve public health
+  approval_date: '2022-03-09'
+  publish_date: '2022-06-29'
+  start_date: '2022-06-28'
+  end_date: '2025-02-28'
+  value: 440000.0
+  variation_value: 233750.0
+  recipient_name: Polio Australia Incorporated
+  recipient_abn: '53620396311'
+  recipient_suburb: KEW
+  recipient_postcode: '3101'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 673750.0
+revisions:
+- ga_version_id: GA255758-V1
+  ga_id: GA255758
+  publish_date: '2024-11-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA255758-V2
+  ga_id: GA255758
+  publish_date: '2025-05-01'
+  value: 165000.0
+  reason: Change to End Date
+- ga_version_id: GA255758-V3
+  ga_id: GA255758
+  publish_date: '2026-05-14'
+  value: 68750.0
+  reason: Change to End Date

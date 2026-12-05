@@ -1,0 +1,42 @@
+award:
+  ga_id: GA58025
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Aboriginal and Torres Strait Islander Flexible Aged Care Program
+  sub_program: National Aboriginal and Torres Strait Islander Flexible Aged Care Program
+  category: Indigenous Health
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: The National Aboriginal and Torres Strait Islander Flexible Aged Care Program
+    funds organisations to provide flexible, culturally appropriate aged care to older
+    Aboriginal and Torres Strait Islander people close to their home and/or community.
+  approval_date: '2019-05-21'
+  publish_date: '2019-09-06'
+  start_date: '2019-09-03'
+  end_date: '2023-06-30'
+  value: 3045061.44
+  variation_value: -2019391.54
+  recipient_name: Mampu Maninja-Kurlangu Jarlu Patu-Ku Aboriginal Corporation
+  recipient_abn: '37001779820'
+  recipient_suburb: YUENDUMU
+  recipient_postcode: 0872
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1025669.8999999999
+revisions:
+- ga_version_id: GA58025-V1
+  ga_id: GA58025
+  publish_date: '2020-05-19'
+  value: 74088.2
+  reason: Increase in funding
+- ga_version_id: GA58025-V2
+  ga_id: GA58025
+  publish_date: '2020-09-07'
+  value: -2093479.74
+  reason: Decrease in funding
+- ga_version_id: GA58025-V3
+  ga_id: GA58025
+  publish_date: '2020-10-22'
+  value: null
+  reason: Change to End Date

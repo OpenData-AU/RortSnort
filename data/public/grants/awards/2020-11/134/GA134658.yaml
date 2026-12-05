@@ -1,0 +1,35 @@
+award:
+  ga_id: GA134658
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Wounds Management Pilot
+  sub_program: Wounds Management Pilot
+  category: Public Health Services
+  go_id: GO3766
+  selection_process: One-off/Ad hoc
+  purpose: Wounds Management Pilot
+  approval_date: '2020-10-21'
+  publish_date: '2020-11-04'
+  start_date: '2020-11-02'
+  end_date: '2021-06-30'
+  value: 88000.0
+  variation_value: 44000.0
+  recipient_name: Wounds Australia Limited
+  recipient_abn: '69104482963'
+  recipient_suburb: TURNER
+  recipient_postcode: '2612'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 132000.0
+revisions:
+- ga_version_id: GA134658-V1
+  ga_id: GA134658
+  publish_date: '2021-05-17'
+  value: 44000.0
+  reason: Increase in funding
+- ga_version_id: GA134658-V2
+  ga_id: GA134658
+  publish_date: '2021-05-28'
+  value: null
+  reason: Change to End Date

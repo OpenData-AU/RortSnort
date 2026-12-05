@@ -1,0 +1,31 @@
+award:
+  ga_id: GA176486
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Supporting Younger Veterans
+  sub_program: Supporting Younger Veterans
+  category: Veterans
+  go_id: GO4537
+  selection_process: Targeted or Restricted Competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2021-06-16'
+  publish_date: '2021-07-09'
+  start_date: '2021-07-07'
+  end_date: '2022-06-15'
+  value: 47640.0
+  variation_value: null
+  recipient_name: PTSD Resurrected Inc
+  recipient_abn: '86498503140'
+  recipient_suburb: TALLAI
+  recipient_postcode: '4213'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA176486-V1
+  ga_id: GA176486
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date

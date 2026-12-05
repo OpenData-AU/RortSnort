@@ -1,0 +1,35 @@
+award:
+  ga_id: GA234096
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-02'
+  start_date: '2022-04-28'
+  end_date: '2022-06-30'
+  value: 233860.0
+  variation_value: 14760.0
+  recipient_name: Jewish Care (Victoria) Inc.
+  recipient_abn: '78345431247'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 248620.0
+revisions:
+- ga_version_id: GA234096-V1
+  ga_id: GA234096
+  publish_date: '2022-08-11'
+  value: 14760.0
+  reason: Increase in funding
+- ga_version_id: GA234096-V2
+  ga_id: GA234096
+  publish_date: '2022-09-16'
+  value: null
+  reason: Change to End Date

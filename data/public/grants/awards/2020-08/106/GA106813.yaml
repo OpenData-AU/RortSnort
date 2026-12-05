@@ -1,0 +1,40 @@
+award:
+  ga_id: GA106813
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 9120.0
+  variation_value: 5520.0
+  recipient_name: Bay & Basin Community Resources Limited
+  recipient_abn: '54425754519'
+  recipient_suburb: SANCTUARY POINT
+  recipient_postcode: '2540'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14640.0
+revisions:
+- ga_version_id: GA106813-V1
+  ga_id: GA106813
+  publish_date: '2020-09-16'
+  value: 480.0
+  reason: Increase in funding
+- ga_version_id: GA106813-V2
+  ga_id: GA106813
+  publish_date: '2021-02-11'
+  value: 5040.0
+  reason: Increase in funding
+- ga_version_id: GA106813-V3
+  ga_id: GA106813
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date

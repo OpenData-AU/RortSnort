@@ -1,0 +1,40 @@
+award:
+  ga_id: GA176448
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-09'
+  start_date: '2021-07-08'
+  end_date: '2023-06-30'
+  value: 31777.7
+  variation_value: -7944.43
+  recipient_name: Mallee Accommodation and Support Program Limited
+  recipient_abn: '51726968790'
+  recipient_suburb: MILDURA
+  recipient_postcode: '3500'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23833.27
+revisions:
+- ga_version_id: GA176448-V1
+  ga_id: GA176448
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA176448-V2
+  ga_id: GA176448
+  publish_date: '2022-08-04'
+  value: -7944.43
+  reason: Decrease in funding
+- ga_version_id: GA176448-V3
+  ga_id: GA176448
+  publish_date: '2022-08-11'
+  value: null
+  reason: Change to End Date

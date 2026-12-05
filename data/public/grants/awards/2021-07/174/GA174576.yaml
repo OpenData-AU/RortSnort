@@ -1,0 +1,53 @@
+award:
+  ga_id: GA174576
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Food Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-08'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2022-06-30'
+  value: 38499.58
+  variation_value: 122575.03
+  recipient_name: Annecto Inc.
+  recipient_abn: '69045491808'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 161074.61
+revisions:
+- ga_version_id: GA174576-V1
+  ga_id: GA174576
+  publish_date: '2022-03-15'
+  value: 39077.07
+  reason: Increase in funding
+- ga_version_id: GA174576-V2
+  ga_id: GA174576
+  publish_date: '2022-05-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174576-V3
+  ga_id: GA174576
+  publish_date: '2023-05-16'
+  value: 41030.94
+  reason: Increase in funding
+- ga_version_id: GA174576-V4
+  ga_id: GA174576
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174576-V5
+  ga_id: GA174576
+  publish_date: '2024-09-15'
+  value: 42467.02
+  reason: Change to End Date

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA13030
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 369056.4
+  variation_value: 8345.28
+  recipient_name: Southside Care Department of Champion Lakes Christian Church Inc.
+  recipient_abn: '35931434086'
+  recipient_suburb: KELMSCOTT
+  recipient_postcode: '6111'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 377401.68000000005
+revisions:
+- ga_version_id: GA13030-V1
+  ga_id: GA13030
+  publish_date: '2019-05-13'
+  value: 5535.84
+  reason: Increase in funding
+- ga_version_id: GA13030-V2
+  ga_id: GA13030
+  publish_date: '2020-08-26'
+  value: 2809.44
+  reason: Increase in funding

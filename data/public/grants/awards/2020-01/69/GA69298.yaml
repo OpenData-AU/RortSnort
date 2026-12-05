@@ -1,0 +1,32 @@
+award:
+  ga_id: GA69298
+  uuid: null
+  agency: Department of Social Services
+  program: National Carer Gateway
+  sub_program: National Carer Gateway
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Programme provides support and community-based initiatives for people
+    with a disability or mental illness and for carers so they can develop capabilities
+    and actively participate in community and economic life.
+  approval_date: '2019-10-22'
+  publish_date: '2020-01-15'
+  start_date: '2020-01-09'
+  end_date: '2020-06-30'
+  value: 275000.0
+  variation_value: null
+  recipient_name: Carers Australia Limited
+  recipient_abn: '12231938308'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA69298-V1
+  ga_id: GA69298
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

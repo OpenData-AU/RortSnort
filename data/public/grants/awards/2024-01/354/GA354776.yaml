@@ -1,0 +1,50 @@
+award:
+  ga_id: GA354776
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-06'
+  publish_date: '2024-01-30'
+  start_date: '2024-01-23'
+  end_date: '2026-06-30'
+  value: 6958805.36
+  variation_value: -450867.66
+  recipient_name: Nexus Inc
+  recipient_abn: '71925635744'
+  recipient_suburb: DOWSING POINT
+  recipient_postcode: '7010'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6507937.7
+revisions:
+- ga_version_id: GA354776-V1
+  ga_id: GA354776
+  publish_date: '2024-08-20'
+  value: 121489.37
+  reason: Increase in funding
+- ga_version_id: GA354776-V2
+  ga_id: GA354776
+  publish_date: '2024-12-19'
+  value: -27623.06
+  reason: Decrease in funding
+- ga_version_id: GA354776-V3
+  ga_id: GA354776
+  publish_date: '2025-03-10'
+  value: -559783.95
+  reason: Decrease in funding
+- ga_version_id: GA354776-V4
+  ga_id: GA354776
+  publish_date: '2025-10-02'
+  value: 74286.48
+  reason: Increase in funding
+- ga_version_id: GA354776-V5
+  ga_id: GA354776
+  publish_date: '2025-12-18'
+  value: -59236.5
+  reason: Decrease in funding

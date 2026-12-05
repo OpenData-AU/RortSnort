@@ -1,0 +1,38 @@
+award:
+  ga_id: GA320157
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medical Research Future Fund
+  sub_program: Tissue Repository of Airway Cancers for Knowledge Expansion of Resistance
+  category: Medical Research
+  go_id: GO5456
+  selection_process: Open Competitive
+  purpose: Metastatic lung cancer is the leading cause of cancer death in Australia.
+    Research to improve outcomes is hindered by access to appropriate tissue, representing
+    an area of unmet need. This project will establish a bio and data bank including,
+    minimally invasive endobronchial ultrasound tumour samples, liquid biopsies, and
+    bronchoalveolar lavage fluid collected over a patients cancer journey. By applying
+    innovative multiomic approaches, the project will discover novel drivers of immunotherapy
+    resistance. To improve health outcomes, all samples and data will be available
+    for further research, establishing a large clinically matched multiomics dataset
+    to inform future clinical trials and integrate with therapeutic data platforms.
+  approval_date: '2023-03-27'
+  publish_date: '2023-07-05'
+  start_date: '2023-06-21'
+  end_date: '2026-12-06'
+  value: 2929496.0
+  variation_value: null
+  recipient_name: LA TROBE UNIVERSITY
+  recipient_abn: '64804735113'
+  recipient_suburb: BUNDOORA
+  recipient_postcode: '3083'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3084
+  total_value: null
+revisions:
+- ga_version_id: GA320157-V1
+  ga_id: GA320157
+  publish_date: '2026-05-08'
+  value: null
+  reason: Extending end date

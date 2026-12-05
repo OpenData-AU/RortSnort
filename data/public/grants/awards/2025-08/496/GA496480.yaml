@@ -1,0 +1,31 @@
+award:
+  ga_id: GA496480
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-08-04'
+  publish_date: '2025-08-11'
+  start_date: '2025-08-11'
+  end_date: '2026-11-30'
+  value: 603880.05
+  variation_value: 96000.0
+  recipient_name: Wise Kids ELC
+  recipient_abn: '63631129363'
+  recipient_suburb: Warragul
+  recipient_postcode: '3820'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 699880.05
+revisions:
+- ga_version_id: GA496480-V1
+  ga_id: GA496480
+  publish_date: '2026-09-22'
+  value: 96000.0
+  reason: Updates to Maximum Cap values

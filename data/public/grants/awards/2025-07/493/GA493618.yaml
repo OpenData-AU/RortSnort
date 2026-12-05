@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493618
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-03'
+  end_date: '2027-07-31'
+  value: 57414.46
+  variation_value: 1258.67
+  recipient_name: Armidale Regional Council
+  recipient_abn: '39642954203'
+  recipient_suburb: ARMIDALE
+  recipient_postcode: '2350'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 58673.13
+revisions:
+- ga_version_id: GA493618-V1
+  ga_id: GA493618
+  publish_date: '2026-01-29'
+  value: 1258.67
+  reason: Increase in funding

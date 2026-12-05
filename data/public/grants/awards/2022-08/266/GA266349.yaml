@@ -1,0 +1,40 @@
+award:
+  ga_id: GA266349
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Aged Care Struct Adjustment Strategy
+  sub_program: Royal Commission - Aged Care Structural Adjustment Strategy
+  category: Aged Care
+  go_id: GO5325
+  selection_process: Open Competitive
+  purpose: Royal Commission Response
+  approval_date: '2022-07-14'
+  publish_date: '2022-08-31'
+  start_date: '2022-08-31'
+  end_date: '2023-06-30'
+  value: 396323.4
+  variation_value: null
+  recipient_name: Moulamein Retirement Village Inc
+  recipient_abn: '63848623948'
+  recipient_suburb: MOULAMEIN
+  recipient_postcode: '2733'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA266349-V1
+  ga_id: GA266349
+  publish_date: '2023-06-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA266349-V2
+  ga_id: GA266349
+  publish_date: '2023-10-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA266349-V3
+  ga_id: GA266349
+  publish_date: '2024-03-28'
+  value: null
+  reason: Change to End Date

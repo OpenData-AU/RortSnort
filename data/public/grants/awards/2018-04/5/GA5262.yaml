@@ -1,0 +1,32 @@
+award:
+  ga_id: GA5262
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Therapy Support for Individuals
+  sub_program: Therapy Support for Individuals
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are specialised, therapeutic care services including occupational
+    therapy, physiotherapy and speech therapy that are intended to improve, maintain
+    or slow deterioration of a person�s functional abilities.
+  approval_date: '2018-02-09'
+  publish_date: '2018-04-13'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 5161.2
+  variation_value: 8612.19
+  recipient_name: Henry Mark Rischbieth
+  recipient_abn: '75750169409'
+  recipient_suburb: ECHUNGA
+  recipient_postcode: '5153'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13773.39
+revisions:
+- ga_version_id: GA5262-V1
+  ga_id: GA5262
+  publish_date: '2020-08-26'
+  value: 8612.19
+  reason: Change to End Date

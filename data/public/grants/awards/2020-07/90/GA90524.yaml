@@ -1,0 +1,30 @@
+award:
+  ga_id: GA90524
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Disease Programs
+  sub_program: Chronic Disease Programs
+  category: Indigenous Health
+  go_id: GO3240
+  selection_process: Targeted or Restricted Competitive
+  purpose: Chronic Disease Programs
+  approval_date: '2020-03-05'
+  publish_date: '2020-07-03'
+  start_date: '2020-07-01'
+  end_date: '2023-06-30'
+  value: 1650000.0
+  variation_value: null
+  recipient_name: One Disease Limited
+  recipient_abn: '57162909284'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90524-V1
+  ga_id: GA90524
+  publish_date: '2021-07-02'
+  value: null
+  reason: Change to End Date

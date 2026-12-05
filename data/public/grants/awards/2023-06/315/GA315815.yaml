@@ -1,0 +1,37 @@
+award:
+  ga_id: GA315815
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Residential AC - AN-ACC Transition Fund
+  sub_program: Residential AC Services and Sustainability Final Agreement for AN ACC
+    Transition Fund
+  category: Aged Care
+  go_id: GO5670
+  selection_process: Demand Driven
+  purpose: Residential AC Services and Sustainability Final Agreement for AN ACC Transition
+    Fund
+  approval_date: '2023-04-04'
+  publish_date: '2023-06-26'
+  start_date: '2023-06-21'
+  end_date: '2024-09-28'
+  value: 166000.0
+  variation_value: 8780.0
+  recipient_name: Wickro Pty. Limited
+  recipient_abn: null
+  recipient_suburb: OCEAN GROVE
+  recipient_postcode: '3226'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 174780.0
+revisions:
+- ga_version_id: GA315815-V1
+  ga_id: GA315815
+  publish_date: '2023-10-20'
+  value: 8780.0
+  reason: Increase in funding
+- ga_version_id: GA315815-V2
+  ga_id: GA315815
+  publish_date: '2023-12-04'
+  value: null
+  reason: Change to End Date

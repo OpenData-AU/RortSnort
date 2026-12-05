@@ -1,0 +1,65 @@
+award:
+  ga_id: GA28471
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Innovations in sparse optimisation: big data nonsmooth optimisation'
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to produce innovative optimisation methods capable of
+    solving a wide range of practical problems that are currently too complex to be
+    solved. Optimisation involving huge data sets is ubiquitous. Sparse optimisation
+    has emerged as a challenging frontier of modern optimisation because it effectively
+    computes an optimal solution with desired low complexity structure so that a resulting
+    solution can be efficiently stored, implemented and utilised, and is robust to
+    the data inexactness. This project aims at developing innovative mathematical
+    techniques and efficient numerical schemes for solving sparse optimisation problems.
+    The intended outcomes will have significant impact on many areas of science, medicine
+    and engineering, where sparse optimisation is used, including cancer radiotherapy
+    optimal planning.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 330000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA28471-V1
+  ga_id: GA28471
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28471-V2
+  ga_id: GA28471
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28471-V3
+  ga_id: GA28471
+  publish_date: '2022-05-10'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28471-V4
+  ga_id: GA28471
+  publish_date: '2023-03-29'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28471-V5
+  ga_id: GA28471
+  publish_date: '2024-03-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA28471-V6
+  ga_id: GA28471
+  publish_date: '2025-07-29'
+  value: null
+  reason: Variation to Grant

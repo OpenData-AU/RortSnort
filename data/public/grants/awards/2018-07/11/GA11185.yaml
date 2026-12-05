@@ -1,0 +1,38 @@
+award:
+  ga_id: GA11185
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 110752.49
+  variation_value: -69220.31
+  recipient_name: Multi Purpose Allira Gathering Assoc Incorporated Aged Care Dept
+  recipient_abn: '37747314626'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 41532.18000000001
+revisions:
+- ga_version_id: GA11185-V1
+  ga_id: GA11185
+  publish_date: '2018-12-06'
+  value: 7506.49
+  reason: Increase in funding
+- ga_version_id: GA11185-V2
+  ga_id: GA11185
+  publish_date: '2019-02-26'
+  value: -76726.8
+  reason: Decrease in funding

@@ -1,0 +1,49 @@
+award:
+  ga_id: GA188945
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Fuzzy logics for graded reasoning in applied contexts
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO4383
+  selection_process: Targeted or Restricted Competitive
+  purpose: Many things we care about, such as friendship or safety, come in degrees,
+    but our current systems for tracking information are not built to handle this.
+    This project aims to enhance many-valued logic as a tool to manage graded information.
+    It expects to generate new knowledge in the area of logical languages for fuzzy
+    databases and finite domains using an interdisciplinary approach between philosophers,
+    mathematicians and computer scientists. Expected outcomes include new logical
+    methods and modelling techniques for many-valued logics. This will provide significant
+    benefits, such as the enhancement of fuzzy logic as a tool in artificial intelligence
+    to handle reasoning with imprecise concepts, giving meaning to complex real-life
+    data.
+  approval_date: '2021-09-09'
+  publish_date: '2021-09-14'
+  start_date: '2022-01-01'
+  end_date: '2024-12-31'
+  value: 391600.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA188945-V1
+  ga_id: GA188945
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA188945-V2
+  ga_id: GA188945
+  publish_date: '2022-04-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA188945-V3
+  ga_id: GA188945
+  publish_date: '2026-06-23'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90443
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-06-16'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-30'
+  end_date: '2021-06-30'
+  value: 142837.2
+  variation_value: 113784.0
+  recipient_name: Motor Neurone Disease Association of Victoria Inc.
+  recipient_abn: '44113484160'
+  recipient_suburb: CANTERBURY
+  recipient_postcode: '3126'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 256621.2
+revisions:
+- ga_version_id: GA90443-V1
+  ga_id: GA90443
+  publish_date: '2021-06-18'
+  value: 113784.0
+  reason: Increase in funding
+- ga_version_id: GA90443-V2
+  ga_id: GA90443
+  publish_date: '2021-06-22'
+  value: null
+  reason: Change to End Date

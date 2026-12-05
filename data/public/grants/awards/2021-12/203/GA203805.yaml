@@ -1,0 +1,36 @@
+award:
+  ga_id: GA203805
+  uuid: null
+  agency: Department of Social Services
+  program: Social Impact Investing - payment by outcomes trials
+  sub_program: Social Impact Investing - payment by outcomes trials
+  category: Employment Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Payment by Outcomes Trials program will support the co-design, implementation
+    and evaluation of three payment by outcomes funding trials in the social services.
+  approval_date: '2021-08-19'
+  publish_date: '2021-12-02'
+  start_date: '2021-12-01'
+  end_date: '2025-03-31'
+  value: 4008400.0
+  variation_value: 171600.0
+  recipient_name: Save the Children Australia
+  recipient_abn: '99008610035'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4180000.0
+revisions:
+- ga_version_id: GA203805-V1
+  ga_id: GA203805
+  publish_date: '2022-11-07'
+  value: 171600.0
+  reason: Increase in funding
+- ga_version_id: GA203805-V2
+  ga_id: GA203805
+  publish_date: '2022-12-21'
+  value: null
+  reason: Change to End Date

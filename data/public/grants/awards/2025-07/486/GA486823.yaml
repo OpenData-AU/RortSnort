@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486823
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Sector Support and Development
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2026-06-30'
+  value: 121191.22
+  variation_value: 121191.23
+  recipient_name: Ethnic Communities' Council of Victoria Inc.
+  recipient_abn: '65071572705'
+  recipient_suburb: COBURG
+  recipient_postcode: '3058'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 242382.45
+revisions:
+- ga_version_id: GA486823-V1
+  ga_id: GA486823
+  publish_date: '2026-08-11'
+  value: 121191.23
+  reason: Change to End Date

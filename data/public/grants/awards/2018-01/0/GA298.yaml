@@ -1,0 +1,43 @@
+award:
+  ga_id: GA298
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2016-05-26'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 236263.98
+  variation_value: 55798.59
+  recipient_name: Sunassist Volunteer Helpers Incorporated
+  recipient_abn: '51565565026'
+  recipient_suburb: MILDURA
+  recipient_postcode: '3500'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 292062.57
+revisions:
+- ga_version_id: GA298-V1
+  ga_id: GA298
+  publish_date: '2018-03-02'
+  value: 27005.0
+  reason: GST
+- ga_version_id: GA298-V2
+  ga_id: GA298
+  publish_date: '2018-12-06'
+  value: 25695.59
+  reason: Increase in funding
+- ga_version_id: GA298-V3
+  ga_id: GA298
+  publish_date: '2020-08-26'
+  value: 3098.0
+  reason: Increase in funding

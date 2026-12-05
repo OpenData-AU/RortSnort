@@ -1,0 +1,46 @@
+award:
+  ga_id: GA53355
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre-based Respite/Respite Homes
+  sub_program: Centre-based Respite/Respite Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in a home-like environment in the community. This
+    service type is for overnight respite stays.
+  approval_date: '2019-04-05'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-28'
+  end_date: '2020-10-31'
+  value: 13525.67
+  variation_value: 228368.19999999998
+  recipient_name: Department of Health & Human Services
+  recipient_abn: '74410330756'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 241893.87
+revisions:
+- ga_version_id: GA53355-V1
+  ga_id: GA53355
+  publish_date: '2020-01-21'
+  value: 273862.18
+  reason: Increase in funding
+- ga_version_id: GA53355-V2
+  ga_id: GA53355
+  publish_date: '2020-02-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53355-V3
+  ga_id: GA53355
+  publish_date: '2020-08-26'
+  value: -4064.28
+  reason: Decrease in funding
+- ga_version_id: GA53355-V4
+  ga_id: GA53355
+  publish_date: '2021-06-07'
+  value: -41429.7
+  reason: Decrease in funding

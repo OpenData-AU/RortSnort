@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486908
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 95319.36
+  variation_value: 3454.62
+  recipient_name: West Arnhem Regional Council
+  recipient_abn: '45065336873'
+  recipient_suburb: JABIRU
+  recipient_postcode: 0886
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 98773.98
+revisions:
+- ga_version_id: GA486908-V1
+  ga_id: GA486908
+  publish_date: '2026-02-04'
+  value: 2089.64
+  reason: Increase in funding
+- ga_version_id: GA486908-V2
+  ga_id: GA486908
+  publish_date: '2026-11-27'
+  value: 1364.98
+  reason: Increase in funding

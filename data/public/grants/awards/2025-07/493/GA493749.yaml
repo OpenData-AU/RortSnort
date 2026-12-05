@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493749
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-07'
+  end_date: '2027-07-31'
+  value: 1831709.26
+  variation_value: 66385.81
+  recipient_name: Hobart District Nursing Service Inc.
+  recipient_abn: '83459951020'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1898095.07
+revisions:
+- ga_version_id: GA493749-V1
+  ga_id: GA493749
+  publish_date: '2026-02-04'
+  value: 40155.69
+  reason: Increase in funding
+- ga_version_id: GA493749-V2
+  ga_id: GA493749
+  publish_date: '2026-11-27'
+  value: 26230.12
+  reason: Increase in funding

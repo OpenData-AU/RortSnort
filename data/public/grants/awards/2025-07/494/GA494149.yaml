@@ -1,0 +1,37 @@
+award:
+  ga_id: GA494149
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-02'
+  end_date: '2027-07-31'
+  value: 716984.64
+  variation_value: 25985.36
+  recipient_name: Eacham Community Help Organization Inc.
+  recipient_abn: '18743735011'
+  recipient_suburb: MALANDA
+  recipient_postcode: '4885'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 742970.0
+revisions:
+- ga_version_id: GA494149-V1
+  ga_id: GA494149
+  publish_date: '2026-02-25'
+  value: 15718.12
+  reason: Increase in funding
+- ga_version_id: GA494149-V2
+  ga_id: GA494149
+  publish_date: '2026-11-26'
+  value: 10267.24
+  reason: Increase in funding

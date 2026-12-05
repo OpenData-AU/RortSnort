@@ -1,0 +1,30 @@
+award:
+  ga_id: GA76716
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-30'
+  end_date: '2020-10-31'
+  value: 28680.0
+  variation_value: null
+  recipient_name: Handihome Sunnybank Inc
+  recipient_abn: '46500526776'
+  recipient_suburb: SUNNYBANK HILLS
+  recipient_postcode: '4109'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA76716-V1
+  ga_id: GA76716
+  publish_date: '2020-10-21'
+  value: null
+  reason: Change to End Date

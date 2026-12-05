@@ -1,0 +1,42 @@
+award:
+  ga_id: GA172269
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Perinatal MH Data and Screening Suprt
+  sub_program: Perinatal MH Data and Screening Suprt
+  category: Mental Health
+  go_id: GO6809
+  selection_process: Closed Non-Competitive
+  purpose: Program providing a national focus for advice and support to providers
+    and governments on mental health and suicide prevention for people from culturally
+    and linguistically diverse backgrounds.
+  approval_date: '2021-06-04'
+  publish_date: '2021-06-18'
+  start_date: '2021-06-17'
+  end_date: '2023-06-30'
+  value: 9262000.0
+  variation_value: 6656362.46
+  recipient_name: Centre of Perinatal Excellence
+  recipient_abn: '50203962931'
+  recipient_suburb: FLEMINGTON
+  recipient_postcode: '3031'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15918362.46
+revisions:
+- ga_version_id: GA172269-V1
+  ga_id: GA172269
+  publish_date: '2023-07-31'
+  value: 166362.46
+  reason: Increase in funding
+- ga_version_id: GA172269-V2
+  ga_id: GA172269
+  publish_date: '2023-10-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA172269-V3
+  ga_id: GA172269
+  publish_date: '2024-03-28'
+  value: 6490000.0
+  reason: Change to End Date

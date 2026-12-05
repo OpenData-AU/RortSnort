@@ -1,0 +1,40 @@
+award:
+  ga_id: GA200313
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-04'
+  start_date: '2021-11-01'
+  end_date: '2022-12-31'
+  value: 174497.07
+  variation_value: 5329.7
+  recipient_name: Directions Disability Support Services Inc
+  recipient_abn: '76442298047'
+  recipient_suburb: MADDINGTON
+  recipient_postcode: '6109'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 179826.77000000002
+revisions:
+- ga_version_id: GA200313-V1
+  ga_id: GA200313
+  publish_date: '2022-02-01'
+  value: 3115.16
+  reason: Increase in funding
+- ga_version_id: GA200313-V2
+  ga_id: GA200313
+  publish_date: '2022-08-05'
+  value: 2214.54
+  reason: Increase in funding
+- ga_version_id: GA200313-V3
+  ga_id: GA200313
+  publish_date: '2023-02-10'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA400261
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Networks - Health Care Home
+  sub_program: Primary Health Networks
+  category: Public Health Services
+  go_id: GO3011
+  selection_process: Closed Non-Competitive
+  purpose: 'Please note: Funding values shown above are from 1 January 2018 onwards.
+    Funding prior to this date was published on the Department of Health and Aged
+    Care website.
+
+
+    Operational funding is for administration, governance, core functions, stakeholder
+    management, practice support, conducting needs assessments and population health
+    planning. Flexible funding addresses identified national and local priorities.'
+  approval_date: '2017-05-25'
+  publish_date: '2024-10-25'
+  start_date: '2017-06-15'
+  end_date: '2021-06-30'
+  value: 330000.0
+  variation_value: 426250.55
+  recipient_name: Adelaide Primary Health Network Limited
+  recipient_abn: '18155472067'
+  recipient_suburb: Mile End
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5031
+  total_value: 756250.55
+revisions:
+- ga_version_id: GA400261-V1
+  ga_id: GA400261
+  publish_date: '2024-12-03'
+  value: 462344.3
+  reason: Variation to add funding
+- ga_version_id: GA400261-V2
+  ga_id: GA400261
+  publish_date: '2024-12-03'
+  value: -36093.75
+  reason: Variation to reduce funding

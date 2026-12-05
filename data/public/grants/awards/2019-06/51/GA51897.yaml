@@ -1,0 +1,35 @@
+award:
+  ga_id: GA51897
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHHP - Primary Care
+  sub_program: Primary Health Care Development
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Community Health & Hospitals Program - Primary Care
+  approval_date: '2019-06-11'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-24'
+  end_date: '2022-01-31'
+  value: 7700000.0
+  variation_value: null
+  recipient_name: Neuroscience Research Australia
+  recipient_abn: '94050110346'
+  recipient_suburb: RANDWICK
+  recipient_postcode: '2031'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA51897-V1
+  ga_id: GA51897
+  publish_date: '2019-10-10'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA51897-V2
+  ga_id: GA51897
+  publish_date: '2021-03-24'
+  value: null
+  reason: Change to End Date

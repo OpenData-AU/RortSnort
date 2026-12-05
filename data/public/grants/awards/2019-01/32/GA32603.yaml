@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32603
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-08'
+  end_date: '2021-06-30'
+  value: 35000.0
+  variation_value: 39197.05
+  recipient_name: Latin American Community of Australia (QLD) Inc
+  recipient_abn: '80118090214'
+  recipient_suburb: WYNNUM
+  recipient_postcode: '4178'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 74197.05
+revisions:
+- ga_version_id: GA32603-V1
+  ga_id: GA32603
+  publish_date: '2020-08-26'
+  value: 7000.0
+  reason: Increase in funding
+- ga_version_id: GA32603-V2
+  ga_id: GA32603
+  publish_date: '2021-04-12'
+  value: 14697.05
+  reason: Increase in funding
+- ga_version_id: GA32603-V3
+  ga_id: GA32603
+  publish_date: '2021-06-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32603-V4
+  ga_id: GA32603
+  publish_date: '2022-05-03'
+  value: 17500.0
+  reason: Increase in funding
+- ga_version_id: GA32603-V5
+  ga_id: GA32603
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date

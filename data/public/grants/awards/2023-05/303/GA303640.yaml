@@ -1,0 +1,40 @@
+award:
+  ga_id: GA303640
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO5504
+  selection_process: Targeted or Restricted Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2022-12-09'
+  publish_date: '2023-05-22'
+  start_date: '2023-05-12'
+  end_date: '2045-06-01'
+  value: 10538000.0
+  variation_value: 5170000.0
+  recipient_name: Mala'la Health Service Aboriginal Corporation
+  recipient_abn: '89357836457'
+  recipient_suburb: MANINGRIDA
+  recipient_postcode: 0822
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15708000.0
+revisions:
+- ga_version_id: GA303640-V1
+  ga_id: GA303640
+  publish_date: '2025-06-26'
+  value: 5170000.0
+  reason: Change to End Date
+- ga_version_id: GA303640-V2
+  ga_id: GA303640
+  publish_date: '2026-07-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA303640-V3
+  ga_id: GA303640
+  publish_date: '2026-11-04'
+  value: null
+  reason: Change to End Date

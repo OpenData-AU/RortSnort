@@ -1,0 +1,47 @@
+award:
+  ga_id: GA256911
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Locum Assistance Programme
+  sub_program: Rural Locum Assistance Programme
+  category: Public Health Services
+  go_id: GO4913
+  selection_process: Closed Non-Competitive
+  purpose: Rural LAP provides targeted locum relief support services for health professionals
+    working in rural, regional and remote Australia. Professions include; general
+    practitioners, nurses, midwives, allied health professionals and specialists
+  approval_date: '2021-12-24'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2024-06-30'
+  value: 26226200.0
+  variation_value: 25757160.0
+  recipient_name: Aspen Medical Pty Limited
+  recipient_abn: '32105250413'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 51983360.0
+revisions:
+- ga_version_id: GA256911-V1
+  ga_id: GA256911
+  publish_date: '2024-05-02'
+  value: 12540000.0
+  reason: Increase in funding
+- ga_version_id: GA256911-V2
+  ga_id: GA256911
+  publish_date: '2024-09-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA256911-V3
+  ga_id: GA256911
+  publish_date: '2025-04-28'
+  value: 12540000.0
+  reason: Change to End Date
+- ga_version_id: GA256911-V4
+  ga_id: GA256911
+  publish_date: '2025-12-11'
+  value: 677160.0
+  reason: Increase in funding

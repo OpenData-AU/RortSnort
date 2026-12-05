@@ -1,0 +1,33 @@
+award:
+  ga_id: GA32568
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Hostels
+  sub_program: Hostels
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Hostels provide residential support in a congregate setting of usually
+    less than 20 beds, and may or may not provide 24-hour residential support. Many
+    are situated in an institutional setting and also have respite beds included on
+    the premises.
+  approval_date: '2018-11-22'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 341514.24
+  variation_value: 132816.09
+  recipient_name: Devonfield Enterprises Inc.
+  recipient_abn: '48154912044'
+  recipient_suburb: DEVONPORT
+  recipient_postcode: '7310'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 474330.32999999996
+revisions:
+- ga_version_id: GA32568-V1
+  ga_id: GA32568
+  publish_date: '2020-08-26'
+  value: 132816.09
+  reason: Change to End Date

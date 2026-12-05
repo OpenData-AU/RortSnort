@@ -1,0 +1,30 @@
+award:
+  ga_id: GA23202
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Health National Jobs Creation Package
+  sub_program: National Jobs Creation Package
+  category: Health Promotion and Prevention Programs
+  go_id: null
+  selection_process: Open Competitive
+  purpose: National Jobs Creation Package
+  approval_date: '2018-06-07'
+  publish_date: '2018-10-17'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 789252.98
+  variation_value: 800302.52
+  recipient_name: WA Country Health Service
+  recipient_abn: '28680145816'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1589555.5
+revisions:
+- ga_version_id: GA23202-V1
+  ga_id: GA23202
+  publish_date: '2020-08-26'
+  value: 800302.52
+  reason: Change to End Date

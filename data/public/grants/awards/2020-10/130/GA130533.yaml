@@ -1,0 +1,35 @@
+award:
+  ga_id: GA130533
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-09-28'
+  publish_date: '2020-10-22'
+  start_date: '2020-10-15'
+  end_date: '2021-06-30'
+  value: 254573.55
+  variation_value: 1101100.0
+  recipient_name: Institute for Urban Indigenous Health Ltd
+  recipient_abn: '32140019290'
+  recipient_suburb: WINDSOR
+  recipient_postcode: '4030'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1355673.55
+revisions:
+- ga_version_id: GA130533-V1
+  ga_id: GA130533
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA130533-V2
+  ga_id: GA130533
+  publish_date: '2022-03-07'
+  value: 1101100.0
+  reason: Increase in funding

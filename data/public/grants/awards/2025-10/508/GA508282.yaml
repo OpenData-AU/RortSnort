@@ -1,0 +1,36 @@
+award:
+  ga_id: GA508282
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-10-01'
+  publish_date: '2025-10-03'
+  start_date: '2025-10-02'
+  end_date: '2026-11-30'
+  value: 125000.0
+  variation_value: 182000.0
+  recipient_name: NEXTGEN MONTESSORI
+  recipient_abn: '64601844697'
+  recipient_suburb: Point Cook
+  recipient_postcode: '3030'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 307000.0
+revisions:
+- ga_version_id: GA508282-V1
+  ga_id: GA508282
+  publish_date: '2026-01-15'
+  value: 146000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA508282-V2
+  ga_id: GA508282
+  publish_date: '2026-06-24'
+  value: 36000.0
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA243175
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2022-06-02'
+  start_date: '2022-05-27'
+  end_date: '2022-12-31'
+  value: 1636038.27
+  variation_value: 17337.859999999993
+  recipient_name: The Department of Families, Fairness and Housing
+  recipient_abn: '88139482080'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1653376.1300000001
+revisions:
+- ga_version_id: GA243175-V1
+  ga_id: GA243175
+  publish_date: '2022-06-09'
+  value: 50478.34
+  reason: Increase in funding
+- ga_version_id: GA243175-V2
+  ga_id: GA243175
+  publish_date: '2022-06-27'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA243175-V3
+  ga_id: GA243175
+  publish_date: '2022-08-04'
+  value: -33140.48
+  reason: Decrease in funding

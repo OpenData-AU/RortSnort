@@ -1,0 +1,33 @@
+award:
+  ga_id: GA80288
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Comprehensive Primary Health Care
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: GO3133
+  selection_process: Open Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2020-03-26'
+  publish_date: '2020-06-02'
+  start_date: '2020-05-26'
+  end_date: '2022-06-30'
+  value: 381161.45
+  variation_value: null
+  recipient_name: Port Lincoln Aboriginal Health Service Incorporated
+  recipient_abn: '79159053254'
+  recipient_suburb: PORT LINCOLN
+  recipient_postcode: '5606'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA80288-V1
+  ga_id: GA80288
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date

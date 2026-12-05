@@ -1,0 +1,54 @@
+award:
+  ga_id: GA64734
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Searching Cohesive Subgraphs in Big Attributed Graph Data
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: The availability of big attributed graph data brings great opportunities
+    for realizing big values of data. Making sense of such big attributed graph data
+    finds many applications, including health, science, engineering, business, environment,
+    etc. A cohesive subgraph, one of key components that captures the latent properties
+    in a graph, is essential to graph analysis. This project aims to invent effective
+    models of cohesive subgraphs and efficient algorithms for searching and monitoring
+    cohesive subgraphs in big and dynamic attributed graphs from both structure and
+    attribute perspectives. The methods, techniques, and prototype systems developed
+    in this project can be deployed to facilitate the smart use of big graph data
+    across the nation.
+  approval_date: '2019-12-04'
+  publish_date: '2019-12-05'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 450000.0
+  variation_value: null
+  recipient_name: Swinburne University of Technology
+  recipient_abn: '13628586699'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3122
+  total_value: null
+revisions:
+- ga_version_id: GA64734-V1
+  ga_id: GA64734
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64734-V2
+  ga_id: GA64734
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64734-V3
+  ga_id: GA64734
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA64734-V4
+  ga_id: GA64734
+  publish_date: '2023-12-12'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA1225
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Nutrition Outcomes & Physical Activities
+  sub_program: Indigenous Nutrition Outcomes & Physical Activities
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2017-11-28'
+  publish_date: '2018-02-02'
+  start_date: '2018-01-01'
+  end_date: '2020-06-30'
+  value: 569289.09
+  variation_value: 56928.91
+  recipient_name: SecondBite
+  recipient_abn: '66116251613'
+  recipient_suburb: HEIDELBERG WEST
+  recipient_postcode: '3081'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 626218.0
+revisions:
+- ga_version_id: GA1225-V1
+  ga_id: GA1225
+  publish_date: '2018-03-06'
+  value: 56928.91
+  reason: GST
+- ga_version_id: GA1225-V2
+  ga_id: GA1225
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA1225-V3
+  ga_id: GA1225
+  publish_date: '2021-04-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA1225-V4
+  ga_id: GA1225
+  publish_date: '2021-10-21'
+  value: null
+  reason: Change to End Date

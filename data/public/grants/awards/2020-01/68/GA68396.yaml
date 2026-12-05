@@ -1,0 +1,53 @@
+award:
+  ga_id: GA68396
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Empirical and computational solutions for multi-omics single-cell assays
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO2019
+  selection_process: Targeted or Restricted Competitive
+  purpose: Emerging single-cell sequencing technologies are transforming molecular
+    cell biology, but identifying novel cell types and their functions requires the
+    integration of highly heterogeneous data. The development of computational methods
+    able to extract biologically relevant results is hindered by the lack of high-quality
+    datasets. This project aims to develop novel sequencing methodologies and generate
+    data to drive our dimension reduction multivariate method developments for data
+    integration. By combining in silico and in vivo approaches, the project is anticipated
+    to benefit scientists willing to work in cutting-edge single-cell research by
+    providing useful protocols and tools to generate novel insights in cell biology.
+  approval_date: '2019-12-20'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 650000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA68396-V1
+  ga_id: GA68396
+  publish_date: '2021-05-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68396-V2
+  ga_id: GA68396
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68396-V3
+  ga_id: GA68396
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68396-V4
+  ga_id: GA68396
+  publish_date: '2023-07-06'
+  value: null
+  reason: Variation to Grant

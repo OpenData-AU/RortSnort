@@ -1,0 +1,35 @@
+award:
+  ga_id: GA131106
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 MH - Add Gaps Serv for Vul Pop
+  sub_program: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  category: Mental Health
+  go_id: GO4199
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  approval_date: '2020-08-11'
+  publish_date: '2020-10-23'
+  start_date: '2020-10-21'
+  end_date: '2021-12-31'
+  value: 957026.9
+  variation_value: 4741667.42
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: ASHFIELD
+  recipient_postcode: '2131'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5698694.32
+revisions:
+- ga_version_id: GA131106-V1
+  ga_id: GA131106
+  publish_date: '2021-09-06'
+  value: 4741667.42
+  reason: Increase in funding
+- ga_version_id: GA131106-V2
+  ga_id: GA131106
+  publish_date: '2021-09-30'
+  value: null
+  reason: Change to End Date

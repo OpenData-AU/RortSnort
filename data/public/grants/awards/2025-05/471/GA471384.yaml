@@ -1,0 +1,31 @@
+award:
+  ga_id: GA471384
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-04-08'
+  publish_date: '2025-05-02'
+  start_date: '2025-04-30'
+  end_date: '2026-11-30'
+  value: 649052.66
+  variation_value: 523000.0
+  recipient_name: Busy Bees Killarney Heights Proprietary Limited
+  recipient_abn: '34612877157'
+  recipient_suburb: Nundah
+  recipient_postcode: '4012'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1172052.6600000001
+revisions:
+- ga_version_id: GA471384-V1
+  ga_id: GA471384
+  publish_date: '2026-10-13'
+  value: 523000.0
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,58 @@
+award:
+  ga_id: GA174516
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-20'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2022-06-30'
+  value: 109824.0
+  variation_value: 379944.46
+  recipient_name: NVC Group Limited
+  recipient_abn: '91001255689'
+  recipient_suburb: NAMBUCCA HEADS
+  recipient_postcode: '2448'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 489768.46
+revisions:
+- ga_version_id: GA174516-V1
+  ga_id: GA174516
+  publish_date: '2021-10-12'
+  value: 10738.23
+  reason: Increase in funding
+- ga_version_id: GA174516-V2
+  ga_id: GA174516
+  publish_date: '2022-04-11'
+  value: 133269.98
+  reason: Increase in funding
+- ga_version_id: GA174516-V3
+  ga_id: GA174516
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174516-V4
+  ga_id: GA174516
+  publish_date: '2023-04-20'
+  value: 146561.25
+  reason: Increase in funding
+- ga_version_id: GA174516-V5
+  ga_id: GA174516
+  publish_date: '2023-05-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174516-V6
+  ga_id: GA174516
+  publish_date: '2024-09-10'
+  value: 89375.0
+  reason: Change to End Date

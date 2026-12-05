@@ -1,0 +1,36 @@
+award:
+  ga_id: GA175111
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2021-02-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 378797.78
+  variation_value: 21687.730000000003
+  recipient_name: Gubi Gabun Children's Mobile Service Incorporated
+  recipient_abn: '17116367589'
+  recipient_suburb: ARMIDALE
+  recipient_postcode: '2350'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 400485.51
+revisions:
+- ga_version_id: GA175111-V1
+  ga_id: GA175111
+  publish_date: '2021-12-16'
+  value: 4545.58
+  reason: Increase in funding
+- ga_version_id: GA175111-V2
+  ga_id: GA175111
+  publish_date: '2023-02-10'
+  value: 17142.15
+  reason: Increase in funding

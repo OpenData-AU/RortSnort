@@ -1,0 +1,35 @@
+award:
+  ga_id: GA239591
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-24'
+  start_date: '2022-05-18'
+  end_date: '2022-06-30'
+  value: 56040.0
+  variation_value: 5700.0
+  recipient_name: Community Based Support Limited
+  recipient_abn: '91874273928'
+  recipient_suburb: MOONAH
+  recipient_postcode: '7009'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 61740.0
+revisions:
+- ga_version_id: GA239591-V1
+  ga_id: GA239591
+  publish_date: '2022-08-05'
+  value: 5700.0
+  reason: Increase in funding
+- ga_version_id: GA239591-V2
+  ga_id: GA239591
+  publish_date: '2022-09-05'
+  value: null
+  reason: Change to End Date

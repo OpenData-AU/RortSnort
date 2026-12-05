@@ -1,0 +1,30 @@
+award:
+  ga_id: GA32160
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 192500.0
+  variation_value: -77000.0
+  recipient_name: Catholic Homes Incorporated
+  recipient_abn: '49389819484'
+  recipient_suburb: BURSWOOD
+  recipient_postcode: '6100'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 115500.0
+revisions:
+- ga_version_id: GA32160-V1
+  ga_id: GA32160
+  publish_date: '2020-08-26'
+  value: -77000.0
+  reason: Decrease in funding

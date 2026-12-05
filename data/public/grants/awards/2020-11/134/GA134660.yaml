@@ -1,0 +1,32 @@
+award:
+  ga_id: GA134660
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2020-08-03'
+  publish_date: '2020-11-04'
+  start_date: '2020-11-03'
+  end_date: '2021-06-30'
+  value: 204739.2
+  variation_value: -110348.38
+  recipient_name: Department of Communities, Disability Services and Seniors
+  recipient_abn: '25791185155'
+  recipient_suburb: BRISBANE
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 94390.82
+revisions:
+- ga_version_id: GA134660-V1
+  ga_id: GA134660
+  publish_date: '2020-12-16'
+  value: -110348.38
+  reason: Decrease in funding

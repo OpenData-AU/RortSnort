@@ -1,0 +1,42 @@
+award:
+  ga_id: GA14631
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2018-06-18'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 59914.29
+  variation_value: 124359.61
+  recipient_name: New Horizons Enterprises Limited
+  recipient_abn: '42002066604'
+  recipient_suburb: NORTH RYDE
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 184273.9
+revisions:
+- ga_version_id: GA14631-V1
+  ga_id: GA14631
+  publish_date: '2019-06-11'
+  value: 61412.16
+  reason: Increase in funding
+- ga_version_id: GA14631-V2
+  ga_id: GA14631
+  publish_date: '2019-06-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14631-V3
+  ga_id: GA14631
+  publish_date: '2020-08-26'
+  value: 62947.45
+  reason: Change to End Date

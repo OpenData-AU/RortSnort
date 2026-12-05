@@ -1,0 +1,37 @@
+award:
+  ga_id: GA11890
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-06-18'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 111778.06
+  variation_value: 114572.52
+  recipient_name: Glenray Industries Limited
+  recipient_abn: '96059568482'
+  recipient_suburb: MITCHELL
+  recipient_postcode: '2795'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 226350.58000000002
+revisions:
+- ga_version_id: GA11890-V1
+  ga_id: GA11890
+  publish_date: '2019-05-24'
+  value: 114572.52
+  reason: Increase in funding
+- ga_version_id: GA11890-V2
+  ga_id: GA11890
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

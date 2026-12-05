@@ -1,0 +1,45 @@
+award:
+  ga_id: GA215980
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2022-02-01'
+  start_date: '2022-01-17'
+  end_date: '2022-12-31'
+  value: 157243.92
+  variation_value: 69494.12
+  recipient_name: Oncall Group Australia Pty Ltd
+  recipient_abn: '27633010330'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 226738.04
+revisions:
+- ga_version_id: GA215980-V1
+  ga_id: GA215980
+  publish_date: '2022-08-22'
+  value: 2482.66
+  reason: Increase in funding
+- ga_version_id: GA215980-V2
+  ga_id: GA215980
+  publish_date: '2022-11-01'
+  value: 66439.51
+  reason: Increase in funding
+- ga_version_id: GA215980-V3
+  ga_id: GA215980
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA215980-V4
+  ga_id: GA215980
+  publish_date: '2023-07-31'
+  value: 571.95
+  reason: Increase in funding

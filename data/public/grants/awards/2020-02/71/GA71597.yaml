@@ -1,0 +1,43 @@
+award:
+  ga_id: GA71597
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-02-25'
+  start_date: '2020-02-03'
+  end_date: '2020-06-30'
+  value: 7777.8
+  variation_value: 20792.31
+  recipient_name: The HenderCare Trust
+  recipient_abn: '19087520254'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 28570.11
+revisions:
+- ga_version_id: GA71597-V1
+  ga_id: GA71597
+  publish_date: '2020-04-09'
+  value: 950.56
+  reason: Increase in funding
+- ga_version_id: GA71597-V2
+  ga_id: GA71597
+  publish_date: '2020-05-07'
+  value: 19841.75
+  reason: Increase in funding
+- ga_version_id: GA71597-V3
+  ga_id: GA71597
+  publish_date: '2020-06-02'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA85294
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Accelerating Commercialisation
+  sub_program: Syndrome Diagnostics – Causation–based AI for Predictive Maintenance
+  category: Business Development
+  go_id: GO110
+  selection_process: Open Competitive
+  purpose: PHM Technology has developed software known as 'Syndrome Diagnostics',
+    to enable predictive maintenance capabilities for complex engineering systems,
+    particularly those that are safety or mission critical. These tools will interpret
+    data generated from operating machines to identify patterns that indicate failures
+    are developing and establish their root cause so that appropriate mitigation is
+    triggered. Accelerating Commercialisation support will be used to finalise the
+    software product, engage a senior Sales and Marketing Executive for the US market,
+    design and implement the marketing strategy, conduct customer validation trials
+    and achieve first sales.
+  approval_date: '2020-05-21'
+  publish_date: '2020-06-22'
+  start_date: '2020-06-18'
+  end_date: '2026-09-28'
+  value: 855948.5
+  variation_value: null
+  recipient_name: PHM TECHNOLOGY PTY LTD
+  recipient_abn: '25120459832'
+  recipient_suburb: FITZROY NORTH
+  recipient_postcode: '3068'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3068
+  total_value: null
+revisions:
+- ga_version_id: GA85294-V1
+  ga_id: GA85294
+  publish_date: '2021-08-03'
+  value: null
+  reason: Correction of end date

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA474716
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-07'
+  publish_date: '2025-05-29'
+  start_date: '2025-05-18'
+  end_date: '2026-11-30'
+  value: 6043383.43
+  variation_value: 38000.0
+  recipient_name: YMCA WA
+  recipient_abn: '37276356812'
+  recipient_suburb: Welshpool
+  recipient_postcode: '6106'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6081383.43
+revisions:
+- ga_version_id: GA474716-V1
+  ga_id: GA474716
+  publish_date: '2026-08-17'
+  value: 38000.0
+  reason: Variation to add services

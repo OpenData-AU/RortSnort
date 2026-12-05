@@ -1,0 +1,53 @@
+award:
+  ga_id: GA54156
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 17614.47
+  variation_value: 4800.930000000003
+  recipient_name: Headway Gippsland Inc.
+  recipient_abn: '16523652920'
+  recipient_suburb: NEWBOROUGH
+  recipient_postcode: '3825'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 22415.400000000005
+revisions:
+- ga_version_id: GA54156-V1
+  ga_id: GA54156
+  publish_date: '2019-11-18'
+  value: 264.22
+  reason: Increase in funding
+- ga_version_id: GA54156-V2
+  ga_id: GA54156
+  publish_date: '2020-04-20'
+  value: 36602.22
+  reason: Increase in funding
+- ga_version_id: GA54156-V3
+  ga_id: GA54156
+  publish_date: '2020-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54156-V4
+  ga_id: GA54156
+  publish_date: '2020-09-14'
+  value: -32065.51
+  reason: Decrease in funding
+- ga_version_id: GA54156-V5
+  ga_id: GA54156
+  publish_date: '2020-09-29'
+  value: null
+  reason: Change to End Date

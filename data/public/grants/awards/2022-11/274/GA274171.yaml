@@ -1,0 +1,33 @@
+award:
+  ga_id: GA274171
+  uuid: null
+  agency: National Emergency Management Agency
+  program: Pandemic Leave Disaster Payment
+  sub_program: This is a demand-driven grant program that was announced on 3 August
+    2020 and closed 14 October 2022.
+  category: Disaster Relief
+  go_id: GO5789
+  selection_process: Demand Driven
+  purpose: A lump sum payment to limit the financial hardship for individuals unable
+    to work and earn an income under a direction to self-isolate or quarantine or
+    who are caring for someone who must self-isolate or quarantine or has COVID-19.
+  approval_date: '2020-08-06'
+  publish_date: '2022-11-23'
+  start_date: '2022-07-20'
+  end_date: '2022-11-06'
+  value: 388178940.0
+  variation_value: 1960131596.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: NATIONAL
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2348310536.0
+revisions:
+- ga_version_id: GA274171-V1
+  ga_id: GA274171
+  publish_date: '2023-03-02'
+  value: 1960131596.0
+  reason: Update to Grant Award value, and number of grant awards aggregated.

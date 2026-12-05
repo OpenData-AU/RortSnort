@@ -1,0 +1,35 @@
+award:
+  ga_id: GA231691
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-30'
+  publish_date: '2022-04-19'
+  start_date: '2022-04-08'
+  end_date: '2022-06-30'
+  value: 72520.0
+  variation_value: 4470.0
+  recipient_name: Serbian Community Welfare Association of South Australia Incorporated
+  recipient_abn: '75521463841'
+  recipient_suburb: PENNINGTON
+  recipient_postcode: '5013'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 76990.0
+revisions:
+- ga_version_id: GA231691-V1
+  ga_id: GA231691
+  publish_date: '2022-08-05'
+  value: 4470.0
+  reason: Increase in funding
+- ga_version_id: GA231691-V2
+  ga_id: GA231691
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date

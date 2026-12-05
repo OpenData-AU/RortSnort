@@ -1,0 +1,30 @@
+award:
+  ga_id: GA237473
+  uuid: null
+  agency: Department of Social Services
+  program: Autism Education and Support - ASD Playgroups
+  sub_program: Autism Spectrum Disorder Playgroups
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: ASD Playgroups
+  approval_date: '2022-01-21'
+  publish_date: '2022-05-17'
+  start_date: '2022-05-12'
+  end_date: '2022-12-31'
+  value: 740366.0
+  variation_value: 637.82
+  recipient_name: Playgroup Australia Limited
+  recipient_abn: '31142795695'
+  recipient_suburb: DICKSON
+  recipient_postcode: '2614'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 741003.82
+revisions:
+- ga_version_id: GA237473-V1
+  ga_id: GA237473
+  publish_date: '2023-02-23'
+  value: 637.82
+  reason: Increase in funding

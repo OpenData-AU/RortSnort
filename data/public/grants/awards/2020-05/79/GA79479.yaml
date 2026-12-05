@@ -1,0 +1,30 @@
+award:
+  ga_id: GA79479
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Meals on Wheels
+  approval_date: '2020-04-08'
+  publish_date: '2020-05-25'
+  start_date: '2020-05-19'
+  end_date: '2021-06-30'
+  value: 6021.05
+  variation_value: null
+  recipient_name: Chinese Welfare Services of South Australia Incorporated
+  recipient_abn: '91052489853'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA79479-V1
+  ga_id: GA79479
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

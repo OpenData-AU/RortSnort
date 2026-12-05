@@ -1,0 +1,48 @@
+award:
+  ga_id: GA15204
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 18496.57
+  variation_value: 20118.719999999998
+  recipient_name: Polish Association in Hobart Inc.
+  recipient_abn: '53311885843'
+  recipient_suburb: NEW TOWN
+  recipient_postcode: '7008'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 38615.28999999999
+revisions:
+- ga_version_id: GA15204-V1
+  ga_id: GA15204
+  publish_date: '2019-05-13'
+  value: 277.44
+  reason: Increase in funding
+- ga_version_id: GA15204-V2
+  ga_id: GA15204
+  publish_date: '2020-08-26'
+  value: 19646.67
+  reason: Change to End Date
+- ga_version_id: GA15204-V3
+  ga_id: GA15204
+  publish_date: '2020-11-10'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA15204-V4
+  ga_id: GA15204
+  publish_date: '2020-11-12'
+  value: 193.51
+  reason: Increase in funding

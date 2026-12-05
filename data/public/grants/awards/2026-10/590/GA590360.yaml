@@ -1,0 +1,33 @@
+award:
+  ga_id: GA590360
+  uuid: null
+  agency: Department of Social Services
+  program: Closing the Gap Outcomes and Evidence Fund
+  sub_program: Program Stream- Closing the Gap Outcomes and Evidence Fund - service
+    delivery Dubbo
+  category: Indigenous Communities
+  go_id: GO7529
+  selection_process: One-off/Ad hoc
+  purpose: This program will fund projects that are aimed towards addressing Targets
+    12 and 13 of the Closing the Gap Commonwealth Implementation Plan.
+  approval_date: '2025-01-13'
+  publish_date: '2026-10-22'
+  start_date: '2026-04-14'
+  end_date: '2026-12-31'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Bunmabunmarra Services Australia Limited
+  recipient_abn: '31687933839'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590360-V1
+  ga_id: GA590360
+  publish_date: '2026-10-22'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA479404.

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA386339
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Saving Native Species Fund
+  sub_program: Threat Abatement in the MacDonnell Ranges for Threatened Fauna and
+    Flora
+  category: Animal Welfare
+  go_id: GO6612
+  selection_process: Closed Non-Competitive
+  purpose: 'The MacDonnell Ranges Priority Place project aims to improve the condition
+    of the MacDonnell Ranges through four sub-projects: feral herbivore removal, integrated
+    feral cat management, strategic fire management, and targeted buffel grass management.
+    This will involve trials of Felixer cat grooming traps, broad-scale aerial burning,
+    and targeted buffel grass control. This meets the objectives of the program by
+    delivering improvement actions tailored to each place, including activities to
+    eliminate invasive pests or improve habitat quality.'
+  approval_date: '2024-06-06'
+  publish_date: '2024-07-04'
+  start_date: '2024-06-28'
+  end_date: '2026-09-07'
+  value: 3436412.0
+  variation_value: 700000.0
+  recipient_name: NORTHERN TERRITORY OF AUSTRALIA
+  recipient_abn: '84085734992'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0801
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: NT 0870
+  total_value: 4136412.0
+revisions:
+- ga_version_id: GA386339-V1
+  ga_id: GA386339
+  publish_date: '2025-01-30'
+  value: 700000.0
+  reason: increase contract amount
+- ga_version_id: GA386339-V2
+  ga_id: GA386339
+  publish_date: '2025-12-23'
+  value: null
+  reason: Extending end date

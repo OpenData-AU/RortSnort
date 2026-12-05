@@ -1,0 +1,44 @@
+award:
+  ga_id: GA84793
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Australian Airline Financial Relief Package
+  sub_program: The aim of the grant program is to assist the domestic airline industry
+    in response to the economic pressures created by the impact of COVID-19 by reducing
+    operational cost pressures to improve the ability to maintain services.
+  category: Transport
+  go_id: GO3904
+  selection_process: Demand Driven
+  purpose: The Government is providing financial assistance with measures to ease
+    the costs and charges of operating commercial air services from 1 February to
+    31 December 2020. The measures include a rebate of fuel excise, domestic aviation
+    security charges rebate, offsetting increased operational costs from scheduled
+    enhanced regional security screening requirements. The objective of the program
+    is to reduce the cost base faced by commercial airlines, improving the financial
+    viability of scheduled and commercial flights.
+  approval_date: '2020-05-18'
+  publish_date: '2020-06-17'
+  start_date: '2020-06-09'
+  end_date: '2020-09-30'
+  value: 2637.95
+  variation_value: 5296.04
+  recipient_name: Fortescue Helicopters Pty Ltd
+  recipient_abn: '99167235672'
+  recipient_suburb: Newman
+  recipient_postcode: '6753'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6753
+  total_value: 7933.99
+revisions:
+- ga_version_id: GA84793-V1
+  ga_id: GA84793
+  publish_date: '2020-10-15'
+  value: null
+  reason: Extension to end date
+- ga_version_id: GA84793-V2
+  ga_id: GA84793
+  publish_date: '2021-04-28'
+  value: 5296.04
+  reason: Increased amount, amend end date

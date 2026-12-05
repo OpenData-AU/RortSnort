@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485253
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home or community general respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 318437.48
+  variation_value: 11540.99
+  recipient_name: Southern Migrant and Refugee Centre Inc.
+  recipient_abn: '44877224580'
+  recipient_suburb: DANDENONG
+  recipient_postcode: '3175'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 329978.47
+revisions:
+- ga_version_id: GA485253-V1
+  ga_id: GA485253
+  publish_date: '2026-02-04'
+  value: 6980.95
+  reason: Increase in funding
+- ga_version_id: GA485253-V2
+  ga_id: GA485253
+  publish_date: '2026-11-27'
+  value: 4560.04
+  reason: Increase in funding

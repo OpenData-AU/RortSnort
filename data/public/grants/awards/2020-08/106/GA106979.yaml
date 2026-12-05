@@ -1,0 +1,35 @@
+award:
+  ga_id: GA106979
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 183520.0
+  variation_value: 91760.0
+  recipient_name: Jeta Gardens (QLD) Pty Ltd
+  recipient_abn: '26102975182'
+  recipient_suburb: BETHANIA
+  recipient_postcode: '4205'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 275280.0
+revisions:
+- ga_version_id: GA106979-V1
+  ga_id: GA106979
+  publish_date: '2021-02-11'
+  value: 91760.0
+  reason: Increase in funding
+- ga_version_id: GA106979-V2
+  ga_id: GA106979
+  publish_date: '2021-02-17'
+  value: null
+  reason: Change to End Date

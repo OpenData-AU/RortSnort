@@ -1,0 +1,45 @@
+award:
+  ga_id: GA53416
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian Nurse Family Partnership Programme (ANFPP)
+  sub_program: Australian Nurse Family Partnership Programme (ANFPP)
+  category: Indigenous Health
+  go_id: GO5421
+  selection_process: Closed Non-Competitive
+  purpose: Health at Home Plus
+  approval_date: '2019-03-26'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 4214944.02
+  variation_value: 6126940.2700000005
+  recipient_name: Rumbalara Aboriginal Co-operative Limited
+  recipient_abn: '84530647942'
+  recipient_suburb: MOOROOPNA
+  recipient_postcode: '3629'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10341884.29
+revisions:
+- ga_version_id: GA53416-V1
+  ga_id: GA53416
+  publish_date: '2022-03-15'
+  value: 4460912.17
+  reason: Increase in funding
+- ga_version_id: GA53416-V2
+  ga_id: GA53416
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53416-V3
+  ga_id: GA53416
+  publish_date: '2025-06-18'
+  value: 6337516.9
+  reason: Change to End Date
+- ga_version_id: GA53416-V4
+  ga_id: GA53416
+  publish_date: '2026-04-14'
+  value: -4671488.8
+  reason: Decrease in funding

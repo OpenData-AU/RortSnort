@@ -1,0 +1,38 @@
+award:
+  ga_id: GA294750
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: General Practice Grants Program
+  sub_program: Strengthening Medicare General Practice Grants Program
+  category: Public Health Services
+  go_id: GO5960
+  selection_process: Closed Non-Competitive
+  purpose: Funding to commission Primary Health Networks to administer and manage
+    the GP Grants Program,including making grant payments to general practices. PHN
+    administration of $4.590m and grants to general practices of $220 million. 2022-23
+    October Budget.
+  approval_date: '2023-02-10'
+  publish_date: '2023-04-11'
+  start_date: '2023-04-05'
+  end_date: '2024-12-31'
+  value: 10610981.89
+  variation_value: -750568.3
+  recipient_name: Brisbane South PHN Ltd
+  recipient_abn: '53151707765'
+  recipient_suburb: EIGHT MILE PLAINS
+  recipient_postcode: '4113'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9860413.59
+revisions:
+- ga_version_id: GA294750-V1
+  ga_id: GA294750
+  publish_date: '2024-03-18'
+  value: -805568.3
+  reason: Decrease in funding
+- ga_version_id: GA294750-V2
+  ga_id: GA294750
+  publish_date: '2024-05-23'
+  value: 55000.0
+  reason: Increase in funding

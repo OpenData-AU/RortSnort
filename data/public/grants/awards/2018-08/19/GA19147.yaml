@@ -1,0 +1,46 @@
+award:
+  ga_id: GA19147
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Work Force
+  sub_program: Indigenous Work Force
+  category: Indigenous Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Indigenous Work Force
+  approval_date: '2018-07-19'
+  publish_date: '2018-08-29'
+  start_date: '2018-07-19'
+  end_date: '2022-06-30'
+  value: 8302800.0
+  variation_value: 148184.24
+  recipient_name: National Aboriginal and Torres Strait Islander Health Worker Association
+    Ltd
+  recipient_abn: '61138748697'
+  recipient_suburb: PHILLIP
+  recipient_postcode: '2603'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8450984.24
+revisions:
+- ga_version_id: GA19147-V1
+  ga_id: GA19147
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA19147-V2
+  ga_id: GA19147
+  publish_date: '2020-08-26'
+  value: 93406.5
+  reason: Increase in funding
+- ga_version_id: GA19147-V3
+  ga_id: GA19147
+  publish_date: '2021-06-07'
+  value: 27388.88
+  reason: Increase in funding
+- ga_version_id: GA19147-V4
+  ga_id: GA19147
+  publish_date: '2022-02-11'
+  value: 27388.86
+  reason: Increase in funding

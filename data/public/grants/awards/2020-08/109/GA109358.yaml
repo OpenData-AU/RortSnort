@@ -1,0 +1,50 @@
+award:
+  ga_id: GA109358
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 25280.0
+  variation_value: 20160.0
+  recipient_name: Stretton Park Hostel Inc.
+  recipient_abn: '14374661392'
+  recipient_suburb: MAFFRA
+  recipient_postcode: '3860'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 45440.0
+revisions:
+- ga_version_id: GA109358-V1
+  ga_id: GA109358
+  publish_date: '2020-09-16'
+  value: 2880.0
+  reason: Increase in funding
+- ga_version_id: GA109358-V2
+  ga_id: GA109358
+  publish_date: '2021-02-11'
+  value: 15520.0
+  reason: Increase in funding
+- ga_version_id: GA109358-V3
+  ga_id: GA109358
+  publish_date: '2021-02-25'
+  value: -15520.0
+  reason: Decrease in funding
+- ga_version_id: GA109358-V4
+  ga_id: GA109358
+  publish_date: '2021-02-26'
+  value: 17280.0
+  reason: Increase in funding
+- ga_version_id: GA109358-V5
+  ga_id: GA109358
+  publish_date: '2021-04-08'
+  value: null
+  reason: Change to End Date

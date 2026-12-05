@@ -1,0 +1,35 @@
+award:
+  ga_id: GA374971
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: GO5304
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2024-02-22'
+  publish_date: '2024-05-20'
+  start_date: '2024-05-17'
+  end_date: '2028-06-30'
+  value: 4832316.5
+  variation_value: 83744.44
+  recipient_name: Bendigo Health
+  recipient_abn: '26875445912'
+  recipient_suburb: BENDIGO
+  recipient_postcode: '3550'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4916060.94
+revisions:
+- ga_version_id: GA374971-V1
+  ga_id: GA374971
+  publish_date: '2025-06-05'
+  value: 15055.49
+  reason: Increase in funding
+- ga_version_id: GA374971-V2
+  ga_id: GA374971
+  publish_date: '2026-05-20'
+  value: 68688.95
+  reason: Increase in funding

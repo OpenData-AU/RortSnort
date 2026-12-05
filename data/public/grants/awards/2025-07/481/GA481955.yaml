@@ -1,0 +1,35 @@
+award:
+  ga_id: GA481955
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Medicare Mental Health Centres
+  sub_program: PHN Medicare Mental Health Centres
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: PHN activities for Head to Health Adult Mental Health Centres & Satellites
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2028-06-30'
+  value: 18377049.21
+  variation_value: 6353189.850000001
+  recipient_name: Darling Downs and West Moreton Primary Health Network Limited
+  recipient_abn: '51605975602'
+  recipient_suburb: TOOWOOMBA
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 24730239.060000002
+revisions:
+- ga_version_id: GA481955-V1
+  ga_id: GA481955
+  publish_date: '2026-07-02'
+  value: 6280206.99
+  reason: Change to End Date
+- ga_version_id: GA481955-V2
+  ga_id: GA481955
+  publish_date: '2026-11-20'
+  value: 72982.86
+  reason: Increase in funding

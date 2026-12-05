@@ -1,0 +1,31 @@
+award:
+  ga_id: GA216742
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO4791
+  selection_process: Targeted or Restricted Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia.
+  approval_date: '2021-11-05'
+  publish_date: '2022-02-03'
+  start_date: '2022-01-17'
+  end_date: '2025-12-31'
+  value: 495000.0
+  variation_value: 932250.0
+  recipient_name: La Trobe University
+  recipient_abn: '64804735113'
+  recipient_suburb: BUNDOORA
+  recipient_postcode: '3086'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1427250.0
+revisions:
+- ga_version_id: GA216742-V1
+  ga_id: GA216742
+  publish_date: '2022-04-08'
+  value: 932250.0
+  reason: Increase in funding

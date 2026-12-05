@@ -1,0 +1,75 @@
+award:
+  ga_id: GA63071
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Junior Doctor Training - Private Hospital Stream
+  sub_program: Junior Dr Training - Private Hospital Stream
+  category: Public Health Services
+  go_id: GO5622
+  selection_process: One-off/Ad hoc
+  purpose: Junior Dr Training - Private Hospital Stream
+  approval_date: '2019-09-27'
+  publish_date: '2019-11-21'
+  start_date: '2019-10-31'
+  end_date: '2023-03-31'
+  value: 2063827.66
+  variation_value: 1987288.12
+  recipient_name: MQ Health Pty Limited
+  recipient_abn: '46141203125'
+  recipient_suburb: MACQUARIE PARK
+  recipient_postcode: '2109'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4051115.7800000003
+revisions:
+- ga_version_id: GA63071-V1
+  ga_id: GA63071
+  publish_date: '2022-09-05'
+  value: 698757.31
+  reason: Increase in funding
+- ga_version_id: GA63071-V10
+  ga_id: GA63071
+  publish_date: '2026-09-10'
+  value: -343971.28
+  reason: Decrease in funding
+- ga_version_id: GA63071-V2
+  ga_id: GA63071
+  publish_date: '2022-09-09'
+  value: -11.0
+  reason: Decrease in funding
+- ga_version_id: GA63071-V3
+  ga_id: GA63071
+  publish_date: '2022-09-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA63071-V4
+  ga_id: GA63071
+  publish_date: '2023-12-04'
+  value: 687942.55
+  reason: Change to End Date
+- ga_version_id: GA63071-V5
+  ga_id: GA63071
+  publish_date: '2024-11-07'
+  value: 687942.55
+  reason: Increase in funding
+- ga_version_id: GA63071-V6
+  ga_id: GA63071
+  publish_date: '2024-12-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA63071-V7
+  ga_id: GA63071
+  publish_date: '2025-03-03'
+  value: -87343.29
+  reason: Decrease in funding
+- ga_version_id: GA63071-V8
+  ga_id: GA63071
+  publish_date: '2025-06-26'
+  value: -343971.27
+  reason: Decrease in funding
+- ga_version_id: GA63071-V9
+  ga_id: GA63071
+  publish_date: '2026-02-11'
+  value: 687942.55
+  reason: Change to End Date

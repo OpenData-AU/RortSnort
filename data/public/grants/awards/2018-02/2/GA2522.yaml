@@ -1,0 +1,49 @@
+award:
+  ga_id: GA2522
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: New mathematics to quantify fluctuations and extremes in dynamical
+    systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Many problems in the natural world result from the cumulative effect of
+    extreme events in complex dynamical systems. Dynamical models of ecological and
+    physical processes have internal variables that can combine to produce large observable
+    changes. Quantitative estimation of the variability of these chaotic models is
+    difficult because of the time dependence of the dynamics and their "long memory"�
+    due to significant deterministic components. This project aims to develop mathematics
+    and numerics to accurately quantify and assess these complicated variations. The
+    project expects to provide powerful tools to predict harmful outcomes in biogeophysical
+    systems, and assist with the development of mitigation strategies.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 401679.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA2522-V1
+  ga_id: GA2522
+  publish_date: '2021-05-11'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2522-V2
+  ga_id: GA2522
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2522-V3
+  ga_id: GA2522
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

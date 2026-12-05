@@ -1,0 +1,37 @@
+award:
+  ga_id: GA14196
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite - CoS
+  sub_program: Flexible Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Flexible respite is services that offer any combination of own home, community
+    based, recreation activities and overnight centre-based respite. Flexible respite
+    may include sub-contracting only when the funding dollars come from respite resources.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 12131.76
+  variation_value: -9098.82
+  recipient_name: ARC Disability Services Inc
+  recipient_abn: '59187522904'
+  recipient_suburb: MANUNDA
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3032.9400000000005
+revisions:
+- ga_version_id: GA14196-V1
+  ga_id: GA14196
+  publish_date: '2018-09-18'
+  value: -9098.82
+  reason: Decrease
+- ga_version_id: GA14196-V2
+  ga_id: GA14196
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date

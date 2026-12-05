@@ -1,0 +1,45 @@
+award:
+  ga_id: GA572894
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 5706595.4
+  variation_value: 223139.27
+  recipient_name: Claro Disability Services Pty Ltd
+  recipient_abn: '19082554630'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5929734.67
+revisions:
+- ga_version_id: GA572894-V1
+  ga_id: GA572894
+  publish_date: '2026-07-23'
+  value: -22401.41
+  reason: Decrease in funding
+- ga_version_id: GA572894-V2
+  ga_id: GA572894
+  publish_date: '2026-08-19'
+  value: 257702.5
+  reason: Increase in funding
+- ga_version_id: GA572894-V3
+  ga_id: GA572894
+  publish_date: '2026-09-17'
+  value: -4128.74
+  reason: Decrease in funding
+- ga_version_id: GA572894-V4
+  ga_id: GA572894
+  publish_date: '2026-11-26'
+  value: -8033.08
+  reason: Decrease in funding

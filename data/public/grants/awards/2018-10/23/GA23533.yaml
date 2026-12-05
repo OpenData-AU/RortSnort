@@ -1,0 +1,32 @@
+award:
+  ga_id: GA23533
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural and Remote Training Programme
+  sub_program: Rural and Remote Training Project -  Health Workforce
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Provides funding to registered training organisations to deliver accredited
+    aged care training to Aboriginal and Torres Strait Islander personal care workers
+    in remote areas of Queensland, Western Australia, and South Australia
+  approval_date: '2018-06-07'
+  publish_date: '2018-10-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 486720.0
+  variation_value: 493534.08
+  recipient_name: TAFE SA
+  recipient_abn: '67828419300'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 980254.0800000001
+revisions:
+- ga_version_id: GA23533-V1
+  ga_id: GA23533
+  publish_date: '2020-08-26'
+  value: 493534.08
+  reason: Change to End Date

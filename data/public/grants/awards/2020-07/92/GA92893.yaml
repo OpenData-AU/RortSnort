@@ -1,0 +1,38 @@
+award:
+  ga_id: GA92893
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 100924.47
+  variation_value: 17942.13
+  recipient_name: Overall Children's Services PTY LTD
+  recipient_abn: '58156457644'
+  recipient_suburb: Mount Evelyn
+  recipient_postcode: '3796'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3796
+  total_value: 118866.6
+revisions:
+- ga_version_id: GA92893-V1
+  ga_id: GA92893
+  publish_date: '2020-09-01'
+  value: 13456.6
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA92893-V2
+  ga_id: GA92893
+  publish_date: '2020-09-29'
+  value: 4485.53
+  reason: Two Week Extension Victoria

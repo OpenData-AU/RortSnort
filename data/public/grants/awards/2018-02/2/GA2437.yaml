@@ -1,0 +1,49 @@
+award:
+  ga_id: GA2437
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Coherent control engineering for state estimation in quantum linear
+    systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop new methodologies for designing coherent controllers
+    to facilitate optimal estimation in systems incorporating quantum sensors such
+    as optomechanical and atom-interference sensors. New quantum sensors are being
+    developed which have the potential to achieve sensitivities approaching fundamental
+    physical limits. However to fully exploit these devices, this project will develop
+    new control engineering and signal processing methods taking into account the
+    fundamental properties of quantum systems and noise. This will enable quantum
+    sensors to be applied to a wide range of applications including transport, medical
+    imaging, civil engineering, and the detection of hazards.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 441285.0
+  variation_value: null
+  recipient_name: The Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA2437-V1
+  ga_id: GA2437
+  publish_date: '2019-07-16'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2437-V2
+  ga_id: GA2437
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2437-V3
+  ga_id: GA2437
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

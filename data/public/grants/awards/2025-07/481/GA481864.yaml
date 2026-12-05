@@ -1,0 +1,35 @@
+award:
+  ga_id: GA481864
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Headspace Centres and Satellites
+  sub_program: PHN Headspace Centres and Satellites
+  category: Public Health Services
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: PHN Headspace Centres and Satellites
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2028-06-30'
+  value: 20548868.61
+  variation_value: 23521576.089999996
+  recipient_name: EIS Health Limited
+  recipient_abn: '68603815818'
+  recipient_suburb: MASCOT
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 44070444.699999996
+revisions:
+- ga_version_id: GA481864-V1
+  ga_id: GA481864
+  publish_date: '2026-01-14'
+  value: 2194500.01
+  reason: Increase in funding
+- ga_version_id: GA481864-V2
+  ga_id: GA481864
+  publish_date: '2026-11-11'
+  value: 21327076.08
+  reason: Change to End Date

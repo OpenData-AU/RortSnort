@@ -1,0 +1,37 @@
+award:
+  ga_id: GA5650
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 15558.1
+  variation_value: 3205.0
+  recipient_name: Nexus Primary Health
+  recipient_abn: '40685448071'
+  recipient_suburb: BROADFORD
+  recipient_postcode: '3658'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18763.1
+revisions:
+- ga_version_id: GA5650-V1
+  ga_id: GA5650
+  publish_date: '2019-02-26'
+  value: 12819.95
+  reason: Increase in funding
+- ga_version_id: GA5650-V2
+  ga_id: GA5650
+  publish_date: '2020-08-26'
+  value: -9614.95
+  reason: Decrease in funding

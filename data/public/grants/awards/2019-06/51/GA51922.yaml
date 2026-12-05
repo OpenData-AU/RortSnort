@@ -1,0 +1,50 @@
+award:
+  ga_id: GA51922
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5363
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2019-03-25'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-18'
+  end_date: '2022-06-30'
+  value: 350241.34
+  variation_value: 451240.07
+  recipient_name: Nexus Primary Health
+  recipient_abn: '40685448071'
+  recipient_suburb: BROADFORD
+  recipient_postcode: '3658'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 801481.41
+revisions:
+- ga_version_id: GA51922-V1
+  ga_id: GA51922
+  publish_date: '2022-02-01'
+  value: 120967.99
+  reason: Increase in funding
+- ga_version_id: GA51922-V2
+  ga_id: GA51922
+  publish_date: '2022-03-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51922-V3
+  ga_id: GA51922
+  publish_date: '2023-06-30'
+  value: 381232.21
+  reason: Change to End Date
+- ga_version_id: GA51922-V4
+  ga_id: GA51922
+  publish_date: '2024-08-20'
+  value: 15362.3
+  reason: Increase in funding
+- ga_version_id: GA51922-V5
+  ga_id: GA51922
+  publish_date: '2026-02-19'
+  value: -66322.43
+  reason: Decrease in funding

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA319518
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Research Centres - ATODB
+  sub_program: Research Centres ? ATODB
+  category: Addiction and Substance Abuse
+  go_id: GO6015
+  selection_process: Closed Non-Competitive
+  purpose: Research Centres ? ATODB
+  approval_date: '2023-04-21'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 1702000.0
+  variation_value: 1702000.0
+  recipient_name: Flinders University
+  recipient_abn: '65542596200'
+  recipient_suburb: BEDFORD PARK
+  recipient_postcode: '5042'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3404000.0
+revisions:
+- ga_version_id: GA319518-V1
+  ga_id: GA319518
+  publish_date: '2025-06-11'
+  value: 1702000.0
+  reason: Change to End Date

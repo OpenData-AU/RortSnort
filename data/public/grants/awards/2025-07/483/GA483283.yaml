@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483283
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 156724.84
+  variation_value: 5680.12
+  recipient_name: Temora Shire Council
+  recipient_abn: '55048860109'
+  recipient_suburb: TEMORA
+  recipient_postcode: '2666'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 162404.96
+revisions:
+- ga_version_id: GA483283-V1
+  ga_id: GA483283
+  publish_date: '2026-02-04'
+  value: 3435.81
+  reason: Increase in funding
+- ga_version_id: GA483283-V2
+  ga_id: GA483283
+  publish_date: '2026-11-26'
+  value: 2244.31
+  reason: Increase in funding

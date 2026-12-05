@@ -1,0 +1,40 @@
+award:
+  ga_id: GA366575
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: CDC Stream 2 - CJD Support Group Network
+  sub_program: Stream 2 - Creutzfeldt-Jakob Disease Support Group Network
+  category: Health Promotion and Prevention Programs
+  go_id: GO6566
+  selection_process: Open Non-competitive
+  purpose: Stream 2 - Creutzfeldt-Jakob Disease Support Group Network
+  approval_date: '2023-12-21'
+  publish_date: '2024-05-06'
+  start_date: '2024-04-11'
+  end_date: '2028-07-30'
+  value: 1259500.0
+  variation_value: 33302.78
+  recipient_name: C J D Support Group Network Pty Ltd
+  recipient_abn: '63108281269'
+  recipient_suburb: DURAL
+  recipient_postcode: '2158'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1292802.78
+revisions:
+- ga_version_id: GA366575-V1
+  ga_id: GA366575
+  publish_date: '2025-01-21'
+  value: 9546.9
+  reason: Increase in funding
+- ga_version_id: GA366575-V2
+  ga_id: GA366575
+  publish_date: '2025-09-26'
+  value: 9264.26
+  reason: Increase in funding
+- ga_version_id: GA366575-V3
+  ga_id: GA366575
+  publish_date: '2026-11-26'
+  value: 14491.62
+  reason: Increase in funding

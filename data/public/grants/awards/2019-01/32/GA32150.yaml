@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32150
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Network Members
+  sub_program: CVS Network Member
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Network Members
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 13750.0
+  variation_value: 75587.14
+  recipient_name: Southern Volunteering (SA) Incorporated
+  recipient_abn: '60228293880'
+  recipient_suburb: CHRISTIES BEACH
+  recipient_postcode: '5165'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 89337.14
+revisions:
+- ga_version_id: GA32150-V1
+  ga_id: GA32150
+  publish_date: '2020-08-26'
+  value: 22000.0
+  reason: Increase in funding
+- ga_version_id: GA32150-V2
+  ga_id: GA32150
+  publish_date: '2021-04-12'
+  value: 27773.85
+  reason: Increase in funding
+- ga_version_id: GA32150-V3
+  ga_id: GA32150
+  publish_date: '2021-06-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32150-V4
+  ga_id: GA32150
+  publish_date: '2022-05-04'
+  value: 24860.0
+  reason: Increase in funding
+- ga_version_id: GA32150-V5
+  ga_id: GA32150
+  publish_date: '2022-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32150-V6
+  ga_id: GA32150
+  publish_date: '2023-06-30'
+  value: 953.29
+  reason: Increase in funding

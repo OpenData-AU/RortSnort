@@ -1,0 +1,35 @@
+award:
+  ga_id: GA236319
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-04-06'
+  publish_date: '2022-05-10'
+  start_date: '2022-05-06'
+  end_date: '2022-06-30'
+  value: 3300.0
+  variation_value: 2040.0
+  recipient_name: Migrant Resource Centre, North West Region Inc.
+  recipient_abn: '94440426277'
+  recipient_suburb: ST ALBANS
+  recipient_postcode: '3021'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5340.0
+revisions:
+- ga_version_id: GA236319-V1
+  ga_id: GA236319
+  publish_date: '2022-08-31'
+  value: 2040.0
+  reason: Increase in funding
+- ga_version_id: GA236319-V2
+  ga_id: GA236319
+  publish_date: '2022-09-23'
+  value: null
+  reason: Change to End Date

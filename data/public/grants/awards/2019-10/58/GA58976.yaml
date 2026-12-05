@@ -1,0 +1,47 @@
+award:
+  ga_id: GA58976
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Behaviour/Specialist Intervention
+  sub_program: Behaviour/Specialist Intervention
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: These include the range of services relating to supporting people with
+    challenging behaviours and include intensive intervention support, training and
+    education in positive behaviour support and consultancy services for other professionals.
+  approval_date: '2019-08-26'
+  publish_date: '2019-10-03'
+  start_date: '2019-09-25'
+  end_date: '2020-06-30'
+  value: 17284.51
+  variation_value: 31400.19
+  recipient_name: New Horizons Enterprises Limited
+  recipient_abn: '42002066604'
+  recipient_suburb: NORTH RYDE
+  recipient_postcode: '2113'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 48684.7
+revisions:
+- ga_version_id: GA58976-V1
+  ga_id: GA58976
+  publish_date: '2020-03-31'
+  value: 12589.95
+  reason: Increase in funding
+- ga_version_id: GA58976-V2
+  ga_id: GA58976
+  publish_date: '2020-05-07'
+  value: 24715.78
+  reason: Increase in funding
+- ga_version_id: GA58976-V3
+  ga_id: GA58976
+  publish_date: '2020-05-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA58976-V4
+  ga_id: GA58976
+  publish_date: '2020-05-19'
+  value: -5905.54
+  reason: Decrease in funding

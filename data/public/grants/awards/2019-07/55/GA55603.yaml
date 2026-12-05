@@ -1,0 +1,32 @@
+award:
+  ga_id: GA55603
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-03-09'
+  publish_date: '2019-07-11'
+  start_date: '2019-06-25'
+  end_date: '2020-06-30'
+  value: 266448.92
+  variation_value: -53550.99
+  recipient_name: Caringa Australia Limited
+  recipient_abn: '57250634865'
+  recipient_suburb: GRAFTON
+  recipient_postcode: '2460'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 212897.93
+revisions:
+- ga_version_id: GA55603-V1
+  ga_id: GA55603
+  publish_date: '2020-08-26'
+  value: -53550.99
+  reason: Decrease in funding

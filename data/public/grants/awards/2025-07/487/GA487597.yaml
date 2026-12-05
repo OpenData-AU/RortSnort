@@ -1,0 +1,32 @@
+award:
+  ga_id: GA487597
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 138654.96
+  variation_value: -103977.37
+  recipient_name: Stroud Community Care Ltd
+  recipient_abn: '23331516307'
+  recipient_suburb: STROUD
+  recipient_postcode: '2425'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 34677.59
+revisions:
+- ga_version_id: GA487597-V1
+  ga_id: GA487597
+  publish_date: '2026-04-14'
+  value: -103977.37
+  reason: Decrease in funding

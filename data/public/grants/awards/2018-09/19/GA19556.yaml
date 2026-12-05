@@ -1,0 +1,46 @@
+award:
+  ga_id: GA19556
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-07-01'
+  publish_date: '2018-09-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 29452.15
+  variation_value: 45660.04
+  recipient_name: Town & Country Community Options Limited
+  recipient_abn: '57065650964'
+  recipient_suburb: MARYBOROUGH
+  recipient_postcode: '4650'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 75112.19
+revisions:
+- ga_version_id: GA19556-V1
+  ga_id: GA19556
+  publish_date: '2019-03-29'
+  value: 30188.45
+  reason: Increase in funding
+- ga_version_id: GA19556-V2
+  ga_id: GA19556
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA19556-V3
+  ga_id: GA19556
+  publish_date: '2020-08-26'
+  value: 30943.17
+  reason: Change to End Date
+- ga_version_id: GA19556-V4
+  ga_id: GA19556
+  publish_date: '2020-12-17'
+  value: -15471.58
+  reason: Decrease in funding

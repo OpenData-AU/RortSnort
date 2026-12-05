@@ -1,0 +1,55 @@
+award:
+  ga_id: GA201714
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-11'
+  start_date: '2021-11-10'
+  end_date: '2022-12-31'
+  value: 497606.12
+  variation_value: 233140.13999999998
+  recipient_name: Fairhaven Services Ltd
+  recipient_abn: '83058123729'
+  recipient_suburb: WEST GOSFORD
+  recipient_postcode: '2250'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 730746.26
+revisions:
+- ga_version_id: GA201714-V1
+  ga_id: GA201714
+  publish_date: '2021-12-02'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA201714-V2
+  ga_id: GA201714
+  publish_date: '2022-06-15'
+  value: 7335.12
+  reason: Increase in funding
+- ga_version_id: GA201714-V3
+  ga_id: GA201714
+  publish_date: '2022-08-05'
+  value: 5752.88
+  reason: Increase in funding
+- ga_version_id: GA201714-V4
+  ga_id: GA201714
+  publish_date: '2022-11-01'
+  value: 214375.33
+  reason: Increase in funding
+- ga_version_id: GA201714-V5
+  ga_id: GA201714
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA201714-V6
+  ga_id: GA201714
+  publish_date: '2023-07-31'
+  value: 5676.81
+  reason: Increase in funding

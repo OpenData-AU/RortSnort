@@ -1,0 +1,37 @@
+award:
+  ga_id: GA58716
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Media and Communications Strategies
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO4288
+  selection_process: Closed Non-Competitive
+  purpose: Reduce the stigma around suicide and raise awareness of suicide prevention
+    through population based campaigns and web-based resources as well as reduce inappropriate
+    media coverage of suicide.
+  approval_date: '2019-03-05'
+  publish_date: '2019-09-27'
+  start_date: '2019-09-19'
+  end_date: '2021-06-30'
+  value: 2750964.0
+  variation_value: 1375482.0
+  recipient_name: Hunter New England Local Health District
+  recipient_abn: '63598010203'
+  recipient_suburb: NEW LAMBTON
+  recipient_postcode: '2305'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4126446.0
+revisions:
+- ga_version_id: GA58716-V1
+  ga_id: GA58716
+  publish_date: '2021-02-26'
+  value: 1375482.0
+  reason: Increase in funding
+- ga_version_id: GA58716-V2
+  ga_id: GA58716
+  publish_date: '2021-06-01'
+  value: null
+  reason: Change to End Date

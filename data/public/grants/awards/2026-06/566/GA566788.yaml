@@ -1,0 +1,30 @@
+award:
+  ga_id: GA566788
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Measure - Specialist Dementia Care Units
+  sub_program: Specialist Dementia Care Units
+  category: Dementia
+  go_id: GO5304
+  selection_process: Targeted or Restricted Competitive
+  purpose: Specialist Dementia Care Units
+  approval_date: '2026-03-26'
+  publish_date: '2026-06-25'
+  start_date: '2026-06-22'
+  end_date: '2030-06-30'
+  value: 5301053.56
+  variation_value: -669379.04
+  recipient_name: St Agnes' Care & Lifestyle
+  recipient_abn: '98002683703'
+  recipient_suburb: PORT MACQUARIE
+  recipient_postcode: '2444'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4631674.52
+revisions:
+- ga_version_id: GA566788-V1
+  ga_id: GA566788
+  publish_date: '2026-11-26'
+  value: -669379.04
+  reason: Decrease in funding

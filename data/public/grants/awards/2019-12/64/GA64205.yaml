@@ -1,0 +1,31 @@
+award:
+  ga_id: GA64205
+  uuid: null
+  agency: Attorney-General's Department
+  program: Native Title Respondents Scheme
+  sub_program: Financial Assistance
+  category: Legal Services
+  go_id: GO358
+  selection_process: Demand Driven
+  purpose: Financial assistance
+  approval_date: '2019-11-28'
+  publish_date: '2019-12-02'
+  start_date: '2019-11-29'
+  end_date: '2020-04-30'
+  value: 5868.0
+  variation_value: 5868.0
+  recipient_name: n/a
+  recipient_abn: null
+  recipient_suburb: n/a
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: 11736.0
+revisions:
+- ga_version_id: GA64205-V1
+  ga_id: GA64205
+  publish_date: '2020-01-30'
+  value: 5868.0
+  reason: Correction to published grant amount and inclusion of internal reference
+    number

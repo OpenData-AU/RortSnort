@@ -1,0 +1,60 @@
+award:
+  ga_id: GA190664
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2021-07-21'
+  publish_date: '2021-10-01'
+  start_date: '2021-10-01'
+  end_date: '2022-06-30'
+  value: 63538.19
+  variation_value: 167963.14
+  recipient_name: Stroke and Disability Information (Hunter) Incorporated
+  recipient_abn: '42276534705'
+  recipient_suburb: CHARLESTOWN
+  recipient_postcode: '2290'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 231501.33000000002
+revisions:
+- ga_version_id: GA190664-V1
+  ga_id: GA190664
+  publish_date: '2022-03-11'
+  value: 85988.35
+  reason: Increase in funding
+- ga_version_id: GA190664-V2
+  ga_id: GA190664
+  publish_date: '2022-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA190664-V3
+  ga_id: GA190664
+  publish_date: '2023-05-16'
+  value: 81974.79
+  reason: Increase in funding
+- ga_version_id: GA190664-V4
+  ga_id: GA190664
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA190664-V5
+  ga_id: GA190664
+  publish_date: '2024-06-21'
+  value: 84843.9
+  reason: Increase in funding
+- ga_version_id: GA190664-V6
+  ga_id: GA190664
+  publish_date: '2024-09-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA190664-V7
+  ga_id: GA190664
+  publish_date: '2025-04-28'
+  value: -84843.9
+  reason: Decrease in funding

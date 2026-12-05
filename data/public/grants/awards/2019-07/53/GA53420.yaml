@@ -1,0 +1,45 @@
+award:
+  ga_id: GA53420
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian Nurse Family Partnership Programme (ANFPP)
+  sub_program: Australian Nurse Family Partnership Programme (ANFPP)
+  category: Indigenous Health
+  go_id: GO5421
+  selection_process: Closed Non-Competitive
+  purpose: Health at Home Plus
+  approval_date: '2019-03-26'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 2919317.01
+  variation_value: 4090969.2299999995
+  recipient_name: Durri Aboriginal Corporation Medical Service
+  recipient_abn: '52730046875'
+  recipient_suburb: KEMPSEY
+  recipient_postcode: '2440'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7010286.239999999
+revisions:
+- ga_version_id: GA53420-V1
+  ga_id: GA53420
+  publish_date: '2022-03-15'
+  value: 3036244.77
+  reason: Increase in funding
+- ga_version_id: GA53420-V2
+  ga_id: GA53420
+  publish_date: '2022-05-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53420-V3
+  ga_id: GA53420
+  publish_date: '2025-07-17'
+  value: 4305170.1
+  reason: Change to End Date
+- ga_version_id: GA53420-V4
+  ga_id: GA53420
+  publish_date: '2026-03-12'
+  value: -3250445.64
+  reason: Decrease in funding

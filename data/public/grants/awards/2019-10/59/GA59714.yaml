@@ -1,0 +1,34 @@
+award:
+  ga_id: GA59714
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Restoration Work at St George's Church Battery Point project will
+    repair old and damaged drainage, building walls, windows and electrical systems,
+    and restore the stonework on the portico and tower of the church.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To provide a reduction in maintenance costs and to make the building safe
+    for volunteers, staff, community groups, tourists, visitors and worshipers.
+  approval_date: '2019-06-17'
+  publish_date: '2019-10-21'
+  start_date: '2019-10-08'
+  end_date: '2021-06-30'
+  value: 1760000.0
+  variation_value: null
+  recipient_name: The Trustees of the Diocese of Tasmania
+  recipient_abn: '28082125921'
+  recipient_suburb: Battery Point
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: TAS 7004
+  total_value: null
+revisions:
+- ga_version_id: GA59714-V1
+  ga_id: GA59714
+  publish_date: '2021-11-26'
+  value: null
+  reason: Extend end date, add GO reference

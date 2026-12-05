@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486332
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal preparation
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 239643.62
+  variation_value: 5253.62
+  recipient_name: All Aged Care Ltd
+  recipient_abn: '63073804278'
+  recipient_suburb: SPRING HILL
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 244897.24
+revisions:
+- ga_version_id: GA486332-V1
+  ga_id: GA486332
+  publish_date: '2026-01-21'
+  value: 5253.62
+  reason: Increase in funding

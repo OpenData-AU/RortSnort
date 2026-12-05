@@ -1,0 +1,37 @@
+award:
+  ga_id: GA4582
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: NSW - Wilcannia Parenting Support Project - 2018
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2017-11-13'
+  publish_date: '2018-03-19'
+  start_date: '2018-01-01'
+  end_date: '2018-12-31'
+  value: 255856.92
+  variation_value: -128495.95
+  recipient_name: Save the Children Australia Trust
+  recipient_abn: '79685451696'
+  recipient_suburb: CARLTON
+  recipient_postcode: '3053'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 127360.97000000002
+revisions:
+- ga_version_id: GA4582-V1
+  ga_id: GA4582
+  publish_date: '2018-08-27'
+  value: -128495.95
+  reason: Decrease of the grant value.
+- ga_version_id: GA4582-V2
+  ga_id: GA4582
+  publish_date: '2018-11-09'
+  value: null
+  reason: Reduction to the grant term.

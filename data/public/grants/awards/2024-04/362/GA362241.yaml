@@ -1,0 +1,37 @@
+award:
+  ga_id: GA362241
+  uuid: null
+  agency: National Emergency Management Agency
+  program: Recovery Assistance - New Zealand Visa Holders
+  sub_program: To provide recovery payments to assist individuals and communities
+    to recover following a disaster
+  category: Disaster Relief
+  go_id: GO6559
+  selection_process: Demand Driven
+  purpose: These payments are intended to provide financial assistance to help New
+    Zealand visa holders
+  approval_date: '2023-07-01'
+  publish_date: '2024-04-03'
+  start_date: '2023-07-01'
+  end_date: '2024-01-01'
+  value: 94400.0
+  variation_value: 1127400.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: NATIONAL
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1221800.0
+revisions:
+- ga_version_id: GA362241-V1
+  ga_id: GA362241
+  publish_date: '2024-04-03'
+  value: null
+  reason: Incorrect closing date
+- ga_version_id: GA362241-V2
+  ga_id: GA362241
+  publish_date: '2024-08-27'
+  value: 1127400.0
+  reason: Update volume and value of grant

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA572896
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-04-29'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 10404294.5
+  variation_value: -632273.4400000001
+  recipient_name: Disability Services Commission
+  recipient_abn: '36922715369'
+  recipient_suburb: FREMANTLE
+  recipient_postcode: '6160'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9772021.06
+revisions:
+- ga_version_id: GA572896-V1
+  ga_id: GA572896
+  publish_date: '2026-09-10'
+  value: 464399.6
+  reason: Increase in funding
+- ga_version_id: GA572896-V2
+  ga_id: GA572896
+  publish_date: '2026-09-17'
+  value: -1096673.04
+  reason: Decrease in funding

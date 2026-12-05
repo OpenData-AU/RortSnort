@@ -1,0 +1,44 @@
+award:
+  ga_id: GA215268
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Investigating non-canonical RNA processing in developing spermatids
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: RNA combines the information content of DNA and the physical properties
+    of proteins. These features mean it's emerging as a major player for new knowledge;
+    for answers to fundamental questions in biology, and for applications in biotechnology.
+    This project aims to understand how non-canonical RNA processing events control
+    gene expression. How mRNA is processed post-transcriptionally for selective storage,
+    translation, stabilisation or decay to control development.  RNA-driven processes
+    program morphogenesis and differentiation of spermatids, but via mechanisms only
+    poorly understood. Uncovering the function of extensive cytoplasmic polyadenylation,
+    which is essential for murine fertility, may fuel the next wave of RNA biotech
+    applications.
+  approval_date: '2022-01-19'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-19'
+  end_date: '2024-12-31'
+  value: 570000.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3168'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3168
+  total_value: null
+revisions:
+- ga_version_id: GA215268-V1
+  ga_id: GA215268
+  publish_date: '2023-04-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215268-V2
+  ga_id: GA215268
+  publish_date: '2025-05-13'
+  value: null
+  reason: Variation to Grant

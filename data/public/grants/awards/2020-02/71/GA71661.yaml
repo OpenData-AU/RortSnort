@@ -1,0 +1,42 @@
+award:
+  ga_id: GA71661
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite - CoS
+  sub_program: Flexible Respite - CoS
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Flexible respite is services that offer any combination of own home, community
+    based, recreation activities and overnight centre-based respite. Flexible respite
+    may include sub-contracting only when the funding dollars come from respite resources.
+  approval_date: '2019-11-26'
+  publish_date: '2020-02-25'
+  start_date: '2020-01-01'
+  end_date: '2020-06-30'
+  value: 5456.88
+  variation_value: 2796.6499999999996
+  recipient_name: Vivability Limited
+  recipient_abn: '75628890237'
+  recipient_suburb: BATHURST
+  recipient_postcode: '2795'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8253.529999999999
+revisions:
+- ga_version_id: GA71661-V1
+  ga_id: GA71661
+  publish_date: '2020-04-22'
+  value: 11186.6
+  reason: Increase in funding
+- ga_version_id: GA71661-V2
+  ga_id: GA71661
+  publish_date: '2020-05-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA71661-V3
+  ga_id: GA71661
+  publish_date: '2020-09-14'
+  value: -8389.95
+  reason: Decrease in funding

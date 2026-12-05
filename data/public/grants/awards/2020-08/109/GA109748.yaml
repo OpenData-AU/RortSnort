@@ -1,0 +1,45 @@
+award:
+  ga_id: GA109748
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 67920.0
+  variation_value: 36360.0
+  recipient_name: Gilgandra Shire Council
+  recipient_abn: '47979060715'
+  recipient_suburb: GILGANDRA
+  recipient_postcode: '2827'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 104280.0
+revisions:
+- ga_version_id: GA109748-V1
+  ga_id: GA109748
+  publish_date: '2021-02-11'
+  value: 33960.0
+  reason: Increase in funding
+- ga_version_id: GA109748-V2
+  ga_id: GA109748
+  publish_date: '2021-04-13'
+  value: -33960.0
+  reason: Decrease in funding
+- ga_version_id: GA109748-V3
+  ga_id: GA109748
+  publish_date: '2021-04-21'
+  value: 36360.0
+  reason: Increase in funding
+- ga_version_id: GA109748-V4
+  ga_id: GA109748
+  publish_date: '2021-04-27'
+  value: null
+  reason: Change to End Date

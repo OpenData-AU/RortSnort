@@ -1,0 +1,43 @@
+award:
+  ga_id: GA403591
+  uuid: null
+  agency: Department of Social Services
+  program: Individual Placement and Support Program
+  sub_program: Individual Placement and Support Program
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Integrates employment & vocational support with clinical mental health
+    & non-vocational support, & focuses on the individual needs of young people up
+    to 25 years old with mental illness who are seeking to enter or remain in education
+    or employment.
+  approval_date: '2021-02-12'
+  publish_date: '2024-11-15'
+  start_date: '2024-11-04'
+  end_date: '2025-06-30'
+  value: 274455.2
+  variation_value: 1098798.95
+  recipient_name: Wesley Mission Queensland Limited
+  recipient_abn: '71675794911'
+  recipient_suburb: CHERMSIDE
+  recipient_postcode: '4032'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1373254.15
+revisions:
+- ga_version_id: GA403591-V1
+  ga_id: GA403591
+  publish_date: '2025-08-12'
+  value: 973500.0
+  reason: Change to End Date
+- ga_version_id: GA403591-V2
+  ga_id: GA403591
+  publish_date: '2025-09-26'
+  value: 72868.43
+  reason: Increase in funding
+- ga_version_id: GA403591-V3
+  ga_id: GA403591
+  publish_date: '2026-09-10'
+  value: 52430.52
+  reason: Increase in funding

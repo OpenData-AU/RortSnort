@@ -1,0 +1,50 @@
+award:
+  ga_id: GA199910
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-01'
+  start_date: '2021-10-27'
+  end_date: '2022-12-31'
+  value: 680856.57
+  variation_value: 1053202.03
+  recipient_name: ARC Disability Services Inc
+  recipient_abn: '59187522904'
+  recipient_suburb: MANUNDA
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1734058.6
+revisions:
+- ga_version_id: GA199910-V1
+  ga_id: GA199910
+  publish_date: '2022-03-08'
+  value: 244242.75
+  reason: Increase in funding
+- ga_version_id: GA199910-V2
+  ga_id: GA199910
+  publish_date: '2022-08-15'
+  value: 15978.04
+  reason: Increase in funding
+- ga_version_id: GA199910-V3
+  ga_id: GA199910
+  publish_date: '2022-10-19'
+  value: 777331.23
+  reason: Increase in funding
+- ga_version_id: GA199910-V4
+  ga_id: GA199910
+  publish_date: '2022-12-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA199910-V5
+  ga_id: GA199910
+  publish_date: '2023-07-31'
+  value: 15650.01
+  reason: Increase in funding

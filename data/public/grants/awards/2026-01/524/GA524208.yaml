@@ -1,0 +1,41 @@
+award:
+  ga_id: GA524208
+  uuid: null
+  agency: Department of Social Services
+  program: Family Mental Health Support Services
+  sub_program: Family Mental Health Support Services
+  category: Mental Health
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Provide intervention and support for children and young people through
+    strength-based and early intervention strategies that are holistic and family-centred.
+  approval_date: '2021-02-10'
+  publish_date: '2026-01-07'
+  start_date: '2026-01-01'
+  end_date: '2026-06-30'
+  value: 336922.8
+  variation_value: 604879.22
+  recipient_name: Mission Australia
+  recipient_abn: '15000002522'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 941802.02
+revisions:
+- ga_version_id: GA524208-V1
+  ga_id: GA524208
+  publish_date: '2026-03-19'
+  value: 319173.41
+  reason: Change to End Date
+- ga_version_id: GA524208-V2
+  ga_id: GA524208
+  publish_date: '2026-05-20'
+  value: 227981.01
+  reason: Change to End Date
+- ga_version_id: GA524208-V3
+  ga_id: GA524208
+  publish_date: '2026-09-25'
+  value: 57724.8
+  reason: Increase in funding

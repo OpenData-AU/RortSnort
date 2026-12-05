@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572766
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 3472061.12
+  variation_value: 157411.32
+  recipient_name: Help at Home Incorporated
+  recipient_abn: '83377896070'
+  recipient_suburb: MAYLANDS
+  recipient_postcode: '5069'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3629472.44
+revisions:
+- ga_version_id: GA572766-V1
+  ga_id: GA572766
+  publish_date: '2026-08-19'
+  value: 157411.32
+  reason: Increase in funding

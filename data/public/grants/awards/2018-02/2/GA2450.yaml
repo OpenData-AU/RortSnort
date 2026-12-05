@@ -1,0 +1,44 @@
+award:
+  ga_id: GA2450
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Distributed nonlinear control based on differential dissipativity
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to investigate the process control methodologies crucial
+    to smart manufacturing It aims to develop a distributed optimisation-based nonlinear
+    control approach for plant-wide flexible manufacturing, which can achieve time-varying
+    operational targets including production rates and product specifications to meet
+    dynamic market demands. This includes a contraction-based nonlinear distributed
+    control framework that ensures plant-wide stability at any feasible set-points
+    or references and a distributed economic model predictive control approach that
+    coordinates autonomous controllers to achieve plant-wide economic objectives in
+    a self-organising manner. The outcomes of this project are expected to form a
+    process control framework for next-generation smart plants.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 382834.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA2450-V1
+  ga_id: GA2450
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2450-V2
+  ga_id: GA2450
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant

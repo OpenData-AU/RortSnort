@@ -1,0 +1,55 @@
+award:
+  ga_id: GA351683
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-13'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 3568294.63
+  variation_value: -767792.7
+  recipient_name: Connectability Australia Limited
+  recipient_abn: '93056378299'
+  recipient_suburb: WARABROOK
+  recipient_postcode: '2304'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2800501.9299999997
+revisions:
+- ga_version_id: GA351683-V1
+  ga_id: GA351683
+  publish_date: '2024-08-20'
+  value: 82870.36
+  reason: Increase in funding
+- ga_version_id: GA351683-V2
+  ga_id: GA351683
+  publish_date: '2024-12-19'
+  value: -4054.39
+  reason: Decrease in funding
+- ga_version_id: GA351683-V3
+  ga_id: GA351683
+  publish_date: '2025-05-07'
+  value: -399146.54
+  reason: Decrease in funding
+- ga_version_id: GA351683-V4
+  ga_id: GA351683
+  publish_date: '2025-10-10'
+  value: -382030.48
+  reason: Decrease in funding
+- ga_version_id: GA351683-V5
+  ga_id: GA351683
+  publish_date: '2026-01-07'
+  value: -98225.41
+  reason: Decrease in funding
+- ga_version_id: GA351683-V6
+  ga_id: GA351683
+  publish_date: '2026-07-02'
+  value: 32793.76
+  reason: Increase in funding

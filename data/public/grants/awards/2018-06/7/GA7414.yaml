@@ -1,0 +1,35 @@
+award:
+  ga_id: GA7414
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rare Cancers Rare Diseases
+  sub_program: Rare Cancers Rare Diseases
+  category: Medical Research
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Lifting Clinical Trials Registry Capacity
+  approval_date: '2018-01-15'
+  publish_date: '2018-06-22'
+  start_date: '2018-06-06'
+  end_date: '2023-07-15'
+  value: 321912.85
+  variation_value: null
+  recipient_name: The University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: CRAWLEY
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA7414-V1
+  ga_id: GA7414
+  publish_date: '2018-07-13'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA7414-V2
+  ga_id: GA7414
+  publish_date: '2021-02-01'
+  value: null
+  reason: Decrease in funding

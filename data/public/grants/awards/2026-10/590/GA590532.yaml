@@ -1,0 +1,32 @@
+award:
+  ga_id: GA590532
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: NHT Capacity Building Grants
+  sub_program: NHT Capacity Building Grants
+  category: Farming
+  go_id: GO7540
+  selection_process: Open Competitive
+  purpose: To conserve, repair and replenish Australia?s natural capital infrastructure.
+    Funding will be spent on the environment, sustainable agriculture and natural
+    resources management.
+  approval_date: '2025-08-17'
+  publish_date: '2026-10-22'
+  start_date: '2025-11-10'
+  end_date: '2028-03-31'
+  value: 2943603.3
+  variation_value: -2007506.23
+  recipient_name: University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 936097.0699999998
+revisions:
+- ga_version_id: GA590532-V1
+  ga_id: GA590532
+  publish_date: '2026-10-22'
+  value: -2007506.23
+  reason: Decrease in funding

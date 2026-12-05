@@ -1,0 +1,60 @@
+award:
+  ga_id: GA32194
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 42350.0
+  variation_value: 52556.2
+  recipient_name: Skill Centred Queensland Inc.
+  recipient_abn: '45993018598'
+  recipient_suburb: GYMPIE
+  recipient_postcode: '4570'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 94906.2
+revisions:
+- ga_version_id: GA32194-V1
+  ga_id: GA32194
+  publish_date: '2019-03-29'
+  value: 3553.85
+  reason: Increase in funding
+- ga_version_id: GA32194-V2
+  ga_id: GA32194
+  publish_date: '2020-08-26'
+  value: 9180.76
+  reason: Increase in funding
+- ga_version_id: GA32194-V3
+  ga_id: GA32194
+  publish_date: '2021-04-12'
+  value: 17834.6
+  reason: Increase in funding
+- ga_version_id: GA32194-V4
+  ga_id: GA32194
+  publish_date: '2021-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32194-V5
+  ga_id: GA32194
+  publish_date: '2022-05-04'
+  value: 21175.0
+  reason: Increase in funding
+- ga_version_id: GA32194-V6
+  ga_id: GA32194
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32194-V7
+  ga_id: GA32194
+  publish_date: '2023-07-07'
+  value: 811.99
+  reason: Increase in funding

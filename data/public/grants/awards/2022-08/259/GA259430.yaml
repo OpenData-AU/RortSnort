@@ -1,0 +1,57 @@
+award:
+  ga_id: GA259430
+  uuid: null
+  agency: Australian Centre for Disease Control
+  program: CDC Sexually Transmissible Infections - Payments to Community Based Organisations
+  sub_program: Sexually Transmissible Infections - Payments to Community Based Organisations
+  category: Public Health and Safety
+  go_id: GO5517
+  selection_process: Closed Non-Competitive
+  purpose: Providing leadership and empowering communities for the coordination of
+    the national response to blood borne viruses and sexually transmissible infections
+    (STI's) through a number of national strategies and initiatives to combat STI's.
+  approval_date: '2022-03-14'
+  publish_date: '2022-08-04'
+  start_date: '2022-07-14'
+  end_date: '2026-06-30'
+  value: 2180002.0
+  variation_value: 21460395.0
+  recipient_name: Hepatitis Australia Inc
+  recipient_abn: '38442686487'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 23640397.0
+revisions:
+- ga_version_id: GA259430-V1
+  ga_id: GA259430
+  publish_date: '2022-11-21'
+  value: 1320000.0
+  reason: Increase in funding
+- ga_version_id: GA259430-V2
+  ga_id: GA259430
+  publish_date: '2023-12-04'
+  value: 841500.0
+  reason: Increase in funding
+- ga_version_id: GA259430-V3
+  ga_id: GA259430
+  publish_date: '2024-05-13'
+  value: 271975.0
+  reason: Increase in funding
+- ga_version_id: GA259430-V4
+  ga_id: GA259430
+  publish_date: '2024-09-15'
+  value: 1708520.0
+  reason: Increase in funding
+- ga_version_id: GA259430-V5
+  ga_id: GA259430
+  publish_date: '2025-06-05'
+  value: 3033800.0
+  reason: Increase in funding
+- ga_version_id: GA259430-V6
+  ga_id: GA259430
+  publish_date: '2026-06-10'
+  value: 14284600.0
+  reason: Change to End Date

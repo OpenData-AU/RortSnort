@@ -1,0 +1,40 @@
+award:
+  ga_id: GA256862
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2022-03-15'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-07-31'
+  value: 817578.18
+  variation_value: 1379210.52
+  recipient_name: Alzheimer's Australia WA Ltd
+  recipient_abn: '82102951986'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2196788.7
+revisions:
+- ga_version_id: GA256862-V1
+  ga_id: GA256862
+  publish_date: '2023-06-13'
+  value: 490707.44
+  reason: Change to End Date
+- ga_version_id: GA256862-V2
+  ga_id: GA256862
+  publish_date: '2024-05-29'
+  value: 888503.08
+  reason: Increase in funding
+- ga_version_id: GA256862-V3
+  ga_id: GA256862
+  publish_date: '2024-09-11'
+  value: null
+  reason: Change to End Date

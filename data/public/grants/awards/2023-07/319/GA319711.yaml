@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319711
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: ACVVS Aged Care Volunteer Visitor Scheme
+  sub_program: ACVVS Aged Care Volunteer Visitor Scheme
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 669042.53
+  variation_value: 11591.34
+  recipient_name: Lifeline Tasmania Inc.
+  recipient_abn: '63961004547'
+  recipient_suburb: BELLERIVE
+  recipient_postcode: '7018'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 680633.87
+revisions:
+- ga_version_id: GA319711-V1
+  ga_id: GA319711
+  publish_date: '2024-10-31'
+  value: 3946.78
+  reason: Increase in funding
+- ga_version_id: GA319711-V2
+  ga_id: GA319711
+  publish_date: '2025-10-02'
+  value: 7644.56
+  reason: Increase in funding

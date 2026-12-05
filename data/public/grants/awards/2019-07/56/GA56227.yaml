@@ -1,0 +1,30 @@
+award:
+  ga_id: GA56227
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Continuity of Support
+  sub_program: Continuity of Support
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Continuity of Support
+  approval_date: '2019-03-20'
+  publish_date: '2019-07-18'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 2874700.42
+  variation_value: 113366.92
+  recipient_name: WentWest Limited
+  recipient_abn: '80099255106'
+  recipient_suburb: BLACKTOWN
+  recipient_postcode: '2148'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2988067.34
+revisions:
+- ga_version_id: GA56227-V1
+  ga_id: GA56227
+  publish_date: '2020-11-09'
+  value: 113366.92
+  reason: Increase in funding

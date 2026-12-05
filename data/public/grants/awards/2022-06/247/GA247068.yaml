@@ -1,0 +1,37 @@
+award:
+  ga_id: GA247068
+  uuid: null
+  agency: Department of Defence
+  program: 428.004 - Defence research and policy
+  sub_program: Strategic Policy Grants Program (SPGP)
+  category: Defence
+  go_id: GO4935
+  selection_process: Open Competitive
+  purpose: 'The purpose of the Grant is to support the Grantee to undertake their
+    project^/, Automated Systems and Future Use-of-Force Decision Making: Anticipating
+    Effects.'
+  approval_date: '2022-03-10'
+  publish_date: '2022-06-14'
+  start_date: '2022-06-10'
+  end_date: '2024-07-31'
+  value: 237239.0
+  variation_value: null
+  recipient_name: Australian National University (Erskine)
+  recipient_abn: '52234063906'
+  recipient_suburb: Acton
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: null
+revisions:
+- ga_version_id: GA247068-V1
+  ga_id: GA247068
+  publish_date: '2023-06-02'
+  value: null
+  reason: Bulk upload given from SPGP
+- ga_version_id: GA247068-V2
+  ga_id: GA247068
+  publish_date: '2024-12-19'
+  value: null
+  reason: Variation to end date

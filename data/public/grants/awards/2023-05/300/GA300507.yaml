@@ -1,0 +1,54 @@
+award:
+  ga_id: GA300507
+  uuid: null
+  agency: Department of Social Services
+  program: Online information for parents and carers of young children with disability
+    or developmental concern
+  sub_program: Online information and resources for parents, families and carers of
+    young children with disability or developmental concerns
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Provides publicly available, evidence-based information and resources about
+    disability and developmental concerns in children to parents and carers, and the
+    broader community through online formats.
+  approval_date: '2023-03-15'
+  publish_date: '2023-05-15'
+  start_date: '2023-05-04'
+  end_date: '2025-06-30'
+  value: 1699500.0
+  variation_value: 748337.05
+  recipient_name: Raising Children Network (Australia) Limited
+  recipient_abn: '92114767949'
+  recipient_suburb: DARLINGHURST
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2447837.05
+revisions:
+- ga_version_id: GA300507-V1
+  ga_id: GA300507
+  publish_date: '2023-09-29'
+  value: 48857.27
+  reason: Increase in funding
+- ga_version_id: GA300507-V2
+  ga_id: GA300507
+  publish_date: '2023-10-20'
+  value: -11.77
+  reason: Decrease in funding
+- ga_version_id: GA300507-V3
+  ga_id: GA300507
+  publish_date: '2024-11-20'
+  value: 31504.23
+  reason: Increase in funding
+- ga_version_id: GA300507-V4
+  ga_id: GA300507
+  publish_date: '2024-12-04'
+  value: 639100.0
+  reason: Change to End Date
+- ga_version_id: GA300507-V5
+  ga_id: GA300507
+  publish_date: '2025-09-16'
+  value: 28887.32
+  reason: Increase in funding

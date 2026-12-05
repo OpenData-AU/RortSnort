@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109555
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 91840.0
+  variation_value: 45920.0
+  recipient_name: Eventide Homes (Stawell) Inc.
+  recipient_abn: '26648709275'
+  recipient_suburb: STAWELL
+  recipient_postcode: '3380'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 137760.0
+revisions:
+- ga_version_id: GA109555-V1
+  ga_id: GA109555
+  publish_date: '2021-02-11'
+  value: 45920.0
+  reason: Increase in funding
+- ga_version_id: GA109555-V2
+  ga_id: GA109555
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date

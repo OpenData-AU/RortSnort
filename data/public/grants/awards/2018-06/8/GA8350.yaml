@@ -1,0 +1,37 @@
+award:
+  ga_id: GA8350
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-05-13'
+  publish_date: '2018-06-27'
+  start_date: '2018-06-20'
+  end_date: '2019-03-03'
+  value: 55000.0
+  variation_value: 5000.0
+  recipient_name: COMMONWEALTH SCIENTIFIC AND INDUSTRIAL RESEARCH ORGANISATION
+  recipient_abn: '41687119230'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: WA 6005
+  total_value: 60000.0
+revisions:
+- ga_version_id: GA8350-V1
+  ga_id: GA8350
+  publish_date: '2018-12-04'
+  value: 5000.0
+  reason: Amend value to exclude GST
+- ga_version_id: GA8350-V2
+  ga_id: GA8350
+  publish_date: '2019-06-07'
+  value: null
+  reason: Variation to extend date

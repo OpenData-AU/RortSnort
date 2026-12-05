@@ -1,0 +1,42 @@
+award:
+  ga_id: GA5259
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-03-01'
+  publish_date: '2018-04-13'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 431252.62
+  variation_value: 181716.08000000002
+  recipient_name: The Trustee for Oncall Personnel Trust
+  recipient_abn: '69346459755'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 612968.7
+revisions:
+- ga_version_id: GA5259-V1
+  ga_id: GA5259
+  publish_date: '2018-10-29'
+  value: 6995.43
+  reason: Increase in funding
+- ga_version_id: GA5259-V2
+  ga_id: GA5259
+  publish_date: '2019-03-19'
+  value: 353660.28
+  reason: Increase in funding
+- ga_version_id: GA5259-V3
+  ga_id: GA5259
+  publish_date: '2020-08-26'
+  value: -178939.63
+  reason: Decrease in funding

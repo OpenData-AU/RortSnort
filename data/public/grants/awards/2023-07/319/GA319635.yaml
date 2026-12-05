@@ -1,0 +1,40 @@
+award:
+  ga_id: GA319635
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: ACVVS Aged Care Volunteer Visitor Scheme
+  sub_program: ACVVS Aged Care Volunteer Visitor Scheme
+  category: Aged Care
+  go_id: GO5795
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2023-02-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 1096832.55
+  variation_value: -31629.01
+  recipient_name: C Care Inc.
+  recipient_abn: '74889877822'
+  recipient_suburb: ST KILDA
+  recipient_postcode: '3182'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1065203.54
+revisions:
+- ga_version_id: GA319635-V1
+  ga_id: GA319635
+  publish_date: '2024-10-31'
+  value: 7047.81
+  reason: Increase in funding
+- ga_version_id: GA319635-V2
+  ga_id: GA319635
+  publish_date: '2025-10-02'
+  value: 13651.0
+  reason: Increase in funding
+- ga_version_id: GA319635-V3
+  ga_id: GA319635
+  publish_date: '2025-11-12'
+  value: -52327.82
+  reason: Decrease in funding

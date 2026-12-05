@@ -1,0 +1,35 @@
+award:
+  ga_id: GA16094
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2018-03-21'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 1200478.4
+  variation_value: 306608.5
+  recipient_name: Pangula Mannamurna Aboriginal Corporation
+  recipient_abn: '73627520658'
+  recipient_suburb: MOUNT GAMBIER
+  recipient_postcode: '5290'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1507086.9
+revisions:
+- ga_version_id: GA16094-V1
+  ga_id: GA16094
+  publish_date: '2022-05-02'
+  value: 306608.5
+  reason: Increase in funding
+- ga_version_id: GA16094-V2
+  ga_id: GA16094
+  publish_date: '2022-06-16'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA158848
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: DITR Female Facilities & Water Safety Stream
+  sub_program: Female Facilities & Water Safety Stream
+  category: Recreation and Sport
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Female Facilities & Water Safety Stream
+  approval_date: '2020-06-23'
+  publish_date: '2021-04-07'
+  start_date: '2021-04-06'
+  end_date: '2022-12-15'
+  value: 25000000.0
+  variation_value: -20000000.0
+  recipient_name: City of Swan
+  recipient_abn: '21086180442'
+  recipient_suburb: MIDLAND
+  recipient_postcode: '6056'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5000000.0
+revisions:
+- ga_version_id: GA158848-V1
+  ga_id: GA158848
+  publish_date: '2021-09-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA158848-V2
+  ga_id: GA158848
+  publish_date: '2023-12-04'
+  value: 20000000.0
+  reason: Change to End Date
+- ga_version_id: GA158848-V3
+  ga_id: GA158848
+  publish_date: '2026-05-14'
+  value: -40000000.0
+  reason: Decrease in funding

@@ -1,0 +1,52 @@
+award:
+  ga_id: GA338
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 246512.0
+  variation_value: -63476.66
+  recipient_name: Community Living Project Inc
+  recipient_abn: '30374065892'
+  recipient_suburb: CHRISTIES BEACH
+  recipient_postcode: '5165'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 183035.34
+revisions:
+- ga_version_id: GA338-V1
+  ga_id: GA338
+  publish_date: '2018-03-02'
+  value: 24651.2
+  reason: GST
+- ga_version_id: GA338-V2
+  ga_id: GA338
+  publish_date: '2018-06-04'
+  value: 4519.38
+  reason: Value increase
+- ga_version_id: GA338-V3
+  ga_id: GA338
+  publish_date: '2018-12-06'
+  value: -88127.86
+  reason: Decrease in funding
+- ga_version_id: GA338-V4
+  ga_id: GA338
+  publish_date: '2018-12-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA338-V5
+  ga_id: GA338
+  publish_date: '2020-08-26'
+  value: -4519.38
+  reason: Decrease in funding

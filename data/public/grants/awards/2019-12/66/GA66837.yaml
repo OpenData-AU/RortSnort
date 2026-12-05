@@ -1,0 +1,30 @@
+award:
+  ga_id: GA66837
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial assistance towards legal costs and related expenses
+  sub_program: Financial assistance
+  category: Legal Services
+  go_id: GO247
+  selection_process: Demand Driven
+  purpose: Financial assistance
+  approval_date: '2019-12-13'
+  publish_date: '2019-12-19'
+  start_date: '2019-12-15'
+  end_date: '2020-11-11'
+  value: 8800.0
+  variation_value: null
+  recipient_name: n/a
+  recipient_abn: null
+  recipient_suburb: n/a
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: null
+revisions:
+- ga_version_id: GA66837-V1
+  ga_id: GA66837
+  publish_date: '2020-01-30'
+  value: null
+  reason: Correction to published grant award amount

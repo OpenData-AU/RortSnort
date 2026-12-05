@@ -1,0 +1,36 @@
+award:
+  ga_id: GA300142
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-02-13'
+  publish_date: '2023-05-11'
+  start_date: '2023-05-09'
+  end_date: '2023-06-30'
+  value: 920.15
+  variation_value: 101.75
+  recipient_name: Superior Care Group Pty Ltd
+  recipient_abn: null
+  recipient_suburb: WELLINGTON POINT
+  recipient_postcode: '4160'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1021.9
+revisions:
+- ga_version_id: GA300142-V1
+  ga_id: GA300142
+  publish_date: '2023-10-03'
+  value: 101.75
+  reason: Increase in funding
+- ga_version_id: GA300142-V2
+  ga_id: GA300142
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,52 @@
+award:
+  ga_id: GA375806
+  uuid: null
+  agency: Department of Home Affairs
+  program: Permanent Protection Visa - Legal Assistance
+  sub_program: Permanent Protection Visa - Legal Assistance
+  category: Legal Services
+  go_id: GO6712
+  selection_process: Closed Non-Competitive
+  purpose: Provision of Government-funded voluntary, free legal services to provide
+    prospective permanent Protection visa (PPV) applicants with advice, and assist
+    completion of their PPV applications
+  approval_date: '2024-03-18'
+  publish_date: '2024-05-23'
+  start_date: '2024-05-23'
+  end_date: '2025-07-22'
+  value: 167733.0
+  variation_value: 287449.32
+  recipient_name: Legal Aid Commission (ACT)
+  recipient_abn: '40848011291'
+  recipient_suburb: CANBERRA
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 455182.32
+revisions:
+- ga_version_id: GA375806-V1
+  ga_id: GA375806
+  publish_date: '2024-07-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA375806-V2
+  ga_id: GA375806
+  publish_date: '2025-05-07'
+  value: 51745.4
+  reason: Increase in funding
+- ga_version_id: GA375806-V3
+  ga_id: GA375806
+  publish_date: '2025-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA375806-V4
+  ga_id: GA375806
+  publish_date: '2026-02-11'
+  value: 159400.0
+  reason: Increase in funding
+- ga_version_id: GA375806-V5
+  ga_id: GA375806
+  publish_date: '2026-04-09'
+  value: 76303.92
+  reason: Change to End Date

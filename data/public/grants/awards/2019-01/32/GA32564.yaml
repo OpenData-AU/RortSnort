@@ -1,0 +1,42 @@
+award:
+  ga_id: GA32564
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-11-15'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 131205.67
+  variation_value: 105509.24
+  recipient_name: St Giles Society Limited
+  recipient_abn: '79067523335'
+  recipient_suburb: NEWSTEAD
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 236714.91000000003
+revisions:
+- ga_version_id: GA32564-V1
+  ga_id: GA32564
+  publish_date: '2019-06-25'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA32564-V2
+  ga_id: GA32564
+  publish_date: '2020-08-26'
+  value: 90392.1
+  reason: Change to End Date
+- ga_version_id: GA32564-V3
+  ga_id: GA32564
+  publish_date: '2021-02-01'
+  value: 15117.14
+  reason: Increase in funding

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA106748
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 34240.0
+  variation_value: 18400.0
+  recipient_name: Cobar Shire Council
+  recipient_abn: '71579717155'
+  recipient_suburb: COBAR
+  recipient_postcode: '2835'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 52640.0
+revisions:
+- ga_version_id: GA106748-V1
+  ga_id: GA106748
+  publish_date: '2020-09-16'
+  value: 640.0
+  reason: Increase in funding
+- ga_version_id: GA106748-V2
+  ga_id: GA106748
+  publish_date: '2021-03-26'
+  value: 17760.0
+  reason: Increase in funding
+- ga_version_id: GA106748-V3
+  ga_id: GA106748
+  publish_date: '2021-04-07'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,48 @@
+award:
+  ga_id: GA96359
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 717.21
+  variation_value: 956.28
+  recipient_name: Oxley Primary School Council
+  recipient_abn: '29578703219'
+  recipient_suburb: Oxley
+  recipient_postcode: '3678'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3678
+  total_value: 1673.49
+revisions:
+- ga_version_id: GA96359-V1
+  ga_id: GA96359
+  publish_date: '2020-09-07'
+  value: 286.88
+  reason: Additional support payment eligibility
+- ga_version_id: GA96359-V2
+  ga_id: GA96359
+  publish_date: '2020-09-29'
+  value: 95.63
+  reason: Two Week Extension Victoria
+- ga_version_id: GA96359-V3
+  ga_id: GA96359
+  publish_date: '2020-10-16'
+  value: 318.76
+  reason: Low Charged Hours
+- ga_version_id: GA96359-V4
+  ga_id: GA96359
+  publish_date: '2020-10-16'
+  value: 255.01
+  reason: OSHC Extension

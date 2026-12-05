@@ -1,0 +1,60 @@
+award:
+  ga_id: GA29103
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Private searching on streaming data
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to explore secure and practical solutions for various
+    internet search types and to develop a prototype of a private searching system
+    to avoid compromising user privacy whilst sharing query requests. Searching of
+    streaming data allows collection of useful information from huge streaming sources
+    of data such as on-line news feeds and internet chat-rooms. Current solutions
+    for this problem are inefficient and restricted to a couple of simple search types,
+    and vulnerable to identifying the search requester. The project expects to develop
+    private searching tools to protect the privacy of user's search queries. This
+    will have the potential to detect any attacks to our digital infrastructure while
+    keeping the search criteria classified, and could have applications in Australian
+    counter-terrorism and homeland defence.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 350000.0
+  variation_value: null
+  recipient_name: RMIT University
+  recipient_abn: '49781030034'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA29103-V1
+  ga_id: GA29103
+  publish_date: '2021-04-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29103-V2
+  ga_id: GA29103
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29103-V3
+  ga_id: GA29103
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29103-V4
+  ga_id: GA29103
+  publish_date: '2022-11-09'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29103-V5
+  ga_id: GA29103
+  publish_date: '2024-06-24'
+  value: null
+  reason: Variation to Grant

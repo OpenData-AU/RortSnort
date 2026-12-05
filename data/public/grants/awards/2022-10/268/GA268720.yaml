@@ -1,0 +1,44 @@
+award:
+  ga_id: GA268720
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: The existence and abundance of small bases of permutation groups
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to study bases for permutation groups, which are the
+    mathematical formalisation of symmetry. Bases are crucial to encoding and computing
+    with groups in diverse areas of science. Small bases are desirable for efficiency,
+    but can be hard to find. This project expects to combine techniques from areas
+    of algebra and probability to determine the existence and abundance of bases.
+    Expected outcomes of this project include new methods to address enduring open
+    problems in the study of bases, as well as novel applications of existing techniques.
+    This should provide significant benefits, such as creating and strengthening international
+    collaborations, and building on Australia’s reputation as a powerhouse of finite
+    group theory.
+  approval_date: '2022-09-29'
+  publish_date: '2022-10-05'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 445754.0
+  variation_value: null
+  recipient_name: The University of Western Australia
+  recipient_abn: '37882817280'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA268720-V1
+  ga_id: GA268720
+  publish_date: '2023-08-23'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA268720-V2
+  ga_id: GA268720
+  publish_date: '2026-06-09'
+  value: null
+  reason: Variation to Grant

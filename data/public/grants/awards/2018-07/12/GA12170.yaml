@@ -1,0 +1,58 @@
+award:
+  ga_id: GA12170
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied Health and Therapy Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 24787.12
+  variation_value: 26799.010000000002
+  recipient_name: Far West Local Health District
+  recipient_abn: '71030541064'
+  recipient_suburb: BROKEN HILL
+  recipient_postcode: '2880'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 51586.130000000005
+revisions:
+- ga_version_id: GA12170-V1
+  ga_id: GA12170
+  publish_date: '2019-03-19'
+  value: 371.8
+  reason: Increase in funding
+- ga_version_id: GA12170-V2
+  ga_id: GA12170
+  publish_date: '2020-08-26'
+  value: 26328.34
+  reason: Change to End Date
+- ga_version_id: GA12170-V3
+  ga_id: GA12170
+  publish_date: '2021-07-23'
+  value: -6589.98
+  reason: Decrease in funding
+- ga_version_id: GA12170-V4
+  ga_id: GA12170
+  publish_date: '2022-03-11'
+  value: 6688.85
+  reason: Increase in funding
+- ga_version_id: GA12170-V5
+  ga_id: GA12170
+  publish_date: '2022-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA12170-V6
+  ga_id: GA12170
+  publish_date: '2022-06-16'
+  value: null
+  reason: Decrease in funding

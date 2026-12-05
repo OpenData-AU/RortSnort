@@ -1,0 +1,37 @@
+award:
+  ga_id: GA8157
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: Away from Base
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2017-11-13'
+  publish_date: '2018-06-26'
+  start_date: '2018-01-01'
+  end_date: '2019-04-30'
+  value: 92200.18
+  variation_value: 63815.49
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 156015.66999999998
+revisions:
+- ga_version_id: GA8157-V1
+  ga_id: GA8157
+  publish_date: '2018-09-05'
+  value: null
+  reason: Reduction to the grant term.
+- ga_version_id: GA8157-V2
+  ga_id: GA8157
+  publish_date: '2018-11-12'
+  value: 63815.49
+  reason: Increase of the grant value.

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA493544
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Perinatal MH Data and Screening Suprt
+  sub_program: Perinatal MH Data and Screening Suprt
+  category: Mental Health
+  go_id: GO6809
+  selection_process: Closed Non-Competitive
+  purpose: Perinatal MH Data and Screening Suprt
+  approval_date: '2025-06-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-08'
+  end_date: '2026-06-30'
+  value: 4840000.0
+  variation_value: null
+  recipient_name: Centre of Perinatal Excellence
+  recipient_abn: '83165215449'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA493544-V1
+  ga_id: GA493544
+  publish_date: '2026-06-18'
+  value: null
+  reason: Change to End Date

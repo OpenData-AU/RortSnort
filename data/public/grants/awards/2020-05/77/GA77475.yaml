@@ -1,0 +1,33 @@
+award:
+  ga_id: GA77475
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Replacement of Two Bridges in the Railway Reserve project will
+    replace an existing bridge within the Traralgon Railway Reservoir Conservation
+    Reserve.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The purpose is to provide the local community and visitors with a new bridge.
+  approval_date: '2020-01-09'
+  publish_date: '2020-05-11'
+  start_date: '2020-03-12'
+  end_date: '2020-10-15'
+  value: 30000.0
+  variation_value: null
+  recipient_name: Latrobe City Council
+  recipient_abn: '92472314133'
+  recipient_suburb: Morwell
+  recipient_postcode: '3840'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3844
+  total_value: null
+revisions:
+- ga_version_id: GA77475-V1
+  ga_id: GA77475
+  publish_date: '2021-09-03'
+  value: null
+  reason: Extend end date, update recipient location and postcode

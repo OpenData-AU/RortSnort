@@ -1,0 +1,30 @@
+award:
+  ga_id: GA580464
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Ag2030-SS-Soil Science Challenge Grants Program
+  sub_program: Soil Science Challenge Grants Program
+  category: Scientific Research
+  go_id: GO5245
+  selection_process: Open Competitive
+  purpose: DAWE Soil Science Challenge Grants Program
+  approval_date: '2022-03-28'
+  publish_date: '2026-09-23'
+  start_date: '2025-12-30'
+  end_date: '2025-12-31'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Adelaide University
+  recipient_abn: '41202953738'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA580464-V1
+  ga_id: GA580464
+  publish_date: '2026-09-23'
+  value: -0.01
+  reason: Removing 1 cent value

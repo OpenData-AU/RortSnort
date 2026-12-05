@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493813
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-06-13'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-04'
+  end_date: '2027-07-31'
+  value: 557625.75
+  variation_value: 12224.56
+  recipient_name: The Corporation of the Synod of the Diocese of Brisbane
+  recipient_abn: '39906010979'
+  recipient_suburb: FORTITUDE VALLEY
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 569850.31
+revisions:
+- ga_version_id: GA493813-V1
+  ga_id: GA493813
+  publish_date: '2026-07-02'
+  value: 12224.56
+  reason: Increase in funding

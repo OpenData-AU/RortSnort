@@ -1,0 +1,34 @@
+award:
+  ga_id: GA316986
+  uuid: null
+  agency: Director of National Parks
+  program: Ghost Nets Innovative Solutions Grants
+  sub_program: Ghost Net Detection from Satellite Imagery using Artificial Intelligence
+  category: Natural Resources - Conservation and Protection
+  go_id: GO5748
+  selection_process: Open Competitive
+  purpose: This innovative project involves the development, verification and implementation
+    of a machine learning/artificial intelligence model that can detect marine debris
+    (such as ghost nets) in satellite imagery. The successful model will be applied
+    to newly acquired spatial data to track marine debris and assist local teams with
+    clean-up efforts.
+  approval_date: '2023-06-08'
+  publish_date: '2023-06-29'
+  start_date: '2023-06-08'
+  end_date: '2025-06-30'
+  value: 236255.8
+  variation_value: null
+  recipient_name: Spiral Blue Pty Ltd
+  recipient_abn: '97628761535'
+  recipient_suburb: Eveleigh
+  recipient_postcode: '2015'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA316986-V1
+  ga_id: GA316986
+  publish_date: '2025-06-20'
+  value: null
+  reason: Change to end date

@@ -1,0 +1,43 @@
+award:
+  ga_id: GA303
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2016-05-26'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 52358.93
+  variation_value: 3629.17
+  recipient_name: Portland District Health
+  recipient_abn: '19736725377'
+  recipient_suburb: PORTLAND
+  recipient_postcode: '3305'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 55988.1
+revisions:
+- ga_version_id: GA303-V1
+  ga_id: GA303
+  publish_date: '2018-03-02'
+  value: 680.67
+  reason: GST
+- ga_version_id: GA303-V2
+  ga_id: GA303
+  publish_date: '2018-11-21'
+  value: 2384.91
+  reason: Increase in funding
+- ga_version_id: GA303-V3
+  ga_id: GA303
+  publish_date: '2020-08-26'
+  value: 563.59
+  reason: Increase in funding

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA174716
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-07'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 127694.03
+  variation_value: 53991.42999999999
+  recipient_name: Challenge Community Services
+  recipient_abn: '17059209675'
+  recipient_suburb: TAMWORTH
+  recipient_postcode: '2340'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 181685.46
+revisions:
+- ga_version_id: GA174716-V1
+  ga_id: GA174716
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174716-V2
+  ga_id: GA174716
+  publish_date: '2022-10-19'
+  value: 63847.02
+  reason: Increase in funding
+- ga_version_id: GA174716-V3
+  ga_id: GA174716
+  publish_date: '2023-04-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174716-V4
+  ga_id: GA174716
+  publish_date: '2023-08-22'
+  value: -9855.59
+  reason: Decrease in funding

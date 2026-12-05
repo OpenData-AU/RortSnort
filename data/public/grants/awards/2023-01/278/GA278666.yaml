@@ -1,0 +1,48 @@
+award:
+  ga_id: GA278666
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic Assistance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: One-off/Ad hoc
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-02-23'
+  publish_date: '2023-01-15'
+  start_date: '2023-01-05'
+  end_date: '2023-07-31'
+  value: 138424.0
+  variation_value: 351595.56
+  recipient_name: Samarinda Ashburton Aged Services Inc.
+  recipient_abn: '48522054140'
+  recipient_suburb: ASHBURTON
+  recipient_postcode: '3147'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 490019.56
+revisions:
+- ga_version_id: GA278666-V1
+  ga_id: GA278666
+  publish_date: '2023-06-13'
+  value: 145345.2
+  reason: Change to End Date
+- ga_version_id: GA278666-V2
+  ga_id: GA278666
+  publish_date: '2023-10-03'
+  value: 116441.33
+  reason: Increase in funding
+- ga_version_id: GA278666-V3
+  ga_id: GA278666
+  publish_date: '2024-05-29'
+  value: 358949.05
+  reason: Increase in funding
+- ga_version_id: GA278666-V4
+  ga_id: GA278666
+  publish_date: '2024-09-15'
+  value: -269140.02
+  reason: Decrease in funding

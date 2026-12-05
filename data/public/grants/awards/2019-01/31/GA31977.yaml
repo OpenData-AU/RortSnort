@@ -1,0 +1,40 @@
+award:
+  ga_id: GA31977
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Support - Alcohol & Drug Abuse Treatment
+  sub_program: Support - Alcohol & Drug Abuse Treatment
+  category: Addiction and Substance Abuse
+  go_id: GO1795
+  selection_process: Closed Non-Competitive
+  purpose: Support - Alcohol & Drug Abuse Treatment
+  approval_date: '2018-11-27'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 8790320.0
+  variation_value: null
+  recipient_name: Australian College of Rural and Remote Medicine
+  recipient_abn: '12078081848'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA31977-V1
+  ga_id: GA31977
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA31977-V2
+  ga_id: GA31977
+  publish_date: '2021-08-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA31977-V3
+  ga_id: GA31977
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA338092
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO6775
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2023-07-03'
+  publish_date: '2023-10-06'
+  start_date: '2023-09-29'
+  end_date: '2026-06-30'
+  value: 2557694.7
+  variation_value: -858410.3
+  recipient_name: Aboriginal Medical Services Alliance Northern Territory Aboriginal
+    Corporation
+  recipient_abn: '26263401676'
+  recipient_suburb: DARWIN
+  recipient_postcode: 0800
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1699284.4000000001
+revisions:
+- ga_version_id: GA338092-V1
+  ga_id: GA338092
+  publish_date: '2024-03-28'
+  value: -964979.4
+  reason: Decrease in funding
+- ga_version_id: GA338092-V2
+  ga_id: GA338092
+  publish_date: '2024-05-23'
+  value: 106569.1
+  reason: Increase in funding
+- ga_version_id: GA338092-V3
+  ga_id: GA338092
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date

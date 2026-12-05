@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32238
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 57750.0
+  variation_value: 65782.4
+  recipient_name: Cowra Information and Neighbourhood Centre Incorporated
+  recipient_abn: '37152608106'
+  recipient_suburb: COWRA
+  recipient_postcode: '2794'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 123532.4
+revisions:
+- ga_version_id: GA32238-V1
+  ga_id: GA32238
+  publish_date: '2020-08-26'
+  value: 11550.0
+  reason: Increase in funding
+- ga_version_id: GA32238-V2
+  ga_id: GA32238
+  publish_date: '2021-04-12'
+  value: 24250.14
+  reason: Increase in funding
+- ga_version_id: GA32238-V3
+  ga_id: GA32238
+  publish_date: '2021-07-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32238-V4
+  ga_id: GA32238
+  publish_date: '2022-05-03'
+  value: 28875.0
+  reason: Increase in funding
+- ga_version_id: GA32238-V5
+  ga_id: GA32238
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32238-V6
+  ga_id: GA32238
+  publish_date: '2023-07-07'
+  value: 1107.26
+  reason: Increase in funding

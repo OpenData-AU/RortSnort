@@ -1,0 +1,35 @@
+award:
+  ga_id: GA25315
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Package Assisting Small Exporters
+  sub_program: Package Assisting Small Exporters
+  category: Business Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Support Package Assisting Small Exporters
+  approval_date: '2018-06-01'
+  publish_date: '2018-11-20'
+  start_date: '2018-10-01'
+  end_date: '2022-06-30'
+  value: 352000.0
+  variation_value: null
+  recipient_name: Tasmanian Irrigation Pty Ltd
+  recipient_abn: '95722799075'
+  recipient_suburb: WESTERN JUNCTION
+  recipient_postcode: '7212'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA25315-V1
+  ga_id: GA25315
+  publish_date: '2019-03-14'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA25315-V2
+  ga_id: GA25315
+  publish_date: '2021-08-24'
+  value: null
+  reason: Decrease in funding

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA92389
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 12720.0
+  variation_value: 6840.0
+  recipient_name: Dutch Aged Care (Western Australia) Inc
+  recipient_abn: '24047869917'
+  recipient_suburb: EAST VICTORIA PARK
+  recipient_postcode: '6101'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 19560.0
+revisions:
+- ga_version_id: GA92389-V1
+  ga_id: GA92389
+  publish_date: '2020-09-16'
+  value: 240.0
+  reason: Increase in funding
+- ga_version_id: GA92389-V2
+  ga_id: GA92389
+  publish_date: '2021-02-11'
+  value: 6600.0
+  reason: Increase in funding
+- ga_version_id: GA92389-V3
+  ga_id: GA92389
+  publish_date: '2021-02-16'
+  value: null
+  reason: Change to End Date

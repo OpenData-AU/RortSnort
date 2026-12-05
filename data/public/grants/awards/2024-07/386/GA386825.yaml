@@ -1,0 +1,38 @@
+award:
+  ga_id: GA386825
+  uuid: null
+  agency: Department of Defence
+  program: Strategic Policy Grants Program (SPGP)
+  sub_program: 428.004 - Defence research and policy
+  category: Defence
+  go_id: GO6500
+  selection_process: Open Competitive
+  purpose: This Grant is being provided under the Strategic Policy Grants Program
+    (SPGP). The SPGP is a mechanism for Defence to support independent research, events
+    and activities to shape the public Australian strategic debate, with a focus on
+    Defence issues, and support and enhance Defence’s strategic policy advice.
+  approval_date: '2024-03-21'
+  publish_date: '2024-07-11'
+  start_date: '2024-06-28'
+  end_date: '2025-06-30'
+  value: 428331.0
+  variation_value: 15839.86
+  recipient_name: University of Adelaide
+  recipient_abn: '61249878937'
+  recipient_suburb: North Terrace
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 444170.86
+revisions:
+- ga_version_id: GA386825-V1
+  ga_id: GA386825
+  publish_date: '2025-02-17'
+  value: null
+  reason: Correction to end date
+- ga_version_id: GA386825-V2
+  ga_id: GA386825
+  publish_date: '2026-08-11'
+  value: 15839.86
+  reason: Variation to end date, value and grant recipient

@@ -1,0 +1,40 @@
+award:
+  ga_id: GA572903
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-23'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 10844328.7
+  variation_value: -1419813.98
+  recipient_name: Eskleigh Foundation Incorporated
+  recipient_abn: '69198102979'
+  recipient_suburb: PERTH
+  recipient_postcode: '7300'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9424514.719999999
+revisions:
+- ga_version_id: GA572903-V1
+  ga_id: GA572903
+  publish_date: '2026-09-02'
+  value: 415334.13
+  reason: Increase in funding
+- ga_version_id: GA572903-V2
+  ga_id: GA572903
+  publish_date: '2026-09-30'
+  value: -49063.22
+  reason: Decrease in funding
+- ga_version_id: GA572903-V3
+  ga_id: GA572903
+  publish_date: '2026-11-20'
+  value: -1786084.89
+  reason: Decrease in funding

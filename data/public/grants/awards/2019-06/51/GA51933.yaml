@@ -1,0 +1,40 @@
+award:
+  ga_id: GA51933
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO2067
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2019-03-25'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-18'
+  end_date: '2022-06-30'
+  value: 2371154.51
+  variation_value: -790383.74
+  recipient_name: Watershed Drug & Alcohol Recovery & Education Centre
+  recipient_abn: '33284353427'
+  recipient_suburb: BERKELEY
+  recipient_postcode: '2506'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1580770.7699999998
+revisions:
+- ga_version_id: GA51933-V1
+  ga_id: GA51933
+  publish_date: '2019-07-25'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA51933-V2
+  ga_id: GA51933
+  publish_date: '2021-03-23'
+  value: -790384.84
+  reason: Decrease in funding
+- ga_version_id: GA51933-V3
+  ga_id: GA51933
+  publish_date: '2021-05-17'
+  value: null
+  reason: Change to End Date

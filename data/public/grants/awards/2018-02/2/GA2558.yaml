@@ -1,0 +1,53 @@
+award:
+  ga_id: GA2558
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Large-scale spatio-temporal data hashing for efficient data analytics
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to systematically investigate the challenging problem
+    of hash function learning for large-scale spatio-temporal data. The project will
+    generate high quality hash codes for spatio-temporal data objects, enabling efficient
+    similarity computation and thus supporting various data mining tasks and applications.
+    The project expects to devise a series of learning frameworks by addressing the
+    specific challenges of different types of spatio-temporal data, such as univariate
+    and multivariate. The project will provide significant benefits to both academia
+    and industry in massive spatio-temporal data analysing, for example traffic flow
+    mining and optimisation, weather forecasting and financial fraud detection.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 373733.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA2558-V1
+  ga_id: GA2558
+  publish_date: '2021-05-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2558-V2
+  ga_id: GA2558
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2558-V3
+  ga_id: GA2558
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2558-V4
+  ga_id: GA2558
+  publish_date: '2022-05-18'
+  value: null
+  reason: Variation to Grant

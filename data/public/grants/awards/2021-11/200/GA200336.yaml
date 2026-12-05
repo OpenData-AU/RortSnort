@@ -1,0 +1,50 @@
+award:
+  ga_id: GA200336
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-04'
+  start_date: '2021-11-03'
+  end_date: '2022-12-31'
+  value: 44792.53
+  variation_value: 22853.5
+  recipient_name: Sunraysia Residential Services Inc.
+  recipient_abn: '88441353792'
+  recipient_suburb: MILDURA
+  recipient_postcode: '3500'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 67646.03
+revisions:
+- ga_version_id: GA200336-V1
+  ga_id: GA200336
+  publish_date: '2022-05-26'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA200336-V2
+  ga_id: GA200336
+  publish_date: '2022-08-31'
+  value: 846.09
+  reason: Increase in funding
+- ga_version_id: GA200336-V3
+  ga_id: GA200336
+  publish_date: '2022-11-01'
+  value: 21422.3
+  reason: Increase in funding
+- ga_version_id: GA200336-V4
+  ga_id: GA200336
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA200336-V5
+  ga_id: GA200336
+  publish_date: '2023-07-31'
+  value: 585.11
+  reason: Increase in funding

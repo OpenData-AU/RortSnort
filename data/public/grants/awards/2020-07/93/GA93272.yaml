@@ -1,0 +1,43 @@
+award:
+  ga_id: GA93272
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-21'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 6090.75
+  variation_value: 1353.5
+  recipient_name: Yarrawonga College P-12
+  recipient_abn: '16440424200'
+  recipient_suburb: Yarrawonga
+  recipient_postcode: '3730'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3730
+  total_value: 7444.25
+revisions:
+- ga_version_id: GA93272-V1
+  ga_id: GA93272
+  publish_date: '2020-09-13'
+  value: 2436.3
+  reason: Additional support payment eligibility
+- ga_version_id: GA93272-V2
+  ga_id: GA93272
+  publish_date: '2020-10-16'
+  value: 2165.6
+  reason: OSHC Extension
+- ga_version_id: GA93272-V3
+  ga_id: GA93272
+  publish_date: '2021-10-06'
+  value: -3248.4
+  reason: Change in Service Eligibility

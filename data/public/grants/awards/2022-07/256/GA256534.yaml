@@ -1,0 +1,40 @@
+award:
+  ga_id: GA256534
+  uuid: null
+  agency: Department of Social Services
+  program: 4AP1 Community led prevention
+  sub_program: 4AP1 Community led prevention
+  category: Family and Domestic Violence
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Community led prevention
+  approval_date: '2022-03-25'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2023-06-30'
+  value: 267918.4
+  variation_value: 329374.8
+  recipient_name: Sisters Inside Inc.
+  recipient_abn: '94859410728'
+  recipient_suburb: WEST END
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 597293.2
+revisions:
+- ga_version_id: GA256534-V1
+  ga_id: GA256534
+  publish_date: '2023-02-10'
+  value: 26372.54
+  reason: Increase in funding
+- ga_version_id: GA256534-V2
+  ga_id: GA256534
+  publish_date: '2023-06-09'
+  value: 267919.3
+  reason: Change to End Date
+- ga_version_id: GA256534-V3
+  ga_id: GA256534
+  publish_date: '2023-10-12'
+  value: 35082.96
+  reason: Increase in funding

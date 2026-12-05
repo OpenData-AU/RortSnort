@@ -1,0 +1,35 @@
+award:
+  ga_id: GA235567
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: mRNA manufacturing and formulation service for late stage clinical
+    trials
+  category: Industry Innovation
+  go_id: GO4871
+  selection_process: Open Competitive
+  purpose: Australia currently lacks domestic biomanufacturing of mRNA products and
+    lipid nanoparticles under accredited pharmaceutical GMP. This CRC-P will strengthen
+    linkages between commercial lead BioCina Pty Ltd and industry co-partner Cytiva,
+    as well as expand clinical and discovery research outputs with embedded, world-class
+    experts from the University of Adelaide.
+  approval_date: '2022-03-08'
+  publish_date: '2022-05-04'
+  start_date: '2022-04-22'
+  end_date: '2025-09-07'
+  value: 3300000.0
+  variation_value: null
+  recipient_name: BIOCINA PTY LTD
+  recipient_abn: '71640133348'
+  recipient_suburb: THEBARTON
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5031
+  total_value: null
+revisions:
+- ga_version_id: GA235567-V1
+  ga_id: GA235567
+  publish_date: '2024-10-22'
+  value: null
+  reason: Extending end date

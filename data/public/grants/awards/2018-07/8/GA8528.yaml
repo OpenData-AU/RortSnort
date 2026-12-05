@@ -1,0 +1,35 @@
+award:
+  ga_id: GA8528
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Animal Biosecurity Response Reform
+  sub_program: Animal Biosecurity & Response Reform
+  category: Business Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Support Animal Biosecurity & Response Reform
+  approval_date: '2018-06-15'
+  publish_date: '2018-07-03'
+  start_date: '2018-06-15'
+  end_date: '2019-12-30'
+  value: 373890.0
+  variation_value: null
+  recipient_name: Wildlife Health Australia Incorporated
+  recipient_abn: '12941442926'
+  recipient_suburb: MOSMAN
+  recipient_postcode: '2088'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA8528-V1
+  ga_id: GA8528
+  publish_date: '2018-07-16'
+  value: null
+  reason: Amount decreased due to GST error
+- ga_version_id: GA8528-V2
+  ga_id: GA8528
+  publish_date: '2020-07-22'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA486313
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal preparation
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 72193.04
+  variation_value: 1582.65
+  recipient_name: Ballina Shire Meals on Wheels Incorporated
+  recipient_abn: '71897731379'
+  recipient_suburb: BALLINA
+  recipient_postcode: '2478'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 73775.68999999999
+revisions:
+- ga_version_id: GA486313-V1
+  ga_id: GA486313
+  publish_date: '2026-02-04'
+  value: 1582.65
+  reason: Increase in funding

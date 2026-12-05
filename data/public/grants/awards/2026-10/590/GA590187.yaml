@@ -1,0 +1,33 @@
+award:
+  ga_id: GA590187
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Smart Farms Small Grants
+  sub_program: Smart Farms Small Grants
+  category: Farming
+  go_id: GO4255
+  selection_process: One-off/Ad hoc
+  purpose: Smart Farms Small Grants is an open, competitive grants to fund short-term
+    projects to support farming communities to increase awareness, knowledge, skills
+    and capacity to adopt best management practices.
+  approval_date: '2021-02-01'
+  publish_date: '2026-10-20'
+  start_date: '2021-11-09'
+  end_date: '2023-06-30'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Potatoes Australia Limited
+  recipient_abn: '68650212543'
+  recipient_suburb: KENT TOWN
+  recipient_postcode: '5067'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590187-V1
+  ga_id: GA590187
+  publish_date: '2026-10-20'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA163658.

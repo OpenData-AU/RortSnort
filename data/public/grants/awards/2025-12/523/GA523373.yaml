@@ -1,0 +1,34 @@
+award:
+  ga_id: GA523373
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Efficient Bug Detection for Reliable AI Software Infrastructures
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7423
+  selection_process: Targeted or Restricted Competitive
+  purpose: AI software infrastructures, such as PyTorch and TensorRT, form the backbone
+    of AI technologies and are increasingly critical for the widespread adoption of
+    AI. However, bugs within these software systems can cause AI applications to make
+    wrong decisions, leading to catastrophic failures such as car crashes. This project
+    aims to enhance the reliability and cybersecurity of these systems by developing
+    bug-directed fuzzing techniques for efficient bug detection. The expected outcomes
+    include cutting-edge fuzzing methods and a new framework for systematic testing.
+    This project will significantly mitigate risks and enhance the profitability of
+    AI, particularly in high-impact sectors such as smart transportation, agriculture
+    and manufacturing.
+  approval_date: '2025-12-19'
+  publish_date: '2025-12-23'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 496641.0
+  variation_value: null
+  recipient_name: Adelaide University
+  recipient_abn: '41202953738'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: 496641.0
+revisions: []

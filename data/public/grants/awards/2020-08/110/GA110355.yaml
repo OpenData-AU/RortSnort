@@ -1,0 +1,30 @@
+award:
+  ga_id: GA110355
+  uuid: null
+  agency: Attorney-General's Department
+  program: Financial assistance towards legal costs and related expenses
+  sub_program: Legal financial assistance
+  category: Legal Services
+  go_id: GO247
+  selection_process: Demand Driven
+  purpose: Legal financial assistance
+  approval_date: '2020-08-25'
+  publish_date: '2020-08-25'
+  start_date: '2020-08-25'
+  end_date: '2021-01-07'
+  value: 13238.0
+  variation_value: null
+  recipient_name: N/A
+  recipient_abn: null
+  recipient_suburb: N/A
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2600
+  total_value: null
+revisions:
+- ga_version_id: GA110355-V1
+  ga_id: GA110355
+  publish_date: '2020-10-23'
+  value: null
+  reason: Increasing amount to cover additional unexpected costs

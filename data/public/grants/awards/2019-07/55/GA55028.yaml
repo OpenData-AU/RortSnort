@@ -1,0 +1,53 @@
+award:
+  ga_id: GA55028
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2019-03-07'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 93211.53
+  variation_value: 195088.36000000002
+  recipient_name: Campaspe Shire Council
+  recipient_abn: '23604881620'
+  recipient_suburb: ECHUCA
+  recipient_postcode: '3564'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 288299.89
+revisions:
+- ga_version_id: GA55028-V1
+  ga_id: GA55028
+  publish_date: '2019-11-01'
+  value: 1398.17
+  reason: Increase in funding
+- ga_version_id: GA55028-V2
+  ga_id: GA55028
+  publish_date: '2020-05-13'
+  value: 96028.85
+  reason: Increase in funding
+- ga_version_id: GA55028-V3
+  ga_id: GA55028
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55028-V4
+  ga_id: GA55028
+  publish_date: '2021-01-28'
+  value: 97661.34
+  reason: Increase in funding
+- ga_version_id: GA55028-V5
+  ga_id: GA55028
+  publish_date: '2021-03-09'
+  value: null
+  reason: Change to End Date

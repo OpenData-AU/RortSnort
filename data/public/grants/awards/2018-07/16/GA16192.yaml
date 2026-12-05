@@ -1,0 +1,43 @@
+award:
+  ga_id: GA16192
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 198668.45
+  variation_value: 215001.16
+  recipient_name: Ourcare Services Limited
+  recipient_abn: '57785849802'
+  recipient_suburb: SINGLETON
+  recipient_postcode: '2330'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 413669.61
+revisions:
+- ga_version_id: GA16192-V1
+  ga_id: GA16192
+  publish_date: '2019-05-31'
+  value: 2980.03
+  reason: Increase in funding
+- ga_version_id: GA16192-V2
+  ga_id: GA16192
+  publish_date: '2020-08-26'
+  value: 211021.5
+  reason: Change to End Date
+- ga_version_id: GA16192-V3
+  ga_id: GA16192
+  publish_date: '2020-10-23'
+  value: 999.63
+  reason: Increase in funding

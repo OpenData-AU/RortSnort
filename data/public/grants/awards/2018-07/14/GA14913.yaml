@@ -1,0 +1,78 @@
+award:
+  ga_id: GA14913
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 276260.64
+  variation_value: 710400.34
+  recipient_name: Temora Shire Council
+  recipient_abn: '55048860109'
+  recipient_suburb: TEMORA
+  recipient_postcode: '2666'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 986660.98
+revisions:
+- ga_version_id: GA14913-V1
+  ga_id: GA14913
+  publish_date: '2019-03-19'
+  value: 4143.92
+  reason: Increase in funding
+- ga_version_id: GA14913-V10
+  ga_id: GA14913
+  publish_date: '2025-01-08'
+  value: 9441.9
+  reason: Increase in funding
+- ga_version_id: GA14913-V2
+  ga_id: GA14913
+  publish_date: '2020-08-26'
+  value: 293438.29
+  reason: Change to End Date
+- ga_version_id: GA14913-V3
+  ga_id: GA14913
+  publish_date: '2022-03-18'
+  value: 149098.8
+  reason: Increase in funding
+- ga_version_id: GA14913-V4
+  ga_id: GA14913
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14913-V5
+  ga_id: GA14913
+  publish_date: '2023-04-05'
+  value: 156553.74
+  reason: Increase in funding
+- ga_version_id: GA14913-V6
+  ga_id: GA14913
+  publish_date: '2023-06-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14913-V7
+  ga_id: GA14913
+  publish_date: '2024-05-14'
+  value: 130298.25
+  reason: Increase in funding
+- ga_version_id: GA14913-V8
+  ga_id: GA14913
+  publish_date: '2024-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14913-V9
+  ga_id: GA14913
+  publish_date: '2024-11-13'
+  value: -32574.56
+  reason: Decrease in funding

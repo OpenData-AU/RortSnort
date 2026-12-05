@@ -1,0 +1,40 @@
+award:
+  ga_id: GA199928
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-01'
+  start_date: '2021-10-29'
+  end_date: '2022-12-31'
+  value: 40296.32
+  variation_value: -2.7711166694643907e-12
+  recipient_name: Interchange Incorporated
+  recipient_abn: '94378383723'
+  recipient_suburb: MADDINGTON
+  recipient_postcode: '6109'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 40296.32
+revisions:
+- ga_version_id: GA199928-V1
+  ga_id: GA199928
+  publish_date: '2022-10-19'
+  value: 32307.35
+  reason: Increase in funding
+- ga_version_id: GA199928-V2
+  ga_id: GA199928
+  publish_date: '2022-11-01'
+  value: -70.29
+  reason: Decrease in funding
+- ga_version_id: GA199928-V3
+  ga_id: GA199928
+  publish_date: '2023-01-15'
+  value: -32237.06
+  reason: Decrease in funding

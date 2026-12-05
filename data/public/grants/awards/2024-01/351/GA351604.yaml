@@ -1,0 +1,40 @@
+award:
+  ga_id: GA351604
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-11-17'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 106228.96
+  variation_value: -7846.21
+  recipient_name: St John's Community Care Limited
+  recipient_abn: '12080135986'
+  recipient_suburb: REDLYNCH
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 98382.75
+revisions:
+- ga_version_id: GA351604-V1
+  ga_id: GA351604
+  publish_date: '2025-06-26'
+  value: -56.78
+  reason: Decrease in funding
+- ga_version_id: GA351604-V2
+  ga_id: GA351604
+  publish_date: '2025-09-04'
+  value: 1397.15
+  reason: Increase in funding
+- ga_version_id: GA351604-V3
+  ga_id: GA351604
+  publish_date: '2026-04-21'
+  value: -9186.58
+  reason: Decrease in funding

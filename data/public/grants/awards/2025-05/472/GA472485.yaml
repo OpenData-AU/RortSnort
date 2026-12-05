@@ -1,0 +1,41 @@
+award:
+  ga_id: GA472485
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-04-08'
+  publish_date: '2025-05-12'
+  start_date: '2025-05-07'
+  end_date: '2026-11-30'
+  value: 6962575.65
+  variation_value: 596000.0
+  recipient_name: SYDNEY CATHOLIC EARLY CHILDHOOD SERVICES LTD
+  recipient_abn: '93635878625'
+  recipient_suburb: Leichhardt
+  recipient_postcode: '2040'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7558575.65
+revisions:
+- ga_version_id: GA472485-V1
+  ga_id: GA472485
+  publish_date: '2025-10-22'
+  value: 221000.0
+  reason: Additional services resulting in increase to funding
+- ga_version_id: GA472485-V2
+  ga_id: GA472485
+  publish_date: '2026-07-02'
+  value: 48000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA472485-V3
+  ga_id: GA472485
+  publish_date: '2026-08-25'
+  value: 327000.0
+  reason: Updates to Maximum Cap values

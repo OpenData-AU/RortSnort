@@ -1,0 +1,43 @@
+award:
+  ga_id: GA14325
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Regional Resource and Support Teams
+  sub_program: Regional Resource and Support Teams
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are generally interdisciplinary teams providing a combination of
+    community support services. They may assist service users to access mainstream
+    services and/or support mainstream funded agencies and usually have an individual
+    focus.
+  approval_date: '2018-05-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 408320.0
+  variation_value: -252792.79
+  recipient_name: The Benevolent Society
+  recipient_abn: '95084695045'
+  recipient_suburb: GLEBE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 155527.21
+revisions:
+- ga_version_id: GA14325-V1
+  ga_id: GA14325
+  publish_date: '2019-03-29'
+  value: -170985.03
+  reason: Decrease in funding
+- ga_version_id: GA14325-V2
+  ga_id: GA14325
+  publish_date: '2020-08-26'
+  value: -70197.31
+  reason: Decrease in funding
+- ga_version_id: GA14325-V3
+  ga_id: GA14325
+  publish_date: '2021-06-18'
+  value: -11610.45
+  reason: Decrease in funding

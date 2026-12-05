@@ -1,0 +1,36 @@
+award:
+  ga_id: GA292732
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Grow skilled high quality wf Policy
+  sub_program: RC Growing a skilled & high quality workforce for Regulatory Policy
+  category: Aged Care
+  go_id: GO5820
+  selection_process: Demand Driven
+  purpose: RC Workforce - Growing a skilled and high quality workforce to care for
+    senior Australians Regulatory Policy
+  approval_date: '2023-02-02'
+  publish_date: '2023-03-29'
+  start_date: '2023-03-27'
+  end_date: '2023-06-30'
+  value: 3891.09
+  variation_value: 434.89
+  recipient_name: Mercy Community Services Limited
+  recipient_abn: '96487116582'
+  recipient_suburb: WEST PERTH
+  recipient_postcode: '6005'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4325.9800000000005
+revisions:
+- ga_version_id: GA292732-V1
+  ga_id: GA292732
+  publish_date: '2023-10-03'
+  value: 434.89
+  reason: Increase in funding
+- ga_version_id: GA292732-V2
+  ga_id: GA292732
+  publish_date: '2024-03-28'
+  value: null
+  reason: Change to End Date

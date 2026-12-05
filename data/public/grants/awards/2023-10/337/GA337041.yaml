@@ -1,0 +1,35 @@
+award:
+  ga_id: GA337041
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Digital MH Services Competitive
+  sub_program: Digital Mental Health Services Competitive
+  category: Mental Health
+  go_id: GO5329
+  selection_process: Closed Non-Competitive
+  purpose: Digital Mental Health Services Competitive
+  approval_date: '2023-08-24'
+  publish_date: '2023-10-03'
+  start_date: '2023-10-01'
+  end_date: '2025-06-30'
+  value: 1000839.18
+  variation_value: 5910.67
+  recipient_name: Lifeline Australia
+  recipient_abn: '84081031263'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1006749.8500000001
+revisions:
+- ga_version_id: GA337041-V1
+  ga_id: GA337041
+  publish_date: '2024-05-13'
+  value: 5910.67
+  reason: Increase in funding
+- ga_version_id: GA337041-V2
+  ga_id: GA337041
+  publish_date: '2024-11-07'
+  value: null
+  reason: Change to End Date

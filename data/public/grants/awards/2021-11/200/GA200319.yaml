@@ -1,0 +1,45 @@
+award:
+  ga_id: GA200319
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-04'
+  start_date: '2021-11-01'
+  end_date: '2022-12-31'
+  value: 685410.15
+  variation_value: 594898.47
+  recipient_name: Equity Works Assoc. Inc
+  recipient_abn: '58867365549'
+  recipient_suburb: MAROOCHYDORE
+  recipient_postcode: '4558'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1280308.62
+revisions:
+- ga_version_id: GA200319-V1
+  ga_id: GA200319
+  publish_date: '2022-08-15'
+  value: 10938.39
+  reason: Increase in funding
+- ga_version_id: GA200319-V2
+  ga_id: GA200319
+  publish_date: '2022-10-19'
+  value: 570310.47
+  reason: Increase in funding
+- ga_version_id: GA200319-V3
+  ga_id: GA200319
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA200319-V4
+  ga_id: GA200319
+  publish_date: '2023-07-31'
+  value: 13649.61
+  reason: Increase in funding

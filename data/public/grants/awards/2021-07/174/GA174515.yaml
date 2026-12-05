@@ -1,0 +1,40 @@
+award:
+  ga_id: GA174515
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHHP - Health Infrastructure
+  sub_program: Community Health & Hospitals Program - Health Infrastructure
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Health & Hospitals Program - Health Infrastructure
+  approval_date: '2021-01-20'
+  publish_date: '2021-07-01'
+  start_date: '2021-06-30'
+  end_date: '2025-06-30'
+  value: 7000000.0
+  variation_value: 3000000.0
+  recipient_name: Northern NSW Local Health District
+  recipient_abn: '67284856520'
+  recipient_suburb: LISMORE
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10000000.0
+revisions:
+- ga_version_id: GA174515-V1
+  ga_id: GA174515
+  publish_date: '2021-08-13'
+  value: 3000000.0
+  reason: Increase in funding
+- ga_version_id: GA174515-V2
+  ga_id: GA174515
+  publish_date: '2025-03-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174515-V3
+  ga_id: GA174515
+  publish_date: '2026-01-21'
+  value: null
+  reason: Change to End Date

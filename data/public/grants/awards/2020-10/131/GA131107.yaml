@@ -1,0 +1,35 @@
+award:
+  ga_id: GA131107
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Business Improvement Fund
+  sub_program: Business Improvement Fund
+  category: Aged Care
+  go_id: GO3410
+  selection_process: Targeted or Restricted Competitive
+  purpose: Business Improvement Fund
+  approval_date: '2020-09-10'
+  publish_date: '2020-10-23'
+  start_date: '2020-10-22'
+  end_date: '2022-05-31'
+  value: 637400.5
+  variation_value: null
+  recipient_name: OneCare Limited
+  recipient_abn: '84100869421'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA131107-V1
+  ga_id: GA131107
+  publish_date: '2022-05-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA131107-V2
+  ga_id: GA131107
+  publish_date: '2023-03-02'
+  value: null
+  reason: Change to End Date

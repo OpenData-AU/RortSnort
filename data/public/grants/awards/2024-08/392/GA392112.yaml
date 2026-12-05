@@ -1,0 +1,41 @@
+award:
+  ga_id: GA392112
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CALD PASTT Program
+  sub_program: CALD - Program of Assistance for Survivors of Torture and Trauma
+  category: Mental Health
+  go_id: GO6889
+  selection_process: Closed Non-Competitive
+  purpose: CALD - Program of Assistance for Survivors of Torture and Trauma
+  approval_date: '2024-06-18'
+  publish_date: '2024-08-29'
+  start_date: '2024-08-20'
+  end_date: '2027-06-30'
+  value: 31499940.07
+  variation_value: -1053976.38
+  recipient_name: Queensland Program of Assistance to Survivors of Torture and Trauma
+    Limited
+  recipient_abn: '50043097082'
+  recipient_suburb: WOOLLOONGABBA
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 30445963.69
+revisions:
+- ga_version_id: GA392112-V1
+  ga_id: GA392112
+  publish_date: '2025-06-11'
+  value: -865106.64
+  reason: Decrease in funding
+- ga_version_id: GA392112-V2
+  ga_id: GA392112
+  publish_date: '2025-06-26'
+  value: 782218.63
+  reason: Change to End Date
+- ga_version_id: GA392112-V3
+  ga_id: GA392112
+  publish_date: '2026-05-27'
+  value: -971088.37
+  reason: Decrease in funding

@@ -1,0 +1,45 @@
+award:
+  ga_id: GA202036
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-16'
+  start_date: '2021-11-12'
+  end_date: '2022-12-31'
+  value: 422264.37
+  variation_value: 362714.48
+  recipient_name: Connect GV
+  recipient_abn: '92086054195'
+  recipient_suburb: SHEPPARTON
+  recipient_postcode: '3630'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 784978.85
+revisions:
+- ga_version_id: GA202036-V1
+  ga_id: GA202036
+  publish_date: '2022-08-31'
+  value: 5613.67
+  reason: Increase in funding
+- ga_version_id: GA202036-V2
+  ga_id: GA202036
+  publish_date: '2022-10-19'
+  value: 349274.86
+  reason: Increase in funding
+- ga_version_id: GA202036-V3
+  ga_id: GA202036
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA202036-V4
+  ga_id: GA202036
+  publish_date: '2023-07-31'
+  value: 7825.95
+  reason: Increase in funding

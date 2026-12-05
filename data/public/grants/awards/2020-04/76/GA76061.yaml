@@ -1,0 +1,35 @@
+award:
+  ga_id: GA76061
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-04-21'
+  publish_date: '2020-04-29'
+  start_date: '2020-04-28'
+  end_date: '2021-06-30'
+  value: 204688.0
+  variation_value: 220000.0
+  recipient_name: Justor Pty Ltd
+  recipient_abn: '39003940510'
+  recipient_suburb: SHORTLAND
+  recipient_postcode: '2307'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 424688.0
+revisions:
+- ga_version_id: GA76061-V1
+  ga_id: GA76061
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76061-V2
+  ga_id: GA76061
+  publish_date: '2022-03-07'
+  value: 220000.0
+  reason: Increase in funding

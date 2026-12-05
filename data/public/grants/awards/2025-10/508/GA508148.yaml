@@ -1,0 +1,38 @@
+award:
+  ga_id: GA508148
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO7242
+  selection_process: Open Competitive
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-02'
+  start_date: '2025-10-01'
+  end_date: '2030-09-30'
+  value: 284922.0
+  variation_value: 15571.45
+  recipient_name: The Corporation of the Trustees of the Roman Catholic Archdiocese
+    of Brisbane - Aspleycare
+  recipient_abn: '67822863045'
+  recipient_suburb: ASPLEY
+  recipient_postcode: '4034'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 300493.45
+revisions:
+- ga_version_id: GA508148-V1
+  ga_id: GA508148
+  publish_date: '2026-05-01'
+  value: 8548.1
+  reason: Increase in funding
+- ga_version_id: GA508148-V2
+  ga_id: GA508148
+  publish_date: '2026-09-25'
+  value: 7023.35
+  reason: Increase in funding

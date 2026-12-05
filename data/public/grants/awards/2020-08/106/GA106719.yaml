@@ -1,0 +1,40 @@
+award:
+  ga_id: GA106719
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Employment Initiative Program
+  sub_program: Indigenous Employment Initiative Program
+  category: Aged Care
+  go_id: GO2918
+  selection_process: Targeted or Restricted Competitive
+  purpose: Indigenous Employment Initiative Program
+  approval_date: '2020-05-27'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-30'
+  end_date: '2023-06-30'
+  value: 442080.0
+  variation_value: -220295.83
+  recipient_name: Northern Regional Aboriginal and Torres Strait Islander Corporation
+  recipient_abn: '45277645072'
+  recipient_suburb: GARBUTT
+  recipient_postcode: '4814'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 221784.17
+revisions:
+- ga_version_id: GA106719-V1
+  ga_id: GA106719
+  publish_date: '2021-10-19'
+  value: 1488.34
+  reason: Increase in funding
+- ga_version_id: GA106719-V2
+  ga_id: GA106719
+  publish_date: '2022-08-05'
+  value: -147360.0
+  reason: Decrease in funding
+- ga_version_id: GA106719-V3
+  ga_id: GA106719
+  publish_date: '2022-09-09'
+  value: -74424.17
+  reason: Decrease in funding

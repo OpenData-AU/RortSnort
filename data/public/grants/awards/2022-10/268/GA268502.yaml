@@ -1,0 +1,37 @@
+award:
+  ga_id: GA268502
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: MRFF Research Grants
+  sub_program: mRNA-based antiviral therapeutics for SARS-CoV-2 using Cas13
+  category: Medical Research
+  go_id: GO5208
+  selection_process: Targeted or Restricted Competitive
+  purpose: SARS-CoV-2 emerged on the world stage with a mortality rate of ~2.0%. Rapid
+    development of vaccines curbed the severity of the pandemic, however, development
+    of antivirals that can be used as both treatment and prevention has been slow.
+    We propose using antiviral mRNA packaged in lipid nanoparticles as a novel approach
+    to treat and prevent SARS-CoV-2 infection. This pipeline could be used in the
+    future to suppress any RNA virus of pandemic potential spread by the respiratory
+    route.
+  approval_date: '2022-06-18'
+  publish_date: '2022-10-04'
+  start_date: '2022-06-19'
+  end_date: '2025-05-31'
+  value: 1000000.0
+  variation_value: null
+  recipient_name: University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: Parkville
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA268502-V1
+  ga_id: GA268502
+  publish_date: '2025-05-26'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32196
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 57750.0
+  variation_value: 70668.71
+  recipient_name: Serbian Community Association of Australia Inc.
+  recipient_abn: '55096835621'
+  recipient_suburb: DANDENONG
+  recipient_postcode: '3175'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 128418.71
+revisions:
+- ga_version_id: GA32196-V1
+  ga_id: GA32196
+  publish_date: '2020-08-26'
+  value: 11550.0
+  reason: Increase in funding
+- ga_version_id: GA32196-V2
+  ga_id: GA32196
+  publish_date: '2021-04-12'
+  value: 27137.64
+  reason: Increase in funding
+- ga_version_id: GA32196-V3
+  ga_id: GA32196
+  publish_date: '2021-06-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32196-V4
+  ga_id: GA32196
+  publish_date: '2022-05-04'
+  value: 30800.0
+  reason: Increase in funding
+- ga_version_id: GA32196-V5
+  ga_id: GA32196
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32196-V6
+  ga_id: GA32196
+  publish_date: '2023-07-07'
+  value: 1181.07
+  reason: Increase in funding

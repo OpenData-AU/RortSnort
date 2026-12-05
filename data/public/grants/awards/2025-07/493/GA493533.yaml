@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493533
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied health and therapy services CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-09'
+  end_date: '2027-07-31'
+  value: 637515.05
+  variation_value: 8925.22
+  recipient_name: Holdsworth Community Ltd
+  recipient_abn: '50949197281'
+  recipient_suburb: WOOLLAHRA
+  recipient_postcode: '2025'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 646440.27
+revisions:
+- ga_version_id: GA493533-V1
+  ga_id: GA493533
+  publish_date: '2026-11-26'
+  value: 8925.22
+  reason: Increase in funding

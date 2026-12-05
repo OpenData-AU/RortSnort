@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572970
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-20'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 301332.2
+  variation_value: 11354.99
+  recipient_name: Lifestyle Solutions (Aust) Ltd
+  recipient_abn: '85097999347'
+  recipient_suburb: ASCOT
+  recipient_postcode: '6104'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 312687.19
+revisions:
+- ga_version_id: GA572970-V1
+  ga_id: GA572970
+  publish_date: '2026-08-19'
+  value: 11354.99
+  reason: Increase in funding

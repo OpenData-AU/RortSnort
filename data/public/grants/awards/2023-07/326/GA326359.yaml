@@ -1,0 +1,35 @@
+award:
+  ga_id: GA326359
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO6775
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2023-03-20'
+  publish_date: '2023-07-21'
+  start_date: '2023-07-10'
+  end_date: '2026-06-30'
+  value: 3535171.2
+  variation_value: -434601.2
+  recipient_name: Nunkuwarrin Yunti of South Australia Incorporated
+  recipient_abn: '59643754108'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3100570.0
+revisions:
+- ga_version_id: GA326359-V1
+  ga_id: GA326359
+  publish_date: '2024-03-28'
+  value: -434601.2
+  reason: Decrease in funding
+- ga_version_id: GA326359-V2
+  ga_id: GA326359
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA329955
+  uuid: null
+  agency: Attorney-General's Department
+  program: Modern Slavery Grant
+  sub_program: Modern Slavery
+  category: Community Safety
+  go_id: GO6123
+  selection_process: Open Competitive
+  purpose: Modern Slavery
+  approval_date: '2023-06-12'
+  publish_date: '2023-08-02'
+  start_date: '2023-08-02'
+  end_date: '2025-06-30'
+  value: 235400.0
+  variation_value: 165000.0
+  recipient_name: St. Vincent's Hospital (Melbourne) Limited
+  recipient_abn: '22052110755'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 400400.0
+revisions:
+- ga_version_id: GA329955-V1
+  ga_id: GA329955
+  publish_date: '2025-11-12'
+  value: 165000.0
+  reason: Change to End Date

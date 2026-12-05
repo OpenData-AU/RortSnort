@@ -1,0 +1,30 @@
+award:
+  ga_id: GA52077
+  uuid: null
+  agency: Department of Home Affairs
+  program: GIVIT Donation Portal
+  sub_program: GIVIT Donation Portal
+  category: Disaster Relief
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To rebuild the GIVIT online donation management portal.
+  approval_date: '2019-03-29'
+  publish_date: '2019-06-26'
+  start_date: '2019-06-25'
+  end_date: '2020-03-31'
+  value: 302500.0
+  variation_value: null
+  recipient_name: GIVIT Listed Ltd
+  recipient_abn: '21137408201'
+  recipient_suburb: BOWEN HILLS
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA52077-V1
+  ga_id: GA52077
+  publish_date: '2020-06-11'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA411134
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Discovering new ways to generate targeted mutations
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO6873
+  selection_process: Targeted or Restricted Competitive
+  purpose: Life evolves by acquiring DNA from other organisms or mutating existing
+    DNA sequences. Most mutations are neutral or deleterious. However, some organisms
+    have developed site-directed mutagenesis that allows them to evolve small sections
+    of their genomes. Phages, viruses that infect bacteria, are particularly adept
+    at targeted mutagenesis as it allows them to infect many different bacteria. We
+    have identified phages that reproducibly mutate their genomes but have yet to
+    discover how they alter their sequences. We will combine genetic and genomic experiments
+    with bioinformatics to identify new mechanisms phages use to create targeted mutations.
+    These enzymes can be used for biotechnology and genome engineering.
+  approval_date: '2024-12-20'
+  publish_date: '2025-01-07'
+  start_date: '2025-01-01'
+  end_date: '2027-12-31'
+  value: 685781.0
+  variation_value: null
+  recipient_name: Flinders University
+  recipient_abn: '65542596200'
+  recipient_suburb: BEDFORD PARK
+  recipient_postcode: '5042'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5042
+  total_value: null
+revisions:
+- ga_version_id: GA411134-V1
+  ga_id: GA411134
+  publish_date: '2026-01-20'
+  value: null
+  reason: Variation to Grant

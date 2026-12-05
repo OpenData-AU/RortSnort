@@ -1,0 +1,33 @@
+award:
+  ga_id: GA521474
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: 'Embracing the Standard: Scalable Subgraph Search by Graph Query Language'
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7575
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project aims to develop novel graph processing techniques based on
+    GQL (graph query language), the first-ever query language standard for graph databases
+    released by the ISO in 2024. Most existing graph algorithms mainly focus on low-level
+    programming languages, suffering from weak portability and usability. We fill
+    this research gap by investigating subgraph mining and querying algorithms implemented
+    by GQL. We will also develop a system to support GQL-based tasks. Expected outcomes
+    include theoretical foundations, efficient GQL algorithms, and an open-source
+    prototype. Success in this project will create new opportunities in the Australian
+    IT industry and see benefits in areas such as cybersecurity, e-commerce, and health.
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-09'
+  start_date: '2026-01-01'
+  end_date: '2028-12-31'
+  value: 590526.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: 590526.0
+revisions: []

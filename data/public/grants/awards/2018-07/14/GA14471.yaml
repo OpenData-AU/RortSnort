@@ -1,0 +1,45 @@
+award:
+  ga_id: GA14471
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Psychosocial Support
+  sub_program: Partners in Recovery and Day
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Partners in Recovery and Day to Day Living
+  approval_date: '2018-05-14'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2021-10-31'
+  value: 3725495.4
+  variation_value: 8571925.55
+  recipient_name: Adelaide Primary Health Network Limited
+  recipient_abn: '18155472067'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12297420.950000001
+revisions:
+- ga_version_id: GA14471-V1
+  ga_id: GA14471
+  publish_date: '2019-03-29'
+  value: 6116040.4
+  reason: Change to End Date
+- ga_version_id: GA14471-V2
+  ga_id: GA14471
+  publish_date: '2020-08-26'
+  value: 2251121.22
+  reason: Increase in funding
+- ga_version_id: GA14471-V3
+  ga_id: GA14471
+  publish_date: '2020-11-11'
+  value: 204763.93
+  reason: Increase in funding
+- ga_version_id: GA14471-V4
+  ga_id: GA14471
+  publish_date: '2020-12-24'
+  value: null
+  reason: Change to End Date

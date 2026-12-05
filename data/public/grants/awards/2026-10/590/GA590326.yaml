@@ -1,0 +1,33 @@
+award:
+  ga_id: GA590326
+  uuid: null
+  agency: Department of Education
+  program: Community Child Care Fund Program - Open Competitive
+  sub_program: CCCF Open Competitive Sustainability Support
+  category: Child Care
+  go_id: GO4595
+  selection_process: One-off/Ad hoc
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2021-07-01'
+  publish_date: '2026-10-21'
+  start_date: '2023-06-30'
+  end_date: '2023-07-01'
+  value: 0.01
+  variation_value: -0.01
+  recipient_name: Nintirri Early Learning Centre
+  recipient_abn: '59634306630'
+  recipient_suburb: TOM PRICE
+  recipient_postcode: '6751'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 0.0
+revisions:
+- ga_version_id: GA590326-V1
+  ga_id: GA590326
+  publish_date: '2026-10-21'
+  value: -0.01
+  reason: Admin variation to remove 1 cent for Novation with zero dollars. Retiring
+    party GA ID GA185583.

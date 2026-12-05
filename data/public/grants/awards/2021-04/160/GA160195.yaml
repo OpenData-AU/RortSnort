@@ -1,0 +1,33 @@
+award:
+  ga_id: GA160195
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-04-01'
+  publish_date: '2021-04-13'
+  start_date: '2021-04-12'
+  end_date: '2021-06-30'
+  value: 1721634.21
+  variation_value: 629568.85
+  recipient_name: Optia Limited
+  recipient_abn: '30080560443'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2351203.06
+revisions:
+- ga_version_id: GA160195-V1
+  ga_id: GA160195
+  publish_date: '2021-04-23'
+  value: 629568.85
+  reason: Increase in funding

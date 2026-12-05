@@ -1,0 +1,30 @@
+award:
+  ga_id: GA365273
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Women's Health Projects
+  sub_program: Women's Health Projects
+  category: Public Health Services
+  go_id: GO6370
+  selection_process: Open Competitive
+  purpose: Women's Health Projects
+  approval_date: '2023-12-20'
+  publish_date: '2024-04-29'
+  start_date: '2024-04-23'
+  end_date: '2026-06-30'
+  value: 480035.6
+  variation_value: 62700.0
+  recipient_name: QENDO Inc
+  recipient_abn: '27667162581'
+  recipient_suburb: GOWRIE JUNCTION
+  recipient_postcode: '4352'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 542735.6
+revisions:
+- ga_version_id: GA365273-V1
+  ga_id: GA365273
+  publish_date: '2026-05-14'
+  value: 62700.0
+  reason: Change to End Date

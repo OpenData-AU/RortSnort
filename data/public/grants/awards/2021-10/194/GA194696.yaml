@@ -1,0 +1,50 @@
+award:
+  ga_id: GA194696
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-10-18'
+  start_date: '2021-10-15'
+  end_date: '2022-12-31'
+  value: 443892.17
+  variation_value: 541112.8200000001
+  recipient_name: Real Support Choices Pty Ltd
+  recipient_abn: '32165177177'
+  recipient_suburb: MOOLOOLABA
+  recipient_postcode: '4557'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 985004.99
+revisions:
+- ga_version_id: GA194696-V1
+  ga_id: GA194696
+  publish_date: '2022-08-15'
+  value: 8197.96
+  reason: Increase in funding
+- ga_version_id: GA194696-V2
+  ga_id: GA194696
+  publish_date: '2022-10-10'
+  value: 49743.07
+  reason: Increase in funding
+- ga_version_id: GA194696-V3
+  ga_id: GA194696
+  publish_date: '2022-10-19'
+  value: 471179.08
+  reason: Increase in funding
+- ga_version_id: GA194696-V4
+  ga_id: GA194696
+  publish_date: '2022-11-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA194696-V5
+  ga_id: GA194696
+  publish_date: '2023-07-31'
+  value: 11992.71
+  reason: Increase in funding

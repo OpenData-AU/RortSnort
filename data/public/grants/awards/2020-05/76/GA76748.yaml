@@ -1,0 +1,35 @@
+award:
+  ga_id: GA76748
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health-Acc Clinical Care
+  sub_program: COVID-19 Mental Health-Acc Clinical Care
+  category: Mental Health
+  go_id: GO4369
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Mental Health-Acc Clinical Care
+  approval_date: '2020-04-09'
+  publish_date: '2020-05-06'
+  start_date: '2020-05-01'
+  end_date: '2020-11-30'
+  value: 352000.0
+  variation_value: 550000.0
+  recipient_name: PANDA - Perinatal Anxiety & Depression Australia Inc
+  recipient_abn: '64063647374'
+  recipient_suburb: NORTH FITZROY
+  recipient_postcode: '3068'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 902000.0
+revisions:
+- ga_version_id: GA76748-V1
+  ga_id: GA76748
+  publish_date: '2020-11-16'
+  value: 550000.0
+  reason: Increase in funding
+- ga_version_id: GA76748-V2
+  ga_id: GA76748
+  publish_date: '2020-11-20'
+  value: null
+  reason: Change to End Date

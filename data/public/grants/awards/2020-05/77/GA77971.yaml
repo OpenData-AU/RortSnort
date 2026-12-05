@@ -1,0 +1,30 @@
+award:
+  ga_id: GA77971
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Emergency Food Services
+  approval_date: '2020-04-08'
+  publish_date: '2020-05-13'
+  start_date: '2020-05-06'
+  end_date: '2021-06-30'
+  value: 27619.96
+  variation_value: null
+  recipient_name: Booroongen Djugun Limited
+  recipient_abn: '79638718552'
+  recipient_suburb: GREENHILL
+  recipient_postcode: '2440'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA77971-V1
+  ga_id: GA77971
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

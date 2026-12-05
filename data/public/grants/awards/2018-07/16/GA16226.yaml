@@ -1,0 +1,63 @@
+award:
+  ga_id: GA16226
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 81283.71
+  variation_value: 227375.52
+  recipient_name: RSL Care RDNS Limited
+  recipient_abn: '90010488454'
+  recipient_suburb: KELVIN GROVE
+  recipient_postcode: '4059'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 308659.23
+revisions:
+- ga_version_id: GA16226-V1
+  ga_id: GA16226
+  publish_date: '2019-03-29'
+  value: 1219.26
+  reason: Increase in funding
+- ga_version_id: GA16226-V2
+  ga_id: GA16226
+  publish_date: '2020-08-26'
+  value: 86337.87
+  reason: Change to End Date
+- ga_version_id: GA16226-V3
+  ga_id: GA16226
+  publish_date: '2022-04-13'
+  value: 43869.09
+  reason: Increase in funding
+- ga_version_id: GA16226-V4
+  ga_id: GA16226
+  publish_date: '2022-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA16226-V5
+  ga_id: GA16226
+  publish_date: '2023-03-20'
+  value: 46062.54
+  reason: Increase in funding
+- ga_version_id: GA16226-V6
+  ga_id: GA16226
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA16226-V7
+  ga_id: GA16226
+  publish_date: '2024-06-25'
+  value: 49886.76
+  reason: Change to End Date

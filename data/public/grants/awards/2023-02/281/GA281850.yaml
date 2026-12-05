@@ -1,0 +1,44 @@
+award:
+  ga_id: GA281850
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Stochastic majorization--minimization algorithms for data science
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: The changing nature of acquisition and storage data has made the process
+    of drawing inference infeasible with traditional statistical and machine learning
+    methods. Modern data are often acquired in real time, in an incremental nature,
+    and are often available in too large a volume to process on conventional machinery.
+    The project proposes to study the family of stochastic majorisation-minimisation
+    algorithms for computation of inferential quantities in an incremental manner.
+    The proposed stochastic algorithms encompass and extend upon a wide variety of
+    current algorithmic frameworks for fitting statistical and machine learning models,
+    and can be used to produce feasible and practical algorithms for complex models,
+    both current and future.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 360000.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA281850-V1
+  ga_id: GA281850
+  publish_date: '2024-03-27'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281850-V2
+  ga_id: GA281850
+  publish_date: '2026-07-21'
+  value: null
+  reason: Variation to Grant

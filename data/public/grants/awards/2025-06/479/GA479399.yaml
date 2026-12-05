@@ -1,0 +1,37 @@
+award:
+  ga_id: GA479399
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Early Childhood Intervention Pilots
+  sub_program: Pre-emptive early intervention pilot for infants showing early signs
+    of difference in social communication
+  category: Services for People with Disabilities
+  go_id: GO7622
+  selection_process: One-off/Ad hoc
+  purpose: Pre-emptive early intervention for infants showing early signs of neurodiveristy
+    and their families.
+  approval_date: '2025-02-19'
+  publish_date: '2025-06-26'
+  start_date: '2025-06-17'
+  end_date: '2027-06-30'
+  value: 8500000.0
+  variation_value: 169300.16
+  recipient_name: The Department of Families, Fairness and Housing
+  recipient_abn: '88139482080'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8669300.16
+revisions:
+- ga_version_id: GA479399-V1
+  ga_id: GA479399
+  publish_date: '2025-09-16'
+  value: 156228.09
+  reason: Increase in funding
+- ga_version_id: GA479399-V2
+  ga_id: GA479399
+  publish_date: '2026-10-19'
+  value: 13072.07
+  reason: Increase in funding

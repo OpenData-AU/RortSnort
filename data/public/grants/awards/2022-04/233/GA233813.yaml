@@ -1,0 +1,32 @@
+award:
+  ga_id: GA233813
+  uuid: null
+  agency: Australian Trade and Investment Commission (Austrade)
+  program: 2021-22 Export Market Development Grants
+  sub_program: Export Market Development
+  category: Trade and Tourism
+  go_id: GO5068
+  selection_process: Demand Driven
+  purpose: Funding assistance for Australian businesses to help grow their exports
+    in international markets. These grants encourage small to medium enterprises to
+    market and promote their goods and services globally.
+  approval_date: '2022-04-21'
+  publish_date: '2022-04-29'
+  start_date: '2022-04-21'
+  end_date: '2023-08-30'
+  value: 27060.0
+  variation_value: -2460.0
+  recipient_name: AVCATECH PTY LTD
+  recipient_abn: '80633111056'
+  recipient_suburb: Mount Waverley
+  recipient_postcode: '3149'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3149
+  total_value: 24600.0
+revisions:
+- ga_version_id: GA233813-V1
+  ga_id: GA233813
+  publish_date: '2022-08-08'
+  value: -2460.0
+  reason: Remove GST from Grant Amount

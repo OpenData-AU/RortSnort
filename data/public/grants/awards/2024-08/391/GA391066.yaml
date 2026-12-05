@@ -1,0 +1,35 @@
+award:
+  ga_id: GA391066
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Veterans' and Families' Hubs
+  sub_program: Veterans' and Families' Hub Ipswich
+  category: Veterans
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: For the establishment of a Veterans' and Families' Hub in Ipswich, Queensland.
+  approval_date: '2023-11-27'
+  publish_date: '2024-08-22'
+  start_date: '2024-08-21'
+  end_date: '2026-09-30'
+  value: 5445000.0
+  variation_value: 7059.38
+  recipient_name: Returned & Service League of Australia (Queensland Branch)
+  recipient_abn: '79902601713'
+  recipient_suburb: Fortitude Valley
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4305
+  total_value: 5452059.38
+revisions:
+- ga_version_id: GA391066-V1
+  ga_id: GA391066
+  publish_date: '2025-07-14'
+  value: 7059.38
+  reason: Wage Cost Indexation Supplementation Payment
+- ga_version_id: GA391066-V2
+  ga_id: GA391066
+  publish_date: '2026-06-29'
+  value: null
+  reason: Amendment to end date to align with approved financial acquittal changes

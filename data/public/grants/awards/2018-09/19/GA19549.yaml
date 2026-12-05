@@ -1,0 +1,32 @@
+award:
+  ga_id: GA19549
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Northern Territory Training Program
+  sub_program: Northern Territory Training Project
+  category: Public Health Services
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Provides funding to registered training organisations to deliver accredited
+    and non-accredited aged care training to Aboriginal and Torres Strait Islander
+    aged care workers in rural and remote areas of the Northern Territory.
+  approval_date: '2018-06-07'
+  publish_date: '2018-09-03'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 623062.44
+  variation_value: 631785.32
+  recipient_name: HK Training & Consultancy Pty Ltd
+  recipient_abn: '69096658650'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1254847.7599999998
+revisions:
+- ga_version_id: GA19549-V1
+  ga_id: GA19549
+  publish_date: '2020-08-26'
+  value: 631785.32
+  reason: Change to End Date

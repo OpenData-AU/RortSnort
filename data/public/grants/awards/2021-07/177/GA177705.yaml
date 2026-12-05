@@ -1,0 +1,36 @@
+award:
+  ga_id: GA177705
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Economic and Community Participation - Workable
+  sub_program: Economic and Community Participation - Workable
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Creation of a disability led, designed, delivered and maintained online
+    job platform, accessible across all disability capabilities.
+  approval_date: '2021-06-17'
+  publish_date: '2021-07-21'
+  start_date: '2021-07-21'
+  end_date: '2022-09-30'
+  value: 3850000.0
+  variation_value: 18095.0
+  recipient_name: Get Skilled Access Pty Ltd
+  recipient_abn: '97616400401'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3868095.0
+revisions:
+- ga_version_id: GA177705-V1
+  ga_id: GA177705
+  publish_date: '2022-10-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA177705-V2
+  ga_id: GA177705
+  publish_date: '2023-02-23'
+  value: 18095.0
+  reason: Increase in funding

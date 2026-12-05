@@ -1,0 +1,43 @@
+award:
+  ga_id: GA277886
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-08-12'
+  publish_date: '2023-01-06'
+  start_date: '2022-12-13'
+  end_date: '2023-07-31'
+  value: 174975.05
+  variation_value: 503385.86
+  recipient_name: The Community Transport Company Limited
+  recipient_abn: '61374616713'
+  recipient_suburb: TOORMINA
+  recipient_postcode: '2452'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 678360.9099999999
+revisions:
+- ga_version_id: GA277886-V1
+  ga_id: GA277886
+  publish_date: '2023-01-30'
+  value: 247364.07
+  reason: Increase in funding
+- ga_version_id: GA277886-V2
+  ga_id: GA277886
+  publish_date: '2023-04-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA277886-V3
+  ga_id: GA277886
+  publish_date: '2024-09-15'
+  value: 256021.79
+  reason: Change to End Date

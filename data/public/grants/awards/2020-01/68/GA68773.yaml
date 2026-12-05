@@ -1,0 +1,53 @@
+award:
+  ga_id: GA68773
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Statistical frameworks for high-parameter imaging cytometry data
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO1742
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project aims to develop statistical and bioinformatics methodology
+    for characterising the complex interactions between cells in their native environment.
+    Recent advances in imaging cytometry technologies have made it possible to observe
+    the behaviour of multiple cell-types in tissue concurrently. The intended outcome
+    is a suite of statistical methodologies that are crucial for addressing a variety
+    of biological problems with these state-of-the-art technologies. This work will
+    advance knowledge in bioinformatics, statistics and image analysis, providing
+    benefits to scientists studying the fundamental behaviour of cells and underlying
+    disease mechanisms.
+  approval_date: '2019-12-19'
+  publish_date: '2020-01-06'
+  start_date: '2020-01-01'
+  end_date: '2022-12-31'
+  value: 427068.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA68773-V1
+  ga_id: GA68773
+  publish_date: '2020-02-07'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68773-V2
+  ga_id: GA68773
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68773-V3
+  ga_id: GA68773
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA68773-V4
+  ga_id: GA68773
+  publish_date: '2023-04-19'
+  value: null
+  reason: Variation to Grant

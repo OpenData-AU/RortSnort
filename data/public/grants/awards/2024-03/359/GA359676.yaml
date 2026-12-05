@@ -1,0 +1,33 @@
+award:
+  ga_id: GA359676
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-01-10'
+  publish_date: '2024-03-17'
+  start_date: '2024-03-08'
+  end_date: '2024-07-31'
+  value: 66695.2
+  variation_value: 138059.06
+  recipient_name: Rylstone District Care & Transport Incorporated
+  recipient_abn: '69411755858'
+  recipient_suburb: RYLSTONE
+  recipient_postcode: '2849'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 204754.26
+revisions:
+- ga_version_id: GA359676-V1
+  ga_id: GA359676
+  publish_date: '2024-09-10'
+  value: 138059.06
+  reason: Change to End Date

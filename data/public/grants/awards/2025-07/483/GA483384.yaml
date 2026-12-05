@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483384
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 110013.27
+  variation_value: 3987.1600000000003
+  recipient_name: Torres Strait Aged Care Association Inc.
+  recipient_abn: '39543146143'
+  recipient_suburb: THURSDAY ISLAND
+  recipient_postcode: '4875'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 114000.43000000001
+revisions:
+- ga_version_id: GA483384-V1
+  ga_id: GA483384
+  publish_date: '2026-02-04'
+  value: 2411.76
+  reason: Increase in funding
+- ga_version_id: GA483384-V2
+  ga_id: GA483384
+  publish_date: '2026-11-27'
+  value: 1575.4
+  reason: Increase in funding

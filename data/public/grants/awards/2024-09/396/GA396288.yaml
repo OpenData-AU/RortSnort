@@ -1,0 +1,50 @@
+award:
+  ga_id: GA396288
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2024-07-01'
+  publish_date: '2024-09-16'
+  start_date: '2024-09-06'
+  end_date: '2026-06-30'
+  value: 1369548.54
+  variation_value: 133373.16000000003
+  recipient_name: HenderCare Pty Ltd
+  recipient_abn: null
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1502921.7000000002
+revisions:
+- ga_version_id: GA396288-V1
+  ga_id: GA396288
+  publish_date: '2024-12-19'
+  value: -80525.25
+  reason: Decrease in funding
+- ga_version_id: GA396288-V2
+  ga_id: GA396288
+  publish_date: '2025-11-12'
+  value: 201715.17
+  reason: Increase in funding
+- ga_version_id: GA396288-V3
+  ga_id: GA396288
+  publish_date: '2025-12-11'
+  value: -100253.56
+  reason: Decrease in funding
+- ga_version_id: GA396288-V4
+  ga_id: GA396288
+  publish_date: '2026-02-11'
+  value: 185341.19
+  reason: Increase in funding
+- ga_version_id: GA396288-V5
+  ga_id: GA396288
+  publish_date: '2026-03-25'
+  value: -72904.39
+  reason: Decrease in funding

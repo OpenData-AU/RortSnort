@@ -1,0 +1,46 @@
+award:
+  ga_id: GA239000
+  uuid: null
+  agency: Department of Defence
+  program: 428.004 - Defence research and policy
+  sub_program: Strategic Policy Grants Program (SPGP)
+  category: Defence
+  go_id: GO4935
+  selection_process: Open Competitive
+  purpose: The purpose of the grant is to support the grantee to undertake their project
+    FORWARD 2045-A foresight study for Australian Defence
+  approval_date: '2022-03-10'
+  publish_date: '2022-05-19'
+  start_date: '2022-05-10'
+  end_date: '2023-08-31'
+  value: 318758.0
+  variation_value: 637516.0
+  recipient_name: RAND Australia
+  recipient_abn: '60600246026'
+  recipient_suburb: Griffith
+  recipient_postcode: '2603'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 956274.0
+revisions:
+- ga_version_id: GA239000-V1
+  ga_id: GA239000
+  publish_date: '2022-05-19'
+  value: 318758.0
+  reason: Change of Activity to Other
+- ga_version_id: GA239000-V2
+  ga_id: GA239000
+  publish_date: '2022-05-19'
+  value: 318758.0
+  reason: Clarification of details
+- ga_version_id: GA239000-V3
+  ga_id: GA239000
+  publish_date: '2024-06-12'
+  value: null
+  reason: End date varied
+- ga_version_id: GA239000-V4
+  ga_id: GA239000
+  publish_date: '2025-03-05'
+  value: null
+  reason: Variation to end date.

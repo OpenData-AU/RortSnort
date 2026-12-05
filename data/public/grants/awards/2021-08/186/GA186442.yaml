@@ -1,0 +1,38 @@
+award:
+  ga_id: GA186442
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Domestic Airports Security Costs Support
+  sub_program: The objective of the DASCS program is to assist eligible domestic airports
+    receiving Regular Public Transport (RPT) services to maintain regulated security
+    screening obligations that must be met regardless of the reduced volume of aviation
+    activity.
+  category: Transport
+  go_id: GO4747
+  selection_process: Demand Driven
+  purpose: The Domestic Airports Security Costs Support (DASCS) program is part of
+    the Australian Government’s continued economic response to the Novel Coronavirus
+    (COVID-19) pandemic, providing financial assistance to Australia’s eligible domestic
+    airports for eligible costs related to security screening as the aviation sector
+    recovers from the COVID-19 pandemic.
+  approval_date: '2021-05-20'
+  publish_date: '2021-08-19'
+  start_date: '2021-07-21'
+  end_date: '2022-01-31'
+  value: 1100000.0
+  variation_value: 1133000.0
+  recipient_name: Sunshine Coast Airport Pty Ltd as trustee for Sunshine Coast Airport
+  recipient_abn: '87285608991'
+  recipient_suburb: Marcoola
+  recipient_postcode: '4564'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4564
+  total_value: 2233000.0
+revisions:
+- ga_version_id: GA186442-V1
+  ga_id: GA186442
+  publish_date: '2021-10-14'
+  value: 1133000.0
+  reason: Increased amount, extend end date, correct ABN

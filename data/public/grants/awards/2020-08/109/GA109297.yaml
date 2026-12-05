@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109297
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 36160.0
+  variation_value: 15040.0
+  recipient_name: Wynwood Nursing Home Pty. Ltd.
+  recipient_abn: null
+  recipient_suburb: NORWOOD
+  recipient_postcode: '5067'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 51200.0
+revisions:
+- ga_version_id: GA109297-V1
+  ga_id: GA109297
+  publish_date: '2021-02-11'
+  value: 18080.0
+  reason: Increase in funding
+- ga_version_id: GA109297-V2
+  ga_id: GA109297
+  publish_date: '2021-05-17'
+  value: -3040.0
+  reason: Decrease in funding
+- ga_version_id: GA109297-V3
+  ga_id: GA109297
+  publish_date: '2021-06-03'
+  value: null
+  reason: Change to End Date

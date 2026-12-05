@@ -1,0 +1,53 @@
+award:
+  ga_id: GA13573
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Indigenous Ear Health
+  sub_program: Indigenous Ear Health
+  category: Indigenous Health
+  go_id: GO6867
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2018-03-27'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2022-06-30'
+  value: 2878260.0
+  variation_value: 2971384.42
+  recipient_name: Rural Doctors Workforce Agency Incorporated
+  recipient_abn: '68063926518'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5849644.42
+revisions:
+- ga_version_id: GA13573-V1
+  ga_id: GA13573
+  publish_date: '2022-04-19'
+  value: 1452000.0
+  reason: Increase in funding
+- ga_version_id: GA13573-V2
+  ga_id: GA13573
+  publish_date: '2022-06-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13573-V3
+  ga_id: GA13573
+  publish_date: '2024-05-02'
+  value: 1452000.0
+  reason: Increase in funding
+- ga_version_id: GA13573-V4
+  ga_id: GA13573
+  publish_date: '2024-10-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13573-V5
+  ga_id: GA13573
+  publish_date: '2024-12-05'
+  value: 67384.42
+  reason: Increase in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485161
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home or community general respite
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 438360.49
+  variation_value: 15887.289999999999
+  recipient_name: Chorus Australia Limited
+  recipient_abn: '45616910564'
+  recipient_suburb: CARLISLE
+  recipient_postcode: '6101'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 454247.77999999997
+revisions:
+- ga_version_id: GA485161-V1
+  ga_id: GA485161
+  publish_date: '2026-01-29'
+  value: 9609.96
+  reason: Increase in funding
+- ga_version_id: GA485161-V2
+  ga_id: GA485161
+  publish_date: '2026-11-27'
+  value: 6277.33
+  reason: Increase in funding

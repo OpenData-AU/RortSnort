@@ -1,0 +1,43 @@
+award:
+  ga_id: GA51894
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Regional and Other Special Needs Building Fund
+  sub_program: Rural Regional and Other Special Needs Building Fund
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Competitive grants for the construction/upgrade of residential aged care
+    facilities in regional locations and/or for people from special needs groups,
+    supported, concessional, assisted or low means residents, where other funding
+    is not available.
+  approval_date: '2019-03-04'
+  publish_date: '2019-06-25'
+  start_date: '2019-06-18'
+  end_date: '2022-08-01'
+  value: 4223406.0
+  variation_value: -3673406.0
+  recipient_name: Lockhart & District Aged Care Assoc Inc
+  recipient_abn: '65808794524'
+  recipient_suburb: LOCKHART
+  recipient_postcode: '2656'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 550000.0
+revisions:
+- ga_version_id: GA51894-V1
+  ga_id: GA51894
+  publish_date: '2020-05-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA51894-V2
+  ga_id: GA51894
+  publish_date: '2020-12-03'
+  value: -3673406.0
+  reason: Decrease in funding
+- ga_version_id: GA51894-V3
+  ga_id: GA51894
+  publish_date: '2020-12-09'
+  value: null
+  reason: Change to End Date

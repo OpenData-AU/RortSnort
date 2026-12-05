@@ -1,0 +1,47 @@
+award:
+  ga_id: GA481914
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Flexible Mental Health
+  sub_program: PHN Flexible Mental Health
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: PHNs plan and commission regionally appropriate primary mental health services
+    to address the prioritised primary mental health care needs in their community,
+    and improve the efficiency effectiveness and coordination of care.
+  approval_date: '2025-03-05'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-06-30'
+  value: 19395129.18
+  variation_value: 18448691.869999997
+  recipient_name: WA Primary Health Alliance Limited
+  recipient_abn: '11602416697'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 37843821.05
+revisions:
+- ga_version_id: GA481914-V1
+  ga_id: GA481914
+  publish_date: '2025-08-12'
+  value: 87557.6
+  reason: Increase in funding
+- ga_version_id: GA481914-V2
+  ga_id: GA481914
+  publish_date: '2026-01-21'
+  value: 419100.0
+  reason: Increase in funding
+- ga_version_id: GA481914-V3
+  ga_id: GA481914
+  publish_date: '2026-05-20'
+  value: -827854.52
+  reason: Decrease in funding
+- ga_version_id: GA481914-V4
+  ga_id: GA481914
+  publish_date: '2026-07-09'
+  value: 18769888.79
+  reason: Change to End Date

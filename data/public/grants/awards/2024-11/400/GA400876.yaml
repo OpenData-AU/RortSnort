@@ -1,0 +1,33 @@
+award:
+  ga_id: GA400876
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6888
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-08-30'
+  publish_date: '2024-11-04'
+  start_date: '2024-11-01'
+  end_date: '2025-07-31'
+  value: 106718.24
+  variation_value: 10310.94
+  recipient_name: Access Services For Koories Ltd.
+  recipient_abn: '44141403634'
+  recipient_suburb: THOMASTOWN
+  recipient_postcode: '3074'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 117029.18000000001
+revisions:
+- ga_version_id: GA400876-V1
+  ga_id: GA400876
+  publish_date: '2025-01-21'
+  value: 10310.94
+  reason: Increase in funding

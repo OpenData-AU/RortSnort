@@ -1,0 +1,37 @@
+award:
+  ga_id: GA189167
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Indigenous Visual Arts Industry Support
+  sub_program: Burrunju Aboriginal Corporation Indigenous Visual Arts Industry Support
+  category: Humanities
+  go_id: GO4928
+  selection_process: Closed Non-Competitive
+  purpose: To support Burrunju Aboriginal Corporation to provide arts services to
+    artists based in the Canberra region.
+  approval_date: '2021-02-18'
+  publish_date: '2021-09-16'
+  start_date: '2021-09-09'
+  end_date: '2024-11-30'
+  value: 330000.0
+  variation_value: 5500.0
+  recipient_name: Burrunju Aboriginal Corporation
+  recipient_abn: '68007611911'
+  recipient_suburb: Yarralumla
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 335500.0
+revisions:
+- ga_version_id: GA189167-V1
+  ga_id: GA189167
+  publish_date: '2022-06-29'
+  value: null
+  reason: Variation - Financial
+- ga_version_id: GA189167-V2
+  ga_id: GA189167
+  publish_date: '2023-08-08'
+  value: 5500.0
+  reason: Variation due to indexation

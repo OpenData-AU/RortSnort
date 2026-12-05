@@ -1,0 +1,47 @@
+award:
+  ga_id: GA141055
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Topological superconductivity and spin electronics in silicon and germanium
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3193
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project will exploit recent breakthroughs in materials growth, theoretical
+    physics and micromagnet technology to design and build a new platform for future
+    quantum devices and topological quantum computers. Instead of using exotic materials,
+    we will fabricate hybrid superconductor-semiconductor devices with conventional
+    silicon and germanium semiconductors, using the same nanofabrication techniques
+    that industry uses to create integrated circuits. The outcome will be an entirely
+    new approach to hosting topological modes, in an architecture that can be scaled
+    to make topological based qubits, using industrially compatible semiconductors.
+  approval_date: '2020-12-02'
+  publish_date: '2020-12-08'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 580000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA141055-V1
+  ga_id: GA141055
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141055-V2
+  ga_id: GA141055
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA141055-V3
+  ga_id: GA141055
+  publish_date: '2023-08-23'
+  value: null
+  reason: Variation to Grant

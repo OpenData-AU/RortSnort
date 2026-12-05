@@ -1,0 +1,41 @@
+award:
+  ga_id: GA75742
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: COVID-19 Regional Airlines Funding Assistance
+  sub_program: Regional Airline Funding Assistance - Regional Express
+  category: Transport
+  go_id: GO3876
+  selection_process: Closed Non-Competitive
+  purpose: "To support minimum cash flow for Regular Passenger Transport (RPT) air
+    operator providing flights to / from regional and / or remote locations, that
+    has been impacted by the COVID-19 crisis. Funding will support the Grantee to
+    sustain its RPT business from April to October 2020.\r\nFunding is subject to
+    assessment of financial need, with claims to be submitted by the grant recipient
+    not more than monthly."
+  approval_date: '2020-04-17'
+  publish_date: '2020-04-23'
+  start_date: '2020-04-20'
+  end_date: '2020-09-30'
+  value: 43149560.0
+  variation_value: 10713170.0
+  recipient_name: Regional Express Pty Ltd
+  recipient_abn: '46101325642'
+  recipient_suburb: Mascot
+  recipient_postcode: '2020'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 53862730.0
+revisions:
+- ga_version_id: GA75742-V1
+  ga_id: GA75742
+  publish_date: '2020-05-12'
+  value: 10713170.0
+  reason: Increase to value
+- ga_version_id: GA75742-V2
+  ga_id: GA75742
+  publish_date: '2020-10-06'
+  value: null
+  reason: Extension to end date

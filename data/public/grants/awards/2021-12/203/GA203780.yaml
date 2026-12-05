@@ -1,0 +1,45 @@
+award:
+  ga_id: GA203780
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-30'
+  end_date: '2022-12-31'
+  value: 344645.77
+  variation_value: 305340.47000000003
+  recipient_name: Lambing Flat Enterprises Ltd
+  recipient_abn: '26044738768'
+  recipient_suburb: YOUNG
+  recipient_postcode: '2594'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 649986.24
+revisions:
+- ga_version_id: GA203780-V1
+  ga_id: GA203780
+  publish_date: '2022-08-11'
+  value: 7192.07
+  reason: Increase in funding
+- ga_version_id: GA203780-V2
+  ga_id: GA203780
+  publish_date: '2022-10-19'
+  value: 290459.9
+  reason: Increase in funding
+- ga_version_id: GA203780-V3
+  ga_id: GA203780
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203780-V4
+  ga_id: GA203780
+  publish_date: '2023-07-31'
+  value: 7688.5
+  reason: Increase in funding

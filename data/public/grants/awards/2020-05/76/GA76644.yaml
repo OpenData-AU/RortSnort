@@ -1,0 +1,45 @@
+award:
+  ga_id: GA76644
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Fetal Alcohol Spectrum Disorder
+  sub_program: Fetal Alcohol Spectrum Disorder
+  category: Addiction and Substance Abuse
+  go_id: GO2000
+  selection_process: Targeted or Restricted Competitive
+  purpose: Fetal Alcohol Spectrum Disorder
+  approval_date: '2019-12-09'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-29'
+  end_date: '2023-09-30'
+  value: 660000.0
+  variation_value: 1051600.0
+  recipient_name: Telethon Kids Institute
+  recipient_abn: '86009278755'
+  recipient_suburb: NEDLANDS
+  recipient_postcode: '6009'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1711600.0
+revisions:
+- ga_version_id: GA76644-V1
+  ga_id: GA76644
+  publish_date: '2021-05-18'
+  value: 495000.0
+  reason: Increase in funding
+- ga_version_id: GA76644-V2
+  ga_id: GA76644
+  publish_date: '2021-07-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA76644-V3
+  ga_id: GA76644
+  publish_date: '2025-07-08'
+  value: 275000.0
+  reason: Increase in funding
+- ga_version_id: GA76644-V4
+  ga_id: GA76644
+  publish_date: '2026-09-10'
+  value: 281600.0
+  reason: Change to End Date

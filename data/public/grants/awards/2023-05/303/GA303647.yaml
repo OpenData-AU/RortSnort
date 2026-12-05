@@ -1,0 +1,35 @@
+award:
+  ga_id: GA303647
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CAPITAL - Indigenous Capital
+  sub_program: Indigenous Capital
+  category: Indigenous Health
+  go_id: GO5504
+  selection_process: Targeted or Restricted Competitive
+  purpose: Indigenous Primary Health Care Capital Works
+  approval_date: '2022-12-09'
+  publish_date: '2023-05-22'
+  start_date: '2023-05-18'
+  end_date: '2025-06-01'
+  value: 1210150.18
+  variation_value: 605075.09
+  recipient_name: Pius X Aboriginal Corporation
+  recipient_abn: '47446676205'
+  recipient_suburb: MOREE
+  recipient_postcode: '2400'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1815225.27
+revisions:
+- ga_version_id: GA303647-V1
+  ga_id: GA303647
+  publish_date: '2024-09-15'
+  value: 605075.09
+  reason: Change to End Date
+- ga_version_id: GA303647-V2
+  ga_id: GA303647
+  publish_date: '2026-07-09'
+  value: null
+  reason: Change to End Date

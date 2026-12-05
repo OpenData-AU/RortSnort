@@ -1,0 +1,42 @@
+award:
+  ga_id: GA28073
+  uuid: null
+  agency: Department of Social Services
+  program: ADE wage supplementation
+  sub_program: Wage supplementation for Australian Disability Enterprises
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Wage supplementation to help the supported employment sector work towards
+    new wage arrangements for supported employees currently working in Australian
+    Disability Enterprises.
+  approval_date: '2018-08-24'
+  publish_date: '2018-12-17'
+  start_date: '2018-12-16'
+  end_date: '2019-06-30'
+  value: 53229.09
+  variation_value: null
+  recipient_name: Nova Employment Limited
+  recipient_abn: '94253356513'
+  recipient_suburb: ST MARYS
+  recipient_postcode: '2760'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA28073-V1
+  ga_id: GA28073
+  publish_date: '2019-07-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA28073-V2
+  ga_id: GA28073
+  publish_date: '2019-10-10'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA28073-V3
+  ga_id: GA28073
+  publish_date: '2019-10-31'
+  value: null
+  reason: Change to End Date

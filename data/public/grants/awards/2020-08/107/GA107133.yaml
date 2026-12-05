@@ -1,0 +1,40 @@
+award:
+  ga_id: GA107133
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 148800.0
+  variation_value: 82400.0
+  recipient_name: Meercroft Care Inc.
+  recipient_abn: '70635647715'
+  recipient_suburb: DEVONPORT
+  recipient_postcode: '7310'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 231200.0
+revisions:
+- ga_version_id: GA107133-V1
+  ga_id: GA107133
+  publish_date: '2020-09-16'
+  value: 4000.0
+  reason: Increase in funding
+- ga_version_id: GA107133-V2
+  ga_id: GA107133
+  publish_date: '2021-02-11'
+  value: 78400.0
+  reason: Increase in funding
+- ga_version_id: GA107133-V3
+  ga_id: GA107133
+  publish_date: '2021-02-25'
+  value: null
+  reason: Change to End Date

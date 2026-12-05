@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32058
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 231000.0
+  variation_value: 263129.57
+  recipient_name: Northern Rivers Community Gateway Incorporated
+  recipient_abn: '76023582425'
+  recipient_suburb: LISMORE
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 494129.57
+revisions:
+- ga_version_id: GA32058-V1
+  ga_id: GA32058
+  publish_date: '2020-08-26'
+  value: 46200.0
+  reason: Increase in funding
+- ga_version_id: GA32058-V2
+  ga_id: GA32058
+  publish_date: '2021-04-12'
+  value: 97000.55
+  reason: Increase in funding
+- ga_version_id: GA32058-V3
+  ga_id: GA32058
+  publish_date: '2021-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32058-V4
+  ga_id: GA32058
+  publish_date: '2022-05-03'
+  value: 115500.0
+  reason: Increase in funding
+- ga_version_id: GA32058-V5
+  ga_id: GA32058
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32058-V6
+  ga_id: GA32058
+  publish_date: '2023-07-07'
+  value: 4429.02
+  reason: Increase in funding

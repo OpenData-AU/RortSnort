@@ -1,0 +1,40 @@
+award:
+  ga_id: GA53408
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2019-03-25'
+  publish_date: '2019-07-09'
+  start_date: '2019-06-24'
+  end_date: '2022-06-30'
+  value: 969146.01
+  variation_value: -323047.57
+  recipient_name: St Vincent de Paul Society Queensland
+  recipient_abn: '14211506904'
+  recipient_suburb: SOUTH BRISBANE
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 646098.44
+revisions:
+- ga_version_id: GA53408-V1
+  ga_id: GA53408
+  publish_date: '2019-07-25'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA53408-V2
+  ga_id: GA53408
+  publish_date: '2021-06-18'
+  value: -323048.67
+  reason: Decrease in funding
+- ga_version_id: GA53408-V3
+  ga_id: GA53408
+  publish_date: '2021-07-02'
+  value: null
+  reason: Change to End Date

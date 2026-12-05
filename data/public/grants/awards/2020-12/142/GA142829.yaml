@@ -1,0 +1,47 @@
+award:
+  ga_id: GA142829
+  uuid: null
+  agency: Department of Education
+  program: National Collaborative Research Infrastructure Strategy
+  sub_program: National Collaborative Research Infrastructure Strategy (NCRIS) - HIA
+    project.
+  category: Higher Education
+  go_id: GO1337
+  selection_process: Closed Non-Competitive
+  purpose: National Collaborative Research Infrastructure Strategy (NCRIS) - Heavy
+    Ion Accelerators (HIA) project supports researchers by providing imaging of samples
+    by three Heavy Ion Accelerators. The HIA is one of the highest voltage accelerators
+    in the world, using speeding particles to understand the nature of matter, enabling
+    world-leading nuclear, quantum and materials research.
+  approval_date: '2018-06-07'
+  publish_date: '2020-12-16'
+  start_date: '2018-06-27'
+  end_date: '2023-12-31'
+  value: 13817414.0
+  variation_value: 2826902.0
+  recipient_name: Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: Canberra
+  recipient_postcode: '2000'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2000
+  total_value: 16644316.0
+revisions:
+- ga_version_id: GA142829-V1
+  ga_id: GA142829
+  publish_date: '2020-12-21'
+  value: 700000.0
+  reason: National Collaborative Research Infrastructure Strategy (NCRIS) - HIA project
+    additional contingency reserve funding.
+- ga_version_id: GA142829-V2
+  ga_id: GA142829
+  publish_date: '2021-02-22'
+  value: 950000.0
+  reason: National Collaborative Research Infrastructure Strategy (NCRIS) - HIA project
+    - contingency reserve additional funding.
+- ga_version_id: GA142829-V3
+  ga_id: GA142829
+  publish_date: '2022-06-14'
+  value: 1176902.0
+  reason: Additional fund through NCRIS contingency reserve

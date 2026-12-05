@@ -1,0 +1,40 @@
+award:
+  ga_id: GA55731
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Research Centres - ATODB
+  sub_program: Research Centres ? ATODB
+  category: Addiction and Substance Abuse
+  go_id: GO2544
+  selection_process: Closed Non-Competitive
+  purpose: Research Centres - ATODB
+  approval_date: '2019-01-16'
+  publish_date: '2019-07-12'
+  start_date: '2019-06-26'
+  end_date: '2022-06-30'
+  value: 6438000.0
+  variation_value: 2146000.0
+  recipient_name: Curtin University
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8584000.0
+revisions:
+- ga_version_id: GA55731-V1
+  ga_id: GA55731
+  publish_date: '2022-02-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55731-V2
+  ga_id: GA55731
+  publish_date: '2022-02-22'
+  value: 2146000.0
+  reason: Increase in funding
+- ga_version_id: GA55731-V3
+  ga_id: GA55731
+  publish_date: '2023-10-03'
+  value: null
+  reason: Change to End Date

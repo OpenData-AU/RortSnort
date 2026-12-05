@@ -1,0 +1,45 @@
+award:
+  ga_id: GA189070
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Regional Airports Program
+  sub_program: RFDS Patient Transfer station re-location
+  category: Regional Development
+  go_id: GO4151
+  selection_process: Open Competitive
+  purpose: This project will relocate the aeromedical transfer station from the central
+    apron to the emergency services precinct to avoid conflict with RPT services at
+    the Busselton Margaret River Airport. This project will enhance pilot and passenger
+    safety and access for all users, especially for essential services such as aeromedical
+    and other emergency services in the region.
+  approval_date: '2021-04-21'
+  publish_date: '2021-09-15'
+  start_date: '2021-09-13'
+  end_date: '2022-12-07'
+  value: 188665.0
+  variation_value: 62104.0
+  recipient_name: CITY OF BUSSELTON
+  recipient_abn: '87285608991'
+  recipient_suburb: BUSSELTON
+  recipient_postcode: '6280'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6280
+  total_value: 250769.0
+revisions:
+- ga_version_id: GA189070-V1
+  ga_id: GA189070
+  publish_date: '2023-05-16'
+  value: null
+  reason: Extension of grant term
+- ga_version_id: GA189070-V2
+  ga_id: GA189070
+  publish_date: '2023-06-07'
+  value: 62104.0
+  reason: Increase in grant value
+- ga_version_id: GA189070-V3
+  ga_id: GA189070
+  publish_date: '2024-03-08'
+  value: null
+  reason: Extending end date

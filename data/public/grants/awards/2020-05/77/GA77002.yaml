@@ -1,0 +1,35 @@
+award:
+  ga_id: GA77002
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Emergency Food Services
+  approval_date: '2020-04-08'
+  publish_date: '2020-05-07'
+  start_date: '2020-05-06'
+  end_date: '2021-06-30'
+  value: 103701.54
+  variation_value: null
+  recipient_name: Bribie Island Meals on Wheels Association Incorporated
+  recipient_abn: '96409649834'
+  recipient_suburb: BRIBIE ISLAND
+  recipient_postcode: '4507'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA77002-V1
+  ga_id: GA77002
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA77002-V2
+  ga_id: GA77002
+  publish_date: '2021-08-11'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,32 @@
+award:
+  ga_id: GA217424
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme - Innovation Connections
+  sub_program: Innovation Connections Grant
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2022-02-03'
+  publish_date: '2022-02-10'
+  start_date: '2022-02-09'
+  end_date: '2025-02-28'
+  value: 50000.0
+  variation_value: 5000.0
+  recipient_name: AMC SEARCH LIMITED
+  recipient_abn: '29009548618'
+  recipient_suburb: LAUNCESTON
+  recipient_postcode: '7250'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3144
+  total_value: 55000.0
+revisions:
+- ga_version_id: GA217424-V1
+  ga_id: GA217424
+  publish_date: '2022-05-13'
+  value: 5000.0
+  reason: Correcting contract to reflect GST.

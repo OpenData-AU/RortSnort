@@ -1,0 +1,42 @@
+award:
+  ga_id: GA499340
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-06-05'
+  publish_date: '2025-08-26'
+  start_date: '2025-08-13'
+  end_date: '2027-07-31'
+  value: 220000.0
+  variation_value: -87362.76
+  recipient_name: Kurri Kurri Community Services Limited
+  recipient_abn: '72626519418'
+  recipient_suburb: KURRI KURRI
+  recipient_postcode: '2327'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 132637.24
+revisions:
+- ga_version_id: GA499340-V1
+  ga_id: GA499340
+  publish_date: '2026-02-04'
+  value: 4822.95
+  reason: Increase in funding
+- ga_version_id: GA499340-V2
+  ga_id: GA499340
+  publish_date: '2026-05-14'
+  value: -93760.89
+  reason: Decrease in funding
+- ga_version_id: GA499340-V3
+  ga_id: GA499340
+  publish_date: '2026-11-27'
+  value: 1575.18
+  reason: Increase in funding

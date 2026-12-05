@@ -1,0 +1,40 @@
+award:
+  ga_id: GA201701
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-11'
+  start_date: '2021-11-09'
+  end_date: '2022-12-31'
+  value: 23616.96
+  variation_value: 19108.06
+  recipient_name: Timboon and District Healthcare Service
+  recipient_abn: '44836142460'
+  recipient_suburb: TIMBOON
+  recipient_postcode: '3268'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 42725.020000000004
+revisions:
+- ga_version_id: GA201701-V1
+  ga_id: GA201701
+  publish_date: '2022-10-19'
+  value: 19171.9
+  reason: Increase in funding
+- ga_version_id: GA201701-V2
+  ga_id: GA201701
+  publish_date: '2022-10-28'
+  value: -63.84
+  reason: Decrease in funding
+- ga_version_id: GA201701-V3
+  ga_id: GA201701
+  publish_date: '2022-11-14'
+  value: null
+  reason: Change to End Date

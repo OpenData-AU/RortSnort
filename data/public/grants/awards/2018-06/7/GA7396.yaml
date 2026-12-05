@@ -1,0 +1,37 @@
+award:
+  ga_id: GA7396
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Large Residential/Institutions
+  sub_program: Large Residential/Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Large residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate setting of more than
+    20 beds.
+  approval_date: '2018-04-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 180489.35
+  variation_value: 565287.17
+  recipient_name: Anglicare SA Ltd.
+  recipient_abn: '69187578153'
+  recipient_suburb: HINDMARSH
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 745776.52
+revisions:
+- ga_version_id: GA7396-V1
+  ga_id: GA7396
+  publish_date: '2018-07-13'
+  value: -14913.44
+  reason: Decrease in funding
+- ga_version_id: GA7396-V2
+  ga_id: GA7396
+  publish_date: '2020-08-26'
+  value: 580200.61
+  reason: Change to End Date

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA386132
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Comprehensive Primary Health Care
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: GO6742
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2024-05-10'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2028-06-30'
+  value: 3254551.56
+  variation_value: 26370488.12
+  recipient_name: Red Lily Health Board (Aboriginal Corporation)
+  recipient_abn: '45827246402'
+  recipient_suburb: WOOLNER
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 29625039.68
+revisions:
+- ga_version_id: GA386132-V1
+  ga_id: GA386132
+  publish_date: '2026-07-09'
+  value: 26370488.12
+  reason: Change to End Date

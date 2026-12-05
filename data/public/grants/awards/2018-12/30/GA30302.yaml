@@ -1,0 +1,42 @@
+award:
+  ga_id: GA30302
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users? physical, cognitive and perceptual abilities.
+  approval_date: '2017-03-09'
+  publish_date: '2018-12-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 233049.08
+  variation_value: 300087.11
+  recipient_name: McCall Gardens Community Limited
+  recipient_abn: '73058889679'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '2765'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 533136.19
+revisions:
+- ga_version_id: GA30302-V1
+  ga_id: GA30302
+  publish_date: '2019-05-24'
+  value: 238875.31
+  reason: Increase in funding
+- ga_version_id: GA30302-V2
+  ga_id: GA30302
+  publish_date: '2020-08-26'
+  value: 244847.18
+  reason: Change to End Date
+- ga_version_id: GA30302-V3
+  ga_id: GA30302
+  publish_date: '2020-10-26'
+  value: -183635.38
+  reason: Decrease in funding

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA1627
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2017-12-13'
+  publish_date: '2018-02-16'
+  start_date: '2018-01-30'
+  end_date: '2019-01-15'
+  value: 33000.0
+  variation_value: null
+  recipient_name: ABUNDANT PRODUCE LIMITED
+  recipient_abn: '46606255887'
+  recipient_suburb: PYRMONT
+  recipient_postcode: '2009'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2009
+  total_value: null
+revisions:
+- ga_version_id: GA1627-V1
+  ga_id: GA1627
+  publish_date: '2018-03-22'
+  value: null
+  reason: Update Grant finish date
+- ga_version_id: GA1627-V2
+  ga_id: GA1627
+  publish_date: '2018-07-30'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA1627-V3
+  ga_id: GA1627
+  publish_date: '2018-08-24'
+  value: null
+  reason: Terminated

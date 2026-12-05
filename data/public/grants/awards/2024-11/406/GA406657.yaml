@@ -1,0 +1,51 @@
+award:
+  ga_id: GA406657
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Integrated Team Care PRG (prev CCSS)
+  sub_program: Integrated Team Care
+  category: Indigenous Health
+  go_id: GO6837
+  selection_process: Closed Non-Competitive
+  purpose: Integrated Team Care Program
+  approval_date: '2016-04-15'
+  publish_date: '2024-11-22'
+  start_date: '2016-07-01'
+  end_date: '2021-10-30'
+  value: 2574265.24
+  variation_value: 7338864.0
+  recipient_name: Eastern Melbourne Healthcare Network Ltd
+  recipient_abn: '13603658895'
+  recipient_suburb: BOX HILL
+  recipient_postcode: '3128'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 9913129.24
+revisions:
+- ga_version_id: GA406657-V1
+  ga_id: GA406657
+  publish_date: '2024-11-22'
+  value: 2729768.8
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406657-V2
+  ga_id: GA406657
+  publish_date: '2024-11-22'
+  value: 957199.57
+  reason: Variation to add funding
+- ga_version_id: GA406657-V3
+  ga_id: GA406657
+  publish_date: '2025-07-21'
+  value: 980172.36
+  reason: Variation to add funding
+- ga_version_id: GA406657-V4
+  ga_id: GA406657
+  publish_date: '2025-08-05'
+  value: 1669006.95
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA406657-V5
+  ga_id: GA406657
+  publish_date: '2025-12-18'
+  value: 1002716.32
+  reason: Change to End Date

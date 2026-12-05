@@ -1,0 +1,40 @@
+award:
+  ga_id: GA312
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual�s own home.
+  approval_date: '2017-10-20'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 17475.0
+  variation_value: 29331.98
+  recipient_name: Enhanced Lifestyles Incorporated
+  recipient_abn: '97693974414'
+  recipient_suburb: WELLAND
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 46806.979999999996
+revisions:
+- ga_version_id: GA312-V1
+  ga_id: GA312
+  publish_date: '2018-03-02'
+  value: 1747.5
+  reason: GST
+- ga_version_id: GA312-V2
+  ga_id: GA312
+  publish_date: '2018-03-15'
+  value: 320.38
+  reason: Funding increase
+- ga_version_id: GA312-V3
+  ga_id: GA312
+  publish_date: '2020-08-26'
+  value: 27264.1
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA483249
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Domestic assistance CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 5142942.29
+  variation_value: 186393.32
+  recipient_name: Sublime Healthcare Pty Ltd
+  recipient_abn: '73635527794'
+  recipient_suburb: WALLSEND
+  recipient_postcode: '2287'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5329335.61
+revisions:
+- ga_version_id: GA483249-V1
+  ga_id: GA483249
+  publish_date: '2026-01-28'
+  value: 112746.29
+  reason: Increase in funding
+- ga_version_id: GA483249-V2
+  ga_id: GA483249
+  publish_date: '2026-11-26'
+  value: 73647.03
+  reason: Increase in funding

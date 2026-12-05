@@ -1,0 +1,36 @@
+award:
+  ga_id: GA471793
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-03-26'
+  publish_date: '2025-05-06'
+  start_date: '2025-04-29'
+  end_date: '2026-11-30'
+  value: 17733962.64
+  variation_value: 525156.74
+  recipient_name: The Creche and Kindergarten Association Limited
+  recipient_abn: '59150737849'
+  recipient_suburb: Kedron
+  recipient_postcode: '4031'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18259119.38
+revisions:
+- ga_version_id: GA471793-V1
+  ga_id: GA471793
+  publish_date: '2025-10-09'
+  value: 289156.74
+  reason: Changes to both Historical Leave Liabilities and Maximum Cap values
+- ga_version_id: GA471793-V2
+  ga_id: GA471793
+  publish_date: '2026-06-18'
+  value: 236000.0
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA17160
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Improve access to Agriculture and Veterinary Chemicals
+  sub_program: Improve access to Agriculture and Veterinary Chemicals
+  category: Farming
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Support Improve access to Agriculture and Veterinary Chemicals
+  approval_date: '2018-03-14'
+  publish_date: '2018-07-31'
+  start_date: '2018-05-11'
+  end_date: '2023-06-30'
+  value: 74800.0
+  variation_value: null
+  recipient_name: Rural Industries Research and Development Corporation
+  recipient_abn: '25203754319'
+  recipient_suburb: WAGGA WAGGA
+  recipient_postcode: '2650'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA17160-V1
+  ga_id: GA17160
+  publish_date: '2019-01-08'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA17160-V2
+  ga_id: GA17160
+  publish_date: '2021-01-13'
+  value: null
+  reason: Change to End Date

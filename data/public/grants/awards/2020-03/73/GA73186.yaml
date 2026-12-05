@@ -1,0 +1,53 @@
+award:
+  ga_id: GA73186
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Modifications
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2020-01-01'
+  publish_date: '2020-03-31'
+  start_date: '2020-03-30'
+  end_date: '2022-06-30'
+  value: 1608950.64
+  variation_value: 1911891.75
+  recipient_name: Decia Pty Limited
+  recipient_abn: '58101689472'
+  recipient_suburb: ASHFIELD
+  recipient_postcode: '2131'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3520842.3899999997
+revisions:
+- ga_version_id: GA73186-V1
+  ga_id: GA73186
+  publish_date: '2022-05-24'
+  value: 553206.1
+  reason: Increase in funding
+- ga_version_id: GA73186-V2
+  ga_id: GA73186
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA73186-V3
+  ga_id: GA73186
+  publish_date: '2023-03-27'
+  value: 684687.52
+  reason: Increase in funding
+- ga_version_id: GA73186-V4
+  ga_id: GA73186
+  publish_date: '2023-04-20'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA73186-V5
+  ga_id: GA73186
+  publish_date: '2024-09-15'
+  value: 673998.13
+  reason: Change to End Date

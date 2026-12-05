@@ -1,0 +1,31 @@
+award:
+  ga_id: GA522136
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-12-03'
+  publish_date: '2025-12-16'
+  start_date: '2025-12-15'
+  end_date: '2026-11-30'
+  value: 343000.0
+  variation_value: 107000.0
+  recipient_name: Central Australian Aboriginal Congress
+  recipient_abn: '76210591710'
+  recipient_suburb: ALICE SPRINGS
+  recipient_postcode: 0870
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 450000.0
+revisions:
+- ga_version_id: GA522136-V1
+  ga_id: GA522136
+  publish_date: '2026-07-29'
+  value: 107000.0
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,39 @@
+award:
+  ga_id: GA70345
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The La Trobe University Shepparton Campus Building Extension project
+    will design, construct and fit-out an extension of the existing La Trobe University
+    campus building southwards of two levels.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To provide the University with options to future proof and the ability
+    to expand into the future to accommodate an increase in expected staff and students.
+  approval_date: '2019-10-16'
+  publish_date: '2020-02-05'
+  start_date: '2020-01-24'
+  end_date: '2022-08-05'
+  value: 5500000.0
+  variation_value: null
+  recipient_name: La Trobe University
+  recipient_abn: '64804735113'
+  recipient_suburb: Bundoora
+  recipient_postcode: '3086'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3630
+  total_value: null
+revisions:
+- ga_version_id: GA70345-V1
+  ga_id: GA70345
+  publish_date: '2022-03-30'
+  value: null
+  reason: Extension to end date, add GO ID
+- ga_version_id: GA70345-V2
+  ga_id: GA70345
+  publish_date: '2023-06-15'
+  value: null
+  reason: Extend project end date

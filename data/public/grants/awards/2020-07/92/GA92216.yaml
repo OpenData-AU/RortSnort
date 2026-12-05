@@ -1,0 +1,63 @@
+award:
+  ga_id: GA92216
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Comprehensive Primary Health Care
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: GO2884
+  selection_process: Closed Non-Competitive
+  purpose: The Program aims to improve the health of all Aboriginal and Torres Strait
+    Islander people through a variety of comprehensive activities focused on local
+    health needs as well as targeted activities addressing geographic and specific
+    disease processes
+  approval_date: '2020-03-18'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-13'
+  end_date: '2023-06-30'
+  value: 6487516.33
+  variation_value: 1967993.96
+  recipient_name: Tamworth Aboriginal Medical Service Incorporated
+  recipient_abn: '59485533822'
+  recipient_suburb: TAMWORTH
+  recipient_postcode: '2340'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8455510.29
+revisions:
+- ga_version_id: GA92216-V1
+  ga_id: GA92216
+  publish_date: '2020-10-21'
+  value: 84337.72
+  reason: Increase in funding
+- ga_version_id: GA92216-V2
+  ga_id: GA92216
+  publish_date: '2021-09-30'
+  value: 59783.85
+  reason: Increase in funding
+- ga_version_id: GA92216-V3
+  ga_id: GA92216
+  publish_date: '2022-03-08'
+  value: 406490.7
+  reason: Increase in funding
+- ga_version_id: GA92216-V4
+  ga_id: GA92216
+  publish_date: '2022-12-21'
+  value: 65924.73
+  reason: Increase in funding
+- ga_version_id: GA92216-V5
+  ga_id: GA92216
+  publish_date: '2023-06-09'
+  value: 2702913.94
+  reason: Increase in funding
+- ga_version_id: GA92216-V6
+  ga_id: GA92216
+  publish_date: '2023-07-04'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA92216-V7
+  ga_id: GA92216
+  publish_date: '2023-12-04'
+  value: -1351456.98
+  reason: Decrease in funding

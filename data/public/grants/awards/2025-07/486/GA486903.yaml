@@ -1,0 +1,37 @@
+award:
+  ga_id: GA486903
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Personal care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 150778.96
+  variation_value: 5464.6
+  recipient_name: Community Services 1
+  recipient_abn: '53806922954'
+  recipient_suburb: NARRABUNDAH
+  recipient_postcode: '2604'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 156243.56
+revisions:
+- ga_version_id: GA486903-V1
+  ga_id: GA486903
+  publish_date: '2026-02-04'
+  value: 3305.44
+  reason: Increase in funding
+- ga_version_id: GA486903-V2
+  ga_id: GA486903
+  publish_date: '2026-11-27'
+  value: 2159.16
+  reason: Increase in funding

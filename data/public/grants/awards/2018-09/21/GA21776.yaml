@@ -1,0 +1,36 @@
+award:
+  ga_id: GA21776
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: 'National Landcare Program: Natural Heritage Trust'
+  sub_program: Habitat amelioration on Nanya Station and adjacent pastoral properties
+  category: Natural Resources - Conservation and Protection
+  go_id: null
+  selection_process: Open Competitive
+  purpose: A National Landcare Program & Environment Small Grant has been awarded
+    to undertake activities that improve the quality of the local environment.
+  approval_date: '2018-06-29'
+  publish_date: '2018-09-17'
+  start_date: '2018-08-28'
+  end_date: '2020-02-13'
+  value: 49500.0
+  variation_value: 4500.0
+  recipient_name: FEDERATION UNIVERSITY AUSTRALIA
+  recipient_abn: '51818692256'
+  recipient_suburb: BALLARAT
+  recipient_postcode: '3350'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2648
+  total_value: 54000.0
+revisions:
+- ga_version_id: GA21776-V1
+  ga_id: GA21776
+  publish_date: '2018-11-28'
+  value: 4500.0
+  reason: Amend value to exculde GST
+- ga_version_id: GA21776-V2
+  ga_id: GA21776
+  publish_date: '2019-07-12'
+  value: null
+  reason: Changed Account Number and GST Coding

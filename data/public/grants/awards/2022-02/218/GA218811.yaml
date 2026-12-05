@@ -1,0 +1,37 @@
+award:
+  ga_id: GA218811
+  uuid: null
+  agency: Cancer Australia
+  program: 2021 Priority-driven Collaborative Cancer Research Scheme
+  sub_program: Targeting the myeloid-specific kinase HCK in non-small cell lung cancer
+    to improve response to therapy
+  category: Cancer
+  go_id: GO4813
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project will investigate the benefit of targeting a protein known
+    as HCK for the treatment of lung cancer. HCK is found in a type of immune cell
+    known as a macrophage, which are a major component of lung tumours and associated
+    with reduced patient survival. We have shown that macrophages with more HCK are
+    better at supporting tumour growth. We hypothesise that inhibiting HCK activation
+    will reduce the development and progression of lung cancer by impairing the ability
+    of macrophages to promote tumour growth.
+  approval_date: '2022-02-24'
+  publish_date: '2022-02-25'
+  start_date: '2022-06-30'
+  end_date: '2024-06-29'
+  value: 242280.0
+  variation_value: null
+  recipient_name: La Trobe University
+  recipient_abn: '64804735113'
+  recipient_suburb: Bundoora
+  recipient_postcode: '3086'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA218811-V1
+  ga_id: GA218811
+  publish_date: '2026-09-11'
+  value: null
+  reason: No-cost extension

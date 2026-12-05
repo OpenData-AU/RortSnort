@@ -1,0 +1,37 @@
+award:
+  ga_id: GA9744
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: GO418
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2018-03-01'
+  publish_date: '2018-07-17'
+  start_date: '2018-07-01'
+  end_date: '2023-06-30'
+  value: 110000.0
+  variation_value: 22000.0
+  recipient_name: Beaufort Early Childhood Centre
+  recipient_abn: '72072125464'
+  recipient_suburb: BEAUFORT
+  recipient_postcode: '3373'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 132000.0
+revisions:
+- ga_version_id: GA9744-V1
+  ga_id: GA9744
+  publish_date: '2023-08-28'
+  value: 22000.0
+  reason: Increase in funding
+- ga_version_id: GA9744-V2
+  ga_id: GA9744
+  publish_date: '2023-11-06'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA32529
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Drought Communities Program
+  sub_program: Co–contribution to asphalt works, Bingara
+  category: Drought
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: A grant has been awarded to support local community infrastructure and
+    other drought relief projects for communities who have been impacted by drought.
+  approval_date: '2018-12-13'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-09'
+  end_date: '2019-10-07'
+  value: 27315.0
+  variation_value: 68603.0
+  recipient_name: GWYDIR SHIRE COUNCIL
+  recipient_abn: '11636419850'
+  recipient_suburb: BINGARA
+  recipient_postcode: '2404'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2404
+  total_value: 95918.0
+revisions:
+- ga_version_id: GA32529-V1
+  ga_id: GA32529
+  publish_date: '2019-08-13'
+  value: null
+  reason: Change Grant End Date
+- ga_version_id: GA32529-V2
+  ga_id: GA32529
+  publish_date: '2020-01-21'
+  value: 68603.0
+  reason: Increase in grant amount

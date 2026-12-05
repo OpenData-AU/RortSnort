@@ -1,0 +1,31 @@
+award:
+  ga_id: GA481082
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-16'
+  publish_date: '2025-07-04'
+  start_date: '2025-07-01'
+  end_date: '2026-11-30'
+  value: 290668.8
+  variation_value: 43000.0
+  recipient_name: Outlook Early Learning Centre Proprietary Limited
+  recipient_abn: '79609427116'
+  recipient_suburb: Fletcher
+  recipient_postcode: '2287'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 333668.8
+revisions:
+- ga_version_id: GA481082-V1
+  ga_id: GA481082
+  publish_date: '2026-09-30'
+  value: 43000.0
+  reason: Updates to Maximum Cap values

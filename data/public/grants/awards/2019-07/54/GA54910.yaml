@@ -1,0 +1,65 @@
+award:
+  ga_id: GA54910
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-01'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 737303.03
+  variation_value: 4002638.1999999997
+  recipient_name: Guide Dogs Victoria
+  recipient_abn: '68004621461'
+  recipient_suburb: KEW
+  recipient_postcode: '3101'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4739941.2299999995
+revisions:
+- ga_version_id: GA54910-V1
+  ga_id: GA54910
+  publish_date: '2019-11-18'
+  value: 11059.54
+  reason: Increase in funding
+- ga_version_id: GA54910-V2
+  ga_id: GA54910
+  publish_date: '2020-02-06'
+  value: 1532089.01
+  reason: Increase in funding
+- ga_version_id: GA54910-V3
+  ga_id: GA54910
+  publish_date: '2020-03-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54910-V4
+  ga_id: GA54910
+  publish_date: '2022-03-15'
+  value: 784088.51
+  reason: Increase in funding
+- ga_version_id: GA54910-V5
+  ga_id: GA54910
+  publish_date: '2022-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54910-V6
+  ga_id: GA54910
+  publish_date: '2023-06-13'
+  value: 823292.95
+  reason: Increase in funding
+- ga_version_id: GA54910-V7
+  ga_id: GA54910
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA54910-V8
+  ga_id: GA54910
+  publish_date: '2024-05-17'
+  value: 852108.19
+  reason: Change to End Date

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA495147
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-07-21'
+  publish_date: '2025-07-25'
+  start_date: '2025-07-25'
+  end_date: '2026-11-30'
+  value: 638616.26
+  variation_value: 362000.0
+  recipient_name: Essence Early Learning Mackay
+  recipient_abn: '32622895676'
+  recipient_suburb: North Mackay
+  recipient_postcode: '4740'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1000616.26
+revisions:
+- ga_version_id: GA495147-V1
+  ga_id: GA495147
+  publish_date: '2026-10-08'
+  value: 362000.0
+  reason: Updates to Maximum Cap values

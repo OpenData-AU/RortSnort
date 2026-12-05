@@ -1,0 +1,38 @@
+award:
+  ga_id: GA15073
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 72180.8
+  variation_value: -60150.66
+  recipient_name: Kingborough Council
+  recipient_abn: '44094485626'
+  recipient_suburb: KINGSTON
+  recipient_postcode: '7050'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12030.14
+revisions:
+- ga_version_id: GA15073-V1
+  ga_id: GA15073
+  publish_date: '2018-10-23'
+  value: -60150.66
+  reason: Funding Decrease
+- ga_version_id: GA15073-V2
+  ga_id: GA15073
+  publish_date: '2019-05-08'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA19167
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Care Services
+  sub_program: Indigenous Comprehensive Primary Health Care
+  category: Indigenous Health
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Deliver primary health care services, tailored to the needs of the community
+    and ensure the effective delivery of a broad range of clinical and population
+    health services.
+  approval_date: '2017-12-18'
+  publish_date: '2018-08-29'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 50250.8
+  variation_value: 18267.0
+  recipient_name: Cairns and Hinterland Hospital and Health Service
+  recipient_abn: '25285907786'
+  recipient_suburb: CAIRNS
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 68517.8
+revisions:
+- ga_version_id: GA19167-V1
+  ga_id: GA19167
+  publish_date: '2018-11-06'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA19167-V2
+  ga_id: GA19167
+  publish_date: '2019-03-29'
+  value: 18267.0
+  reason: Increase in funding

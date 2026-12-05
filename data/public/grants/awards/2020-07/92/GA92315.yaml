@@ -1,0 +1,40 @@
+award:
+  ga_id: GA92315
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-02'
+  publish_date: '2020-07-16'
+  start_date: '2020-07-14'
+  end_date: '2020-11-30'
+  value: 27520.0
+  variation_value: 13280.0
+  recipient_name: Koonambil Aged Care Ltd
+  recipient_abn: '94233654802'
+  recipient_suburb: COONAMBLE
+  recipient_postcode: '2829'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 40800.0
+revisions:
+- ga_version_id: GA92315-V1
+  ga_id: GA92315
+  publish_date: '2020-09-16'
+  value: 1920.0
+  reason: Increase in funding
+- ga_version_id: GA92315-V2
+  ga_id: GA92315
+  publish_date: '2021-02-26'
+  value: 11360.0
+  reason: Increase in funding
+- ga_version_id: GA92315-V3
+  ga_id: GA92315
+  publish_date: '2021-04-07'
+  value: null
+  reason: Change to End Date

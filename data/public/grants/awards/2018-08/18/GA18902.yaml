@@ -1,0 +1,37 @@
+award:
+  ga_id: GA18902
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: Growing Healthy Families (ACT)
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2018-05-22'
+  publish_date: '2018-08-27'
+  start_date: '2018-07-01'
+  end_date: '2018-12-31'
+  value: 70088.7
+  variation_value: 88779.02
+  recipient_name: The Smith Family
+  recipient_abn: '28000030179'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 158867.72
+revisions:
+- ga_version_id: GA18902-V1
+  ga_id: GA18902
+  publish_date: '2018-12-10'
+  value: 88779.02
+  reason: Extension to the grant term and increase of value.
+- ga_version_id: GA18902-V2
+  ga_id: GA18902
+  publish_date: '2019-01-14'
+  value: null
+  reason: Grant start date moved back.

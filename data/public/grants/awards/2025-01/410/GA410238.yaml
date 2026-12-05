@@ -1,0 +1,37 @@
+award:
+  ga_id: GA410238
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Provide funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2024-12-12'
+  publish_date: '2025-01-03'
+  start_date: '2024-12-12'
+  end_date: '2026-11-30'
+  value: 314309.15
+  variation_value: 63348.0
+  recipient_name: S & N Clayton Pty Ltd ATF S & N Clayton Family Trust
+  recipient_abn: '30232711318'
+  recipient_suburb: Sawtell
+  recipient_postcode: '2452'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 377657.15
+revisions:
+- ga_version_id: GA410238-V1
+  ga_id: GA410238
+  publish_date: '2025-01-15'
+  value: null
+  reason: Update to approval and start dates of grant due to workplace instrument
+    re-signing
+- ga_version_id: GA410238-V2
+  ga_id: GA410238
+  publish_date: '2025-05-14'
+  value: 63348.0
+  reason: New services added, increase in funding value

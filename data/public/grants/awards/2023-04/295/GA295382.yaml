@@ -1,0 +1,30 @@
+award:
+  ga_id: GA295382
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-03-14'
+  publish_date: '2023-04-17'
+  start_date: '2023-04-13'
+  end_date: '2023-05-01'
+  value: 11335.76
+  variation_value: 1176.16
+  recipient_name: Tocumwal Lions Community Hostel Limited
+  recipient_abn: '98082499143'
+  recipient_suburb: TOCUMWAL
+  recipient_postcode: '2714'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12511.92
+revisions:
+- ga_version_id: GA295382-V1
+  ga_id: GA295382
+  publish_date: '2023-06-30'
+  value: 1176.16
+  reason: Change to End Date

@@ -1,0 +1,47 @@
+award:
+  ga_id: GA13543
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Open Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 52983.68
+  variation_value: -13245.900000000001
+  recipient_name: Homes West Association Inc
+  recipient_abn: '32876943866'
+  recipient_suburb: SHERWOOD
+  recipient_postcode: '4075'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 39737.78
+revisions:
+- ga_version_id: GA13543-V1
+  ga_id: GA13543
+  publish_date: '2019-03-19'
+  value: 54308.26
+  reason: Increase in funding
+- ga_version_id: GA13543-V2
+  ga_id: GA13543
+  publish_date: '2019-03-29'
+  value: -67554.16
+  reason: Decrease in funding
+- ga_version_id: GA13543-V3
+  ga_id: GA13543
+  publish_date: '2019-05-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13543-V4
+  ga_id: GA13543
+  publish_date: '2021-03-11'
+  value: null
+  reason: Change to End Date

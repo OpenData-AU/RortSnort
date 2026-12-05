@@ -1,0 +1,35 @@
+award:
+  ga_id: GA351694
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-13'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 1220386.16
+  variation_value: -447539.25
+  recipient_name: Open Minds Australia Limited
+  recipient_abn: '19009687030'
+  recipient_suburb: EIGHT MILE PLAINS
+  recipient_postcode: '4113'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 772846.9099999999
+revisions:
+- ga_version_id: GA351694-V1
+  ga_id: GA351694
+  publish_date: '2024-08-20'
+  value: -457716.67
+  reason: Decrease in funding
+- ga_version_id: GA351694-V2
+  ga_id: GA351694
+  publish_date: '2025-09-04'
+  value: 10177.42
+  reason: Increase in funding

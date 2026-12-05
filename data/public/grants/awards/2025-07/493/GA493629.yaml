@@ -1,0 +1,37 @@
+award:
+  ga_id: GA493629
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-07'
+  end_date: '2027-07-31'
+  value: 121987.76
+  variation_value: 4421.15
+  recipient_name: Maltese Aged Care Association (S.A.) Incorporated
+  recipient_abn: '71724767570'
+  recipient_suburb: RIDLEYTON
+  recipient_postcode: '5008'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 126408.90999999999
+revisions:
+- ga_version_id: GA493629-V1
+  ga_id: GA493629
+  publish_date: '2026-02-04'
+  value: 2674.27
+  reason: Increase in funding
+- ga_version_id: GA493629-V2
+  ga_id: GA493629
+  publish_date: '2026-11-27'
+  value: 1746.88
+  reason: Increase in funding

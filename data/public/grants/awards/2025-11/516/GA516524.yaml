@@ -1,0 +1,40 @@
+award:
+  ga_id: GA516524
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug CHHP Projects
+  sub_program: Alcohol and Other Drug CHHP Projects
+  category: Addiction and Substance Abuse
+  go_id: GO7757
+  selection_process: Closed Non-Competitive
+  purpose: Alcohol and Other Drug CHHP Projects
+  approval_date: '2025-09-09'
+  publish_date: '2025-11-12'
+  start_date: '2025-10-31'
+  end_date: '2026-06-30'
+  value: 1210000.0
+  variation_value: 2173160.0
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3383160.0
+revisions:
+- ga_version_id: GA516524-V1
+  ga_id: GA516524
+  publish_date: '2026-02-04'
+  value: 106480.0
+  reason: Increase in funding
+- ga_version_id: GA516524-V2
+  ga_id: GA516524
+  publish_date: '2026-07-02'
+  value: 1914880.0
+  reason: Change to End Date
+- ga_version_id: GA516524-V3
+  ga_id: GA516524
+  publish_date: '2026-08-26'
+  value: 151800.0
+  reason: Increase in funding

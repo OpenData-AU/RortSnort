@@ -1,0 +1,38 @@
+award:
+  ga_id: GA16212
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 113264.8
+  variation_value: 122006.47
+  recipient_name: Royal South Australian Deaf Society Inc
+  recipient_abn: '32798351192'
+  recipient_suburb: WELLAND
+  recipient_postcode: '5007'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 235271.27000000002
+revisions:
+- ga_version_id: GA16212-V1
+  ga_id: GA16212
+  publish_date: '2019-03-29'
+  value: 1698.97
+  reason: Increase in funding
+- ga_version_id: GA16212-V2
+  ga_id: GA16212
+  publish_date: '2020-08-26'
+  value: 120307.5
+  reason: Change to End Date

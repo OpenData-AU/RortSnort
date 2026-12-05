@@ -1,0 +1,48 @@
+award:
+  ga_id: GA35920
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Psycological Services
+  sub_program: Service Delivery - Mental Health Services in Rural & Remote Areas Programme
+  category: Mental Health
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: Increases access to mental health services for those living with a mild
+    to moderate mental disorder in rural and remote Australia by funding mental health
+    professionals in communities that would otherwise have little or no access to
+    the MBS
+  approval_date: '2018-12-17'
+  publish_date: '2019-03-18'
+  start_date: '2019-03-06'
+  end_date: '2020-02-28'
+  value: 715000.0
+  variation_value: 2585000.0
+  recipient_name: Inside Out Institute Ltd
+  recipient_abn: '69602467167'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3300000.0
+revisions:
+- ga_version_id: GA35920-V1
+  ga_id: GA35920
+  publish_date: '2020-01-31'
+  value: 3685000.0
+  reason: Increase in funding
+- ga_version_id: GA35920-V2
+  ga_id: GA35920
+  publish_date: '2020-02-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA35920-V3
+  ga_id: GA35920
+  publish_date: '2021-06-10'
+  value: -1100000.0
+  reason: Decrease in funding
+- ga_version_id: GA35920-V4
+  ga_id: GA35920
+  publish_date: '2021-08-30'
+  value: null
+  reason: Change to End Date

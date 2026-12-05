@@ -1,0 +1,35 @@
+award:
+  ga_id: GA299122
+  uuid: null
+  agency: Department of Foreign Affairs and Trade
+  program: JPO Program
+  sub_program: JPO Program
+  category: International Organisations
+  go_id: GO5267
+  selection_process: Closed Non-Competitive
+  purpose: To support increased Australian participation in United Nations organisations.
+  approval_date: '2023-04-04'
+  publish_date: '2023-05-03'
+  start_date: '2023-04-27'
+  end_date: '2025-12-31'
+  value: 1101886.0
+  variation_value: 3451128.0
+  recipient_name: United Nations Development Programme (UNDP)
+  recipient_abn: null
+  recipient_suburb: New York
+  recipient_postcode: null
+  recipient_state: OVERSEAS
+  recipient_country: UNITED STATES
+  activity_location: null
+  total_value: 4553014.0
+revisions:
+- ga_version_id: GA299122-V1
+  ga_id: GA299122
+  publish_date: '2025-02-14'
+  value: 1249128.0
+  reason: Correct reporting error
+- ga_version_id: GA299122-V2
+  ga_id: GA299122
+  publish_date: '2025-03-13'
+  value: 2202000.0
+  reason: Grant variation

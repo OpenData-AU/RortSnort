@@ -1,0 +1,63 @@
+award:
+  ga_id: GA104705
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-27'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 13331.34
+  variation_value: 29032.7
+  recipient_name: OSHCLUB PTY LTD
+  recipient_abn: '76135003520'
+  recipient_suburb: Camberwell
+  recipient_postcode: '3124'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3046
+  total_value: 42364.04
+revisions:
+- ga_version_id: GA104705-V1
+  ga_id: GA104705
+  publish_date: '2020-08-20'
+  value: 7110.05
+  reason: Additional Viability Support Payment
+- ga_version_id: GA104705-V2
+  ga_id: GA104705
+  publish_date: '2020-09-01'
+  value: 1777.51
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA104705-V3
+  ga_id: GA104705
+  publish_date: '2020-09-07'
+  value: 3555.02
+  reason: Additional support payment eligibility
+- ga_version_id: GA104705-V4
+  ga_id: GA104705
+  publish_date: '2020-09-29'
+  value: 2962.52
+  reason: Two Week Extension Victoria
+- ga_version_id: GA104705-V5
+  ga_id: GA104705
+  publish_date: '2020-10-16'
+  value: 9776.32
+  reason: Low Charged Hours
+- ga_version_id: GA104705-V6
+  ga_id: GA104705
+  publish_date: '2020-10-16'
+  value: 7998.81
+  reason: OSHC Extension
+- ga_version_id: GA104705-V7
+  ga_id: GA104705
+  publish_date: '2021-10-08'
+  value: -4147.53
+  reason: Change in Service Eligibility

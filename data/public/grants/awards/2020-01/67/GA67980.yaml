@@ -1,0 +1,31 @@
+award:
+  ga_id: GA67980
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO2895
+  selection_process: Open Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia
+  approval_date: '2019-10-30'
+  publish_date: '2020-01-02'
+  start_date: '2019-12-20'
+  end_date: '2023-12-31'
+  value: 2755500.0
+  variation_value: null
+  recipient_name: Federation University Australia
+  recipient_abn: '51818692256'
+  recipient_suburb: MOUNT HELEN
+  recipient_postcode: '3350'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA67980-V1
+  ga_id: GA67980
+  publish_date: '2021-12-20'
+  value: null
+  reason: Change to End Date

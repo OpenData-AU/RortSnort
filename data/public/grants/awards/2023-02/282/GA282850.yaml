@@ -1,0 +1,47 @@
+award:
+  ga_id: GA282850
+  uuid: null
+  agency: Attorney-General's Department
+  program: First Nations Family Dispute Resolution
+  sub_program: First Nations Family Dispute Resolution
+  category: Legal Services
+  go_id: GO5680
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Family Relationships Services Program is to improve the wellbeing of
+    Australian families, particularly families with children, who are at risk of separating,
+    or who have separated.
+  approval_date: '2022-11-23'
+  publish_date: '2023-02-10'
+  start_date: '2023-02-06'
+  end_date: '2024-06-30'
+  value: 1234124.1
+  variation_value: 1601986.55
+  recipient_name: Aboriginal Resource and Development Services Aboriginal Corporation
+  recipient_abn: '24609472742'
+  recipient_suburb: WINNELLIE
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2836110.6500000004
+revisions:
+- ga_version_id: GA282850-V1
+  ga_id: GA282850
+  publish_date: '2023-05-31'
+  value: 35210.08
+  reason: Increase in funding
+- ga_version_id: GA282850-V2
+  ga_id: GA282850
+  publish_date: '2024-03-18'
+  value: 21182.31
+  reason: Increase in funding
+- ga_version_id: GA282850-V3
+  ga_id: GA282850
+  publish_date: '2024-08-19'
+  value: 1529912.56
+  reason: Change to End Date
+- ga_version_id: GA282850-V4
+  ga_id: GA282850
+  publish_date: '2025-11-21'
+  value: 15681.6
+  reason: Increase in funding

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA292634
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO5736
+  selection_process: Targeted or Restricted Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia.
+  approval_date: '2023-01-24'
+  publish_date: '2023-03-29'
+  start_date: '2023-03-28'
+  end_date: '2026-06-30'
+  value: 973500.0
+  variation_value: -115500.0
+  recipient_name: University of Wollongong
+  recipient_abn: '61060567686'
+  recipient_suburb: WOLLONGONG
+  recipient_postcode: '2522'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 858000.0
+revisions:
+- ga_version_id: GA292634-V1
+  ga_id: GA292634
+  publish_date: '2024-09-02'
+  value: -115500.0
+  reason: Decrease in funding

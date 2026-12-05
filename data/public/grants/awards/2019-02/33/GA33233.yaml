@@ -1,0 +1,40 @@
+award:
+  ga_id: GA33233
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Optimal scheduling of air conditioning systems with renewable energy
+    resource
+  category: Industry Innovation
+  go_id: GO1436
+  selection_process: Open Competitive
+  purpose: The built environment is one of the highest consumers of energy. HVAC contributes
+    to over 45% of commercial buildings energy use. This project will deliver a solution
+    that will reduce energy use in buildings through use of AI based control techniques.
+    This control approach will be suitable for current building stock and future buildings
+    with onsite renewable energy generation and energy storage.
+  approval_date: '2018-12-11'
+  publish_date: '2019-02-05'
+  start_date: '2019-03-01'
+  end_date: '2021-07-30'
+  value: 787497.7
+  variation_value: 37661.8
+  recipient_name: CONSERVE IT PTY LTD
+  recipient_abn: '52122132512'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: 825159.5
+revisions:
+- ga_version_id: GA33233-V1
+  ga_id: GA33233
+  publish_date: '2021-05-26'
+  value: null
+  reason: extension of 6 months
+- ga_version_id: GA33233-V2
+  ga_id: GA33233
+  publish_date: '2022-10-18'
+  value: 37661.8
+  reason: De-Commitment of funds

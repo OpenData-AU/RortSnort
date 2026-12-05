@@ -1,0 +1,30 @@
+award:
+  ga_id: GA239609
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Implement Improved Payment in Home Care
+  sub_program: Implement Improved Payments in Home Care
+  category: Aged Care
+  go_id: GO4565
+  selection_process: Closed Non-Competitive
+  purpose: Implement Improved Payments in Home Care
+  approval_date: '2022-01-10'
+  publish_date: '2022-05-24'
+  start_date: '2022-05-18'
+  end_date: '2022-09-30'
+  value: 80000.0
+  variation_value: null
+  recipient_name: WA Country Health Service
+  recipient_abn: '28680145816'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA239609-V1
+  ga_id: GA239609
+  publish_date: '2022-09-16'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,57 @@
+award:
+  ga_id: GA63120
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2019-08-09'
+  publish_date: '2019-11-21'
+  start_date: '2019-11-01'
+  end_date: '2021-06-30'
+  value: 2304539.58
+  variation_value: -484730.38
+  recipient_name: BGSR Pty Ltd ATF SAS Unit Trust
+  recipient_abn: '44049723395'
+  recipient_suburb: MT LAWLEY
+  recipient_postcode: '6050'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1819809.2000000002
+revisions:
+- ga_version_id: GA63120-V1
+  ga_id: GA63120
+  publish_date: '2019-12-05'
+  value: 119.88
+  reason: Increase in funding
+- ga_version_id: GA63120-V2
+  ga_id: GA63120
+  publish_date: '2020-02-06'
+  value: -7969.46
+  reason: Decrease in funding
+- ga_version_id: GA63120-V3
+  ga_id: GA63120
+  publish_date: '2020-03-31'
+  value: -229121.79
+  reason: Decrease in funding
+- ga_version_id: GA63120-V4
+  ga_id: GA63120
+  publish_date: '2020-06-16'
+  value: -187486.31
+  reason: Decrease in funding
+- ga_version_id: GA63120-V5
+  ga_id: GA63120
+  publish_date: '2020-09-14'
+  value: -22309.51
+  reason: Decrease in funding
+- ga_version_id: GA63120-V6
+  ga_id: GA63120
+  publish_date: '2021-01-22'
+  value: -37963.19
+  reason: Decrease in funding

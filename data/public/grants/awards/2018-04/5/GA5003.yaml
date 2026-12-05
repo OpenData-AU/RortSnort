@@ -1,0 +1,52 @@
+award:
+  ga_id: GA5003
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-04'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 406655.57
+  variation_value: 749377.58
+  recipient_name: Calvary Home Care Services Limited
+  recipient_abn: '44118225559'
+  recipient_suburb: MOUNT WAVERLEY
+  recipient_postcode: '3149'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1156033.15
+revisions:
+- ga_version_id: GA5003-V1
+  ga_id: GA5003
+  publish_date: '2018-05-17'
+  value: 17368.1
+  reason: Value increase
+- ga_version_id: GA5003-V2
+  ga_id: GA5003
+  publish_date: '2019-02-26'
+  value: 349402.53
+  reason: Increase in funding
+- ga_version_id: GA5003-V3
+  ga_id: GA5003
+  publish_date: '2020-08-26'
+  value: 378905.6
+  reason: Change to End Date
+- ga_version_id: GA5003-V4
+  ga_id: GA5003
+  publish_date: '2020-09-09'
+  value: 32175.0
+  reason: Increase in funding
+- ga_version_id: GA5003-V5
+  ga_id: GA5003
+  publish_date: '2020-10-21'
+  value: -28473.65
+  reason: Decrease in funding

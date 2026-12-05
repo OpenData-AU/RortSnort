@@ -1,0 +1,51 @@
+award:
+  ga_id: GA72156
+  uuid: null
+  agency: Department of Social Services
+  program: Disability Royal Commission counselling and referral services
+  sub_program: Disability Royal Commission counselling and referral services
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Royal Commission into Violence Abuse Neglect and Exploitation of People
+    with Disability - counselling and referral services
+  approval_date: '2020-01-28'
+  publish_date: '2020-03-03'
+  start_date: '2020-02-28'
+  end_date: '2022-06-30'
+  value: 1027444.0
+  variation_value: 218867.55000000002
+  recipient_name: Nunkuwarrin Yunti of South Australia Incorporated
+  recipient_abn: '59643754108'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1246311.55
+revisions:
+- ga_version_id: GA72156-V1
+  ga_id: GA72156
+  publish_date: '2022-03-02'
+  value: 825000.0
+  reason: Increase in funding
+- ga_version_id: GA72156-V2
+  ga_id: GA72156
+  publish_date: '2022-04-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA72156-V3
+  ga_id: GA72156
+  publish_date: '2023-02-23'
+  value: 53039.25
+  reason: Increase in funding
+- ga_version_id: GA72156-V4
+  ga_id: GA72156
+  publish_date: '2023-11-17'
+  value: 33307.52
+  reason: Increase in funding
+- ga_version_id: GA72156-V5
+  ga_id: GA72156
+  publish_date: '2024-08-19'
+  value: -692479.22
+  reason: Decrease in funding

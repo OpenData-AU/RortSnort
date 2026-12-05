@@ -1,0 +1,64 @@
+award:
+  ga_id: GA40898
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: Detecting Firmware Vulnerabilities in Smart Home Devices
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO887
+  selection_process: Targeted or Restricted Competitive
+  purpose: '83% of Australians have smart home devices. 47% claim they have three
+    or more. These devices are easily targeted by cyber-attacks, and searching for
+    their vulnerabilities has become more crucial than ever. Our industry partner
+    GPG is actively looking for ways to detect vulnerabilities in their smart home
+    products, but have not found any existing methods that satisfy three critical
+    requirements: 1) massive search, 2) cross platform detection, and 3) finding unseen
+    vulnerabilities. We therefore propose to use a series of new techniques such as
+    efficient in-memory fuzzing, conditional formulas, and transfer learning to solve
+    the above challenges. The project outcomes will help Australia gain cutting edge
+    techniques in vulnerability detection.'
+  approval_date: '2019-01-12'
+  publish_date: '2019-04-30'
+  start_date: '2019-01-12'
+  end_date: '2021-12-31'
+  value: 360000.0
+  variation_value: null
+  recipient_name: Swinburne University of Technology
+  recipient_abn: '13628586699'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3122
+  total_value: null
+revisions:
+- ga_version_id: GA40898-V1
+  ga_id: GA40898
+  publish_date: '2020-04-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA40898-V2
+  ga_id: GA40898
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA40898-V3
+  ga_id: GA40898
+  publish_date: '2021-10-19'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA40898-V4
+  ga_id: GA40898
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA40898-V5
+  ga_id: GA40898
+  publish_date: '2023-04-26'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA40898-V6
+  ga_id: GA40898
+  publish_date: '2023-09-26'
+  value: null
+  reason: Variation to Grant

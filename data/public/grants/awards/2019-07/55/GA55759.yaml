@@ -1,0 +1,45 @@
+award:
+  ga_id: GA55759
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Ear and Eyes Trachoma
+  sub_program: Ear and Eyes Trachoma
+  category: Indigenous Health
+  go_id: GO5971
+  selection_process: Closed Non-Competitive
+  purpose: Ear and Eyes Trachoma
+  approval_date: '2019-03-22'
+  publish_date: '2019-07-12'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 660000.0
+  variation_value: 440000.0
+  recipient_name: General Practice Queensland Limited
+  recipient_abn: '56123426111'
+  recipient_suburb: SOUTH BRISBANE
+  recipient_postcode: '4101'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1100000.0
+revisions:
+- ga_version_id: GA55759-V1
+  ga_id: GA55759
+  publish_date: '2022-05-10'
+  value: 220000.0
+  reason: Increase in funding
+- ga_version_id: GA55759-V2
+  ga_id: GA55759
+  publish_date: '2022-09-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55759-V3
+  ga_id: GA55759
+  publish_date: '2023-03-02'
+  value: 220000.0
+  reason: Increase in funding
+- ga_version_id: GA55759-V4
+  ga_id: GA55759
+  publish_date: '2023-05-01'
+  value: null
+  reason: Change to End Date

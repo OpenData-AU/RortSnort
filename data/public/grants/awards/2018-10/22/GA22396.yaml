@@ -1,0 +1,48 @@
+award:
+  ga_id: GA22396
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-07-01'
+  publish_date: '2018-10-02'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 113538.52
+  variation_value: 250187.4
+  recipient_name: Australian Home Care Services Pty Ltd
+  recipient_abn: '19082554630'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 363725.92
+revisions:
+- ga_version_id: GA22396-V1
+  ga_id: GA22396
+  publish_date: '2018-10-29'
+  value: 4722.29
+  reason: Increase in funding
+- ga_version_id: GA22396-V2
+  ga_id: GA22396
+  publish_date: '2019-02-26'
+  value: 121217.34
+  reason: Increase in funding
+- ga_version_id: GA22396-V3
+  ga_id: GA22396
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA22396-V4
+  ga_id: GA22396
+  publish_date: '2020-08-26'
+  value: 124247.77
+  reason: Change to End Date

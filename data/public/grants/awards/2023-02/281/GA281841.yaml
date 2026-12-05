@@ -1,0 +1,44 @@
+award:
+  ga_id: GA281841
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Efficient and secure data integrity auditing on cloud
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5528
+  selection_process: Targeted or Restricted Competitive
+  purpose: Data auditing presents a promising way for verifying user data integrity
+    on cloud, i.e., whether user privacy sensitive data such as identity information
+    on cloud is modified or lost. Current auditing approaches lack sufficient efficiency
+    and security. This results in that they cannot provide timely warning and precaution
+    on potential data loss threats. This project aims to systematically investigate
+    this significant challenge and expects to establish innovative research and solutions
+    for enabling efficient and secure data integrity auditing on cloud. The project
+    outcomes will help to safeguard Australian community in fast-growing cyber world,
+    and benefit to fast-growing user privacy sensitive data hosting and applications
+    on cloud.
+  approval_date: '2023-01-19'
+  publish_date: '2023-02-01'
+  start_date: '2023-01-19'
+  end_date: '2025-12-31'
+  value: 481610.0
+  variation_value: null
+  recipient_name: Swinburne University of Technology
+  recipient_abn: '13628586699'
+  recipient_suburb: HAWTHORN
+  recipient_postcode: '3122'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3122
+  total_value: null
+revisions:
+- ga_version_id: GA281841-V1
+  ga_id: GA281841
+  publish_date: '2023-12-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA281841-V2
+  ga_id: GA281841
+  publish_date: '2026-11-17'
+  value: null
+  reason: Variation to Grant

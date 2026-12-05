@@ -1,0 +1,36 @@
+award:
+  ga_id: GA32262
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian General Practice Training Program (AGPTP)
+  sub_program: Australian General Practice Training Program (AGPTP)
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: A postgraduate vocational training program for registrars wanting to pursue
+    a career in General Practice in Australia.
+  approval_date: '2018-06-19'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 31155607.14
+  variation_value: -3840831.7699999996
+  recipient_name: Northern Territory General Practice Education Limited
+  recipient_abn: '28099735672'
+  recipient_suburb: CASUARINA
+  recipient_postcode: 0810
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 27314775.37
+revisions:
+- ga_version_id: GA32262-V1
+  ga_id: GA32262
+  publish_date: '2020-08-26'
+  value: -2646508.38
+  reason: Decrease in funding
+- ga_version_id: GA32262-V2
+  ga_id: GA32262
+  publish_date: '2020-12-09'
+  value: -1194323.39
+  reason: Decrease in funding

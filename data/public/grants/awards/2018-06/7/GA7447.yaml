@@ -1,0 +1,40 @@
+award:
+  ga_id: GA7447
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Own Home Respite
+  sub_program: Own Home Respite
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Respite care provided in the individual�s own home.
+  approval_date: '2018-03-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 27046.48
+  variation_value: 45127.95
+  recipient_name: Uniting (Victoria and Tasmania) Limited
+  recipient_abn: '81098317125'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 72174.43
+revisions:
+- ga_version_id: GA7447-V1
+  ga_id: GA7447
+  publish_date: '2019-03-19'
+  value: 22285.41
+  reason: Increase in funding
+- ga_version_id: GA7447-V2
+  ga_id: GA7447
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA7447-V3
+  ga_id: GA7447
+  publish_date: '2020-08-26'
+  value: 22842.54
+  reason: Change to End Date

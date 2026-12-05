@@ -1,0 +1,42 @@
+award:
+  ga_id: GA483822
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-08'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 783612.59
+  variation_value: 253564.63
+  recipient_name: Trinity Baptist Church Incorporated
+  recipient_abn: '21989973949'
+  recipient_suburb: COLONEL LIGHT GARDENS
+  recipient_postcode: '5041'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1037177.22
+revisions:
+- ga_version_id: GA483822-V1
+  ga_id: GA483822
+  publish_date: '2026-02-04'
+  value: 17178.75
+  reason: Increase in funding
+- ga_version_id: GA483822-V2
+  ga_id: GA483822
+  publish_date: '2026-06-18'
+  value: 219031.64
+  reason: Increase in funding
+- ga_version_id: GA483822-V3
+  ga_id: GA483822
+  publish_date: '2026-11-27'
+  value: 17354.24
+  reason: Increase in funding

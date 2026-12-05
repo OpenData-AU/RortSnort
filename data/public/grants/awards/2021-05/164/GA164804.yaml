@@ -1,0 +1,40 @@
+award:
+  ga_id: GA164804
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Redevelopment of the Kew Guide Dogs Campus project will redevelop
+    the campus to include residential accommodation, sensory garden, education centre,
+    vet clinic, café, and Guide Dog training facilities.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The purpose is to upgrade facilities into a world-class therapy, training
+    and accommodation facility for Victorians living with vision loss and as a training
+    facility for Guide Dogs.
+  approval_date: '2020-09-26'
+  publish_date: '2021-05-18'
+  start_date: '2021-04-27'
+  end_date: '2022-11-30'
+  value: 2750000.0
+  variation_value: null
+  recipient_name: Guide Dogs Victoria
+  recipient_abn: '68004621461'
+  recipient_suburb: Kew
+  recipient_postcode: '3101'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3101
+  total_value: null
+revisions:
+- ga_version_id: GA164804-V1
+  ga_id: GA164804
+  publish_date: '2022-07-01'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA164804-V2
+  ga_id: GA164804
+  publish_date: '2025-01-14'
+  value: null
+  reason: Change to End Date

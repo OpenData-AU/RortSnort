@@ -1,0 +1,48 @@
+award:
+  ga_id: GA15025
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 113209.44
+  variation_value: 61750.280000000006
+  recipient_name: City of Kalgoorlie-Boulder
+  recipient_abn: '63711737609'
+  recipient_suburb: KALGOORLIE
+  recipient_postcode: '6430'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 174959.72
+revisions:
+- ga_version_id: GA15025-V1
+  ga_id: GA15025
+  publish_date: '2019-03-29'
+  value: 1698.14
+  reason: Increase in funding
+- ga_version_id: GA15025-V2
+  ga_id: GA15025
+  publish_date: '2020-08-26'
+  value: 120248.71
+  reason: Change to End Date
+- ga_version_id: GA15025-V3
+  ga_id: GA15025
+  publish_date: '2021-05-17'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA15025-V4
+  ga_id: GA15025
+  publish_date: '2021-05-18'
+  value: -60196.57
+  reason: Decrease in funding

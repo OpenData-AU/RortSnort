@@ -1,0 +1,39 @@
+award:
+  ga_id: GA219274
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The redevelopment of Sydney's White City tennis complex, including
+    a new Hakoah Club building, synthetic playing field, grandstand, indoor multi-use
+    courts, indoor and outdoor pools, parking, and conservation of the southern grandstand.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The Purpose for which the completed Project is required to be used is to
+    provide a sports and recreation facility in Eastern Sydney.
+  approval_date: '2021-09-29'
+  publish_date: '2022-03-03'
+  start_date: '2022-02-22'
+  end_date: '2023-11-01'
+  value: 8250000.0
+  variation_value: 5775000.0
+  recipient_name: Hakoah Club Limited
+  recipient_abn: '49000736685'
+  recipient_suburb: Paddington
+  recipient_postcode: '2021'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2021
+  total_value: 14025000.0
+revisions:
+- ga_version_id: GA219274-V1
+  ga_id: GA219274
+  publish_date: '2022-07-27'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA219274-V2
+  ga_id: GA219274
+  publish_date: '2026-06-22'
+  value: 5775000.0
+  reason: Project Terminated

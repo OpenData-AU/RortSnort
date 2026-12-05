@@ -1,0 +1,42 @@
+award:
+  ga_id: GA203730
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: AgCAREERSTART Grant
+  sub_program: AgCAREERSTART
+  category: Business Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Part of the Agriculture 2030 package to improve employment opportunities
+    in the agriculture industry by helping young Australians to undertake a gap year
+    in the agriculture sector.
+  approval_date: '2021-11-04'
+  publish_date: '2021-12-02'
+  start_date: '2021-11-29'
+  end_date: '2023-06-30'
+  value: 5575900.0
+  variation_value: 562100.0
+  recipient_name: National Farmers' Federation Limited
+  recipient_abn: '77097140166'
+  recipient_suburb: BARTON
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6138000.0
+revisions:
+- ga_version_id: GA203730-V1
+  ga_id: GA203730
+  publish_date: '2022-10-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA203730-V2
+  ga_id: GA203730
+  publish_date: '2024-11-13'
+  value: 562100.0
+  reason: Increase in funding
+- ga_version_id: GA203730-V3
+  ga_id: GA203730
+  publish_date: '2025-01-21'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,31 @@
+award:
+  ga_id: GA90381
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Community Care
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO2385
+  selection_process: Open Non-competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2020-05-15'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-19'
+  end_date: '2021-05-14'
+  value: 78485.0
+  variation_value: null
+  recipient_name: Carina Men's Shed Inc.
+  recipient_abn: '82836463342'
+  recipient_suburb: CARINA
+  recipient_postcode: '4152'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA90381-V1
+  ga_id: GA90381
+  publish_date: '2021-02-03'
+  value: null
+  reason: Change to End Date

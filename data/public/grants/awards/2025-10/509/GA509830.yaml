@@ -1,0 +1,42 @@
+award:
+  ga_id: GA509830
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO7242
+  selection_process: Open Competitive
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2025-07-04'
+  publish_date: '2025-10-10'
+  start_date: '2025-10-02'
+  end_date: '2030-09-30'
+  value: 524260.0
+  variation_value: 37237.41
+  recipient_name: Aboriginal Family Support Services Limited
+  recipient_abn: '82853278164'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 561497.41
+revisions:
+- ga_version_id: GA509830-V1
+  ga_id: GA509830
+  publish_date: '2026-05-20'
+  value: 15727.8
+  reason: Increase in funding
+- ga_version_id: GA509830-V2
+  ga_id: GA509830
+  publish_date: '2026-09-25'
+  value: 12923.01
+  reason: Increase in funding
+- ga_version_id: GA509830-V3
+  ga_id: GA509830
+  publish_date: '2026-11-26'
+  value: 8586.6
+  reason: Increase in funding

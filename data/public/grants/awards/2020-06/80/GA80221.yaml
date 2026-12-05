@@ -1,0 +1,35 @@
+award:
+  ga_id: GA80221
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-05-14'
+  publish_date: '2020-06-02'
+  start_date: '2020-05-29'
+  end_date: '2021-06-30'
+  value: 130200.0
+  variation_value: 158325.3
+  recipient_name: Alwyndor Aged Care - City of Holdfast Bay
+  recipient_abn: '66219253940'
+  recipient_suburb: HOVE
+  recipient_postcode: '5048'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 288525.3
+revisions:
+- ga_version_id: GA80221-V1
+  ga_id: GA80221
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA80221-V2
+  ga_id: GA80221
+  publish_date: '2021-10-27'
+  value: 158325.3
+  reason: Increase in funding

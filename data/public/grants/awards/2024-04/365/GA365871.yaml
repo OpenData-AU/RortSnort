@@ -1,0 +1,38 @@
+award:
+  ga_id: GA365871
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5672
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2024-02-27'
+  publish_date: '2024-04-30'
+  start_date: '2024-04-24'
+  end_date: '2024-07-31'
+  value: 53222.4
+  variation_value: 110170.37
+  recipient_name: North Shoalhaven Meals on Wheels Limited
+  recipient_abn: '66913194348'
+  recipient_suburb: EAST NOWRA
+  recipient_postcode: '2541'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 163392.77
+revisions:
+- ga_version_id: GA365871-V1
+  ga_id: GA365871
+  publish_date: '2024-12-05'
+  value: 110170.37
+  reason: Increase in funding
+- ga_version_id: GA365871-V2
+  ga_id: GA365871
+  publish_date: '2024-12-19'
+  value: null
+  reason: Change to End Date

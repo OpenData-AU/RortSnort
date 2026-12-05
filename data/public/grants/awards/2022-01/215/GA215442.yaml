@@ -1,0 +1,44 @@
+award:
+  ga_id: GA215442
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Designing Efficient and Equitable Voting Mechanisms
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: The most commonly used method for collective decision making, majority
+    voting, is generally not efficient as it does not allow voters to express the
+    intensity of their preferences. In addition, majority voting suffers from the
+    tyranny of the majority, i.e. the risk of repeatedly excluding minority groups
+    from representation. A final downside of majority voting is its winner-take-all
+    nature, i.e. it provides no compensation for losing voters. This project concerns
+    the design of alternative mechanisms that avoid these shortcomings and robustly
+    deliver efficient and equitable outcomes. The project develops the theory underlying
+    these novel mechanisms, tests them in a range of environments, and delivers an
+    implementation for practical use.
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 324680.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA215442-V1
+  ga_id: GA215442
+  publish_date: '2025-04-01'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215442-V2
+  ga_id: GA215442
+  publish_date: '2026-08-05'
+  value: null
+  reason: Variation to Grant

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA5062
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Children and Schooling
+  sub_program: Nalderun Children and Schooling Project
+  category: Indigenous Education
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities that focus on getting children to school, improving
+    education outcomes and improving access to further education as well as supporting
+    families to give children a good start in life.
+  approval_date: '2017-11-13'
+  publish_date: '2018-04-09'
+  start_date: '2018-01-01'
+  end_date: '2020-04-30'
+  value: 220000.0
+  variation_value: -110000.0
+  recipient_name: Castlemaine District Community Health Limited
+  recipient_abn: '43136516991'
+  recipient_suburb: CASTLEMAINE
+  recipient_postcode: '3450'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 110000.0
+revisions:
+- ga_version_id: GA5062-V1
+  ga_id: GA5062
+  publish_date: '2018-08-27'
+  value: null
+  reason: Reduction to the grant term.
+- ga_version_id: GA5062-V2
+  ga_id: GA5062
+  publish_date: '2019-04-01'
+  value: -110000.0
+  reason: Reduction to the grant term and decrease of value.

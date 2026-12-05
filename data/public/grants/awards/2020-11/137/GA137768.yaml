@@ -1,0 +1,37 @@
+award:
+  ga_id: GA137768
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 MH VIC PHNs Clinics
+  sub_program: COVID -19 Victorian Primary Health Networks to establish 15 dedicated
+    mental health clinics.
+  category: Mental Health
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: COVID -19 Victorian Primary Health Networks to establish 15 dedicated mental
+    health clinics.
+  approval_date: '2020-09-11'
+  publish_date: '2020-11-24'
+  start_date: '2020-11-20'
+  end_date: '2021-12-31'
+  value: 88000.0
+  variation_value: 41250.0
+  recipient_name: Eating Disorders Families Australia Limited
+  recipient_abn: '82613590588'
+  recipient_suburb: ASCOT VALE
+  recipient_postcode: '3032'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 129250.0
+revisions:
+- ga_version_id: GA137768-V1
+  ga_id: GA137768
+  publish_date: '2021-11-18'
+  value: 41250.0
+  reason: Increase in funding
+- ga_version_id: GA137768-V2
+  ga_id: GA137768
+  publish_date: '2021-12-15'
+  value: null
+  reason: Change to End Date

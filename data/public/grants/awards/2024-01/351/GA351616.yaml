@@ -1,0 +1,40 @@
+award:
+  ga_id: GA351616
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-13'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 419730.38
+  variation_value: -271220.57
+  recipient_name: The Corporation of the Synod of the Diocese of Brisbane
+  recipient_abn: '39906010979'
+  recipient_suburb: FORTITUDE VALLEY
+  recipient_postcode: '4006'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 148509.81
+revisions:
+- ga_version_id: GA351616-V1
+  ga_id: GA351616
+  publish_date: '2024-08-20'
+  value: -83803.74
+  reason: Decrease in funding
+- ga_version_id: GA351616-V2
+  ga_id: GA351616
+  publish_date: '2024-11-06'
+  value: -4342.65
+  reason: Decrease in funding
+- ga_version_id: GA351616-V3
+  ga_id: GA351616
+  publish_date: '2024-11-20'
+  value: -183074.18
+  reason: Decrease in funding

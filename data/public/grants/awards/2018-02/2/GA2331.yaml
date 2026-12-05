@@ -1,0 +1,59 @@
+award:
+  ga_id: GA2331
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Sublinear algorithms for visual analytics of extreme-scale networks
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to design new sublinear algorithms for the visual analytics
+    of extreme-scale networks, involving billions of nodes. Based on algorithmics
+    for graph drawing, integrating sublinear algorithms and distributed algorithms,
+    the project will introduce new quality metrics for good visualisation of extreme-scale
+    networks, design new sublinear-time algorithms to compute good visualisation,
+    implement them in a distributed computing environment, and evaluate with a real
+    world social network and biological network data sets. The new algorithms produced
+    by this project will be used in the next generation visual analytic tools for
+    extreme-scale data to enable analysts develop new insights and new knowledge of
+    extreme-scale data.
+  approval_date: '2017-11-10'
+  publish_date: '2018-02-20'
+  start_date: '2018-01-01'
+  end_date: '2020-12-31'
+  value: 421097.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA2331-V1
+  ga_id: GA2331
+  publish_date: '2019-06-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2331-V2
+  ga_id: GA2331
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2331-V3
+  ga_id: GA2331
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2331-V4
+  ga_id: GA2331
+  publish_date: '2022-04-05'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA2331-V5
+  ga_id: GA2331
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant

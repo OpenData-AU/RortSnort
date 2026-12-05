@@ -1,0 +1,38 @@
+award:
+  ga_id: GA33024
+  uuid: null
+  agency: Department of the Prime Minister and Cabinet
+  program: Culture and Capability
+  sub_program: Cultural Programmes
+  category: Indigenous Arts and Culture
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Strategic activities to support Indigenous Australians to maintain their
+    culture, participate equally in the economic and social life of the nation and
+    that Indigenous organisations are capable of delivering quality services to their
+    clients.
+  approval_date: '2018-05-22'
+  publish_date: '2019-01-31'
+  start_date: '2019-01-01'
+  end_date: '2020-06-30'
+  value: 110000.0
+  variation_value: 0.0
+  recipient_name: The Long Walk Trust
+  recipient_abn: '68487113378'
+  recipient_suburb: MELBOURNE AIRPORT
+  recipient_postcode: '3045'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 110000.0
+revisions:
+- ga_version_id: GA33024-V1
+  ga_id: GA33024
+  publish_date: '2019-06-25'
+  value: 110000.0
+  reason: Increase of the grant value.
+- ga_version_id: GA33024-V2
+  ga_id: GA33024
+  publish_date: '2019-07-02'
+  value: -110000.0
+  reason: Decrease of the grant value.

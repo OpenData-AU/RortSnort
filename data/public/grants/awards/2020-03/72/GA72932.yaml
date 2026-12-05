@@ -1,0 +1,37 @@
+award:
+  ga_id: GA72932
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2020-02-06'
+  publish_date: '2020-03-23'
+  start_date: '2020-03-19'
+  end_date: '2020-10-03'
+  value: 34008.7
+  variation_value: null
+  recipient_name: INFUSION INNOVATIONS PTY LTD
+  recipient_abn: '75154756715'
+  recipient_suburb: FINDON
+  recipient_postcode: '5023'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5023
+  total_value: null
+revisions:
+- ga_version_id: GA72932-V1
+  ga_id: GA72932
+  publish_date: '2020-11-06'
+  value: null
+  reason: Extend end date
+- ga_version_id: GA72932-V2
+  ga_id: GA72932
+  publish_date: '2021-05-03'
+  value: null
+  reason: Extend end date, split funds

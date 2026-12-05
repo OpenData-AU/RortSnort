@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32116
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 154000.0
+  variation_value: 144619.72
+  recipient_name: Council on the Ageing SA Inc
+  recipient_abn: '28426218581'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 298619.72
+revisions:
+- ga_version_id: GA32116-V1
+  ga_id: GA32116
+  publish_date: '2021-04-12'
+  value: 64667.03
+  reason: Increase in funding
+- ga_version_id: GA32116-V2
+  ga_id: GA32116
+  publish_date: '2021-05-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32116-V3
+  ga_id: GA32116
+  publish_date: '2022-05-03'
+  value: 77000.0
+  reason: Increase in funding
+- ga_version_id: GA32116-V4
+  ga_id: GA32116
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32116-V5
+  ga_id: GA32116
+  publish_date: '2023-06-30'
+  value: 2952.69
+  reason: Increase in funding

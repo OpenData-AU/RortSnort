@@ -1,0 +1,30 @@
+award:
+  ga_id: GA351640
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-06'
+  publish_date: '2024-01-02'
+  start_date: '2024-01-01'
+  end_date: '2026-06-30'
+  value: 96250.53
+  variation_value: -4330.34
+  recipient_name: Inclusion Melbourne Inc.
+  recipient_abn: '67568450949'
+  recipient_suburb: ARMADALE
+  recipient_postcode: '3143'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 91920.19
+revisions:
+- ga_version_id: GA351640-V1
+  ga_id: GA351640
+  publish_date: '2024-12-19'
+  value: -4330.34
+  reason: Decrease in funding

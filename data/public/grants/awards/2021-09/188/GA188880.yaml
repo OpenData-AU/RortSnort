@@ -1,0 +1,52 @@
+award:
+  ga_id: GA188880
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Generating Plots with Dialogue Based Executable Semantic Parsing
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4383
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to address the limited abilities of dialogue systems
+    by developing new models and data collection techniques. The project expects to
+    address a major gap in Natural Language Processing using a model that generates
+    computer code and updates it in response to user requests. Expected outcomes of
+    this project include a system that interacts with a user in plain English to analyse
+    data, and efficient methods of training the system with minimal expert input.
+    This should provide significant benefits to research and business by broadening
+    the accessibility and efficiency of data analysis, enabling faster and wiser decisions.
+  approval_date: '2021-09-09'
+  publish_date: '2021-09-14'
+  start_date: '2022-01-01'
+  end_date: '2024-12-31'
+  value: 482440.2
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA188880-V1
+  ga_id: GA188880
+  publish_date: '2021-10-06'
+  value: null
+  reason: Grant Value & Contact Phone Updated
+- ga_version_id: GA188880-V2
+  ga_id: GA188880
+  publish_date: '2021-11-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA188880-V3
+  ga_id: GA188880
+  publish_date: '2025-02-25'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA188880-V4
+  ga_id: GA188880
+  publish_date: '2026-09-15'
+  value: null
+  reason: Variation to Grant

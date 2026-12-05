@@ -1,0 +1,35 @@
+award:
+  ga_id: GA90412
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NPCP Grants
+  sub_program: National Palliative Care Project Grants
+  category: Palliative Care
+  go_id: GO1995
+  selection_process: Open Competitive
+  purpose: National Palliative Care Project Grants
+  approval_date: '2019-12-16'
+  publish_date: '2020-07-03'
+  start_date: '2020-07-01'
+  end_date: '2023-06-30'
+  value: 1199797.0
+  variation_value: 119979.7
+  recipient_name: Australian General Practice Accreditation Limited
+  recipient_abn: '60077562406'
+  recipient_suburb: MILTON
+  recipient_postcode: '4064'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1319776.7
+revisions:
+- ga_version_id: GA90412-V1
+  ga_id: GA90412
+  publish_date: '2020-10-23'
+  value: 119979.7
+  reason: Increase in funding
+- ga_version_id: GA90412-V2
+  ga_id: GA90412
+  publish_date: '2023-10-03'
+  value: null
+  reason: Change to End Date

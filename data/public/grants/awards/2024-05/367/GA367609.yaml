@@ -1,0 +1,30 @@
+award:
+  ga_id: GA367609
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - SA Postgraduate
+  category: Education Support
+  go_id: GO6611
+  selection_process: Demand Driven
+  purpose: Round 1 Commonwealth Teaching Scholarships
+  approval_date: '2024-05-08'
+  publish_date: '2024-05-09'
+  start_date: '2024-05-08'
+  end_date: '2035-12-31'
+  value: 180000.0
+  variation_value: -5000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: SA 5000
+  total_value: 175000.0
+revisions:
+- ga_version_id: GA367609-V1
+  ga_id: GA367609
+  publish_date: '2025-08-11'
+  value: -5000.0
+  reason: Funding reduction one recipient

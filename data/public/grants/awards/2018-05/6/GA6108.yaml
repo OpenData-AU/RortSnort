@@ -1,0 +1,38 @@
+award:
+  ga_id: GA6108
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Targeted or Restricted Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2018-01-22'
+  publish_date: '2018-05-07'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 5099.84
+  variation_value: -1096.73
+  recipient_name: The Ella Community Centre
+  recipient_abn: '77271954328'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4003.11
+revisions:
+- ga_version_id: GA6108-V1
+  ga_id: GA6108
+  publish_date: '2019-03-29'
+  value: -1096.73
+  reason: Decrease in funding
+- ga_version_id: GA6108-V2
+  ga_id: GA6108
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,39 @@
+award:
+  ga_id: GA13961
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Maintenance
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 53595.75
+  variation_value: 803.94
+  recipient_name: Townsville Aboriginal and Torres Strait Islander Corporation for
+    Women
+  recipient_abn: '35247907885'
+  recipient_suburb: GULLIVER
+  recipient_postcode: '4814'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 54399.69
+revisions:
+- ga_version_id: GA13961-V1
+  ga_id: GA13961
+  publish_date: '2019-05-13'
+  value: 803.94
+  reason: Increase in funding
+- ga_version_id: GA13961-V2
+  ga_id: GA13961
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date

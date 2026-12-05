@@ -1,0 +1,63 @@
+award:
+  ga_id: GA138649
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Information Fusion for Tracking Objects in Large-Scale Sensor Network
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO3074
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop a mathematical framework to combine multi-modal
+    information coming from multiple sensors. These mobile sensors will be spatially
+    distributed over a large-scale area for the purpose of multi-object tracking.
+    The main application of this framework is for cooperative perception for intelligent
+    decision making. Expected outcomes include a novel technique to integrate receiving
+    information from multiple mobile agents (e.g. vehicle) to enhance their ability
+    to anticipate situations in dynamic environments and to act effectively to enhance
+    safety. This should provide benefits for the development of cooperative autonomous
+    driving to enhance road safety.
+  approval_date: '2020-11-24'
+  publish_date: '2020-11-25'
+  start_date: '2021-01-01'
+  end_date: '2023-12-31'
+  value: 403775.0
+  variation_value: null
+  recipient_name: RMIT University
+  recipient_abn: '49781030034'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3000
+  total_value: null
+revisions:
+- ga_version_id: GA138649-V1
+  ga_id: GA138649
+  publish_date: '2021-04-28'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138649-V2
+  ga_id: GA138649
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138649-V3
+  ga_id: GA138649
+  publish_date: '2021-10-14'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138649-V4
+  ga_id: GA138649
+  publish_date: '2024-05-29'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138649-V5
+  ga_id: GA138649
+  publish_date: '2025-04-08'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA138649-V6
+  ga_id: GA138649
+  publish_date: '2026-06-23'
+  value: null
+  reason: Variation to Grant

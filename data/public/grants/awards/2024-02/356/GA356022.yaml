@@ -1,0 +1,38 @@
+award:
+  ga_id: GA356022
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Support Plantation Establishment Program
+  sub_program: Support Plantation Establishment
+  category: Business Development
+  go_id: GO6301
+  selection_process: Demand Driven
+  purpose: The SPE program will run over 4 years from 2023?24 to 2026?27. The funding
+    will support the establishment of new long-rotation plantation forests and assist
+    the sector  respond to the projected growth in demand for domestically sourced
+    timber.
+  approval_date: '2023-12-05'
+  publish_date: '2024-02-13'
+  start_date: '2024-02-02'
+  end_date: '2026-02-02'
+  value: 189200.0
+  variation_value: 44000.0
+  recipient_name: A.C Fisher & S.J Fisher
+  recipient_abn: '38636085263'
+  recipient_suburb: JERICHO
+  recipient_postcode: '7030'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 233200.0
+revisions:
+- ga_version_id: GA356022-V1
+  ga_id: GA356022
+  publish_date: '2025-09-11'
+  value: 44000.0
+  reason: Agreement end date extended and decrease in award value.
+- ga_version_id: GA356022-V2
+  ga_id: GA356022
+  publish_date: '2025-12-03'
+  value: null
+  reason: Change to End Date

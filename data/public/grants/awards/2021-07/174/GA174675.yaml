@@ -1,0 +1,55 @@
+award:
+  ga_id: GA174675
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 743571.62
+  variation_value: 410417.87
+  recipient_name: Uniting Church In Australia Property Trust (Q)
+  recipient_abn: '25548385225'
+  recipient_suburb: AUCHENFLOWER
+  recipient_postcode: '4066'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1153989.49
+revisions:
+- ga_version_id: GA174675-V1
+  ga_id: GA174675
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174675-V2
+  ga_id: GA174675
+  publish_date: '2022-08-31'
+  value: 6876.14
+  reason: Increase in funding
+- ga_version_id: GA174675-V3
+  ga_id: GA174675
+  publish_date: '2022-10-19'
+  value: 394885.26
+  reason: Increase in funding
+- ga_version_id: GA174675-V4
+  ga_id: GA174675
+  publish_date: '2022-10-28'
+  value: -70.2
+  reason: Decrease in funding
+- ga_version_id: GA174675-V5
+  ga_id: GA174675
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174675-V6
+  ga_id: GA174675
+  publish_date: '2023-07-31'
+  value: 8726.67
+  reason: Increase in funding

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA366027
+  uuid: null
+  agency: Department of Education
+  program: Commonwealth Teaching Scholarships
+  sub_program: Commonwealth Teaching Scholarships - VIC Undergraduates
+  category: Education Support
+  go_id: GO6611
+  selection_process: Demand Driven
+  purpose: Round 1 Commonwealth Teaching Scholarships
+  approval_date: '2024-04-15'
+  publish_date: '2024-05-01'
+  start_date: '2024-04-15'
+  end_date: '2037-12-31'
+  value: 840000.0
+  variation_value: -80000.0
+  recipient_name: null
+  recipient_abn: null
+  recipient_suburb: null
+  recipient_postcode: null
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 760000.0
+revisions:
+- ga_version_id: GA366027-V1
+  ga_id: GA366027
+  publish_date: '2026-04-13'
+  value: -40000.0
+  reason: Participant withdrawal
+- ga_version_id: GA366027-V2
+  ga_id: GA366027
+  publish_date: '2026-09-03'
+  value: -40000.0
+  reason: Participant Withdrawal

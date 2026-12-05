@@ -1,0 +1,40 @@
+award:
+  ga_id: GA362071
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2024-01-01'
+  publish_date: '2024-04-02'
+  start_date: '2024-03-28'
+  end_date: '2026-06-30'
+  value: 207127.22
+  variation_value: 33496.700000000004
+  recipient_name: Roshana Pty Ltd
+  recipient_abn: null
+  recipient_suburb: MADDINGTON
+  recipient_postcode: '6109'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 240623.92
+revisions:
+- ga_version_id: GA362071-V1
+  ga_id: GA362071
+  publish_date: '2024-08-20'
+  value: 4311.18
+  reason: Increase in funding
+- ga_version_id: GA362071-V2
+  ga_id: GA362071
+  publish_date: '2024-09-15'
+  value: -48825.72
+  reason: Decrease in funding
+- ga_version_id: GA362071-V3
+  ga_id: GA362071
+  publish_date: '2024-11-06'
+  value: 78011.24
+  reason: Increase in funding

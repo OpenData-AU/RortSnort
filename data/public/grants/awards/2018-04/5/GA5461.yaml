@@ -1,0 +1,40 @@
+award:
+  ga_id: GA5461
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Biosimilar Education
+  sub_program: Biosimilar Education Grant
+  category: Medical Research
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Biosimilar Education Grant
+  approval_date: '2018-04-03'
+  publish_date: '2018-04-20'
+  start_date: '2018-04-11'
+  end_date: '2020-12-31'
+  value: 5500000.0
+  variation_value: -1330950.5
+  recipient_name: GBMA Education Limited
+  recipient_abn: '90622311371'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4169049.5
+revisions:
+- ga_version_id: GA5461-V1
+  ga_id: GA5461
+  publish_date: '2020-08-26'
+  value: -660000.0
+  reason: Decrease in funding
+- ga_version_id: GA5461-V2
+  ga_id: GA5461
+  publish_date: '2020-09-17'
+  value: -670950.5
+  reason: Decrease in funding
+- ga_version_id: GA5461-V3
+  ga_id: GA5461
+  publish_date: '2021-05-26'
+  value: null
+  reason: Change to End Date

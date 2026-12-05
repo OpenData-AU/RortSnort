@@ -1,0 +1,49 @@
+award:
+  ga_id: GA72137
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Cooperative Research Centres Programme
+  sub_program: Cooperative Research Centres Projects (CRC-P) Grants Round 8
+  category: Industry Innovation
+  go_id: GO2882
+  selection_process: Open Competitive
+  purpose: Misdiagnosis is common in optometry and leads to poor patient outcomes
+    and unproductivity for limited specialist services resulting in $74 million P.A
+    in avoidable costs for the Australian health system. Artificial intelligence (AI)
+    has been identified as a solution to improve diagnosis and referral decisions
+    but optometrists lack tools that use AI to support thorough and accurate analysis
+    of all patient data. This CRC-P will incorporate unique IP from UNSW, the Centre
+    for Eye Health and the Australian Institute for Machine Learning into Big Picture
+    Medical's primary point-of-care optometry platform to provide optometrists with
+    AI capabilities that analyse multiple patient eye scans and medical history data
+    with specialist-level accuracy.
+  approval_date: '2019-12-13'
+  publish_date: '2020-03-03'
+  start_date: '2020-03-02'
+  end_date: '2022-12-31'
+  value: 3281042.6
+  variation_value: 3058297.0
+  recipient_name: BIG PICTURE MEDICAL PTY LTD
+  recipient_abn: '24605745435'
+  recipient_suburb: SURRY HILLS
+  recipient_postcode: '2010'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2010
+  total_value: 6339339.6
+revisions:
+- ga_version_id: GA72137-V1
+  ga_id: GA72137
+  publish_date: '2021-05-13'
+  value: null
+  reason: Extension of 1 year
+- ga_version_id: GA72137-V2
+  ga_id: GA72137
+  publish_date: '2022-06-22'
+  value: 3058297.0
+  reason: Terminating contract (services commenced and are now being terminated)
+- ga_version_id: GA72137-V3
+  ga_id: GA72137
+  publish_date: '2023-07-05'
+  value: null
+  reason: Terminating contract (services commenced and are now being terminated)

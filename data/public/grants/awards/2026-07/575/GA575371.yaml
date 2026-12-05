@@ -1,0 +1,39 @@
+award:
+  ga_id: GA575371
+  uuid: null
+  agency: Australian Research Council
+  program: Linkage Projects
+  sub_program: AI-driven Decision Support Systems for Dairy Logistics Intelligence
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO7368
+  selection_process: Targeted or Restricted Competitive
+  purpose: The project aims to revolutionise Australia’s dairy logistics industry
+    by developing innovative AI-powered decision technologies that reduce costs, enhance
+    productivity and drive sustainable business growth. An advanced multi-agent reinforcement
+    learning framework will be developed for optimising dynamic dairy truck routing,
+    along with a hierarchical asynchronous reinforcement learning method to manage
+    two-stage routing in the high season and multi-objective reinforcement learning
+    algorithms to optimise both dairy truck routing and diesel cargo. The developed
+    decision support system tools will notify drivers of their daily routes through
+    apps that show dairy logistics managers the real-time location of trucks and their
+    movements.
+  approval_date: '2026-07-08'
+  publish_date: '2026-07-21'
+  start_date: '2026-07-08'
+  end_date: '2028-12-31'
+  value: 716927.0
+  variation_value: null
+  recipient_name: University of Technology Sydney
+  recipient_abn: '77257686961'
+  recipient_suburb: ULTIMO
+  recipient_postcode: '2007'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2007
+  total_value: null
+revisions:
+- ga_version_id: GA575371-V1
+  ga_id: GA575371
+  publish_date: '2026-10-06'
+  value: null
+  reason: Variation to Grant

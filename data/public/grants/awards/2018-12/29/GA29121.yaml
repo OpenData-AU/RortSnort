@@ -1,0 +1,60 @@
+award:
+  ga_id: GA29121
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Design and verification of correct, efficient and secure concurrent
+    systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO724
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to provide methods for the design and verification of
+    correct, secure and efficient concurrent software that are scalable and mechanised.
+    Computers with multiple processors are now the norm and are used in a wide range
+    of safety, security and mission critical software applications such as transport,
+    health and infrastructure. These multi-core architectures have the potential to
+    lead to important efficiency gains, but can introduce complex and error-prone
+    behaviours that cannot be managed using traditional software development approaches.
+    This project will produce better, scalable and mechanised methods for the design
+    and verification of such software which is expected to reduce the prevalence of
+    failures in efficient, modern software.
+  approval_date: '2018-11-27'
+  publish_date: '2018-12-18'
+  start_date: '2019-01-01'
+  end_date: '2021-12-31'
+  value: 460000.0
+  variation_value: null
+  recipient_name: The University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: ST LUCIA
+  recipient_postcode: '4067'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4067
+  total_value: null
+revisions:
+- ga_version_id: GA29121-V1
+  ga_id: GA29121
+  publish_date: '2019-07-09'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29121-V2
+  ga_id: GA29121
+  publish_date: '2021-08-02'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29121-V3
+  ga_id: GA29121
+  publish_date: '2021-10-20'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29121-V4
+  ga_id: GA29121
+  publish_date: '2022-06-21'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA29121-V5
+  ga_id: GA29121
+  publish_date: '2023-05-17'
+  value: null
+  reason: Variation to Grant

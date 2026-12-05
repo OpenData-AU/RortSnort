@@ -1,0 +1,48 @@
+award:
+  ga_id: GA106164
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-27'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 27504.0
+  variation_value: 39728.0
+  recipient_name: Birmingham Primary School
+  recipient_abn: '51399190583'
+  recipient_suburb: Lilydale
+  recipient_postcode: '3140'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3796
+  total_value: 67232.0
+revisions:
+- ga_version_id: GA106164-V1
+  ga_id: GA106164
+  publish_date: '2020-08-20'
+  value: 14668.8
+  reason: Additional Viability Support Payment
+- ga_version_id: GA106164-V2
+  ga_id: GA106164
+  publish_date: '2020-09-01'
+  value: 3667.2
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA106164-V3
+  ga_id: GA106164
+  publish_date: '2020-09-29'
+  value: 4889.6
+  reason: Two Week Extension Victoria
+- ga_version_id: GA106164-V4
+  ga_id: GA106164
+  publish_date: '2020-10-16'
+  value: 16502.4
+  reason: OSHC Extension

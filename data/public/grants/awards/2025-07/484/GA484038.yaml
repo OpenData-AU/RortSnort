@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484038
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 1055804.46
+  variation_value: -516823.29000000004
+  recipient_name: City of Port Adelaide Enfield
+  recipient_abn: '68399090894'
+  recipient_suburb: PORT ADELAIDE
+  recipient_postcode: '5015'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 538981.1699999999
+revisions:
+- ga_version_id: GA484038-V1
+  ga_id: GA484038
+  publish_date: '2026-01-29'
+  value: 23145.89
+  reason: Increase in funding
+- ga_version_id: GA484038-V2
+  ga_id: GA484038
+  publish_date: '2026-06-10'
+  value: -539969.18
+  reason: Decrease in funding

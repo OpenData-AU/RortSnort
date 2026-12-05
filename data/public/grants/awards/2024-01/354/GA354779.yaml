@@ -1,0 +1,55 @@
+award:
+  ga_id: GA354779
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO6550
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2023-12-21'
+  publish_date: '2024-01-30'
+  start_date: '2024-01-22'
+  end_date: '2026-06-30'
+  value: 1860288.38
+  variation_value: -228453.19999999998
+  recipient_name: Community Living Australia Ltd
+  recipient_abn: '24605680635'
+  recipient_suburb: MOUNT BARKER
+  recipient_postcode: '5251'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1631835.18
+revisions:
+- ga_version_id: GA354779-V1
+  ga_id: GA354779
+  publish_date: '2024-08-20'
+  value: -131025.56
+  reason: Decrease in funding
+- ga_version_id: GA354779-V2
+  ga_id: GA354779
+  publish_date: '2024-12-05'
+  value: -34944.38
+  reason: Decrease in funding
+- ga_version_id: GA354779-V3
+  ga_id: GA354779
+  publish_date: '2025-07-08'
+  value: 6784.23
+  reason: Increase in funding
+- ga_version_id: GA354779-V4
+  ga_id: GA354779
+  publish_date: '2025-09-26'
+  value: 23459.9
+  reason: Increase in funding
+- ga_version_id: GA354779-V5
+  ga_id: GA354779
+  publish_date: '2025-12-11'
+  value: -29068.62
+  reason: Decrease in funding
+- ga_version_id: GA354779-V6
+  ga_id: GA354779
+  publish_date: '2026-01-21'
+  value: -63658.77
+  reason: Decrease in funding

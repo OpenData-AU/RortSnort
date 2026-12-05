@@ -1,0 +1,49 @@
+award:
+  ga_id: GA215303
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: New methods for modelling real-world extremes
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: 'This project aims to develop new theory and methods for analysing and
+    predicting extreme values observed in real-world processes. Many existing techniques
+    are limited by convenient mathematical assumptions that commonly do not hold in
+    practice: dependence at asymptotic levels, process stationarity, and that the
+    observed data are direct measurements of the process of interest. As a result,
+    using these techniques may produce undesirable results. Expected outcomes of this
+    project include theoretically justified data analysis techniques that can accurately
+    model extreme values seen in the real world. Project benefits include more realistic
+    analyses of nationally important applications in climate, bushfire insurance risk,
+    and anomaly detection.'
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 405000.0
+  variation_value: null
+  recipient_name: The University of New South Wales
+  recipient_abn: '57195873179'
+  recipient_suburb: KENSINGTON
+  recipient_postcode: '2033'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2033
+  total_value: null
+revisions:
+- ga_version_id: GA215303-V1
+  ga_id: GA215303
+  publish_date: '2023-07-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215303-V2
+  ga_id: GA215303
+  publish_date: '2025-03-18'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215303-V3
+  ga_id: GA215303
+  publish_date: '2026-02-24'
+  value: null
+  reason: Variation to Grant

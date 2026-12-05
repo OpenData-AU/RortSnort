@@ -1,0 +1,42 @@
+award:
+  ga_id: GA13529
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 202628.77
+  variation_value: 420581.33
+  recipient_name: Bayside Respite Services Pty Ltd
+  recipient_abn: '63150967918'
+  recipient_suburb: BELMONT
+  recipient_postcode: '4153'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 623210.1
+revisions:
+- ga_version_id: GA13529-V1
+  ga_id: GA13529
+  publish_date: '2019-03-19'
+  value: 207694.48
+  reason: Increase in funding
+- ga_version_id: GA13529-V2
+  ga_id: GA13529
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13529-V3
+  ga_id: GA13529
+  publish_date: '2020-08-26'
+  value: 212886.85
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA319596
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Tackling Indigenous Smoking
+  sub_program: Indigenous Smoking
+  category: Indigenous Health
+  go_id: GO6775
+  selection_process: Closed Non-Competitive
+  purpose: Reduce Indigenous Smoking Rates and Healthy Lifestyle
+  approval_date: '2023-03-20'
+  publish_date: '2023-07-04'
+  start_date: '2023-07-01'
+  end_date: '2026-06-30'
+  value: 2395638.3
+  variation_value: -577355.9
+  recipient_name: Kimberley Aboriginal Medical Services Limited
+  recipient_abn: '67169851861'
+  recipient_suburb: BROOME
+  recipient_postcode: '6725'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1818282.4
+revisions:
+- ga_version_id: GA319596-V1
+  ga_id: GA319596
+  publish_date: '2024-03-28'
+  value: -577355.9
+  reason: Decrease in funding
+- ga_version_id: GA319596-V2
+  ga_id: GA319596
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date

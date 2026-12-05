@@ -1,0 +1,38 @@
+award:
+  ga_id: GA159904
+  uuid: null
+  agency: National Health and Medical Research Council (NHMRC)
+  program: European Union
+  sub_program: Revolution of sleep diagnostics and personalized health care based
+    on digital diagnostics and therapeutics with health data integration
+  category: Health and Medical Research
+  go_id: GO4466
+  selection_process: Targeted or Restricted Competitive
+  purpose: Almost 1 billion people suffer from sleep apnoea. Unfortunately, the current
+    diagnostic metric relates poorly to the symptoms and comorbidities of sleep apnoea
+    merely measuring the frequency of breathing cessations. We aim to develop machine
+    learning techniques to better estimate sleep apnoea severity. These techniques
+    are implemented to high-end wearables developed in this project. Finally, we aim
+    to design a digital diagnostic platform and create new standardised guidelines
+    for sleep medicine.
+  approval_date: '2021-03-13'
+  publish_date: '2021-04-12'
+  start_date: '2021-04-01'
+  end_date: '2025-03-31'
+  value: 499999.75
+  variation_value: null
+  recipient_name: University of Queensland
+  recipient_abn: '63942912684'
+  recipient_suburb: St Lucia
+  recipient_postcode: '4072'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA159904-V1
+  ga_id: GA159904
+  publish_date: '2025-03-03'
+  value: null
+  reason: Grant varied in accordance with Funding Agencies and Commonwealth variation
+    policy

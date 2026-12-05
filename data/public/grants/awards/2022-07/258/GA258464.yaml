@@ -1,0 +1,48 @@
+award:
+  ga_id: GA258464
+  uuid: null
+  agency: Office of National Intelligence
+  program: National Intelligence and Security Discovery Research Grants
+  sub_program: Resilient and Secure Edge Computing for Untrusted Distributed Systems
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5098
+  selection_process: Targeted or Restricted Competitive
+  purpose: Edge Computing is an emerging paradigm with a great promise for performance
+    enhancement for defence and mission critical applications where billions of lightweight
+    devices collecting critical information and interacting with remote data services.
+    However, security at the edge remains a huge challenge, primarily due to highly
+    diverse large number of devices in the field. This project solves these security
+    challenges and improves resiliency of such untrusted distributed systems by developing
+    trust establishment methods, trusted overlay networks with network slicing, and
+    holistic resilient workload scheduling. These outcomes will benefit both the scientific
+    and industry communities, and mark Australian scientists as pioneers in Cybersecurity.
+  approval_date: '2022-06-15'
+  publish_date: '2022-07-19'
+  start_date: '2022-07-01'
+  end_date: '2025-06-30'
+  value: 568486.0
+  variation_value: null
+  recipient_name: The University of Sydney
+  recipient_abn: '15211513464'
+  recipient_suburb: FOREST LODGE
+  recipient_postcode: '2037'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2037
+  total_value: null
+revisions:
+- ga_version_id: GA258464-V1
+  ga_id: GA258464
+  publish_date: '2022-11-29'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA258464-V2
+  ga_id: GA258464
+  publish_date: '2023-07-06'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA258464-V3
+  ga_id: GA258464
+  publish_date: '2026-08-19'
+  value: null
+  reason: Variation to Grant

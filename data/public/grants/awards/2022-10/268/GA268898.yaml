@@ -1,0 +1,35 @@
+award:
+  ga_id: GA268898
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5743
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2022-09-08'
+  publish_date: '2022-10-10'
+  start_date: '2022-10-04'
+  end_date: '2024-06-30'
+  value: 1839200.0
+  variation_value: 1953145.22
+  recipient_name: Aboriginal Drug and Alcohol Council (SA) Aboriginal Corporation
+  recipient_abn: '27890475461'
+  recipient_suburb: UNDERDALE
+  recipient_postcode: '5032'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3792345.2199999997
+revisions:
+- ga_version_id: GA268898-V1
+  ga_id: GA268898
+  publish_date: '2023-07-04'
+  value: 70526.9
+  reason: Increase in funding
+- ga_version_id: GA268898-V2
+  ga_id: GA268898
+  publish_date: '2024-08-20'
+  value: 1882618.32
+  reason: Increase in funding

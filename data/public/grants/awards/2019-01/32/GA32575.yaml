@@ -1,0 +1,55 @@
+award:
+  ga_id: GA32575
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-10'
+  end_date: '2021-06-30'
+  value: 250250.0
+  variation_value: 183465.59
+  recipient_name: St John of God Health Care Inc.
+  recipient_abn: '21930207958'
+  recipient_suburb: WEST PERTH
+  recipient_postcode: '6005'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 433715.58999999997
+revisions:
+- ga_version_id: GA32575-V1
+  ga_id: GA32575
+  publish_date: '2020-08-26'
+  value: -50820.0
+  reason: Decrease in funding
+- ga_version_id: GA32575-V2
+  ga_id: GA32575
+  publish_date: '2021-04-12'
+  value: 104362.49
+  reason: Increase in funding
+- ga_version_id: GA32575-V3
+  ga_id: GA32575
+  publish_date: '2021-05-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32575-V4
+  ga_id: GA32575
+  publish_date: '2022-05-04'
+  value: 125125.0
+  reason: Increase in funding
+- ga_version_id: GA32575-V5
+  ga_id: GA32575
+  publish_date: '2022-06-09'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32575-V6
+  ga_id: GA32575
+  publish_date: '2023-07-07'
+  value: 4798.1
+  reason: Increase in funding

@@ -1,0 +1,36 @@
+award:
+  ga_id: GA91002
+  uuid: null
+  agency: Department of Social Services
+  program: Employment Assistance - QLD
+  sub_program: Disability Employment Assistance
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Funds Australian Disability Enterprises, which are commercial businesses,
+    to provide employment for people with a disability.
+  approval_date: '2020-05-14'
+  publish_date: '2020-07-04'
+  start_date: '2020-07-01'
+  end_date: '2021-03-31'
+  value: 1.1
+  variation_value: null
+  recipient_name: Holy Cross Services Ltd.
+  recipient_abn: '33163260204'
+  recipient_suburb: BANYO
+  recipient_postcode: '4014'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA91002-V1
+  ga_id: GA91002
+  publish_date: '2020-08-26'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA91002-V2
+  ga_id: GA91002
+  publish_date: '2021-06-07'
+  value: null
+  reason: Decrease in funding

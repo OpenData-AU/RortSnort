@@ -1,0 +1,60 @@
+award:
+  ga_id: GA55584
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO5326
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 117106.26
+  variation_value: 127888.92
+  recipient_name: VincentCare Victoria
+  recipient_abn: '53094807280'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 244995.18
+revisions:
+- ga_version_id: GA55584-V1
+  ga_id: GA55584
+  publish_date: '2019-11-18'
+  value: 1756.59
+  reason: Increase in funding
+- ga_version_id: GA55584-V2
+  ga_id: GA55584
+  publish_date: '2020-06-11'
+  value: 73659.79
+  reason: Increase in funding
+- ga_version_id: GA55584-V3
+  ga_id: GA55584
+  publish_date: '2020-08-26'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55584-V4
+  ga_id: GA55584
+  publish_date: '2020-11-24'
+  value: 1.1
+  reason: Increase in funding
+- ga_version_id: GA55584-V5
+  ga_id: GA55584
+  publish_date: '2020-11-24'
+  value: 7331.47
+  reason: Increase in funding
+- ga_version_id: GA55584-V6
+  ga_id: GA55584
+  publish_date: '2022-05-24'
+  value: 45139.97
+  reason: Increase in funding
+- ga_version_id: GA55584-V7
+  ga_id: GA55584
+  publish_date: '2022-06-21'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA9190
+  uuid: null
+  agency: Department of Climate Change, Energy, the Environment and Water
+  program: Reef Trust
+  sub_program: Reef Trust grant to the Great Barrier Reef Foundation
+  category: Natural Resources - Conservation and Protection
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The project will deliver activities which are consistent with the purposes
+    of the Reef Trust Special Account Determination to achieve the Reef Trust Objectives
+    and assist to protect the Great Barrier Reef World Heritage Area.
+  approval_date: '2018-06-20'
+  publish_date: '2018-07-12'
+  start_date: '2018-06-27'
+  end_date: '2024-06-30'
+  value: 487633300.0
+  variation_value: -5200000.0
+  recipient_name: Great Barrier Reef Foundation
+  recipient_abn: '82090616443'
+  recipient_suburb: Brisbane
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4000
+  total_value: 482433300.0
+revisions:
+- ga_version_id: GA9190-V1
+  ga_id: GA9190
+  publish_date: '2023-05-04'
+  value: -5200000.0
+  reason: Grant value and end date have changed
+- ga_version_id: GA9190-V2
+  ga_id: GA9190
+  publish_date: '2026-06-30'
+  value: null
+  reason: Extension to grant end date

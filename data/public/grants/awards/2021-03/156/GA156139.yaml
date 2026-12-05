@@ -1,0 +1,38 @@
+award:
+  ga_id: GA156139
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: Project terminated
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: To provide a modern and safe training and education facility for surf life
+    savers and to provide a sport and recreation centre for the local community with
+    new and upgraded community facilities on the North Cronulla beach front.
+  approval_date: '2019-11-23'
+  publish_date: '2021-03-16'
+  start_date: '2021-02-26'
+  end_date: '2022-06-10'
+  value: 3190000.0
+  variation_value: -638000.0
+  recipient_name: North Cronulla Surf Life Saving Club Incorporated
+  recipient_abn: '16613859423'
+  recipient_suburb: North Cronulla
+  recipient_postcode: '2230'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2230
+  total_value: 2552000.0
+revisions:
+- ga_version_id: GA156139-V1
+  ga_id: GA156139
+  publish_date: '2024-02-16'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA156139-V2
+  ga_id: GA156139
+  publish_date: '2026-03-27'
+  value: -638000.0
+  reason: Project terminated

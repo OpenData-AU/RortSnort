@@ -1,0 +1,30 @@
+award:
+  ga_id: GA56229
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Continuity of Support
+  sub_program: Continuity of Support
+  category: Mental Health
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Continuity of Support
+  approval_date: '2019-03-20'
+  publish_date: '2019-07-18'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 2025542.74
+  variation_value: 96914.45
+  recipient_name: Wentworth Healthcare Limited
+  recipient_abn: '88155904975'
+  recipient_suburb: KINGSWOOD
+  recipient_postcode: '2747'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2122457.19
+revisions:
+- ga_version_id: GA56229-V1
+  ga_id: GA56229
+  publish_date: '2020-11-09'
+  value: 96914.45
+  reason: Increase in funding

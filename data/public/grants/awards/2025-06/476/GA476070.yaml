@@ -1,0 +1,31 @@
+award:
+  ga_id: GA476070
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-06-04'
+  publish_date: '2025-06-10'
+  start_date: '2025-06-10'
+  end_date: '2026-11-30'
+  value: 1088575.54
+  variation_value: 646000.0
+  recipient_name: Handprints ELC Proprietary Limited
+  recipient_abn: '11161728918'
+  recipient_suburb: St Ives
+  recipient_postcode: '2075'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1734575.54
+revisions:
+- ga_version_id: GA476070-V1
+  ga_id: GA476070
+  publish_date: '2026-01-14'
+  value: 646000.0
+  reason: Additional services resulting in increase to funding

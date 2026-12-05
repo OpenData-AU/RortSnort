@@ -1,0 +1,35 @@
+award:
+  ga_id: GA129925
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 MH - Add Gaps Serv for Vul Pop
+  sub_program: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  category: Mental Health
+  go_id: GO4199
+  selection_process: Targeted or Restricted Competitive
+  purpose: COVID-19 MH - Addressing Gaps in Services for Vulnerable Populations
+  approval_date: '2020-08-11'
+  publish_date: '2020-10-20'
+  start_date: '2020-10-01'
+  end_date: '2021-12-31'
+  value: 863762.24
+  variation_value: 1869669.16
+  recipient_name: Coordinare Limited
+  recipient_abn: '27603799088'
+  recipient_suburb: NORTH WOLLONGONG
+  recipient_postcode: '2519'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2733431.4
+revisions:
+- ga_version_id: GA129925-V1
+  ga_id: GA129925
+  publish_date: '2021-09-06'
+  value: 1869669.16
+  reason: Increase in funding
+- ga_version_id: GA129925-V2
+  ga_id: GA129925
+  publish_date: '2021-09-13'
+  value: null
+  reason: Change to End Date

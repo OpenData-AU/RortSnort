@@ -1,0 +1,45 @@
+award:
+  ga_id: GA53411
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Australian Nurse Family Partnership Programme (ANFPP)
+  sub_program: Australian Nurse Family Partnership Programme (ANFPP)
+  category: Indigenous Health
+  go_id: GO5421
+  selection_process: Closed Non-Competitive
+  purpose: Health at Home Plus
+  approval_date: '2019-03-26'
+  publish_date: '2019-07-09'
+  start_date: '2019-07-01'
+  end_date: '2022-06-30'
+  value: 4264113.0
+  variation_value: 6082655.47
+  recipient_name: Wurli-Wurlinjang Aboriginal Corporation
+  recipient_abn: '96997270879'
+  recipient_suburb: KATHERINE
+  recipient_postcode: 0850
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10346768.469999999
+revisions:
+- ga_version_id: GA53411-V1
+  ga_id: GA53411
+  publish_date: '2022-03-15'
+  value: 4436963.07
+  reason: Increase in funding
+- ga_version_id: GA53411-V2
+  ga_id: GA53411
+  publish_date: '2022-06-02'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA53411-V3
+  ga_id: GA53411
+  publish_date: '2025-06-26'
+  value: 6376651.6
+  reason: Change to End Date
+- ga_version_id: GA53411-V4
+  ga_id: GA53411
+  publish_date: '2026-03-19'
+  value: -4730959.2
+  reason: Decrease in funding

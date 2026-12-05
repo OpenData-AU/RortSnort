@@ -1,0 +1,38 @@
+award:
+  ga_id: GA14248
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1118131.06
+  variation_value: -406688.73
+  recipient_name: Australian Unity Retirement Living Management Pty Ltd
+  recipient_abn: '97003434115'
+  recipient_suburb: SOUTH MELBOURNE
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 711442.3300000001
+revisions:
+- ga_version_id: GA14248-V1
+  ga_id: GA14248
+  publish_date: '2019-05-13'
+  value: 16771.96
+  reason: Increase in funding
+- ga_version_id: GA14248-V2
+  ga_id: GA14248
+  publish_date: '2020-08-26'
+  value: -423460.69
+  reason: Decrease in funding

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA190125
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Regional and Other Special Needs Building Fund
+  sub_program: Rural Regional and Other Special Needs Building Fund
+  category: Public Health Services
+  go_id: GO2790
+  selection_process: Targeted or Restricted Competitive
+  purpose: Competitive grants for the construction/upgrade of residential aged care
+    facilities in regional locations and/or for people from special needs groups,
+    supported, concessional, assisted or low means residents, where other funding
+    is not available.
+  approval_date: '2021-07-30'
+  publish_date: '2021-09-27'
+  start_date: '2021-09-23'
+  end_date: '2022-10-28'
+  value: 298000.0
+  variation_value: -59600.0
+  recipient_name: Tandara Lodge Community Care Inc.
+  recipient_abn: '21723628502'
+  recipient_suburb: SHEFFIELD
+  recipient_postcode: '7306'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 238400.0
+revisions:
+- ga_version_id: GA190125-V1
+  ga_id: GA190125
+  publish_date: '2021-10-08'
+  value: -59600.0
+  reason: Decrease in funding
+- ga_version_id: GA190125-V2
+  ga_id: GA190125
+  publish_date: '2021-11-01'
+  value: null
+  reason: Change to End Date

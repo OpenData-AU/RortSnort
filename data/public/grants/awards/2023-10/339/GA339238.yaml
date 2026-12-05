@@ -1,0 +1,35 @@
+award:
+  ga_id: GA339238
+  uuid: null
+  agency: Department of Social Services
+  program: Financial Crisis and Material Aid - Emergency Relief
+  sub_program: Financial Crisis and Material Aid - Emergency Relief
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2023-08-28'
+  publish_date: '2023-10-16'
+  start_date: '2023-10-10'
+  end_date: '2024-06-30'
+  value: 77000.0
+  variation_value: 89100.0
+  recipient_name: St Vincent de Paul Society National Council of Australia Inc
+  recipient_abn: '50748098845'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 166100.0
+revisions:
+- ga_version_id: GA339238-V1
+  ga_id: GA339238
+  publish_date: '2024-08-19'
+  value: 89100.0
+  reason: Increase in funding
+- ga_version_id: GA339238-V2
+  ga_id: GA339238
+  publish_date: '2024-08-22'
+  value: null
+  reason: Change to End Date

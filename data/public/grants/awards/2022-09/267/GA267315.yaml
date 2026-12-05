@@ -1,0 +1,40 @@
+award:
+  ga_id: GA267315
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPTP - Communication
+  sub_program: Australian General Practice Training Program (AGPTP) - Communication
+  category: Public Health Services
+  go_id: GO5310
+  selection_process: Open Competitive
+  purpose: Australian General Practice Training Program - Communication
+  approval_date: '2022-07-25'
+  publish_date: '2022-09-09'
+  start_date: '2022-09-06'
+  end_date: '2025-12-31'
+  value: 4616705.31
+  variation_value: 95684.20999999999
+  recipient_name: WA Primary Health Alliance Limited
+  recipient_abn: '11602416697'
+  recipient_suburb: SUBIACO
+  recipient_postcode: '6008'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4712389.52
+revisions:
+- ga_version_id: GA267315-V1
+  ga_id: GA267315
+  publish_date: '2024-03-28'
+  value: 45701.09
+  reason: Increase in funding
+- ga_version_id: GA267315-V2
+  ga_id: GA267315
+  publish_date: '2024-09-16'
+  value: 49983.12
+  reason: Increase in funding
+- ga_version_id: GA267315-V3
+  ga_id: GA267315
+  publish_date: '2025-12-18'
+  value: null
+  reason: Change to End Date

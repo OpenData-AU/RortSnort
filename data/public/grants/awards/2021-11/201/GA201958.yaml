@@ -1,0 +1,70 @@
+award:
+  ga_id: GA201958
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-11-15'
+  start_date: '2021-11-11'
+  end_date: '2022-12-31'
+  value: 1653013.53
+  variation_value: 1319562.18
+  recipient_name: Annecto Inc.
+  recipient_abn: '69045491808'
+  recipient_suburb: FOOTSCRAY
+  recipient_postcode: '3011'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2972575.71
+revisions:
+- ga_version_id: GA201958-V1
+  ga_id: GA201958
+  publish_date: '2022-08-31'
+  value: 18431.77
+  reason: Increase in funding
+- ga_version_id: GA201958-V2
+  ga_id: GA201958
+  publish_date: '2022-10-19'
+  value: 1332902.01
+  reason: Increase in funding
+- ga_version_id: GA201958-V3
+  ga_id: GA201958
+  publish_date: '2022-10-28'
+  value: 10586.05
+  reason: Increase in funding
+- ga_version_id: GA201958-V4
+  ga_id: GA201958
+  publish_date: '2022-11-14'
+  value: 15995.96
+  reason: Increase in funding
+- ga_version_id: GA201958-V5
+  ga_id: GA201958
+  publish_date: '2023-01-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA201958-V6
+  ga_id: GA201958
+  publish_date: '2023-05-01'
+  value: -5341.15
+  reason: Decrease in funding
+- ga_version_id: GA201958-V7
+  ga_id: GA201958
+  publish_date: '2023-07-04'
+  value: -25092.98
+  reason: Decrease in funding
+- ga_version_id: GA201958-V8
+  ga_id: GA201958
+  publish_date: '2023-07-31'
+  value: 27883.47
+  reason: Increase in funding
+- ga_version_id: GA201958-V9
+  ga_id: GA201958
+  publish_date: '2023-08-22'
+  value: -55802.95
+  reason: Decrease in funding

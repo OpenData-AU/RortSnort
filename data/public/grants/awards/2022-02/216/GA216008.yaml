@@ -1,0 +1,65 @@
+award:
+  ga_id: GA216008
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2022-02-01'
+  start_date: '2022-01-20'
+  end_date: '2022-12-31'
+  value: 1493189.62
+  variation_value: 1358084.41
+  recipient_name: 'Avivo: Live Life Inc.'
+  recipient_abn: '21515661040'
+  recipient_suburb: OSBORNE PARK
+  recipient_postcode: '6017'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2851274.0300000003
+revisions:
+- ga_version_id: GA216008-V1
+  ga_id: GA216008
+  publish_date: '2022-03-18'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA216008-V2
+  ga_id: GA216008
+  publish_date: '2022-03-31'
+  value: 68738.3
+  reason: Increase in funding
+- ga_version_id: GA216008-V3
+  ga_id: GA216008
+  publish_date: '2022-06-23'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA216008-V4
+  ga_id: GA216008
+  publish_date: '2022-06-29'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA216008-V5
+  ga_id: GA216008
+  publish_date: '2022-08-04'
+  value: 39888.97
+  reason: Increase in funding
+- ga_version_id: GA216008-V6
+  ga_id: GA216008
+  publish_date: '2022-10-19'
+  value: 1221804.96
+  reason: Increase in funding
+- ga_version_id: GA216008-V7
+  ga_id: GA216008
+  publish_date: '2022-12-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA216008-V8
+  ga_id: GA216008
+  publish_date: '2023-07-31'
+  value: 27652.18
+  reason: Increase in funding

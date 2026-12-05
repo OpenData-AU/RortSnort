@@ -1,0 +1,35 @@
+award:
+  ga_id: GA76747
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health-Acc Clinical Care
+  sub_program: COVID-19 Mental Health-Acc Clinical Care
+  category: Mental Health
+  go_id: GO3879
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Mental Health-Acc Clinical Care
+  approval_date: '2020-04-21'
+  publish_date: '2020-05-06'
+  start_date: '2020-05-01'
+  end_date: '2020-12-31'
+  value: 220000.0
+  variation_value: 275000.0
+  recipient_name: Smiling Mind
+  recipient_abn: '26161428459'
+  recipient_suburb: COLLINGWOOD
+  recipient_postcode: '3066'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 495000.0
+revisions:
+- ga_version_id: GA76747-V1
+  ga_id: GA76747
+  publish_date: '2020-08-26'
+  value: 165000.0
+  reason: Change to End Date
+- ga_version_id: GA76747-V2
+  ga_id: GA76747
+  publish_date: '2020-11-27'
+  value: 110000.0
+  reason: Increase in funding

@@ -1,0 +1,38 @@
+award:
+  ga_id: GA97344
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-22'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 3601.17
+  variation_value: 640.21
+  recipient_name: Kensington Neighbourhood House Inc.
+  recipient_abn: '74489791023'
+  recipient_suburb: Kensington
+  recipient_postcode: '3031'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3031
+  total_value: 4241.38
+revisions:
+- ga_version_id: GA97344-V1
+  ga_id: GA97344
+  publish_date: '2020-09-01'
+  value: 480.16
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA97344-V2
+  ga_id: GA97344
+  publish_date: '2020-09-29'
+  value: 160.05
+  reason: Two Week Extension Victoria

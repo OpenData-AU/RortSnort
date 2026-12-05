@@ -1,0 +1,38 @@
+award:
+  ga_id: GA74217
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2020-04-20'
+  start_date: '2020-04-16'
+  end_date: '2022-06-30'
+  value: 58438.25
+  variation_value: -32713.77
+  recipient_name: Brisbane Valley Care & Concern Meals On Wheels Inc
+  recipient_abn: '11606989353'
+  recipient_suburb: ESK
+  recipient_postcode: '4312'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 25724.48
+revisions:
+- ga_version_id: GA74217-V1
+  ga_id: GA74217
+  publish_date: '2021-02-16'
+  value: -32713.77
+  reason: Decrease in funding
+- ga_version_id: GA74217-V2
+  ga_id: GA74217
+  publish_date: '2021-03-02'
+  value: null
+  reason: Change to End Date

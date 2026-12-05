@@ -1,0 +1,32 @@
+award:
+  ga_id: GA123232
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: GO113
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2020-08-21'
+  publish_date: '2020-09-23'
+  start_date: '2020-09-22'
+  end_date: '2021-04-23'
+  value: 55000.0
+  variation_value: null
+  recipient_name: REAL RESPONSE PTY LTD
+  recipient_abn: '49164984490'
+  recipient_suburb: SAINT KILDA
+  recipient_postcode: '3182'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3182
+  total_value: null
+revisions:
+- ga_version_id: GA123232-V1
+  ga_id: GA123232
+  publish_date: '2021-04-22'
+  value: null
+  reason: Extend end date, split funds

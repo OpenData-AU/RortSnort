@@ -1,0 +1,36 @@
+award:
+  ga_id: GA507313
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-09-07'
+  publish_date: '2025-09-29'
+  start_date: '2025-09-23'
+  end_date: '2026-11-30'
+  value: 3957255.45
+  variation_value: 149000.0
+  recipient_name: Uniting Victoria and Tasmania Limited
+  recipient_abn: '81098317125'
+  recipient_suburb: Melbourne
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4106255.45
+revisions:
+- ga_version_id: GA507313-V1
+  ga_id: GA507313
+  publish_date: '2026-04-29'
+  value: 124000.0
+  reason: Updates to Maximum Cap values
+- ga_version_id: GA507313-V2
+  ga_id: GA507313
+  publish_date: '2026-06-24'
+  value: 25000.0
+  reason: Updates to Maximum Cap values

@@ -1,0 +1,46 @@
+award:
+  ga_id: GA300605
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Support Informal Carers - DBMAS
+  sub_program: RC Support Informal Carers - DBMAS
+  category: Aged Care
+  go_id: GO5835
+  selection_process: Open Competitive
+  purpose: Royal Commission - Home Care - Support Informal Carers - Dementia Behaviour
+    Management Advisory Service (DBMAS)
+  approval_date: '2023-03-21'
+  publish_date: '2023-05-15'
+  start_date: '2023-05-15'
+  end_date: '2026-06-30'
+  value: 1864340.5
+  variation_value: 610006.49
+  recipient_name: National Ageing Research Institute Limited
+  recipient_abn: '71154866047'
+  recipient_suburb: PARKVILLE
+  recipient_postcode: '3052'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2474346.99
+revisions:
+- ga_version_id: GA300605-V1
+  ga_id: GA300605
+  publish_date: '2024-03-28'
+  value: 20162.14
+  reason: Increase in funding
+- ga_version_id: GA300605-V2
+  ga_id: GA300605
+  publish_date: '2025-04-02'
+  value: 16959.36
+  reason: Increase in funding
+- ga_version_id: GA300605-V3
+  ga_id: GA300605
+  publish_date: '2026-06-03'
+  value: 12642.89
+  reason: Increase in funding
+- ga_version_id: GA300605-V4
+  ga_id: GA300605
+  publish_date: '2026-06-25'
+  value: 560242.1
+  reason: Change to End Date

@@ -1,0 +1,35 @@
+award:
+  ga_id: GA82853
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Mental Health Early Intervention
+  sub_program: COVID-19 Mental Health Early Intervention
+  category: Mental Health
+  go_id: GO3879
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 Mental Health Early Intervention
+  approval_date: '2020-05-26'
+  publish_date: '2020-06-11'
+  start_date: '2020-06-10'
+  end_date: '2021-06-30'
+  value: 220000.0
+  variation_value: 71500.0
+  recipient_name: ReachOut Australia
+  recipient_abn: '27075428787'
+  recipient_suburb: PYRMONT
+  recipient_postcode: '2009'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 291500.0
+revisions:
+- ga_version_id: GA82853-V1
+  ga_id: GA82853
+  publish_date: '2020-09-09'
+  value: 71500.0
+  reason: Increase in funding
+- ga_version_id: GA82853-V2
+  ga_id: GA82853
+  publish_date: '2021-06-15'
+  value: null
+  reason: Change to End Date

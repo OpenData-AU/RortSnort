@@ -1,0 +1,41 @@
+award:
+  ga_id: GA340167
+  uuid: null
+  agency: Organ and Tissue Authority
+  program: National Program
+  sub_program: Funding Agreement
+  category: Public Health Services
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Funding to support the agreed national program to improve the opportunities
+    for transplantation through increased organ and tissue donation.
+  approval_date: '2023-05-24'
+  publish_date: '2023-10-20'
+  start_date: '2023-10-09'
+  end_date: '2026-06-30'
+  value: 3325755.0
+  variation_value: 12000.0
+  recipient_name: State of Western Australia as represented by the Department of Health
+  recipient_abn: '28684750332'
+  recipient_suburb: Wembley
+  recipient_postcode: '6014'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: WA 6014
+  total_value: 3337755.0
+revisions:
+- ga_version_id: GA340167-V1
+  ga_id: GA340167
+  publish_date: '2025-04-14'
+  value: 12000.0
+  reason: funding variation
+- ga_version_id: GA340167-V2
+  ga_id: GA340167
+  publish_date: '2025-07-17'
+  value: 5904382.0
+  reason: funding variation
+- ga_version_id: GA340167-V3
+  ga_id: GA340167
+  publish_date: '2025-07-18'
+  value: -5904382.0
+  reason: funding variation

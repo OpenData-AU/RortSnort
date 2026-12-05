@@ -1,0 +1,47 @@
+award:
+  ga_id: GA33814
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite - CoS
+  sub_program: Flexible Respite - CoS
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Flexible respite is services that offer any combination of own home, community
+    based, recreation activities and overnight centre-based respite. Flexible respite
+    may include sub-contracting only when the funding dollars come from respite resources.
+  approval_date: '2018-11-16'
+  publish_date: '2019-02-13'
+  start_date: '2019-02-06'
+  end_date: '2020-06-30'
+  value: 8220.72
+  variation_value: 4247.66
+  recipient_name: Parent to Parent Association Queensland Inc.
+  recipient_abn: '91281161364'
+  recipient_suburb: WOOMBYE
+  recipient_postcode: '4559'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12468.38
+revisions:
+- ga_version_id: GA33814-V1
+  ga_id: GA33814
+  publish_date: '2019-06-25'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA33814-V2
+  ga_id: GA33814
+  publish_date: '2020-08-26'
+  value: 5663.54
+  reason: Change to End Date
+- ga_version_id: GA33814-V3
+  ga_id: GA33814
+  publish_date: '2021-03-22'
+  value: -1415.88
+  reason: Decrease in funding
+- ga_version_id: GA33814-V4
+  ga_id: GA33814
+  publish_date: '2021-03-24'
+  value: null
+  reason: Change to End Date

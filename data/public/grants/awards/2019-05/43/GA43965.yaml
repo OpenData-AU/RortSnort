@@ -1,0 +1,32 @@
+award:
+  ga_id: GA43965
+  uuid: null
+  agency: Australian Taxation Office
+  program: Sponsorship
+  sub_program: National Tax Clinics program - Australian National University
+  category: Vocational Education
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: National Tax Clinic program trial. The ATO is providing funding for universities
+    to deliver pro bono tax advice and assistance to individuals and small businesses
+    who otherwise could not afford theose services.
+  approval_date: '2019-05-22'
+  publish_date: '2019-05-22'
+  start_date: '2019-05-22'
+  end_date: '2020-05-22'
+  value: 100000.0
+  variation_value: null
+  recipient_name: Australian National University
+  recipient_abn: '52234063906'
+  recipient_suburb: Acton
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: ACT 2601
+  total_value: null
+revisions:
+- ga_version_id: GA43965-V1
+  ga_id: GA43965
+  publish_date: '2019-05-22'
+  value: null
+  reason: Incorrect amount used initially

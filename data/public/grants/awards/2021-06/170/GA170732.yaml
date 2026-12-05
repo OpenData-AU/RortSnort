@@ -1,0 +1,52 @@
+award:
+  ga_id: GA170732
+  uuid: null
+  agency: Department of Social Services
+  program: NDIS Social and Community Participation Stream Grant Round 2020-21
+  sub_program: Social and Community Participation Stream 2020-21
+  category: Services for People with Disabilities
+  go_id: GO4480
+  selection_process: Open Competitive
+  purpose: The purpose of the Social and Community Participation Stream is to build
+    the capacity of the community for people with disability to participate in and
+    contribute to community life across Australia.
+  approval_date: '2021-03-08'
+  publish_date: '2021-06-10'
+  start_date: '2021-06-10'
+  end_date: '2022-06-09'
+  value: 42900.0
+  variation_value: 0.0
+  recipient_name: Craigieburn Basketball Association Inc.
+  recipient_abn: '23641780360'
+  recipient_suburb: CRAIGIEBURN
+  recipient_postcode: '3064'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 42900.0
+revisions:
+- ga_version_id: GA170732-V1
+  ga_id: GA170732
+  publish_date: '2022-06-23'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA170732-V2
+  ga_id: GA170732
+  publish_date: '2022-11-01'
+  value: 22000.0
+  reason: Increase in funding
+- ga_version_id: GA170732-V3
+  ga_id: GA170732
+  publish_date: '2023-01-06'
+  value: -22000.0
+  reason: Decrease in funding
+- ga_version_id: GA170732-V4
+  ga_id: GA170732
+  publish_date: '2023-02-10'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA170732-V5
+  ga_id: GA170732
+  publish_date: '2023-07-01'
+  value: null
+  reason: Change to End Date

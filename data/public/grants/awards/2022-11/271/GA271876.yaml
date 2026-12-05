@@ -1,0 +1,50 @@
+award:
+  ga_id: GA271876
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: GO5743
+  selection_process: Closed Non-Competitive
+  purpose: Local Drug Action Teams
+  approval_date: '2022-09-08'
+  publish_date: '2022-11-01'
+  start_date: '2022-10-27'
+  end_date: '2024-06-30'
+  value: 2150500.0
+  variation_value: 3667997.77
+  recipient_name: Mission Australia
+  recipient_abn: '15000002522'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5818497.77
+revisions:
+- ga_version_id: GA271876-V1
+  ga_id: GA271876
+  publish_date: '2023-07-04'
+  value: 82464.15
+  reason: Increase in funding
+- ga_version_id: GA271876-V2
+  ga_id: GA271876
+  publish_date: '2024-08-20'
+  value: 2202350.7
+  reason: Change to End Date
+- ga_version_id: GA271876-V3
+  ga_id: GA271876
+  publish_date: '2024-11-07'
+  value: 84034.66
+  reason: Increase in funding
+- ga_version_id: GA271876-V4
+  ga_id: GA271876
+  publish_date: '2025-02-28'
+  value: 45630.58
+  reason: Increase in funding
+- ga_version_id: GA271876-V5
+  ga_id: GA271876
+  publish_date: '2026-05-20'
+  value: 1253517.68
+  reason: Change to End Date

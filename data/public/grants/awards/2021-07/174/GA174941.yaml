@@ -1,0 +1,55 @@
+award:
+  ga_id: GA174941
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 86524.55
+  variation_value: 51751.729999999996
+  recipient_name: STEPS Group Australia Limited
+  recipient_abn: '77168213648'
+  recipient_suburb: CALOUNDRA
+  recipient_postcode: '4551'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 138276.28
+revisions:
+- ga_version_id: GA174941-V1
+  ga_id: GA174941
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174941-V2
+  ga_id: GA174941
+  publish_date: '2022-08-15'
+  value: 1977.11
+  reason: Increase in funding
+- ga_version_id: GA174941-V3
+  ga_id: GA174941
+  publish_date: '2022-10-19'
+  value: 32325.17
+  reason: Increase in funding
+- ga_version_id: GA174941-V4
+  ga_id: GA174941
+  publish_date: '2022-10-28'
+  value: 16162.58
+  reason: Increase in funding
+- ga_version_id: GA174941-V5
+  ga_id: GA174941
+  publish_date: '2022-12-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174941-V6
+  ga_id: GA174941
+  publish_date: '2023-07-31'
+  value: 1286.87
+  reason: Increase in funding

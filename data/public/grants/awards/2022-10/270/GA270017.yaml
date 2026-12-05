@@ -1,0 +1,48 @@
+award:
+  ga_id: GA270017
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Early Career Researcher Award
+  sub_program: Accurate Fault Location Methods for Complex Power Networks
+  category: Humanities, Arts and Social Sciences (HASS) Research
+  go_id: GO5056
+  selection_process: Targeted or Restricted Competitive
+  purpose: "This project aims to devise novel algorithms to tackle one of the longstanding
+    and challenging problems in power networks; finding the fault location in power
+    lines. Recent bushfire preventive technologies that have been installed in power
+    networks make the fault location process extremely challenging and time-consuming,
+    leaving communities without power for many hours in extreme heatwave conditions.
+    \nThe intended outcomes of the project are innovative algorithms that are able
+    to pinpoint the fault location more accurately in complex networks, with many
+    fewer measurement devices than conventional methods. This is expected to provide
+    significant benefits for public safety and power supply reliability."
+  approval_date: '2022-10-14'
+  publish_date: '2022-10-19'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 410154.0
+  variation_value: null
+  recipient_name: Monash University
+  recipient_abn: '12377614012'
+  recipient_suburb: CLAYTON
+  recipient_postcode: '3800'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3800
+  total_value: null
+revisions:
+- ga_version_id: GA270017-V1
+  ga_id: GA270017
+  publish_date: '2024-05-29'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA270017-V2
+  ga_id: GA270017
+  publish_date: '2024-09-24'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA270017-V3
+  ga_id: GA270017
+  publish_date: '2026-06-23'
+  value: null
+  reason: Variation to Grant

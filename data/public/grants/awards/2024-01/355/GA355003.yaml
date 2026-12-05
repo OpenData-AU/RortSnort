@@ -1,0 +1,31 @@
+award:
+  ga_id: GA355003
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO6324
+  selection_process: Targeted or Restricted Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia.
+  approval_date: '2023-11-15'
+  publish_date: '2024-01-30'
+  start_date: '2024-01-30'
+  end_date: '2028-06-30'
+  value: 1188000.0
+  variation_value: -528000.0
+  recipient_name: University of South Australia
+  recipient_abn: '37191313308'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 660000.0
+revisions:
+- ga_version_id: GA355003-V1
+  ga_id: GA355003
+  publish_date: '2026-04-14'
+  value: -528000.0
+  reason: Decrease in funding

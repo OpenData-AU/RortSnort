@@ -1,0 +1,43 @@
+award:
+  ga_id: GA1231
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2017-11-02'
+  publish_date: '2018-02-02'
+  start_date: '2018-01-01'
+  end_date: '2019-07-01'
+  value: 7840.49
+  variation_value: 983.53
+  recipient_name: Darebin Community Health Services
+  recipient_abn: '31905329561'
+  recipient_suburb: EAST RESERVOIR
+  recipient_postcode: '3073'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8824.02
+revisions:
+- ga_version_id: GA1231-V1
+  ga_id: GA1231
+  publish_date: '2018-03-06'
+  value: 784.05
+  reason: GST
+- ga_version_id: GA1231-V2
+  ga_id: GA1231
+  publish_date: '2018-04-19'
+  value: 112.12
+  reason: Funding Increase
+- ga_version_id: GA1231-V3
+  ga_id: GA1231
+  publish_date: '2020-08-26'
+  value: 87.36
+  reason: Change to End Date

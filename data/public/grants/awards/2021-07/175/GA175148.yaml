@@ -1,0 +1,36 @@
+award:
+  ga_id: GA175148
+  uuid: null
+  agency: Department of Social Services
+  program: Budget Based Funded (BBF)
+  sub_program: Budget Based Funded
+  category: Community Development
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The BBF program provides a contribution to the operational costs of 29
+    child care and
+  approval_date: '2021-02-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 23513.82
+  variation_value: 1346.27
+  recipient_name: Catholic Church Endowment Society Incorporated
+  recipient_abn: '29608297012'
+  recipient_suburb: ADELAIDE
+  recipient_postcode: '5000'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 24860.09
+revisions:
+- ga_version_id: GA175148-V1
+  ga_id: GA175148
+  publish_date: '2021-12-16'
+  value: 282.17
+  reason: Increase in funding
+- ga_version_id: GA175148-V2
+  ga_id: GA175148
+  publish_date: '2023-02-10'
+  value: 1064.1
+  reason: Increase in funding

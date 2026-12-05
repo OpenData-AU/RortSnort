@@ -1,0 +1,41 @@
+award:
+  ga_id: GA7435
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-03-01'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 50339.85
+  variation_value: 106314.47
+  recipient_name: Uniting (Victoria and Tasmania) Limited
+  recipient_abn: '81098317125'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 156654.32
+revisions:
+- ga_version_id: GA7435-V1
+  ga_id: GA7435
+  publish_date: '2019-03-19'
+  value: 53715.34
+  reason: Increase in funding
+- ga_version_id: GA7435-V2
+  ga_id: GA7435
+  publish_date: '2019-03-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA7435-V3
+  ga_id: GA7435
+  publish_date: '2020-08-26'
+  value: 52599.13
+  reason: Change to End Date

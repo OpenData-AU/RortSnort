@@ -1,0 +1,39 @@
+award:
+  ga_id: GA206539
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Regional Connectivity Program
+  sub_program: The Regional Connectivity Program (RCP) is a competitive grant opportunity
+    to expand the economic, social and public safety benefits of improved digital
+    connectivity to regional, rural and remote Australian communities.
+  category: Broadcasting and Telecommunications
+  go_id: GO4167
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Grantee has been awarded this Grant under the Program to upgrade existing
+    local telecommunications infrastructure to Fibre to the Premise technology.
+  approval_date: '2021-05-12'
+  publish_date: '2021-12-21'
+  start_date: '2021-12-01'
+  end_date: '2030-07-31'
+  value: 34318667.35
+  variation_value: 4614271.2
+  recipient_name: NBN Co Limited
+  recipient_abn: '86136533741'
+  recipient_suburb: Docklands
+  recipient_postcode: '3008'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 38932938.550000004
+revisions:
+- ga_version_id: GA206539-V1
+  ga_id: GA206539
+  publish_date: '2022-04-06'
+  value: 4614271.2
+  reason: Increased value, update grant recipient location
+- ga_version_id: GA206539-V2
+  ga_id: GA206539
+  publish_date: '2023-07-07'
+  value: null
+  reason: Extend project end date

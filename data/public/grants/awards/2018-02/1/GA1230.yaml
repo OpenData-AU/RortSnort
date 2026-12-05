@@ -1,0 +1,38 @@
+award:
+  ga_id: GA1230
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2016-05-26'
+  publish_date: '2018-02-02'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 31111.42
+  variation_value: 3908.86
+  recipient_name: Njernda Aboriginal Corporation
+  recipient_abn: '17334858388'
+  recipient_suburb: ECHUCA
+  recipient_postcode: '3564'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 35020.28
+revisions:
+- ga_version_id: GA1230-V1
+  ga_id: GA1230
+  publish_date: '2018-03-06'
+  value: 3556.03
+  reason: GST and Funding increase
+- ga_version_id: GA1230-V2
+  ga_id: GA1230
+  publish_date: '2020-08-26'
+  value: 352.83
+  reason: Increase in funding

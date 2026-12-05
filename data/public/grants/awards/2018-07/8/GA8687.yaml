@@ -1,0 +1,32 @@
+award:
+  ga_id: GA8687
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Primary Health Collaboration and Complex Conditions
+  sub_program: Primary Health Collaboration and Complex Conditions
+  category: Public Health Services
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Activity aims to help people living with chronic and complex conditions
+    maintain good health and quality of life by supporting primary health care organisations
+    and health care providers to improve care and collaboration.
+  approval_date: '2018-01-01'
+  publish_date: '2018-07-04'
+  start_date: '2018-01-01'
+  end_date: '2019-12-31'
+  value: 136484.0
+  variation_value: 195000.0
+  recipient_name: Tourette Syndrome Association of Australia Inc
+  recipient_abn: '76104434459'
+  recipient_suburb: RANDWICK
+  recipient_postcode: '2576'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 331484.0
+revisions:
+- ga_version_id: GA8687-V1
+  ga_id: GA8687
+  publish_date: '2020-08-26'
+  value: 195000.0
+  reason: Change to End Date

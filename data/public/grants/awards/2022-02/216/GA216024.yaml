@@ -1,0 +1,55 @@
+award:
+  ga_id: GA216024
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2022-02-01'
+  start_date: '2022-01-24'
+  end_date: '2022-12-31'
+  value: 2449815.42
+  variation_value: 1968954.5
+  recipient_name: OC Connections Limited
+  recipient_abn: '91480733899'
+  recipient_suburb: OAKLEIGH
+  recipient_postcode: '3166'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4418769.92
+revisions:
+- ga_version_id: GA216024-V1
+  ga_id: GA216024
+  publish_date: '2022-08-22'
+  value: 27872.36
+  reason: Increase in funding
+- ga_version_id: GA216024-V2
+  ga_id: GA216024
+  publish_date: '2022-11-01'
+  value: 2017562.14
+  reason: Increase in funding
+- ga_version_id: GA216024-V3
+  ga_id: GA216024
+  publish_date: '2022-11-21'
+  value: -1934.28
+  reason: Decrease in funding
+- ga_version_id: GA216024-V4
+  ga_id: GA216024
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA216024-V5
+  ga_id: GA216024
+  publish_date: '2023-07-04'
+  value: -112346.74
+  reason: Decrease in funding
+- ga_version_id: GA216024-V6
+  ga_id: GA216024
+  publish_date: '2023-07-31'
+  value: 37801.02
+  reason: Increase in funding

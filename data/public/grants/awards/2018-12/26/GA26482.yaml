@@ -1,0 +1,75 @@
+award:
+  ga_id: GA26482
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Postal Concessions for the Blind
+  sub_program: Postal Concessions for the Blind
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Postal Concessions for the Blind
+  approval_date: '2017-08-02'
+  publish_date: '2018-12-03'
+  start_date: '2018-07-01'
+  end_date: '2021-06-30'
+  value: 3973200.0
+  variation_value: -2072851.06
+  recipient_name: Australian Postal Corporation
+  recipient_abn: '28864970579'
+  recipient_suburb: RICHMOND
+  recipient_postcode: '3121'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1900348.94
+revisions:
+- ga_version_id: GA26482-V1
+  ga_id: GA26482
+  publish_date: '2019-07-01'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA26482-V10
+  ga_id: GA26482
+  publish_date: '2025-07-08'
+  value: -324946.78
+  reason: Decrease in funding
+- ga_version_id: GA26482-V2
+  ga_id: GA26482
+  publish_date: '2020-07-22'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA26482-V3
+  ga_id: GA26482
+  publish_date: '2021-04-01'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA26482-V4
+  ga_id: GA26482
+  publish_date: '2021-06-11'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA26482-V5
+  ga_id: GA26482
+  publish_date: '2023-02-23'
+  value: 25656.4
+  reason: Increase in funding
+- ga_version_id: GA26482-V6
+  ga_id: GA26482
+  publish_date: '2023-10-17'
+  value: 38558.82
+  reason: Increase in funding
+- ga_version_id: GA26482-V7
+  ga_id: GA26482
+  publish_date: '2023-11-06'
+  value: -38558.82
+  reason: Decrease in funding
+- ga_version_id: GA26482-V8
+  ga_id: GA26482
+  publish_date: '2024-02-09'
+  value: -1972446.49
+  reason: Decrease in funding
+- ga_version_id: GA26482-V9
+  ga_id: GA26482
+  publish_date: '2024-08-19'
+  value: 198885.81
+  reason: Change to End Date

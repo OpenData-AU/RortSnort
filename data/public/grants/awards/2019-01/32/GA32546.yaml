@@ -1,0 +1,33 @@
+award:
+  ga_id: GA32546
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-12-07'
+  publish_date: '2019-01-18'
+  start_date: '2019-01-01'
+  end_date: '2019-06-30'
+  value: 81719.0
+  variation_value: 1225.79
+  recipient_name: Baw Baw Shire Council
+  recipient_abn: '47274526683'
+  recipient_suburb: WARRAGUL
+  recipient_postcode: '3820'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 82944.79
+revisions:
+- ga_version_id: GA32546-V1
+  ga_id: GA32546
+  publish_date: '2019-03-29'
+  value: 1225.79
+  reason: Increase in funding

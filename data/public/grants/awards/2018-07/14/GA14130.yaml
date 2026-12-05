@@ -1,0 +1,43 @@
+award:
+  ga_id: GA14130
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Group Homes
+  sub_program: Group Homes
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Group homes generally provide combined accommodation and community-based
+    residential support to people in a residential setting. Usually no more than 6
+    service users are located in any one house. Group homes are generally staffed
+    24 hours a day.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 140338.02
+  variation_value: 291289.11
+  recipient_name: Open Minds Australia Limited
+  recipient_abn: '19009687030'
+  recipient_suburb: WOOLLOONGABBA
+  recipient_postcode: '4102'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 431627.13
+revisions:
+- ga_version_id: GA14130-V1
+  ga_id: GA14130
+  publish_date: '2019-03-19'
+  value: 143846.47
+  reason: Increase in funding
+- ga_version_id: GA14130-V2
+  ga_id: GA14130
+  publish_date: '2019-04-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA14130-V3
+  ga_id: GA14130
+  publish_date: '2020-08-26'
+  value: 147442.64
+  reason: Change to End Date

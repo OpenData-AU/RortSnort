@@ -1,0 +1,35 @@
+award:
+  ga_id: GA45084
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other special needs
+  sub_program: Dementia and Aged Care Services Fund (DACS)
+  category: Dementia
+  go_id: GO4743
+  selection_process: One-off/Ad hoc
+  purpose: Dementia and Aged Care Services Fund (DACS)
+  approval_date: '2019-01-25'
+  publish_date: '2019-06-11'
+  start_date: '2019-06-07'
+  end_date: '2020-12-31'
+  value: 550000.0
+  variation_value: null
+  recipient_name: Helping Hand Aged Care Incorporated
+  recipient_abn: '19636743675'
+  recipient_suburb: NORTH ADELAIDE
+  recipient_postcode: '5006'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA45084-V1
+  ga_id: GA45084
+  publish_date: '2020-01-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA45084-V2
+  ga_id: GA45084
+  publish_date: '2022-08-15'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA259448
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AGPTP - ACRRM College-led Training Prog
+  sub_program: Australian General Practice Training Program (AGPTP) - Australian College
+    of Rural and Remote Medicine (ACRRM) College-led Training Programs
+  category: Public Health Services
+  go_id: GO5280
+  selection_process: Targeted or Restricted Competitive
+  purpose: A postgraduate vocational training program for registrars wanting to pursue
+    a career in General Practice in Australia.
+  approval_date: '2022-06-16'
+  publish_date: '2022-08-04'
+  start_date: '2022-07-19'
+  end_date: '2025-12-31'
+  value: 122753640.9
+  variation_value: 10508124.620000001
+  recipient_name: Australian College of Rural and Remote Medicine
+  recipient_abn: '12078081848'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 133261765.52000001
+revisions:
+- ga_version_id: GA259448-V1
+  ga_id: GA259448
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA259448-V2
+  ga_id: GA259448
+  publish_date: '2023-03-28'
+  value: 7700000.0
+  reason: Increase in funding
+- ga_version_id: GA259448-V3
+  ga_id: GA259448
+  publish_date: '2025-06-05'
+  value: 2808124.62
+  reason: Increase in funding

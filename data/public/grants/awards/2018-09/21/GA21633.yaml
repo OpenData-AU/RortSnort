@@ -1,0 +1,32 @@
+award:
+  ga_id: GA21633
+  uuid: null
+  agency: Department of Industry, Science and Resources
+  program: Entrepreneurs' Programme – Innovation Connections
+  sub_program: Innovation Connections
+  category: Industry Innovation
+  go_id: null
+  selection_process: Demand Driven
+  purpose: Innovation Connections promotes collaboration between small and medium
+    sized Australian businesses and the research sector to develop new ideas with
+    commercial potential.
+  approval_date: '2018-08-23'
+  publish_date: '2018-09-12'
+  start_date: '2018-09-11'
+  end_date: '2019-04-14'
+  value: 41797.8
+  variation_value: 3799.8
+  recipient_name: VICTORIA UNIVERSITY
+  recipient_abn: '83776954731'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '8001'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: QLD 4556
+  total_value: 45597.600000000006
+revisions:
+- ga_version_id: GA21633-V1
+  ga_id: GA21633
+  publish_date: '2019-01-24'
+  value: 3799.8
+  reason: Amend value to exclude GST

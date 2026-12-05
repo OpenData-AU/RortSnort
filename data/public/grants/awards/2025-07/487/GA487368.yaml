@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487368
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 3994689.45
+  variation_value: 144777.7
+  recipient_name: Life Without Barriers
+  recipient_abn: '15101252171'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4139467.1500000004
+revisions:
+- ga_version_id: GA487368-V1
+  ga_id: GA487368
+  publish_date: '2026-02-04'
+  value: 87573.67
+  reason: Increase in funding
+- ga_version_id: GA487368-V2
+  ga_id: GA487368
+  publish_date: '2026-11-27'
+  value: 57204.03
+  reason: Increase in funding

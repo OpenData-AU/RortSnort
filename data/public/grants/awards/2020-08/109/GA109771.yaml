@@ -1,0 +1,45 @@
+award:
+  ga_id: GA109771
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 1151840.0
+  variation_value: 656920.0
+  recipient_name: Villa Maria Catholic Homes Limited
+  recipient_abn: '32004364103'
+  recipient_suburb: EAST MELBOURNE
+  recipient_postcode: '3002'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1808760.0
+revisions:
+- ga_version_id: GA109771-V1
+  ga_id: GA109771
+  publish_date: '2021-02-26'
+  value: 629600.0
+  reason: Increase in funding
+- ga_version_id: GA109771-V2
+  ga_id: GA109771
+  publish_date: '2021-03-05'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA109771-V3
+  ga_id: GA109771
+  publish_date: '2021-03-26'
+  value: 27320.0
+  reason: Increase in funding
+- ga_version_id: GA109771-V4
+  ga_id: GA109771
+  publish_date: '2021-04-07'
+  value: null
+  reason: Change to End Date

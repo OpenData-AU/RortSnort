@@ -1,0 +1,43 @@
+award:
+  ga_id: GA14879
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meals
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 353668.79
+  variation_value: -265251.58
+  recipient_name: Senior Citizens' Centre of Meals On Wheels (Albany) Inc.
+  recipient_abn: '23136484787'
+  recipient_suburb: ALBANY
+  recipient_postcode: '6330'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 88417.20999999996
+revisions:
+- ga_version_id: GA14879-V1
+  ga_id: GA14879
+  publish_date: '2018-11-21'
+  value: 23970.67
+  reason: Increase in funding
+- ga_version_id: GA14879-V2
+  ga_id: GA14879
+  publish_date: '2018-12-06'
+  value: -289222.25
+  reason: Decrease in funding
+- ga_version_id: GA14879-V3
+  ga_id: GA14879
+  publish_date: '2018-12-18'
+  value: null
+  reason: Change to End Date

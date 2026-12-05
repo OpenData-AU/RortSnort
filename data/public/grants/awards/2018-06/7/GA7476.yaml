@@ -1,0 +1,37 @@
+award:
+  ga_id: GA7476
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite - CoS
+  sub_program: Flexible Respite - CoS
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Flexible respite is services that offer any combination of own home, community
+    based, recreation activities and overnight centre-based respite. Flexible respite
+    may include sub-contracting only when the funding dollars come from respite resources.
+  approval_date: '2018-02-09'
+  publish_date: '2018-06-22'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 23071.68
+  variation_value: 27338.010000000002
+  recipient_name: Life Without Barriers
+  recipient_abn: '15101252171'
+  recipient_suburb: NEWCASTLE
+  recipient_postcode: '2300'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 50409.69
+revisions:
+- ga_version_id: GA7476-V1
+  ga_id: GA7476
+  publish_date: '2019-01-18'
+  value: 18727.23
+  reason: Increase in funding
+- ga_version_id: GA7476-V2
+  ga_id: GA7476
+  publish_date: '2020-08-26'
+  value: 8610.78
+  reason: Change to End Date

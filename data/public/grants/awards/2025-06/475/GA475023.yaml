@@ -1,0 +1,31 @@
+award:
+  ga_id: GA475023
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-14'
+  publish_date: '2025-06-04'
+  start_date: '2025-05-30'
+  end_date: '2026-11-30'
+  value: 193011.07
+  variation_value: 190988.93
+  recipient_name: Oasis Early Learning
+  recipient_abn: '80672308673'
+  recipient_suburb: Palm Beach
+  recipient_postcode: '2108'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 384000.0
+revisions:
+- ga_version_id: GA475023-V1
+  ga_id: GA475023
+  publish_date: '2026-02-02'
+  value: 190988.93
+  reason: Updates to Maximum Cap values

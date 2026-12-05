@@ -1,0 +1,30 @@
+award:
+  ga_id: GA200332
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Alcohol and Other Drug Treatment Services
+  sub_program: Drug and Alcohol
+  category: Public Health Services
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: Local Drug Action Teams
+  approval_date: '2021-10-13'
+  publish_date: '2021-11-04'
+  start_date: '2021-11-03'
+  end_date: '2022-06-30'
+  value: 1320000.0
+  variation_value: null
+  recipient_name: Lives Lived Well Limited
+  recipient_abn: '96154079633'
+  recipient_suburb: SPRING HILL
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA200332-V1
+  ga_id: GA200332
+  publish_date: '2022-07-08'
+  value: null
+  reason: Change to End Date

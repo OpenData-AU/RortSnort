@@ -1,0 +1,45 @@
+award:
+  ga_id: GA121450
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 2640.0
+  variation_value: 2160.0
+  recipient_name: Milang and District Community Association Incorporated
+  recipient_abn: '69623040557'
+  recipient_suburb: MILANG
+  recipient_postcode: '5256'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4800.0
+revisions:
+- ga_version_id: GA121450-V1
+  ga_id: GA121450
+  publish_date: '2021-02-11'
+  value: 1320.0
+  reason: Increase in funding
+- ga_version_id: GA121450-V2
+  ga_id: GA121450
+  publish_date: '2021-03-04'
+  value: -1320.0
+  reason: Decrease in funding
+- ga_version_id: GA121450-V3
+  ga_id: GA121450
+  publish_date: '2021-03-26'
+  value: 2160.0
+  reason: Increase in funding
+- ga_version_id: GA121450-V4
+  ga_id: GA121450
+  publish_date: '2021-04-13'
+  value: null
+  reason: Change to End Date

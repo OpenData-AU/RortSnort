@@ -1,0 +1,45 @@
+award:
+  ga_id: GA162304
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Fetal Alcohol Spectrum Disorder
+  sub_program: Fetal Alcohol Spectrum Disorder
+  category: Addiction and Substance Abuse
+  go_id: GO6430
+  selection_process: Closed Non-Competitive
+  purpose: Fetal Alcohol Spectrum Disorder
+  approval_date: '2020-12-01'
+  publish_date: '2021-04-29'
+  start_date: '2021-04-28'
+  end_date: '2024-06-30'
+  value: 1980000.0
+  variation_value: 3845978.25
+  recipient_name: NOFASD Australia Incorporated
+  recipient_abn: '93833563942'
+  recipient_suburb: MIDLAND
+  recipient_postcode: '6056'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5825978.25
+revisions:
+- ga_version_id: GA162304-V1
+  ga_id: GA162304
+  publish_date: '2023-07-31'
+  value: 37963.05
+  reason: Increase in funding
+- ga_version_id: GA162304-V2
+  ga_id: GA162304
+  publish_date: '2023-12-04'
+  value: 1597200.0
+  reason: Change to End Date
+- ga_version_id: GA162304-V3
+  ga_id: GA162304
+  publish_date: '2025-06-26'
+  value: 1092300.0
+  reason: Change to End Date
+- ga_version_id: GA162304-V4
+  ga_id: GA162304
+  publish_date: '2026-06-03'
+  value: 1118515.2
+  reason: Change to End Date

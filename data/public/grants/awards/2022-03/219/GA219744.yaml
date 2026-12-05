@@ -1,0 +1,31 @@
+award:
+  ga_id: GA219744
+  uuid: null
+  agency: Department of Agriculture, Fisheries and Forestry
+  program: Surveillance Implementation - Plant
+  sub_program: Surveillance Implementation - Plant
+  category: Farming
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: This initiative aims to strengthen Australia's ability to prevent, prepare,
+    detect and respond to emergency and emerging priority pests and diseases.
+  approval_date: '2022-02-10'
+  publish_date: '2022-03-07'
+  start_date: '2022-03-04'
+  end_date: '2024-06-30'
+  value: 990000.0
+  variation_value: -660000.0
+  recipient_name: Plant Health Australia Limited
+  recipient_abn: '97092607997'
+  recipient_suburb: DEAKIN
+  recipient_postcode: '2600'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 330000.0
+revisions:
+- ga_version_id: GA219744-V1
+  ga_id: GA219744
+  publish_date: '2022-08-31'
+  value: -660000.0
+  reason: Decrease in funding

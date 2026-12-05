@@ -1,0 +1,37 @@
+award:
+  ga_id: GA5454
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-20'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 133632.27
+  variation_value: 82468.16
+  recipient_name: Araluen Centre
+  recipient_abn: '45056676558'
+  recipient_suburb: LOWER PLENTY
+  recipient_postcode: '3093'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 216100.43
+revisions:
+- ga_version_id: GA5454-V1
+  ga_id: GA5454
+  publish_date: '2019-02-26'
+  value: 110115.62
+  reason: Increase in funding
+- ga_version_id: GA5454-V2
+  ga_id: GA5454
+  publish_date: '2020-08-26'
+  value: -27647.46
+  reason: Decrease in funding

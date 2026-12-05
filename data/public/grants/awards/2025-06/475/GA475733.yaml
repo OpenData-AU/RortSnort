@@ -1,0 +1,31 @@
+award:
+  ga_id: GA475733
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-30'
+  publish_date: '2025-06-06'
+  start_date: '2025-06-04'
+  end_date: '2026-11-30'
+  value: 258000.0
+  variation_value: 47000.0
+  recipient_name: Brighton Kids Childcare
+  recipient_abn: '11664086453'
+  recipient_suburb: Brighton East
+  recipient_postcode: '3187'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 305000.0
+revisions:
+- ga_version_id: GA475733-V1
+  ga_id: GA475733
+  publish_date: '2026-09-01'
+  value: 47000.0
+  reason: Updates to Maximum Cap values

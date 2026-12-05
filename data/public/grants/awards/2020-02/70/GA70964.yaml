@@ -1,0 +1,36 @@
+award:
+  ga_id: GA70964
+  uuid: null
+  agency: Department of Social Services
+  program: Jobs and Market Grants
+  sub_program: Jobs and Market Fund
+  category: Services for People with Disabilities
+  go_id: GO1953
+  selection_process: Open Competitive
+  purpose: The Jobs and Market Fund will grow the NDIS market and workforce in capacity
+    (including number and geographic spread) and capability.
+  approval_date: '2019-09-27'
+  publish_date: '2020-02-12'
+  start_date: '2020-02-11'
+  end_date: '2021-06-30'
+  value: 999503.0
+  variation_value: null
+  recipient_name: Australian Federation of Disability Organisations (AFDO) Ltd
+  recipient_abn: '25105510898'
+  recipient_suburb: NORTH MELBOURNE
+  recipient_postcode: '3051'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA70964-V1
+  ga_id: GA70964
+  publish_date: '2020-12-22'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA70964-V2
+  ga_id: GA70964
+  publish_date: '2021-09-02'
+  value: null
+  reason: Decrease in funding

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA78776
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Meals on Wheels
+  sub_program: COVID-19 Aged Care Meals on Wheels
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Emergency Food Services
+  approval_date: '2020-04-08'
+  publish_date: '2020-05-19'
+  start_date: '2020-05-12'
+  end_date: '2021-06-30'
+  value: 322621.73
+  variation_value: null
+  recipient_name: Fairfield Food Services Incorporated
+  recipient_abn: '92889532535'
+  recipient_suburb: FAIRFIELD
+  recipient_postcode: '2165'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA78776-V1
+  ga_id: GA78776
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date

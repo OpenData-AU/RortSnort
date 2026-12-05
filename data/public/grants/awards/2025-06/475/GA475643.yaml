@@ -1,0 +1,31 @@
+award:
+  ga_id: GA475643
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2025-05-30'
+  publish_date: '2025-06-06'
+  start_date: '2025-06-04'
+  end_date: '2026-11-30'
+  value: 286715.52
+  variation_value: 78808.69
+  recipient_name: Canning Bridge Early Learning Centre
+  recipient_abn: '78700925840'
+  recipient_suburb: Como
+  recipient_postcode: '6152'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 365524.21
+revisions:
+- ga_version_id: GA475643-V1
+  ga_id: GA475643
+  publish_date: '2026-02-23'
+  value: 78808.69
+  reason: Updates to Maximum Cap values

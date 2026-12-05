@@ -1,0 +1,37 @@
+award:
+  ga_id: GA372
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual Support Packages - Service Provider
+  sub_program: Individual Support Packages - Service Provider
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: 'Service provider (service provision and fund holder): Under this model,
+    the CoS Grant Recipient is responsible for providing services in addition to holding
+    and managing the ISP funding on behalf of a client (and their carer/advocate/nominee).'
+  approval_date: '2017-12-06'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 415114.72
+  variation_value: 696774.8
+  recipient_name: Valmar Support Services Limited
+  recipient_abn: '38060125340'
+  recipient_suburb: TUMUT
+  recipient_postcode: '2720'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1111889.52
+revisions:
+- ga_version_id: GA372-V1
+  ga_id: GA372
+  publish_date: '2018-03-02'
+  value: 49121.91
+  reason: GST
+- ga_version_id: GA372-V2
+  ga_id: GA372
+  publish_date: '2020-08-26'
+  value: 647652.89
+  reason: Change to End Date

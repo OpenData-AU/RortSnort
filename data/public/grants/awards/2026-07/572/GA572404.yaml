@@ -1,0 +1,32 @@
+award:
+  ga_id: GA572404
+  uuid: null
+  agency: Department of Social Services
+  program: FWC - Emergency Relief
+  sub_program: Emergency Relief
+  category: Social Inclusion
+  go_id: GO1430
+  selection_process: One-off/Ad hoc
+  purpose: The Emergency Relief program provides immediate financial or material aid
+    to eligible people in financial stress or hardship and who have limited means
+    or resources to help them alleviate their financial crisis.
+  approval_date: '2026-02-05'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-09-30'
+  value: 923798.7
+  variation_value: 26790.18
+  recipient_name: Victorian Aboriginal Child and Community Agency Co-operative Limited
+  recipient_abn: '44665455609'
+  recipient_suburb: PRESTON
+  recipient_postcode: '3072'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 950588.88
+revisions:
+- ga_version_id: GA572404-V1
+  ga_id: GA572404
+  publish_date: '2026-09-24'
+  value: 26790.18
+  reason: Increase in funding

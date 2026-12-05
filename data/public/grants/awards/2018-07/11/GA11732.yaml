@@ -1,0 +1,48 @@
+award:
+  ga_id: GA11732
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Centre Based Respite
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-23'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 827871.52
+  variation_value: 925483.53
+  recipient_name: South Eastern Sydney Local Health District
+  recipient_abn: '70442041439'
+  recipient_suburb: CARINGBAH
+  recipient_postcode: '2229'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1753355.05
+revisions:
+- ga_version_id: GA11732-V1
+  ga_id: GA11732
+  publish_date: '2019-03-19'
+  value: 12418.08
+  reason: Increase in funding
+- ga_version_id: GA11732-V2
+  ga_id: GA11732
+  publish_date: '2020-08-26'
+  value: 879347.85
+  reason: Change to End Date
+- ga_version_id: GA11732-V3
+  ga_id: GA11732
+  publish_date: '2021-10-12'
+  value: 33717.6
+  reason: Increase in funding
+- ga_version_id: GA11732-V4
+  ga_id: GA11732
+  publish_date: '2021-12-22'
+  value: null
+  reason: Decrease in funding

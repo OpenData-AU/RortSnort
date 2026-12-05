@@ -1,0 +1,41 @@
+award:
+  ga_id: GA6119
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-03-01'
+  publish_date: '2018-05-07'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 72324.93
+  variation_value: 64239.31999999999
+  recipient_name: St John of God Outreach Services
+  recipient_abn: '36064831965'
+  recipient_suburb: GREENSBOROUGH
+  recipient_postcode: '3088'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 136564.25
+revisions:
+- ga_version_id: GA6119-V1
+  ga_id: GA6119
+  publish_date: '2019-03-19'
+  value: 59596.24
+  reason: Increase in funding
+- ga_version_id: GA6119-V2
+  ga_id: GA6119
+  publish_date: '2019-03-29'
+  value: -18450.47
+  reason: Decrease in funding
+- ga_version_id: GA6119-V3
+  ga_id: GA6119
+  publish_date: '2020-08-26'
+  value: 23093.55
+  reason: Change to End Date

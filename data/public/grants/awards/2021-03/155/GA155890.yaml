@@ -1,0 +1,30 @@
+award:
+  ga_id: GA155890
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Add Allied Health for Aged Care COVID-19
+  sub_program: Access to Allied Health for Aged Care COVID-19
+  category: Aged Care
+  go_id: GO4598
+  selection_process: Closed Non-Competitive
+  purpose: Access to Allied Health for Aged Care COVID-19
+  approval_date: '2020-12-21'
+  publish_date: '2021-03-15'
+  start_date: '2021-03-12'
+  end_date: '2021-12-31'
+  value: 92787.75
+  variation_value: null
+  recipient_name: Primary Health Tasmania Limited
+  recipient_abn: '47082572629'
+  recipient_suburb: HOBART
+  recipient_postcode: '7000'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA155890-V1
+  ga_id: GA155890
+  publish_date: '2022-04-21'
+  value: null
+  reason: Change to End Date

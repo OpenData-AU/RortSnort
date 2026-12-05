@@ -1,0 +1,35 @@
+award:
+  ga_id: GA385970
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Fetal Alcohol Spectrum Disorder
+  sub_program: Fetal Alcohol Spectrum Disorder
+  category: Addiction and Substance Abuse
+  go_id: GO6430
+  selection_process: Closed Non-Competitive
+  purpose: Fetal Alcohol Spectrum Disorder
+  approval_date: '2023-11-08'
+  publish_date: '2024-07-02'
+  start_date: '2024-07-01'
+  end_date: '2025-06-30'
+  value: 504000.0
+  variation_value: 1042419.0
+  recipient_name: Griffith University
+  recipient_abn: '78106094461'
+  recipient_suburb: SOUTHPORT
+  recipient_postcode: '4222'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1546419.0
+revisions:
+- ga_version_id: GA385970-V1
+  ga_id: GA385970
+  publish_date: '2025-06-26'
+  value: 515029.0
+  reason: Change to End Date
+- ga_version_id: GA385970-V2
+  ga_id: GA385970
+  publish_date: '2026-05-14'
+  value: 527390.0
+  reason: Change to End Date

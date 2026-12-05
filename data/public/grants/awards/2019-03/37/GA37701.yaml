@@ -1,0 +1,47 @@
+award:
+  ga_id: GA37701
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users? physical, cognitive and perceptual abilities.
+  approval_date: '2018-07-01'
+  publish_date: '2019-03-29'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 78287.92
+  variation_value: 145499.19
+  recipient_name: House With No Steps
+  recipient_abn: '31001813403'
+  recipient_suburb: BELROSE
+  recipient_postcode: '2085'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 223787.11
+revisions:
+- ga_version_id: GA37701-V1
+  ga_id: GA37701
+  publish_date: '2019-06-11'
+  value: 71851.45
+  reason: Increase in funding
+- ga_version_id: GA37701-V2
+  ga_id: GA37701
+  publish_date: '2019-06-18'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA37701-V3
+  ga_id: GA37701
+  publish_date: '2020-08-26'
+  value: 73647.74
+  reason: Increase in funding
+- ga_version_id: GA37701-V4
+  ga_id: GA37701
+  publish_date: '2020-10-27'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA277729
+  uuid: null
+  agency: Department of Social Services
+  program: National Framework for Protecting Australia's Children
+  sub_program: National Framework for Protecting Australia's Children 2009-2020
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The National Framework for Protecting Australia's Children 2009-2020 (the
+    National Framework) aims to drive change for families and children so that Australia's
+    children grow up safe and well.
+  approval_date: '2022-03-30'
+  publish_date: '2023-01-06'
+  start_date: '2023-01-01'
+  end_date: '2025-12-31'
+  value: 1320000.0
+  variation_value: 770000.0
+  recipient_name: National Association for Prevention of Child Abuse and Neglect
+  recipient_abn: '21904097344'
+  recipient_suburb: WINNELLIE
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2090000.0
+revisions:
+- ga_version_id: GA277729-V1
+  ga_id: GA277729
+  publish_date: '2024-05-20'
+  value: 220000.0
+  reason: Increase in funding
+- ga_version_id: GA277729-V2
+  ga_id: GA277729
+  publish_date: '2026-04-01'
+  value: 550000.0
+  reason: Change to End Date

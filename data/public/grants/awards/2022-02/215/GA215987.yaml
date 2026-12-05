@@ -1,0 +1,38 @@
+award:
+  ga_id: GA215987
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialist Training Program
+  sub_program: Specialist Training Program
+  category: Medical Research
+  go_id: GO5149
+  selection_process: Closed Non-Competitive
+  purpose: The Specialist Training Program provides funding to support training in
+    settings beyond traditional public teaching hospitals via partnerships between
+    States and Territories, training organizations and colleges, the private sector
+    and Commonwealth.
+  approval_date: '2021-11-10'
+  publish_date: '2022-02-01'
+  start_date: '2022-01-18'
+  end_date: '2026-02-28'
+  value: 12141535.75
+  variation_value: 2324696.13
+  recipient_name: The Royal Australasian College of Medical Administrators
+  recipient_abn: '39004688215'
+  recipient_suburb: HAWTHORN EAST
+  recipient_postcode: '3123'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 14466231.879999999
+revisions:
+- ga_version_id: GA215987-V1
+  ga_id: GA215987
+  publish_date: '2024-03-28'
+  value: -802608.46
+  reason: Decrease in funding
+- ga_version_id: GA215987-V2
+  ga_id: GA215987
+  publish_date: '2026-01-28'
+  value: 3127304.59
+  reason: Change to End Date

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA7409
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Recreation/Holiday Programs
+  sub_program: Recreation/Holiday Programs
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These aim to facilitate the integration and participation of people with
+    disability in recreation and leisure activities available in the community and
+    may enhance the capacity of mainstream organisations to provide for people with
+    disability.
+  approval_date: '2018-03-21'
+  publish_date: '2018-06-22'
+  start_date: '2018-05-01'
+  end_date: '2019-06-30'
+  value: 24517.08
+  variation_value: 26212.8
+  recipient_name: Peckys Limited
+  recipient_abn: '58002640593'
+  recipient_suburb: PLUMPTON
+  recipient_postcode: '2761'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 50729.880000000005
+revisions:
+- ga_version_id: GA7409-V1
+  ga_id: GA7409
+  publish_date: '2020-08-26'
+  value: 26212.8
+  reason: Change to End Date

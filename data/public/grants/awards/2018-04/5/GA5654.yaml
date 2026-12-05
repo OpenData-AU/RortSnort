@@ -1,0 +1,36 @@
+award:
+  ga_id: GA5654
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 78652.62
+  variation_value: 83039.98
+  recipient_name: Able Australia Services
+  recipient_abn: '83024339234'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 161692.59999999998
+revisions:
+- ga_version_id: GA5654-V1
+  ga_id: GA5654
+  publish_date: '2019-02-26'
+  value: 64810.81
+  reason: Increase in funding
+- ga_version_id: GA5654-V2
+  ga_id: GA5654
+  publish_date: '2020-08-26'
+  value: 18229.17
+  reason: Change to End Date

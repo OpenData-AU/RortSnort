@@ -1,0 +1,40 @@
+award:
+  ga_id: GA109873
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 56880.0
+  variation_value: 27480.0
+  recipient_name: S & M D'souza Pty Ltd
+  recipient_abn: null
+  recipient_suburb: MAIDSTONE
+  recipient_postcode: '3012'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 84360.0
+revisions:
+- ga_version_id: GA109873-V1
+  ga_id: GA109873
+  publish_date: '2020-09-21'
+  value: -2880.0
+  reason: Decrease in funding
+- ga_version_id: GA109873-V2
+  ga_id: GA109873
+  publish_date: '2021-02-26'
+  value: 30360.0
+  reason: Increase in funding
+- ga_version_id: GA109873-V3
+  ga_id: GA109873
+  publish_date: '2021-04-13'
+  value: null
+  reason: Change to End Date

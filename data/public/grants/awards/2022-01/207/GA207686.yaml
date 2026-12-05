@@ -1,0 +1,30 @@
+award:
+  ga_id: GA207686
+  uuid: null
+  agency: Department of Social Services
+  program: Improved Health Outcomes for People with Disability
+  sub_program: Improved Health Outcomes for People with Disability
+  category: Services for People with Disabilities
+  go_id: GO5039
+  selection_process: Closed Non-Competitive
+  purpose: Improving health outcomes of people with disability
+  approval_date: '2021-10-23'
+  publish_date: '2022-01-04'
+  start_date: '2022-01-03'
+  end_date: '2023-06-30'
+  value: 1430000.0
+  variation_value: 1760.0
+  recipient_name: Get Skilled Access Pty Ltd
+  recipient_abn: '97616400401'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3004'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1431760.0
+revisions:
+- ga_version_id: GA207686-V1
+  ga_id: GA207686
+  publish_date: '2023-02-23'
+  value: 1760.0
+  reason: Increase in funding

@@ -1,0 +1,37 @@
+award:
+  ga_id: GA265179
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: National Suicide Prevention Leadership and Support
+  sub_program: National Suicide Prevention Leadership and Support Program
+  category: Mental Health
+  go_id: GO5248
+  selection_process: Open Competitive
+  purpose: Reduce suicide and suicidal behaviour among at risk groups through the
+    provision of evidenced-based suicide prevention support models applicable on a
+    national scale.
+  approval_date: '2022-03-31'
+  publish_date: '2022-08-15'
+  start_date: '2022-08-05'
+  end_date: '2025-06-30'
+  value: 1022004.5
+  variation_value: 714961.0800000001
+  recipient_name: Mental Health First Aid International
+  recipient_abn: '57153480436'
+  recipient_suburb: MELBOURNE
+  recipient_postcode: '3000'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1736965.58
+revisions:
+- ga_version_id: GA265179-V1
+  ga_id: GA265179
+  publish_date: '2024-05-02'
+  value: 8504.78
+  reason: Increase in funding
+- ga_version_id: GA265179-V2
+  ga_id: GA265179
+  publish_date: '2025-06-05'
+  value: 706456.3
+  reason: Change to End Date

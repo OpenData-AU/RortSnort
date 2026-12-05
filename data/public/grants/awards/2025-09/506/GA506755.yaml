@@ -1,0 +1,35 @@
+award:
+  ga_id: GA506755
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: AC Viability Sppt Prog Mkt Adj Program
+  sub_program: AC Viability Sppt Prog Mkt Adj Program
+  category: Aged Care
+  go_id: GO6241
+  selection_process: Closed Non-Competitive
+  purpose: Aged Care Viability Support Programs - Market Adjustment Program
+  approval_date: '2025-09-10'
+  publish_date: '2025-09-26'
+  start_date: '2025-09-22'
+  end_date: '2026-06-30'
+  value: 3520000.0
+  variation_value: -550000.0
+  recipient_name: Jallarah Homes Incorporated
+  recipient_abn: '13238944953'
+  recipient_suburb: MENINGIE
+  recipient_postcode: '5264'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2970000.0
+revisions:
+- ga_version_id: GA506755-V1
+  ga_id: GA506755
+  publish_date: '2026-07-30'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA506755-V2
+  ga_id: GA506755
+  publish_date: '2026-11-11'
+  value: -550000.0
+  reason: Decrease in funding

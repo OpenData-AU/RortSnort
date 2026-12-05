@@ -1,0 +1,48 @@
+award:
+  ga_id: GA13720
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home Modifications
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 1974.52
+  variation_value: 302.7400000000001
+  recipient_name: Clarence Valley Council
+  recipient_abn: '85864095684'
+  recipient_suburb: MACLEAN
+  recipient_postcode: '2463'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2277.26
+revisions:
+- ga_version_id: GA13720-V1
+  ga_id: GA13720
+  publish_date: '2019-03-19'
+  value: 29.62
+  reason: Increase in funding
+- ga_version_id: GA13720-V2
+  ga_id: GA13720
+  publish_date: '2020-08-26'
+  value: 2097.3
+  reason: Change to End Date
+- ga_version_id: GA13720-V3
+  ga_id: GA13720
+  publish_date: '2020-09-09'
+  value: -1824.18
+  reason: Decrease in funding
+- ga_version_id: GA13720-V4
+  ga_id: GA13720
+  publish_date: '2020-10-29'
+  value: null
+  reason: Change to End Date

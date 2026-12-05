@@ -1,0 +1,50 @@
+award:
+  ga_id: GA204998
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-10-01'
+  publish_date: '2021-12-09'
+  start_date: '2021-12-06'
+  end_date: '2022-12-31'
+  value: 47041.04
+  variation_value: 46152.909999999996
+  recipient_name: HenderCare Pty Ltd
+  recipient_abn: '35114965285'
+  recipient_suburb: WEST PERTH
+  recipient_postcode: '6005'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 93193.95
+revisions:
+- ga_version_id: GA204998-V1
+  ga_id: GA204998
+  publish_date: '2022-02-01'
+  value: 2831.96
+  reason: Increase in funding
+- ga_version_id: GA204998-V2
+  ga_id: GA204998
+  publish_date: '2022-08-05'
+  value: 561.89
+  reason: Increase in funding
+- ga_version_id: GA204998-V3
+  ga_id: GA204998
+  publish_date: '2022-10-19'
+  value: 41736.6
+  reason: Increase in funding
+- ga_version_id: GA204998-V4
+  ga_id: GA204998
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA204998-V5
+  ga_id: GA204998
+  publish_date: '2023-07-31'
+  value: 1022.46
+  reason: Increase in funding

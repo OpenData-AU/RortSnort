@@ -1,0 +1,37 @@
+award:
+  ga_id: GA91565
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite - CoS
+  sub_program: Flexible Respite - CoS
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Flexible respite is services that offer any combination of own home, community
+    based, recreation activities and overnight centre-based respite. Flexible respite
+    may include sub-contracting only when the funding dollars come from respite resources.
+  approval_date: '2018-01-22'
+  publish_date: '2020-07-06'
+  start_date: '2020-06-26'
+  end_date: '2021-06-30'
+  value: 3307.88
+  variation_value: -2480.91
+  recipient_name: Clarence Valley Council
+  recipient_abn: '85864095684'
+  recipient_suburb: GRAFTON
+  recipient_postcode: '2460'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 826.9700000000003
+revisions:
+- ga_version_id: GA91565-V1
+  ga_id: GA91565
+  publish_date: '2020-09-09'
+  value: -2480.91
+  reason: Decrease in funding
+- ga_version_id: GA91565-V2
+  ga_id: GA91565
+  publish_date: '2020-10-21'
+  value: null
+  reason: Change to End Date

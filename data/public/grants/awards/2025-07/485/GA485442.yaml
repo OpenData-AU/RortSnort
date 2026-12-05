@@ -1,0 +1,37 @@
+award:
+  ga_id: GA485442
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Meal delivery
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 599617.26
+  variation_value: 21731.660000000003
+  recipient_name: Cootamundra Meals on Wheels Service Inc
+  recipient_abn: '22170198614'
+  recipient_suburb: COOTAMUNDRA
+  recipient_postcode: '2590'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 621348.92
+revisions:
+- ga_version_id: GA485442-V1
+  ga_id: GA485442
+  publish_date: '2026-01-29'
+  value: 13145.12
+  reason: Increase in funding
+- ga_version_id: GA485442-V2
+  ga_id: GA485442
+  publish_date: '2026-11-27'
+  value: 8586.54
+  reason: Increase in funding

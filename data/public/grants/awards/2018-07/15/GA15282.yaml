@@ -1,0 +1,38 @@
+award:
+  ga_id: GA15282
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 432307.88
+  variation_value: 465673.02999999997
+  recipient_name: Northern Sydney Local Health District
+  recipient_abn: '63834171987'
+  recipient_suburb: ST LEONARDS
+  recipient_postcode: '2060'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 897980.9099999999
+revisions:
+- ga_version_id: GA15282-V1
+  ga_id: GA15282
+  publish_date: '2019-02-26'
+  value: 6484.62
+  reason: Increase in funding
+- ga_version_id: GA15282-V2
+  ga_id: GA15282
+  publish_date: '2020-08-26'
+  value: 459188.41
+  reason: Change to End Date

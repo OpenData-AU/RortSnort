@@ -1,0 +1,40 @@
+award:
+  ga_id: GA80224
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Industry Support
+  sub_program: COVID-19 Aged Care Industry Support
+  category: Aged Care
+  go_id: GO3877
+  selection_process: One-off/Ad hoc
+  purpose: COVID-19 Aged Care Industry Support
+  approval_date: '2020-05-08'
+  publish_date: '2020-06-02'
+  start_date: '2020-05-29'
+  end_date: '2021-06-30'
+  value: 1676136.0
+  variation_value: 410782.35
+  recipient_name: Community Vision Australia Limited
+  recipient_abn: '75390895907'
+  recipient_suburb: JOONDALUP
+  recipient_postcode: '6027'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2086918.35
+revisions:
+- ga_version_id: GA80224-V1
+  ga_id: GA80224
+  publish_date: '2020-10-21'
+  value: 146782.35
+  reason: Increase in funding
+- ga_version_id: GA80224-V2
+  ga_id: GA80224
+  publish_date: '2021-06-25'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA80224-V3
+  ga_id: GA80224
+  publish_date: '2022-04-11'
+  value: 264000.0
+  reason: Increase in funding

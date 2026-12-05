@@ -1,0 +1,30 @@
+award:
+  ga_id: GA572931
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO8150
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2026-03-23'
+  publish_date: '2026-07-09'
+  start_date: '2026-07-01'
+  end_date: '2030-06-30'
+  value: 12762393.64
+  variation_value: 561584.02
+  recipient_name: New Haven Farm Home Limited
+  recipient_abn: '24001329871'
+  recipient_suburb: FREEMANS REACH
+  recipient_postcode: '2756'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 13323977.66
+revisions:
+- ga_version_id: GA572931-V1
+  ga_id: GA572931
+  publish_date: '2026-09-30'
+  value: 561584.02
+  reason: Increase in funding

@@ -1,0 +1,30 @@
+award:
+  ga_id: GA387054
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Chronic Disease Programs
+  sub_program: Chronic Disease Programs
+  category: Indigenous Health
+  go_id: GO6747
+  selection_process: Closed Non-Competitive
+  purpose: Chronic Disease Programs
+  approval_date: '2024-03-19'
+  publish_date: '2024-07-16'
+  start_date: '2024-07-01'
+  end_date: '2025-06-30'
+  value: 2692308.54
+  variation_value: 2762308.56
+  recipient_name: Boab Health and Community Services Ltd
+  recipient_abn: '13639726597'
+  recipient_suburb: BROOME
+  recipient_postcode: '6725'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 5454617.1
+revisions:
+- ga_version_id: GA387054-V1
+  ga_id: GA387054
+  publish_date: '2025-05-13'
+  value: 2762308.56
+  reason: Change to End Date

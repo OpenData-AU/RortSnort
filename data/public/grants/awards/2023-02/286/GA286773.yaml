@@ -1,0 +1,37 @@
+award:
+  ga_id: GA286773
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Residential AC - AN-ACC Transition Fund
+  sub_program: Residential AC Services and Sustainability Final Agreement for AN ACC
+    Transition Fund
+  category: Aged Care
+  go_id: GO5670
+  selection_process: Demand Driven
+  purpose: Residential AC Services and Sustainability Final Agreement for AN ACC Transition
+    Fund
+  approval_date: '2022-10-01'
+  publish_date: '2023-02-26'
+  start_date: '2023-02-13'
+  end_date: '2024-09-30'
+  value: 12314.0
+  variation_value: -9517.17
+  recipient_name: Anglican Aged Care Services Group
+  recipient_abn: '60082451992'
+  recipient_suburb: CAULFIELD NORTH
+  recipient_postcode: '3161'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2796.83
+revisions:
+- ga_version_id: GA286773-V1
+  ga_id: GA286773
+  publish_date: '2023-06-30'
+  value: 472.2
+  reason: Increase in funding
+- ga_version_id: GA286773-V2
+  ga_id: GA286773
+  publish_date: '2025-01-23'
+  value: -9989.37
+  reason: Decrease in funding

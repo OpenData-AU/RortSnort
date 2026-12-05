@@ -1,0 +1,65 @@
+award:
+  ga_id: GA174729
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-28'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 1898110.43
+  variation_value: -183545.67999999993
+  recipient_name: Kirinari Community Services Ltd.
+  recipient_abn: '34090653946'
+  recipient_suburb: LAVINGTON
+  recipient_postcode: '2641'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1714564.75
+revisions:
+- ga_version_id: GA174729-V1
+  ga_id: GA174729
+  publish_date: '2021-08-03'
+  value: -494705.35
+  reason: Decrease in funding
+- ga_version_id: GA174729-V2
+  ga_id: GA174729
+  publish_date: '2021-08-11'
+  value: -173710.42
+  reason: Decrease in funding
+- ga_version_id: GA174729-V3
+  ga_id: GA174729
+  publish_date: '2022-02-01'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174729-V4
+  ga_id: GA174729
+  publish_date: '2022-08-31'
+  value: 11684.2
+  reason: Increase in funding
+- ga_version_id: GA174729-V5
+  ga_id: GA174729
+  publish_date: '2022-10-28'
+  value: 604966.05
+  reason: Increase in funding
+- ga_version_id: GA174729-V6
+  ga_id: GA174729
+  publish_date: '2022-12-07'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174729-V7
+  ga_id: GA174729
+  publish_date: '2023-06-09'
+  value: -138045.47
+  reason: Decrease in funding
+- ga_version_id: GA174729-V8
+  ga_id: GA174729
+  publish_date: '2023-07-31'
+  value: 6265.31
+  reason: Increase in funding

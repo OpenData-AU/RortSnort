@@ -1,0 +1,32 @@
+award:
+  ga_id: GA187777
+  uuid: null
+  agency: Department of Education
+  program: CCCF Open Competitive Sustainability Support
+  sub_program: Community Child Care Fund Program - Open Competitive
+  category: Child Care
+  go_id: GO4595
+  selection_process: Open Competitive
+  purpose: The Community Child Care Fund aims to improve early childhood development
+    outcomes for vulnerable and disadvantaged children & increase workforce participation
+    by vulnerable and disadvantaged families.
+  approval_date: '2021-07-01'
+  publish_date: '2021-09-03'
+  start_date: '2021-09-02'
+  end_date: '2024-06-30'
+  value: 148500.0
+  variation_value: -74250.0
+  recipient_name: Mingenew Community Telecentre
+  recipient_abn: '40207815052'
+  recipient_suburb: MINGENEW
+  recipient_postcode: '6522'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 74250.0
+revisions:
+- ga_version_id: GA187777-V1
+  ga_id: GA187777
+  publish_date: '2022-10-12'
+  value: -74250.0
+  reason: Decrease in funding

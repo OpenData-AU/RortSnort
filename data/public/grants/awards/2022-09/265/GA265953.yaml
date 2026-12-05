@@ -1,0 +1,45 @@
+award:
+  ga_id: GA265953
+  uuid: null
+  agency: Attorney-General's Department
+  program: Payments for Grants to Australian Orgs
+  sub_program: Payments for grants to Australian organisations
+  category: Social Justice
+  go_id: GO5606
+  selection_process: One-off/Ad hoc
+  purpose: Payments for grants to Australian organisations
+  approval_date: '2022-06-24'
+  publish_date: '2022-09-09'
+  start_date: '2022-08-11'
+  end_date: '2025-06-30'
+  value: 1175758.5
+  variation_value: 857369.6
+  recipient_name: National Judicial College of Australia
+  recipient_abn: '20100577544'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 2033128.1
+revisions:
+- ga_version_id: GA265953-V1
+  ga_id: GA265953
+  publish_date: '2024-07-15'
+  value: 31692.1
+  reason: Update to ensure value is correct
+- ga_version_id: GA265953-V2
+  ga_id: GA265953
+  publish_date: '2024-10-30'
+  value: 412336.51
+  reason: record update
+- ga_version_id: GA265953-V3
+  ga_id: GA265953
+  publish_date: '2025-01-15'
+  value: 3421.69
+  reason: Change to Start Date
+- ga_version_id: GA265953-V4
+  ga_id: GA265953
+  publish_date: '2025-06-04'
+  value: 409919.3
+  reason: Change to End Date

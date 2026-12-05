@@ -1,0 +1,48 @@
+award:
+  ga_id: GA96478
+  uuid: null
+  agency: Department of Education
+  program: Child Care Services Support
+  sub_program: Community Child Care Fund Special Circumstances - Transition Payment
+  category: Child Care
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The objective of the grant is to keep services viable during a recovery
+    period, so they can remain operational and continue to deliver quality and affordable
+    child care, so that families can participate in the social and economic life of
+    the community.
+  approval_date: '2020-05-17'
+  publish_date: '2020-07-22'
+  start_date: '2020-07-13'
+  end_date: '2020-09-27'
+  value: 103871.07
+  variation_value: 18465.97
+  recipient_name: Fawkner Park Children's Centre Co- Operative Ltd
+  recipient_abn: '58717759041'
+  recipient_suburb: South Yarra
+  recipient_postcode: '3141'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3141
+  total_value: 122337.04000000001
+revisions:
+- ga_version_id: GA96478-V1
+  ga_id: GA96478
+  publish_date: '2020-09-01'
+  value: 13849.48
+  reason: Increased Transition Payment for services in Melbourne
+- ga_version_id: GA96478-V2
+  ga_id: GA96478
+  publish_date: '2020-09-07'
+  value: 69247.38
+  reason: Additional support payment eligibility
+- ga_version_id: GA96478-V3
+  ga_id: GA96478
+  publish_date: '2020-09-29'
+  value: 4616.49
+  reason: Two Week Extension Victoria
+- ga_version_id: GA96478-V4
+  ga_id: GA96478
+  publish_date: '2021-10-06'
+  value: -69247.38
+  reason: Change in Service Eligibility

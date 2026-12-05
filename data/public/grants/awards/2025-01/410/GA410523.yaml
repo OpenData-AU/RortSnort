@@ -1,0 +1,36 @@
+award:
+  ga_id: GA410523
+  uuid: null
+  agency: Department of Education
+  program: Early Childhood Education Care Worker Retention Payment
+  sub_program: ECEC WRP Grant
+  category: Child Care
+  go_id: GO7215
+  selection_process: Demand Driven
+  purpose: Providing funding to support a wage increase for all eligible ECEC workers
+    from December 2024
+  approval_date: '2024-12-05'
+  publish_date: '2025-01-03'
+  start_date: '2024-12-06'
+  end_date: '2026-11-30'
+  value: 25516.16
+  variation_value: -21000.0
+  recipient_name: Adelaide Montessori Proprietary Limited
+  recipient_abn: '64127441392'
+  recipient_suburb: Varsity Lakes
+  recipient_postcode: '4227'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4516.16
+revisions:
+- ga_version_id: GA410523-V1
+  ga_id: GA410523
+  publish_date: '2025-01-03'
+  value: null
+  reason: Updated incorrect start date
+- ga_version_id: GA410523-V2
+  ga_id: GA410523
+  publish_date: '2026-10-08'
+  value: -21000.0
+  reason: Grant Agreement Cancellation - CCS Cancelled Provider

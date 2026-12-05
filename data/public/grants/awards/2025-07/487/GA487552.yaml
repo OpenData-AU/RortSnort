@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487552
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 35926.0
+  variation_value: -17586.019999999997
+  recipient_name: West Coast Community Services Incorporated
+  recipient_abn: '61576249165'
+  recipient_suburb: PORT LINCOLN
+  recipient_postcode: '5606'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 18339.980000000003
+revisions:
+- ga_version_id: GA487552-V1
+  ga_id: GA487552
+  publish_date: '2026-02-04'
+  value: 787.58
+  reason: Increase in funding
+- ga_version_id: GA487552-V2
+  ga_id: GA487552
+  publish_date: '2026-07-16'
+  value: -18373.6
+  reason: Decrease in funding

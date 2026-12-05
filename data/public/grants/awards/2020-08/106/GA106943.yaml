@@ -1,0 +1,40 @@
+award:
+  ga_id: GA106943
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-14'
+  publish_date: '2020-08-03'
+  start_date: '2020-07-27'
+  end_date: '2020-11-30'
+  value: 146240.0
+  variation_value: 99360.0
+  recipient_name: Moran Australia (Engadine) Pty Ltd
+  recipient_abn: '41151976653'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 245600.0
+revisions:
+- ga_version_id: GA106943-V1
+  ga_id: GA106943
+  publish_date: '2020-09-16'
+  value: 13120.0
+  reason: Increase in funding
+- ga_version_id: GA106943-V2
+  ga_id: GA106943
+  publish_date: '2021-02-11'
+  value: 86240.0
+  reason: Increase in funding
+- ga_version_id: GA106943-V3
+  ga_id: GA106943
+  publish_date: '2021-02-25'
+  value: null
+  reason: Change to End Date

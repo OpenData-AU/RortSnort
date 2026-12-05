@@ -1,0 +1,37 @@
+award:
+  ga_id: GA330
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Flexible Respite - CoS
+  sub_program: Flexible Respite - CoS
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Flexible respite is services that offer any combination of own home, community
+    based, recreation activities and overnight centre-based respite. Flexible respite
+    may include sub-contracting only when the funding dollars come from respite resources.
+  approval_date: '2017-02-09'
+  publish_date: '2018-01-18'
+  start_date: '2018-01-01'
+  end_date: '2019-06-30'
+  value: 23386.0
+  variation_value: 95080.59
+  recipient_name: Calvary Home Care Services Limited
+  recipient_abn: '44118225559'
+  recipient_suburb: MOUNT WAVERLEY
+  recipient_postcode: '3149'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 118466.59
+revisions:
+- ga_version_id: GA330-V1
+  ga_id: GA330
+  publish_date: '2018-03-02'
+  value: 31493.88
+  reason: GST
+- ga_version_id: GA330-V2
+  ga_id: GA330
+  publish_date: '2020-08-26'
+  value: 63586.71
+  reason: Change to End Date

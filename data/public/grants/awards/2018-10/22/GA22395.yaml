@@ -1,0 +1,47 @@
+award:
+  ga_id: GA22395
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Attendant Care/Personal Care
+  sub_program: Attendant Care/Personal Care
+  category: Carers of People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Attendant care provides for an attendant(s) to assist people with daily
+    activities they are unable to complete for themselves because of physical, intellectual
+    or any other disability. The service is provided to people across a range of settings.
+  approval_date: '2018-05-31'
+  publish_date: '2018-10-02'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 46050.75
+  variation_value: 61711.649999999994
+  recipient_name: Cerebral Palsy League of Queensland
+  recipient_abn: '27009942269'
+  recipient_suburb: BRISBANE CITY
+  recipient_postcode: '4000'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 107762.4
+revisions:
+- ga_version_id: GA22395-V1
+  ga_id: GA22395
+  publish_date: '2018-10-23'
+  value: 17776.04
+  reason: Increase in funding
+- ga_version_id: GA22395-V2
+  ga_id: GA22395
+  publish_date: '2019-01-18'
+  value: 72174.48
+  reason: Increase in funding
+- ga_version_id: GA22395-V3
+  ga_id: GA22395
+  publish_date: '2019-02-08'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA22395-V4
+  ga_id: GA22395
+  publish_date: '2020-08-26'
+  value: -28238.87
+  reason: Decrease in funding

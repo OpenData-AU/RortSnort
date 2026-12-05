@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32074
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 57750.0
+  variation_value: 58230.03
+  recipient_name: Multicultural Care
+  recipient_abn: '77985958011'
+  recipient_suburb: CAMPSIE
+  recipient_postcode: '2194'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 115980.03
+revisions:
+- ga_version_id: GA32074-V1
+  ga_id: GA32074
+  publish_date: '2021-04-12'
+  value: 24250.14
+  reason: Increase in funding
+- ga_version_id: GA32074-V2
+  ga_id: GA32074
+  publish_date: '2021-06-01'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32074-V3
+  ga_id: GA32074
+  publish_date: '2022-05-03'
+  value: 32725.0
+  reason: Increase in funding
+- ga_version_id: GA32074-V4
+  ga_id: GA32074
+  publish_date: '2022-06-29'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32074-V5
+  ga_id: GA32074
+  publish_date: '2023-07-07'
+  value: 1254.89
+  reason: Increase in funding

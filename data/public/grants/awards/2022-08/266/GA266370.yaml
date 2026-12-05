@@ -1,0 +1,30 @@
+award:
+  ga_id: GA266370
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: RC Aged Care Struct Adjustment Strategy
+  sub_program: Royal Commission - Aged Care Structural Adjustment Strategy
+  category: Aged Care
+  go_id: GO5325
+  selection_process: Open Competitive
+  purpose: Royal Commission Response
+  approval_date: '2022-07-14'
+  publish_date: '2022-08-31'
+  start_date: '2022-08-31'
+  end_date: '2023-06-30'
+  value: 283580.0
+  variation_value: -99253.0
+  recipient_name: Blue Hills Village Management (Liverpool) Pty. Limited
+  recipient_abn: '39091316095'
+  recipient_suburb: PRESTONS
+  recipient_postcode: '2170'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 184327.0
+revisions:
+- ga_version_id: GA266370-V1
+  ga_id: GA266370
+  publish_date: '2023-04-20'
+  value: -99253.0
+  reason: Decrease in funding

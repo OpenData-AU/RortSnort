@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484857
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Individual social support
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 864994.22
+  variation_value: 31349.589999999997
+  recipient_name: Nepean Food Services Inc
+  recipient_abn: '53833285894'
+  recipient_suburb: REGENTVILLE
+  recipient_postcode: '2745'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 896343.8099999999
+revisions:
+- ga_version_id: GA484857-V1
+  ga_id: GA484857
+  publish_date: '2026-02-04'
+  value: 18962.85
+  reason: Increase in funding
+- ga_version_id: GA484857-V2
+  ga_id: GA484857
+  publish_date: '2026-11-27'
+  value: 12386.74
+  reason: Increase in funding

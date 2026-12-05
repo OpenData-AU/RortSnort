@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109457
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-13'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-24'
+  end_date: '2020-11-30'
+  value: 26880.0
+  variation_value: 16200.0
+  recipient_name: Polish Community Council of Victoria Inc.
+  recipient_abn: '53793599879'
+  recipient_suburb: OAKLEIGH
+  recipient_postcode: '3166'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 43080.0
+revisions:
+- ga_version_id: GA109457-V1
+  ga_id: GA109457
+  publish_date: '2021-02-26'
+  value: 16200.0
+  reason: Increase in funding
+- ga_version_id: GA109457-V2
+  ga_id: GA109457
+  publish_date: '2021-03-31'
+  value: null
+  reason: Change to End Date

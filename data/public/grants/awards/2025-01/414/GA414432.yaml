@@ -1,0 +1,43 @@
+award:
+  ga_id: GA414432
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Rural Health Multidisciplinary Training Programme
+  sub_program: Rural Health Multidisciplinary Training Programme
+  category: Public Health Services
+  go_id: GO4896
+  selection_process: Targeted or Restricted Competitive
+  purpose: The Rural Health Multidisciplinary Training Programme  aims to increase
+    the rural health workforce by supporting universities to deliver quality medical,
+    multidisciplinary and dental training in rural communities and promote/encourage
+    rural careers
+  approval_date: '2024-09-30'
+  publish_date: '2025-01-30'
+  start_date: '2025-01-29'
+  end_date: '2026-12-31'
+  value: 9147235.0
+  variation_value: -1500000.0
+  recipient_name: Curtin University
+  recipient_abn: '99143842569'
+  recipient_suburb: BENTLEY
+  recipient_postcode: '6102'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 7647235.0
+revisions:
+- ga_version_id: GA414432-V1
+  ga_id: GA414432
+  publish_date: '2025-12-11'
+  value: 96150.32
+  reason: Increase in funding
+- ga_version_id: GA414432-V2
+  ga_id: GA414432
+  publish_date: '2026-03-12'
+  value: -1500000.0
+  reason: Decrease in funding
+- ga_version_id: GA414432-V3
+  ga_id: GA414432
+  publish_date: '2026-09-10'
+  value: -96150.32
+  reason: Decrease in funding

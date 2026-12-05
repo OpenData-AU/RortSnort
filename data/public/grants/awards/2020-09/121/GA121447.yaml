@@ -1,0 +1,40 @@
+award:
+  ga_id: GA121447
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-08-26'
+  publish_date: '2020-09-09'
+  start_date: '2020-09-08'
+  end_date: '2020-11-30'
+  value: 15600.0
+  variation_value: 13080.0
+  recipient_name: Italo-Australian Welfare & Cultural Centre Inc
+  recipient_abn: '72314559490'
+  recipient_suburb: PERTH
+  recipient_postcode: '6000'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 28680.0
+revisions:
+- ga_version_id: GA121447-V1
+  ga_id: GA121447
+  publish_date: '2020-09-16'
+  value: 2640.0
+  reason: Increase in funding
+- ga_version_id: GA121447-V2
+  ga_id: GA121447
+  publish_date: '2021-02-11'
+  value: 10440.0
+  reason: Increase in funding
+- ga_version_id: GA121447-V3
+  ga_id: GA121447
+  publish_date: '2021-03-17'
+  value: null
+  reason: Change to End Date

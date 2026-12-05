@@ -1,0 +1,37 @@
+award:
+  ga_id: GA487379
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Transport CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 483738.4
+  variation_value: 17531.91
+  recipient_name: The Cathay Community Association Inc.
+  recipient_abn: '62010219397'
+  recipient_suburb: COOPERS PLAINS
+  recipient_postcode: '4108'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 501270.31
+revisions:
+- ga_version_id: GA487379-V1
+  ga_id: GA487379
+  publish_date: '2026-02-04'
+  value: 10604.76
+  reason: Increase in funding
+- ga_version_id: GA487379-V2
+  ga_id: GA487379
+  publish_date: '2026-11-27'
+  value: 6927.15
+  reason: Increase in funding

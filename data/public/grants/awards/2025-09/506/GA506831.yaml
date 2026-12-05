@@ -1,0 +1,36 @@
+award:
+  ga_id: GA506831
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO7846
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2025-08-25'
+  publish_date: '2025-09-26'
+  start_date: '2025-09-22'
+  end_date: '2028-06-30'
+  value: 5537127.23
+  variation_value: 496463.82999999996
+  recipient_name: Gippsland Health Network Limited
+  recipient_abn: '52155514702'
+  recipient_suburb: TRARALGON
+  recipient_postcode: '3844'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 6033591.0600000005
+revisions:
+- ga_version_id: GA506831-V1
+  ga_id: GA506831
+  publish_date: '2026-05-20'
+  value: 450071.6
+  reason: Increase in funding
+- ga_version_id: GA506831-V2
+  ga_id: GA506831
+  publish_date: '2026-08-11'
+  value: 46392.23
+  reason: Increase in funding

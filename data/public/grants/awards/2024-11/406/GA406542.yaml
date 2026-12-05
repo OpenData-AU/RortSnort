@@ -1,0 +1,51 @@
+award:
+  ga_id: GA406542
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Integrated Team Care PRG (prev CCSS)
+  sub_program: Integrated Team Care
+  category: Indigenous Health
+  go_id: GO6837
+  selection_process: Closed Non-Competitive
+  purpose: Integrated Team Care Program
+  approval_date: '2016-04-15'
+  publish_date: '2024-11-22'
+  start_date: '2016-07-01'
+  end_date: '2021-10-30'
+  value: 2206924.45
+  variation_value: 6291432.62
+  recipient_name: Capital Health Network Ltd
+  recipient_abn: '82098499471'
+  recipient_suburb: BELCONNEN
+  recipient_postcode: '2617'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8498357.07
+revisions:
+- ga_version_id: GA406542-V1
+  ga_id: GA406542
+  publish_date: '2024-11-22'
+  value: 2340153.2
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406542-V2
+  ga_id: GA406542
+  publish_date: '2024-11-22'
+  value: 820573.88
+  reason: Variation to add funding and extend end dates
+- ga_version_id: GA406542-V3
+  ga_id: GA406542
+  publish_date: '2025-07-21'
+  value: 840267.65
+  reason: Variation to add funding
+- ga_version_id: GA406542-V4
+  ga_id: GA406542
+  publish_date: '2025-08-05'
+  value: 1430844.08
+  reason: This variation is to align funding that was previously published on AusTender
+    prior to 1 January 2018.
+- ga_version_id: GA406542-V5
+  ga_id: GA406542
+  publish_date: '2025-12-23'
+  value: 859593.81
+  reason: Change to End Date

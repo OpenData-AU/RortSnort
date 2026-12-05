@@ -1,0 +1,44 @@
+award:
+  ga_id: GA215333
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Safe Repeated Data Use and Model Release for Exploratory Data Science
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop new methods for repeated use of datasets and
+    release of models trained on sensitive data. To achieve these aims, this project
+    will develop efficient random samplers for estimating sensitivity of learning
+    systems to data perturbation. This project expects to address the crisis of poor
+    reproducibility and overfitting by repeated use of data sets in machine learning.
+    Expected outcomes of this project include new methods and safety guarantees for
+    repeated selection, training, evaluation, tuning and release of machine learners
+    on fixed data sets. This should provide significant practical approaches for Australian
+    industry to reuse valuable data and release privacy sensitive insights in data
+    science pipelines.
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 405000.0
+  variation_value: null
+  recipient_name: The University of Melbourne
+  recipient_abn: '84002705224'
+  recipient_suburb: UNIVERSITY OF MELBOURNE
+  recipient_postcode: '3010'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3010
+  total_value: null
+revisions:
+- ga_version_id: GA215333-V1
+  ga_id: GA215333
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215333-V2
+  ga_id: GA215333
+  publish_date: '2025-03-25'
+  value: null
+  reason: Variation to Grant

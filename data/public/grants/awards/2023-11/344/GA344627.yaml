@@ -1,0 +1,35 @@
+award:
+  ga_id: GA344627
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-10-16'
+  publish_date: '2023-11-16'
+  start_date: '2023-11-13'
+  end_date: '2024-01-31'
+  value: 280844.7
+  variation_value: 0.0
+  recipient_name: Blue Cross Community Care Services Group Pty. Ltd.
+  recipient_abn: null
+  recipient_suburb: BURNLEY
+  recipient_postcode: '3123'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 280844.7
+revisions:
+- ga_version_id: GA344627-V1
+  ga_id: GA344627
+  publish_date: '2024-02-09'
+  value: 2625.11
+  reason: Increase in funding
+- ga_version_id: GA344627-V2
+  ga_id: GA344627
+  publish_date: '2024-03-28'
+  value: -2625.11
+  reason: Decrease in funding

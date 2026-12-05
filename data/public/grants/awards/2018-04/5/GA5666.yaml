@@ -1,0 +1,38 @@
+award:
+  ga_id: GA5666
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Case Management, Local Coordination and Development
+  sub_program: Case Management, Local Coordination and Development
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: This includes elements of individual or family-focused case management
+    and brokerage, as well as coordination and development activity. Services work
+    with the individual in care planning and/or facilitating access to appropriate
+    services.
+  approval_date: '2018-02-07'
+  publish_date: '2018-04-26'
+  start_date: '2018-04-01'
+  end_date: '2019-06-30'
+  value: 22497.94
+  variation_value: 153086.58
+  recipient_name: Able Australia Services
+  recipient_abn: '83024339234'
+  recipient_suburb: SURREY HILLS
+  recipient_postcode: '3127'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 175584.52
+revisions:
+- ga_version_id: GA5666-V1
+  ga_id: GA5666
+  publish_date: '2019-02-26'
+  value: 18829.72
+  reason: Increase in funding
+- ga_version_id: GA5666-V2
+  ga_id: GA5666
+  publish_date: '2020-08-26'
+  value: 134256.86
+  reason: Change to End Date

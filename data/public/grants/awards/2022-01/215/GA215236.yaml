@@ -1,0 +1,44 @@
+award:
+  ga_id: GA215236
+  uuid: null
+  agency: Australian Research Council
+  program: Discovery Projects
+  sub_program: Intelligent Incident Management for Software-Intensive Systems
+  category: Science, Technology, Engineering and Mathematics (STEM) Research
+  go_id: GO4502
+  selection_process: Targeted or Restricted Competitive
+  purpose: This project aims to develop intelligent incident management methods for
+    software-intensive systems. Incidents are unplanned system interruptions or outages
+    that could affect the normal operations of an organization and cause huge economic
+    loss.  This project expects to develop innovative, Artificial Intelligence (AI)
+    based methods for automated incident management, including incident detection,
+    incident identification, and incident triage. Expected outcomes of the project
+    include a set of novel methods and tools that can facilitate incident diagnosis
+    and resolution. This project will provide significant benefits, such as improving
+    the availability of software-intensive systems and reducing the economic loss
+    caused by the incidents.
+  approval_date: '2022-01-21'
+  publish_date: '2022-01-25'
+  start_date: '2022-01-21'
+  end_date: '2024-12-31'
+  value: 262500.0
+  variation_value: null
+  recipient_name: The University of Newcastle
+  recipient_abn: '15736576735'
+  recipient_suburb: CALLAGHAN
+  recipient_postcode: '2308'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: NSW 2308
+  total_value: null
+revisions:
+- ga_version_id: GA215236-V1
+  ga_id: GA215236
+  publish_date: '2023-07-04'
+  value: null
+  reason: Variation to Grant
+- ga_version_id: GA215236-V2
+  ga_id: GA215236
+  publish_date: '2026-05-12'
+  value: null
+  reason: Variation to Grant

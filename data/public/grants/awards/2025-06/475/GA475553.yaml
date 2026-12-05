@@ -1,0 +1,32 @@
+award:
+  ga_id: GA475553
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: NAB Aftercare Services
+  sub_program: National Agreement and Bilateral Schedules - Aftercare Services
+  category: Mental Health
+  go_id: GO6284
+  selection_process: Closed Non-Competitive
+  purpose: National Mental Health and Suicide Prevention Agreement and Bilateral Schedule
+    funding for Aftercare services. Excludes Aftercare Trial and Way Back Support
+    Services under the Primary Mental Health Care schedule.
+  approval_date: '2025-01-20'
+  publish_date: '2025-06-05'
+  start_date: '2025-05-16'
+  end_date: '2026-06-30'
+  value: 5064497.9
+  variation_value: 3331131.28
+  recipient_name: Adelaide Primary Health Network Limited
+  recipient_abn: '18155472067'
+  recipient_suburb: MILE END
+  recipient_postcode: '5031'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 8395629.18
+revisions:
+- ga_version_id: GA475553-V1
+  ga_id: GA475553
+  publish_date: '2026-06-25'
+  value: 3331131.28
+  reason: Change to End Date

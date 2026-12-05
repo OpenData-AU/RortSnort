@@ -1,0 +1,30 @@
+award:
+  ga_id: GA76663
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 CoS Discretionary
+  sub_program: COVID-19 CoS Discretionary
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: COVID-19 CoS Discretionary
+  approval_date: '2020-04-01'
+  publish_date: '2020-05-06'
+  start_date: '2020-04-29'
+  end_date: '2020-10-31'
+  value: 33253.22
+  variation_value: null
+  recipient_name: Southern Stay Disability Services Inc.
+  recipient_abn: '40293510471'
+  recipient_suburb: WARRNAMBOOL
+  recipient_postcode: '3280'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA76663-V1
+  ga_id: GA76663
+  publish_date: '2020-10-23'
+  value: null
+  reason: Change to End Date

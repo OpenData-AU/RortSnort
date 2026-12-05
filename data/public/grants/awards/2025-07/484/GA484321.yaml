@@ -1,0 +1,37 @@
+award:
+  ga_id: GA484321
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Home maintenance and repairs
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-03-02'
+  publish_date: '2025-07-08'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 11584156.23
+  variation_value: 419839.28
+  recipient_name: Caura Pty Ltd
+  recipient_abn: '75632830865'
+  recipient_suburb: GEORGES HALL
+  recipient_postcode: '2198'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 12003995.51
+revisions:
+- ga_version_id: GA484321-V1
+  ga_id: GA484321
+  publish_date: '2026-01-29'
+  value: 253953.97
+  reason: Increase in funding
+- ga_version_id: GA484321-V2
+  ga_id: GA484321
+  publish_date: '2026-11-27'
+  value: 165885.31
+  reason: Increase in funding

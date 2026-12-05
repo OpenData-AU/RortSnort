@@ -1,0 +1,37 @@
+award:
+  ga_id: GA267782
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Supporting Invictus Australia Grant
+  sub_program: Supporting Invictus Australia
+  category: Veterans
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: SIA aims to support participation in community sporting clubs, assist veterans
+    representing Australia at international veteran games, delivering Adaptive Sports
+    Programs and encourage community engagement, well-being and mental health of veterans.
+  approval_date: '2022-08-11'
+  publish_date: '2022-09-15'
+  start_date: '2022-09-15'
+  end_date: '2025-06-30'
+  value: 8087000.0
+  variation_value: 13015000.0
+  recipient_name: Australian International Military Games
+  recipient_abn: '59612008474'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 21102000.0
+revisions:
+- ga_version_id: GA267782-V1
+  ga_id: GA267782
+  publish_date: '2025-08-12'
+  value: 3085000.0
+  reason: Change to End Date
+- ga_version_id: GA267782-V2
+  ga_id: GA267782
+  publish_date: '2026-11-26'
+  value: 9930000.0
+  reason: Change to End Date

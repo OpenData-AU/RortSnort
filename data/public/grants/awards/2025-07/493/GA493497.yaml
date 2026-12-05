@@ -1,0 +1,32 @@
+award:
+  ga_id: GA493497
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Allied health and therapy services CHSP
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-04-23'
+  publish_date: '2025-07-17'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 3714738.12
+  variation_value: 52006.34
+  recipient_name: South Western Sydney Local Health District
+  recipient_abn: '46738965845'
+  recipient_suburb: LIVERPOOL
+  recipient_postcode: '2170'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3766744.46
+revisions:
+- ga_version_id: GA493497-V1
+  ga_id: GA493497
+  publish_date: '2026-11-26'
+  value: 52006.34
+  reason: Increase in funding

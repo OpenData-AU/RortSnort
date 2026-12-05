@@ -1,0 +1,35 @@
+award:
+  ga_id: GA109573
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 AC Continuity of Workforce
+  sub_program: COVID-19 Aged Care Continuity of Workforce
+  category: Aged Care
+  go_id: GO4068
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Continuity of Workforce
+  approval_date: '2020-07-30'
+  publish_date: '2020-08-24'
+  start_date: '2020-08-10'
+  end_date: '2020-11-30'
+  value: 137840.0
+  variation_value: 63040.0
+  recipient_name: Karingal St Laurence Limited
+  recipient_abn: '74614366031'
+  recipient_suburb: HIGHTON
+  recipient_postcode: '3216'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 200880.0
+revisions:
+- ga_version_id: GA109573-V1
+  ga_id: GA109573
+  publish_date: '2021-02-26'
+  value: 63040.0
+  reason: Increase in funding
+- ga_version_id: GA109573-V2
+  ga_id: GA109573
+  publish_date: '2021-03-10'
+  value: null
+  reason: Change to End Date

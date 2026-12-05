@@ -1,0 +1,40 @@
+award:
+  ga_id: GA90485
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN Youth Service Delivery
+  sub_program: PHN Youth Service Delivery
+  category: Public Health Services
+  go_id: GO3462
+  selection_process: Targeted or Restricted Competitive
+  purpose: PHN Youth Service Delivery
+  approval_date: '2020-06-11'
+  publish_date: '2020-07-03'
+  start_date: '2020-06-24'
+  end_date: '2023-06-30'
+  value: 847648.9
+  variation_value: 3271052.62
+  recipient_name: Western Health Alliance Limited
+  recipient_abn: '59605922156'
+  recipient_suburb: DUBBO
+  recipient_postcode: '2830'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 4118701.52
+revisions:
+- ga_version_id: GA90485-V1
+  ga_id: GA90485
+  publish_date: '2021-07-21'
+  value: 2171052.62
+  reason: Increase in funding
+- ga_version_id: GA90485-V2
+  ga_id: GA90485
+  publish_date: '2021-11-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA90485-V3
+  ga_id: GA90485
+  publish_date: '2022-12-11'
+  value: 1100000.0
+  reason: Increase in funding

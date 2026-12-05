@@ -1,0 +1,35 @@
+award:
+  ga_id: GA228518
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Workforce Bonus Pymts
+  sub_program: COVID-19 Aged Care Workforce Bonus Payments
+  category: Aged Care
+  go_id: GO5458
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Workforce Bonus Payments
+  approval_date: '2022-03-30'
+  publish_date: '2022-04-11'
+  start_date: '2022-04-08'
+  end_date: '2022-06-30'
+  value: 57840.0
+  variation_value: 1960.0
+  recipient_name: Stella Maris Aged Care Facility
+  recipient_abn: '45147153035'
+  recipient_suburb: CRONULLA
+  recipient_postcode: '2230'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 59800.0
+revisions:
+- ga_version_id: GA228518-V1
+  ga_id: GA228518
+  publish_date: '2022-08-05'
+  value: 1960.0
+  reason: Increase in funding
+- ga_version_id: GA228518-V2
+  ga_id: GA228518
+  publish_date: '2022-09-13'
+  value: null
+  reason: Change to End Date

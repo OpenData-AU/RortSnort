@@ -1,0 +1,36 @@
+award:
+  ga_id: GA69901
+  uuid: null
+  agency: Department of Veterans' Affairs
+  program: Joint Venture
+  sub_program: Veteran and Community Grants
+  category: Veterans
+  go_id: GO2385
+  selection_process: Open Non-competitive
+  purpose: Provide access to health care services that promote early intervention,
+    prevention and treatment, including advice and information about entitlements.
+  approval_date: '2019-12-11'
+  publish_date: '2020-01-31'
+  start_date: '2020-01-28'
+  end_date: '2020-12-10'
+  value: 4870.0
+  variation_value: null
+  recipient_name: Harrington-Crowdy Head Sub-branch of The RSL of Australia (NSW Branch)
+  recipient_abn: '12038516658'
+  recipient_suburb: HARRINGTON
+  recipient_postcode: '2427'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA69901-V1
+  ga_id: GA69901
+  publish_date: '2021-02-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA69901-V2
+  ga_id: GA69901
+  publish_date: '2022-06-14'
+  value: null
+  reason: Change to End Date

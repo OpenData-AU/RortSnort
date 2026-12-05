@@ -1,0 +1,40 @@
+award:
+  ga_id: GA391139
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CALD PASTT Program
+  sub_program: CALD - Program of Assistance for Survivors of Torture and Trauma
+  category: Mental Health
+  go_id: GO6889
+  selection_process: Closed Non-Competitive
+  purpose: CALD - Program of Assistance for Survivors of Torture and Trauma
+  approval_date: '2024-06-18'
+  publish_date: '2024-08-22'
+  start_date: '2024-08-15'
+  end_date: '2027-06-30'
+  value: 2884052.56
+  variation_value: 255584.75
+  recipient_name: Companion House Assisting Survivors of Torture and Trauma
+  recipient_abn: '98349936816'
+  recipient_suburb: COOK
+  recipient_postcode: '2614'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3139637.31
+revisions:
+- ga_version_id: GA391139-V1
+  ga_id: GA391139
+  publish_date: '2025-06-11'
+  value: 107705.86
+  reason: Change to End Date
+- ga_version_id: GA391139-V2
+  ga_id: GA391139
+  publish_date: '2025-06-26'
+  value: 72660.56
+  reason: Change to End Date
+- ga_version_id: GA391139-V3
+  ga_id: GA391139
+  publish_date: '2026-06-18'
+  value: 75218.33
+  reason: Increase in funding

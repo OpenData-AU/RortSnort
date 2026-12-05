@@ -1,0 +1,35 @@
+award:
+  ga_id: GA335352
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: COVID-19 Aged Care Preparedness
+  sub_program: COVID-19 Aged Care Preparedness
+  category: Aged Care
+  go_id: GO4863
+  selection_process: Demand Driven
+  purpose: COVID-19 Aged Care Preparedness
+  approval_date: '2023-08-25'
+  publish_date: '2023-09-14'
+  start_date: '2023-09-11'
+  end_date: '2023-12-30'
+  value: 84406.33
+  variation_value: 13967.44
+  recipient_name: Estia Investments Pty. Ltd.
+  recipient_abn: '87164350387'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 98373.77
+revisions:
+- ga_version_id: GA335352-V1
+  ga_id: GA335352
+  publish_date: '2023-10-16'
+  value: 13967.44
+  reason: Increase in funding
+- ga_version_id: GA335352-V2
+  ga_id: GA335352
+  publish_date: '2023-12-05'
+  value: null
+  reason: Change to End Date

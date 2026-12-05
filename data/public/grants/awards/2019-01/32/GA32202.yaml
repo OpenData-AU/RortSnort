@@ -1,0 +1,50 @@
+award:
+  ga_id: GA32202
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Home Care
+  sub_program: CVS Home Care
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Home Care
+  approval_date: '2018-10-07'
+  publish_date: '2019-01-14'
+  start_date: '2019-01-01'
+  end_date: '2021-06-30'
+  value: 38500.0
+  variation_value: 36044.09
+  recipient_name: Northside Community Service Limited
+  recipient_abn: '81090394261'
+  recipient_suburb: DICKSON
+  recipient_postcode: '2602'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 74544.09
+revisions:
+- ga_version_id: GA32202-V1
+  ga_id: GA32202
+  publish_date: '2021-04-12'
+  value: 16055.92
+  reason: Increase in funding
+- ga_version_id: GA32202-V2
+  ga_id: GA32202
+  publish_date: '2021-05-28'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32202-V3
+  ga_id: GA32202
+  publish_date: '2022-05-03'
+  value: 19250.0
+  reason: Increase in funding
+- ga_version_id: GA32202-V4
+  ga_id: GA32202
+  publish_date: '2022-06-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA32202-V5
+  ga_id: GA32202
+  publish_date: '2023-07-07'
+  value: 738.17
+  reason: Increase in funding

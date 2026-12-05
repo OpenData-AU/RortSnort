@@ -1,0 +1,33 @@
+award:
+  ga_id: GA16860
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Individual
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Open Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2016-05-26'
+  publish_date: '2018-07-26'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 9856.94
+  variation_value: 147.85
+  recipient_name: South Port Day Links Inc.
+  recipient_abn: '82957361749'
+  recipient_suburb: PORT MELBOURNE
+  recipient_postcode: '3207'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 10004.79
+revisions:
+- ga_version_id: GA16860-V1
+  ga_id: GA16860
+  publish_date: '2019-05-31'
+  value: 147.85
+  reason: Increase in funding

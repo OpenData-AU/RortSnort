@@ -1,0 +1,36 @@
+award:
+  ga_id: GA514923
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Medicare Urgent Care Clinics
+  sub_program: Medicare Urgent Care Clinics
+  category: Public Health Services
+  go_id: GO7846
+  selection_process: Closed Non-Competitive
+  purpose: Administered funding in relation to implementation of Medicare Urgent Care
+    Clinics
+  approval_date: '2025-08-25'
+  publish_date: '2025-10-16'
+  start_date: '2025-10-08'
+  end_date: '2028-06-30'
+  value: 17292539.09
+  variation_value: 24535382.85
+  recipient_name: Partners 4 Health Limited
+  recipient_abn: '55150102257'
+  recipient_suburb: LUTWYCHE
+  recipient_postcode: '4030'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 41827921.94
+revisions:
+- ga_version_id: GA514923-V1
+  ga_id: GA514923
+  publish_date: '2026-06-10'
+  value: 24345506.35
+  reason: Increase in funding
+- ga_version_id: GA514923-V2
+  ga_id: GA514923
+  publish_date: '2026-08-11'
+  value: 189876.5
+  reason: Increase in funding

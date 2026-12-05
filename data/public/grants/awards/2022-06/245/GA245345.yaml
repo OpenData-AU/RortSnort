@@ -1,0 +1,48 @@
+award:
+  ga_id: GA245345
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CHSP Transport
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2022-02-17'
+  publish_date: '2022-06-09'
+  start_date: '2022-05-25'
+  end_date: '2023-07-31'
+  value: 77577.5
+  variation_value: 91240.44
+  recipient_name: The Nimbin Health and Welfare Association Inc
+  recipient_abn: '18327592990'
+  recipient_suburb: NIMBIN
+  recipient_postcode: '2480'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 168817.94
+revisions:
+- ga_version_id: GA245345-V1
+  ga_id: GA245345
+  publish_date: '2023-04-20'
+  value: 41422.15
+  reason: Increase in funding
+- ga_version_id: GA245345-V2
+  ga_id: GA245345
+  publish_date: '2023-06-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA245345-V3
+  ga_id: GA245345
+  publish_date: '2024-05-31'
+  value: 49818.29
+  reason: Increase in funding
+- ga_version_id: GA245345-V4
+  ga_id: GA245345
+  publish_date: '2024-09-09'
+  value: null
+  reason: Change to End Date

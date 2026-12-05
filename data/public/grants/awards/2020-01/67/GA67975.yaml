@@ -1,0 +1,31 @@
+award:
+  ga_id: GA67975
+  uuid: null
+  agency: Department of Education
+  program: Destination Australia Program
+  sub_program: Destination Australia Program
+  category: Scholarships
+  go_id: GO2895
+  selection_process: Open Competitive
+  purpose: Destination Australia will support both Australian and international students
+    to study in Regional Australia
+  approval_date: '2019-10-30'
+  publish_date: '2020-01-02'
+  start_date: '2019-12-20'
+  end_date: '2021-12-31'
+  value: 330000.0
+  variation_value: null
+  recipient_name: Queensland Rural Medical Education Limited
+  recipient_abn: '86099537461'
+  recipient_suburb: EAST TOOWOOMBA
+  recipient_postcode: '4350'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA67975-V1
+  ga_id: GA67975
+  publish_date: '2021-08-11'
+  value: null
+  reason: Change to End Date

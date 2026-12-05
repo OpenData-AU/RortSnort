@@ -1,0 +1,48 @@
+award:
+  ga_id: GA16520
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Service Systems Development
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2018-03-13'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2020-06-30'
+  value: 140216.34
+  variation_value: 76481.24
+  recipient_name: Port Augusta City Council
+  recipient_abn: '73625993182'
+  recipient_suburb: PORT AUGUSTA
+  recipient_postcode: '5700'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 216697.58000000002
+revisions:
+- ga_version_id: GA16520-V1
+  ga_id: GA16520
+  publish_date: '2019-03-29'
+  value: 2103.24
+  reason: Increase in funding
+- ga_version_id: GA16520-V2
+  ga_id: GA16520
+  publish_date: '2020-08-26'
+  value: 74378.0
+  reason: Change to End Date
+- ga_version_id: GA16520-V3
+  ga_id: GA16520
+  publish_date: '2021-01-28'
+  value: 74556.88
+  reason: Increase in funding
+- ga_version_id: GA16520-V4
+  ga_id: GA16520
+  publish_date: '2021-02-24'
+  value: -74556.88
+  reason: Decrease in funding

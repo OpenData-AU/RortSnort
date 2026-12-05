@@ -1,0 +1,50 @@
+award:
+  ga_id: GA245392
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: PHN AOD Mainstream - AOD Treatment
+  sub_program: PHN AOD Transition Funding
+  category: Addiction and Substance Abuse
+  go_id: GO5364
+  selection_process: Closed Non-Competitive
+  purpose: PHN AOD Mainstream - AOD Treatment
+  approval_date: '2022-03-08'
+  publish_date: '2022-06-09'
+  start_date: '2022-06-06'
+  end_date: '2023-06-30'
+  value: 1121476.82
+  variation_value: 2320322.19
+  recipient_name: Melbourne Primary Care Network Limited
+  recipient_abn: '93153323436'
+  recipient_suburb: DOCKLANDS
+  recipient_postcode: '3008'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 3441799.01
+revisions:
+- ga_version_id: GA245392-V1
+  ga_id: GA245392
+  publish_date: '2023-12-13'
+  value: 560738.41
+  reason: Change to End Date
+- ga_version_id: GA245392-V2
+  ga_id: GA245392
+  publish_date: '2024-03-28'
+  value: 560738.41
+  reason: Increase in funding
+- ga_version_id: GA245392-V3
+  ga_id: GA245392
+  publish_date: '2024-09-15'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA245392-V4
+  ga_id: GA245392
+  publish_date: '2025-06-26'
+  value: 592314.91
+  reason: Change to End Date
+- ga_version_id: GA245392-V5
+  ga_id: GA245392
+  publish_date: '2026-07-02'
+  value: 606530.46
+  reason: Change to End Date

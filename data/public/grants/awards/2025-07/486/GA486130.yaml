@@ -1,0 +1,42 @@
+award:
+  ga_id: GA486130
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Nursing care
+  sub_program: Commonwealth Home Support Program
+  category: Aged Care
+  go_id: GO7466
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Program (CHSP) delivers support to eligible
+    older people to remain living at home and in their community for longer, through
+    the provision of entry-level aged care services.
+  approval_date: '2025-05-14'
+  publish_date: '2025-07-09'
+  start_date: '2025-07-01'
+  end_date: '2027-07-31'
+  value: 302863.92
+  variation_value: 14158.1
+  recipient_name: Inglewood and Districts Health Service
+  recipient_abn: '59289296574'
+  recipient_suburb: INGLEWOOD
+  recipient_postcode: '3517'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 317022.01999999996
+revisions:
+- ga_version_id: GA486130-V1
+  ga_id: GA486130
+  publish_date: '2025-11-21'
+  value: 6401.82
+  reason: Increase in funding
+- ga_version_id: GA486130-V2
+  ga_id: GA486130
+  publish_date: '2026-09-02'
+  value: 3320.77
+  reason: Increase in funding
+- ga_version_id: GA486130-V3
+  ga_id: GA486130
+  publish_date: '2026-11-27'
+  value: 4435.51
+  reason: Increase in funding

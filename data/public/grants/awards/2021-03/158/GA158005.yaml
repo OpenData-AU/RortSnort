@@ -1,0 +1,40 @@
+award:
+  ga_id: GA158005
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Community Development Grants
+  sub_program: The Vedanta Centre Upgrade project will upgrade the Vedanta Centre
+    to include a multipurpose community hall, an entry foyer, office space, toilets,
+    kitchenette, and structural improvements.
+  category: Regional Development
+  go_id: GO3141
+  selection_process: Closed Non-Competitive
+  purpose: The purpose is to increase the use of facilities amongst existing members
+    and create opportunity to attract an increase in new memberships through provisioning
+    of a wider range of recreational activities.
+  approval_date: '2020-11-12'
+  publish_date: '2021-03-30'
+  start_date: '2021-03-15'
+  end_date: '2022-03-31'
+  value: 110000.0
+  variation_value: null
+  recipient_name: Vedanta Centre of Sydney (Melbourne Chapter)
+  recipient_abn: '26745853272'
+  recipient_suburb: Ringwood East
+  recipient_postcode: '3135'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: VIC 3135
+  total_value: null
+revisions:
+- ga_version_id: GA158005-V1
+  ga_id: GA158005
+  publish_date: '2022-10-11'
+  value: null
+  reason: Extend project end date
+- ga_version_id: GA158005-V2
+  ga_id: GA158005
+  publish_date: '2022-10-11'
+  value: null
+  reason: Extend end date

@@ -1,0 +1,41 @@
+award:
+  ga_id: GA256632
+  uuid: null
+  agency: Department of Social Services
+  program: Inclusive Communities Grants
+  sub_program: Strong and Resilient Communities - Inclusive Communities Grants
+  category: Community Development
+  go_id: GO5106
+  selection_process: Open Competitive
+  purpose: Inclusive Communities grants aim to improve the social and economic participation
+    of vulnerable and disadvantaged individuals.
+  approval_date: '2022-03-07'
+  publish_date: '2022-07-04'
+  start_date: '2022-07-01'
+  end_date: '2024-06-30'
+  value: 395999.12
+  variation_value: 30369.370000000003
+  recipient_name: Belong Blue Mountains Incorporated
+  recipient_abn: '59334227797'
+  recipient_suburb: KATOOMBA
+  recipient_postcode: '2780'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 426368.49
+revisions:
+- ga_version_id: GA256632-V1
+  ga_id: GA256632
+  publish_date: '2023-02-10'
+  value: 14936.1
+  reason: Increase in funding
+- ga_version_id: GA256632-V2
+  ga_id: GA256632
+  publish_date: '2023-12-04'
+  value: 15433.27
+  reason: Increase in funding
+- ga_version_id: GA256632-V3
+  ga_id: GA256632
+  publish_date: '2024-08-19'
+  value: null
+  reason: Change to End Date

@@ -1,0 +1,42 @@
+award:
+  ga_id: GA273710
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Residential AC - AN-ACC Transition Fund
+  sub_program: Residential AC Services and Sustainability Final Agreement for AN ACC
+    Transition Fund
+  category: Aged Care
+  go_id: GO5670
+  selection_process: Demand Driven
+  purpose: Residential AC Services and Sustainability Final Agreement for AN ACC Transition
+    Fund
+  approval_date: '2022-10-12'
+  publish_date: '2022-11-21'
+  start_date: '2022-11-17'
+  end_date: '2024-09-30'
+  value: 319692.0
+  variation_value: 39567.07
+  recipient_name: Fairview Village Limited
+  recipient_abn: '84621509519'
+  recipient_suburb: WARRAGUL
+  recipient_postcode: '3820'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 359259.07
+revisions:
+- ga_version_id: GA273710-V1
+  ga_id: GA273710
+  publish_date: '2023-06-13'
+  value: 27308.0
+  reason: Increase in funding
+- ga_version_id: GA273710-V2
+  ga_id: GA273710
+  publish_date: '2023-06-30'
+  value: 12259.07
+  reason: Increase in funding
+- ga_version_id: GA273710-V3
+  ga_id: GA273710
+  publish_date: '2024-09-20'
+  value: null
+  reason: Change to End Date

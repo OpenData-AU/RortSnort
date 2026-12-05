@@ -1,0 +1,50 @@
+award:
+  ga_id: GA174962
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-05-03'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2023-06-30'
+  value: 90438.02
+  variation_value: 52568.92
+  recipient_name: HPA Incorporated
+  recipient_abn: '13506264631'
+  recipient_suburb: WINNELLIE
+  recipient_postcode: 0820
+  recipient_state: NT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 143006.94
+revisions:
+- ga_version_id: GA174962-V1
+  ga_id: GA174962
+  publish_date: '2022-01-11'
+  value: null
+  reason: Decrease in funding
+- ga_version_id: GA174962-V2
+  ga_id: GA174962
+  publish_date: '2022-08-04'
+  value: 1786.75
+  reason: Increase in funding
+- ga_version_id: GA174962-V3
+  ga_id: GA174962
+  publish_date: '2022-11-01'
+  value: 49781.27
+  reason: Increase in funding
+- ga_version_id: GA174962-V4
+  ga_id: GA174962
+  publish_date: '2023-01-06'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA174962-V5
+  ga_id: GA174962
+  publish_date: '2023-07-31'
+  value: 1000.9
+  reason: Increase in funding

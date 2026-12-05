@@ -1,0 +1,53 @@
+award:
+  ga_id: GA165741
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Social Support - Group
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: The Commonwealth Home Support Programme aims to support eligible older
+    people to live as independently as possible, in their own home and community,
+    for as long as they can and wish, through the provision of timely, entry-level
+    home support services.
+  approval_date: '2021-04-08'
+  publish_date: '2021-05-24'
+  start_date: '2021-05-21'
+  end_date: '2022-06-30'
+  value: 39000.82
+  variation_value: 64319.43
+  recipient_name: Mosman Municipal Council
+  recipient_abn: '94414022939'
+  recipient_suburb: MOSMAN
+  recipient_postcode: '2088'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 103320.25
+revisions:
+- ga_version_id: GA165741-V1
+  ga_id: GA165741
+  publish_date: '2022-03-18'
+  value: 19871.77
+  reason: Increase in funding
+- ga_version_id: GA165741-V2
+  ga_id: GA165741
+  publish_date: '2022-05-19'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA165741-V3
+  ga_id: GA165741
+  publish_date: '2023-04-05'
+  value: 21841.6
+  reason: Increase in funding
+- ga_version_id: GA165741-V4
+  ga_id: GA165741
+  publish_date: '2023-06-13'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA165741-V5
+  ga_id: GA165741
+  publish_date: '2024-09-13'
+  value: 22606.06
+  reason: Change to End Date

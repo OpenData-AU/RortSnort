@@ -1,0 +1,30 @@
+award:
+  ga_id: GA325794
+  uuid: null
+  agency: Department of Social Services
+  program: Financial Crisis and Material Aid - Emergency Relief
+  sub_program: Financial Crisis and Material Aid - Emergency Relief
+  category: Community Development
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2022-09-14'
+  publish_date: '2023-07-20'
+  start_date: '2023-07-01'
+  end_date: '2025-06-30'
+  value: 119708.6
+  variation_value: -89781.45
+  recipient_name: CORE Community Services Limited
+  recipient_abn: '14381178268'
+  recipient_suburb: CABRAMATTA
+  recipient_postcode: '2166'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 29927.15000000001
+revisions:
+- ga_version_id: GA325794-V1
+  ga_id: GA325794
+  publish_date: '2023-09-29'
+  value: -89781.45
+  reason: Decrease in funding

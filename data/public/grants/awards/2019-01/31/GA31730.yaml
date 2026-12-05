@@ -1,0 +1,35 @@
+award:
+  ga_id: GA31730
+  uuid: null
+  agency: Department of Social Services
+  program: Emergency Relief - Service Continuity
+  sub_program: Emergency Relief - Service Continuation
+  category: Community Development
+  go_id: null
+  selection_process: Open Competitive
+  purpose: To help people address immediate basic needs in times of financial crisis.
+  approval_date: '2018-12-07'
+  publish_date: '2019-01-08'
+  start_date: '2019-01-01'
+  end_date: '2019-12-31'
+  value: 19798.23
+  variation_value: null
+  recipient_name: The Helping Hand Association Incorporated
+  recipient_abn: '95834103843'
+  recipient_suburb: LONGFORD
+  recipient_postcode: '7301'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: null
+revisions:
+- ga_version_id: GA31730-V1
+  ga_id: GA31730
+  publish_date: '2019-11-22'
+  value: null
+  reason: Increase in funding
+- ga_version_id: GA31730-V2
+  ga_id: GA31730
+  publish_date: '2019-12-19'
+  value: null
+  reason: Decrease in funding

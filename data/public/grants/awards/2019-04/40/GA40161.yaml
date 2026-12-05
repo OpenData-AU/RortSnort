@@ -1,0 +1,47 @@
+award:
+  ga_id: GA40161
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Other Community Access
+  sub_program: Other Community Access
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: These are community access services other than those outlined in other
+    community access services, such as services offering activities designed to improve
+    service users� physical, cognitive and perceptual abilities.
+  approval_date: '2019-03-26'
+  publish_date: '2019-04-18'
+  start_date: '2019-04-04'
+  end_date: '2019-06-30'
+  value: 8121.76
+  variation_value: 67430.93
+  recipient_name: Livebetter Services Limited
+  recipient_abn: '13160259512'
+  recipient_suburb: ORANGE
+  recipient_postcode: '2800'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 75552.68999999999
+revisions:
+- ga_version_id: GA40161-V1
+  ga_id: GA40161
+  publish_date: '2019-06-11'
+  value: 33299.22
+  reason: Increase in funding
+- ga_version_id: GA40161-V2
+  ga_id: GA40161
+  publish_date: '2019-06-21'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA40161-V3
+  ga_id: GA40161
+  publish_date: '2019-06-25'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA40161-V4
+  ga_id: GA40161
+  publish_date: '2020-08-26'
+  value: 34131.71
+  reason: Change to End Date

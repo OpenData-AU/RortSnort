@@ -1,0 +1,30 @@
+award:
+  ga_id: GA174861
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Disability Support for Older Australians
+  sub_program: Disability Support for Older Australians
+  category: Social Support
+  go_id: GO4671
+  selection_process: Closed Non-Competitive
+  purpose: DSOA Program
+  approval_date: '2021-06-10'
+  publish_date: '2021-07-01'
+  start_date: '2021-07-01'
+  end_date: '2021-09-30'
+  value: 17047.0
+  variation_value: 551.13
+  recipient_name: Community Bridging Services (CBS) Incorporated
+  recipient_abn: '45719241234'
+  recipient_suburb: GILLES PLAINS
+  recipient_postcode: '5086'
+  recipient_state: SA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 17598.13
+revisions:
+- ga_version_id: GA174861-V1
+  ga_id: GA174861
+  publish_date: '2021-07-09'
+  value: 551.13
+  reason: Increase in funding

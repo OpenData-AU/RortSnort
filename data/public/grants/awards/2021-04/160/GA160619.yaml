@@ -1,0 +1,48 @@
+award:
+  ga_id: GA160619
+  uuid: null
+  agency: Department of Education
+  program: STEM - Mathematics by Inquiry
+  sub_program: STEM - Mathematics by Inquiry
+  category: Primary and Secondary Schools
+  go_id: null
+  selection_process: One-off/Ad hoc
+  purpose: The Student Support Program seeks to improve outcomes for students, particularly
+    for vulnerable and disadvantaged school students and their families including
+    those in regional and remote areas who have been disproportionately impacted by
+    COVID.
+  approval_date: '2021-02-12'
+  publish_date: '2021-04-16'
+  start_date: '2021-04-15'
+  end_date: '2025-06-30'
+  value: 9900000.0
+  variation_value: 5239500.0
+  recipient_name: Australian Academy of Science
+  recipient_abn: '90700613342'
+  recipient_suburb: ACTON
+  recipient_postcode: '2601'
+  recipient_state: ACT
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 15139500.0
+revisions:
+- ga_version_id: GA160619-V1
+  ga_id: GA160619
+  publish_date: '2025-04-09'
+  value: 2145000.0
+  reason: Additional funding announced in the 2025-26 budget for program extension
+- ga_version_id: GA160619-V2
+  ga_id: GA160619
+  publish_date: '2025-08-15'
+  value: -1245000.0
+  reason: Decrease in funding
+- ga_version_id: GA160619-V3
+  ga_id: GA160619
+  publish_date: '2025-10-07'
+  value: 2359500.0
+  reason: Previous grant variation reduction incorrect. GST also added.
+- ga_version_id: GA160619-V4
+  ga_id: GA160619
+  publish_date: '2026-07-17'
+  value: 1980000.0
+  reason: Extension of grant agreement as announced in 2026-27 Budget

@@ -1,0 +1,33 @@
+award:
+  ga_id: GA386895
+  uuid: null
+  agency: Department of Infrastructure, Transport, Regional Development, Communications,
+    Sport and the Arts
+  program: Regional Broadcasting Program
+  sub_program: Viewer Access Satellite Television (VAST) for Eastern Australia
+  category: Broadcasting and Telecommunications
+  go_id: GO7030
+  selection_process: Closed Non-Competitive
+  purpose: The VAST program provides free-to-air television services over satellite
+    for viewers across Australia where terrestrial television transmission is not
+    available.
+  approval_date: '2024-06-28'
+  publish_date: '2024-07-11'
+  start_date: '2024-07-01'
+  end_date: '2031-06-30'
+  value: 112110900.0
+  variation_value: 63715.03
+  recipient_name: Eastern Australia Satellite Broadcasters Pty Ltd
+  recipient_abn: '68142743557'
+  recipient_suburb: South Melbourne
+  recipient_postcode: '3205'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 112174615.03
+revisions:
+- ga_version_id: GA386895-V1
+  ga_id: GA386895
+  publish_date: '2025-07-09'
+  value: 63715.03
+  reason: Correcting funding value

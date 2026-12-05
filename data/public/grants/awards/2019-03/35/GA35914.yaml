@@ -1,0 +1,47 @@
+award:
+  ga_id: GA35914
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Small Residential Institutions
+  sub_program: Small Residential Institutions
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Small residential/institutions are usually located on large parcels of
+    land and provide 24-hour residential support in a congregate or cluster setting
+    of 7 to 20 beds.
+  approval_date: '2018-11-15'
+  publish_date: '2019-03-18'
+  start_date: '2019-03-02'
+  end_date: '2020-06-30'
+  value: 841972.51
+  variation_value: 1037249.24
+  recipient_name: Multicap Tasmania Inc.
+  recipient_abn: '87395581892'
+  recipient_suburb: BURNIE
+  recipient_postcode: '7320'
+  recipient_state: TAS
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1879221.75
+revisions:
+- ga_version_id: GA35914-V1
+  ga_id: GA35914
+  publish_date: '2019-06-25'
+  value: null
+  reason: Change to Start Date
+- ga_version_id: GA35914-V2
+  ga_id: GA35914
+  publish_date: '2020-08-26'
+  value: 1232433.93
+  reason: Change to End Date
+- ga_version_id: GA35914-V3
+  ga_id: GA35914
+  publish_date: '2021-02-01'
+  value: -98985.68
+  reason: Decrease in funding
+- ga_version_id: GA35914-V4
+  ga_id: GA35914
+  publish_date: '2021-03-31'
+  value: -96199.01
+  reason: Decrease in funding

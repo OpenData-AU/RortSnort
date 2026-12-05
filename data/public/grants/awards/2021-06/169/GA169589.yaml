@@ -1,0 +1,30 @@
+award:
+  ga_id: GA169589
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Cancer Controls
+  sub_program: Cancer Support, Prevention and Management
+  category: Cancer
+  go_id: GO4802
+  selection_process: Closed Non-Competitive
+  purpose: Cancer Controls
+  approval_date: '2021-05-18'
+  publish_date: '2021-06-07'
+  start_date: '2021-06-04'
+  end_date: '2024-06-30'
+  value: 1100000.0
+  variation_value: 12654.36
+  recipient_name: Children's Tumour Foundation of Australia
+  recipient_abn: '26148815534'
+  recipient_suburb: SYDNEY
+  recipient_postcode: '2000'
+  recipient_state: NSW
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 1112654.36
+revisions:
+- ga_version_id: GA169589-V1
+  ga_id: GA169589
+  publish_date: '2023-07-31'
+  value: 12654.36
+  reason: Increase in funding

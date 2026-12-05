@@ -1,0 +1,40 @@
+award:
+  ga_id: GA216023
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: CVS Residential Care
+  sub_program: CVS Residential Care
+  category: Aged Care
+  go_id: GO663
+  selection_process: Open Competitive
+  purpose: Community Visitors Scheme - Residential Care
+  approval_date: '2021-11-02'
+  publish_date: '2022-02-01'
+  start_date: '2022-01-24'
+  end_date: '2022-06-30'
+  value: 28109.57
+  variation_value: 69958.59
+  recipient_name: Nuhra Community Incorporated
+  recipient_abn: '79871757912'
+  recipient_suburb: MT LAWLEY
+  recipient_postcode: '6050'
+  recipient_state: WA
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 98068.16
+revisions:
+- ga_version_id: GA216023-V1
+  ga_id: GA216023
+  publish_date: '2022-08-04'
+  value: 67375.0
+  reason: Increase in funding
+- ga_version_id: GA216023-V2
+  ga_id: GA216023
+  publish_date: '2022-08-31'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA216023-V3
+  ga_id: GA216023
+  publish_date: '2023-08-01'
+  value: 2583.59
+  reason: Increase in funding

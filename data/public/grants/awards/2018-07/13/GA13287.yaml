@@ -1,0 +1,41 @@
+award:
+  ga_id: GA13287
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: In-Home Accommodation Support
+  sub_program: In-Home Accommodation Support
+  category: Services for People with Disabilities
+  go_id: null
+  selection_process: Closed Non-Competitive
+  purpose: Support involves individual in-home living support and/or developmental
+    programming services for people with disability, supplied independently of accommodation.
+  approval_date: '2018-01-24'
+  publish_date: '2018-07-24'
+  start_date: '2018-07-01'
+  end_date: '2019-06-30'
+  value: 21369.6
+  variation_value: 5475.970000000001
+  recipient_name: FNQ Independent Living Support Association, Inc.
+  recipient_abn: '89010918036'
+  recipient_suburb: PARRAMATTA PARK
+  recipient_postcode: '4870'
+  recipient_state: QLD
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 26845.57
+revisions:
+- ga_version_id: GA13287-V1
+  ga_id: GA13287
+  publish_date: '2019-03-19'
+  value: 21903.84
+  reason: Increase in funding
+- ga_version_id: GA13287-V2
+  ga_id: GA13287
+  publish_date: '2019-04-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA13287-V3
+  ga_id: GA13287
+  publish_date: '2020-08-26'
+  value: -16427.87
+  reason: Decrease in funding

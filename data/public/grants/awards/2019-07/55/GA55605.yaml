@@ -1,0 +1,65 @@
+award:
+  ga_id: GA55605
+  uuid: null
+  agency: Department of Health, Disability and Ageing
+  program: Specialised Support Services
+  sub_program: Commonwealth Home Support Programme
+  category: Aged Care
+  go_id: GO6821
+  selection_process: Closed Non-Competitive
+  purpose: Community Home Support
+  approval_date: '2019-03-29'
+  publish_date: '2019-07-11'
+  start_date: '2019-07-01'
+  end_date: '2020-06-30'
+  value: 76768.48
+  variation_value: 447657.94
+  recipient_name: St. Vincent's Hospital (Melbourne) Limited
+  recipient_abn: '22052110755'
+  recipient_suburb: FITZROY
+  recipient_postcode: '3065'
+  recipient_state: VIC
+  recipient_country: AUSTRALIA
+  activity_location: null
+  total_value: 524426.42
+revisions:
+- ga_version_id: GA55605-V1
+  ga_id: GA55605
+  publish_date: '2019-11-18'
+  value: 1151.53
+  reason: Increase in funding
+- ga_version_id: GA55605-V2
+  ga_id: GA55605
+  publish_date: '2020-04-20'
+  value: 159522.13
+  reason: Increase in funding
+- ga_version_id: GA55605-V3
+  ga_id: GA55605
+  publish_date: '2020-06-16'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55605-V4
+  ga_id: GA55605
+  publish_date: '2022-03-15'
+  value: 81639.82
+  reason: Increase in funding
+- ga_version_id: GA55605-V5
+  ga_id: GA55605
+  publish_date: '2022-05-24'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55605-V6
+  ga_id: GA55605
+  publish_date: '2023-05-16'
+  value: 66910.14
+  reason: Increase in funding
+- ga_version_id: GA55605-V7
+  ga_id: GA55605
+  publish_date: '2023-06-27'
+  value: null
+  reason: Change to End Date
+- ga_version_id: GA55605-V8
+  ga_id: GA55605
+  publish_date: '2024-05-31'
+  value: 138434.32
+  reason: Change to End Date
