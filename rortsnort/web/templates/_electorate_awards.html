@@ -1,0 +1,32 @@
+{% macro awards(category, items, page, count, page_size, path, other_page, static_awards_url) %}
+<section id="{{ category }}" class="card electorate-awards"{% if static %} data-awards="{{ static_awards_url }}" data-page-size="{{ page_size }}"{% endif %}>
+  <h2>{{ category|capitalize }}</h2>
+  {% if items %}
+  {% set p = category ~ '_' %}
+  <p class="small muted">Click a column heading to sort. <span class="award-range">{{ (page - 1) * page_size + 1 }}–{{ (page - 1) * page_size + items|length }} of {{ '{:,}'.format(count) }}</span>.</p>
+  <table{{ ' data-fixed-order' if not static or count > page_size }}><thead><tr>{{ sort_th('Notice and organisation', 'organisation', 'asc', prefix=p, link=not static, anchor='#' ~ category) }}{{ sort_th('Agency and ' ~ ('program' if category == 'grants' else 'description'), 'agency', 'asc', prefix=p, link=not static, anchor='#' ~ category) }}{{ sort_th('Approved' if category == 'grants' else 'Signed', 'date', prefix=p, link=not static, anchor='#' ~ category) }}{{ sort_th('Value', 'value', cls='num', prefix=p, link=not static, anchor='#' ~ category) }}</tr></thead>
+  <tbody>
+  {% for item in items %}
+    <tr><td><a href="/{{ 'grants' if category == 'grants' else 'tenders' }}/{{ item.id }}">{{ item.organisation or item.id }}</a>
+      <div class="small muted">{{ item.id }}</div>
+      {% if item.flags %}{% for flag in item.flags.split(',') %}<span class="flag"{% if flag == 'marginal_seat' and item.marginal_detail %} title="{{ item.marginal_detail }}"{% endif %}>{{ flag|flag_label }}</span> {% endfor %}{% endif %}
+    </td><td class="small">{{ item.agency or '' }}<br><span class="muted">{{ item.description or '' }}</span></td>
+    <td>{{ item.date or '–' }}</td><td class="num">{{ item.value|money }}</td></tr>
+  {% endfor %}
+  </tbody></table>
+  {% endif %}
+  {% if count > page_size %}
+  <div class="pagination">
+    {% if static %}
+      <button type="button" data-step="-1" disabled>Previous {{ category }}</button>
+      <button type="button" data-step="1">Next {{ category }}</button>
+      <span class="small" role="status"></span>
+    {% else %}
+      {% if page > 1 %}<a href="?{{ qs_with(**{category ~ '_page': page-1}) }}#{{ category }}">Previous {{ category }}</a>{% endif %}
+      {% if page * page_size < count %}<a href="?{{ qs_with(**{category ~ '_page': page+1}) }}#{{ category }}">Next {{ category }}</a>{% endif %}
+    {% endif %}
+  </div>
+  {% endif %}
+  {% if not items %}<p class="muted">{{ 'No records on this page.' if count else 'No linked records.' }}</p>{% endif %}
+</section>
+{% endmacro %}

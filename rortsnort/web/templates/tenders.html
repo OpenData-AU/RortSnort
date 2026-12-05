@@ -1,0 +1,33 @@
+{% extends "base.html" %}{% from "_align.html" import align, lobby_tags, donor_tags %}
+{% block api %} data-api="tenders"{% endblock %}
+{% block title %}Contracts{% endblock %}
+{% block body %}
+<h1>Contracts (AusTender)</h1>
+<p class="sub"><span id="list-sub">{{ "{:,}".format(total.n or 0) }} contract notices · {{ total.v|money }}</span>. Each is linked to the parliament sitting and the government in office when it was signed. Electorates are based on the supplier's address, which is often a head office.</p>
+<div class="note">Supplier tags: "Company donor" means political donations were disclosed under a name matched to the supplier, in AEC returns or state and territory disclosures, with high or medium match confidence. "Board donor" and "Executive donor" mean a director or executive in our hand-collected officer list appears as a possible AEC donor. Matches are by name, so treat them as leads to check, not findings.</div>
+{% if not static or api_base %}<form class="filters" method="get">
+  <label>Search<input name="q" value="{{ f.q or '' }}" placeholder="supplier, description…"></label>
+  <label>Agency<select name="agency"><option value="">All</option>{% for a in opts.agencies %}<option {{ 'selected' if f.agency == a }}>{{ a }}</option>{% endfor %}</select></label>
+  <label>Parliament<select name="parliament"><option value="">All</option>{% for p in opts.parliaments %}<option value="{{ p.pid }}" {{ 'selected' if f.parliament == p.pid|string }}>{{ p.name }} ({{ p.election_date[:4] }})</option>{% endfor %}</select></label>
+  <label>Supplier electorate<select name="electorate"><option value="">All</option>{% for e in opts.electorates %}<option {{ 'selected' if f.electorate == e }}>{{ e }}</option>{% endfor %}</select></label>
+  <label>Signed from<input type="date" name="date_from" value="{{ f.date_from or '' }}"></label>
+  <label>Signed to<input type="date" name="date_to" value="{{ f.date_to or '' }}"></label>
+  <label>Min value<input name="min_value" value="{{ f.min_value or '' }}" size="8" inputmode="numeric"></label>
+  <label>Max value<input name="max_value" value="{{ f.max_value or '' }}" size="8" inputmode="numeric"></label>
+  <fieldset class="flag-filters"><legend>Supplier is</legend>{% for code, v in CONTRACT_FLAGS.items() %}<label><input type="checkbox" name="flag" value="{{ code }}" {{ 'checked' if code in (f.flag or []) }}> {{ v[0] }}</label>{% endfor %}</fieldset>
+  <input type="hidden" name="sort" value="{{ request.query_params.get('sort', '') }}"><input type="hidden" name="dir" value="{{ request.query_params.get('dir', '') }}">
+  <button type="submit">Apply</button>
+  <a class="small" href="{{ request.url.path }}">Reset</a>
+</form>{% endif %}
+<div class="card"><table{{ ' data-fixed-order' if server_sort() }}><thead><tr>{{ sort_th('CN', 'cn', 'asc') }}{{ sort_th('Supplier', 'supplier', 'asc') }}{{ sort_th('Agency', 'agency', 'asc') }}{{ sort_th('Description', 'description', 'asc') }}{{ sort_th('Value', 'value', cls='num') }}{{ sort_th('Signed', 'date') }}{{ sort_th('Government', 'government') }}{{ sort_th('Parliament', 'parliament') }}{{ sort_th('Supplier electorate', 'electorate', 'asc') }}</tr></thead><tbody id="list-rows">
+{% for c in items %}<tr><td><a href="/tenders/{{ c.cn_id }}">{{ c.cn_id }}</a> <a class="ext" href="{{ c.cn_id|source_url }}" target="_blank" rel="noopener" title="View on AusTender">↗</a></td>
+<td class="small">{% if c.abn %}<a href="/entities/{{ c.abn }}">{{ c.suppliers }}</a>{% else %}{{ c.suppliers }}{% endif %}{% if c.lobbying or c.donor_entity or c.donor_officers %}<br>{{ lobby_tags(c.lobbying) }}{{ donor_tags(c.donor_entity, c.donor_officers) }}{% endif %}</td>
+<td class="small">{{ c.agency }}</td><td class="small">{{ c.description or '' }}</td><td class="num">{{ c.value|money }}</td>
+<td class="small">{{ c.date_signed or '' }}{% if c.period == 'caretaker' %}<br><b>caretaker</b>{% endif %}</td>
+<td class="small">{% if c.prime_minister %}{{ c.prime_minister|pm_name }}<br><span class="muted">{{ c.government_group|gov_group }}</span>{% else %}<span class="muted">–</span>{% endif %}</td>
+<td class="small">{{ c.parliament or '' }}</td>
+<td class="small">{{ c.electorate or '' }} {{ align(c.alignment) if c.electorate }}</td></tr>
+{% else %}<tr><td colspan="9" class="muted">No contracts match.</td></tr>{% endfor %}
+</tbody></table>
+{% if not static or api_base %}<div class="pager" id="list-pager">{% if page > 1 %}<a href="?{{ qs_with(page=page-1) }}">← Previous</a>{% endif %}{% if more %}<a href="?{{ qs_with(page=page+1) }}">Next →</a>{% endif %}</div>{% endif %}</div>
+{% endblock %}

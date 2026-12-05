@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Parliaments{% endblock %}
+{% block body %}
+<h1>Parliaments and governments</h1>
+<p class="sub">Source: APH Parliamentary Handbook. A grant or contract dated after a parliament's dissolution but before the next election falls in the caretaker period.</p>
+<div class="grid2">
+<div class="card"><h2>Parliaments</h2><table><tr><th>Parliament</th><th>Elected</th><th>Dissolved</th><th class="num">Grants</th><th class="num">Grant $</th><th class="num">Contracts</th></tr>
+{% for p in ps if p.pid >= 38 %}<tr><td><a href="/?parliament={{ p.pid }}">{{ p.name }}</a></td><td>{{ p.election_date }}</td><td>{{ p.dissolution_date or '' }}</td><td class="num">{{ "{:,}".format(p.grants) }}</td><td class="num">{{ p.grant_value|money }}</td><td class="num">{{ "{:,}".format(p.contracts) }}</td></tr>{% endfor %}</table></div>
+<div class="card"><h2>Governments</h2><table><tr><th>Prime Minister</th><th>From</th><th>To</th><th>Government</th><th>Opposition</th></tr>
+{% for g in govs if g.start_date >= '1980' %}<tr><td>{{ g.prime_minister }}</td><td>{{ g.start_date }}</td><td>{{ g.end_date or 'current' }}</td><td>{{ g.government_group }}</td><td>{{ g.opposition_group }}</td></tr>{% endfor %}</table></div></div>
+{% endblock %}

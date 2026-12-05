@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Grant leaderboard{% endblock %}
+{% macro seat_link(name, state) %}
+  <a href="{{ electorate_url(name, state) }}">{{ name }}</a>{% if state %} <span class="muted small">{{ state }}</span>{% endif %}
+{% endmacro %}
+{% macro board(entries, by_member) %}
+<div class="leaderboard-scroll">
+<table data-fixed-order>
+  <thead><tr>
+    <th scope="col" class="num">Rank</th>
+    {% if by_member %}<th scope="col">Member</th>{% endif %}
+    <th scope="col">{{ 'Electorates' if by_member else 'Electorate' }}</th>
+    <th scope="col" class="num"{% if metric == 'value' %} aria-sort="descending"{% endif %}>Total grant value</th>
+    <th scope="col" class="num"{% if metric == 'count' %} aria-sort="descending"{% endif %}>Grant count</th>
+    <th scope="col" class="num"{% if metric == 'largest' %} aria-sort="descending"{% endif %}>Largest grant</th>
+  </tr></thead>
+  <tbody>
+  {% for position, row in entries %}
+    <tr>
+      <td class="num">{{ position if position is not none else '–' }}</td>
+      {% if by_member %}<td>{{ row.name }}</td>{% endif %}
+      <td>{% for name, state in row.seats|sort %}{{ seat_link(name, state) }}{% if not loop.last %}<br>{% endif %}{% endfor %}</td>
+      <td class="num"{% if row.value is not none %} title="${{ '{:,.2f}'.format(row.value) }}"{% endif %}>{{ row.value|money }}</td>
+      <td class="num">{{ '{:,}'.format(row.count) }}</td>
+      <td class="num">{% if row.largest_id %}
+        <a href="/grants/{{ row.largest_id }}" title="${{ '{:,.2f}'.format(row.largest) }}">{{ row.largest|money }}</a><br>
+        <span class="small muted">{{ row.largest_recipient or row.largest_id }}</span>
+      {% else %}–{% endif %}</td>
+    </tr>
+  {% else %}
+    <tr><td colspan="{{ 6 if by_member else 5 }}" class="muted">No linked grants are available.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endmacro %}
+{% block body %}
+<h1>Grant leaderboard</h1>
+<p class="sub">Rankings cover all loaded GrantConnect awards linked to a recipient electorate. Grant values include recorded variations.</p>
+<nav class="tabs" aria-label="Rank by">
+  {% for code, label in metrics.items() %}
+    <a href="{{ '/leaderboard' if code == 'value' else '/leaderboard/' ~ code }}"{% if code == metric %} class="on" aria-current="page"{% endif %}>{{ label }}</a>
+  {% endfor %}
+</nav>
+<p><a href="#members">Members of Parliament</a> · <a href="#electorates">Electorates</a></p>
+<section class="card leaderboard" id="members">
+  <h2>Members of Parliament</h2>
+  <p class="sub">Grants are grouped by the local MP in office on the award date used by RortSnort, across all linked terms. Totals describe funding to recipients in the MP’s electorate.</p>
+  {{ board(members, true) }}
+</section>
+<section class="card leaderboard" id="electorates">
+  <h2>Electorates</h2>
+  <p class="sub">Each division includes every grant linked to it, including awards made while the seat was vacant.</p>
+  {{ board(seats, false) }}
+</section>
+{% endblock %}

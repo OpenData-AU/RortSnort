@@ -1,0 +1,56 @@
+{% extends "base.html" %}{% from "_align.html" import align %}
+{% from "_electorate_awards.html" import awards with context %}
+{% block title %}{{ name }}{% endblock %}
+{% block body %}
+<p><a href="/electorates">All electorates</a> · <a href="/electorate-map">Grant map</a></p>
+<h1>Division of {{ name }}</h1>
+<p class="sub">{{ state }}{% if not seat.current %} · Historical division{% endif %}</p>
+<div class="tiles">
+  <div class="tile"><div class="k">Linked grants</div><div class="v">{{ (summary.grant_value or 0)|money }}</div><a href="#grants">{{ '{:,}'.format(summary.grants) }} awards</a></div>
+  <div class="tile"><div class="k">Linked contracts</div><div class="v">{{ (summary.contract_value or 0)|money }}</div><a href="#contracts">{{ '{:,}'.format(summary.contracts) }} notices</a></div>
+  <div class="tile"><div class="k">Marginal seat and near election</div><div class="v">{{ '{:,}'.format(summary.marginal_near) }}</div><a href="#results">Election history</a></div>
+</div>
+<p class="small muted">Funding is linked by recipient or supplier address using the boundary set in force at the record date where available. Award values may include later variations.</p>
+<div class="grid2">
+  <section class="card"><h2>Current and previous MPs</h2>
+    {% if members %}
+    <table><thead><tr><th>Member</th><th>Affiliation during service</th><th>From</th><th>To</th></tr></thead><tbody>
+    {% for m in members %}<tr><td>{{ m.display_name }}</td><td>{{ m.parties or '–' }}</td><td>{{ m.start_date }}</td><td>{{ m.end_date or 'Current' }}</td></tr>{% endfor %}
+    </tbody></table>
+    {% else %}<p class="muted">No parliamentary service records loaded.</p>{% endif %}
+  </section>
+  <section class="card" id="results"><h2>AEC election results</h2>
+    {% if history %}
+    <table><thead><tr><th>Poll</th><th>Elected</th><th class="num">TCP margin</th><th>Before poll</th></tr></thead><tbody>
+    {% for r in history %}
+    <tr><td><a href="{{ r.source_url }}">{{ r.poll_date }}</a><br><span class="muted small">{{ 'By-election' if r.event_kind == 'by-election' else 'General election' }}</span></td>
+    <td>{{ r.winner }}<br><span class="muted small">{{ r.party }}</span></td>
+    <td class="num">{{ '%.2f'|format(r.margin) }} pp<br><span class="{{ 'flag' if r.status == 'Marginal' else 'small muted' }}"{% if r.marginal_detail %} title="{{ r.marginal_detail }}"{% endif %}>{{ r.status }}</span></td>
+    <td>{% if r.prior_status %}{{ '%.2f'|format(r.prior_margin) }} pp<br><span class="{{ 'flag' if r.prior_status == 'Marginal' else 'small muted' }}"{% if r.prior_marginal_detail %} title="{{ r.prior_marginal_detail }}"{% endif %}>{{ r.prior_status }}</span>{% else %}Unknown{% endif %}</td></tr>
+    {% endfor %}
+    </tbody></table>
+    <p class="small muted">Margin is the winner’s share of the final two-candidate-preferred vote above 50%. Marginal means under 6 percentage points. The preceding recorded result is matched by division name and state. Redistributions can change the margin.</p>
+    {% else %}<p class="muted">No AEC two-candidate-preferred results loaded for this division.</p>{% endif %}
+  </section>
+</div>
+{% if by_year %}
+<div class="card"><h2>Grant dollars by year</h2>
+<div class="legend"><span class="pill"><span class="sw government"></span>Government</span><span class="pill"><span class="sw opposition"></span>Opposition</span><span class="pill"><span class="sw crossbench"></span>Crossbench</span><span class="pill"><span class="sw vacant"></span>Vacant</span></div>
+<div class="legend"><span class="muted">Background:</span><span class="pill"><span class="sw" style="background:var(--p-alp);opacity:.3"></span>Labor government</span><span class="pill"><span class="sw" style="background:var(--p-coalition);opacity:.3"></span>Coalition government</span></div>
+<div id="c-year" class="chart"></div>
+<details><summary>Table view</summary><table><tr><th>Year</th><th>Member</th><th>Party</th><th>Side</th><th class="num">Grants</th><th class="num">Value</th></tr>
+{% for r in by_year %}<tr><td>{{ r.year }}</td><td>{{ r.member_name or '–' }}</td><td>{{ r.party_name or '' }}</td><td>{{ align(r.alignment) }}</td><td class="num">{{ r.n }}</td><td class="num">{{ r.v|money }}</td></tr>{% endfor %}</table></details></div>
+{% endif %}
+{% set path = electorate_url(name, state) %}
+{{ awards('grants', grants, grants_page, summary.grants, page_size, path, contracts_page, static_awards_url('grants')) }}
+{{ awards('contracts', contracts, contracts_page, summary.contracts, page_size, path, grants_page, static_awards_url('contracts')) }}
+{% endblock %}
+{% block scripts %}{% if static %}<script src="/static/electorate-awards.js" defer></script>{% endif %}{% if by_year %}<script>
+const rows = {{ by_year|tojson_safe }};
+const years = yearSpan(rows.map(d => d.year).filter(Boolean));
+const yMax = d3.max(d3.rollups(rows, v => d3.sum(v, d => d.v || 0), d => d.year), d => d[1]) || 1;
+mount("c-year", w => Plot.plot({width: w, height: 260, style: plotStyle(), marginLeft: 60, color: alignColor(),
+  x: {label: null, type: "band", domain: years}, y: {label: "grant $", grid: true, tickFormat: fmtMoney},
+  marks: [...govBandsBand(years, yearRange, 0, yMax * 1.05), Plot.barY(rows, Plot.stackY({x: "year", y: "v", fill: d => d.alignment || "unknown", order: d => ALIGN.indexOf(d.alignment), inset: 1, rx: 2,
+    tip: true, title: d => `${d.year} · ${d.member_name || "vacant"} (${d.party_name || "–"})\n${fmtMoney(d.v)}, ${d.n} grants\n${govText(govsIn(...yearRange(d.year)))}`})), Plot.ruleY([0])]}));
+</script>{% endif %}{% endblock %}

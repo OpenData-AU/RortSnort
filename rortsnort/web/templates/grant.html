@@ -1,0 +1,40 @@
+{% extends "base.html" %}{% from "_align.html" import align %}
+{% block title %}{{ g.ga_id }}{% endblock %}
+{% block body %}
+<p class="small"><a href="/grants">← Grants</a></p>
+<h1>{{ g.recipient_name or g.ga_id }}</h1>
+{% from "_align.html" import lobby_tags %}{% if lobbying %}<p><a href="#lobbying">{{ lobby_tags(lobbying) }}</a></p>{% endif %}
+<p class="sub">{{ g.ga_id }} · {{ g.total_value|money }}{% if g.variation_value %} <span class="small">(originally {{ g.value|money }}, varied by {{ g.variation_value|money }})</span>{% endif %} · {{ g.agency }} · <a href="{{ g.ga_id|source_url }}" target="_blank" rel="noopener">View on GrantConnect ↗</a></p>
+{% if flags %}<div class="card" style="border-left: 4px solid #fbb315"><h2>Why this grant is flagged</h2>
+<p class="sub">Automated checks for unusual features. Each is a reason to look closer, not evidence of wrongdoing. <a href="/unusual">How flags work</a></p>
+<table>{% for fl in flags %}<tr><td><span class="flag"{% if fl.flag == 'marginal_seat' and fl.detail %} title="{{ fl.detail }}"{% endif %}>{{ fl.flag|flag_label }}</span></td><td class="small">{{ fl.detail or '' }}</td></tr>{% endfor %}</table></div>{% endif %}
+<div class="grid2">
+<div class="card"><h2>Political context</h2>
+<dl class="kv">
+  <dt>Date used</dt><dd>{{ ctx.basis_date or '–' }} <span class="muted small">({{ (ctx.basis_field or '')|replace('_',' ') }})</span></dd>
+  <dt>Parliament</dt><dd>{% if ctx.parliament_pid %}<a href="/parliaments">{{ ctx.parliament }}</a>{% else %}–{% endif %}{% if ctx.period == 'caretaker' %} · <b>caretaker period</b>{% endif %}</dd>
+  <dt>Government</dt><dd>{{ ctx.prime_minister or '–' }} {% if ctx.government_group %}<span class="muted">({{ ctx.government_group }})</span>{% endif %}</dd>
+  <dt>Electorate</dt><dd>{% if loc %}<a href="/electorates/{{ loc.electorate|urlencode }}">{{ loc.electorate }}</a> <span class="muted small">confidence {{ (loc.confidence*100)|round|int }}% · {{ loc.method|replace('_',' ') }} · boundaries {{ loc.boundary_set_id }}</span>{% else %}<span class="muted">could not be placed</span>{% endif %}</dd>
+  {% if alts %}<dt>Also overlaps</dt><dd class="small">{% for a in alts %}{{ a[0] }} ({{ (a[1]*100)|round|int }}%){{ ', ' if not loop.last }}{% endfor %}</dd>{% endif %}
+  <dt>Local member</dt><dd>{{ (mem.member_name if mem else None) or '–' }}{% if mem and mem.party_name %} · {{ mem.party_name }}{% endif %}</dd>
+  <dt>Member's side</dt><dd>{{ align(mem.alignment if mem else None) }}</dd>
+</dl></div>
+<div class="card"><h2>Grant</h2>
+<dl class="kv">
+  <dt>Program</dt><dd>{{ g.program or '–' }}{% if g.sub_program %} / {{ g.sub_program }}{% endif %}</dd>
+  <dt>Category</dt><dd>{{ g.category or '–' }}</dd>
+  <dt>Selection process</dt><dd>{{ g.selection_process or '–' }}</dd>
+  <dt>Purpose</dt><dd>{{ g.purpose or '–' }}</dd>
+  <dt>Approved / published</dt><dd>{{ g.approval_date or '–' }} / {{ g.publish_date or '–' }}</dd>
+  <dt>Term</dt><dd>{{ g.start_date or '?' }} → {{ g.end_date or '?' }}</dd>
+  <dt>Recipient location</dt><dd>{{ [g.recipient_suburb, g.recipient_state, g.recipient_postcode]|select|join(', ') or '–' }}</dd>
+  {% if g.activity_location %}<dt>Activity location</dt><dd>{{ g.activity_location }}</dd>{% endif %}
+  {% if go %}<dt>Opportunity</dt><dd><a href="{{ go.go_id|source_url }}" target="_blank" rel="noopener">{{ go.go_id }} ↗</a>: {{ go.title }} <span class="muted small">({{ go.go_type or '' }}, {{ go.selection_process or '' }})</span></dd>{% elif g.go_id %}<dt>Opportunity</dt><dd><a href="{{ g.go_id|source_url }}" target="_blank" rel="noopener">{{ g.go_id }} ↗</a> <span class="muted small">(details not fetched)</span></dd>{% endif %}
+</dl>
+{% if versions %}<h3>Variations</h3><table><tr><th>ID</th><th>Published</th><th class="num">Value</th><th>Reason</th></tr>{% for v in versions %}<tr><td>{{ v.ga_version_id }} <a class="ext" href="{{ v.ga_version_id|source_url }}" target="_blank" rel="noopener" title="View on GrantConnect">↗</a></td><td>{{ v.publish_date or '' }}</td><td class="num">{{ v.value|money }}</td><td class="small">{{ v.reason or '' }}</td></tr>{% endfor %}</table>{% endif %}
+</div></div>
+<div class="card"><h2>Recipient</h2>{% set abn = g.recipient_abn %}{% include "_entity_panel.html" %}{% if abn %}<p><a href="/entities/{{ abn }}">All grants and contracts to this ABN →</a></p>{% endif %}</div>
+{% include "_lobbying.html" %}
+{% include "_matches.html" %}
+<details class="card"><summary>Source data</summary><pre>{{ raw|tojson_safe }}</pre></details>
+{% endblock %}

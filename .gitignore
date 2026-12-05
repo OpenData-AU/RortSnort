@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- RortSnort
+data/raw/
+data/inbox/
+data/*.sqlite*
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+data/.stamps/
+data/logs/
+data/research/
+site/
+data/browser/
+
+# macOS
+.DS_Store
+
+# Raw GrantConnect exports dropped at the top of data/ (import them via data/inbox/)
+data/*.csv
+data/*.xlsx

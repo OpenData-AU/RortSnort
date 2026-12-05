@@ -1,0 +1,19 @@
+{% if e %}
+<dl class="kv">
+  <dt>ABN</dt><dd>{{ e.abn }} ({{ e.status }}{% if e.status_from %} since {{ e.status_from }}{% endif %}) · <a href="https://abr.business.gov.au/ABN/View?abn={{ e.abn }}" rel="noopener">ABN Lookup</a></dd>
+  <dt>Entity type</dt><dd>{{ e.entity_type or '–' }}</dd>
+  <dt>Legal name</dt><dd>{{ e.name }}</dd>
+  {% if names %}<dt>Other names</dt><dd>{% for n in names %}{{ n.name }} <span class="muted small">({{ n.name_type }})</span>{{ '; ' if not loop.last }}{% endfor %}</dd>{% endif %}
+  <dt>Location</dt><dd>{{ e.state or '' }} {{ e.postcode or '' }}</dd>
+  {% if e.acn %}<dt>ACN</dt><dd>{{ e.acn }}</dd>{% endif %}
+  {% if e.gst_from %}<dt>GST registered</dt><dd>from {{ e.gst_from }}</dd>{% endif %}
+  {% if e.dgr_from %}<dt>DGR</dt><dd>from {{ e.dgr_from }}</dd>{% endif %}
+</dl>
+{% else %}<p class="muted small">No ABR record loaded for this recipient{% if not abn %} (no ABN given){% endif %}.</p>{% endif %}
+{% if asic %}
+<h3>ASIC company record</h3>
+<dl class="kv"><dt>Name</dt><dd>{{ asic.name }}</dd><dt>Type / class</dt><dd>{{ asic.company_type }} / {{ asic.company_class }} {{ asic.sub_class or '' }}</dd>
+<dt>Status</dt><dd>{{ asic.status }}</dd><dt>Registered</dt><dd>{{ asic.registered or '–' }}{% if asic.deregistered %}, deregistered {{ asic.deregistered }}{% endif %}</dd>
+{% if asic.previous_names %}<dt>Previous names</dt><dd>{% for p in asic.previous_names|fromjson %}{{ p.name }}{% if p.until %} <span class="muted small">(until {{ p.until }})</span>{% endif %}{{ '; ' if not loop.last }}{% endfor %}</dd>{% endif %}
+</dl>
+{% endif %}

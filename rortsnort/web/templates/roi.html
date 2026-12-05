@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block api %} data-api="roi"{% endblock %}
+{% block title %}Donor return on investment{% endblock %}
+{% block body %}
+<h1>Donor "return on investment"</h1>
+<p class="sub">Entities that disclosed political donations and also received federal grants or contracts: dollars received for every dollar donated.</p>
+<div class="note">This ratio shows coincidence, not cause. Big firms donate and also win big contracts for reasons that may have nothing to do with each other, and contract revenue is not profit. Donations come from AEC returns, matched to the entity by name ("high" means an exact name or the same trust). Use this page to decide what to look at, not as a finding.</div>
+
+{% if not static or api_base %}<form class="filters" method="get">
+  <label>Min donated<input name="min_donated" value="{{ min_donated|int }}" size="8"></label>
+  <label>Match tier<select name="tier"><option value="high" {{ 'selected' if tier == 'high' }}>high only</option><option value="medium" {{ 'selected' if tier == 'medium' }}>high + medium</option></select></label>
+  <label>Count<select name="include">{% for v, l in [('both','grants + contracts'),('grants','grants only'),('contracts','contracts only')] %}<option value="{{ v }}" {{ 'selected' if include == v }}>{{ l }}</option>{% endfor %}</select></label>
+  <label>Donations to<select name="party"><option value="">any party</option>{% for v in ['ALP','COALITION','GRN','OTHER'] %}<option {{ 'selected' if party == v }}>{{ v }}</option>{% endfor %}</select></label>
+  <label><span>Only awards after first donation</span><input type="checkbox" name="after_first_donation" value="1" {{ 'checked' if after }}></label>
+  <input type="hidden" name="sort" value="{{ request.query_params.get('sort', '') }}"><input type="hidden" name="dir" value="{{ request.query_params.get('dir', '') }}">
+  <button>Apply</button>
+  <a class="small" href="/roi.csv?{{ request.url.query }}" data-api-csv="/roi.csv">download CSV</a>
+</form>{% endif %}
+
+<div class="tiles" id="roi-tiles">
+  <div class="tile"><div class="k">Donor entities that received money</div><div class="v">{{ "{:,}".format(items|length) }}</div></div>
+  <div class="tile"><div class="k">They donated</div><div class="v">{{ tot_d|money }}</div></div>
+  <div class="tile"><div class="k">They received</div><div class="v">{{ tot_r|money }}</div></div>
+  <div class="tile"><div class="k">Overall $ received per $1 donated</div><div class="v">{{ "{:,.0f}".format(tot_r / tot_d) if tot_d else '–' }}</div></div>
+  <div class="tile"><div class="k">Median per entity</div><div class="v">{{ "{:,.0f}".format(median) if median else '–' }}</div></div>
+</div>
+
+<div class="card">
+  <h2>Donated vs received, per entity</h2>
+  <p class="sub">Click a dot to open that entity. Both axes are logarithmic. Dotted guides mark 10×, 1,000× and 100,000× returns. Hover a dot for the entity.</p>
+  <div id="c-roi" class="chart"></div>
+</div>
+
+<div class="card">
+<table{{ ' data-fixed-order' if server_sort() }}><thead><tr><th>#</th>{{ sort_th('Entity', 'name', 'asc') }}{{ sort_th('Donated', 'donated', cls='num') }}{{ sort_th('To', 'to') }}{{ sort_th('Years', 'years') }}{{ sort_th('Grants', 'grants', cls='num') }}{{ sort_th('Contracts', 'contracts', cls='num') }}{{ sort_th('Received', 'received', cls='num') }}{{ sort_th('$ per $1', 'roi', cls='num') }}</tr></thead><tbody id="list-rows">
+{% for r in items[:500] %}<tr>
+  <td class="muted">{{ loop.index }}</td>
+  <td><a href="/entities/{{ r.abn }}">{{ r.name or r.abn }}</a><br><span class="muted small">{{ (r.aec_names or '')[:120] }}</span></td>
+  <td class="num">{{ r.donated|money }}<br><span class="muted small">{{ r.n_donations }} receipts</span></td>
+  <td class="small">{% if r.to_coalition %}Coalition {{ r.to_coalition|money }}<br>{% endif %}{% if r.to_alp %}ALP {{ r.to_alp|money }}<br>{% endif %}{% if r.to_other %}other {{ r.to_other|money }}{% endif %}</td>
+  <td class="small">{{ r.first_fy }}{% if r.last_fy != r.first_fy %}–{{ r.last_fy }}{% endif %}</td>
+  <td class="num">{{ r.grant_value|money }}<br><span class="muted small">{{ r.n_grants }}</span></td>
+  <td class="num">{{ r.contract_value|money }}<br><span class="muted small">{{ r.n_contracts }}</span></td>
+  <td class="num">{{ r.received|money }}</td>
+  <td class="num"><b>{{ "{:,.0f}".format(r.roi) }}</b></td>
+</tr>{% else %}<tr><td colspan="9" class="muted">No donor entities with grants or contracts under these filters. Donor matching runs during <code>rortsnort link donors</code>.</td></tr>{% endfor %}
+</tbody></table>
+<p class="small muted" id="list-sub">{% if items|length > 500 %}Showing 500 of {{ items|length }}. Download the CSV for all.{% endif %}</p>
+</div>
+{% endblock %}
+
+{% block scripts %}<script>
+function drawRoi(items) {
+const pts = items.slice(0, 2000).filter(d => d.donated > 0 && d.received > 0);
+const lo = Math.max(1, d3.min(pts, d => d.donated) || 1), hi = d3.max(pts, d => d.donated) || 10;
+const guides = [10, 1e3, 1e5].map(k => ({k, pts: [{x: lo, y: lo * k}, {x: hi, y: hi * k}]}));
+mount("c-roi", w => clickable(Plot.plot({
+  width: w, height: 420, style: plotStyle(), marginLeft: 70, marginBottom: 40,
+  x: {type: "log", label: "donated ($)", tickFormat: fmtMoney, grid: true},
+  y: {type: "log", label: "grants + contracts received ($)", tickFormat: fmtMoney, grid: true},
+  marks: [
+    ...guides.map(g => Plot.line(g.pts, {x: "x", y: "y", stroke: css("--text-secondary"), strokeDasharray: "2,4", strokeWidth: 1})),
+    ...guides.map(g => Plot.text([g.pts[1]], {x: "x", y: "y", text: () => `${g.k.toLocaleString()}×`, dx: -4, textAnchor: "end", fill: css("--text-secondary")})),
+    Plot.dot(pts, {x: "donated", y: "received", r: 4, fill: css("--gov"), stroke: css("--surface-1"), strokeWidth: 1, fillOpacity: 0.8,
+      tip: true, title: d => `${d.name || d.abn}\ndonated ${fmtMoney(d.donated)} · received ${fmtMoney(d.received)}\n${Math.round(d.roi).toLocaleString()}× per $1\nClick to open`}),
+  ]}), d => d.abn ? entityUrl(d.abn) : null));
+}
+drawRoi({{ items[:2000]|tojson_safe }});
+</script>{% endblock %}

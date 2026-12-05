@@ -1,0 +1,23 @@
+{% extends "base.html" %}{% from "_align.html" import align %}{% from "_people.html" import officers_table %}
+{% block title %}{{ display }}{% endblock %}
+{% block body %}
+<h1>{{ display }}</h1>
+<p class="sub">{% from "_align.html" import lobby_tags %}{{ lobby_tags(lobbying) }}ABN {{ abn }} · {{ grants|length }} grants ({{ grants|total('total_value')|money }}) · {{ contracts|length }} contracts ({{ contracts|total('value')|money }})</p>
+<div id="entity-money"></div>
+<div class="card"><h2>Registration</h2>{% include "_entity_panel.html" %}
+{% if hist %}<h3>History (ABN Lookup)</h3><table><tr><th>Kind</th><th>Value</th><th>From</th><th>To</th></tr>{% for h in hist %}<tr><td>{{ h.kind }}</td><td>{{ h.value }}</td><td>{{ h.from_date or '' }}</td><td>{{ h.to_date or '' }}</td></tr>{% endfor %}</table>{% endif %}
+</div>
+{% if officers %}<div class="card"><h2>Directors and officers</h2>
+<p class="sub">Compiled from the sources linked below ({{ officers|length }} positions). Flags are name matches to check, not findings. <a href="/people#org-{{ officers[0].abn or officers[0].acn }}">All organisations</a></p>
+{{ officers_table(officers) }}</div>{% endif %}
+{% include "_lobbying.html" %}
+{% include "_matches.html" %}
+{% if grants %}<div class="card"><h2>Grants</h2><table><tr><th>Grant</th><th>Agency / program</th><th class="num">Value</th><th>Date</th><th>Government</th><th>Electorate</th><th>Member</th><th>Side</th></tr>
+{% for g in grants %}<tr><td><a href="/grants/{{ g.ga_id }}">{{ g.ga_id }}</a> <a class="ext" href="{{ g.ga_id|source_url }}" target="_blank" rel="noopener" title="View on GrantConnect">↗</a></td><td class="small">{{ g.agency }}<br><span class="muted">{{ g.program or '' }}</span></td><td class="num">{{ g.total_value|money }}</td><td>{{ g.basis_date or '' }}</td><td class="small">{% if g.prime_minister %}{{ g.prime_minister|pm_name }}<br><span class="muted">{{ g.government_group|gov_group }}</span>{% else %}<span class="muted">–</span>{% endif %}</td><td>{{ g.electorate or '' }}</td><td class="small">{{ g.member_name or '' }}</td><td>{{ align(g.alignment) }}</td></tr>{% endfor %}</table></div>{% endif %}
+{% if contracts %}<div class="card"><h2>Contracts</h2><table><tr><th>CN</th><th>Agency</th><th>Description</th><th class="num">Value</th><th>Signed</th></tr>
+{% for c in contracts %}<tr><td><a href="/tenders/{{ c.cn_id }}">{{ c.cn_id }}</a> <a class="ext" href="{{ c.cn_id|source_url }}" target="_blank" rel="noopener" title="View on AusTender">↗</a></td><td class="small">{{ c.agency }}</td><td class="small">{{ c.description or '' }}</td><td class="num">{{ c.value|money }}</td><td>{{ c.date_signed or '' }}</td></tr>{% endfor %}</table></div>{% endif %}
+{% endblock %}
+{% block scripts %}
+<script src="/static/entity_charts.js"></script>
+<script>renderEntityMoney(document.getElementById("entity-money"), {{ money_data|tojson_safe }});</script>
+{% endblock %}

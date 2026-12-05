@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}{{ {'g': 'Grant', 'c': 'Contract', 'e': 'Entity', 'search': 'Search', 'notfound': 'Not found'}[kind] }}{% endblock %}
+{% block body %}
+{% if kind == 'search' %}
+<h1>Search recipients and suppliers</h1>
+<p class="sub">Search by name or ABN across every grant recipient and contract supplier.</p>
+<div class="filters"><label>Name or ABN<input id="q" autofocus placeholder="e.g. Sitzler, 33051775556" size="40"></label></div>
+<div class="card"><table><thead><tr><th>Entity</th><th>ABN</th><th class="num">Grants</th><th class="num">Contracts</th><th>Donor</th></tr></thead><tbody id="results"><tr><td colspan="5" class="muted">Loading index…</td></tr></tbody></table></div>
+{% elif kind == 'notfound' %}
+<h1>Page not found</h1>
+<p class="sub">Try the <a href="/">overview</a> or <a href="/search/">search recipients and suppliers</a>.</p>
+{% else %}
+<div id="detail"><p class="muted">Loading…</p></div>
+{% endif %}
+{% endblock %}
+{% block scripts %}{% if kind != 'notfound' %}
+<script>window.RS_KIND = {{ kind|tojson }};</script>
+<script src="/static/entity_charts.js"></script>
+<script src="/static/detail.js"></script>
+{% endif %}{% endblock %}

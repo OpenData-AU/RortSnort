@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Electorate grant map{% endblock %}
+{% block body %}
+<p><a href="/electorates">All electorates</a></p>
+<h1>Grant funding by electorate</h1>
+<p class="sub">The map totals GrantConnect award values by recipient electorate, using the boundaries that were used to place each award.</p>
+{% if sets %}
+<section class="card electorate-map">
+  <div class="map-controls">
+    <label for="map-boundaries">Boundary set</label>
+    <select id="map-boundaries">
+    {% for set in sets %}
+      <option value="{{ set.set_id }}" data-source="{{ set.source_url }}">{{ set.effective_from }}{% if set.effective_to %} to {{ set.effective_to }}{% else %} onward{% endif %}</option>
+    {% endfor %}
+    </select>
+    <label for="map-division">Find a division</label>
+    <select id="map-division"><option value="">Select a division</option></select>
+    <button id="map-reset" type="button">Reset zoom</button>
+  </div>
+  <p id="map-status" class="small" aria-live="polite">Loading map…</p>
+  <canvas id="division-map" aria-label="Map of federal electorate grant totals. The same values are in the table below."></canvas>
+  <div class="map-key"><span class="map-zero">No recorded value</span><span id="map-min"></span><span class="map-ramp"></span><span id="map-max"></span></div>
+  <p class="small muted">The colour scale is logarithmic. Awards without an assigned electorate are excluded. <a id="boundary-source" href="{{ sets[0].source_url }}">ABS boundary data</a></p>
+</section>
+<div class="card">
+  <table><thead><tr><th>Electorate</th><th>State or territory</th><th class="num">Grants</th><th class="num">Grant value</th></tr></thead>
+  <tbody id="division-totals">
+  {% for r in totals|sort(attribute='value', reverse=true) %}
+    <tr><td><a href="{{ electorate_url(r.electorate, r.state) }}">{{ r.electorate }}</a></td><td>{{ r.state or '–' }}</td><td class="num">{{ '{:,}'.format(r.grants) }}</td><td class="num">${{ '{:,.0f}'.format(r.value) }}</td></tr>
+  {% endfor %}
+  </tbody></table>
+</div>
+{% else %}
+<p class="note">Electorate boundaries have not been loaded.</p>
+{% endif %}
+{% endblock %}
+{% block scripts %}{% if sets %}<script src="/static/electorate-map.js" defer></script>{% endif %}{% endblock %}

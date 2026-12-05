@@ -1,0 +1,25 @@
+{% if not static or api_base %}<form class="filters" method="get">
+  <label>Search<input name="q" value="{{ f.q or '' }}" placeholder="recipient, purpose…"></label>
+  <label>Unusual<select name="flag"><option value="">Any grant</option><option value="any" {{ 'selected' if f.flag == 'any' }}>Any flag</option>
+    {% for code, v in FLAG_CODES().items() %}<option value="{{ code }}" {{ 'selected' if f.flag == code }}>{{ v[0] }}</option>{% endfor %}</select></label>
+  <label>Parliament<select name="parliament"><option value="">All</option>
+    {% for p in opts.parliaments %}<option value="{{ p.pid }}" {{ 'selected' if f.parliament == p.pid|string }}>{{ p.name }} ({{ p.election_date[:4] }})</option>{% endfor %}</select></label>
+  <label>Agency<select name="agency"><option value="">All</option>
+    {% for a in opts.agencies %}<option {{ 'selected' if f.agency == a }}>{{ a }}</option>{% endfor %}</select></label>
+  <label>Category<select name="category"><option value="">All</option>
+    {% for a in opts.categories %}<option {{ 'selected' if f.category == a }}>{{ a }}</option>{% endfor %}</select></label>
+  <label>Selection process<select name="selection"><option value="">All</option>
+    {% for a in opts.selections %}<option {{ 'selected' if f.selection == a }}>{{ a }}</option>{% endfor %}</select></label>
+  <label>Local member was<select name="alignment"><option value="">Any</option>
+    {% for a in ['government','opposition','crossbench','vacant','unknown'] %}<option {{ 'selected' if f.alignment == a }}>{{ a }}</option>{% endfor %}</select></label>
+  <label>Member's party<select name="party"><option value="">Any</option>
+    {% for a in opts.parties %}<option {{ 'selected' if f.party == a }}>{{ a }}</option>{% endfor %}</select></label>
+  <label>Electorate<select name="electorate"><option value="">All</option>
+    {% for a in opts.electorates %}<option {{ 'selected' if f.electorate == a }}>{{ a }}</option>{% endfor %}</select></label>
+  <label>Min value<input name="min_value" value="{{ f.min_value or '' }}" size="8"></label>
+  <label><span>Caretaker only</span><input type="checkbox" name="caretaker" value="1" {{ 'checked' if f.caretaker }}></label>
+  <input type="hidden" name="sort" value="{{ request.query_params.get('sort', '') }}"><input type="hidden" name="dir" value="{{ request.query_params.get('dir', '') }}">
+  <button type="submit">Apply</button>
+  <a class="small" href="{{ request.url.path }}">Reset</a>
+</form>
+{% endif %}

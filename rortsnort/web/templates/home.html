@@ -1,0 +1,179 @@
+{% extends "base.html" %}
+{% block api %} data-api="overview"{% endblock %}
+{% block title %}Overview{% endblock %}
+{% block body %}
+<h1>Where did federal grant money go, politically?</h1>
+<p class="sub">Each grant is placed in the electorate of its recipient's address, then linked to the local member and their party on the day the grant was approved. "Government" means the local member belonged to the governing party or coalition at that date.</p>
+
+{% include "_filters.html" %}
+
+{% set n = totals.n or 0 %}
+<div class="tiles">
+  <div class="tile"><div class="k">Grants</div><div class="v" id="t-n">{{ "{:,}".format(n) }}</div></div>
+  <div class="tile"><div class="k">Total value</div><div class="v" id="t-v">{{ totals.v|money }}</div></div>
+  <div class="tile"><div class="k">Placed in an electorate</div><div class="v" id="t-loc">{{ ((100 * (totals.located or 0) / n) if n else 0)|round(1) }}%</div></div>
+  <div class="tile"><div class="k">Contracts loaded</div><div class="v">{{ "{:,}".format(counts.contracts or 0) }}</div></div>
+  <div class="tile"><div class="k">Donor ↔ recipient matches</div><div class="v"><a href="/donors">{{ "{:,}".format(counts.donors or 0) }}</a></div></div>
+</div>
+
+<div id="loc-note">{% if n and (totals.located or 0) < n %}
+<div class="note">{{ "{:,}".format(n - (totals.located or 0)) }} grants ({{ (100 * (n - (totals.located or 0)) / n)|round(1) }}%) have no usable recipient location and are shown as "unknown". {% if conf and conf.low %}{{ "{:,}".format(conf.low) }} more are placed with low confidence (the postcode spans several electorates).{% endif %} Read percentages with that in mind.</div>
+{% endif %}</div>
+
+<div class="filters" role="radiogroup" aria-label="Chart measure">
+  <label style="flex-direction:row;align-items:center;gap:6px"><input type="radio" name="measure" value="total" checked> Total grant $</label>
+  <label style="flex-direction:row;align-items:center;gap:6px"><input type="radio" name="measure" value="seat"> $ per electorate held (adjusts for how many seats each party holds)</label>
+</div>
+
+<div class="card">
+  <h2 id="h-share">Share of grant dollars by the local member's party, per parliament</h2>
+  <p class="sub" id="s-share">Each bar splits a parliament's grant dollars by the party of the member whose electorate the recipient is in. The party in government comes first, outlined. The note on the right compares the government's share of seats with its share of grant dollars.</p>
+  <div class="legend">{% for k, l in [('ALP','Labor'),('COALITION','Coalition'),('GRN','Greens'),('IND','Independent'),('ON','One Nation'),('KAP',"Katter's"),('OTHER','Other minor'),('VACANT','Vacant seat'),('UNKNOWN','Unknown location')] %}<span class="pill"><span class="sw p-{{ k }}"></span>{{ l }}</span>{% endfor %}<span class="pill"><span class="sw govt-outline"></span>Party of government at the time</span></div>
+  <div id="c-share" class="chart"></div>
+  <details><summary>Table view</summary>
+    <table><thead><tr><th>Parliament</th><th>Member's party</th><th>Side</th><th class="num">Grants</th><th class="num">Value</th><th class="num">Share of $</th></tr></thead><tbody id="t-share"></tbody></table>
+  </details>
+</div>
+
+<div class="card">
+  <h2 id="h-time">Grant dollars over time</h2>
+  <p class="sub" id="s-time">Monthly value, coloured by the local member's party. <b>Above the line:</b> electorates held by the government. <b>Below:</b> opposition, crossbench and vacant seats. Dashed lines mark general elections; shaded spans are caretaker periods.</p>
+  <div class="legend">{% for k, l in [('ALP','Labor'),('COALITION','Coalition'),('GRN','Greens'),('IND','Independent'),('ON','One Nation'),('KAP',"Katter's"),('OTHER','Other minor'),('VACANT','Vacant seat'),('UNKNOWN','Unknown location')] %}<span class="pill"><span class="sw p-{{ k }}"></span>{{ l }}</span>{% endfor %}<span class="pill"><span class="sw govt-outline"></span>Party of government at the time</span></div>
+  <div class="legend"><span class="muted">Background:</span><span class="pill"><span class="sw" style="background:var(--p-alp);opacity:.3"></span>Labor government</span><span class="pill"><span class="sw" style="background:var(--p-coalition);opacity:.3"></span>Coalition government</span><span class="muted small">(Prime Minister named along the top)</span></div>
+  <div id="c-time" class="chart"></div>
+</div>
+
+<div class="grid2">
+  <div class="card"><h2>By grant category</h2><p class="sub">Top 15 categories by value (total $ only; seat counts change between parliaments). Right of the axis: government-held electorates. Left: everyone else.</p><div id="c-types" class="chart"></div></div>
+  <div class="card"><h2>By selection process</h2><p class="sub">Open competitive vs targeted, ad hoc and one-off grants, split the same way.</p><div id="c-sel" class="chart"></div></div>
+</div>
+
+<div class="card"><h2>Largest granting agencies</h2>
+  <table><thead><tr><th>Agency</th><th class="num">Grants</th><th class="num">Value</th></tr></thead><tbody id="t-agencies">
+  {% for a in agencies %}<tr><td><a href="/grants?agency={{ a.agency|urlencode }}">{{ a.agency }}</a></td><td class="num">{{ "{:,}".format(a.n) }}</td><td class="num">{{ a.v|money }}</td></tr>{% endfor %}
+  </tbody></table>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+const parls = {{ parls|tojson_safe }};
+let mode = "total";
+document.querySelectorAll('input[name="measure"]').forEach(r => r.addEventListener("change", e => { mode = e.target.value; setTexts(); redrawAll(); }));
+const TEXT = {
+  total: ["Share of grant dollars by the local member's party, per parliament",
+          "Each bar splits a parliament's grant dollars by the party of the member whose electorate the recipient is in. The party in government comes first, outlined. The note on the right compares the government's share of seats with its share of grant dollars.",
+          "Grant dollars over time",
+          "Monthly value, coloured by the local member's party. <b>Above the line:</b> electorates held by the government. <b>Below:</b> opposition, crossbench and vacant seats. Dashed lines mark general elections; shaded spans are caretaker periods."],
+  seat: ["Average grant dollars per electorate held, by party, per parliament",
+         "Each party's grant dollars divided by the House seats it held when the parliament opened. If grants ignored politics, the bars in each parliament would be about the same length. Government outlined. Vacant seats and unplaceable grants are left out. <b>Caution:</b> national bodies headquartered in CBD seats (Melbourne, Sydney, Canberra, Brisbane) book large grants to those electorates, so parties holding them can look inflated. Check the table view before drawing conclusions.",
+         "Grant dollars per electorate held, over time",
+         "Each month's grant dollars for a party divided by the seats it held in that parliament. <b>Above the line:</b> government-held electorates. <b>Below:</b> everyone else."],
+};
+function setTexts() { const t = TEXT[mode]; document.getElementById("h-share").textContent = t[0]; document.getElementById("s-share").innerHTML = t[1];
+  document.getElementById("h-time").textContent = t[2]; document.getElementById("s-time").innerHTML = t[3]; }
+// Draws every chart from one overview payload (the same shape /api/overview returns), so the static build can
+// redraw with filtered data fetched client-side (see static/api.js).
+function drawOverview(D) {
+const byParl = D.by_parl, baselines = D.baselines, overTime = D.over_time, types = D.types, sel = D.selection, seats = D.seats;
+const pidAt = month => { let pid = null; for (const p of parls) if (p.election_date.slice(0, 7) <= month) pid = p.pid; return pid; };
+const seatsOf = (pid, party) => (seats[pid] || {})[party] || 0;
+const isGov = d => d.alignment === "government";
+const pOrder = d => (isGov(d) ? 0 : 100) + PARTIES.indexOf(d.party);
+const label = d => `${PARTY_LABEL[d.party] || d.party}${isGov(d) ? " (government)" : d.alignment === "opposition" ? " (opposition)" : d.alignment === "crossbench" ? " (crossbench)" : ""}`;
+const govStroke = d => isGov(d) ? css("--text-primary") : "none";
+
+// --- share by parliament
+const grandN = d3.sum(byParl, d => d.n);
+const parlN = d3.rollup(byParl, v => d3.sum(v, d => d.n), d => d.pid);
+const keptParl = byParl.filter(d => parlN.get(d.pid) >= grandN * 0.002);
+const totalsByParl = d3.rollup(keptParl, v => d3.sum(v, d => d.v || 0), d => d.pid);
+const shareRows = keptParl.map(d => ({...d, label: `${d.name.replace(" Parliament", "")} (${d.election_date.slice(0,4)})`,
+  share: (d.v || 0) / (totalsByParl.get(d.pid) || 1)}));
+const nextElection = pid => { const i = parls.findIndex(p => p.pid === pid); return i >= 0 && parls[i + 1] ? parls[i + 1].election_date : new Date().toISOString().slice(0, 10); };
+const parlGovText = d => govText(govsIn(d.election_date, nextElection(d.pid)));
+const rowLabels = [...new Set([...shareRows].sort((a,b)=>b.pid-a.pid).map(d => d.label))];
+const notes = rowLabels.map(lab => {
+  const rs = shareRows.filter(d => d.label === lab), pid = rs[0].pid, seats = baselines[pid] || {};
+  const govShare = d3.sum(rs.filter(isGov), d => d.share), seatShare = (seats.government || 0) / (d3.sum(Object.values(seats)) || 1);
+  return {label: lab, text: `govt seats ${Math.round(seatShare*100)}% · govt $ ${Math.round(govShare*100)}%`};
+});
+const perSeatRows = [];
+for (const lab of rowLabels) {
+  const rs = shareRows.filter(d => d.label === lab);
+  const byParty = d3.rollup(rs.filter(d => !["UNKNOWN", "VACANT"].includes(d.party)), v => ({v: d3.sum(v, d => d.v || 0), n: d3.sum(v, d => d.n), gov: v.some(isGov)}), d => d.party);
+  for (const [party, x] of byParty) {
+    const st = seatsOf(rs[0].pid, party);
+    if (st) perSeatRows.push({label: lab, pid: rs[0].pid, party, seats: st, v: x.v, n: x.n, gov: x.gov, alignment: x.gov ? "government" : "other", per: x.v / st});
+  }
+}
+mount("c-share", w => mode === "seat" ? Plot.plot({
+  width: w, height: 22 * perSeatRows.length + 30 * rowLabels.length + 40, marginLeft: 130, style: plotStyle(),
+  x: {label: "average grant $ per electorate held", grid: true, tickFormat: fmtMoney},
+  y: {label: null, axis: null, domain: PARTIES}, fy: {label: null, domain: rowLabels, padding: 0.25},
+  color: partyColor(),
+  marks: [
+    Plot.barX(perSeatRows, {x: "per", y: "party", fy: "label", fill: "party", stroke: d => d.gov ? css("--text-primary") : "none", strokeWidth: 2, rx: 2, insetTop: 1, insetBottom: 1,
+      sort: {y: "x", reverse: true},
+      tip: true, title: d => `${d.label}\n${PARTY_LABEL[d.party]}${d.gov ? " (government)" : ""}: ${fmtMoney(d.per)} per seat\n${fmtMoney(d.v)} across ${d.seats} seats (${d.n.toLocaleString()} grants)\n${parlGovText({...d, election_date: shareRows.find(r => r.pid === d.pid).election_date})}`}),
+    Plot.text(perSeatRows, {x: "per", y: "party", fy: "label", text: d => `${PARTY_LABEL[d.party]} · ${d.seats} seat${d.seats === 1 ? "" : "s"}`, dx: 6, textAnchor: "start", fill: css("--text-secondary"), fontSize: 11}),
+    Plot.ruleX([0]),
+  ]}) : Plot.plot({
+  width: w, height: Math.max(120, 34 * rowLabels.length + 40), marginLeft: 130, marginRight: 190, style: plotStyle(),
+  x: {percent: true, label: "share of grant $ (%)", grid: true}, y: {label: null, domain: rowLabels},
+  color: partyColor(),
+  marks: [
+    Plot.barX(shareRows, Plot.stackX({x: "share", y: "label", fill: "party", order: pOrder, inset: 1, rx: 2,
+      stroke: govStroke, strokeWidth: 2,
+      tip: {format: {x: false}}, title: d => `${d.label}\n${label(d)}: ${(d.share*100).toFixed(1)}% of $ (${fmtMoney(d.v)}, ${d.n.toLocaleString()} grants)\n${parlGovText(d)}`})),
+    Plot.text(notes, {x: 1, y: "label", text: "text", dx: 8, textAnchor: "start", fill: css("--text-secondary")}),
+  ]}));
+document.getElementById("t-share").innerHTML = [...shareRows].sort((a,b)=>b.pid-a.pid || pOrder(a)-pOrder(b)).map(d =>
+  `<tr><td>${d.label}</td><td><span class="pill"><span class="sw p-${d.party}"></span>${PARTY_LABEL[d.party] || d.party}</span></td><td>${d.alignment}</td><td class="num">${d.n.toLocaleString()}</td><td class="num">${fmtMoney(d.v)}</td><td class="num">${(d.share*100).toFixed(1)}%</td></tr>`).join("");
+
+// --- over time (diverging: government-held above, everyone else below)
+const allTime = overTime.map(d => {
+  const st = seatsOf(pidAt(d.month), d.party);
+  const per = st ? (d.v || 0) / st : null;
+  return {...d, date: new Date(d.month + "-01"), seats: st, per,
+          sv: isGov(d) ? (d.v || 0) : -(d.v || 0), spv: per == null ? null : (isGov(d) ? per : -per)};
+});
+const monthN = d3.rollup(allTime, v => d3.sum(v, d => d.n), d => d.month);
+const firstMonth = [...monthN].filter(([, n]) => n >= 50).map(([m]) => m).sort()[0] || "2008-01";
+const timeRows = allTime.filter(d => d.month >= firstMonth);
+const elections = parls.map(p => new Date(p.election_date));
+const caretaker = parls.slice(0, -1).map((p, i) => p.dissolution_date ? {x1: new Date(p.dissolution_date), x2: new Date(parls[i+1].election_date)} : null).filter(Boolean);
+const tMin = d3.min(timeRows, d => d.date);
+mount("c-time", w => Plot.plot({
+  width: w, height: 380, style: plotStyle(), marginLeft: 70,
+  x: {type: "utc", label: null, domain: tMin ? [tMin, new Date()] : undefined},
+  y: {label: mode === "seat" ? "↑ government-held · non-government ↓  (grant $ per seat / month)" : "↑ government-held · non-government ↓  (grant $ / month)", grid: true, tickFormat: v => fmtMoney(Math.abs(v))},
+  color: partyColor(),
+  marks: [
+    ...(tMin ? govBandsTime(tMin, new Date()) : []),
+    Plot.rectX(caretaker.filter(c => !tMin || c.x2 >= tMin), {x1: "x1", x2: "x2", fill: css("--band")}),
+    Plot.ruleX(elections.filter(e => !tMin || e >= tMin), {stroke: css("--text-secondary"), strokeDasharray: "3,3", strokeWidth: 1}),
+    Plot.rectY(mode === "seat" ? timeRows.filter(d => d.spv != null) : timeRows, Plot.stackY({x: "date", interval: "month", y: mode === "seat" ? "spv" : "sv", fill: "party", order: pOrder, inset: 0.5,
+      tip: true, title: d => `${d.month} · ${label(d)}\n${fmtMoney(d.v)} (${d.n.toLocaleString()} grants)` + (d.seats ? `\n${fmtMoney(d.per)} per seat (${d.seats} seats)` : "") + `\nGovernment: ${govLabel(govAt(d.date))}`})),
+    Plot.ruleY([0], {stroke: css("--text-primary")}),
+  ]}));
+
+// --- categorical breakdowns (diverging horizontally)
+function breakdown(id, rows, key) {
+  const tot = d3.rollup(rows, v => d3.sum(v, d => d.v || 0), d => d[key]);
+  const top = [...tot].sort((a, b) => b[1] - a[1]).slice(0, 15).map(d => d[0]);
+  const data = rows.filter(d => top.includes(d[key])).map(d => ({...d, sv: isGov(d) ? (d.v || 0) : -(d.v || 0)}));
+  const short = s => s.length > 30 ? s.slice(0, 29) + "…" : s;
+  mount(id, w => Plot.plot({
+    width: w, height: 28 * top.length + 50, marginLeft: Math.min(210, w * 0.4), style: plotStyle(),
+    x: {label: "← non-government · government-held →", grid: true, tickFormat: v => fmtMoney(Math.abs(v))},
+    y: {label: null, domain: top, tickFormat: short}, color: partyColor(),
+    marks: [Plot.barX(data, Plot.stackX({x: "sv", y: key, fill: "party", order: pOrder, inset: 1, rx: 2,
+      tip: true, title: d => `${d[key]}\n${label(d)}: ${fmtMoney(d.v)} (${d.n.toLocaleString()} grants)`})), Plot.ruleX([0], {stroke: css("--text-primary")})]}));
+}
+breakdown("c-types", types, "category");
+breakdown("c-sel", sel, "selection");
+}
+drawOverview({{ {"by_parl": by_parl, "baselines": baselines, "over_time": over_time, "types": types, "selection": selection, "seats": seats}|tojson_safe }});
+</script>
+{% endblock %}

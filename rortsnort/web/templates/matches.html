@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block api %} data-api="matches"{% endblock %}
+{% block title %}Name matches{% endblock %}
+{% block body %}
+<h1>Recipients whose names match people in political office</h1>
+<p class="sub">Grant recipients and contract suppliers whose name contains the name of a sitting MP or senator, or a party official (president, treasurer, secretary, registered officer), on the award date.</p>
+<div class="note">These are automated name matches, not findings. Common names produce false positives. Check each one before drawing any conclusion, and mark it confirmed or false positive.</div>
+{% if not static or api_base %}<form class="filters" method="get">
+<label>Status<select name="status">{% for s in ['', 'unreviewed', 'confirmed', 'false_positive'] %}<option value="{{ s }}" {{ 'selected' if status == s }}>{{ s or 'any' }}</option>{% endfor %}</select></label>
+<label>Person<select name="person_kind">{% for s in ['', 'mp', 'party_official'] %}<option value="{{ s }}" {{ 'selected' if person_kind == s }}>{{ s or 'any' }}</option>{% endfor %}</select></label>
+<label>Min score<input name="min_score" value="{{ min_score }}" size="4"></label><input type="hidden" name="sort" value="{{ request.query_params.get('sort', '') }}"><input type="hidden" name="dir" value="{{ request.query_params.get('dir', '') }}"><button>Apply</button></form>{% endif %}
+<div class="card"><table{{ ' data-fixed-order' if server_sort() }}><thead><tr>{{ sort_th('Award', 'award', 'asc') }}{{ sort_th('Recipient name matched', 'entity', 'asc') }}{{ sort_th('Person', 'person', 'asc') }}{{ sort_th('Office at the time', 'role', 'asc') }}{{ sort_th('Match', 'match', 'asc') }}{{ sort_th('Score', 'score', cls='num') }}{{ sort_th('Value', 'value', cls='num') }}{{ sort_th('Status', 'status', 'asc') }}</tr></thead><tbody id="list-rows">
+{% for m in items %}<tr>
+<td><a href="/{{ 'grants' if m.kind == 'grant' else 'tenders' }}/{{ m.award_id }}">{{ m.award_id }}</a> <a class="ext" href="{{ m.award_id|source_url }}" target="_blank" rel="noopener" title="View on GrantConnect / AusTender">↗</a></td>
+<td class="small">{% if m.abn %}<a href="/entities/{{ m.abn }}">{{ m.entity_name }}</a>{% else %}{{ m.entity_name }}{% endif %} <span class="muted">({{ m.matched_on }})</span></td>
+<td>{{ m.person_name }}</td><td class="small">{{ m.person_role }}</td><td class="small">{{ m.match_type }}</td><td class="num">{{ m.score }}</td><td class="num">{{ m.value|money }}</td>
+<td class="small">{{ m.review_status }}{% if admin() %}
+<form method="post" action="/review" style="display:flex;gap:4px;margin-top:4px"><input type="hidden" name="table" value="name_matches"><input type="hidden" name="id" value="{{ m.id }}"><input type="hidden" name="back" value="{{ request.url.path }}?{{ request.url.query }}">
+<button name="status" value="confirmed">✓</button><button name="status" value="false_positive">✗</button></form>{% endif %}</td></tr>
+{% else %}<tr><td colspan="8" class="muted">No matches with these filters.</td></tr>{% endfor %}
+</tbody></table>{% if items|length == 500 %}<p class="small muted">First 500 in this order.</p>{% endif %}</div>
+{% endblock %}

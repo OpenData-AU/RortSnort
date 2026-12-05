@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block api %} data-api="donors"{% endblock %}
+{% block title %}Donors{% endblock %}
+{% block body %}
+<h1>Political donors who received grants or contracts</h1>
+{% if not receipts %}<p class="small muted">Showing entities with disclosed donations. Payments that aren't donations (event fees, sponsorship, subscriptions) appear under "All receipts".</p>{% endif %}
+<p class="sub">One row per entity (ABN). Names in AEC annual disclosure returns (donations and other receipts to parties, associated entities and third parties) are matched to grant recipients and contract suppliers by name, using every name the entity is registered under. Trusts are matched on the trust's name, however it's written.</p>
+<div class="note">Disclosures only cover amounts above the threshold, and AEC returns carry no ABN, so matching is by name. "High" means an exact normalised name or the same trust. "Medium" means a trustee-company match. "Low" means a fuzzy match only. Check before relying on any row.</div>
+{% if not static or api_base %}<form class="filters" method="get">
+<label>Match confidence<select name="tier">{% for v, l in [('high','high only'),('medium','high + medium'),('low','all, including fuzzy')] %}<option value="{{ v }}" {{ 'selected' if tier == v }}>{{ l }}</option>{% endfor %}</select></label>
+<label>Review status<select name="status">{% for s in ['', 'unreviewed', 'confirmed', 'false_positive', 'mixed'] %}<option value="{{ s }}" {{ 'selected' if status == s }}>{{ s or 'any' }}</option>{% endfor %}</select></label><label><span>Include entities with only non-donation receipts (fees, sponsorship…)</span><input type="checkbox" name="receipts" value="1" {{ 'checked' if receipts }}></label>
+<input type="hidden" name="sort" value="{{ request.query_params.get('sort', '') }}"><input type="hidden" name="dir" value="{{ request.query_params.get('dir', '') }}"><button>Apply</button></form>{% endif %}
+<div class="card"><table{{ ' data-fixed-order' if server_sort() }}><thead><tr>{{ sort_th('Entity', 'name', 'asc') }}{{ sort_th('Names in AEC returns', 'aec', 'asc') }}{{ sort_th('Best match', 'tier', 'asc') }}{{ sort_th('Donations', 'donated', cls='num') }}{{ sort_th('All receipts', 'receipts', cls='num') }}{{ sort_th('To', 'to', 'asc') }}{{ sort_th('Years', 'years') }}{{ sort_th('Grants', 'grants', cls='num') }}{{ sort_th('Contracts', 'contracts', cls='num') }}{{ sort_th('Status', 'status', 'asc') }}</tr></thead><tbody id="list-rows">
+{% for d in items %}<tr>
+<td><a href="/entities/{{ d.abn }}">{{ d.name or d.abn }}</a><br><span class="muted small">ABN {{ d.abn }}{% if d.state %} · {{ d.state }}{% endif %}</span></td>
+<td class="small">{% for n in d.aec_list[:3] %}{{ n }}{{ '; ' if not loop.last }}{% endfor %}
+  {% if d.aec_list|length > 3 %}<details><summary>+{{ d.aec_list|length - 3 }} more</summary>{% for n in d.aec_list[3:] %}{{ n }}{{ '; ' if not loop.last }}{% endfor %}</details>{% endif %}</td>
+<td>{{ d.best_tier }}<br><span class="muted small">{{ d.how|join(', ')|replace('_', ' ') }}</span></td>
+<td class="num">{{ d.donated|money }}</td><td class="num">{{ d.received_total|money }}</td>
+<td class="small">{{ (d.groups or '')|replace(',', ', ') }}</td>
+<td class="small">{{ d.first_fy }}{% if d.last_fy != d.first_fy %}–{{ d.last_fy }}{% endif %}</td>
+<td class="num">{{ d.grants or 0 }} · {{ d.grant_value|money }}</td><td class="num">{{ d.contracts or 0 }} · {{ d.contract_value|money }}</td>
+<td class="small">{{ d.review_status }}{% if admin() %}<form method="post" action="/review" style="display:flex;gap:4px;margin-top:4px"><input type="hidden" name="table" value="donor_matches"><input type="hidden" name="id" value="{{ d.ids }}"><input type="hidden" name="back" value="{{ request.url.path }}?{{ request.url.query }}"><button name="status" value="confirmed" title="Confirm all {{ d.aec_list|length }} name matches">✓</button><button name="status" value="false_positive" title="Reject all {{ d.aec_list|length }} name matches">✗</button></form>{% endif %}</td></tr>
+{% else %}<tr><td colspan="10" class="muted">No matches yet. Run <code>rortsnort link donors</code> after loading grants/contracts and AEC data.</td></tr>{% endfor %}
+</tbody></table>
+<p class="small muted" id="list-sub">{{ items|length }} entities{% if items|length == 500 %} (first 500 in this order){% endif %}.</p></div>
+{% endblock %}

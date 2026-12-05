@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}About the data{% endblock %}
+{% block body %}
+<h1>About the data</h1>
+<div class="card"><h2>Sources</h2><table>
+<tr><td>Grants</td><td>GrantConnect (grants.gov.au), Department of Finance: award exports, award pages and grant opportunities.</td></tr>
+<tr><td>Contracts</td><td>AusTender OCDS API (api.tenders.gov.au), Department of Finance, CC-BY 3.0 AU.</td></tr>
+<tr><td>Parliaments, members, parties, ministries</td><td>APH Parliamentary Handbook API.</td></tr>
+<tr><td>Electoral boundaries</td><td>ABS ASGS Commonwealth Electoral Divisions 2016, 2018, 2021, 2025. Each set is used from the election at which it first applied. Recipient suburbs/postcodes are placed using ABS suburb (SAL) and postcode (POA) areas.</td></tr>
+<tr><td>House election results</td><td>Final two-candidate-preferred counts from the <a href="https://results.aec.gov.au/">AEC Tally Room</a> for federal elections and by-elections from 2004 onward.</td></tr>
+<tr><td>Political donations</td><td>AEC Transparency Register annual returns, 1998-99 onward.</td></tr>
+<tr><td>Register of Lobbyists</td><td>Attorney-General's Department <a href="https://lobbyists.ag.gov.au/register">Australian Government Register of Lobbyists</a>: lobbying firms (current and deregistered), their lobbyists (with any former government role), clients and owners, with listing and removal dates. Firms are matched to grant recipients and contract suppliers by ABN. Clients are matched by ABN, or by exact name where the register gives no ABN. Being a lobbyist's client is legal and common, so the tag shows representation, not wrongdoing.</td></tr>
+<tr><td>State and territory political donations</td><td>NSW Electoral Commission (2018-19 onward), VEC (Victoria), ECQ (Queensland, state and local, 2016 onward), WAEC (Western Australia, from July 2024), TEC (Tasmania, from July 2025) and NTEC (Northern Territory annual, election and local returns). Matched to grant recipients and contract suppliers by name, and by ABN where the disclosure gives one.</td></tr>
+<tr><td>Party officials</td><td>AEC Register of Political Parties (registered and deputy registered officers), plus presidents, secretaries, treasurers, directors and parliamentary leaders from party websites and Wikipedia, each with a source link. See <a href="/people/parties">People › Party officials</a>.</td></tr>
+<tr><td>Company directors and executives</td><td>Collected from annual reports, official announcements and public registers. Each person is checked against the APH handbook for former MPs and against AEC disclosures for possible donations. See <a href="/people">People</a>.</td></tr>
+<tr><td>Endorsements</td><td>Coal Australia's supporters page (industry leaders, politicians, associate members). See <a href="/people/supporters">People › Coal Australia supporters</a>.</td></tr>
+<tr><td>Businesses</td><td>ABN Bulk Extract and ASIC Company Dataset (data.gov.au), plus ABN Lookup history.</td></tr>
+</table></div>
+<div class="card"><h2>Method and limits</h2><ul>
+<li>The date used for a grant is its approval date, falling back to its start date and then its publish date. For contracts it is the signing date.</li>
+<li>Government, opposition and crossbench are judged against the government of the day. The Liberal, National, LNP and CLP parties count together as the Coalition.</li>
+<li>A recipient's address is not always where the money is spent: head offices, councils and peak bodies skew location-based results.</li>
+<li>When a postcode spans several electorates, the grant goes to the one with the largest share of the postcode's area, and confidence is reduced.</li>
+<li>Election flags use the recorded grant approval date. <strong>Marginal seat</strong> uses a prior final two-candidate-preferred margin under 6 percentage points for the same division and state. <strong>Near election</strong> means approval fell 1–90 days before the next recorded division poll. Redistribution can change margins, and a new division may have no prior result.</li>
+<li>Name and donor matches are automated leads for review, not findings.</li>
+<li>Director details are not available from free government data. Only the organisations listed under People have officers, copied from their own websites. A few company sites blocked automated downloads, so their lists are partial.</li></ul></div>
+<div class="card"><h2>Last synced</h2><table><tr><th>Source</th><th>Cursor</th><th>Updated</th></tr>{% for s in state %}<tr><td>{{ s.source }}</td><td class="small">{{ s.cursor[:40] }}</td><td>{{ s.updated_at }}</td></tr>{% endfor %}</table></div>
+{% endblock %}

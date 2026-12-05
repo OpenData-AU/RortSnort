@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Electorates{% endblock %}
+{% block body %}
+<h1>Federal electorates</h1>
+<p class="sub">Browse grants, contracts, MPs and House election results for each division.</p>
+<p><a href="/electorate-map">Grant funding map</a> · <a href="/leaderboard#electorates">Electorate leaderboard</a></p>
+{% for current, title in [(true,'Current divisions'), (false,'Historical divisions')] %}
+<section class="card">
+  <h2>{{ title }}</h2>
+  <ul class="division-grid">
+  {% for seat in seats if (seat.current == current) %}
+    <li><a href="{{ electorate_url(seat.name, seat.state) }}">{{ seat.name }}</a> <span class="muted small">{{ seat.state }}</span></li>
+  {% else %}<li>No divisions loaded.</li>{% endfor %}
+  </ul>
+</section>
+{% endfor %}
+{% endblock %}

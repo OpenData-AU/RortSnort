@@ -1,0 +1,26 @@
+{% extends "base.html" %}{% from "_align.html" import align %}
+{% block title %}Unusual grants{% endblock %}
+{% block body %}
+<h1>Unusual grants</h1>
+<p class="sub">Automated checks for features that often deserve a closer look. Most flagged grants will have ordinary explanations, so treat every flag as a question, not a finding.</p>
+{% if no_window %}<div class="note">"Short application window" can't be checked yet: GrantConnect's opportunity export gives closing dates but not opening dates. Grants approved <i>before</i> their round closed are flagged instead.</div>{% endif %}
+<div class="card"><h2>Flags</h2>
+<table><thead><tr><th>Flag</th><th>What it means</th><th class="num">Grants</th><th class="num">Value</th><th class="num">Government-held electorates</th></tr></thead><tbody>
+{% for code, (label, desc) in flags.items() %}{% set c = counts.get(code) %}
+<tr><td><a href="/grants?flag={{ code }}"><span class="flag">{{ label }}</span></a></td><td class="small">{{ desc }}</td>
+<td class="num">{{ "{:,}".format(c.n) if c else 0 }}</td><td class="num">{{ (c.v if c else none)|money }}</td>
+<td class="num">{% set gov = by_side|selectattr('flag','equalto',code)|selectattr('alignment','equalto','government')|list %}{% set all = by_side|selectattr('flag','equalto',code)|list %}{% set gv = gov|total('v') %}{% set av = all|total('v') %}{{ ((100 * gv / av)|round|int ~ '%') if av else '–' }}</td></tr>
+{% endfor %}</tbody></table>
+<p class="small muted">The last column is the share of each flag's dollars that went to electorates held by the government of the day. Compare it with the government's share of seats (usually 50–63%).</p>
+</div>
+<div class="card"><h2>Grants with several flags</h2>
+<p class="sub">Grants carrying two or more flags (not counting "large variation"), most flags first, then by value.</p>
+<table><thead><tr><th>Grant</th><th>Flags</th><th>Recipient</th><th>Agency / program</th><th class="num">Value</th><th>Date</th><th>Government</th><th>Electorate</th><th>Member</th><th>Side</th></tr></thead><tbody>
+{% for g in top %}<tr class="flagged"><td><a href="/grants/{{ g.ga_id }}">{{ g.ga_id }}</a> <a class="ext" href="{{ g.ga_id|source_url }}" target="_blank" rel="noopener" title="View on GrantConnect">↗</a></td>
+<td>{% for fl in g.flags.split(',') %}<span class="flag"{% if fl == 'marginal_seat' and g.marginal_detail %} title="{{ g.marginal_detail }}"{% endif %}>{{ fl|flag_label }}</span>{% endfor %}</td>
+<td>{% if g.recipient_abn %}<a href="/entities/{{ g.recipient_abn }}">{{ g.recipient_name }}</a>{% else %}{{ g.recipient_name }}{% endif %}</td>
+<td class="small">{{ g.agency }}<br><span class="muted">{{ g.program or '' }}</span></td><td class="num">{{ g.total_value|money }}</td><td class="small">{{ g.basis_date or '' }}</td><td class="small">{% if g.prime_minister %}{{ g.prime_minister|pm_name }}<br><span class="muted">{{ g.government_group|gov_group }}</span>{% else %}<span class="muted">–</span>{% endif %}</td>
+<td class="small">{{ g.electorate or '' }}</td><td class="small">{{ g.member_name or '' }}<br><span class="muted">{{ g.party_name or '' }}</span></td><td>{{ align(g.alignment) }}</td></tr>
+{% else %}<tr><td colspan="10" class="muted">No grants with multiple flags. Run <code>rortsnort link flags</code>.</td></tr>{% endfor %}
+</tbody></table></div>
+{% endblock %}

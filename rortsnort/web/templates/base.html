@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}RortSnort{% endblock %} · RortSnort</title>
+<link rel="stylesheet" href="/static/site.css">
+<script src="/static/sort.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="https://cdn.jsdelivr.net/npm/@observablehq/plot@0.6"></script>
+</head>
+<body>
+<header class="site"><div class="in">
+  <a class="brand" href="/">RortSnort</a>
+  {% set p = request.url.path %}
+  <nav>
+    <a href="/" class="{{ 'on' if p == '/' }}">Overview</a>
+    <a href="/grants" class="{{ 'on' if p.startswith('/grants') }}">Grants</a>
+    <a href="/tenders" class="{{ 'on' if p.startswith('/tenders') }}">Contracts</a>
+    <a href="/electorates" class="{{ 'on' if p.startswith('/electorates') }}">Electorates</a>
+    <a href="/leaderboard" class="{{ 'on' if p.startswith('/leaderboard') }}">Leaderboard</a>
+    <a href="/electorate-map" class="{{ 'on' if p.startswith('/electorate-map') }}">Grant map</a>
+    <a href="/parliaments" class="{{ 'on' if p.startswith('/parliaments') }}">Parliaments</a>
+    <a href="/unusual" class="{{ 'on' if p.startswith('/unusual') }}">Unusual grants</a>
+    <a href="/matches" class="{{ 'on' if p.startswith('/matches') }}">Name matches</a>
+    <a href="/donors" class="{{ 'on' if p.startswith('/donors') }}">Donors</a>
+    <a href="/roi" class="{{ 'on' if p.startswith('/roi') }}">Donor ROI</a>
+    <a href="/people" class="{{ 'on' if p.startswith('/people') }}">People</a>
+    <a href="/about" class="{{ 'on' if p.startswith('/about') }}">About the data</a>
+    {% if static %}<a href="/search/">Search</a>{% endif %}
+  </nav>
+</div></header>
+<main{% if static and api_base %}{% block api %}{% endblock %}{% endif %}>{% block body %}{% endblock %}</main>
+<script>
+// Shared chart helpers: colour roles come from CSS custom properties so light/dark stay in one place.
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const ALIGN = ["government", "opposition", "crossbench", "vacant", "unknown"];
+const PARTIES = ["ALP", "COALITION", "GRN", "IND", "ON", "KAP", "OTHER", "VACANT", "UNKNOWN"];
+const PARTY_LABEL = {ALP: "Labor", COALITION: "Coalition", GRN: "Greens", IND: "Independent", ON: "One Nation", KAP: "Katter's", OTHER: "Other minor", VACANT: "Vacant seat", UNKNOWN: "Unknown location"};
+const partyColor = () => ({domain: PARTIES, range: PARTIES.map(p => css(`--p-${p.toLowerCase()}`))});
+const alignColor = () => ({domain: ALIGN, range: [css("--gov"), css("--opp"), css("--cross"), css("--vacant"), css("--unknown")]});
+const fmtMoney = v => v == null ? "–" : Math.abs(v) >= 1e9 ? `$${(v/1e9).toFixed(1)}b` : Math.abs(v) >= 1e6 ? `$${(v/1e6).toFixed(1)}m` : Math.abs(v) >= 1e3 ? `$${(v/1e3).toFixed(0)}k` : `$${Math.round(v)}`;
+const plotStyle = () => ({background: "transparent", color: css("--text-secondary"), fontSize: "12px"});
+window.RS_STATIC = {{ 'true' if static else 'false' }};
+window.RS_API = {{ (api_base or '')|tojson }};  // static build: where /api/* lives ('' = no API; filters hidden)
+const entityUrl = abn => window.RS_STATIC ? `/e/#${abn}` : `/entities/${abn}`;
+// Make a Plot chart clickable: clicking opens url(datum) for whichever mark the tooltip is pointing at.
+function clickable(plot, url) {
+  plot.style.cursor = "pointer";
+  plot.addEventListener("click", () => { const d = plot.value; const u = d && url(d); if (u) location.href = u; });
+  plot.addEventListener("input", () => { plot.style.cursor = plot.value ? "pointer" : "default"; });
+  return plot;
+}
+window.RS_REDRAW = [];
+function redrawAll() { window.RS_REDRAW.forEach(f => f()); }
+// --- Government of the day (background shading + tooltip text) ---
+window.GOVS = {{ govs_json() }};
+const pmName = pm => (pm || "").split(",")[0].toLowerCase().replace(/(^|[\s'-])\w/g, c => c.toUpperCase());
+const GOV_LIST = (window.GOVS || []).map(g => ({...g, s: new Date(g.start_date), e: g.end_date ? new Date(g.end_date) : new Date(Date.now() + 864e5),
+  name: pmName(g.prime_minister)}));
+const govParty = g => PARTY_LABEL[g.government_group] || g.government_group;
+const govLabel = g => g ? `${g.name} ${g.government_group === "COALITION" ? "Coalition" : govParty(g)} government` : "unknown";
+const govColor = g => css(g && g.government_group === "ALP" ? "--p-alp" : g && g.government_group === "COALITION" ? "--p-coalition" : "--p-other");
+function govAt(date) { const t = +new Date(date); return GOV_LIST.find(g => +g.s <= t && t < +g.e) || null; }
+// Governments overlapping [from, to): [{g, days}], longest first.
+function govsIn(from, to) {
+  const a = +new Date(from), b = +new Date(to);
+  return GOV_LIST.map(g => ({g, days: (Math.min(b, +g.e) - Math.max(a, +g.s)) / 864e5})).filter(x => x.days > 0).sort((x, y) => y.days - x.days);
+}
+// Every financial year from the first to the last key, so gaps in activity still take up space.
+function fySpan(keys) {
+  const ys = keys.map(k => parseInt(k, 10)).filter(y => !isNaN(y));
+  if (!ys.length) return [];
+  const out = []; for (let y = Math.min(...ys); y <= Math.max(...ys); y++) out.push(`${y}-${String(y + 1).slice(2)}`);
+  return out;
+}
+function yearSpan(keys) { const ys = keys.map(Number).filter(y => !isNaN(y)); if (!ys.length) return [];
+  const out = []; for (let y = Math.min(...ys); y <= Math.max(...ys); y++) out.push(String(y)); return out; }
+const fyRange = fy => { const y = parseInt(fy, 10); return [`${y}-07-01`, `${y + 1}-07-01`]; };
+const yearRange = yr => [`${yr}-01-01`, `${+yr + 1}-01-01`];
+function govText(spans) {
+  if (!spans.length) return "Government: unknown";
+  if (spans.length === 1) return `Government: ${govLabel(spans[0].g)}`;
+  return "Government: " + spans.map(x => `${govLabel(x.g)} (${Math.round(x.days)} days)`).join(", then ");
+}
+// Marks for a continuous (utc) x axis: tinted spans + PM name along the top.
+function govBandsTime(xMin, xMax) {
+  const gs = GOV_LIST.filter(g => +g.e > +xMin && +g.s < +xMax).map(g => ({...g, x1: new Date(Math.max(+g.s, +xMin)), x2: new Date(Math.min(+g.e, +xMax))}));
+  return [
+    Plot.rectX(gs, {x1: "x1", x2: "x2", fill: g => govColor(g), fillOpacity: 0.07}),
+    Plot.ruleX(gs.filter(g => +g.s > +xMin), {x: "s", stroke: g => govColor(g), strokeOpacity: 0.35, strokeWidth: 1}),  // change of PM
+    Plot.text(gs, {x: g => new Date((+g.x1 + +g.x2) / 2), frameAnchor: "top", dy: 2, text: g => g.name, fill: g => govColor(g), fontSize: 10, fontWeight: 600}),
+  ];
+}
+// Marks for a band x axis of financial years / years: full-height tinted bars per band, coloured by the main government.
+function govBandsBand(keys, rangeFn, yMin, yMax) {
+  const rows = keys.map(k => { const sp = govsIn(...rangeFn(k)); return {k, g: sp[0] ? sp[0].g : null, spans: sp}; }).filter(r => r.g);
+  return [Plot.rectY(rows, {x: "k", y1: yMin, y2: yMax, fill: r => govColor(r.g), fillOpacity: 0.07, insetLeft: -1, insetRight: -1})];
+}
+const GOV_LEGEND = `<span class="pill"><span class="sw" style="background:var(--p-alp);opacity:.25"></span>Labor government</span><span class="pill"><span class="sw" style="background:var(--p-coalition);opacity:.25"></span>Coalition government</span>`;
+
+// mount() may be called again for the same element with new data (filtered redraws): the latest fn wins and
+// listeners are only attached once.
+const MOUNTS = {};
+function mount(id, fn) {
+  const el = document.getElementById(id); if (!el) return;
+  let m = MOUNTS[id];
+  if (!m || m.el !== el) {
+    m = MOUNTS[id] = {el, draw: () => m.el.replaceChildren(m.fn(m.el.clientWidth || 600))};
+    matchMedia("(prefers-color-scheme: dark)").addEventListener("change", m.draw);
+    let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(m.draw, 150); });
+  }
+  m.fn = fn;
+  if (!window.RS_REDRAW.includes(m.draw)) window.RS_REDRAW.push(m.draw);
+  m.draw();
+}
+</script>
+{% block scripts %}{% endblock %}
+{% if static and api_base %}<script>window.RS_FLAGS = {{ FLAG_CODES()|tojson_safe }};</script><script src="/static/api.js"></script>{% endif %}
+</body>
+</html>

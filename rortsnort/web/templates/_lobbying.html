@@ -1,0 +1,23 @@
+{# Register of Lobbyists links for an entity (`lobbying` from app.lobbying()). #}
+{% macro lobbyist_rows(people) -%}
+<table><thead><tr><th>Lobbyist</th><th>Position</th><th>Former government role</th><th>Listed</th></tr></thead><tbody>
+{% for p in people %}<tr class="{{ 'flagged' if p.former_rep }}"><td>{{ p.name }}</td><td class="small">{{ p.position or '' }}</td>
+<td class="small">{% if p.former_rep %}<span class="flag" title="{{ p.previous_position or '' }}">Former government representative</span><br>{{ p.previous_position or '' }}{% if p.cessation_date %} <span class="muted">(left {{ p.cessation_date }})</span>{% endif %}{% endif %}</td>
+<td class="small">{{ p.published_on or '?' }} → {{ p.ended_on or 'now' }}</td></tr>{% endfor %}
+</tbody></table>
+{%- endmacro %}
+{% if lobbying %}<div class="card" id="lobbying" style="border-left: 4px solid var(--p-other)"><h2>Register of Lobbyists</h2>
+<p class="sub">From the <a href="https://lobbyists.ag.gov.au/register" target="_blank" rel="noopener">Australian Government Register of Lobbyists</a>. Engaging a registered lobbyist is legal and common. This shows who represents the organisation to government, not wrongdoing. "Former government representative" means a former minister, MP, ministerial or electorate staffer, or senior official.</p>
+{% if lobbying.firm %}{% set f = lobbying.firm %}
+<p><span class="flag">Registered lobbying firm</span> {{ f.firm_name }} · on the register {{ f.since or '?' }} → {{ f.until or 'now' }}</p>
+<h3>Lobbyists ({{ f.lobbyists|length }})</h3>{{ lobbyist_rows(f.lobbyists) }}
+<h3>Clients ({{ f.clients|length }})</h3>
+<table><thead><tr><th>Client</th><th>ABN</th><th>Listed</th></tr></thead><tbody>
+{% for c in f.clients %}<tr><td>{% if c.abn %}<a href="/entities/{{ c.abn }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</td><td class="small">{{ c.abn or '' }}</td><td class="small">{{ c.published_on or '?' }} → {{ c.ended_on or 'now' }}</td></tr>{% endfor %}
+</tbody></table>{% endif %}
+{% for c in lobbying.clients_of %}
+<h3><span class="flag">Lobbyist client</span> represented by {{ c.firm_name }}</h3>
+<p class="small muted">Listed as "{{ c.client_name }}" {{ c.since or '?' }} → {{ c.until or 'now' }} · matched on {{ 'ABN' if c.matched_on == 'abn' else 'exact name (check)' }}</p>
+{{ lobbyist_rows(c.lobbyists) }}
+{% endfor %}
+</div>{% endif %}

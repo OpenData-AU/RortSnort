@@ -1,0 +1,32 @@
+{% from "_align.html" import align %}
+{% if matches %}
+<div class="card"><h2>Possible name matches with people in political office</h2>
+<p class="sub">The recipient's name contains the name of someone holding this office on the grant date. These are leads for checking, not findings: many people share names.</p>
+<table><thead><tr><th>Person</th><th>Office at the time</th><th>Name matched</th><th>Match</th><th class="num">Score</th><th>Status</th></tr></thead><tbody>
+{% for m in matches %}<tr><td>{{ m.person_name }}</td><td class="small">{{ m.person_role }}</td><td class="small">{{ m.entity_name }} <span class="muted">({{ m.matched_on }})</span></td><td class="small">{{ m.match_type }}</td><td class="num">{{ m.score }}</td><td class="small">{{ m.review_status }}</td></tr>{% endfor %}
+</tbody></table></div>
+{% endif %}
+{% if donor_matches %}
+<div class="card"><h2>Political donations disclosed under a matching name</h2>
+<p class="sub">AEC annual returns list these payments from a name matching this entity. Tier "high" means an exact name or same trust; "medium" means a trustee-company match; "low" means a fuzzy match only.</p>
+<table><thead><tr><th>Name in AEC return</th><th>Matched on</th><th>Tier</th><th>Status</th></tr></thead><tbody>
+{% for m in donor_matches %}<tr><td>{{ m.aec_name }}</td><td class="small">{{ m.matched_on }} → {{ m.entity_name }}</td><td>{{ m.tier }}</td><td class="small">{{ m.review_status }}</td></tr>{% endfor %}
+</tbody></table>
+{% if donations %}<h3>Disclosed receipts</h3>
+<table><thead><tr><th>FY</th><th>From</th><th>To</th><th>Party group</th><th>Type</th><th class="num">Value</th></tr></thead><tbody>
+{% for d in donations %}<tr><td>{{ d.fy }}</td><td class="small">{{ d.donor }}</td><td class="small">{{ d.recipient_name }}</td><td>{{ d.party_group or '–' }}</td><td class="small">{{ d.receipt_type }}</td><td class="num">{{ d.value|money }}</td></tr>{% endfor %}
+</tbody></table>{% endif %}
+</div>
+{% endif %}
+{% if state_donor_matches %}
+<div class="card"><h2>State and territory political donations under a matching name</h2>
+<p class="sub">Donations disclosed to state and territory electoral commissions (NSW, Vic, Qld, WA, Tas, NT) by a donor whose name, or published ABN, matches this entity. "Made" rows come from donors' own returns and may repeat a "received" row. Leads for checking, not findings.</p>
+<table><thead><tr><th>Donor name in disclosure</th><th>Matched on</th><th>Tier</th><th>Status</th></tr></thead><tbody>
+{% for m in state_donor_matches %}<tr><td>{{ m.donor_name }}</td><td class="small">{{ m.matched_on }} → {{ m.entity_name }}</td><td>{{ m.tier }}</td><td class="small">{{ m.review_status }}</td></tr>{% endfor %}
+</tbody></table>
+{% if state_donations %}<h3>Disclosed donations</h3>
+<table><thead><tr><th>Jurisdiction</th><th>Date</th><th>From</th><th>To</th><th>Party group</th><th>Type</th><th></th><th class="num">Amount</th></tr></thead><tbody>
+{% for d in state_donations %}<tr><td>{{ d.jurisdiction }}{% if d.level == 'local' %} <span class="muted small">local</span>{% endif %}</td><td class="small">{{ d.date or d.period or '' }}</td><td class="small">{{ d.donor }}</td><td class="small">{% if d.source_url %}<a href="{{ d.source_url }}">{{ d.recipient_name }}</a>{% else %}{{ d.recipient_name }}{% endif %}</td><td>{{ d.party_group or '–' }}</td><td class="small">{{ d.kind or '' }}</td><td class="small muted">{{ d.direction }}</td><td class="num">{{ d.amount|money }}</td></tr>{% endfor %}
+</tbody></table>{% endif %}
+</div>
+{% endif %}

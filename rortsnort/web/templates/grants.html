@@ -1,0 +1,24 @@
+{% extends "base.html" %}{% from "_align.html" import align, qs, lobby_tags %}
+{% block api %} data-api="grants"{% endblock %}
+{% block title %}Grants{% endblock %}
+{% block body %}
+<h1>Grants</h1>
+<p class="sub"><span id="list-sub">{{ "{:,}".format(total.n or 0) }} grants · {{ total.v|money }}</span> · <a href="/grants.csv?{{ qs(f, {}) }}" data-api-csv="/grants.csv">download CSV</a></p>
+{% include "_filters.html" %}
+<div class="card">
+<table{{ ' data-fixed-order' if server_sort() }}><thead><tr>{{ sort_th('Grant', 'grant', 'asc') }}{{ sort_th('Recipient', 'recipient', 'asc') }}{{ sort_th('Agency / program', 'agency', 'asc') }}{{ sort_th('Value', 'value', cls='num') }}{{ sort_th('Date', 'date') }}{{ sort_th('Government', 'government') }}{{ sort_th('Electorate', 'electorate', 'asc') }}{{ sort_th('Local member', 'member', 'asc') }}{{ sort_th('Side', 'side', 'asc') }}</tr></thead><tbody id="list-rows">
+{% for g in items %}<tr class="{{ 'flagged' if g.flags }}">
+  <td><a href="/grants/{{ g.ga_id }}">{{ g.ga_id }}</a> <a class="ext" href="{{ g.ga_id|source_url }}" target="_blank" rel="noopener" title="View on GrantConnect">↗</a>{% if g.flags %}<br>{% for fl in g.flags.split(',') %}<span class="flag" title="{{ g.marginal_detail if fl == 'marginal_seat' and g.marginal_detail else fl|flag_label }}">{{ fl|flag_label }}</span>{% endfor %}{% endif %}</td>
+  <td>{% if g.recipient_abn %}<a href="/entities/{{ g.recipient_abn }}">{{ g.recipient_name }}</a>{% else %}{{ g.recipient_name }}{% endif %}{% if g.lobbying %}<br>{{ lobby_tags(g.lobbying) }}{% endif %}</td>
+  <td class="small">{{ g.agency }}<br><span class="muted">{{ g.program or '' }}</span></td>
+  <td class="num">{{ g.total_value|money }}</td>
+  <td class="small">{{ g.basis_date or '' }}{% if g.period == 'caretaker' %}<br><b>caretaker</b>{% endif %}</td>
+  <td class="small">{% if g.prime_minister %}{{ g.prime_minister|pm_name }}<br><span class="muted">{{ g.government_group|gov_group }}</span>{% else %}<span class="muted">–</span>{% endif %}</td>
+  <td>{% if g.electorate %}<a href="/electorates/{{ g.electorate|urlencode }}">{{ g.electorate }}</a>{% if g.confidence is not none and g.confidence < 0.6 %} <span class="muted small">(low conf.)</span>{% endif %}{% endif %}</td>
+  <td class="small">{{ g.member_name or '' }}<br><span class="muted">{{ g.party_name or '' }}</span></td>
+  <td>{{ align(g.alignment) }}</td>
+</tr>{% else %}<tr><td colspan="9" class="muted">No grants match. If the database is empty, run <code>rortsnort sync-grants</code>.</td></tr>{% endfor %}
+</tbody></table>
+{% if not static or api_base %}<div class="pager" id="list-pager">{% if page > 1 %}<a href="?{{ qs_with(page=page-1) }}">← Previous</a>{% endif %}{% if more %}<a href="?{{ qs_with(page=page+1) }}">Next →</a>{% endif %}</div>{% endif %}
+</div>
+{% endblock %}

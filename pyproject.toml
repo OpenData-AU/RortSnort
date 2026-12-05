@@ -1,0 +1,37 @@
+[project]
+name = "rortsnort"
+version = "0.1.0"
+description = "Australian federal grants and tenders linked to parliaments, electorates, MPs and political donations"
+requires-python = ">=3.12"
+dependencies = [
+  "httpx>=0.27",
+  "lxml>=5",
+  "selectolax>=0.3",
+  "shapely>=2.0",
+  "pyogrio>=0.9",
+  "pyproj>=3.6",
+  "typer>=0.12",
+  "fastapi>=0.115",
+  "jinja2>=3.1",
+  "uvicorn>=0.30",
+  "playwright>=1.48",
+  "rapidfuzz>=3.9",
+  "python-multipart>=0.0.34",
+  "openpyxl>=3.1.5",
+]
+
+[project.optional-dependencies]
+explore = ["datasette>=0.65"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[project.scripts]
+rortsnort = "rortsnort.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

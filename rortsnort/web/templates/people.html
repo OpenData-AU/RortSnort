@@ -1,0 +1,77 @@
+{% extends "base.html" %}{% from "_people.html" import person_flags, flag_details, officers_table %}
+{% block title %}{{ {'companies': 'Company officers', 'parties': 'Party officials', 'supporters': 'Coal Australia supporters'}[view] }}{% endblock %}
+{% block body %}
+<h1>People</h1>
+<nav class="tabs">
+  <a href="/people" class="{{ 'on' if view == 'companies' }}">Company officers</a>
+  <a href="/people/parties" class="{{ 'on' if view == 'parties' }}">Party officials</a>
+  <a href="/people/supporters" class="{{ 'on' if view == 'supporters' }}">Coal Australia supporters</a>
+</nav>
+
+{% if view == 'companies' %}
+<p class="sub">Directors and executives of {{ orgs|length }} organisations ({{ n }} positions), collected from the linked sources. No free bulk source of director data exists.</p>
+<div class="note">Flags are name matches, so they are leads for review, not findings. <b>Former/current MP</b>: a federal member or senator in the APH Parliamentary Handbook, or a state, territory or foreign parliamentarian confirmed from a cited source. <b>Possible donor</b>: a person with the same first name and surname appears as a donor in AEC disclosures. Grey flags mark known namesakes or very common names. Open "Why flagged" for the evidence.</div>
+<div class="filters"><label>Filter<input type="search" id="pfilter" placeholder="name, role or company"></label>
+<label><span>Flagged people only</span><input type="checkbox" id="pflagged"></label></div>
+<div class="card"><h2>Organisations</h2><table><thead><tr><th>Organisation</th><th class="num">People</th><th class="num">MPs</th><th class="num">Possible donors</th><th class="num">Grants</th><th class="num">Contracts</th></tr></thead><tbody>
+{% for org in orgs %}<tr><td><a href="#org-{{ org.abn or org.acn or loop.index }}">{{ org.company }}</a></td><td class="num">{{ org.people|length }}</td>
+<td class="num">{{ org.n_mp or '' }}</td><td class="num">{{ org.n_donor or '' }}</td><td class="num">{{ org.n_grants or '' }}</td><td class="num">{{ org.n_contracts or '' }}</td></tr>{% endfor %}
+</tbody></table></div>
+{% for org in orgs %}
+<div class="card org" id="org-{{ org.abn or org.acn or loop.index }}"><h2>{% if org.abn %}<a href="/entities/{{ org.abn }}">{{ org.company }}</a>{% else %}{{ org.company }}{% endif %}</h2>
+<p class="sub">{% if org.abn %}ABN {{ org.abn }}{% endif %}{% if org.acn %} · ACN {{ org.acn }}{% endif %}{% if org.n_grants or org.n_contracts %} · {{ org.n_grants }} grants, {{ org.n_contracts }} contracts{% endif %}</p>
+{{ officers_table(org.people) }}</div>
+{% endfor %}
+
+{% elif view == 'parties' %}
+<p class="sub">{{ items|length }} party office-holders. Registered and deputy registered officers come from the AEC Register of Political Parties. Presidents, secretaries, treasurers, directors and parliamentary leaders come from party websites and Wikipedia (see the source link on each row). Grant and contract recipients are matched against these names in <a href="/matches">Name matches</a>.</p>
+<div class="filters">
+<label>Filter<input type="search" id="pfilter" placeholder="name or party"></label>
+<label>Party group<select id="pgroup"><option value="">any</option>{% for g in groups %}<option value="{{ g }}">{{ g }}</option>{% endfor %}</select></label>
+<label>Role<select id="prole"><option value="">any</option>{% for r in roles %}<option value="{{ r }}">{{ r|replace('_', ' ') }}</option>{% endfor %}</select></label>
+<label><span>Current only</span><input type="checkbox" id="pcurrent"></label></div>
+<div class="card"><table><thead><tr><th>Name</th><th>Role</th><th>Party</th><th>Branch</th><th>From</th><th>To</th><th>Source</th></tr></thead><tbody>
+{% for r in items %}<tr data-text="{{ (r.person_name ~ ' ' ~ r.party_name)|lower }}" data-group="{{ r.coalition_group or 'OTHER' }}" data-role="{{ r.role }}" data-current="{{ 1 if r.current else 0 }}">
+<td>{{ r.person_name }}</td><td class="small">{{ r.role|replace('_', ' ') }}</td><td class="small">{{ r.party_name }}</td><td class="small">{{ r.branch or '' }}</td>
+<td class="small">{{ r.start_date or r.first_seen or '' }}</td><td class="small">{% if r.current %}<b>current</b>{% else %}{{ r.end_date or r.last_seen or '' }}{% endif %}</td>
+<td class="small">{% if r.source == 'aec_register' %}AEC register{% else %}{% if r.source_url %}<a class="ext" href="{{ r.source_url }}" target="_blank" rel="noopener">{{ r.source_url.split('/')[2] }} ↗</a>{% endif %}{% endif %}</td></tr>
+{% endfor %}</tbody></table>
+<p class="small muted"><span id="pcount">{{ items|length }}</span> shown. AEC register dates are when each officer was first and last seen in a snapshot, not their actual term.</p></div>
+
+{% else %}
+<p class="sub">The {{ items|length }} people shown endorsing {% if org_abn %}<a href="/entities/{{ org_abn }}">{{ org }}</a>{% else %}{{ org }}{% endif %} on its <a href="https://www.coalaustralia.com/supporters" target="_blank" rel="noopener">supporters page ↗</a>, with the title the page gives them. Retrieved 3 December 2026.</p>
+<div class="note">Politicians are flagged from the titles on the page, and federal ones are confirmed against the APH handbook. Donor flags are name matches only.</div>
+<div class="filters"><label>Filter<input type="search" id="pfilter" placeholder="name or organisation"></label>
+<label><span>Flagged people only</span><input type="checkbox" id="pflagged"></label></div>
+{% for cat, label in [('industry_leader', 'Industry leaders'), ('politician', 'Politicians'), ('associate_member', 'Associate members')] %}
+<div class="card"><h2>{{ label }}</h2><table><thead><tr><th>Name</th><th>Title on the page</th><th>Organisation</th><th>Flags</th></tr></thead><tbody>
+{% for r in items if r.category == cat %}<tr class="{{ 'flagged' if r.aec_donor == 'possible' }}" data-text="{{ (r.person_name ~ ' ' ~ r.title ~ ' ' ~ (r.affiliated_org or ''))|lower }}">
+<td>{{ r.person_name }}{% if r.notes %}<div class="muted small">{{ r.notes }}</div>{% endif %}</td><td class="small">{{ r.title }}</td>
+<td class="small">{% if r.affiliated_abn %}<a href="/entities/{{ r.affiliated_abn }}">{{ r.affiliated_org }}</a>{% else %}{{ r.affiliated_org or '' }}{% endif %}</td>
+<td>{{ person_flags(r) }}{{ flag_details(r) }}</td></tr>
+{% endfor %}</tbody></table></div>
+{% endfor %}
+{% endif %}
+{% endblock %}
+{% block scripts %}
+<script>
+// Client-side filtering (works in the static build too).
+(function () {
+  const $ = id => document.getElementById(id);
+  const inputs = ["pfilter", "pgroup", "prole", "pcurrent", "pflagged"].map($).filter(Boolean);
+  function apply() {
+    const q = ($("pfilter")?.value || "").toLowerCase().trim(), g = $("pgroup")?.value, r = $("prole")?.value;
+    const cur = $("pcurrent")?.checked, fl = $("pflagged")?.checked;
+    let n = 0;
+    document.querySelectorAll("tr[data-text]").forEach(tr => {
+      const ok = (!q || tr.dataset.text.includes(q)) && (!g || tr.dataset.group === g) && (!r || tr.dataset.role === r)
+        && (!cur || tr.dataset.current === "1") && (!fl || tr.querySelector(".flag"));
+      tr.hidden = !ok; if (ok) n++;
+    });
+    document.querySelectorAll(".card.org").forEach(c => { c.hidden = !c.querySelector("tr[data-text]:not([hidden])"); });
+    if ($("pcount")) $("pcount").textContent = n;
+  }
+  inputs.forEach(i => i.addEventListener("input", apply));
+})();
+</script>
+{% endblock %}
