@@ -4,17 +4,21 @@
 <p class="small"><a href="/tenders">← Contracts</a></p>
 <h1>{{ c.cn_id }} · {{ c.value|money }}</h1>
 <p class="sub">{{ c.agency }} · {{ c.description or '' }} · <a href="{{ c.cn_id|source_url }}" target="_blank" rel="noopener">View on AusTender ↗</a></p>
+{% if c.value_note %}<div class="note"><b>Value corrected.</b> {{ c.value_note }}</div>{% endif %}
 <div class="grid2">
 <div class="card"><h2>Contract</h2><dl class="kv">
 <dt>Signed</dt><dd>{{ c.date_signed or '–' }}</dd><dt>Published</dt><dd>{{ c.publish_date or '–' }}</dd><dt>Term</dt><dd>{{ c.start_date or '?' }} → {{ c.end_date or '?' }}</dd>
 <dt>Procurement</dt><dd>{{ c.procurement_method or '–' }}</dd><dt>UNSPSC</dt><dd>{{ c.unspsc or '–' }}</dd><dt>Status</dt><dd>{{ c.status or '–' }}</dd>
-<dt>Amendments</dt><dd>{{ (raw.amendments or [])|length }}</dd></dl></div>
+<dt>Version held</dt><dd>{% if c.version is not none %}{{ 'Original notice' if not c.version else 'Amendment A' ~ c.version }}{% else %}{{ (raw.amendments or [])|map(attribute='id')|join(', ') or 'Original notice' }}{% endif %}</dd></dl></div>
 <div class="card"><h2>Political context</h2><dl class="kv">
 <dt>Parliament</dt><dd>{{ ctx.parliament if ctx else '–' }}{% if ctx and ctx.period == 'caretaker' %} · <b>caretaker period</b>{% endif %}</dd>
 <dt>Prime Minister</dt><dd>{{ ctx.prime_minister if ctx else '–' }}</dd>
 <dt>Supplier electorate</dt><dd>{{ (mem.electorate if mem else None) or '–' }}</dd><dt>Local member</dt><dd>{{ (mem.member_name if mem else None) or '–' }} {{ align(mem.alignment) if mem }}</dd></dl></div></div>
 <div class="card"><h2>Suppliers</h2><table><tr><th>Name</th><th>ABN</th><th>Address</th></tr>
 {% for s in sups %}<tr><td>{{ s.name }}</td><td>{% if s.abn %}<a href="/entities/{{ s.abn }}">{{ s.abn }}</a>{% endif %}</td><td class="small">{{ [s.locality, s.region, s.postcode, s.country]|select|join(', ') }}</td></tr>{% endfor %}</table></div>
+{% if versions|length > 1 %}<div class="card"><h2>Versions published</h2><table><thead><tr><th>Version</th><th>Released</th><th>Status</th><th class="num">Value as published</th></tr></thead><tbody>
+{% for v in versions %}<tr><td>{{ 'Original notice' if not v.version else 'A' ~ v.version }}</td><td>{{ (v.release_date or '')[:10] }}</td><td>{{ v.status or '' }}</td><td class="num">${{ "{:,.2f}".format(v.value) if v.value is not none else '–' }}</td></tr>{% endfor %}
+</tbody></table></div>{% endif %}
 {% set donor_matches = [] %}{% include "_matches.html" %}
 <details class="card"><summary>Source data</summary><pre>{{ raw|tojson_safe }}</pre></details>
 {% endblock %}

@@ -61,7 +61,7 @@ def top_contract_recipients(con: sqlite3.Connection, n: int = 25) -> list[dict]:
         ), ranked AS (
             SELECT abn, count(*) contracts, round(sum(value), 2) total_value
             FROM notices JOIN contracts USING (cn_id)
-            WHERE status IS NOT 'cancelled' AND value IS NOT NULL
+            WHERE withdrawn = 0 AND value IS NOT NULL
             GROUP BY abn ORDER BY total_value DESC, abn LIMIT ?
         )
         SELECT r.*, coalesce(e.name, (
@@ -99,7 +99,7 @@ def top_donors(con: sqlite3.Connection, n: int = 50) -> list[dict]:
                   "match_tier": m["tier"] if m else "", "acn": (m["acn"] if m else "") or "",
                   "entity_type": (m["entity_type"] if m else "") or ""})
         g = con.execute("SELECT count(*), sum(total_value) FROM grant_awards WHERE recipient_abn = ?", (d["matched_abn"] or "-",)).fetchone()
-        c = con.execute("SELECT count(*), sum(c.value) FROM contract_suppliers s JOIN contracts c USING(cn_id) WHERE s.abn = ?",
+        c = con.execute("SELECT count(*), sum(c.value) FROM contract_suppliers s JOIN contracts c USING(cn_id) WHERE s.abn = ? AND c.withdrawn = 0",
                         (d["matched_abn"] or "-",)).fetchone()
         d.update({"grants": g[0], "grant_value": g[1], "contracts": c[0], "contract_value": c[1],
                   "officers_recorded": con.execute("SELECT count(*) FROM company_officers WHERE acn = ?", (d["acn"] or "-",)).fetchone()[0],

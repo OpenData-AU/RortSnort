@@ -60,12 +60,50 @@ def sync_boundaries():
 
 @app.command("sync-tenders")
 def sync_tenders(since: Optional[str] = typer.Option(None, help="Start date (default: resume from last sync, or 2005-01-01)"),
-                 until: Optional[str] = typer.Option(None), window_days: int = 7, no_raw: bool = False):
-    """AusTender contract notices via the OCDS API."""
+                 until: Optional[str] = typer.Option(None), window_days: int = 7):
+    """AusTender contract notices via the OCDS API. Every response is saved under data/raw/austender/."""
     from .sources import austender_ocds
     con = _con()
-    n = austender_ocds.sync(con, since=_date(since), until=_date(until), window_days=window_days, save_raw=not no_raw)
+    n = austender_ocds.sync(con, since=_date(since), until=_date(until), window_days=window_days)
     typer.echo(f"{n} contract releases stored")
+
+
+@app.command("replay-tenders")
+def replay_tenders():
+    """Re-import every saved AusTender API response (data/raw/austender/) without calling the API, then rebuild
+    contract_facts. Use after an importer fix."""
+    from .link import facts
+    from .sources import austender_ocds
+    con = _con()
+    stats = austender_ocds.replay(con)
+    stats["contract_facts"] = facts.build_contracts(con)
+    typer.echo(json.dumps(stats, indent=1))
+
+
+@app.command("repair-contracts")
+def repair_contracts(day: Optional[list[str]] = typer.Option(None, help="Re-fetch releases modified on this day (repeatable); "
+                                                                         "default: every bulk-republish day in the database"),
+                     min_value: float = typer.Option(1e9, help="Fetch the full history of contracts worth this much or more"),
+                     cn: Optional[list[str]] = typer.Option(None, help="Only fetch these contracts' histories (repeatable)")):
+    """Re-check held contract values against AusTender's version history, then rebuild contract_facts.
+    Fixes contracts that held an older amendment (shared release timestamps) and values published as two earlier
+    values with their digits run together."""
+    from .link import facts
+    from .sources import austender_ocds
+    from .sources.http import Client
+    con = _con()
+    if cn:
+        client = Client(min_interval=0.5)
+        for c in cn:
+            austender_ocds.fetch_history(client, con, c)
+        stats = {"histories": len(cn)}
+    else:
+        stats = austender_ocds.repair(con, days=[_date(d) for d in day] if day else None, min_value=min_value)
+    stats["contract_facts"] = facts.build_contracts(con)
+    stats.update(dict(con.execute("""SELECT sum(withdrawn) withdrawn, sum(value_note IS NOT NULL AND NOT withdrawn) corrected,
+                                            sum(value IS NULL AND value_note LIKE '%fetched yet%') awaiting_history
+                                     FROM contracts""").fetchone()))
+    typer.echo(json.dumps(stats, indent=1))
 
 
 @app.command("sync-grants")

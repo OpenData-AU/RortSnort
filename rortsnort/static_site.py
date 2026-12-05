@@ -227,7 +227,7 @@ def build_contracts(out: Path, con: sqlite3.Connection) -> int:
     recs = {}
     for r in con.execute("""
         SELECT c.cn_id, c.agency, c.title, c.description, c.unspsc, c.procurement_method, c.value, c.date_signed, c.publish_date,
-               c.start_date, c.end_date, c.status, ac.period, p.name parliament, gv.prime_minister,
+               c.start_date, c.end_date, c.status, c.value_note, ac.period, p.name parliament, gv.prime_minister,
                am.electorate, am.member_name, am.alignment
         FROM contracts c LEFT JOIN award_context ac ON ac.kind='contract' AND ac.award_id=c.cn_id
         LEFT JOIN parliaments p ON p.pid=ac.parliament_pid LEFT JOIN governments gv ON gv.id=ac.government_id
@@ -250,7 +250,7 @@ def build_entities(out: Path, con: sqlite3.Connection) -> tuple[int, list]:
         e.setdefault("names", set()).add(r[2])
         e.setdefault("grants", []).append([r[1], r[3], r[4], r[5], r[6], r[7]])
     for r in con.execute("""SELECT s.abn, s.cn_id, s.name, c.value, c.date_signed, c.agency FROM contract_suppliers s
-                            JOIN contracts c USING(cn_id) WHERE s.abn IS NOT NULL"""):
+                            JOIN contracts c USING(cn_id) WHERE s.abn IS NOT NULL AND c.withdrawn = 0"""):
         e = ents[r[0]]
         e.setdefault("names", set()).add(r[2])
         e.setdefault("contracts", []).append([r[1], r[3], r[4], r[5]])

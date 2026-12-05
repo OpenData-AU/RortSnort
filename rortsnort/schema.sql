@@ -242,9 +242,27 @@ CREATE TABLE IF NOT EXISTS contracts (
   start_date       TEXT,
   end_date         TEXT,
   status           TEXT,
-  raw_json         TEXT NOT NULL
+  raw_json         TEXT NOT NULL,
+  version          INTEGER,               -- version held: 0 = original notice, N = amendment AN
+  published_value  REAL,                  -- value as AusTender published it for that version
+  value_note       TEXT,                  -- why `value` differs from published_value, when it does
+  withdrawn        INTEGER NOT NULL DEFAULT 0  -- 1: the agency withdrew the notice (cancelled, no active version); left
+                                               -- out of every list and total unless a filter asks for it
 );
 CREATE INDEX IF NOT EXISTS ix_cn_signed ON contracts(date_signed);
+
+-- Every published version of a contract (original notice and each amendment), kept so the held value can be
+-- checked against the history. AusTender republished many histories with one shared timestamp, so the version
+-- number, not the release date, decides which is newest.
+CREATE TABLE IF NOT EXISTS contract_versions (
+  cn_id        TEXT NOT NULL,
+  version      INTEGER NOT NULL,          -- 0 = original notice, N = amendment AN
+  release_id   TEXT,
+  release_date TEXT,
+  value        REAL,
+  status       TEXT,
+  PRIMARY KEY (cn_id, version)
+);
 
 CREATE TABLE IF NOT EXISTS contract_suppliers (
   cn_id      TEXT NOT NULL REFERENCES contracts(cn_id) ON DELETE CASCADE,
@@ -595,7 +613,8 @@ CREATE TABLE IF NOT EXISTS contract_facts (
   government_id  INTEGER,
   period         TEXT,
   electorate     TEXT,
-  alignment      TEXT
+  alignment      TEXT,
+  withdrawn      INTEGER NOT NULL DEFAULT 0
 );
 CREATE INDEX IF NOT EXISTS ix_cf_value ON contract_facts(value);
 CREATE INDEX IF NOT EXISTS ix_cf_date ON contract_facts(date_signed);

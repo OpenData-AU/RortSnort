@@ -28,7 +28,7 @@ IN_DIVISION = f"al.electorate = ? COLLATE NOCASE AND {LOCATION_STATE} = ? COLLAT
 AWARDS = {
     "grants": ("grant", "JOIN grant_awards a ON a.ga_id=al.award_id", "a.total_value",
                "a.recipient_name", "a.program", "a.approval_date"),
-    "contracts": ("contract", "JOIN contracts a ON a.cn_id=al.award_id", "a.value",
+    "contracts": ("contract", "JOIN contracts a ON a.cn_id=al.award_id AND a.withdrawn = 0", "a.value",
                   "(SELECT group_concat(s.name, ' | ') FROM contract_suppliers s WHERE s.cn_id=a.cn_id)",
                   "coalesce(nullif(a.title,''), a.description)", "a.date_signed"),
 }
@@ -96,7 +96,7 @@ def funding_summary(con, name, state):
                ) THEN 1 END) AS marginal_near
         {LOCATION}
         LEFT JOIN grant_awards g ON al.kind='grant' AND g.ga_id=al.award_id
-        LEFT JOIN contracts c ON al.kind='contract' AND c.cn_id=al.award_id
+        LEFT JOIN contracts c ON al.kind='contract' AND c.cn_id=al.award_id AND c.withdrawn = 0
         WHERE {IN_DIVISION}
     """, (name, state)).fetchone())
 

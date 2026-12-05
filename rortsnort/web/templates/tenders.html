@@ -14,13 +14,14 @@
   <label>Signed to<input type="date" name="date_to" value="{{ f.date_to or '' }}"></label>
   <label>Min value<input name="min_value" value="{{ f.min_value or '' }}" size="8" inputmode="numeric"></label>
   <label>Max value<input name="max_value" value="{{ f.max_value or '' }}" size="8" inputmode="numeric"></label>
+  <label title="Notices the agency cancelled, which AusTender no longer shows. Left out unless you ask for them.">Withdrawn<select name="withdrawn"><option value="">Exclude withdrawn notices</option>{% for k, v in WITHDRAWN_CHOICES.items() %}<option value="{{ k }}" {{ 'selected' if f.withdrawn == k }}>{{ v }}</option>{% endfor %}</select></label>
   <fieldset class="flag-filters"><legend>Supplier is</legend>{% for code, v in CONTRACT_FLAGS.items() %}<label><input type="checkbox" name="flag" value="{{ code }}" {{ 'checked' if code in (f.flag or []) }}> {{ v[0] }}</label>{% endfor %}</fieldset>
   <input type="hidden" name="sort" value="{{ request.query_params.get('sort', '') }}"><input type="hidden" name="dir" value="{{ request.query_params.get('dir', '') }}">
   <button type="submit">Apply</button>
   <a class="small" href="{{ request.url.path }}">Reset</a>
 </form>{% endif %}
 <div class="card"><table{{ ' data-fixed-order' if server_sort() }}><thead><tr>{{ sort_th('CN', 'cn', 'asc') }}{{ sort_th('Supplier', 'supplier', 'asc') }}{{ sort_th('Agency', 'agency', 'asc') }}{{ sort_th('Description', 'description', 'asc') }}{{ sort_th('Value', 'value', cls='num') }}{{ sort_th('Signed', 'date') }}{{ sort_th('Government', 'government') }}{{ sort_th('Parliament', 'parliament') }}{{ sort_th('Supplier electorate', 'electorate', 'asc') }}</tr></thead><tbody id="list-rows">
-{% for c in items %}<tr><td><a href="/tenders/{{ c.cn_id }}">{{ c.cn_id }}</a> <a class="ext" href="{{ c.cn_id|source_url }}" target="_blank" rel="noopener" title="View on AusTender">↗</a></td>
+{% for c in items %}<tr><td><a href="/tenders/{{ c.cn_id }}">{{ c.cn_id }}</a>{% if c.withdrawn %} <span class="pill" title="Cancelled by the agency; not counted in totals">withdrawn</span>{% else %} <a class="ext" href="{{ c.cn_id|source_url }}" target="_blank" rel="noopener" title="View on AusTender">↗</a>{% endif %}</td>
 <td class="small">{% if c.abn %}<a href="/entities/{{ c.abn }}">{{ c.suppliers }}</a>{% else %}{{ c.suppliers }}{% endif %}{% if c.lobbying or c.donor_entity or c.donor_officers %}<br>{{ lobby_tags(c.lobbying) }}{{ donor_tags(c.donor_entity, c.donor_officers) }}{% endif %}</td>
 <td class="small">{{ c.agency }}</td><td class="small">{{ c.description or '' }}</td><td class="num">{{ c.value|money }}</td>
 <td class="small">{{ c.date_signed or '' }}{% if c.period == 'caretaker' %}<br><b>caretaker</b>{% endif %}</td>

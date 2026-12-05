@@ -344,7 +344,7 @@ def _overview_cached(key: str, stamp: float) -> dict:
 
 @lru_cache(maxsize=2)
 def _home_counts(stamp: float) -> dict:
-    return one("SELECT (SELECT count(*) FROM contracts) contracts, (SELECT count(*) FROM name_matches) matches, "
+    return one("SELECT (SELECT count(*) FROM contracts WHERE withdrawn = 0) contracts, (SELECT count(*) FROM name_matches) matches, "
                "(SELECT count(DISTINCT abn) FROM donor_matches WHERE tier IN ('high','medium')) donors")
 
 
@@ -605,7 +605,10 @@ CONTRACT_FLAGS = {
     "lobbying_firm": ("Lobbying firm", lambda: "SELECT abn FROM entity_lobbying WHERE role = 'lobbying_firm'"),
 }
 tpl.env.globals["CONTRACT_FLAGS"] = CONTRACT_FLAGS
-CONTRACT_FILTERS = ["q", "agency", "parliament", "electorate", "date_from", "date_to", "min_value", "max_value"]
+CONTRACT_FILTERS = ["q", "agency", "parliament", "electorate", "date_from", "date_to", "min_value", "max_value", "withdrawn"]
+# Withdrawn notices (cancelled by the agency, gone from AusTender's website) are left out unless this filter asks for them.
+WITHDRAWN_CHOICES = {"include": "Include withdrawn notices", "only": "Only withdrawn notices"}
+tpl.env.globals["WITHDRAWN_CHOICES"] = WITHDRAWN_CHOICES
 
 
 def _contract_filters(request: Request) -> dict:
@@ -618,7 +621,9 @@ def _contract_filters(request: Request) -> dict:
 
 def contract_where(f: dict) -> tuple[str, list]:
     """WHERE clause over contract_facts (alias f) for the contract list filters."""
-    w, a = ["1=1"], []
+    if f.get("withdrawn") not in WITHDRAWN_CHOICES:
+        f.pop("withdrawn", None)
+    w, a = [{"include": "1=1", "only": "f.withdrawn = 1"}.get(f.get("withdrawn"), "f.withdrawn = 0")], []
     if f.get("q"):
         w.append("f.cn_id IN (SELECT cn_id FROM contracts_fts WHERE contracts_fts MATCH ?)"); a.append(f["q"])
     if f.get("agency"):
@@ -652,7 +657,7 @@ def tender_list(f: dict | None = None, page: int = 1, sort: str = "value", direc
     ids = [r["cn_id"] for r in rows(f"SELECT f.cn_id FROM {src} WHERE {where} ORDER BY {order}, f.value DESC, f.cn_id "
                                      "LIMIT ? OFFSET ?", *a, size, (page - 1) * size)]
     got = {r["cn_id"]: r for r in rows(f"""
-        SELECT c.cn_id, c.agency, c.description, c.value, c.date_signed, c.procurement_method,
+        SELECT c.cn_id, c.agency, c.description, c.value, c.date_signed, c.procurement_method, c.withdrawn,
                (SELECT group_concat(name,' | ') FROM contract_suppliers s WHERE s.cn_id=c.cn_id) suppliers,
                (SELECT abn FROM contract_suppliers s WHERE s.cn_id=c.cn_id AND s.abn<>'' ORDER BY s.name LIMIT 1) abn,
                (SELECT group_concat(DISTINCT el.role) FROM contract_suppliers s JOIN entity_lobbying el ON el.abn=s.abn
@@ -673,17 +678,18 @@ def tender_list(f: dict | None = None, page: int = 1, sort: str = "value", direc
 
 @lru_cache(maxsize=2)
 def _contract_totals(stamp: float) -> dict:
-    return one("SELECT count(*) n, sum(value) v FROM contracts")
+    return one("SELECT count(*) n, sum(value) v FROM contracts WHERE withdrawn = 0")
 
 
 @lru_cache(maxsize=2)
 def _contract_options(stamp: float) -> dict:
     """Filter dropdowns for the contract list (contract_facts has indexes on these columns)."""
     src = "contract_facts" if _contract_facts_ready() else None
-    distinct = lambda col: [r["x"] for r in rows(f"SELECT DISTINCT {col} x FROM {src} WHERE {col} IS NOT NULL AND {col} <> '' ORDER BY 1")]
+    distinct = lambda col: [r["x"] for r in rows(f"SELECT DISTINCT {col} x FROM {src} WHERE {col} IS NOT NULL AND {col} <> '' "
+                                                 "AND withdrawn = 0 ORDER BY 1")]
     return {
         "agencies": distinct("agency") if src else [r["agency"] for r in rows(
-            "SELECT DISTINCT agency FROM contracts WHERE agency IS NOT NULL ORDER BY 1")],
+            "SELECT DISTINCT agency FROM contracts WHERE agency IS NOT NULL AND withdrawn = 0 ORDER BY 1")],
         "parliaments": rows(f"""SELECT pid, name, election_date FROM parliaments WHERE pid IN
                                 (SELECT DISTINCT parliament_pid FROM {src or 'award_context'}) ORDER BY pid DESC"""),
         "electorates": distinct("electorate") if src else [],
@@ -706,7 +712,8 @@ def tender(request: Request, cn_id: str):
                  LEFT JOIN governments gv ON gv.id=ac.government_id WHERE ac.kind='contract' AND ac.award_id=?""", cn_id)
     mem = one("SELECT * FROM award_member WHERE kind='contract' AND award_id=?", cn_id)
     matches = rows("SELECT * FROM name_matches WHERE kind='contract' AND award_id=? ORDER BY score DESC", cn_id)
-    return tpl.TemplateResponse(request, "tender.html", dict(c=c, sups=sups, ctx=ctx, mem=mem, matches=matches,
+    versions = rows("SELECT * FROM contract_versions WHERE cn_id=? ORDER BY version", cn_id) if _has_table("contract_versions") else []
+    return tpl.TemplateResponse(request, "tender.html", dict(c=c, sups=sups, ctx=ctx, mem=mem, matches=matches, versions=versions,
                                                              raw=json.loads(c["raw_json"] or "{}")))
 
 
@@ -717,7 +724,7 @@ def entity(request: Request, abn: str):
                   gov.prime_minister, gov.government_group
                   {GRANT_FROM} WHERE g.recipient_abn=? ORDER BY ac.basis_date DESC""", abn)
     ct = rows("""SELECT c.cn_id, c.agency, c.description, c.value, c.date_signed FROM contracts c JOIN contract_suppliers s USING(cn_id)
-                 WHERE s.abn=? ORDER BY c.date_signed DESC""", abn)
+                 WHERE s.abn=? AND c.withdrawn = 0 ORDER BY c.date_signed DESC""", abn)
     hist = rows("SELECT * FROM abr_history WHERE abn=? ORDER BY kind, from_date", abn)
     officers = _officers(abn, e, asic)
     if not (e or gr or ct or officers):
@@ -873,7 +880,8 @@ def _parliament_rows(stamp: float) -> list[dict]:
             "WHERE ac.kind='grant' GROUP BY 1")
     return rows(f"""SELECT p.*, COALESCE(g.n,0) grants, g.v grant_value, COALESCE(c.n,0) contracts FROM parliaments p
                     LEFT JOIN ({gsrc}) g ON g.pid=p.pid
-                    LEFT JOIN (SELECT parliament_pid pid, count(*) n FROM award_context WHERE kind='contract' GROUP BY 1) c ON c.pid=p.pid
+                    LEFT JOIN (SELECT parliament_pid pid, count(*) n FROM award_context WHERE kind='contract'
+                               AND award_id NOT IN (SELECT cn_id FROM contracts WHERE withdrawn = 1) GROUP BY 1) c ON c.pid=p.pid
                     ORDER BY p.pid DESC""")
 
 
@@ -900,7 +908,8 @@ def match_list(status: str = "unreviewed", person_kind: str = "", min_score: flo
     items = rows(f"""SELECT m.*, COALESCE(g.total_value, c.value) value FROM name_matches m
                      LEFT JOIN grant_awards g ON m.kind='grant' AND g.ga_id=m.award_id
                      LEFT JOIN contracts c ON m.kind='contract' AND c.cn_id=m.award_id
-                     WHERE {' AND '.join(w)} ORDER BY {order}, m.score DESC, value DESC LIMIT 500""", *a)
+                     WHERE {' AND '.join(w)} AND COALESCE(c.withdrawn, 0) = 0
+                     ORDER BY {order}, m.score DESC, value DESC LIMIT 500""", *a)
     return dict(items=items, sort=sort, dir=direction)
 
 
@@ -941,7 +950,7 @@ def donor_list(tier: str = "high", status: str = "", receipts: int = 0, sort: st
                  LEFT JOIN parties p ON p.party_id = r.recipient_party_id GROUP BY m.abn),
            gr AS (SELECT recipient_abn abn, count(*) n, sum(total_value) v FROM grant_awards WHERE recipient_abn IN (SELECT abn FROM e) GROUP BY recipient_abn),
            ct AS (SELECT s.abn, count(*) n, sum(c.value) v FROM contract_suppliers s JOIN contracts c USING(cn_id)
-                  WHERE s.abn IN (SELECT abn FROM e) GROUP BY s.abn)
+                  WHERE s.abn IN (SELECT abn FROM e) AND c.withdrawn = 0 GROUP BY s.abn)
       SELECT e.*, CASE e.t WHEN 1 THEN 'high' WHEN 2 THEN 'medium' ELSE 'low' END best_tier,
              CASE WHEN e.s_min = e.s_max THEN e.s_min ELSE 'mixed' END review_status,
              COALESCE(ab.name, asic.name, (SELECT max(recipient_name) FROM grant_awards WHERE recipient_abn = e.abn),
@@ -1000,7 +1009,7 @@ def roi_data(min_donated: float = 10000, tier: str = "high", after_first_donatio
             GROUP BY g.recipient_abn),
       c AS (SELECT s.abn, count(*) n_contracts, sum(c.value) contract_value
             FROM contract_suppliers s JOIN d ON d.abn = s.abn JOIN contracts c ON c.cn_id = s.cn_id
-            WHERE (? = 0 OR COALESCE(c.date_signed, c.publish_date) >= d.first_fy || '-07-01')
+            WHERE c.withdrawn = 0 AND (? = 0 OR COALESCE(c.date_signed, c.publish_date) >= d.first_fy || '-07-01')
             GROUP BY s.abn)
       SELECT d.*, COALESCE(e.name, (SELECT entity_name FROM donor_matches WHERE abn=d.abn LIMIT 1)) name, e.entity_type,
              COALESCE(g.n_grants,0) n_grants, COALESCE(g.grant_value,0) grant_value,

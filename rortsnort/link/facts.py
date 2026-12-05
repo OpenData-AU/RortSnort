@@ -21,7 +21,7 @@ CONTRACT_FACTS_SELECT = f"""
     SELECT c.cn_id, c.value, c.date_signed, c.agency,
            (SELECT min(s.name) FROM contract_suppliers s WHERE s.cn_id=c.cn_id) supplier,
            (SELECT s.abn FROM contract_suppliers s WHERE s.cn_id=c.cn_id AND s.abn<>'' ORDER BY s.name LIMIT 1) abn,
-           ac.parliament_pid, {CONTRACT_GOVERNMENT} government_id, ac.period, am.electorate, am.alignment
+           ac.parliament_pid, {CONTRACT_GOVERNMENT} government_id, ac.period, am.electorate, am.alignment, c.withdrawn
     FROM contracts c
     LEFT JOIN award_context ac ON ac.kind='contract' AND ac.award_id=c.cn_id
     LEFT JOIN award_member am ON am.kind='contract' AND am.award_id=c.cn_id"""
@@ -52,7 +52,7 @@ def build_contracts(con: sqlite3.Connection) -> int:
     with transaction(con):
         con.execute("DELETE FROM contract_facts")
         con.execute(f"""INSERT INTO contract_facts(cn_id, value, date_signed, agency, supplier, abn, parliament_pid, government_id,
-                                                   period, electorate, alignment) {CONTRACT_FACTS_SELECT}""")
+                                                   period, electorate, alignment, withdrawn) {CONTRACT_FACTS_SELECT}""")
     con.execute("ANALYZE contract_facts")
     con.commit()
     return con.execute("SELECT count(*) FROM contract_facts").fetchone()[0]

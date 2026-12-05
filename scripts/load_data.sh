@@ -89,7 +89,7 @@ fi
 
 if [[ "${SKIP_TENDERS_BACKFILL:-0}" != "1" ]]; then
   run "Contracts: backfill from $TENDERS_FROM (long: one line per week of notices)" \
-      "${RS[@]}" sync-tenders --since "$TENDERS_FROM" --no-raw
+      "${RS[@]}" sync-tenders --since "$TENDERS_FROM"
   run "Contracts: ABR records for new suppliers" "${RS[@]}" sync-abr
   run "Link everything again" "${RS[@]}" link all
   run "Research worklists (refresh)" "${RS[@]}" research-worklist --top 50

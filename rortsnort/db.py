@@ -29,7 +29,9 @@ def connect(path: Path | str | None = None) -> sqlite3.Connection:
 
 
 _ADDED_COLUMNS = [("grant_awards", "total_value", "REAL"), ("grant_facts", "recipient_name", "TEXT"),
-                  ("grant_facts", "member_name", "TEXT")] + [
+                  ("grant_facts", "member_name", "TEXT"), ("contracts", "version", "INTEGER"),
+                  ("contracts", "withdrawn", "INTEGER NOT NULL DEFAULT 0"), ("contract_facts", "withdrawn", "INTEGER NOT NULL DEFAULT 0"),
+                  ("contracts", "published_value", "REAL"), ("contracts", "value_note", "TEXT")] + [
     ("company_officers", c, "TEXT") for c in ("abn", "company", "body", "source_url", "notes", "former_mp", "former_mp_detail",
                                               "aec_donor", "aec_donor_detail")]
 
