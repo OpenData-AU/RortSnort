@@ -227,7 +227,7 @@ def build_contracts(out: Path, con: sqlite3.Connection) -> int:
     recs = {}
     for r in con.execute("""
         SELECT c.cn_id, c.agency, c.title, c.description, c.unspsc, c.procurement_method, c.value, c.date_signed, c.publish_date,
-               c.start_date, c.end_date, c.status, c.value_note, ac.period, p.name parliament, gv.prime_minister,
+               c.start_date, c.end_date, c.status, c.value_note, c.withdrawn, ac.period, p.name parliament, gv.prime_minister,
                am.electorate, am.member_name, am.alignment
         FROM contracts c LEFT JOIN award_context ac ON ac.kind='contract' AND ac.award_id=c.cn_id
         LEFT JOIN parliaments p ON p.pid=ac.parliament_pid LEFT JOIN governments gv ON gv.id=ac.government_id

@@ -73,7 +73,7 @@
   function contract(id, c) {
     return `<p class="small"><a href="/tenders/">← Contracts</a></p>
       <h1>${esc(id)} · ${money(c.value)}</h1><p class="sub"><a href="${srcUrl(id)}" target="_blank" rel="noopener">View on AusTender ↗</a> · ${esc(c.agency)} · ${esc(c.description || "")}</p>
-      ${c.value_note ? `<div class="note"><b>Value corrected.</b> ${esc(c.value_note)}</div>` : ""}
+      ${c.value_note ? `<div class="note"><b>${c.withdrawn ? "Withdrawn notice." : "Value corrected."}</b> ${esc(c.value_note)}</div>` : ""}
       <div class="grid2">
       ${card("Contract", kv([["Signed", esc(c.date_signed)], ["Published", esc(c.publish_date)], ["Term", `${esc(c.start_date || "?")} → ${esc(c.end_date || "?")}`],
         ["Procurement", esc(c.procurement_method)], ["UNSPSC", esc(c.unspsc)], ["Status", esc(c.status)]]))}

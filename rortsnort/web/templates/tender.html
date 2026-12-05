@@ -4,7 +4,7 @@
 <p class="small"><a href="/tenders">← Contracts</a></p>
 <h1>{{ c.cn_id }} · {{ c.value|money }}</h1>
 <p class="sub">{{ c.agency }} · {{ c.description or '' }} · <a href="{{ c.cn_id|source_url }}" target="_blank" rel="noopener">View on AusTender ↗</a></p>
-{% if c.value_note %}<div class="note"><b>Value corrected.</b> {{ c.value_note }}</div>{% endif %}
+{% if c.value_note %}<div class="note"><b>{{ 'Withdrawn notice.' if c.withdrawn else 'Value corrected.' }}</b> {{ c.value_note }}</div>{% endif %}
 <div class="grid2">
 <div class="card"><h2>Contract</h2><dl class="kv">
 <dt>Signed</dt><dd>{{ c.date_signed or '–' }}</dd><dt>Published</dt><dd>{{ c.publish_date or '–' }}</dd><dt>Term</dt><dd>{{ c.start_date or '?' }} → {{ c.end_date or '?' }}</dd>
