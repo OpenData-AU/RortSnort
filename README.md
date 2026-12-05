@@ -47,7 +47,8 @@ The Electorates index lists current and historical House divisions. Each page in
 | `rortsnort sync-tenders [--since 2005-01-01]` | AusTender OCDS API | first run backfills by publish date; later runs use last-modified dates, which also pick up amendments |
 | `rortsnort sync-grants [--full] [--detail-limit N] [--headed]` | grants.gov.au via Playwright | see below |
 | `rortsnort index-grants [--chrome] [--threads N] [--grants-per-second N] [--max-rate N] [--limit N]` | grants.gov.au Show pages via Playwright | detail pages for grants already loaded, newest first; resumable, no export download |
-| `rortsnort import-grants [file.csv]` | manual export | imports a CSV, or everything in `data/inbox/` |
+| `rortsnort import-grants [file.csv\|folder]` | manual export | imports a CSV or XLSX, a folder of `split-csv` parts, or everything in `data/inbox/` |
+| `rortsnort split-csv FILE [--out DIR] [--max-mb 95]` | — | splits a large CSV into parts under GitHub's 100 MB limit (`join-csv DIR FILE` rebuilds it) |
 | `rortsnort sync-abr [--all]` | ABN Bulk Extract + ASIC companies (+ ABN Lookup) | by default keeps only ABNs seen in grants and contracts. Set `ABR_GUID` for per-ABN history |
 | `rortsnort link [all\|context\|names\|donors\|flags\|facts]` | — | recomputes all derived tables (including `grant_facts` and `contract_facts`, the flat tables the overview and the grant and contract lists read). Review decisions are kept |
 | `rortsnort stats` | — | row counts and coverage |
@@ -83,10 +84,17 @@ The GrantConnect Tableau dashboard's **Detailed Export** (a UTF-16, tab-separate
 - approval date, selection process, purpose and program
 - delivery location, GO ID and GO title
 
-Import it with:
+The repo holds it in `data/grantconnect/detailed-export/` as `part-001.csv`, `part-002.csv` and so on, each under GitHub's 100 MB file limit. Import the folder, and the parts load in order as one export:
 
 ```sh
-uv run rortsnort import-grants "data/GrantConnect Dashboard 1 (2) Export_Detailed Export_data.csv"
+uv run rortsnort import-grants data/grantconnect/detailed-export
+```
+
+To replace it with a newer export, split the downloaded file into the same folder. `split-csv` breaks only between records (quoted fields can span lines), repeats the header in every part, and checks that the parts join back into the original byte for byte. `join-csv` rebuilds the original:
+
+```sh
+uv run rortsnort split-csv "Export_Detailed Export_data.csv" --out data/grantconnect/detailed-export
+uv run rortsnort join-csv data/grantconnect/detailed-export rebuilt.csv
 ```
 
 The Grant Award List export (`.xlsx`) is much thinner: no ABN, no address, no approval date. It is also capped at 50,000 rows per search, so an unfiltered export is an arbitrary incomplete subset. `import-grants` accepts it and warns when it was truncated.

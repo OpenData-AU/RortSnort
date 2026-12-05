@@ -95,7 +95,18 @@ def _json(s):
 
 
 def import_export(con: sqlite3.Connection, path: Path) -> dict:
-    """Import a GrantConnect export (.xlsx as downloaded, or .csv)."""
+    """Import a GrantConnect export (.xlsx as downloaded, or .csv), or a folder of parts made by
+    `rortsnort split-csv` (part-001.csv, part-002.csv …), which is imported in order as one export."""
+    path = Path(path)
+    if path.is_dir():
+        from ..splitcsv import parts_in
+        parts = parts_in(path)
+        if not parts:
+            raise ValueError(f"no part-*.csv files in {path}")
+        if all(gp.is_dashboard_export(p) for p in parts):
+            return import_dashboard(con, parts)
+        results = [import_export(con, p) for p in parts]
+        return {"rows": sum(r["rows"] for r in results), "parts": len(parts), "truncated": any(r.get("truncated") for r in results)}
     truncated = False
     if path.suffix.lower() in (".xlsx", ".xlsm"):
         heads, _, _ = gp.read_sheet(path) if _is_go_export(path) else ([], [], False)
@@ -164,11 +175,14 @@ def import_go_export(con: sqlite3.Connection, path: Path) -> dict:
     return {"rows": len(recs), "headers": headers, "truncated": truncated, "kind": "grant_opportunities"}
 
 
-def import_dashboard(con: sqlite3.Connection, path: Path) -> dict:
-    """GrantConnect Tableau 'Detailed Export': every award with ABN, address, approval date, selection process."""
+def import_dashboard(con: sqlite3.Connection, path: Path | list[Path]) -> dict:
+    """GrantConnect Tableau 'Detailed Export': every award with ABN, address, approval date, selection process.
+    `path` may be a list of parts from `rortsnort split-csv`, imported in order as one export."""
+    paths = list(path) if isinstance(path, (list, tuple)) else [path]
     n = 0
     hmap = {}
-    for batch, hmap in gp.iter_dashboard(path):
+    batches = (b for p in paths for b in gp.iter_dashboard(p))
+    for batch, hmap in batches:
         mapped = set(hmap.values())
         with transaction(con):
             for rec in batch:
@@ -182,8 +196,8 @@ def import_dashboard(con: sqlite3.Connection, path: Path) -> dict:
         n += len(batch)
         log.info("dashboard import: %d rows", n)
     recompute_totals(con)
-    log.info("imported %d rows from %s; column map=%s", n, path.name, hmap)
-    return {"rows": n, "header_map": hmap, "truncated": False}
+    log.info("imported %d rows from %s; column map=%s", n, ", ".join(p.name for p in paths), hmap)
+    return {"rows": n, "header_map": hmap, "truncated": False, "parts": len(paths)}
 
 
 def import_inbox(con: sqlite3.Connection) -> int:

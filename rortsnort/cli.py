@@ -135,7 +135,8 @@ def import_grant_pages(paths: list[Path] = typer.Argument(..., help="grants_show
 
 
 @app.command("import-grants")
-def import_grants(path: Optional[Path] = typer.Argument(None, help="CSV export; default: everything in data/inbox/")):
+def import_grants(path: Optional[Path] = typer.Argument(None, help="CSV/XLSX export, or a folder of parts from split-csv; "
+                                                                  "default: everything in data/inbox/")):
     """Import a manually downloaded GrantConnect export."""
     from .sources import grants
     con = _con()
@@ -144,6 +145,30 @@ def import_grants(path: Optional[Path] = typer.Argument(None, help="CSV export; 
         typer.echo(json.dumps({k: v for k, v in r.items()}, indent=1, default=str))
     else:
         typer.echo(f"{grants.import_inbox(con)} files imported")
+
+
+@app.command("split-csv")
+def split_csv(path: Path, out: Optional[Path] = typer.Option(None, help="Folder for the parts; default: next to the file, "
+                                                                         "named after it"),
+              max_mb: float = typer.Option(95, help="Largest part in MB (GitHub refuses files over 100 MB)")):
+    """Split a large CSV into part-001.csv, part-002.csv … under the size limit, breaking only between records.
+    Each part keeps the header, and the parts are checked to join back into the original byte for byte."""
+    from . import splitcsv
+    parts = splitcsv.split(path, out, int(max_mb * 1_000_000))
+    for p in parts:
+        typer.echo(f"{p}  {p.stat().st_size / 1e6:,.1f} MB")
+    typer.echo(f"{len(parts)} parts; joining them rebuilds {path.name} exactly")
+
+
+@app.command("join-csv")
+def join_csv(folder: Path, dest: Path):
+    """Rebuild the original file from the parts split-csv made (byte for byte)."""
+    from . import splitcsv
+    parts = splitcsv.parts_in(folder)
+    if not parts:
+        raise typer.BadParameter(f"no part-*.csv files in {folder}")
+    splitcsv.join(parts, dest)
+    typer.echo(f"{dest}  {dest.stat().st_size / 1e6:,.1f} MB from {len(parts)} parts")
 
 
 @app.command("grants-reparse")
