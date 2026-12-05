@@ -255,7 +255,7 @@ def sync_aec(force: bool = False):
 
 @app.command("sync-election-results")
 def sync_election_results(force: bool = False):
-    """Final federal House election and by-election counts from the AEC Tally Room."""
+    """Final federal House counts and every House and Senate candidate from the AEC Tally Room."""
     from .sources import aec_results
     typer.echo(aec_results.sync(_con(), force=force))
 
@@ -291,11 +291,41 @@ def public_data_fingerprint():
     typer.echo(public_data.fingerprint())
 
 
+@app.command("export-grants-yaml")
+def export_grants_yaml(
+    award_id: Optional[str] = typer.Argument(None, help="One GrantConnect award ID, such as GA123"),
+    out: Optional[Path] = typer.Option(None, help="ZIP path for all grants, one YAML file per award"),
+):
+    """Export a grant with its revisions as YAML, or archive all grants."""
+    import sqlite3
+    from contextlib import closing
+
+    from . import grant_yaml
+
+    if (award_id is None) == (out is None):
+        raise typer.BadParameter("Give an award ID for one YAML document or --out for the full archive")
+    try:
+        with closing(sqlite3.connect(db.DB_PATH.resolve().as_uri() + "?mode=ro", uri=True)) as con:
+            con.row_factory = sqlite3.Row
+            if out is not None:
+                out.parent.mkdir(parents=True, exist_ok=True)
+                count = grant_yaml.export_archive(con, out)
+                typer.echo(f"{count:,} per-grant YAML files saved to {out}")
+            else:
+                document = next(grant_yaml.documents(con, award_id), None)
+                if document is None:
+                    raise ValueError(f"Unknown GrantConnect award {award_id!r}")
+                typer.echo(grant_yaml.dump(document), nl=False)
+    except (ValueError, OSError, sqlite3.Error) as exc:
+        raise typer.BadParameter(str(exc)) from exc
+
+
 @app.command("export-public")
 def export_public(
-    dataset: str = typer.Argument("list", help="Dataset name or 'list' for available tables and fields"),
+    dataset: str = typer.Argument("list", help="Dataset name, 'list' for the catalog, or 'all' for a ZIP snapshot"),
     where: str = typer.Option("{}", help="JSON object of exact-match field values"),
     limit: int = typer.Option(-1, min=-1, help="Maximum rows to export. Use -1 for all rows."),
+    out: Optional[Path] = typer.Option(None, help="ZIP output path for 'all'"),
 ):
     """Stream normalized public records as UTF-8 JSON Lines."""
     import sqlite3
@@ -306,17 +336,26 @@ def export_public(
             con.executescript(db.SCHEMA.read_text())
             typer.echo(json.dumps(public_data.catalog(con), indent=2))
         return
-    if dataset not in public_data.SOURCE_KEYS and dataset not in public_data.GENERATED_KEYS:
+    if dataset != "all" and dataset not in public_data.SOURCE_KEYS and dataset not in public_data.GENERATED_KEYS:
         raise typer.BadParameter(f"Unknown public dataset {dataset!r}")
     try:
         match = json.loads(where)
         if not isinstance(match, dict):
             raise ValueError("--where must be a JSON object")
-        with closing(sqlite3.connect(db.DB_PATH.as_uri() + "?mode=ro", uri=True)) as con:
+        with closing(sqlite3.connect(db.DB_PATH.resolve().as_uri() + "?mode=ro", uri=True)) as con:
             con.row_factory = sqlite3.Row
+            if dataset == "all":
+                if out is None or match or limit != -1:
+                    raise ValueError("'all' requires --out and takes no row filters")
+                out.parent.mkdir(parents=True, exist_ok=True)
+                counts = public_data.export_archive(con, out)
+                typer.echo(f"{sum(counts.values()):,} rows across {len(counts)} datasets saved to {out}")
+                return
+            if out is not None:
+                raise ValueError("--out is for 'all'. Redirect a single dataset from stdout.")
             for record in public_data.export_rows(con, dataset, match=match, limit=limit):
                 typer.echo(json.dumps(record, ensure_ascii=False, allow_nan=False))
-    except (ValueError, sqlite3.Error) as exc:
+    except (ValueError, OSError, sqlite3.Error) as exc:
         raise typer.BadParameter(str(exc)) from exc
 
 
@@ -379,7 +418,7 @@ def build_static(out: Path = typer.Option(Path("site"), help="Output folder"),
 
 
 @app.command("link")
-def link(what: str = typer.Argument("all", help="all|context|names|donors|flags|facts|lobbying")):
+def link(what: str = typer.Argument("all", help="all|context|names|candidates|donors|flags|facts|lobbying")):
     """Recompute derived links (parliament/electorate/member context, name matches, donor matches)."""
     from .link import context, matching
     con = _con()
@@ -395,6 +434,9 @@ def link(what: str = typer.Argument("all", help="all|context|names|donors|flags|
     if what in ("all", "donors"):
         typer.echo({"donor_matches": matching.link_donors(con)})
         typer.echo({"state_donor_matches": matching.link_state_donors(con)})
+    if what in ("all", "names", "candidates"):
+        from .link import candidates
+        typer.echo({"candidate_name_matches": candidates.link(con)})
     if what in ("all", "flags"):
         from .link import flags
         typer.echo({"flags": flags.compute(con)})
@@ -442,7 +484,7 @@ def stats():
     out = {t: q(f"SELECT count(*) FROM {t}") for t in
            ["parliaments", "people", "member_service", "governments", "parties", "party_officials", "company_officers", "endorsements", "grant_awards",
             "grant_opportunities", "contracts", "abr_entities", "asic_companies", "aec_receipts", "aec_names",
-            "state_donations", "state_donor_names", "electorate_boundaries", "places", "award_location", "award_member", "name_matches", "donor_matches", "state_donor_matches", "lobby_firms", "lobby_lobbyists", "lobby_clients", "entity_lobbying"]}
+            "state_donations", "state_donor_names", "electorate_boundaries", "places", "award_location", "award_member", "name_matches", "election_candidates", "candidate_name_matches", "donor_matches", "state_donor_matches", "lobby_firms", "lobby_lobbyists", "lobby_clients", "entity_lobbying"]}
     out["state_donations_by_jurisdiction"] = dict(con.execute(
         "SELECT jurisdiction, count(*) FROM state_donations GROUP BY jurisdiction ORDER BY jurisdiction").fetchall())
     g = q("SELECT count(*) FROM grant_awards") or 1

@@ -236,6 +236,15 @@ data/logs/
 data/research/
 site/
 data/browser/
+.DS_Store
+data/*.csv
+data/*.tsv
+data/*.xlsx
+data/*.xls
+data/exports/
+data/seed/company_officers.*
+data/seed/party_officials.*
+data/seed/coal_australia_supporters.*
 
 # macOS
 .DS_Store

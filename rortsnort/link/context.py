@@ -12,6 +12,7 @@ from dataclasses import dataclass
 from ..db import transaction
 from ..parties import party_group
 from ..sources.boundaries import load_set, norm_place
+from ..sources.grants_parse import delivery_location
 
 log = logging.getLogger(__name__)
 
@@ -143,6 +144,33 @@ class Locator:
                 "alternatives_json": json.dumps(cand[1:6]) if len(cand) > 1 else None}
 
 
+def locate_grant(loc: Locator, d: str, g: dict) -> dict | None:
+    """Place a grant where it is delivered ("Grant Delivery Location"), falling back to the recipient's address
+    when no delivery postcode is published. Delivery locations are postcode + state only, so when the delivery
+    postcode is the recipient's own, the recipient's suburb is used too for a more precise match."""
+    dl = delivery_location(g.get("delivery_postcode"), g.get("delivery_state"), g.get("activity_location"))
+    dpc, dst = dl["delivery_postcode"], dl["delivery_state"]
+    rsub, rpc, rst = g.get("recipient_suburb"), g.get("recipient_postcode"), (g.get("recipient_state") or "").upper() or None
+    recipient = ", ".join(x for x in [rsub, rst, rpc] if x)
+    if dpc and dpc != rpc:
+        hit = loc.locate(d, None, dpc, dst)
+        if hit:
+            return {**hit, "method": "delivery_postcode", "state": dst or rst,
+                    "address_used": "Delivery: " + " ".join(x for x in [dst, dpc] if x)}
+    elif dpc:
+        hit = loc.locate(d, rsub, rpc, rst)
+        if hit:
+            return {**hit, "state": rst, "address_used": f"Delivery and recipient: {recipient}"}
+    # No usable delivery postcode. If the grant is delivered in another state, the recipient's address says
+    # nothing about which electorate benefits, so leave it unplaced.
+    if dst and rst and dst != rst:
+        return None
+    hit = loc.locate(d, rsub, rpc, rst)
+    if hit:
+        return {**hit, "method": "recipient_" + hit["method"], "state": rst, "address_used": f"Recipient: {recipient}"}
+    return None
+
+
 # ------------------------------------------------------------------ driver
 
 def _basis(row: dict, fields: list[str]) -> tuple[str | None, str | None]:
@@ -179,7 +207,7 @@ def link_all(con: sqlite3.Connection) -> dict:
             con.execute(f"DELETE FROM {t}")
 
         grants = con.execute("SELECT ga_id, approval_date, start_date, publish_date, recipient_suburb, recipient_postcode, "
-                             "recipient_state, activity_location FROM grant_awards").fetchall()
+                             "recipient_state, activity_location, delivery_postcode, delivery_state FROM grant_awards").fetchall()
         for g in grants:
             g = dict(g)
             d, field = _basis(g, ["approval_date", "start_date", "publish_date"])
@@ -188,13 +216,12 @@ def link_all(con: sqlite3.Connection) -> dict:
             stats["grant"] += 1
             if stats["grant"] % 50000 == 0:
                 log.info("context: %d/%d grants linked (%d placed in an electorate)", stats["grant"], len(grants), stats["located"])
-            located = loc.locate(d, g["recipient_suburb"], g["recipient_postcode"], g["recipient_state"]) if d else None
+            located = locate_grant(loc, d, g) if d else None
             if located:
-                addr = ", ".join(x for x in [g["recipient_suburb"], g["recipient_state"], g["recipient_postcode"]] if x)
                 con.execute("INSERT INTO award_location(kind,award_id,boundary_set_id,electorate,state,method,confidence,alternatives_json,address_used) "
                             "VALUES(?,?,?,?,?,?,?,?,?)", ("grant", g["ga_id"], located["boundary_set_id"], located["electorate"],
-                                                          g["recipient_state"], located["method"], located["confidence"],
-                                                          located["alternatives_json"], addr))
+                                                          located["state"], located["method"], located["confidence"],
+                                                          located["alternatives_json"], located["address_used"]))
                 stats["located"] += 1
             mr = member_row("grant", g["ga_id"], d, gov, located)
             if mr:

@@ -1,7 +1,8 @@
 {# Register of Lobbyists links for an entity (`lobbying` from app.lobbying()). #}
+{% from "_people.html" import person_link %}
 {% macro lobbyist_rows(people) -%}
 <table><thead><tr><th>Lobbyist</th><th>Position</th><th>Former government role</th><th>Listed</th></tr></thead><tbody>
-{% for p in people %}<tr class="{{ 'flagged' if p.former_rep }}"><td>{{ p.name }}</td><td class="small">{{ p.position or '' }}</td>
+{% for p in people %}<tr class="{{ 'flagged' if p.former_rep }}"><td>{{ person_link(p.name) }}</td><td class="small">{{ p.position or '' }}</td>
 <td class="small">{% if p.former_rep %}<span class="flag" title="{{ p.previous_position or '' }}">Former government representative</span><br>{{ p.previous_position or '' }}{% if p.cessation_date %} <span class="muted">(left {{ p.cessation_date }})</span>{% endif %}{% endif %}</td>
 <td class="small">{{ p.published_on or '?' }} → {{ p.ended_on or 'now' }}</td></tr>{% endfor %}
 </tbody></table>

@@ -16,6 +16,29 @@
   <div class="tile"><div class="k">Donor ↔ recipient matches</div><div class="v"><a href="/donors">{{ "{:,}".format(counts.donors or 0) }}</a></div></div>
 </div>
 
+{% if concentration %}
+<section class="card" id="award-concentration">
+  <h2>How concentrated are contracts and grants?</h2>
+  <p class="sub">All loaded awards with a recorded ABN. Ranks by count and dollar value are calculated separately. Each contract notice is counted once in a share, even when it names several suppliers. Withdrawn contracts are excluded.</p>
+  <table>
+    <thead><tr><th>Measure</th><th class="num">Top 25 ABNs</th><th class="num">Top 100</th><th class="num">Top 500</th><th class="num">ABNs to reach 80%</th></tr></thead>
+    <tbody>
+      {% for label, measures in concentration.items() %}
+        {% for measure, data in measures.items() %}
+        <tr>
+          <th scope="row">{{ label }} by {{ 'count' if measure == 'count' else 'value' }}</th>
+          {% for share in data.shares.values() %}
+          <td class="num">{{ '%.1f%%'|format(share) if share is not none else '–' }}</td>
+          {% endfor %}
+          <td class="num">{{ '{:,}'.format(data.reach_80) if data.reach_80 is not none else '–' }}</td>
+        </tr>
+        {% endfor %}
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endif %}
+
 <div id="loc-note">{% if n and (totals.located or 0) < n %}
 <div class="note">{{ "{:,}".format(n - (totals.located or 0)) }} grants ({{ (100 * (n - (totals.located or 0)) / n)|round(1) }}%) have no usable recipient location and are shown as "unknown". {% if conf and conf.low %}{{ "{:,}".format(conf.low) }} more are placed with low confidence (the postcode spans several electorates).{% endif %} Read percentages with that in mind.</div>
 {% endif %}</div>

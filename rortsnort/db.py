@@ -29,6 +29,8 @@ def connect(path: Path | str | None = None) -> sqlite3.Connection:
 
 
 _ADDED_COLUMNS = [("grant_awards", "total_value", "REAL"), ("grant_facts", "recipient_name", "TEXT"),
+                  ("grant_awards", "delivery_postcode", "TEXT"), ("grant_awards", "delivery_state", "TEXT"),
+                  ("grant_awards", "delivery_country", "TEXT"),
                   ("grant_facts", "member_name", "TEXT"), ("contracts", "version", "INTEGER"),
                   ("contracts", "withdrawn", "INTEGER NOT NULL DEFAULT 0"), ("contract_facts", "withdrawn", "INTEGER NOT NULL DEFAULT 0"),
                   ("contracts", "published_value", "REAL"), ("contracts", "value_note", "TEXT")] + [
@@ -44,7 +46,16 @@ def init_db(con: sqlite3.Connection) -> None:
     _migrate_party_officials_unique(con)
     _migrate_officer_key(con)
     con.executescript(SCHEMA.read_text())
+    _backfill_delivery(con)
     _init_fts(con)
+    con.commit()
+
+
+def _backfill_delivery(con: sqlite3.Connection) -> None:
+    """Exports were stored as activity_location 'NSW 2148' before delivery postcode/state had their own columns."""
+    con.execute("""UPDATE grant_awards SET delivery_state=substr(activity_location,1,length(activity_location)-5),
+                   delivery_postcode=substr(activity_location,-4)
+                   WHERE activity_location GLOB '[A-Z]* [0-9][0-9][0-9][0-9]' AND delivery_postcode IS NULL""")
     con.commit()
 
 

@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from dataclasses import asdict, dataclass
 import hashlib
+import io
+from itertools import chain
 import json
 import math
 import sqlite3
@@ -89,8 +91,12 @@ def _columns(con, table):
 
 def _public_fields(columns, table):
     names = PARTY_REFS | {"geom_wkb": "geometry"}
-    return {names.get(k, k): (k, kind) for k, kind in columns.items()
-            if k not in EXCLUDED and not (table.endswith("_matches") and k == "notes")}
+    excluded = EXCLUDED
+    if table == "parties":
+        excluded = excluded | {"party_id"}
+    if table.endswith("_matches"):
+        excluded = excluded | {"notes"}
+    return {names.get(k, k): (k, kind) for k, kind in columns.items() if k not in excluded}
 
 
 def catalog(con):
@@ -128,14 +134,32 @@ def _check_fields(location, values, fields):
 
 
 def read_corrections(con, public_dir=curated.PUBLIC_DIR):
+    from .grant_yaml import correction_rows
+
     records = {}
-    for path in sorted((public_dir / "corrections").glob("*.jsonl")):
-        table = path.stem
-        if table not in SOURCE_KEYS:
-            raise ValueError(f"{path}: unknown or generated dataset {table!r}")
+    paths = {path.stem: path for path in (public_dir / "corrections").glob("*.jsonl")}
+    for name in sorted(paths.keys() - SOURCE_KEYS.keys()):
+        raise ValueError(f"{paths[name]}: unknown or generated dataset {name!r}")
+    yaml_rows = {}
+    for table, location, row in correction_rows(public_dir):
+        yaml_rows.setdefault(table, []).append((location, row))
+    for table in SOURCE_KEYS:
+        if table not in paths and table not in yaml_rows:
+            continue
+        json_rows = curated.json_lines(paths[table]) if table in paths else ()
+        entries = chain(json_rows, yaml_rows.get(table, ()))
+        grant_targets = set()
         fields = _public_fields(_columns(con, table), table)
+        column_info = list(con.execute(f"PRAGMA table_info({table})"))
+        single_key = sum(row[5] != 0 for row in column_info) == 1
+        required_columns = {
+            name: default
+            for _, name, kind, not_null, default, primary_key in column_info
+            if not_null or (primary_key and single_key and kind != "INTEGER")
+        }
+        non_nullable = {field for field, (column, _) in fields.items() if column in required_columns}
         required = SOURCE_KEYS[table].split()
-        for location, raw in curated.json_lines(path):
+        for location, raw in entries:
             if raw.keys() != {"match", "before", "after", "source_url", "reason"}:
                 raise ValueError(f"{location}: expected match, before, after, source_url and reason")
             if not curated.cited_url(raw["source_url"]) or not isinstance(raw["reason"], str) or not raw["reason"].strip():
@@ -145,6 +169,12 @@ def read_corrections(con, public_dir=curated.PUBLIC_DIR):
             _check_fields(location, after, fields)
             if not set(required) <= match.keys() or "geometry" in match or not after:
                 raise ValueError(f"{location}: match requires {', '.join(required)} and after needs a value")
+            if table == "party_officials" and match["source"] != "aec_register":
+                raise ValueError(f"{location}: use the curated file for party officials outside the AEC register")
+            if table == "party_officials" and "source" in after and after["source"] != "aec_register":
+                raise ValueError(f"{location}: the AEC register source must be preserved")
+            if table == "grant_awards" and (after.keys() | match.keys()) & {"variation_value", "total_value"}:
+                raise ValueError(f"{location}: change the original award value or a grant_award_versions record")
             if before is not None:
                 _check_fields(location, before, fields)
                 if before.keys() != after.keys() or before == after:
@@ -152,11 +182,24 @@ def read_corrections(con, public_dir=curated.PUBLIC_DIR):
                 overlap = before
             else:
                 overlap = after
+                missing = {field for field in non_nullable if required_columns[fields[field][0]] is None} - (
+                    match.keys() | after.keys()
+                )
+                if missing:
+                    raise ValueError(f"{location}: new record requires {', '.join(sorted(missing))}")
+            for values in (match, before or {}, after):
+                if any(values[field] is None for field in non_nullable & values.keys()):
+                    raise ValueError(f"{location}: required dataset fields cannot be null")
             if any(match[k] != overlap[k] for k in match.keys() & overlap.keys()):
                 raise ValueError(f"{location}: match disagrees with the original or new record")
             correction = Correction(table, **raw)
             if correction.identity in records:
                 raise ValueError(f"{location}: duplicate correction for {match}")
+            if table in ("grant_awards", "grant_award_versions"):
+                target = match[required[0]]
+                if target in grant_targets:
+                    raise ValueError(f"{location}: duplicate correction for {target}")
+                grant_targets.add(target)
             records[correction.identity] = correction
     return records
 
@@ -208,6 +251,10 @@ def _apply_one(con, correction):
     if correction.before is None:
         if targets:
             return "unmatched", None
+        if table == "grant_award_versions":
+            parent = (match | after)["ga_id"]
+            if not con.execute("SELECT 1 FROM grant_awards WHERE ga_id=?", (parent,)).fetchone():
+                raise ValueError(f"unknown parent grant {parent!r} for {correction.identity}")
         if "raw_json" in columns:
             after["raw_json"] = "{}"
         new_row = match | after
@@ -228,12 +275,23 @@ def _undo(con, correction, added_row):
     if added_row:
         # Preserve later source updates to records originally added by a contribution.
         current = {k: v for k, v in current.items() if k in fields}
+        if table == "grant_awards":
+            current.pop("variation_value", None)
+            current.pop("total_value", None)
     targets = _find(con, table, _database_values(con, fields, current))
     if len(targets) > 1:
         raise ValueError(f"ambiguous reversal: {correction.identity}")
     if not targets:
         return False
     if correction.before is None:
+        if table == "contracts" and con.execute(
+            "SELECT 1 FROM contract_suppliers WHERE cn_id=?", (current["cn_id"],)
+        ).fetchone():
+            return False
+        if table == "grant_awards" and con.execute(
+            "SELECT 1 FROM grant_award_versions WHERE ga_id=?", (current["ga_id"],)
+        ).fetchone():
+            return False
         con.execute(f"DELETE FROM {table} WHERE rowid=?", (targets[0],))
     else:
         _change(con, table, targets[0], _database_values(con, fields, correction.before))
@@ -243,7 +301,7 @@ def _undo(con, correction, added_row):
 def apply(con, public_dir=curated.PUBLIC_DIR):
     """Reconcile checked-in corrections and report any rows needing review."""
     incoming = read_corrections(con, public_dir)
-    summary = {"applied": 0, "reverted": 0, "already_current": 0, "unmatched": [], "tables": []}
+    summary = {"applied": 0, "reverted": 0, "already_current": 0, "unmatched": [], "not_reverted": [], "tables": []}
     changed = set()
     with db.transaction(con):
         existing = list(con.execute("SELECT identity, correction_json, inserted_json FROM public_data_applied ORDER BY rowid DESC"))
@@ -257,6 +315,8 @@ def apply(con, public_dir=curated.PUBLIC_DIR):
             if _undo(con, old, json.loads(added) if added else None):
                 summary["reverted"] += 1
                 changed.add(old.table)
+            else:
+                summary["not_reverted"].append(identity)
             con.execute("DELETE FROM public_data_applied WHERE identity=?", (identity,))
         for identity, correction in incoming.items():
             status, added = _apply_one(con, correction)
@@ -274,8 +334,43 @@ def apply(con, public_dir=curated.PUBLIC_DIR):
                     inserted_json=coalesce(excluded.inserted_json, public_data_applied.inserted_json)""",
                     (identity, encoded, db.dumps(added) if added else None),
                 )
+        if changed:
+            pending = set(json.loads(db.get_state(con, "public_data_dirty") or "[]"))
+            con.execute(
+                """INSERT INTO sync_state(source, cursor) VALUES ('public_data_dirty', ?)
+                   ON CONFLICT(source) DO UPDATE SET cursor=excluded.cursor""",
+                (json.dumps(sorted(pending | changed)),),
+            )
     summary["tables"] = sorted(changed)
     return summary
+
+
+def sync(con):
+    """Apply contributions before rebuilding the site's links."""
+    from .sources import company_officers, party_registry
+
+    # Validate the entire contribution set before updating curated records or corrections.
+    validate()
+    parties = party_registry.load_seed(con)
+    result = apply(con)
+    changed = set(json.loads(db.get_state(con, "public_data_dirty") or "[]"))
+    if changed & {"aec_receipts", "aec_donations_made", "aec_returns"}:
+        from .sources import aec_transparency
+        with db.transaction(con):
+            aec_transparency.build_names(con)
+    if "state_donations" in changed:
+        from .sources import state_disclosures
+        state_disclosures.build_names(con)
+    if changed & {"grant_awards", "grant_award_versions"}:
+        from .sources import grants
+        grants.recompute_totals(con)
+    if changed & {"places", "electorate_boundaries", "electorate_boundary_sets"}:
+        from .sources import boundaries
+        boundaries.compute_place_shares(con)
+    if changed:
+        with db.transaction(con):
+            con.execute("DELETE FROM sync_state WHERE source='public_data_dirty'")
+    return {"party_officials": parties, **company_officers.sync(con), "corrections": result}
 
 
 def _export_record(con, fields, row, parties):
@@ -310,9 +405,43 @@ def export_rows(con, table, *, match=None, limit=-1):
         yield _export_record(con, fields, row, parties)
 
 
+def export_archive(con, output, public_dir=curated.PUBLIC_DIR):
+    """Package a consistent public snapshot as one JSON Lines file per dataset."""
+    from os import link
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from zipfile import ZIP_DEFLATED, ZipFile
+
+    counts = {}
+    if output.exists():
+        raise FileExistsError(f"Output already exists: {output}")
+    with TemporaryDirectory(dir=output.parent, prefix=".public-export-") as temporary:
+        snapshot = Path(temporary) / "public-data.zip"
+        with db.transaction(con), ZipFile(snapshot, "x", compression=ZIP_DEFLATED, compresslevel=3) as archive:
+            datasets = catalog(con)
+            for dataset in datasets:
+                count = 0
+                with archive.open(f"tables/{dataset}.jsonl", "w", force_zip64=True) as member:
+                    with io.TextIOWrapper(member, encoding="utf-8", newline="\n") as stream:
+                        for record in export_rows(con, dataset):
+                            stream.write(json.dumps(record, ensure_ascii=False, allow_nan=False) + "\n")
+                            count += 1
+                counts[dataset] = count
+            for path in contribution_files(public_dir):
+                archive.write(path, path.relative_to(public_dir))
+            manifest = {"format": "jsonl", "rows": counts, "datasets": datasets}
+            archive.writestr("manifest.json", json.dumps(manifest, indent=2) + "\n")
+        link(snapshot, output)
+    return counts
+
+
+def contribution_files(public_dir):
+    return sorted([*public_dir.glob("*/*.jsonl"), *public_dir.glob("grants/*.yaml"), *public_dir.glob("grants/*.yml")])
+
+
 def fingerprint(public_dir=curated.PUBLIC_DIR):
     digest = hashlib.sha256()
-    for file in sorted(public_dir.glob("*/*.jsonl")):
+    for file in contribution_files(public_dir):
         digest.update(str(file.relative_to(public_dir)).encode() + b"\0")
         digest.update(file.read_bytes() + b"\0")
     return digest.hexdigest()
@@ -320,6 +449,9 @@ def fingerprint(public_dir=curated.PUBLIC_DIR):
 
 def validate(public_dir=curated.PUBLIC_DIR):
     # PR validation needs the local schema only.
+    for file in (public_dir / "curated").glob("*.jsonl"):
+        if file.stem not in curated.FIELDS:
+            raise ValueError(f"{file}: unknown curated dataset")
     with sqlite3.connect(":memory:") as con:
         con.executescript(db.SCHEMA.read_text())
         counts = {name: len(curated.read(name, public_dir)) for name in curated.FIELDS}

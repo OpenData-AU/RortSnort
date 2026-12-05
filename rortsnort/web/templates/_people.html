@@ -1,18 +1,23 @@
 {# Review flags on a person linked to an organisation (company_officers / endorsements rows). #}
+{% macro person_link(name) -%}
+{% if not static or api_base %}<a href="{{ api_base.rstrip('/') if static else '' }}/people/relationships?q={{ name|urlencode }}">{{ name }}</a>{% else %}{{ name }}{% endif %}
+{%- endmacro %}
 {% macro person_flags(o) -%}
-{% if o.former_mp == 'yes' %}<span class="flag" title="{{ o.former_mp_detail }}">Former/current MP</span>{% elif o.former_mp == 'name_match_only' %}<span class="flag weak" title="{{ o.former_mp_detail }}">Shares a name with an MP</span>{% endif %}
+{% if o.former_mp == 'yes' %}<span class="flag" title="{{ o.former_mp_detail }}">Former/current MP</span>{% elif o.former_mp == 'possible' %}<span class="flag weak" title="{{ o.former_mp_detail }}">Possible MP match</span>{% elif o.former_mp == 'name_match_only' %}<span class="flag weak" title="{{ o.former_mp_detail }}">Shares a name with an MP</span>{% endif %}
+{% if o.candidate == 'possible' %}<span class="flag" title="{{ o.candidate_detail }}">Former candidate?</span>{% elif o.candidate == 'possible_weak' %}<span class="flag weak" title="{{ o.candidate_detail }}">Shares a candidate's name (common name)</span>{% elif o.candidate == 'namesake' %}<span class="flag weak" title="{{ o.candidate_detail }}">Shares a candidate's name</span>{% endif %}
 {% if o.aec_donor == 'possible' %}<span class="flag" title="{{ o.aec_donor_detail }}">Possible donor</span>{% elif o.aec_donor == 'possible_weak' %}<span class="flag weak" title="{{ o.aec_donor_detail }}">Possible donor (common name)</span>{% elif o.aec_donor == 'name_match_only' %}<span class="flag weak" title="{{ o.aec_donor_detail }}">Donor shares name</span>{% endif %}
 {%- endmacro %}
 {% macro flag_details(o) -%}
-{% if o.former_mp_detail or o.aec_donor_detail %}<details><summary>Why flagged</summary>
+{% if o.former_mp_detail or o.aec_donor_detail or o.candidate_detail %}<details><summary>Why flagged</summary>
 {% if o.former_mp_detail %}<div class="flagdetail"><b>MP:</b> {{ o.former_mp_detail }}</div>{% endif %}
+{% if o.candidate_detail %}<div class="flagdetail"><b>Candidate:</b> {{ o.candidate_detail }}</div>{% endif %}
 {% if o.aec_donor_detail %}<div class="flagdetail"><b>AEC:</b> {{ o.aec_donor_detail }}</div>{% endif %}
 </details>{% endif %}
 {%- endmacro %}
 {% macro officers_table(people, show_source=True) -%}
 <table><thead><tr><th>Name</th><th>Role</th><th>Body</th><th>Appointed</th><th>Flags</th>{% if show_source %}<th>Source</th>{% endif %}</tr></thead><tbody>
-{% for o in people %}<tr class="{{ 'flagged' if o.former_mp == 'yes' or o.aec_donor == 'possible' }}" data-text="{{ (o.person_name ~ ' ' ~ o.role ~ ' ' ~ (o.company or ''))|lower }}">
-<td>{{ o.person_name }}{% if o.notes %}<div class="muted small">{{ o.notes }}</div>{% endif %}</td>
+{% for o in people %}<tr class="{{ 'flagged' if o.former_mp == 'yes' or o.aec_donor == 'possible' or o.candidate == 'possible' }}" data-text="{{ (o.person_name ~ ' ' ~ o.role ~ ' ' ~ (o.company or ''))|lower }}">
+<td>{{ person_link(o.person_name) }}{% if o.notes %}<div class="muted small">{{ o.notes }}</div>{% endif %}</td>
 <td class="small">{{ o.role }}</td><td class="small">{{ o.body or '' }}</td><td class="small">{{ o.appointed or '' }}</td>
 <td>{{ person_flags(o) }}{{ flag_details(o) }}</td>
 {% if show_source %}<td class="small">{% if o.source_url %}<a class="ext" href="{{ o.source_url }}" target="_blank" rel="noopener">source ↗</a>{% endif %}</td>{% endif %}</tr>

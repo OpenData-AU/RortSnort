@@ -44,6 +44,7 @@ ALIASES: dict[str, list[str]] = {
     "recipient_town": ["recipienttowncity", "recipienttown"],
     "delivery_postcode": ["deliverypostcode"],
     "delivery_state": ["deliverystateterritory", "deliverystate"],
+    "delivery_country": ["deliverycountry"],
     "award_type": ["awardtype"],
     "pbs_program": ["pbsprogramname", "pbsprogram"],
     "go_title": ["grantopportunitytitle", "gotitle"],
@@ -145,6 +146,14 @@ def split_location(text: str | None) -> dict:
     return out
 
 
+def delivery_location(postcode: str | None, state: str | None, free_text: str | None = None) -> dict:
+    """Structured grant delivery postcode/state, from dedicated fields or else a free-text location ('NSW 2148')."""
+    loc = split_location(free_text) if free_text and not (postcode or state) else {}
+    m = _POSTCODE_RE.search(postcode or loc.get("postcode") or "")
+    st = _STATE_RE.search(state or loc.get("state") or "")
+    return {"delivery_postcode": m.group(1) if m else None, "delivery_state": st.group(1).upper() if st else None}
+
+
 def map_row(row: dict, hmap: dict[str, str]) -> dict:
     g = lambda f: (row.get(hmap[f]) or "").strip() if f in hmap else ""
     rec = {
@@ -163,8 +172,13 @@ def map_row(row: dict, hmap: dict[str, str]) -> dict:
     }
     if not rec["recipient_suburb"] and g("recipient_town"):
         rec["recipient_suburb"] = g("recipient_town")
-    if not rec["activity_location"] and g("delivery_postcode"):
+    if not rec["activity_location"] and (g("delivery_postcode") or g("delivery_state")):
         rec["activity_location"] = " ".join(x for x in [g("delivery_state"), g("delivery_postcode")] if x)
+    rec.update(delivery_location(g("delivery_postcode"), g("delivery_state"), rec["activity_location"]))
+    rec["delivery_country"] = g("delivery_country") or None
+    # Columns or labels for the delivery location were present: what they say (blanks included) is the delivery
+    # location, so a blank postcode must clear one carried over from elsewhere. See grants.upsert_award.
+    rec["_delivery_given"] = any(f in hmap for f in ("delivery_postcode", "delivery_state", "delivery_country"))
     rec["go_title"] = g("go_title") or None
     if not rec["selection_process"] and g("one_off").lower() == "yes":
         rec["selection_process"] = "One-off/Ad hoc"
@@ -332,12 +346,20 @@ def label_values(html: str) -> dict[str, str]:
         if label and value and label not in out and len(label) < 80:
             out[label] = value
 
+    # GrantConnect repeats "Postcode:"/"State/Territory:" under both "Grant Recipient Location" and
+    # "Grant Delivery Location"; labels in the delivery section are prefixed so neither is lost.
+    section = ""
     for node in tree.css(".list-desc"):
+        heading = node.css_first("h2, h3")
+        if heading:
+            section = heading.text(strip=True)
+            continue
         kids = [c for c in node.iter() if c.tag not in ("-text", "-comment")]
         lab = next((c for c in kids if c.tag in ("span", "label") or "list-desc-label" in (c.attributes.get("class") or "")), None)
         val = node.css_first(".list-desc-inner") or next((c for c in kids if c is not lab and c.tag in ("div", "p")), None)
         if lab and val:
-            put(lab.text(), val.text(separator="\n"))
+            prefix = "Delivery " if re.search(r"\bdelivery\b", section, re.I) else ""
+            put(prefix + lab.text(), val.text(separator="\n"))
     for dl in tree.css("dl"):
         dts, dds = dl.css("dt"), dl.css("dd")
         for a, b in zip(dts, dds):

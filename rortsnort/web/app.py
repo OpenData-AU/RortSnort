@@ -15,11 +15,11 @@ from fastapi.responses import HTMLResponse, RedirectResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from .. import db
+from .. import db, people
 from ..link.context import Members, Timeline, alignment
 from ..parties import party_group
 from . import electorates as divisions
-from . import leaderboard
+from . import concentration, leaderboard
 
 HERE = Path(__file__).parent
 app = FastAPI(title="RortSnort")
@@ -175,14 +175,16 @@ def one(sql, *args):
 
 # ------------------------------------------------------------------ shared filters
 
-GRANT_FILTERS = ["q", "flag", "agency", "parliament", "electorate", "alignment", "party", "category", "selection", "min_value", "caretaker"]
+GRANT_FILTERS = ["q", "flag", "agency", "parliament", "electorate", "alignment", "party", "category", "selection", "min_value", "caretaker", "no_unis"]
 
 
 # Column expressions for grant filters: over the joined award tables, or over the flat grant_facts table.
 JOIN_COLS = dict(agency="g.agency", pid="ac.parliament_pid", elec="am.electorate", align="COALESCE(am.alignment,'unknown')",
-                 party="am.party_group", cat="g.category", sel="g.selection_process", val="g.total_value", period="ac.period")
+                 party="am.party_group", cat="g.category", sel="g.selection_process", val="g.total_value", period="ac.period",
+                 recipient="g.recipient_name")
 FACT_COLS = dict(agency="g.agency", pid="g.parliament_pid", elec="g.electorate", align="g.alignment", party="g.party_group",
-                 cat="g.category", sel="g.selection_process", val="g.total_value", period="g.period")
+                 cat="g.category", sel="g.selection_process", val="g.total_value", period="g.period",
+                 recipient="g.recipient_name")
 
 
 def grant_where(f: dict, facts: bool = False) -> tuple[str, list]:
@@ -214,6 +216,8 @@ def grant_where(f: dict, facts: bool = False) -> tuple[str, list]:
         w.append(f"{c['val']} >= ?"); a.append(float(f["min_value"]))
     if f.get("caretaker"):
         w.append(f"{c['period']} = 'caretaker'")
+    if f.get("no_unis"):  # universities receive thousands of research grants and swamp per-recipient flags
+        w.append(f"lower(coalesce({c['recipient']},'')) NOT LIKE '%universit%'")
     return " AND ".join(w), a
 
 
@@ -348,12 +352,31 @@ def _home_counts(stamp: float) -> dict:
                "(SELECT count(DISTINCT abn) FROM donor_matches WHERE tier IN ('high','medium')) donors")
 
 
+def _wal_stamp() -> int:
+    try:
+        return db.DB_PATH.with_name(db.DB_PATH.name + "-wal").stat().st_mtime_ns
+    except FileNotFoundError:
+        return 0
+
+
+@lru_cache(maxsize=2)
+def _award_concentration(stamp: float, wal_stamp: int) -> dict:
+    c = con()
+    try:
+        return concentration.award_concentration(c)
+    finally:
+        c.close()
+
+
 @app.get("/", response_class=HTMLResponse)
 def home(request: Request):
     f = _filters(request)
     d = overview_data(f)
     parls = rows("SELECT pid, name, election_date, dissolution_date FROM parliaments WHERE election_date >= '2007-01-01' ORDER BY pid")
-    return tpl.TemplateResponse(request, "home.html", dict(f=f, opts=options(), parls=parls, counts=_home_counts(_stamp()), **d))
+    stamp = _stamp()
+    return tpl.TemplateResponse(request, "home.html", dict(
+        f=f, opts=options(), parls=parls, counts=_home_counts(stamp),
+        concentration=_award_concentration(stamp, _wal_stamp()), **d))
 
 
 GRANT_LIST_COLS = """g.ga_id, g.recipient_name, g.recipient_abn, g.agency, g.program, g.total_value, ac.basis_date, ac.period,
@@ -497,6 +520,10 @@ def _has_table(name: str) -> bool:
     return _TABLES[name]
 
 
+# Officers with their candidate name match (see link/candidates.py).
+OFFICERS = ("(SELECT o.*, CASE WHEN m.name IS NOT NULL AND o.former_mp='name_match_only' THEN 'namesake' "
+            "ELSE m.confidence END candidate, m.detail candidate_detail FROM company_officers o "
+            "LEFT JOIN candidate_name_matches m ON m.name=o.person_name)")
 OFFICER_ORDER = "CASE body WHEN 'board' THEN 0 ELSE 1 END, CASE WHEN lower(role) LIKE '%chair%' THEN 0 WHEN lower(role) LIKE '%chief executive%' OR role LIKE '%CEO%' OR lower(role) LIKE '%managing director%' THEN 1 ELSE 2 END, person_name"
 
 
@@ -504,7 +531,7 @@ def _officers(abn, e=None, asic=None):
     """Officers for an entity: by ABN, or by ACN from the ABR/ASIC record (companies' ABNs end in their ACN)."""
     acns = {x for x in [(e or {}).get("acn"), (asic or {}).get("acn"), (abn or "")[2:] if len(abn or "") == 11 else None] if x}
     ph = ",".join("?" * len(acns)) or "NULL"
-    return rows(f"SELECT * FROM company_officers WHERE abn=? OR (acn<>'' AND acn IN ({ph})) ORDER BY {OFFICER_ORDER}", abn or "-", *acns)
+    return rows(f"SELECT * FROM {OFFICERS} WHERE abn=? OR (acn<>'' AND acn IN ({ph})) ORDER BY {OFFICER_ORDER}", abn or "-", *acns)
 
 
 @app.get("/grants/{ga_id}", response_class=HTMLResponse)
@@ -613,6 +640,8 @@ tpl.env.globals["WITHDRAWN_CHOICES"] = WITHDRAWN_CHOICES
 
 def _contract_filters(request: Request) -> dict:
     f = {k: request.query_params.get(k) for k in CONTRACT_FILTERS if request.query_params.get(k)}
+    if f.get("withdrawn") not in WITHDRAWN_CHOICES:
+        f.pop("withdrawn", None)
     flags = [x for x in request.query_params.getlist("flag") if x in CONTRACT_FLAGS]
     if flags:
         f["flag"] = flags
@@ -621,8 +650,6 @@ def _contract_filters(request: Request) -> dict:
 
 def contract_where(f: dict) -> tuple[str, list]:
     """WHERE clause over contract_facts (alias f) for the contract list filters."""
-    if f.get("withdrawn") not in WITHDRAWN_CHOICES:
-        f.pop("withdrawn", None)
     w, a = [{"include": "1=1", "only": "f.withdrawn = 1"}.get(f.get("withdrawn"), "f.withdrawn = 0")], []
     if f.get("q"):
         w.append("f.cn_id IN (SELECT cn_id FROM contracts_fts WHERE contracts_fts MATCH ?)"); a.append(f["q"])
@@ -786,11 +813,7 @@ def _leaderboard_totals(stamp, wal_stamp):
 def grant_leaderboard(request: Request, metric: str = "value"):
     if metric not in leaderboard.METRICS:
         raise HTTPException(404)
-    try:
-        wal_stamp = db.DB_PATH.with_name(db.DB_PATH.name + "-wal").stat().st_mtime_ns
-    except FileNotFoundError:
-        wal_stamp = 0
-    members, seats = _leaderboard_totals(_stamp(), wal_stamp)
+    members, seats = _leaderboard_totals(_stamp(), _wal_stamp())
     return tpl.TemplateResponse(request, "leaderboard.html", dict(
         metrics=leaderboard.METRICS, metric=metric, members=leaderboard.rank(members, metric),
         seats=leaderboard.rank(seats, metric)))
@@ -1081,7 +1104,7 @@ def review(table: str = Form(...), id: str = Form(...), status: str = Form(...),
 def people_companies(request: Request):
     officers = rows(f"""SELECT o.*, (SELECT count(*) FROM grant_awards g WHERE g.recipient_abn=o.abn) n_grants,
                        (SELECT count(*) FROM contract_suppliers s WHERE s.abn=o.abn) n_contracts
-                       FROM company_officers o ORDER BY o.company, {OFFICER_ORDER}""")
+                       FROM {OFFICERS} o ORDER BY o.company, {OFFICER_ORDER}""")
     orgs: dict[str, dict] = {}
     for o in officers:
         org = orgs.setdefault(o["abn"] or o["acn"] or o["company"], dict(company=o["company"], abn=o["abn"], acn=o["acn"], n_grants=o["n_grants"],
@@ -1090,6 +1113,7 @@ def people_companies(request: Request):
     for org in orgs.values():
         org["n_mp"] = len({o["person_name"] for o in org["people"] if o["former_mp"] == "yes"})
         org["n_donor"] = len({o["person_name"] for o in org["people"] if o["aec_donor"] in ("possible", "possible_weak")})
+        org["n_candidate"] = len({o["person_name"] for o in org["people"] if o["candidate"] == "possible"})
     return tpl.TemplateResponse(request, "people.html", dict(view="companies", orgs=list(orgs.values()), n=len(officers)))
 
 
@@ -1105,6 +1129,55 @@ def people_parties(request: Request):
     return tpl.TemplateResponse(request, "people.html", dict(view="parties", items=items, groups=groups, roles=roles))
 
 
+@app.get("/people/relationships", response_class=HTMLResponse)
+def people_relationships(request: Request, q: str = Query("", max_length=120), role: str = "",
+                         page: int = Query(1, ge=1, le=10000)):
+    c = con()
+    try:
+        items, more = people.relationships(c, q, role, offset=(page - 1) * 100)
+    finally:
+        c.close()
+    return tpl.TemplateResponse(request, "people.html", dict(
+        view="relationships", items=items, q=q, role=role, roles=people.ROLE_LABELS, page=page,
+        previous="?" + urlencode(dict(q=q, role=role, page=page - 1)) if page > 1 else "",
+        following="?" + urlencode(dict(q=q, role=role, page=page + 1)) if more else "",
+    ))
+
+
+@app.get("/people/candidates", response_class=HTMLResponse)
+def people_candidates(request: Request):
+    """People in our other lists who share a name with a federal election candidate."""
+    items = rows("""
+        WITH o AS (SELECT o.person_name, o.role, o.company, coalesce(nullif(o.abn,''), e.abn) abn, o.source_url, o.former_mp
+                   FROM company_officers o LEFT JOIN abr_entities e ON o.abn = '' AND o.acn <> '' AND e.acn=o.acn),
+             g AS (SELECT recipient_abn abn, count(*) n, sum(total_value) v FROM grant_awards
+                   WHERE recipient_abn IN (SELECT abn FROM o) GROUP BY recipient_abn)
+        SELECT * FROM (
+        SELECT 'officer' kind, o.person_name name, o.role, o.company organisation, o.abn, NULL ended,
+               g.n n_grants, g.v grant_value, o.source_url, m.name match_name,
+               CASE WHEN o.former_mp='name_match_only' THEN 'namesake' ELSE m.confidence END confidence,
+               m.candidacies, m.first_poll, m.last_poll, m.parties, m.detail
+        FROM o JOIN candidate_name_matches m ON m.name=o.person_name LEFT JOIN g ON g.abn=o.abn
+        UNION ALL
+        SELECT 'lobbyist', l.name, coalesce(l.position,'Lobbyist'), coalesce(f.trading_name,f.name), f.abn,
+               coalesce(l.ended_on,f.deregistered_on), NULL, NULL, NULL, m.*
+        FROM lobby_lobbyists l JOIN lobby_firms f USING(org_id) JOIN candidate_name_matches m ON m.name=l.name
+        UNION ALL
+        SELECT 'lobby owner', w.name, 'Owner', coalesce(f.trading_name,f.name), f.abn,
+               coalesce(w.ended_on,f.deregistered_on), NULL, NULL, NULL, m.*
+        FROM lobby_owners w JOIN lobby_firms f USING(org_id) JOIN candidate_name_matches m ON m.name=w.name
+        WHERE coalesce(w.is_business,0) = 0
+        UNION ALL
+        SELECT 'endorser', e.person_name, e.title, coalesce(e.affiliated_org, e.endorsed_org), NULL, NULL,
+               NULL, NULL, e.source_url, m.*
+        FROM endorsements e JOIN candidate_name_matches m ON m.name=e.person_name)
+        ORDER BY CASE confidence WHEN 'possible' THEN 0 WHEN 'possible_weak' THEN 1 ELSE 2 END,
+                 coalesce(grant_value, 0) DESC, name""")
+    n_candidates = one("SELECT count(*) n FROM election_candidates")
+    return tpl.TemplateResponse(request, "people.html", dict(view="candidates", items=items,
+                                                             n_candidates=n_candidates["n"] if n_candidates else 0))
+
+
 def _aec_register_seen():
     r = one("SELECT max(last_seen) d FROM party_officials WHERE source='aec_register'")
     return r["d"] if r else None
@@ -1112,7 +1185,8 @@ def _aec_register_seen():
 
 @app.get("/people/supporters", response_class=HTMLResponse)
 def people_supporters(request: Request):
-    items = rows("""SELECT * FROM endorsements ORDER BY CASE category WHEN 'industry_leader' THEN 0 WHEN 'politician' THEN 1 ELSE 2 END, id""")
+    items = rows("""SELECT e.*, m.confidence candidate, m.detail candidate_detail FROM endorsements e
+                    LEFT JOIN candidate_name_matches m ON m.name=e.person_name ORDER BY CASE category WHEN 'industry_leader' THEN 0 WHEN 'politician' THEN 1 ELSE 2 END, id""")
     abns = {r["company"]: r["abn"] for r in rows("SELECT DISTINCT company, abn FROM company_officers")}
     for r in items:
         r["affiliated_abn"] = abns.get(r["affiliated_org"])

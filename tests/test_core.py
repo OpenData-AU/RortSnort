@@ -209,3 +209,61 @@ def test_party_officials_unique_migration():
     assert "UNIQUE" not in c.execute("SELECT sql FROM sqlite_master WHERE name='party_officials'").fetchone()[0]
     assert c.execute("SELECT id FROM party_officials").fetchone()[0] == 7
     c.execute("INSERT INTO party_officials(party_name,role,person_name,source,start_date) VALUES('P','president','A B','seed_csv','2000-01-01')")
+
+
+# ------------------------------------------------------------------ grant delivery location
+
+def test_export_delivery_columns():
+    csv = ("GA ID,Recipient Suburb,Recipient Postcode,Recipient State/Territory,Delivery Postcode,Delivery State/Territory\n"
+           "GA1,BLACKTOWN,2148,NSW,6036,WA\n")
+    r = gp.read_export(csv.encode())[0][0]
+    assert (r["recipient_postcode"], r["recipient_state"]) == ("2148", "NSW")
+    assert (r["delivery_postcode"], r["delivery_state"], r["activity_location"]) == ("6036", "WA", "WA 6036")
+
+
+def test_show_page_delivery_section_not_dropped():
+    html = """<div class="list-desc"><span>GA ID:</span><div class="list-desc-inner">GA1</div></div>
+      <div class="list-desc"><span><h2>Grant Recipient Location</h2></span></div>
+      <div class="list-desc"><span>Suburb:</span><div class="list-desc-inner">HOME HILL</div></div>
+      <div class="list-desc"><span>Postcode:</span><div class="list-desc-inner">4806</div></div>
+      <div class="list-desc"><span>State/Territory:</span><div class="list-desc-inner">QLD</div></div>
+      <div class="list-desc"><span>Country:</span><div class="list-desc-inner">AUSTRALIA</div></div>
+      <div class="list-desc"><span><h2>Grant Delivery Location</h2></span></div>
+      <div class="list-desc"><span>State/Territory:</span><div class="list-desc-inner">WA</div></div>
+      <div class="list-desc"><span>Postcode:</span><div class="list-desc-inner">6036</div></div>
+      <div class="list-desc"><span>Country:</span><div class="list-desc-inner">AUSTRALIA</div></div>"""
+    r = gp.show_page_to_record(html)
+    assert (r["recipient_suburb"], r["recipient_postcode"], r["recipient_state"]) == ("HOME HILL", "4806", "QLD")
+    assert (r["delivery_postcode"], r["delivery_state"]) == ("6036", "WA")
+    assert r["recipient_country"] == "AUSTRALIA"
+
+
+class _FakeLocator:
+    """Electorate = 'E<postcode>' (suburb ignored), so tests can see which address was used."""
+    def locate(self, d, suburb, postcode, state):
+        if not postcode or postcode == "0000":
+            return None
+        return {"boundary_set_id": "s", "electorate": f"E{postcode}", "method": "suburb_postcode" if suburb else "postcode",
+                "confidence": 1.0, "alternatives_json": None}
+
+
+@pytest.mark.parametrize("grant, electorate, method", [
+    # delivered elsewhere: the delivery postcode wins
+    (dict(recipient_suburb="BLACKTOWN", recipient_postcode="2148", recipient_state="NSW",
+          delivery_postcode="6036", delivery_state="WA"), "E6036", "delivery_postcode"),
+    # delivered at the recipient's postcode: use the recipient's fuller address
+    (dict(recipient_suburb="BLACKTOWN", recipient_postcode="2148", recipient_state="NSW",
+          delivery_postcode="2148", delivery_state="NSW"), "E2148", "suburb_postcode"),
+    # older rows only have the free-text activity location
+    (dict(recipient_postcode="2148", recipient_state="NSW", activity_location="WA 6036"), "E6036", "delivery_postcode"),
+    # no delivery location: fall back to the recipient
+    (dict(recipient_suburb="BLACKTOWN", recipient_postcode="2148", recipient_state="NSW"), "E2148", "recipient_suburb_postcode"),
+    # delivery postcode that can't be placed: fall back to the recipient
+    (dict(recipient_postcode="2148", recipient_state="NSW", delivery_postcode="0000", delivery_state="NSW"), "E2148", "recipient_postcode"),
+    # delivered in another state with no postcode: the recipient's electorate would be wrong
+    (dict(recipient_postcode="2148", recipient_state="NSW", delivery_state="WA"), None, None),
+])
+def test_locate_grant_prefers_delivery_location(grant, electorate, method):
+    from rortsnort.link.context import locate_grant
+    hit = locate_grant(_FakeLocator(), "2024-01-01", grant)
+    assert (hit and hit["electorate"], hit and hit["method"]) == (electorate, method)

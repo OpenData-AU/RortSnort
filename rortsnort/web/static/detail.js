@@ -51,7 +51,7 @@
         ["Date used", `${esc(g.basis_date || "–")} <span class="muted small">(${esc((g.basis_field || "").replace("_", " "))})</span>`],
         ["Parliament", esc(g.parliament || "–") + (g.period === "caretaker" ? " · <b>caretaker period</b>" : "")],
         ["Government", g.prime_minister ? `${esc(pmName(g.prime_minister))} <span class="muted">${esc(g.government_group === "COALITION" ? "Coalition" : g.government_group === "ALP" ? "Labor" : g.government_group || "")}</span>` : "–"],
-        ["Electorate", g.electorate ? `${elecLink(g.electorate)} <span class="muted small">confidence ${Math.round((g.confidence || 0) * 100)}% · ${esc((g.method || "").replace("_", " "))}</span>` : '<span class="muted">could not be placed</span>'],
+        ["Electorate", g.electorate ? `${elecLink(g.electorate)} <span class="muted small">confidence ${Math.round((g.confidence || 0) * 100)}% · ${esc((g.method || "").replaceAll("_", " "))}</span>` : '<span class="muted">could not be placed</span>'],
         ["Also overlaps", alts],
         ["Local member", `${esc(g.member_name || "–")}${g.party_name ? " · " + esc(g.party_name) : ""}`],
         ["Member's side", pill(g.alignment)],
@@ -83,15 +83,17 @@
       ${card("Suppliers", table(["Name", "ABN", "Address"], (c.suppliers || []).map(s => [esc(s[0]), s[1] ? `<a href="/e/#${esc(s[1])}">${esc(s[1])}</a>` : "", `<span class="small">${esc(s[2])}</span>`])))}`;
   }
 
-  // officer: [name, role, body, appointed, former_mp, former_mp_detail, aec_donor, aec_donor_detail, source_url, notes]
-  const MP_FLAG = {yes: ["Former/current MP", ""], name_match_only: ["Shares a name with an MP", " weak"]};
+  // officer: [name, role, body, appointed, former_mp, former_mp_detail, aec_donor, aec_donor_detail, source_url, notes,
+  //           candidate, candidate_detail]
+  const MP_FLAG = {yes: ["Former/current MP", ""], possible: ["Possible MP match", " weak"], name_match_only: ["Shares a name with an MP", " weak"]};
+  const CANDIDATE_FLAG = {possible: ["Former candidate?", ""], possible_weak: ["Shares a candidate's name (common name)", " weak"], namesake: ["Shares a candidate's name", " weak"]};
   const DONOR_FLAG = {possible: ["Possible donor", ""], possible_weak: ["Possible donor (common name)", " weak"], name_match_only: ["Donor shares name", " weak"]};
   function officerRow(o) {
-    const [name, role, body, appointed, mp, mpd, donor, donord, src, notes] = o;
+    const [name, role, body, appointed, mp, mpd, donor, donord, src, notes, cand, candd] = o;
     const f = (m, d) => m ? `<span class="flag${m[1]}" title="${esc(d)}">${esc(m[0])}</span>` : "";
-    const why = mpd || donord ? `<details><summary>Why flagged</summary>${mpd ? `<div class="flagdetail"><b>MP:</b> ${esc(mpd)}</div>` : ""}${donord ? `<div class="flagdetail"><b>AEC:</b> ${esc(donord)}</div>` : ""}</details>` : "";
+    const why = mpd || donord || candd ? `<details><summary>Why flagged</summary>${mpd ? `<div class="flagdetail"><b>MP:</b> ${esc(mpd)}</div>` : ""}${donord ? `<div class="flagdetail"><b>AEC:</b> ${esc(donord)}</div>` : ""}${candd ? `<div class="flagdetail"><b>Candidate:</b> ${esc(candd)}</div>` : ""}</details>` : "";
     return [esc(name) + (notes ? `<div class="muted small">${esc(notes)}</div>` : ""), `<span class="small">${esc(role)}</span>`, `<span class="small">${esc(body)}</span>`,
-            `<span class="small">${esc(appointed)}</span>`, f(MP_FLAG[mp], mpd) + f(DONOR_FLAG[donor], donord) + why,
+            `<span class="small">${esc(appointed)}</span>`, f(MP_FLAG[mp], mpd) + f(CANDIDATE_FLAG[cand], candd) + f(DONOR_FLAG[donor], donord) + why,
             src ? `<a class="ext" href="${esc(src)}" target="_blank" rel="noopener">source ↗</a>` : ""];
   }
 

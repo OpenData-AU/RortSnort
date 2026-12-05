@@ -1,21 +1,23 @@
-{% extends "base.html" %}{% from "_people.html" import person_flags, flag_details, officers_table %}
-{% block title %}{{ {'companies': 'Company officers', 'parties': 'Party officials', 'supporters': 'Coal Australia supporters'}[view] }}{% endblock %}
+{% extends "base.html" %}{% from "_people.html" import person_flags, flag_details, officers_table, person_link %}
+{% block title %}{{ {'companies': 'Company officers', 'parties': 'Party officials', 'relationships': 'People relationships', 'supporters': 'Coal Australia supporters', 'candidates': 'Former election candidates'}[view] }}{% endblock %}
 {% block body %}
 <h1>People</h1>
 <nav class="tabs">
   <a href="/people" class="{{ 'on' if view == 'companies' }}">Company officers</a>
+  <a href="/people/relationships" class="{{ 'on' if view == 'relationships' }}">Relationships</a>
   <a href="/people/parties" class="{{ 'on' if view == 'parties' }}">Party officials</a>
+  <a href="/people/candidates" class="{{ 'on' if view == 'candidates' }}">Election candidates</a>
   <a href="/people/supporters" class="{{ 'on' if view == 'supporters' }}">Coal Australia supporters</a>
 </nav>
 
 {% if view == 'companies' %}
 <p class="sub">Directors and executives of {{ orgs|length }} organisations ({{ n }} positions), collected from the linked sources. No free bulk source of director data exists.</p>
-<div class="note">Flags are name matches, so they are leads for review, not findings. <b>Former/current MP</b>: a federal member or senator in the APH Parliamentary Handbook, or a state, territory or foreign parliamentarian confirmed from a cited source. <b>Possible donor</b>: a person with the same first name and surname appears as a donor in AEC disclosures. Grey flags mark known namesakes or very common names. Open "Why flagged" for the evidence.</div>
+<div class="note">A former or current MP flag has cited identity evidence. Possible MP, donor and candidate flags are name matches for review. Open “Why flagged” for the evidence, or select a name to look for other relationships.</div>
 <div class="filters"><label>Filter<input type="search" id="pfilter" placeholder="name, role or company"></label>
 <label><span>Flagged people only</span><input type="checkbox" id="pflagged"></label></div>
-<div class="card"><h2>Organisations</h2><table><thead><tr><th>Organisation</th><th class="num">People</th><th class="num">MPs</th><th class="num">Possible donors</th><th class="num">Grants</th><th class="num">Contracts</th></tr></thead><tbody>
+<div class="card"><h2>Organisations</h2><table><thead><tr><th>Organisation</th><th class="num">People</th><th class="num">MPs</th><th class="num">Possible donors</th><th class="num">Candidates</th><th class="num">Grants</th><th class="num">Contracts</th></tr></thead><tbody>
 {% for org in orgs %}<tr><td><a href="#org-{{ org.abn or org.acn or loop.index }}">{{ org.company }}</a></td><td class="num">{{ org.people|length }}</td>
-<td class="num">{{ org.n_mp or '' }}</td><td class="num">{{ org.n_donor or '' }}</td><td class="num">{{ org.n_grants or '' }}</td><td class="num">{{ org.n_contracts or '' }}</td></tr>{% endfor %}
+<td class="num">{{ org.n_mp or '' }}</td><td class="num">{{ org.n_donor or '' }}</td><td class="num">{{ org.n_candidate or '' }}</td><td class="num">{{ org.n_grants or '' }}</td><td class="num">{{ org.n_contracts or '' }}</td></tr>{% endfor %}
 </tbody></table></div>
 {% for org in orgs %}
 <div class="card org" id="org-{{ org.abn or org.acn or loop.index }}"><h2>{% if org.abn %}<a href="/entities/{{ org.abn }}">{{ org.company }}</a>{% else %}{{ org.company }}{% endif %}</h2>
@@ -32,11 +34,51 @@
 <label><span>Current only</span><input type="checkbox" id="pcurrent"></label></div>
 <div class="card"><table><thead><tr><th>Name</th><th>Role</th><th>Party</th><th>Branch</th><th>From</th><th>To</th><th>Source</th></tr></thead><tbody>
 {% for r in items %}<tr data-text="{{ (r.person_name ~ ' ' ~ r.party_name)|lower }}" data-group="{{ r.coalition_group or 'OTHER' }}" data-role="{{ r.role }}" data-current="{{ 1 if r.current else 0 }}">
-<td>{{ r.person_name }}</td><td class="small">{{ r.role|replace('_', ' ') }}</td><td class="small">{{ r.party_name }}</td><td class="small">{{ r.branch or '' }}</td>
+<td>{{ person_link(r.person_name) }}</td><td class="small">{{ r.role|replace('_', ' ') }}</td><td class="small">{{ r.party_name }}</td><td class="small">{{ r.branch or '' }}</td>
 <td class="small">{{ r.start_date or r.first_seen or '' }}</td><td class="small">{% if r.current %}<b>current</b>{% else %}{{ r.end_date or r.last_seen or '' }}{% endif %}</td>
 <td class="small">{% if r.source == 'aec_register' %}AEC register{% else %}{% if r.source_url %}<a class="ext" href="{{ r.source_url }}" target="_blank" rel="noopener">{{ r.source_url.split('/')[2] }} ↗</a>{% endif %}{% endif %}</td></tr>
 {% endfor %}</tbody></table>
 <p class="small muted"><span id="pcount">{{ items|length }}</span> shown. AEC register dates are when each officer was first and last seen in a snapshot, not their actual term.</p></div>
+
+{% elif view == 'candidates' %}
+<p class="sub">Company officers, lobbyists, lobbying-firm owners and Coal Australia supporters who share a first name and surname with one of the {{ '{:,}'.format(n_candidates) }} House and Senate candidates at federal general elections and by-elections since 2004 (AEC Tally Room). Officers of grant recipients are listed first.</p>
+<div class="note">These are name matches. The AEC publishes candidates' names, party, division and result, but no date of birth or address, so two people with the same name can't be told apart from this data alone. Check each lead against the candidate's party, location and dates before relying on it. Grey flags are common surnames. Nicknames are matched to formal first names (Tony and Anthony).</div>
+<div class="filters"><label>Filter<input type="search" id="pfilter" placeholder="name, party or organisation"></label>
+<label>Listed as<select id="prole"><option value="">any</option>{% for k in ['officer', 'lobbyist', 'lobby owner', 'endorser'] %}<option value="{{ k }}">{{ k }}</option>{% endfor %}</select></label></div>
+<div class="card"><table><thead><tr><th>Name</th><th>Listed as</th><th>Organisation</th><th class="num">Grants</th><th>Candidacies</th><th>Source</th></tr></thead><tbody>
+{% for r in items %}<tr data-text="{{ (r.name ~ ' ' ~ (r.organisation or '') ~ ' ' ~ r.parties)|lower }}" data-role="{{ r.kind }}">
+<td>{{ person_link(r.name) }}
+<br><span class="flag{{ ' weak' if r.confidence != 'possible' }}">{{ {'possible': 'Name match', 'possible_weak': 'Common name', 'namesake': 'Reviewed namesake of an MP'}[r.confidence] }}</span></td>
+<td class="small">{{ r.kind }}<br><span class="muted">{{ r.role or '' }}</span>{% if r.ended %}<br><span class="muted">until {{ r.ended }}</span>{% endif %}</td>
+<td class="small">{% if r.abn %}<a href="/entities/{{ r.abn }}">{{ r.organisation }}</a>{% else %}{{ r.organisation or '' }}{% endif %}</td>
+<td class="num">{% if r.n_grants %}{{ r.n_grants }}<br><span class="small muted">${{ '{:,.0f}'.format(r.grant_value or 0) }}</span>{% endif %}</td>
+<td class="small"><b>{{ r.parties }}</b> · {{ r.candidacies }} candidac{{ 'y' if r.candidacies == 1 else 'ies' }}, {{ r.first_poll[:4] }}{% if r.last_poll[:4] != r.first_poll[:4] %}–{{ r.last_poll[:4] }}{% endif %}
+<details><summary>Details</summary>{% for line in r.detail.split(' | ') %}<div class="flagdetail">{{ line }}</div>{% endfor %}</details></td>
+<td class="small">{% if r.source_url %}<a class="ext" href="{{ r.source_url }}" target="_blank" rel="noopener">source ↗</a>{% endif %}</td></tr>
+{% endfor %}</tbody></table>
+<p class="small muted"><span id="pcount">{{ items|length }}</span> shown.</p></div>
+
+{% elif view == 'relationships' %}
+<p class="sub">Search parliamentary service, election candidacies, lobbyist registrations, donation disclosures, board and executive roles, and party affiliations. Matching names require identity review. Disclosures can include organisations with person-like names and multiple filings for the same donation.</p>
+{% if not static or api_base %}
+<form class="filters" action="{{ api_base.rstrip('/') if static else '' }}/people/relationships">
+  <label>Name<input type="search" name="q" value="{{ q }}" maxlength="120" placeholder="First name and surname"></label>
+  <label>Relationship<select name="role"><option value="">All</option>{% for value, label in roles.items() %}<option value="{{ value }}"{{ ' selected' if role == value }}>{{ label }}</option>{% endfor %}</select></label>
+  <button type="submit">Search</button>
+</form>
+{% elif static %}
+<p class="sub">Relationship search is available on the live RortSnort server.</p>
+{% endif %}
+{% if items %}
+<div class="card"><table><thead><tr><th>Name</th><th>Relationship</th><th>Organisation or recipient</th><th>From</th><th>To</th><th>Evidence</th><th>Source</th></tr></thead><tbody>
+{% for r in items %}<tr><td><a href="?q={{ r.name|urlencode }}">{{ r.name }}</a></td>
+<td>{{ roles[r.kind] }}{% if r.role %}<br><span class="small muted">{{ r.role }}</span>{% endif %}</td>
+<td>{{ r.organisation or '' }}</td><td>{{ r.start or '' }}</td><td>{{ r.end or '' }}</td>
+<td class="small">{{ r.evidence or '' }}</td><td>{% if r.source_url %}<a class="ext" href="{{ r.source_url }}">source ↗</a>{% endif %}</td></tr>{% endfor %}
+</tbody></table></div>
+{% elif q or role %}<p>No source records match this search.</p>
+{% elif not static %}<p>Enter a name to look across all records, or choose a relationship to browse.</p>{% endif %}
+<nav class="tabs">{% if previous %}<a href="{{ previous }}">Previous</a>{% endif %}{% if following %}<a href="{{ following }}">Next</a>{% endif %}</nav>
 
 {% else %}
 <p class="sub">The {{ items|length }} people shown endorsing {% if org_abn %}<a href="/entities/{{ org_abn }}">{{ org }}</a>{% else %}{{ org }}{% endif %} on its <a href="https://www.coalaustralia.com/supporters" target="_blank" rel="noopener">supporters page ↗</a>, with the title the page gives them. Retrieved 3 December 2026.</p>

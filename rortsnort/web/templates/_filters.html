@@ -18,6 +18,7 @@
     {% for a in opts.electorates %}<option {{ 'selected' if f.electorate == a }}>{{ a }}</option>{% endfor %}</select></label>
   <label>Min value<input name="min_value" value="{{ f.min_value or '' }}" size="8"></label>
   <label><span>Caretaker only</span><input type="checkbox" name="caretaker" value="1" {{ 'checked' if f.caretaker }}></label>
+  <label title="Hide grants to recipients whose name contains 'University'. Universities receive thousands of research grants, so any flag about who sits on their council marks all of them."><span>Exclude universities</span><input type="checkbox" name="no_unis" value="1" {{ 'checked' if f.no_unis }}></label>
   <input type="hidden" name="sort" value="{{ request.query_params.get('sort', '') }}"><input type="hidden" name="dir" value="{{ request.query_params.get('dir', '') }}">
   <button type="submit">Apply</button>
   <a class="small" href="{{ request.url.path }}">Reset</a>

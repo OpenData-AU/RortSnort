@@ -9,6 +9,7 @@
 #   ./server.sh --nsw           # also refresh the NSW disclosure crawl (hours on first run, ~1h weekly after)
 #   ./server.sh --admin         # enable review buttons on match pages
 #   PORT=8080 ./server.sh
+#   STALE_DAYS=2 ./server.sh    # refresh sources older than 2 days (default 5; slower sources wait longer)
 #
 # Grant exports (GrantConnect dashboard "Detailed Export" .csv, or award list .xlsx/.csv) dropped into
 # data/inbox/ are imported automatically.
@@ -26,7 +27,7 @@ for arg in "$@"; do
     --grants-web) GRANTS_WEB=1 ;;
     --nsw) NSW=1 ;;
     --admin) ADMIN="--admin" ;;
-    -h|--help) sed -n '2,14p' "$0"; exit 0 ;;
+    -h|--help) sed -n '2,15p' "$0"; exit 0 ;;
     *) echo "Unknown option: $arg" >&2; exit 2 ;;
   esac
 done
@@ -40,15 +41,29 @@ STAMPS=data/.stamps
 mkdir -p "$STAMPS" data/inbox
 CHANGED=0
 
-# due <name> <max-age-days>: true if the step has never run, is older than max-age, or --force.
+STALE_DAYS="${STALE_DAYS:-5}"
+
+# due <name> [max-age-days]: true if the step has never run, its last run is older than
+# max(max-age, STALE_DAYS) days, or --force.
 due() {
   [[ $FORCE == 1 ]] && return 0
-  local f="$STAMPS/$1"
+  local f="$STAMPS/$1" days="${2:-$STALE_DAYS}"
+  (( days < STALE_DAYS )) && days=$STALE_DAYS
   [[ ! -f $f ]] && return 0
-  [[ -n $(find "$f" -mtime +"$2" 2>/dev/null) ]]
+  [[ -n $(find "$f" -mmin +$((days * 1440)) 2>/dev/null) ]]
 }
-stamp() { touch "$STAMPS/$1"; CHANGED=1; }
 step() { echo; echo "==> $*"; }
+# run <name> <cmd...>: run an importer and stamp it. A failed run is still stamped (so it isn't
+# retried on every launch) but doesn't trigger a re-link; use --force to retry sooner.
+run() {
+  local name="$1"; shift
+  if "$@"; then
+    touch "$STAMPS/$name"; CHANGED=1
+  else
+    echo "Warning: '$name' refresh failed; will retry after $STALE_DAYS days or with --force." >&2
+    touch "$STAMPS/$name"
+  fi
+}
 
 if [[ $SYNC == 1 ]]; then
   free_kb=$(df -k data | awk 'NR==2 {print $4}')
@@ -56,26 +71,26 @@ if [[ $SYNC == 1 ]]; then
     echo "Warning: only $((free_kb / 1024)) MB free on this disk. Imports may fail." >&2
   fi
 
-  if due parliament 30; then step "Parliaments, members, parties (APH)"; "${RS[@]}" sync-parliament && stamp parliament; fi
-  if due boundaries 180; then step "Electoral boundaries (ABS)"; "${RS[@]}" sync-boundaries && stamp boundaries; fi
-  if due parties 7; then step "Party register (AEC)"; "${RS[@]}" sync-parties && stamp parties; fi
-  if due aec 7; then step "Political donations (AEC Transparency Register)"; "${RS[@]}" sync-aec && stamp aec; fi
-  if due state 7 || [[ $NSW == 1 ]]; then
+  if due parliament 30; then step "Parliaments, members, parties (APH)"; run parliament "${RS[@]}" sync-parliament; fi
+  if due boundaries 180; then step "Electoral boundaries (ABS)"; run boundaries "${RS[@]}" sync-boundaries; fi
+  if due parties; then step "Party register (AEC)"; run parties "${RS[@]}" sync-parties; fi
+  if due aec; then step "Political donations (AEC Transparency Register)"; run aec "${RS[@]}" sync-aec; fi
+  if due state || [[ $NSW == 1 ]]; then
     step "Political donations (state and territory electoral commissions)"
     nsw_flag=(); [[ $NSW == 1 ]] && nsw_flag=(--nsw-crawl)
-    "${RS[@]}" sync-state-donations ${nsw_flag[@]+"${nsw_flag[@]}"} && stamp state
+    run state "${RS[@]}" sync-state-donations ${nsw_flag[@]+"${nsw_flag[@]}"}
   fi
-  if due elections 30; then step "Election results (AEC Tally Room)"; "${RS[@]}" sync-election-results && stamp elections; fi
-  if due tenders 1; then step "Contracts (AusTender OCDS, incremental)"; "${RS[@]}" sync-tenders && stamp tenders; fi
+  if due elections 30; then step "Election results (AEC Tally Room)"; run elections "${RS[@]}" sync-election-results; fi
+  if due tenders; then step "Contracts (AusTender OCDS, incremental)"; run tenders "${RS[@]}" sync-tenders; fi
 
   shopt -s nullglob
   inbox=(data/inbox/*.csv data/inbox/*.xlsx)
   shopt -u nullglob
-  if (( ${#inbox[@]} )); then step "Importing ${#inbox[@]} grant export(s) from data/inbox/"; "${RS[@]}" import-grants && stamp grants; fi
+  if (( ${#inbox[@]} )); then step "Importing ${#inbox[@]} grant export(s) from data/inbox/"; run grants "${RS[@]}" import-grants; fi
 
-  if [[ $GRANTS_WEB == 1 ]]; then step "Grants (grants.gov.au via browser)"; "${RS[@]}" sync-grants && stamp grants; fi
+  if [[ $GRANTS_WEB == 1 ]]; then step "Grants (grants.gov.au via browser)"; run grants "${RS[@]}" sync-grants; fi
 
-  if [[ $ABR == 1 ]] && due abr 30; then step "ABN bulk extract + ASIC companies"; "${RS[@]}" sync-abr && stamp abr; fi
+  if [[ $ABR == 1 ]] && due abr 30; then step "ABN bulk extract + ASIC companies"; run abr "${RS[@]}" sync-abr; fi
 
   contributions=$("${RS[@]}" public-data-fingerprint)
   linked_contributions=""

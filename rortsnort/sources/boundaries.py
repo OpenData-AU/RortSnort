@@ -168,7 +168,7 @@ def load_set(con: sqlite3.Connection, set_id: str) -> tuple[list[str], list[str]
 
 def compute_place_shares(con: sqlite3.Connection) -> int:
     """For every suburb/postcode polygon and boundary set, the fraction of its area in each electorate."""
-    places = con.execute("SELECT kind, name, state, geom_wkb FROM places").fetchall()
+    places = con.execute("SELECT kind, name, state, geom_wkb FROM places WHERE geom_wkb IS NOT NULL").fetchall()
     n = 0
     with transaction(con):
         con.execute("DELETE FROM place_electorates")

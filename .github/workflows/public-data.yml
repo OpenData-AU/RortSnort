@@ -1,0 +1,31 @@
+name: Public data validation
+
+on:
+  pull_request:
+  merge_group:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate public datasets
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install locked dependencies
+        run: |
+          python -m pip install uv
+          uv sync --locked
+      - name: Validate curated records and cited corrections
+        run: uv run --locked rortsnort validate-public-data
+      - name: Validate the GrantConnect export
+        run: uv run --locked python -m rortsnort.grantconnect_validation data/grantconnect/detailed-export
+      - name: Test data loading and correction application
+        run: uv run --locked pytest -q

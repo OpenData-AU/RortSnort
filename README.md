@@ -31,7 +31,9 @@ Drop new grant exports into `data/inbox/` and they're imported on the next run. 
 
 The Electorates index lists current and historical House divisions. Each page includes linked grants and contracts, MP service and official results. The Grant map totals linked grant values separately for each ABS boundary set.
 
-`rortsnort sync-election-results` imports final House two-candidate-preferred results from the AEC Tally Room (general elections from 2004 and by-elections from 2005). `rortsnort link flags` refreshes the grant flags. Marginal means a final margin under 6 percentage points in the last result before approval for that division and state. Near election covers approvals 1–90 days before the next recorded poll in that seat. This uses recorded results by division name and state. Redistribution-adjusted margins require a separate calculation.
+`rortsnort sync-election-results` imports final House two-candidate-preferred results from the AEC Tally Room (general elections from 2004 and by-elections from 2005). It also loads every House and Senate candidate in those events (name, party, division or state, and whether they were elected) into `election_candidates`.
+
+`rortsnort link candidates` (also part of `link names` and `link all`) matches company officers, Coal Australia supporters, registered lobbyists and lobbying-firm owners to those candidates by first name and surname. Nicknames count as the formal name, so Tony matches Anthony. People › Election candidates lists every match, with officers of grant recipients first. Officer tables show a "Former candidate?" flag. The `candidate_officer` grant flag marks grants of $100k or more approved after a recipient's listed director or executive first stood. Most of those grants go to universities whose councils include a matching staff or community member. Tick "Exclude universities" in the grant filters (`no_unis=1`) to hide recipients whose name contains "University". The filter works with every flag. The AEC lists only names, not dates of birth or addresses, so every match is a lead to check. Common surnames are shown in grey. An officer already reviewed as an MP's namesake in `officer_identity_reviews.jsonl` is treated as a namesake of the candidate too. `rortsnort link flags` refreshes the grant flags. Marginal means a final margin under 6 percentage points in the last result before approval for that division and state. Near election covers approvals 1–90 days before the next recorded poll in that seat. This uses recorded results by division name and state. Redistribution-adjusted margins require a separate calculation.
 
 ## Loading data
 
@@ -39,8 +41,8 @@ The Electorates index lists current and historical House divisions. Each page in
 |---|---|---|
 | `rortsnort sync-parliament` | APH Parliamentary Handbook API | parliaments, members, party history, ministries → governments. ~5 min |
 | `rortsnort sync-boundaries` | ABS CED 2016/2018/2021/2025, SAL, POA | electorate polygons + suburb/postcode → electorate area shares |
-| `rortsnort sync-parties` | AEC Register of Political Parties + `data/seed/party_officials.csv` | re-run regularly to build officer date ranges |
-| `rortsnort sync-officers` | `data/seed/company_officers.csv` | hand-curated directors and executives (see below) |
+| `rortsnort sync-parties` | AEC Register of Political Parties + curated JSON Lines | re-run regularly to build officer date ranges |
+| `rortsnort sync-officers` | `data/public/curated/company_officers.jsonl` | hand-curated directors and executives (see below) |
 | `rortsnort sync-aec` | AEC Transparency Register (all annual returns) | full snapshot, skipped if unchanged |
 | `rortsnort sync-lobbyists [--offline]` | Australian Government Register of Lobbyists (open JSON API) | firms, lobbyists (incl. former government representatives), clients and owners; tags recipients/suppliers as "Lobbying firm" or "Lobbyist client" |
 | `rortsnort sync-state-donations [--only qld,vic,...] [--nsw-crawl] [--offline]` | state and territory electoral commissions | see below |
@@ -50,7 +52,7 @@ The Electorates index lists current and historical House divisions. Each page in
 | `rortsnort import-grants [file.csv\|folder]` | manual export | imports a CSV or XLSX, a folder of `split-csv` parts, or everything in `data/inbox/` |
 | `rortsnort split-csv FILE [--out DIR] [--max-mb 95]` | — | splits a large CSV into parts under GitHub's 100 MB limit (`join-csv DIR FILE` rebuilds it) |
 | `rortsnort sync-abr [--all]` | ABN Bulk Extract + ASIC companies (+ ABN Lookup) | by default keeps only ABNs seen in grants and contracts. Set `ABR_GUID` for per-ABN history |
-| `rortsnort link [all\|context\|names\|donors\|flags\|facts]` | — | recomputes all derived tables (including `grant_facts` and `contract_facts`, the flat tables the overview and the grant and contract lists read). Review decisions are kept |
+| `rortsnort link [all\|context\|names\|candidates\|donors\|flags\|facts]` | — | recomputes all derived tables (including `grant_facts` and `contract_facts`, the flat tables the overview and the grant and contract lists read). Review decisions are kept |
 | `rortsnort stats` | — | row counts and coverage |
 | `rortsnort build-static [--out site] [--api-base URL]` | — | static copy of the site for Cloudflare Pages or any static host (see below) |
 | `rortsnort serve [--admin]` | — | website at http://127.0.0.1:8000. `--admin` turns on the confirm / false-positive review buttons |
@@ -119,31 +121,15 @@ grants.gov.au sits behind a CloudFront firewall that rejects scripted HTTP. `syn
 
 The export columns and page layout could not be inspected while this was written, so columns are matched by alias. After the first real export, run `rortsnort grants-inspect <file.csv>` (or `<GA…html>`) to see how columns mapped. Then adjust `ALIASES` in `rortsnort/sources/grants_parse.py` if needed, and run `rortsnort grants-reparse`.
 
-### Party officials seed
+### Public data contributions
 
-`data/seed/party_officials.csv` holds the officials the AEC register doesn't list: presidents, treasurers, secretaries and state directors, including state branches such as the Qld LNP. Columns: `party, branch, role, person_name, start_date, end_date, source_url, notes`. Every row should cite a source.
-- `party` uses the AEC register name (e.g. `Liberal Party of Australia, NSW Division`), so rows attach to the registered party.
-- Roles include `president`, `vice_president`, `secretary`, `treasurer`, `state_director`, `parliamentary_leader`, `deputy_leader` and `national_executive_member`.
-- One row per term: a person who held a role twice has two rows.
-- Year- or month-only source dates are widened to the whole period, and the `notes` column says so.
+Edit the plain-text [public data files](data/public/README.md) in a GitHub pull request. Company officers, party officials and public endorsements are curated directly in JSON Lines. For grants, contracts, donations and other official records, keep the cited addition or correction in the appropriate file under `data/public/corrections/`. The [contribution guide](CONTRIBUTING.md) includes examples and validation steps.
 
-`party_officials.json` holds the same records with metadata.
-
-### Company officers seed
-
-`data/seed/company_officers.csv` holds board members and executives transcribed from company sources. The database identifies the organisation by ACN, then by ABN, then by its sourced name if both identifiers are unavailable. The JSON holds the same records with per-company metadata, including disclosed company donations. Columns: `company, abn, acn, person_name, role, body (board|executive|committee), appointed, ceased, source_url, notes, former_mp, former_mp_detail, aec_donor, aec_donor_detail`.
-- `former_mp`: `yes` when the person is a federal MP or senator in the APH handbook, or a state, territory or foreign parliamentarian confirmed from a cited source. `name_match_only` means a federal MP has the same name but is probably a different person.
-- `aec_donor`: `possible` when an individual with the same first name and surname appears as a donor in AEC disclosures.
-
-- `aec_donor`: `possible_weak` when the surname is very common, and `name_match_only` when the matching disclosures belong to a known namesake.
-
-Treat the flags as leads for identity review.
-
-`data/seed/coal_australia_supporters.{csv,json}` lists the industry leaders, politicians and associate members on coalaustralia.com/supporters, with the same flags. It is reference data only; no table loads it.
-
-All three seed files are generated by `scripts/build_seeds/build.py` from the transcriptions in that folder. Re-run it from the repo root after `sync-aec` to refresh the flags.
+`rortsnort export-public list` lists available datasets and fields. `rortsnort export-public TABLE` streams the selected normalized dataset as JSON Lines. Source imports, curated records and corrections are brought together when `rortsnort link all` rebuilds the links.
 
 `rortsnort research-worklist --top 25` writes the ranked grant and contract worklists to `data/research/director_worklist_grants.csv` and `data/research/director_worklist_contracts.csv`. Both group by recipient ABN. Grant totals use the published award values, and contract totals count each non-cancelled notice once per supplier. The board coverage in the seed comes from annual reports, appointment announcements and public registers for the specific recipient entity. University council and senate members and trustees are recorded under their published titles.
+
+Open **People → Relationships** on the live site to browse or search by name across federal parliamentary service, election candidates, party offices, lobbying registrations, donation disclosures and curated organisation roles. Filter for lobbyists with former government roles to see the previous positions published in the register. A name search returns independent source records for identity review.
 
 ### Register of Lobbyists
 

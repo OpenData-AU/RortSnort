@@ -105,6 +105,8 @@ def render_pages(out: Path, con: sqlite3.Connection, api_base: str = "") -> int:
         "/matches?status=&min_score=0.3": "/matches/", "/donors?tier=&status=": "/donors/",
         "/roi": "/roi/", "/about": "/about/", "/unusual": "/unusual/",
         "/people": "/people/", "/people/parties": "/people/parties/", "/people/supporters": "/people/supporters/",
+        "/people/candidates": "/people/candidates/",
+        "/people/relationships": "/people/relationships/",
         "/electorates": "/electorates/", "/electorate-map": "/electorate-map/",
         "/leaderboard": "/leaderboard/", "/leaderboard/count": "/leaderboard/count/",
         "/leaderboard/largest": "/leaderboard/largest/",
@@ -256,9 +258,11 @@ def build_entities(out: Path, con: sqlite3.Connection) -> tuple[int, list]:
         e.setdefault("contracts", []).append([r[1], r[3], r[4], r[5]])
     # Organisations with hand-collected officers get a page even without grants or contracts.
     officer_cols = ("person_name", "role", "body", "appointed", "former_mp", "former_mp_detail", "aec_donor", "aec_donor_detail",
-                    "source_url", "notes")
+                    "source_url", "notes", "candidate", "candidate_detail")
     by_acn = {}
-    for r in con.execute("SELECT * FROM company_officers ORDER BY CASE body WHEN 'board' THEN 0 ELSE 1 END, person_name"):
+    for r in con.execute("SELECT o.*, CASE WHEN m.name IS NOT NULL AND o.former_mp='name_match_only' THEN 'namesake' "
+                         "ELSE m.confidence END candidate, m.detail candidate_detail FROM company_officers o "
+                         "LEFT JOIN candidate_name_matches m ON m.name=o.person_name ORDER BY CASE body WHEN 'board' THEN 0 ELSE 1 END, person_name"):
         if r["abn"]:
             ents[r["abn"]].setdefault("names", set()).add(r["company"])
             ents[r["abn"]].setdefault("officers", []).append([r[c] or "" for c in officer_cols])

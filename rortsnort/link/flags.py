@@ -35,6 +35,7 @@ FLAGS: dict[str, tuple[str, str]] = {
     "after_end": ("Approved after it ended", "Approval date is after the grant's own end date."),
     "donor": ("Political donor", "The recipient (high-confidence name match) disclosed ≥ $1,000 of political donations in AEC returns."),
     "name_match": ("Name matches office-holder", "The recipient's name contains the name of an MP or party official in office at the time."),
+    "candidate_officer": ("Officer shares a candidate's name", f"A listed director or executive of the recipient has the same first name and surname as someone who stood as a federal election candidate before the grant was approved (uncommon surnames only, ≥ ${MIN_VALUE:,}). The officer's own appointment dates are often unknown."),
 }
 
 
@@ -163,6 +164,26 @@ def compute(con: sqlite3.Connection) -> dict:
     for ga, who, role in con.execute("""SELECT award_id, person_name, person_role FROM name_matches
                                         WHERE kind='grant' AND score >= 0.5 AND review_status <> 'false_positive'"""):
         add(ga, "name_match", f"{who} ({role})")
+
+    # Officers already reviewed as namesakes of an MP are not counted: the candidate is usually that MP.
+    officers = {}
+    for abn, who, role, party, first, last in con.execute("""
+        WITH o AS (SELECT abn, person_name, role, former_mp FROM company_officers WHERE abn <> ''
+                   UNION SELECT e.abn, o.person_name, o.role, o.former_mp FROM company_officers o
+                   JOIN abr_entities e ON e.acn=o.acn WHERE o.acn <> '')
+        SELECT o.abn, o.person_name, o.role, m.parties, m.first_poll, m.last_poll FROM o
+        JOIN candidate_name_matches m ON m.name=o.person_name AND m.confidence='possible'
+        WHERE coalesce(o.former_mp,'') <> 'name_match_only'
+        ORDER BY o.abn, o.person_name"""):
+        span = first[:4] + ("" if first[:4] == last[:4] else f"–{last[:4]}")
+        officers.setdefault(abn, []).append((first, f"{who} ({role}): {party} candidate {span}"))
+    if officers:
+        for ga, abn, approved in con.execute(
+                f"SELECT ga_id, recipient_abn, approval_date FROM grant_awards WHERE total_value >= {MIN_VALUE} "
+                f"AND approval_date IS NOT NULL AND recipient_abn IN ({','.join('?' * len(officers))})", list(officers)):
+            people = [text for first, text in officers[abn] if first <= approved]  # stood before the approval
+            if people:
+                add(ga, "candidate_officer", "; ".join(people))
 
     with transaction(con):
         con.execute("DELETE FROM grant_flags")

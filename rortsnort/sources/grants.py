@@ -18,7 +18,8 @@ INBOX = DATA_DIR / "inbox"
 _FIELDS = ["uuid", "agency", "program", "sub_program", "category", "go_id", "selection_process", "purpose",
            "approval_date", "publish_date", "start_date", "end_date", "value", "variation_value",
            "recipient_name", "recipient_abn", "recipient_suburb", "recipient_postcode", "recipient_state",
-           "recipient_country", "activity_location"]
+           "recipient_country", "activity_location", "delivery_postcode", "delivery_state", "delivery_country"]
+_DELIVERY = ("delivery_postcode", "delivery_state", "delivery_country")
 
 
 def _base_ga(ga_id: str) -> str:
@@ -45,13 +46,16 @@ def upsert_award(con: sqlite3.Connection, rec: dict, raw: dict, from_detail: boo
             (ga_full, ga, rec.get("publish_date"), rec.get("value"), rec.get("variation_reason"), dumps(raw)))
     existing = con.execute("SELECT * FROM grant_awards WHERE ga_id=?", (ga,)).fetchone()
     row = {f: rec.get(f) for f in _FIELDS}
+    # A published delivery location is taken whole: GrantConnect leaves the postcode blank when a grant is delivered
+    # state-wide, and keeping an older postcode would pair it with the wrong state (often the recipient's own).
+    whole = set(_DELIVERY) if rec.get("_delivery_given") and not is_variation else set()
     if is_variation:
         row["value"] = None  # a variation's value is a delta, never the award's value
         row["variation_value"] = None
     if existing:
         merged = dict(existing)
         for f, v in row.items():
-            if v in (None, ""):
+            if v in (None, "") and f not in whole:
                 continue
             if is_variation and merged.get(f) not in (None, "") and (f in _PARENT_ONLY or not from_detail):
                 continue  # don't let a variation overwrite what the original award says

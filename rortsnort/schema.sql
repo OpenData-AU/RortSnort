@@ -158,6 +158,26 @@ CREATE TABLE IF NOT EXISTS electorate_results (
   PRIMARY KEY (electorate, state, poll_date)
 );
 
+-- Every House and Senate candidate from the AEC Tally Room candidate downloads (2004 onward).
+-- CandidateID is per election, not per person: the same person gets a new ID each time they stand.
+CREATE TABLE IF NOT EXISTS election_candidates (
+  event_id     INTEGER NOT NULL,          -- tally-room event ID
+  poll_date    TEXT NOT NULL,
+  event_kind   TEXT NOT NULL CHECK (event_kind IN ('general','by-election')),
+  chamber      TEXT NOT NULL CHECK (chamber IN ('House','Senate')),
+  state        TEXT NOT NULL,
+  division     TEXT,                      -- NULL for Senate
+  candidate_id INTEGER NOT NULL,
+  surname      TEXT NOT NULL,
+  given_names  TEXT,
+  party_ab     TEXT,
+  party_name   TEXT,
+  elected      INTEGER,                   -- 1|0, NULL where the download does not say (2004, 2005 Werriwa)
+  source_url   TEXT NOT NULL,
+  PRIMARY KEY (event_id, chamber, candidate_id)
+);
+CREATE INDEX IF NOT EXISTS ix_candidates_surname ON election_candidates(surname COLLATE NOCASE);
+
 -- Locality/postcode centroids (ABS SAL + POA) used to geocode recipients.
 CREATE TABLE IF NOT EXISTS places (
   kind      TEXT NOT NULL,                -- 'suburb' | 'postcode'
@@ -193,6 +213,9 @@ CREATE TABLE IF NOT EXISTS grant_awards (
   recipient_state    TEXT,
   recipient_country  TEXT,
   activity_location  TEXT,                -- free text "grant activity location(s)" when given
+  delivery_postcode  TEXT,                -- "Grant Delivery Location": where the grant is delivered, if published
+  delivery_state     TEXT,
+  delivery_country   TEXT,
   detail_fetched_at  TEXT,
   raw_json           TEXT NOT NULL
 );
@@ -540,7 +563,7 @@ CREATE TABLE IF NOT EXISTS award_location (
   boundary_set_id TEXT,
   electorate     TEXT,
   state          TEXT,
-  method         TEXT,                    -- suburb_postcode|suburb|postcode_majority|postcode_centroid
+  method         TEXT,                    -- how it was placed, e.g. delivery_postcode, suburb_postcode, recipient_postcode
   confidence     REAL,
   alternatives_json TEXT,
   address_used   TEXT,
@@ -691,6 +714,18 @@ CREATE TABLE IF NOT EXISTS place_electorates (
 );
 
 -- Automated "unusual" markers on grants (recomputed by `rortsnort link flags`). Leads for review, not findings.
+-- Company officers, endorsers, lobbyists and lobbying-firm owners whose first name and surname match a
+-- federal election candidate. Keyed by the name as written in the source table. Leads, not identities.
+CREATE TABLE IF NOT EXISTS candidate_name_matches (
+  name        TEXT PRIMARY KEY,
+  confidence  TEXT NOT NULL,              -- possible|possible_weak (common surname)
+  candidacies INTEGER NOT NULL,
+  first_poll  TEXT NOT NULL,
+  last_poll   TEXT NOT NULL,
+  parties     TEXT NOT NULL,              -- distinct party names, '; '-separated
+  detail      TEXT NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS grant_flags (
   ga_id   TEXT NOT NULL,
   flag    TEXT NOT NULL,

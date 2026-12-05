@@ -86,14 +86,14 @@ def annotate(con: sqlite3.Connection, records: list[dict[str, str]]) -> None:
             o["former_mp"] = "name_match_only"
             mp_detail.append(namesakes[key])
         elif fed:
-            o["former_mp"] = "yes"
+            o["former_mp"] = "yes" if key in confirmed_aph else "possible"
             for r in fed:
                 ch = "Senator" if r["ch"] == "Senate" else "MP" if r["ch"] == "HoR" else r["ch"]
                 mp_detail.append(f"Federal {ch} ({r['seats']}) {r['s'][:4]}-{r['e'][:4] if r['e'] != 'sitting' else 'sitting'} [APH {r['phid']}]")
         else:
             o["former_mp"] = ""
         if key in former_mp:
-            o["former_mp"] = o["former_mp"] or "yes"
+            o["former_mp"] = "yes"
             mp_detail.append(former_mp[key])
         o["former_mp_detail"] = " | ".join(mp_detail)
         if hits and key in namesakes:

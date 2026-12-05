@@ -94,20 +94,35 @@ def load_seed(con: sqlite3.Connection) -> int:
     records, _ = curated.loader_rows("party_officials", SEED_DIR)
     n = 0
     with transaction(con):
-        con.execute("DELETE FROM party_officials WHERE source='seed_csv'")
+        existing = {
+            (r[1], r[2], r[3], r[4]): r[0]
+            for r in con.execute("SELECT id, party_name, role, person_name, start_date FROM party_officials WHERE source='seed_csv'")
+        }
         for r in records:
             if not (r.get("party") and r.get("role") and r.get("person_name")):
                 continue
             pn = parse_person(r["person_name"])
             party = r["party"].strip()
-            pid = ensure_party(con, party, source="seed", branch=(r.get("branch") or None))
-            con.execute(
-                "INSERT OR REPLACE INTO party_officials(party_name,party_id,branch,role,person_name,given_names,surname,start_date,end_date,source,source_url) "
-                "VALUES(?,?,?,?,?,?,?,?,?,'seed_csv',?)",
-                (party, pid, r.get("branch") or None, r["role"].strip().lower().replace(" ", "_"), r["person_name"].strip(),
-                 " ".join(pn.given) if pn else None, pn.surname if pn else None,
-                 r.get("start_date") or None, r.get("end_date") or None, r.get("source_url") or None))
+            role = r["role"].strip().lower().replace(" ", "_")
+            name = r["person_name"].strip()
+            start = r.get("start_date") or None
+            branch = r.get("branch") or None
+            officer_id = existing.pop((party, role, name, start), None)
+            fields = (ensure_party(con, party, source="seed", branch=branch), branch,
+                      " ".join(pn.given) if pn else None, pn.surname if pn else None,
+                      r.get("end_date") or None, r.get("source_url") or None)
+            if officer_id is None:
+                con.execute(
+                    """INSERT INTO party_officials(party_name,role,person_name,start_date,party_id,branch,
+                                                   given_names,surname,end_date,source_url,source)
+                       VALUES(?,?,?,?,?,?,?,?,?,?,'seed_csv')""",
+                    (party, role, name, start, *fields))
+            else:
+                con.execute(
+                    "UPDATE party_officials SET party_id=?, branch=?, given_names=?, surname=?, end_date=?, source_url=? WHERE id=?",
+                    (*fields, officer_id))
             n += 1
+        con.executemany("DELETE FROM party_officials WHERE id=?", ((oid,) for oid in existing.values()))
     return n
 
 
